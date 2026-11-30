@@ -6,7 +6,7 @@ Las normas del flujo de un lote, cada una con un nombre fijo, para que una pági
 
 **Cómo se lee.** «Por defecto» es el valor vigente en este mazo. «Lo aplica hoy» dice qué la hace cumplir: una función o constante de `anki.py`, «criterio» si la aplica el agente con la regla escrita, o **sin aplicar** si el código aún hace otra cosa (lo que falta, abajo, en «Cambios de código pendientes»). Hoy ningún interruptor se lee de un archivo de ajustes: el valor está fijo en el código o en la regla. **[pendiente]** Un archivo de ajustes que lean el código y el agente; hasta entonces, cambiar un valor es cambiar la regla, con su entrada en `docs/decisions.md`.
 
-Pasos del flujo: los de `docs/design.md`, «Flujo de un lote»: 1 entrada · 2 correcciones · 3 integrar · 4 `use` · 5 comentarios · 6 decidir lo ambiguo · 7 tarjetas · 9 log, ficha de control y estado · 10 audio, `push` y orden de nuevas · 11 cerrar.
+Pasos del flujo: los de `docs/design.md`, «Flujo de un lote»: 1 entrada · 2 correcciones · 3 integrar · 4 `use` · 5 comentarios · 6 decidir lo ambiguo · 7 tarjetas · 9 log, ficha de control y estado · 10 audio, `push`, el progreso y el orden de nuevas · 11 cerrar.
 
 ## Entrada
 
@@ -51,6 +51,15 @@ Pasos del flujo: los de `docs/design.md`, «Flujo de un lote»: 1 entrada · 2 c
 | `no-pronunciation-theory` | Sin teoría de pronunciación | sí | Ninguna tarjeta ni reverso explica una regla de pronunciación; se practica de oído. | 7 | goal «El pinyin por delante» | `card_fields`, `required_cards` |
 | `standard-mandarin-only` | Solo mandarín estándar | sí | El erhua del norte y las formas regionales se descartan. | 3 | goal «Cómo se practican las frases» | `standard_rules` (error) |
 | `tone-colors` | Colores por tono | sí | Cada sílaba y su hanzi, del color de su tono, solo donde se ve su pinyin. | 10 | design «Tarjetas» (colores por tono) | `tone_color` |
+
+## El progreso no se pierde
+
+| id | Título | Por defecto | Qué hace | Paso | Regla | Lo aplica hoy |
+|---|---|---|---|---|---|---|
+| `progress-snapshot` | Foto y copia antes de importar | sí | `push` fotografía la programación de cada tarjeta del mazo y guarda una copia (la colección entera con Anki cerrado, el mazo con su progreso con Anki abierto) antes de importar; revisa el `.apkg` y se para si un GUID no sale del ID o un tipo de nota cambia de campos o plantillas. | 10 | design «Lotes disruptivos» | `progress_snapshot`, `backup_collection`, `import_preflight`; `push --dry-run` lo simula sin tocar Anki |
+| `auto-restore` | Restaurar lo que se pierda | sí | Antes de sincronizar, `push` compara con la foto y devuelve a su programación lo que la perdió al importar o recolocar. | 10 | design «Lotes disruptivos» | `progress_regressions`, `restore_progress` |
+| `stop-before-sync-if-lost` | No sincronizar si algo no vuelve | sí | Si una tarjeta no puede recuperar su programación, `push` se para sin sincronizar con AnkiWeb, y la ficha de control lo pone en «Lo que de verdad importa». | 10 | design «Lotes disruptivos»; design «Log, ficha de control y estado» | `progress_kept` |
+| `full-sync-choose-download` | Sincronización completa: descargar | pauta | Si Anki pide una sincronización completa, se descarga de AnkiWeb, salvo que se sepa que el dispositivo tiene lo más nuevo. | 10 | owner «Sincronizar sin perder nada» | criterio (el código no elige la dirección: `import_preflight` se para antes de un cambio de esquema que la provocaría) |
 
 ## Orden de las nuevas
 

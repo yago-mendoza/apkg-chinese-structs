@@ -18,6 +18,8 @@ Uso:
     python anki.py audio [--dry-run]
     python anki.py build [--allow-missing-audio]
     python anki.py push --phone-synced [--allow-missing-audio] [--no-sync] [--prune] [--reset]
+    python anki.py push --dry-run          qué haría la importación (solo lectura; no abre Anki)
+    python anki.py progress [--transfer VIEJO NUEVO [--apply]]  progreso perdido sin registro; trasladarlo
 
 No llama a ningún LLM. `audio` usa la red (Azure Speech) y nunca repite audios
 ya guardados en 3-data/audio/. `push` compila, importa en Anki desktop (abriéndolo si
@@ -5646,10 +5648,359 @@ def orphans(exercises, prune, force=False):
         print(f"{len(lost)} nota(s) del mazo ya no existen en 3-data/. Revisar y repetir con --prune para borrarlas.")
 
 
-def cmd_push(allow_missing_audio, sync, prune=False, reset=False, force=False, phone_synced=False):
+# ---------------------------------------------------------------- el progreso no se pierde
+#
+# `push` fotografía la programación de cada tarjeta del mazo antes de importar y otra vez antes de sincronizar con
+# AnkiWeb. Si una tarjeta estudiada volvió a nueva, perdió su intervalo o desapareció, la devuelve a como estaba y, si
+# no puede, se para SIN sincronizar: lo dañado se queda en el ordenador y AnkiWeb y el móvil siguen intactos. Antes
+# de tocar nada guarda una copia: la colección entera si Anki estaba cerrado, o el mazo con su progreso si estaba
+# abierto. Todo va a `private/progress/` (solo local).
+
+PROGRESS_DIR = ROOT / "private" / "progress"
+ANKI_PROFILE_DIR = Path(os.environ.get("APPDATA", "")) / "Anki2" / os.environ.get("ANKI_PROFILE", "User 1")
+CARD_NEW, CARD_LEARN, CARD_REVIEW, CARD_RELEARN = 0, 1, 2, 3
+REVLOG_MANUAL = 4             # tipo del registro de repasos para un cambio sin respuesta (olvidar, fecha a mano)
+SCHED_KEYS = ("type", "due", "interval", "factor", "reps", "lapses")
+SNAPSHOT_FIELDS = ["cardId", "note", "ord", "type", "queue", "due", "interval", "factor", "reps", "lapses", "left",
+                   "mod", "deckName", "modelName", "fields"]   # sin question/answer: cardsInfo no renderiza nada
+SM2_EASE_MIN = 1300           # AnkiConnect rechaza una facilidad por debajo (con FSRS la facilidad queda a 0)
+
+
+def card_state(info):
+    """La programación de una tarjeta según cardsInfo, sin su texto."""
+    return {"card": int(info["cardId"]), "note": info.get("note"), "model": info.get("modelName"),
+            "ex": ((info.get("fields") or {}).get("ExerciseID") or {}).get("value"), "ord": info.get("ord", 0),
+            "deck": info.get("deckName"),
+            **{k: info.get(k) for k in ("type", "queue", "due", "interval", "factor", "reps", "lapses", "left", "mod")}}
+
+
+def history_facts(reviews):
+    """Lo que el registro de repasos dice de una tarjeta: cuántas respuestas reales tiene, la última, y si después
+    hubo un reinicio registrado (olvidar: tipo 4 con intervalo 0)."""
+    reviews = reviews or []
+    answers = [r for r in reviews if r.get("type", 0) < REVLOG_MANUAL and r.get("ease", 0) > 0]
+    last = max(answers, key=lambda r: r["id"]) if answers else None
+    forgotten = bool(last) and any(r.get("type") == REVLOG_MANUAL and r.get("ivl") == 0 and r["id"] > last["id"]
+                                   for r in reviews)
+    return {"answers": len(answers), "forgotten": forgotten,
+            "last": {k: last.get(k) for k in ("id", "ivl", "factor", "type", "ease")} if last else None}
+
+
+def anki_today():
+    """El número de hoy en el planificador de Anki: el `due` de un repaso que vence hoy. AnkiConnect no lo da y hace
+    falta para devolver una fecha; se deduce de una tarjeta que vence cerca (solo lectura). None si no hay ninguna."""
+    for d in sorted(range(-30, 31), key=abs):          # casi siempre basta la primera: algo vence hoy
+        found = anki_request("findCards", query=f"is:review -is:learn -is:suspended prop:due={d}")
+        if found:
+            info = anki_request("cardsInfo", cards=found[:1], fields=["due"])
+            if info and info[0].get("due") is not None:
+                return int(info[0]["due"]) - d
+    return None
+
+
+def progress_snapshot():
+    """Foto de la programación de cada tarjeta de este mazo (y de nuestras notas que hayan quedado fuera) con su
+    registro de repasos. Solo lectura."""
+    cards = anki_request("findCards", query=f'"deck:{DECK_NAME}"') or []
+    cards += anki_request("findCards", query=f'(note:"{MODEL_TYPED_NAME}" OR note:"{MODEL_SELF_NAME}") '
+                                             f'-"deck:{DECK_NAME}"') or []
+    cards = sorted(set(cards))
+    info = [i for i in anki_request("cardsInfo", cards=cards, fields=SNAPSHOT_FIELDS) if i] if cards else []
+    revs = (anki_request("getReviewsOfCards", cards=cards) or {}) if cards else {}
+    states = {}
+    for i in info:
+        s = card_state(i)
+        s["hist"] = history_facts(revs.get(str(s["card"])) or revs.get(s["card"]))
+        states[str(s["card"])] = s
+    return {"taken": datetime.datetime.now().isoformat(timespec="seconds"), "today": anki_today(), "cards": states}
+
+
+def save_snapshot(snap, stamp, name):
+    PROGRESS_DIR.mkdir(parents=True, exist_ok=True)
+    path = PROGRESS_DIR / f"{stamp}-{name}.json"
+    path.write_text(json.dumps(snap, ensure_ascii=False), encoding="utf-8")
+    return path
+
+
+def has_progress(s):
+    """Una tarjeta con algo que perder: no es nueva. (Una nueva con repasos ya perdió su programación antes; su
+    historial está en el registro, que solo crece.)"""
+    return s.get("type") not in (None, CARD_NEW)
+
+
+def progress_regressions(before, after):
+    """Tarjetas que tenían progreso en `before` y en `after` lo han perdido: borradas, vueltas a nuevas o con otra
+    programación sin haberse repasado entre medias. Lista de {card, ex, what, before, after}."""
+    out = []
+    for cid, b in before["cards"].items():
+        if not has_progress(b):
+            continue
+        a = after["cards"].get(cid)
+        if a is None:
+            what = "missing"
+        elif (a.get("reps") or 0) > (b.get("reps") or 0):
+            continue                                    # repasada entre medias: su estado nuevo es legítimo
+        elif a.get("type") == CARD_NEW:
+            what = "reset"
+        elif any(a.get(k) != b.get(k) for k in SCHED_KEYS):
+            what = "changed"
+        else:
+            continue
+        out.append({"card": int(cid), "ex": b.get("ex"), "what": what, "before": b, "after": a})
+    return out
+
+
+def restore_actions(b, card, today):
+    """Llamadas de AnkiConnect que dejan la tarjeta `card` con la programación `b` (la de antes, o la de la tarjeta
+    vieja al trasladar). Devuelve (acciones, None) o (None, por qué no se puede). Con esta versión de AnkiConnect el
+    tipo, la cola y la fecha no se escriben a mano («Use native scheduling commands for protected state»): la fecha se
+    pone con setDueDate (que la convierte en repaso y deja una línea en el registro) y el intervalo, la facilidad, los
+    repasos y los fallos con setSpecificValueOfCard."""
+    if b.get("type") == CARD_LEARN:
+        return None, "estaba en sus pasos de minutos: Anki no deja ponerla a mitad de paso"
+    if b.get("type") not in (CARD_REVIEW, CARD_RELEARN):
+        return None, "no tenía programación que devolver"
+    if today is None:
+        return None, "no sé qué día es en Anki (ningún repaso vence cerca)"
+    days = max(0, int(b["due"]) - today) if b["type"] == CARD_REVIEW else 0   # reaprendiendo: vuelve hoy
+    keys, values = ["ivl", "reps", "lapses"], [max(1, int(b.get("interval") or 1)), int(b.get("reps") or 0),
+                                               int(b.get("lapses") or 0)]
+    if (b.get("factor") or 0) >= SM2_EASE_MIN:
+        keys.append("factor")
+        values.append(int(b["factor"]))
+    return [{"action": "setDueDate", "params": {"cards": [card], "days": str(days)}},
+            {"action": "setSpecificValueOfCard",
+             "params": {"card": card, "keys": keys, "newValues": values, "warning_check": True}}], None
+
+
+def restore_progress(regressions, today):
+    """Devuelve a su programación las tarjetas que la perdieron. (restauradas, [(reg, por qué no)])."""
+    done, impossible = [], []
+    for reg in regressions:
+        if reg["after"] is None:
+            impossible.append((reg, "borrada: solo vuelve desde la copia de seguridad"))
+            continue
+        actions, why = restore_actions(reg["before"], reg["card"], today)
+        if not actions:
+            impossible.append((reg, why))
+            continue
+        try:
+            for a in actions:
+                out = anki_request(a["action"], **a["params"])
+                if a["action"] == "setSpecificValueOfCard" and out not in ([True], True):
+                    raise RuntimeError(f"setSpecificValueOfCard respondió {out}")
+            done.append(reg)
+        except RuntimeError as e:
+            impossible.append((reg, f"AnkiConnect: {e}"))
+    return done, impossible
+
+
+def apkg_contents(path):
+    """Tipos de nota y notas de un .apkg (genanki lo escribe como una colección SQLite dentro del zip). Devuelve
+    ({nombre: {"id", "fields", "templates"}}, {ExerciseID: {"guid", "model"}})."""
+    import sqlite3
+    import tempfile
+    import zipfile
+    with tempfile.TemporaryDirectory() as tmp:
+        with zipfile.ZipFile(path) as z:
+            z.extract("collection.anki2", tmp)
+        db = sqlite3.connect(os.path.join(tmp, "collection.anki2"))
+        try:
+            raw = json.loads(db.execute("select models from col").fetchone()[0])
+            rows = db.execute("select guid, mid, flds from notes").fetchall()
+        finally:
+            db.close()
+    models = {m["name"]: {"id": int(mid), "fields": [f["name"] for f in sorted(m["flds"], key=lambda f: f["ord"])],
+                          "templates": [t["name"] for t in sorted(m["tmpls"], key=lambda t: t["ord"])]}
+              for mid, m in raw.items()}
+    by_id = {v["id"]: k for k, v in models.items()}
+    return models, {flds.split("\x1f")[0]: {"guid": guid, "model": by_id.get(int(mid))} for guid, mid, flds in rows}
+
+
+def import_preflight(models, notes, existing_models, before):
+    """Qué haría la importación con lo que ya hay. (paros, avisos). Para: un GUID que no sale del ID del ejercicio (la
+    nota se crearía de nuevo, sin progreso) o un tipo de nota con otros campos o plantillas (Anki lo fusiona: cambio de
+    esquema, sincronización completa obligatoria, y una plantilla movida renumera las tarjetas)."""
+    import genanki
+    stops, warns = [], []
+    bad = [ex for ex, n in notes.items() if n["guid"] != genanki.guid_for(GUID_NAMESPACE, ex)]
+    if bad:
+        stops.append(f"{len(bad)} nota(s) con un GUID que no sale de su ID (p. ej. {bad[0]}): Anki las crearía nuevas")
+    for name, m in models.items():
+        have = existing_models.get(name)
+        if have and (have["fields"] != m["fields"] or have["templates"] != m["templates"]):
+            stops.append(f"el tipo de nota «{name}» cambia de campos o plantillas ({have['fields']} {have['templates']} "
+                         f"→ {m['fields']} {m['templates']}): cambio de esquema; decidirlo con YAGO antes")
+    switched = [s for s in before["cards"].values() if s.get("ex") in notes and s.get("model")
+                and notes[s["ex"]]["model"] and s["model"] != notes[s["ex"]]["model"]]
+    if switched:
+        warns.append(f"{len(switched)} nota(s) cambian de tipo (con o sin respuesta escrita), p. ej. {switched[0]['ex']}: "
+                     "Anki no las actualiza (mismo GUID, otro tipo); la tarjeta y su progreso se quedan como estaban")
+    gone = [s for s in before["cards"].values() if s.get("ex") and s["ex"] not in notes
+            and (has_progress(s) or s["hist"]["answers"])]
+    if gone:
+        warns.append(f"{len(gone)} tarjeta(s) estudiadas ya no salen en el mazo nuevo (¿ID cambiado?), p. ej. "
+                     f"{gone[0]['ex']}: su progreso se queda en la vieja; para pasarlo a la nueva, `progress --transfer`")
+    return stops, warns
+
+
+def existing_note_types(names):
+    """Campos y plantillas, en orden, de los tipos de nota que ya hay en Anki (solo lectura)."""
+    have = set(anki_request("modelNames") or [])
+    return {n: {"fields": anki_request("modelFieldNames", modelName=n),
+                "templates": list((anki_request("modelTemplates", modelName=n) or {}).keys())}
+            for n in names if n in have}
+
+
+def unlogged_resets(snap):
+    """Tarjetas nuevas que tienen respuestas en el registro sin un reinicio registrado detrás: perdieron su
+    programación sin que Anki lo apuntara (al sincronizar, la versión del ordenador pisó la del móvil)."""
+    return [s for s in snap["cards"].values()
+            if s.get("type") == CARD_NEW and s["hist"]["answers"] and not s["hist"]["forgotten"]]
+
+
+def backup_collection(stamp, anki_closed):
+    """Copia antes de tocar nada. Con Anki cerrado, la colección entera (collection.anki2 y su -wal: copiarla abierta
+    podría dar una copia a medias). Con Anki abierto, el mazo con su progreso y su registro, exportado por AnkiConnect
+    (solo lee la colección). Devuelve la ruta; RuntimeError si no se pudo."""
+    folder = PROGRESS_DIR / stamp
+    folder.mkdir(parents=True, exist_ok=True)
+    if anki_closed:
+        import shutil
+        src = ANKI_PROFILE_DIR / "collection.anki2"
+        if not src.is_file():
+            raise RuntimeError(f"no encuentro la colección en {src} (ANKI_PROFILE)")
+        for ext in ("", "-wal"):
+            if Path(str(src) + ext).is_file():
+                shutil.copy2(str(src) + ext, folder / ("collection.anki2" + ext))
+        return folder
+    path = folder / "chino-practico-con-progreso.apkg"
+    if not anki_request("exportPackage", deck=DECK_NAME, path=str(path.resolve()), includeSched=True) \
+            or not path.is_file():
+        raise RuntimeError("AnkiConnect no exportó el mazo con su progreso")
+    return path
+
+
+def latest_anki_backup():
+    """La copia automática más reciente de Anki (Anki la hace al cerrar y cada cierto tiempo), o None."""
+    found = sorted((ANKI_PROFILE_DIR / "backups").glob("backup-*.colpkg"), key=lambda p: p.stat().st_mtime)
+    return found[-1] if found else None
+
+
+def report_regressions(regs, impossible=()):
+    names = {"missing": "desaparecida", "reset": "vuelta a nueva", "changed": "con otra programación"}
+    for reg in regs[:20]:
+        b = reg["before"]
+        print(f"  {reg['ex'] or reg['card']}: {names[reg['what']]} (antes: tipo {b.get('type')}, intervalo "
+              f"{b.get('interval')} d, {b.get('reps')} repasos)")
+    if len(regs) > 20:
+        print(f"  … y {len(regs) - 20} más.")
+    for reg, why in list(impossible)[:20]:
+        print(f"  sin restaurar {reg['ex'] or reg['card']}: {why}")
+
+
+def push_dry_run():
+    """`push --dry-run`: compila y dice lo que haría la importación, sin importar, mover ni sincronizar nada. Con Anki
+    cerrado no lo abre (abrirlo puede sincronizar) y solo revisa el .apkg."""
+    models, notes = apkg_contents(APKG)
+    if not anki_ready():
+        stops, _ = import_preflight(models, notes, {}, {"cards": {}})
+        print("Anki no está abierto: solo reviso el .apkg (simulación; no lo abro).")
+    else:
+        before = progress_snapshot()
+        path = save_snapshot(before, time.strftime("%Y%m%d-%H%M%S"), "simulacion")
+        stops, warns = import_preflight(models, notes, existing_note_types(models), before)
+        have = {s["ex"] for s in before["cards"].values()}
+        studied = sum(1 for s in before["cards"].values() if has_progress(s))
+        print(f"En Anki: {len(before['cards'])} tarjetas, {studied} con progreso (foto en {path}).")
+        print(f"La importación añadiría {sum(1 for ex in notes if ex not in have)} nota(s) y actualizaría el texto de "
+              f"las demás; no cambia la programación de ninguna tarjeta que ya exista.")
+        lost = unlogged_resets(before)
+        if lost:
+            print(f"Aviso: {len(lost)} tarjeta(s) nuevas con repasos en el registro (perdieron su programación antes; "
+                  "`progress` las lista).")
+        for w in warns:
+            print("Aviso: " + w)
+    for s in stops:
+        print("PARA: " + s)
+    print("Simulación: no se ha importado, movido ni sincronizado nada.")
+    return 1 if stops else 0
+
+
+def cmd_progress(transfer=None, apply=False):
+    """Solo lectura salvo `--transfer OLD NEW --apply`: tarjetas que perdieron su programación sin registro, tarjetas
+    estudiadas fuera del mazo nuevo, y el traslado de la programación de una tarjeta vieja a la nueva de un ejercicio
+    que cambió de ID (el registro de repasos se queda con la vieja)."""
+    if not anki_ready():
+        print("AnkiConnect no responde: abrir Anki con un perfil.")
+        return 1
+    snap = progress_snapshot()
+    lost = unlogged_resets(snap)
+    print(f"{len(snap['cards'])} tarjetas; {sum(1 for s in snap['cards'].values() if has_progress(s))} con progreso.")
+    print(f"{len(lost)} nuevas con repasos en el registro y sin reinicio registrado:")
+    for s in lost[:30]:
+        last = s["hist"]["last"]
+        when = datetime.date.fromtimestamp(last["id"] / 1000).isoformat()
+        print(f"  {s['ex']}: {s['hist']['answers']} respuesta(s), la última el {when} "
+              f"({'repaso, intervalo ' + str(last['ivl']) + ' d' if last['ivl'] > 0 else 'en pasos de minutos'})")
+    if not transfer:
+        return 0
+    old_ex, new_ex = transfer
+    by_ex = {}
+    for s in snap["cards"].values():
+        by_ex.setdefault(s["ex"], []).append(s)
+    if len(by_ex.get(old_ex, [])) != 1 or len(by_ex.get(new_ex, [])) != 1:
+        print(f"Traslado: hace falta exactamente una tarjeta de {old_ex} y una de {new_ex}.")
+        return 1
+    old, new = by_ex[old_ex][0], by_ex[new_ex][0]
+    if has_progress(new):
+        print(f"Traslado: {new_ex} ya tiene progreso propio; no se pisa.")
+        return 1
+    actions, why = restore_actions(old, new["card"], snap["today"])
+    if not actions:
+        print(f"Traslado: no se puede ({why}).")
+        return 1
+    print(f"Traslado {old_ex} → {new_ex}: " + "; ".join(f"{a['action']} {a['params']}" for a in actions))
+    if not apply:
+        print("Simulación: repetir con --apply (con el «sí» de YAGO) para aplicarlo.")
+        return 0
+    for a in actions:
+        anki_request(a["action"], **a["params"])
+    after = progress_snapshot()["cards"].get(str(new["card"]), {})
+    ok = after.get("type") == CARD_REVIEW and after.get("interval") == max(1, int(old.get("interval") or 1))
+    print("Trasladado y comprobado." if ok else f"Trasladado, pero la tarjeta nueva quedó así: {after}")
+    return 0 if ok else 1
+
+
+def progress_kept(before, stamp):
+    """Después de importar y recolocar, antes de sincronizar: compara con la foto de antes. Lo que perdió su
+    programación vuelve a como estaba; si algo no puede volver, False: `push` se para sin sincronizar, así que
+    AnkiWeb y el móvil no reciben el daño."""
+    after = progress_snapshot()
+    save_snapshot(after, stamp, "despues")
+    regs = progress_regressions(before, after)
+    if not regs:
+        print(f"Progreso conservado: {sum(1 for s in before['cards'].values() if has_progress(s))} tarjetas con "
+              "progreso, todas como estaban.")
+        return True
+    print(f"ALERTA: {len(regs)} tarjeta(s) con progreso lo han perdido al importar o recolocar:")
+    report_regressions(regs)
+    done, impossible = restore_progress(regs, before["today"])
+    left = progress_regressions(before, progress_snapshot())
+    if not left:
+        print(f"Restauradas las {len(done)}: vuelven a tener su intervalo, su fecha y sus repasos (el registro de "
+              "repasos nunca se tocó; setDueDate añade una línea).")
+        return True
+    report_regressions(left, impossible)
+    print(f"NO se sincroniza: {len(left)} tarjeta(s) siguen sin su progreso. AnkiWeb y el móvil siguen intactos. "
+          f"Fotos y copia en {PROGRESS_DIR}. No cerrar Anki si sincroniza al cerrar; decidir con YAGO.")
+    return False
+
+
+def cmd_push(allow_missing_audio, sync, prune=False, reset=False, force=False, phone_synced=False, dry_run=False):
     import subprocess
     import time
-    if not phone_synced:
+    if not phone_synced and not dry_run:
         # Lo estudiado en el móvil sin sincronizar se pierde si se sube antes (docs/owner.md, «Sincronizar sin perder
         # nada»): 95 tarjetas del 1 al 8 de octubre y 47 del 11 al 15. Sincronizar aquí no baja lo que el móvil no
         # subió, así que hace falta que YAGO lo confirme.
@@ -5662,6 +6013,17 @@ def cmd_push(allow_missing_audio, sync, prune=False, reset=False, force=False, p
         return 1
     if cmd_build(allow_missing_audio):
         return 1
+    if dry_run:
+        return push_dry_run()
+    stamp = time.strftime("%Y%m%d-%H%M%S")
+    anki_closed = not anki_ready() and not anki_running()
+    if anki_closed:
+        # Con Anki cerrado, la copia es la colección entera, antes de abrirlo.
+        try:
+            print(f"Copia de la colección antes de abrir Anki: {backup_collection(stamp, True)}")
+        except (OSError, RuntimeError) as e:
+            print(f"No se pudo copiar la colección ({e}): no importo nada sin copia.")
+            return 1
     if not anki_ready():
         if not anki_running():
             exe = find_anki()
@@ -5688,6 +6050,27 @@ def cmd_push(allow_missing_audio, sync, prune=False, reset=False, force=False, p
             print(f"No se pudo sincronizar antes de importar ({e}). Sin eso se podría pisar lo estudiado en otro "
                   "dispositivo: sincroniza a mano en Anki y repite, o usa --no-sync si este es el único dispositivo.")
             return 1
+    # Foto de la programación (después de bajar lo del móvil) y copia, antes de cambiar nada.
+    before = progress_snapshot()
+    print(f"Foto del progreso: {len(before['cards'])} tarjetas → {save_snapshot(before, stamp, 'antes')}")
+    if not anki_closed:
+        try:
+            print(f"Copia del mazo con su progreso: {backup_collection(stamp, False)}")
+        except (OSError, RuntimeError) as e:
+            print(f"No se pudo hacer la copia ({e}): no importo nada sin copia.")
+            return 1
+    auto = latest_anki_backup()
+    if auto:
+        print(f"Última copia automática de Anki: {auto.name}")
+    models, notes = apkg_contents(APKG)
+    stops, warns = import_preflight(models, notes, existing_note_types(models), before)
+    for w in warns:
+        print("Aviso: " + w)
+    if stops:
+        for s in stops:
+            print("PARA: " + s)
+        print("No se ha importado nada.")
+        return 1
     anki_request("importPackage", path=str(APKG.resolve()))
     print(f"Importado en Anki: {APKG.name}")
     entries, sentences, exercises = load()
@@ -5704,6 +6087,8 @@ def cmd_push(allow_missing_audio, sync, prune=False, reset=False, force=False, p
     print(f"Subdecks por tema: {moved_decks} tarjeta(s) recolocada(s)"
           + (f"; borrados por vacíos: {', '.join(removed)}" if removed else "") + ".")
     print("Límites: " + ensure_limits())
+    if not reset and not progress_kept(before, stamp):
+        return 1
     anki_request("guiDeckBrowser")
     if not sync:
         return 0
@@ -6150,6 +6535,10 @@ def main():
     u.add_argument("--prune", action="store_true", help="borrar notas del mazo cuyo ejercicio ya no existe")
     u.add_argument("--reset", action="store_true", help="fase de pruebas: todo el mazo vuelve a nuevas, sin progreso")
     u.add_argument("--force", action="store_true", help=f"con --prune, borrar aunque haya más de {PRUNE_MAX} huérfanas; con --reset, reiniciar aunque la fase de pruebas esté cerrada")
+    u.add_argument("--dry-run", action="store_true", help="compila y dice qué haría la importación; no toca Anki")
+    pg = sub.add_parser("progress", help="tarjetas que perdieron su programación; traslado a una tarjeta nueva")
+    pg.add_argument("--transfer", nargs=2, metavar=("VIEJO", "NUEVO"), help="IDs de ejercicio: programación de VIEJO a NUEVO")
+    pg.add_argument("--apply", action="store_true", help="aplicar el traslado (sin esto, solo se muestra)")
     pl = sub.add_parser("plan")
     pl.add_argument("--doc", metavar="LOTE", help="escribe 1-inbox/review-<LOTE>.md")
     od = sub.add_parser("orden")
@@ -6198,7 +6587,9 @@ def run(args):
         return cmd_audio(args.dry_run)
     if args.cmd == "push":
         return cmd_push(args.allow_missing_audio, not args.no_sync, args.prune, args.reset, args.force,
-                        args.phone_synced)
+                        args.phone_synced, args.dry_run)
+    if args.cmd == "progress":
+        return cmd_progress(args.transfer, args.apply)
     if args.cmd == "plan":
         return cmd_plan(args.doc)
     if args.cmd == "orden":
