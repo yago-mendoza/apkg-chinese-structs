@@ -6,7 +6,7 @@ Las normas del flujo de un lote, cada una con un nombre fijo, para que una pági
 
 **Cómo se lee.** «Por defecto» es el valor vigente en este mazo. «Lo aplica hoy» dice qué la hace cumplir: una función o constante de `anki.py`, «criterio» si la aplica el agente con la regla escrita, o **sin aplicar** si el código aún hace otra cosa (lo que falta, abajo, en «Cambios de código pendientes»). Hoy ningún interruptor se lee de un archivo de ajustes: el valor está fijo en el código o en la regla. **[pendiente]** Un archivo de ajustes que lean el código y el agente; hasta entonces, cambiar un valor es cambiar la regla, con su entrada en `docs/decisions.md`.
 
-Pasos del flujo: los de `docs/design.md`, «Flujo de un lote»: 1 entrada · 2 correcciones · 3 integrar · 4 `use` · 5 comentarios · 6 decidir lo ambiguo · 7 tarjetas · 9 log, ficha de control y estado · 10 audio, `push`, el progreso y el orden de nuevas · 11 cerrar.
+Pasos del flujo: los de `docs/design.md`, «Flujo de un lote»: 1 entrada · 2 correcciones · 3 integrar · 4 `use` · 5 comentarios · 6 decidir lo ambiguo · 7 tarjetas · 8 estructura · 8b lecciones · 9 log, ficha de control y estado · 10 audio, `push`, el progreso y el orden de nuevas · 11 cerrar.
 
 ## Entrada
 
@@ -50,7 +50,17 @@ Pasos del flujo: los de `docs/design.md`, «Flujo de un lote»: 1 entrada · 2 c
 | `no-line-diagrams` | Sin diagramas de línea | sí | Ninguna tarjeta dibuja la franja del día, la escala ni el eje de tiempo; lo que aclaraban va en las pistas y en un «Para entender». | 7 | design «Tarjetas» (sin diagramas de línea); goal «Cómo se practican las frases» | **sin aplicar**: `card_fields` dibuja `diagrams_html` (rango 8.6) |
 | `no-pronunciation-theory` | Sin teoría de pronunciación | sí | Ninguna tarjeta ni reverso explica una regla de pronunciación; se practica de oído. | 7 | goal «El pinyin por delante» | `card_fields`, `required_cards` |
 | `standard-mandarin-only` | Solo mandarín estándar | sí | El erhua del norte y las formas regionales se descartan. | 3 | goal «Cómo se practican las frases» | `standard_rules` (error) |
+| `mnemonic-museum-link` | Mnemotecnia enlazada al museo | sí | El título de cada panel de mnemotecnia (la propia, las de otras palabras y la imagen para recordar de un carácter) enlaza al museo de mnemotecnias de la web, y al final lleva «Ver en el museo»; el panel entero no es un enlace. | 7 | design «Tarjetas» (reverso por importancia) | `museum_note`, `museum_link`, `character_lines` (`MUSEUM_URL`) |
 | `tone-colors` | Colores por tono | sí | Cada sílaba y su hanzi, del color de su tono, solo donde se ve su pinyin. | 10 | design «Tarjetas» (colores por tono) | `tone_color` |
+
+## Lecciones
+
+| id | Título | Por defecto | Qué hace | Paso | Regla | Lo aplica hoy |
+|---|---|---|---|---|---|---|
+| `lessons` | Libro de lecciones | sí | Las ideas del chino que no se traducen palabra por palabra, como un libro de texto ordenado por nivel HSK (`3-data/lessons.yaml`); cada lote cuelga lo nuevo de una lección o abre una. | 8b | design «Lecciones»; design «Flujo», paso 8b | `load_lessons`, `validate_lessons`, `lesson_book`, `export_lessons` (exportación: `lessons`, `lessonIndex`, `counts.lessons`) |
+| `lesson-practice` | Cada lección, practicada | sí | Toda lección tiene al menos una tarjeta especial (calco, matiz, construir, comprensión) que la practica; las nuevas se escriben contra una lección, y las que no tienen ninguna van primero. | 7, 8b | design «Lecciones»; design «Flujo», paso 8b | `check` avisa (`validate_lessons`); criterio al escribirlas |
+| `lessons-balance` | Lecciones anidadas y equilibradas | sí | Unidad › apartado › lección, unidades por tipo de idea y cada lección en un apartado; ninguna unidad del doble de la típica sin partir, ningún apartado de una sola lección, cada nivel repartido en varias unidades. El lote reparte cuando `check` avisa y lo apunta en la ficha de control. | 8b, 9 | design «Lecciones»; design «Flujo», paso 8b | `lessons_balance` (avisos en `check`); el reparto, criterio |
+| `lesson-panel` | Panel «Lección» en el reverso | sí | Una tarjeta que comparte algo con una lección (estructura, grupo, entrada clave, frase) lleva su título, su idea y el enlace «Ver la lección» a la web; una sola lección, la más concreta. | 7 | design «Tarjetas» (reverso por importancia); design «Lecciones» | `card_lesson`, `lesson_panel`, `card_fields` (`LESSON_URL`) |
 
 ## El progreso no se pierde
 

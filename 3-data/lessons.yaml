@@ -1,0 +1,2350 @@
+# Lecciones: un libro de texto hecho con lo que ya está en el mazo. Esquema y reglas: 3-data/README.md y
+# docs/design.md («Lecciones»). El nivel y el orden del libro no se escriben: los calcula `anki.py` (nivel = el más
+# alto de `key`; orden = nivel, unidad, `order` dentro de la unidad). `gaps`: lo que el mazo toca poco o nada, para
+# los lotes; no se exporta.
+units:
+- id: u.sounds
+  title:
+    es: Sonidos que cambian el sentido
+    en: Sounds that change the meaning
+  one_line:
+    es: En chino el tono forma parte de la palabra, y algunas sílabas suenan distinto de como se escriben.
+    en: In Chinese the tone is part of the word, and some syllables sound different from how they are written.
+  intro:
+    es: Antes de la gramática, el oído. Cada sílaba trae su tono igual que trae sus consonantes, y la frase entera no lo borra.
+      Esta unidad junta lo que el mazo ya enseña sobre tonos, sílabas átonas y cambios al juntarse, y por qué tantas palabras
+      suenan igual.
+    en: Before grammar, the ear. Each syllable carries its tone just as it carries its consonants, and the sentence as a whole
+      does not erase it. This unit gathers what the deck already teaches about tones, unstressed syllables and changes when
+      sounds meet, and why so many words sound alike.
+  sections:
+  - id: u.sounds.syllable
+    title:
+      es: La sílaba y su tono
+      en: The syllable and its tone
+    one_line:
+      es: Cada sílaba con su tono, lo que cambia al decirla y lo que suena igual.
+      en: Each syllable with its tone, what changes when you say it, and what sounds the same.
+- id: u.basic
+  title:
+    es: 'La frase básica: ser, estar, tener'
+    en: 'The basic sentence: to be, to have'
+  one_line:
+    es: 是 solo une nombres, el adjetivo hace de verbo, y 有 y 在 reparten «tener», «haber» y «estar».
+    en: 是 only links nouns, the adjective works as a verb, and 有 and 在 share out "to have", "there is" and "to be somewhere".
+  intro:
+    es: 'Las primeras frases que se dicen ya esconden las ideas que más chocan: no hace falta un verbo «ser» para describir,
+      la edad no se «tiene», y «haber» y «tener» son el mismo verbo. Todo lo demás del libro se apoya en estas cinco lecciones.'
+    en: 'The first sentences you say already hide the ideas that surprise English speakers most: no verb "to be" is needed
+      to describe, age is not "had" or "possessed", and "there is" and "to have" are the same verb. Everything else in the
+      book rests on these five lessons.'
+  sections:
+  - id: u.basic.be
+    title:
+      es: Ser y describir
+      en: Being and describing
+    one_line:
+      es: 是 entre nombres; una cualidad va sola, con 很 de apoyo.
+      en: 是 between nouns; a quality stands alone, propped up by 很.
+  - id: u.basic.have
+    title:
+      es: Edad, tener y estar
+      en: Age, having and being somewhere
+    one_line:
+      es: La edad y la fecha van sin verbo; 有 y 在 reparten tener, haber y estar.
+      en: Age and date take no verb; 有 and 在 share out having, there being and being somewhere.
+- id: u.order
+  title:
+    es: El orden de la frase
+    en: Sentence order
+  one_line:
+    es: 'El verbo no se conjuga, así que el orden hace el trabajo: lo que enmarca va antes de la acción.'
+    en: 'The verb does not change form, so word order does the work: whatever sets the scene goes before the action.'
+  intro:
+    es: 'Sin conjugaciones ni casos, el sitio de cada palabra es la gramática. La regla de fondo cabe en una línea: primero
+      el marco (quién, cuándo, dónde, con quién) y al final lo que pasa. Las lecciones de esta unidad son variaciones de esa
+      misma idea.'
+    en: 'With no conjugations or cases, the place of each word is the grammar. The core rule fits in one line: first the frame
+      (who, when, where, with whom) and at the end what happens. The lessons in this unit are variations on that one idea.'
+  sections:
+  - id: u.order.frame
+    title:
+      es: El marco antes del verbo
+      en: The frame before the verb
+    one_line:
+      es: Cuándo, dónde, con quién y adverbios como 也 y 都 van delante de la acción.
+      en: When, where, with whom, and adverbs like 也 and 都 go before the action.
+  - id: u.order.sequence
+    title:
+      es: En el orden de los hechos
+      en: In the order things happen
+    one_line:
+      es: Las acciones se encadenan como pasan, y fechas y nombres van de lo grande a lo pequeño.
+      en: Actions follow the order they happen in, and dates and names go from large to small.
+- id: u.ask-deny
+  title:
+    es: Preguntar y negar
+    en: Asking and denying
+  one_line:
+    es: Se pregunta sin mover nada, con una partícula o repitiendo; y hay tres «no» según qué se niega.
+    en: You ask without moving anything, with a particle or by repeating the verb; and there are three "no" words depending
+      on what is denied.
+  intro:
+    es: 'Para preguntar no se invierte el orden: se añade 吗, se repite el verbo con 不, o se pone la palabra de pregunta en
+      el sitio del dato. Para negar hay que decidir antes qué se niega: un hábito o una cualidad, algo que no pasó, o una
+      orden.'
+    en: 'To ask, the order stays the same: you add 吗, repeat the verb with 不, or put the question word where the answer would
+      go. To deny, first decide what is being denied: a habit or a quality, something that did not happen, or a command.'
+  sections:
+  - id: u.ask-deny.ask
+    title:
+      es: Preguntar
+      en: Asking
+    one_line:
+      es: Preguntas que no cambian el orden de la frase.
+      en: Questions that keep the sentence order.
+  - id: u.ask-deny.deny
+    title:
+      es: Negar
+      en: Denying
+    one_line:
+      es: Tres «no» distintos según lo que se niega.
+      en: Three different "no" words depending on what is denied.
+- id: u.count
+  title:
+    es: Contar cosas
+    en: Counting things
+  one_line:
+    es: 'Entre el número y la cosa va siempre una palabra que la mide: el clasificador.'
+    en: 'Between the number and the thing there is always a word that measures it: the measure word.'
+  intro:
+    es: Los nombres chinos no tienen plural ni se cuentan solos. Para contar hace falta un clasificador, que a menudo dice
+      la forma o el tipo de la cosa. Esta unidad empieza por el porqué, sigue con los clasificadores que ya están en el mazo
+      y termina con los números y las veces.
+    en: Chinese nouns have no plural and are not counted on their own. Counting takes a measure word, which often tells the
+      shape or kind of the thing. This unit starts with the reason, goes on to the measure words already in the deck, and
+      ends with numbers and how to count occasions.
+  sections:
+  - id: u.count.classifiers
+    title:
+      es: Clasificadores
+      en: Measure words
+    one_line:
+      es: Una palabra de medida entre el número y la cosa.
+      en: A measuring word between the number and the thing.
+    groups: [g.classifiers]
+  - id: u.count.numbers
+    title:
+      es: Números y veces
+      en: Numbers and occasions
+    one_line:
+      es: Cómo se construyen los números y cómo se cuentan las veces.
+      en: How numbers are built and how occasions are counted.
+- id: u.modals
+  title:
+    es: Querer, poder, saber
+    en: Wanting, being able, knowing
+  one_line:
+    es: Delante del verbo van palabras que dicen si lo quieres, lo puedes o lo debes, cada idea con la suya.
+    en: Before the verb come words that say whether you want it, can do it or must do it, each idea with its own word.
+  intro:
+    es: 'Donde otras lenguas usan un solo «poder» o un solo «saber», el chino reparte: poder porque aprendiste, porque eres
+      capaz o porque te dejan; saber un dato o entenderlo. Estas palabras van todas delante del verbo.'
+    en: 'Where English uses one "can" or one "know", Chinese splits the idea: can because you learned, because you are able,
+      or because you are allowed; know a fact or understand it. These words all go before the verb.'
+  sections:
+  - id: u.modals.want
+    title:
+      es: Querer
+      en: Wanting
+    one_line:
+      es: 想 y 要 para uno mismo, 让 para que lo haga otro.
+      en: 想 and 要 for yourself, 让 to have someone else do it.
+  - id: u.modals.can
+    title:
+      es: Poder, deber y saber
+      en: Can, must and know
+    one_line:
+      es: 会, 能, 可以 y 得 reparten el poder y el deber; 知道, 懂 y 明白, el saber.
+      en: 会, 能, 可以 and 得 share out can and must; 知道, 懂 and 明白 share out knowing.
+- id: u.time
+  title:
+    es: La acción en el tiempo
+    en: Action in time
+  one_line:
+    es: 'El verbo no cambia de forma: el tiempo lo dicen las palabras de tiempo y unas partículas de aspecto.'
+    en: 'The verb never changes form: time words and a few aspect particles say when.'
+  intro:
+    es: 'Aquí está la idea que más cuesta: 了, 过 y 在 dicen cómo está la acción respecto a ahora, sin fijar si es ayer o mañana:
+      cumplida, vivida alguna vez, en marcha o a punto. Primero el aspecto; luego lo que no pasó; luego los adverbios que
+      miran atrás y adelante (再, 又, 还, 就, 才); y al final cómo ordenar dos acciones.'
+    en: 'Here is the hardest idea: 了, 过 and 在 show how an action stands relative to now, without fixing yesterday or tomorrow:
+      completed, experienced once, in progress or about to happen. First aspect; then what did not happen; then the adverbs
+      that look back and forward (再, 又, 还, 就, 才); and finally how to order two actions.'
+  sections:
+  - id: u.time.done
+    title:
+      es: Hecha, vivida o cambiada
+      en: Done, lived or changed
+    one_line:
+      es: '了, 过 y 是…的: la acción ya se cumplió o algo cambió, sin conjugar.'
+      en: '了, 过 and 是…的: the action is complete or something has changed, with no conjugation.'
+  - id: u.time.ongoing
+    title:
+      es: En marcha, a punto o que sigue
+      en: In progress, about to happen or still holding
+    one_line:
+      es: '在, 要…了 y 着: la acción mientras dura.'
+      en: '在, 要…了 and 着: the action while it lasts.'
+  - id: u.time.not-yet
+    title:
+      es: Lo que no pasó
+      en: What did not happen
+    one_line:
+      es: 没 y 还没 frente a 了 y 已经.
+      en: 没 and 还没 compared with 了 and 已经.
+  - id: u.time.adverbs
+    title:
+      es: Otra vez, todavía, enseguida, primero
+      en: Again, still, right away, first
+    one_line:
+      es: Adverbios que miran hacia atrás o hacia delante, y el orden de dos acciones.
+      en: Adverbs that look backward or forward, and the order of two actions.
+- id: u.de
+  title:
+    es: '的, 得 y 地: unir piezas'
+    en: '的, 得 and 地: joining pieces'
+  one_line:
+    es: Tres partículas que suenan igual unen lo que describe con lo descrito, y lo que describe va delante.
+    en: Three particles that sound the same join the describing part to the described part, and the describing part comes
+      first.
+  intro:
+    es: 'El chino pone siempre la descripción antes de lo descrito: el dueño antes de la cosa, la frase entera antes del nombre
+      al que describe. 的 hace esa unión con nombres; 得 valora cómo sale una acción; 地 dice de qué manera se hace.'
+    en: 'Chinese always puts the description before the thing described: the owner before the thing, the whole phrase before
+      the noun it describes. 的 makes that link with nouns; 得 rates how an action turns out; 地 says in what manner it is done.'
+  sections:
+  - id: u.de.noun
+    title:
+      es: '的: describir un nombre'
+      en: '的: describing a noun'
+    one_line:
+      es: Lo que describe va delante del nombre, sea una palabra o una frase entera.
+      en: What describes goes before the noun, whether a word or a whole clause.
+  - id: u.de.action
+    title:
+      es: '得 y 地: describir la acción'
+      en: '得 and 地: describing the action'
+    one_line:
+      es: 得 detrás del verbo dice cómo salió; 地 delante, de qué manera se hace.
+      en: 得 after the verb says how it turned out; 地 before it says the manner.
+- id: u.compare
+  title:
+    es: Comparar y graduar
+    en: Comparing and grading
+  one_line:
+    es: 'Comparar no pide «más… que»: basta con 比 y el adjetivo; y «un poco» tiene tres formas.'
+    en: 'Comparing needs no "more… than": 比 and the adjective are enough; and "a little" has three forms.'
+  intro:
+    es: 'Las comparaciones chinas son cortas: A 比 B y el adjetivo, A 跟 B 一样 y el adjetivo, 最 delante. Lo que cuesta es el
+      grado pequeño: 一点, 有点 y 多…一点 dicen «un poco» de tres maneras que no se cambian entre sí.'
+    en: 'Chinese comparisons are short: A 比 B plus the adjective, A 跟 B 一样 plus the adjective, 最 in front. The hard part is
+      the small degree: 一点, 有点 and 多…一点 all mean "a little" in three ways that cannot be swapped.'
+  sections:
+  - id: u.compare.compare
+    title:
+      es: Comparar
+      en: Comparing
+    one_line:
+      es: 比 y 最 para más y lo más; 跟…一样 para igual.
+      en: 比 and 最 for more and most; 跟…一样 for the same.
+  - id: u.compare.degree
+    title:
+      es: Graduar
+      en: Degree
+    one_line:
+      es: 'Un poco, algo más, mucho más: 一点, 有点 y 更.'
+      en: 'A little, a bit more, much more: 一点, 有点 and 更.'
+- id: u.motion
+  title:
+    es: Moverse y conseguir
+    en: Moving and achieving
+  one_line:
+    es: Un segundo verbo detrás del primero dice hacia dónde va la acción o si se consiguió.
+    en: A second verb after the first says where the action is heading or whether it was achieved.
+  intro:
+    es: 'Donde otras lenguas usan prefijos o un verbo distinto (entrar, salir, oír, entender), el chino pega dos verbos: 进
+      + 来, 听 + 见, 听 + 懂. Esta unidad también recoge los verbos que ya traen su objeto y las formas de suavizar una acción.'
+    en: 'Where other languages use prefixes or a different verb (enter, leave, hear, understand), Chinese sticks two verbs
+      together: 进 + 来, 听 + 见, 听 + 懂. This unit also covers verbs that already carry their object and ways to soften an action.'
+  sections:
+  - id: u.motion.direction
+    title:
+      es: Hacia dónde
+      en: Which way
+    one_line:
+      es: 来 y 去 según quien habla, y los verbos de ir, volver y llegar.
+      en: 来 and 去 depending on the speaker, and the verbs for going, returning and arriving.
+  - id: u.motion.verb
+    title:
+      es: El verbo y lo que le sigue
+      en: The verb and what follows it
+    one_line:
+      es: Si se consigue, qué objeto lleva ya y cómo se suaviza.
+      en: Whether it succeeds, which object it already carries, and how to soften it.
+- id: u.link
+  title:
+    es: Enlazar ideas y hablar con tacto
+    en: Linking ideas and speaking tactfully
+  one_line:
+    es: Para unir frases se dicen las dos piezas del enlace; al final, una partícula pone el tono.
+    en: To join sentences, both pieces of the link are said; at the end, a particle sets the tone.
+  intro:
+    es: 'Primero cómo se unen las palabras y las frases: 和 solo une nombres, y los enlaces de causa o de contraste van en
+      dos piezas. Después, lo que no aparece en el diccionario y cambia cómo suena una frase: 吧, 啊, 请, las respuestas hechas
+      y cómo dirigirse a la gente.'
+    en: 'First how words and sentences are joined: 和 only joins nouns, and links of cause or contrast come in two pieces.
+      Then what a dictionary does not show and what changes how a sentence sounds: 吧, 啊, 请, ready-made replies and how to
+      address people.'
+  sections:
+  - id: u.link.join
+    title:
+      es: Unir palabras y frases
+      en: Joining words and sentences
+    one_line:
+      es: Cada tipo de unión tiene su palabra.
+      en: Each kind of link has its own word.
+  - id: u.link.tact
+    title:
+      es: Hablar con tacto
+      en: Speaking tactfully
+    one_line:
+      es: Lo que cambia el tono de una frase.
+      en: What changes the tone of a sentence.
+- id: u.words
+  title:
+    es: Palabras hechas de piezas
+    en: Words made of pieces
+  one_line:
+    es: Casi todas las palabras son dos caracteres que ya conoces, y leerlas pieza a pieza ayuda a adivinar las nuevas.
+    en: Almost every word is two characters you already know, and reading them piece by piece helps you guess new ones.
+  intro:
+    es: 'El vocabulario chino es combinatorio: con pocas piezas se hacen muchas palabras, y las piezas tienen sentido. Esta
+      unidad cierra el libro con esa idea, de la palabra al carácter.'
+    en: 'Chinese vocabulary is combinatorial: a few pieces make many words, and the pieces carry meaning. This unit closes
+      the book with that idea, from the word down to the character.'
+  sections:
+  - id: u.words.compounds
+    title:
+      es: Palabras de dos piezas
+      en: Two-piece words
+    one_line:
+      es: Cada pieza aporta su sentido, y algunas piezas sirven para muchas palabras.
+      en: Each piece adds its meaning, and some pieces serve many words.
+  - id: u.words.borrowed
+    title:
+      es: Préstamos y caracteres
+      en: Loanwords and characters
+    one_line:
+      es: Palabras de fuera hechas con sonido o con piezas, y caracteres hechos de sentido y sonido.
+      en: Foreign words built from sound or from pieces, and characters built from meaning and sound.
+lessons:
+- id: l.tone-is-word
+  unit: u.sounds
+  section: u.sounds.syllable
+  order: 1
+  title:
+    es: El tono es parte de la palabra
+    en: The tone is part of the word
+  one_line:
+    es: Cambiar el tono de una sílaba cambia la palabra entera.
+    en: Changing the tone of a syllable changes the whole word.
+  body:
+    es:
+    - 买 mǎi «comprar» y 卖 mài «vender» solo se separan por el tono.
+    - 'El tono no expresa emoción ni duda: la frase puede subir o bajar, pero cada sílaba conserva el suyo.'
+    - Por eso una pregunta se marca con palabras (吗, 呢) y la entonación ayuda poco.
+    - '要 yào «querer» y 有 yǒu «tener» también se distinguen así; además se niegan distinto: 不要, 没有.'
+    - Una palabra se aprende con su tono desde el primer día, como se aprende con sus letras.
+    en:
+    - 买 mǎi "to buy" and 卖 mài "to sell" differ only in tone.
+    - 'Tone does not express emotion or doubt: the sentence may rise or fall, but each syllable keeps its own tone.'
+    - That is why a question is marked with words (吗, 呢) and intonation helps little.
+    - '要 yào "to want" and 有 yǒu "to have" are also told apart this way; they also form their negatives differently: 不要, 没有.'
+    - Learn a word with its tone from day one, just as you learn it with its letters.
+  key: [w.yao, w.you.have]
+  examples: [s.wo-xiang-mai-shuiguo, s.ta-mai-shuiguo, s.wo-yao-shui, s.wo-meiyou-qian]
+  entries: [w.mai, w.mai.sell, w.yao, w.you.have, w.mama, w.ma.horse, w.ma]
+  groups: [g.mai-mai, g.ma-ma]
+  theory: [t.tones, t.syllable]
+  source: theory t.tones; grupos de sonido (g.mai-mai, g.ma-ma); matiz x.nuance.yao-you
+- id: l.light-and-changing-tones
+  unit: u.sounds
+  section: u.sounds.syllable
+  order: 2
+  title:
+    es: Sílabas que se aligeran o cambian de tono
+    en: Syllables that lighten or change tone
+  one_line:
+    es: Las partículas van átonas, y algunos tonos cambian al juntarse con el siguiente.
+    en: Particles are unstressed, and some tones change when they meet the next one.
+  body:
+    es:
+    - '吗, 了, 的, 们 y el 子 final van átonos: cortos, ligeros, sin tono propio.'
+    - 'Muchas palabras de dos sílabas aligeran la segunda: 漂亮 piàoliang, 晚上 wǎnshang.'
+    - 'Dos terceros tonos seguidos: el primero sube. 你好 se escribe nǐ hǎo y suena ní hǎo.'
+    - '不 delante de un cuarto tono pasa a segundo: 不是 bú shì. 一 hace algo parecido: 一下 yíxià, 一点 yìdiǎn.'
+    - Se escribe el tono de referencia y se dice el cambiado; ese ritmo de fuerte y ligero es parte de sonar natural.
+    en:
+    - '吗, 了, 的, 们 and the final 子 are unstressed: short, light, with no tone of their own.'
+    - 'Many two-syllable words lighten the second syllable: 漂亮 piàoliang, 晚上 wǎnshang.'
+    - 'Two third tones in a row: the first rises. 你好 is written nǐ hǎo and sounds like ní hǎo.'
+    - '不 before a fourth tone becomes second tone: 不是 bú shì. 一 does something similar: 一下 yíxià, 一点 yìdiǎn.'
+    - The base tone is written and the changed one is spoken; this rhythm of strong and light is part of sounding natural.
+  key: [w.bu, w.num.yi, w.ma]
+  examples: [s.ni-hao-ma, s.wo-bu-shi-xuesheng, s.ni-deng-yixia, s.ta-piaoliang-ma]
+  entries: [p.neutral-tone, p.third-tone-sandhi, p.bu-sandhi, p.yi-sandhi, w.piaoliang, w.le, c.men.plural]
+  theory: [t.tones]
+  source: entradas de pronunciación p.*; comentarios de sonido (漂亮, 聪明); matiz x.nuance.men-men
+- id: l.same-sound
+  unit: u.sounds
+  section: u.sounds.syllable
+  order: 3
+  title:
+    es: Mismo sonido, distinto carácter
+    en: Same sound, different character
+  one_line:
+    es: Hay pocas sílabas distintas, así que muchas palabras suenan igual y el contexto decide.
+    en: There are few distinct syllables, so many words sound alike and context decides.
+  body:
+    es:
+    - '他, 她 y 它 son todos tā: al oído no se sabe si es él, ella o una cosa.'
+    - 在 zài «estar» y 再 zài «otra vez» suenan igual; en la página no se confunden.
+    - 的, 得 y 地 son los tres de átono, con papeles distintos.
+    - 'Por eso el chino hablado prefiere palabras de dos sílabas: la segunda pieza deshace la duda.'
+    - 'Al estudiar, conviene oír cada palabra dentro de una frase: ahí el sentido se ve solo.'
+    en:
+    - '他, 她 and 它 are all tā: by ear you cannot tell whether it is he, she or a thing.'
+    - 在 zài "to be at" and 再 zài "again" sound the same; on the page they are easy to tell apart.
+    - 的, 得 and 地 are all unstressed de, with different roles.
+    - 'That is why spoken Chinese favors two-syllable words: the second piece removes the doubt.'
+    - 'When studying, it helps to hear each word inside a sentence: there the meaning shows by itself.'
+  key: [w.ta.he, w.ta.she, w.zai.at]
+  examples: [s.ta-bu-piaoliang, s.wo-zai-zheli, s.wo-mingtian-zai-lai, s.ni-shuo-de-hen-hao]
+  entries: [w.ta.he, w.ta.she, w.ta.it, w.zai.at, w.zai.again, w.de, w.de.complement, w.de.adv]
+  groups: [g.tamen-tamen, g.zai-zai, g.de-de, g.shi-try]
+  theory: [t.homophones, t.polyphones]
+  source: grupos homophone (g.zai-zai, g.de-de, g.shi-try, g.tamen-tamen); tip de 她; theory t.homophones
+- id: l.shi-links-nouns
+  unit: u.basic
+  section: u.basic.be
+  order: 1
+  title:
+    es: 是 une dos nombres
+    en: 是 links two nouns
+  one_line:
+    es: 是 iguala una cosa con otra, y solo funciona entre nombres.
+    en: 是 equates one thing with another, and works only between nouns.
+  body:
+    es:
+    - '是 dice qué o quién es algo: 我是工程师, 这是我的手机.'
+    - Une dos nombres; con una cualidad (alto, frío, caro) sobra.
+    - 'Se niega con 不 delante: 我不是学生.'
+    - 'La nacionalidad es país + 人: 我是西班牙人.'
+    - 'Para el nombre y el apellido hay verbos propios, 叫 y 姓, que ya no llevan 是: 我叫…, 我姓….'
+    en:
+    - '是 says what or who something is: 我是工程师, 这是我的手机.'
+    - It links two nouns; with a quality (tall, cold, expensive) it is left out.
+    - 'It is negated with 不 in front: 我不是学生.'
+    - 'Nationality is country + 人: 我是西班牙人.'
+    - 'First and family names have their own verbs, 叫 and 姓, which take no 是: 我叫…, 我姓….'
+  key: [w.shi]
+  examples: [s.wo-shi-gongchengshi, s.women-shi-pengyou, s.wo-bu-shi-xuesheng, s.wo-shi-xibanyaren]
+  entries: [w.shi, w.jiao, w.xing, w.ren]
+  structures: [st.shi-n, st.bu-shi-n, st.shi-ren, st.jiao, st.xing]
+  source: estructuras st.shi-n, st.bu-shi-n, st.shi-ren, st.jiao, st.xing; matiz x.nuance.shi-jiao
+- id: l.adjective-is-verb
+  unit: u.basic
+  section: u.basic.be
+  order: 2
+  title:
+    es: El adjetivo hace de verbo
+    en: The adjective works as a verb
+  one_line:
+    es: Un adjetivo ya dice «ser así», sin ningún verbo delante.
+    en: An adjective already says "to be like that", with no verb in front.
+  body:
+    es:
+    - 'En 他很高 no hay «ser»: 高 ya significa «ser alto».'
+    - 'Por eso 他是高 suena mal: 是 uniría un nombre con una cualidad.'
+    - 'Se niega directamente, 他不高, y se pregunta igual: 天气冷吗？'
+    - Al afirmar, el adjetivo pide un apoyo delante, casi siempre 很.
+    - 'Lo mismo con estados: 我很高兴 «estoy contento», 我很累 «estoy cansado».'
+    en:
+    - 'In 他很高 there is no "to be": 高 already means "to be tall".'
+    - 'That is why 他是高 sounds wrong: 是 would link a noun with a quality.'
+    - 'It is negated directly, 他不高, and asked the same way: 天气冷吗？'
+    - In a plain statement, the adjective wants a support in front, almost always 很.
+    - 'The same goes for states: 我很高兴 "I am happy", 我很累 "I am tired".'
+  key: [w.hen]
+  examples: [s.ta-hen-gao, s.ta-bu-gao, s.tianqi-leng-ma, s.beijing-hen-re]
+  entries: [w.hen, w.bu, w.ma, w.gao, w.gaoxing]
+  structures: [st.hen-adj, st.bu-adj, st.adj-ma]
+  source: estructuras st.hen-adj, st.bu-adj, st.adj-ma (su error típico 他是高); matices x.nuance.adjective-predicate, x.nuance.gaoxing
+- id: l.hen-and-degree
+  unit: u.basic
+  section: u.basic.be
+  order: 3
+  title:
+    es: 很 es un apoyo; el grado lo dan otras palabras
+    en: 很 is a support; other words give the degree
+  one_line:
+    es: 很 completa la frase con un adjetivo, y para decir cuánto hay 真, 非常 y 太.
+    en: 很 completes the sentence with an adjective, and to say how much there are 真, 非常 and 太.
+  body:
+    es:
+    - '我很好 es «estoy bien», a secas: el 很 sostiene el adjetivo.'
+    - 'Sin 很, 我好 suena a contraste: yo bien, y otros quizá no.'
+    - '真 exclama lo que te sorprende: 天气真好！ «¡qué buen tiempo!».'
+    - '非常 sube el grado de verdad; 太…了 dice «demasiado» o celebra: 太贵了！, 太好了！'
+    - 'De menos a más: 有点 (y no gusta), 很, 非常, 太.'
+    en:
+    - '我很好 is simply "I am well": 很 holds up the adjective.'
+    - 'Without 很, 我好 sounds like a contrast: I am well, and others perhaps are not.'
+    - '真 exclaims at what surprises you: 天气真好！ "what lovely weather".'
+    - '非常 raises the degree for real; 太…了 says "too much" or celebrates: 太贵了！, 太好了！'
+    - 'From less to more: 有点 (and not liked), 很, 非常, 太.'
+  key: [w.hen, w.zhen, w.tai]
+  examples: [s.wo-ye-hen-hao, s.tianqi-zhen-hao, s.tai-gui-le, s.tai-hao-le, s.jintian-hen-leng]
+  entries: [w.hen, w.zhen, w.feichang, w.tai, w.zhende]
+  structures: [st.tai-adj-le]
+  groups: [g.intensity]
+  source: grupo g.intensity (escala); estructura st.tai-adj-le; nota de 很; matices x.nuance.zhen-hen, hen-tai, xihuan-intensity,
+    zheli-keyi-henhao
+- id: l.no-verb-age-date
+  unit: u.basic
+  section: u.basic.have
+  order: 4
+  title:
+    es: Edad, fecha y hora van sin verbo
+    en: Age, date and time need no verb
+  one_line:
+    es: 'Un número con su unidad ya hace de predicado: 我二十三岁.'
+    en: 'A number with its unit already works as the predicate: 我二十三岁.'
+  body:
+    es:
+    - '我二十三岁: persona, número y 岁, sin 是 y sin «tener».'
+    - 'Igual la fecha y la hora: 今天十月八号, 现在十点.'
+    - 'Para preguntar la edad se elige según a quién: 你几岁？ a un niño, 你多大了？ a alguien de tu edad.'
+    - '我有二十三岁 está mal: la edad no se posee.'
+    en:
+    - '我二十三岁: person, number and 岁, with no 是 and no "have".'
+    - 'The same for dates and times: 今天十月八号, 现在十点.'
+    - 'To ask someone''s age, you choose by who it is: 你几岁？ to a child, 你多大了？ to someone your own age.'
+    - '我有二十三岁 is wrong: age is not something you possess.'
+  key: [w.sui]
+  examples: [s.wo-ershisan-sui, s.wo-ye-shiba-sui, s.jintian-shiyue-bahao, s.ni-ji-sui]
+  entries: [w.sui, w.hao.date, w.dian.oclock, w.duoda]
+  structures: [st.age-no-shi]
+  source: estructura st.age-no-shi y su comentario; tip de 多大
+- id: l.you-and-zai
+  unit: u.basic
+  section: u.basic.have
+  order: 5
+  title:
+    es: '有 y 在: hay, tengo, está'
+    en: '有 and 在: there is, I have, it is at'
+  one_line:
+    es: 有 es tener y también haber; 在 dice dónde está algo concreto.
+    en: 有 is "to have" and also "there is"; 在 says where a specific thing is.
+  body:
+    es:
+    - 'Con alguien delante, 有 es «tener»: 你有猫吗？'
+    - 'Con un sitio delante, «hay»: 这里有很多人. Es la misma idea: en ese sitio existe eso.'
+    - 'Para decir dónde está algo que ya conoces, 在 + sitio: 书在桌子上.'
+    - 'Muchos objetos necesitan una palabra de lugar detrás para volverse sitio: 房间里 «dentro de la habitación», 桌子上 «en la
+      mesa».'
+    - '这里, 那里 o una ciudad ya son sitios y van sin ella: 我在这里.'
+    en:
+    - 'With a person in front, 有 is "to have": 你有猫吗？'
+    - 'With a place in front, "there is": 这里有很多人. It is the same idea: in that place, that exists.'
+    - 'To say where something you already know about is, 在 + place: 书在桌子上.'
+    - 'Many objects need a location word after them to become a place: 房间里 "inside the room", 桌子上 "on the table".'
+    - '这里, 那里 or a city are already places and go without it: 我在这里.'
+  key: [w.you.have, w.zai.at]
+  examples: [s.ni-you-mao-ma, s.zheli-you-hen-duo-ren, s.shangdian-you-shui-ma, s.shu-zai-zhuozi-shang, s.wo-zai-fangjian-li]
+  entries: [w.you.have, w.zai.at, w.li.inside, w.shang.on, w.zheli, w.nali.there]
+  structures: [st.lugar-you-n, st.zai-nar]
+  groups: [g.here-there]
+  source: estructura st.lugar-you-n; matiz x.nuance.you-hay-tengo; comentarios de 房间, 上, 在 (tip «estar dentro de algo»)
+- id: l.frame-before-verb
+  unit: u.order
+  section: u.order.frame
+  order: 1
+  title:
+    es: Cuándo y dónde, antes del verbo
+    en: When and where, before the verb
+  one_line:
+    es: 'Sujeto, cuándo, dónde y al final la acción: 我昨天在家看书.'
+    en: 'Subject, when, where and finally the action: 我昨天在家看书.'
+  body:
+    es:
+    - El cuándo va pronto, detrás del sujeto o delante para destacarlo; nunca al final.
+    - 'El dónde, con 在, también antes del verbo: 在家看书.'
+    - '«Hace dos días» sigue la misma regla: 我两天前去了商店.'
+    - Primero se monta el escenario y luego se cuenta qué pasa en él.
+    en:
+    - The when goes early, after the subject or before it to stand out; it never goes at the end.
+    - 'The where, with 在, also goes before the verb: 在家看书.'
+    - '"Two days ago" follows the same rule: 我两天前去了商店.'
+    - First you set the stage, then you tell what happens on it.
+  key: [w.zai.at, w.zuotian]
+  examples: [s.wo-zuotian-zai-jia-kan-shu, s.wo-xiawu-wu-dian-ban-huijia, s.wo-liang-tian-qian-qu-le-shangdian, s.wo-mingtian-lai]
+  entries: [w.zai.at, w.zuotian, w.mingtian, w.qian.before]
+  structures: [st.stpvo, st.time-qian]
+  source: estructuras st.stpvo y st.time-qian (calcos 我在家看书昨天, 我去了商店两天前)
+- id: l.ye-dou-position
+  unit: u.order
+  section: u.order.frame
+  order: 2
+  title:
+    es: 也 y 都 tienen un solo sitio
+    en: 也 and 都 have one place
+  one_line:
+    es: «También» y «todos» van detrás del sujeto y delante del verbo o de 很.
+    en: '"Also" and "all" go after the subject and before the verb or 很.'
+  body:
+    es:
+    - '也 compara con algo dicho antes: 我也很好 «yo también estoy bien».'
+    - '都 resume lo que ya está delante: 爸爸和妈妈都很高 «los dos».'
+    - 'Nunca al principio ni al final: 也我很好 y 我很高也 no se dicen.'
+    - 'Con 什么 delante, 都 convierte la pregunta en «todo»: 我什么都吃 «como de todo».'
+    - 'Negado con 也: 我也没有 «yo tampoco tengo».'
+    en:
+    - '也 compares with something said before: 我也很好 "I am well too".'
+    - '都 sums up what is already in front: 爸爸和妈妈都很高 "both of them".'
+    - 'They go at no other spot: 也我很好 and 我很高也 are not said.'
+    - 'With 什么 in front, 都 turns the question word into "everything": 我什么都吃 "I eat anything".'
+    - 'Negated with 也: 我也没有 "I don''t have any either".'
+  key: [w.ye, w.dou]
+  examples: [s.wo-ye-hen-hao, s.wo-ye-xihuan, s.baba-he-mama-dou-hen-gao, s.dajia-dou-mang, s.wo-shenme-dou-chi]
+  entries: [w.ye, w.dou, w.shenme]
+  structures: [st.ye-hen-adj, st.dou-v]
+  source: estructuras st.ye-hen-adj, st.dou-v; matices x.nuance.ye-dou-position, ye-dou-parents, dou-shenme-dou; tip de 都
+- id: l.with-from-before-verb
+  unit: u.order
+  section: u.order.frame
+  order: 3
+  title:
+    es: 'Con quién, para quién, desde dónde: antes del verbo'
+    en: 'With whom, for whom, from where: before the verb'
+  one_line:
+    es: 跟, 给 y 从 con su persona o su sitio van delante del verbo, como el cuándo.
+    en: 跟, 给 and 从 with their person or place go before the verb, like the when.
+  body:
+    es:
+    - '给 + persona: 我给你打电话 «a ti, llamo».'
+    - '跟 + persona: 我跟你一起去 «contigo, juntos, voy».'
+    - '从 + sitio u hora marca el inicio: 我从西班牙来.'
+    - '到 marca el final y puede ir detrás: 我从九点工作到五点.'
+    - '来自 es la forma fija para el origen, con el sitio detrás: 我来自西班牙.'
+    en:
+    - '给 + person: 我给你打电话 "to you, I call".'
+    - '跟 + person: 我跟你一起去 "with you, together, I go".'
+    - '从 + place or time marks the start: 我从西班牙来.'
+    - '到 marks the end and can come after: 我从九点工作到五点.'
+    - '来自 is the fixed form for origin, with the place after it: 我来自西班牙.'
+  key: [w.gen, w.gei.to, w.cong]
+  examples: [s.wo-gei-ni-da-dianhua, s.wo-gen-ni-yiqi-qu, s.wo-cong-xibanya-lai, s.wo-cong-jiu-dian-gongzuo-dao-wu-dian]
+  entries: [w.gen, w.gei.to, w.cong, w.dao.reach, w.yiqi, w.laizi]
+  structures: [st.cong-dao, st.laizi]
+  source: estructuras st.cong-dao, st.laizi; comentarios de 给 y 一起; matiz x.nuance.gen-yiqi
+- id: l.action-chain
+  unit: u.order
+  section: u.order.sequence
+  order: 4
+  title:
+    es: Acciones en el orden en que pasan
+    en: Actions in the order they happen
+  one_line:
+    es: Varias acciones seguidas se dicen en orden de tiempo, sin palabras de enlace.
+    en: Several actions in a row are said in time order, with no linking words.
+  body:
+    es:
+    - '我坐飞机去中国: «tomo avión, voy a China». El medio primero y luego la meta.'
+    - 'No hace falta «en» ni «para»: el orden ya lo dice.'
+    - 'Al revés cambia el sentido: 我去中国坐飞机 sería ir a China a coger un avión.'
+    - '我回家睡觉: vuelvo a casa y duermo.'
+    en:
+    - '我坐飞机去中国: "I take a plane, go to China". The means first and then the goal.'
+    - 'No "by" or "in order to" is needed: the order already says it.'
+    - 'Reversed, the meaning changes: 我去中国坐飞机 would be going to China to take a plane.'
+    - '我回家睡觉: I go home and sleep.'
+  key: [w.zuo.sit, w.qu]
+  examples: [s.wo-zuo-feiji-qu-zhongguo, s.wo-zuo-ditie-qu-jichang, s.wo-huijia-shuijiao]
+  entries: [w.zuo.sit, w.qu]
+  structures: [st.action-chain]
+  source: estructura st.action-chain
+- id: l.big-to-small
+  unit: u.order
+  section: u.order.sequence
+  order: 5
+  title:
+    es: De lo grande a lo pequeño
+    en: From big to small
+  one_line:
+    es: Fechas, horas y nombres van del marco general al detalle.
+    en: Dates, times and names go from the general frame to the detail.
+  body:
+    es:
+    - 'Fecha: año, mes, día y día de la semana: 二零二六年十月八号，星期四.'
+    - 'Hora: la parte del día antes que la hora: 下午五点半.'
+    - 'Nombre: el apellido primero: en 王小明, 王 es el apellido.'
+    - 'El año se lee cifra a cifra: 二零二六.'
+    - 'Es la misma lógica que el orden de la frase: del marco al detalle.'
+    en:
+    - 'Date: year, month, day and day of the week: 二零二六年十月八号，星期四.'
+    - 'Time: the part of the day before the hour: 下午五点半.'
+    - 'Name: family name first: in 王小明, 王 is the family name.'
+    - 'The year is read digit by digit: 二零二六.'
+    - 'It is the same logic as sentence order: from the frame to the detail.'
+  key: [w.nian, w.yue.month, w.hao.date]
+  examples: [s.date-2026-10-08, s.wo-de-shengri-shi-shiyiyue-shiyihao, s.wo-xiawu-wu-dian-ban-huijia, s.jinnian-shi-2026-nian]
+  entries: [w.nian, w.yue.month, w.hao.date, w.xingqi, w.xiawu]
+  source: matiz x.nuance.date-order; frases de fechas (numeros, tiempo)
+- id: l.ma-ne
+  unit: u.ask-deny
+  section: u.ask-deny.ask
+  order: 1
+  title:
+    es: '吗 y 呢: convertir y devolver'
+    en: '吗 and 呢: turning and returning'
+  one_line:
+    es: 吗 al final convierte una afirmación en pregunta; 呢 devuelve la pregunta al otro.
+    en: 吗 at the end turns a statement into a question; 呢 hands the question back to the other person.
+  body:
+    es:
+    - 'Se dice la frase tal cual y se añade 吗: de 你有猫 sale 你有猫吗？'
+    - 'Para contestar se repite el verbo: 有 o 没有. Un «sí» suelto sirve poco.'
+    - 'Nombre + 呢 devuelve la pregunta sin repetirla: 我很好，你呢？'
+    - 'Con algo que ya está sobre la mesa, 呢 pregunta por ello: 那这个呢？ «¿y este?».'
+    - 'Con una cosa que falta, pregunta dónde está: 我的耳机呢？'
+    en:
+    - 'You say the sentence as it is and add 吗: from 你有猫 you get 你有猫吗？'
+    - 'To answer, repeat the verb: 有 or 没有. A bare "yes" helps little.'
+    - 'Noun + 呢 returns the question without repeating it: 我很好，你呢？'
+    - 'With something already on the table, 呢 asks about it: 那这个呢？ "and this one?".'
+    - 'With something missing, it asks where it is: 我的耳机呢？'
+  key: [w.ma, w.ne]
+  examples: [s.ni-you-mao-ma, s.tianqi-leng-ma, s.wo-hen-hao-ni-ne, s.na-zhege-ne, s.wo-de-erji-ne]
+  entries: [w.ma, w.ne]
+  structures: [st.adj-ma, st.ne]
+  source: estructuras st.adj-ma, st.ne (calco 我很好，和你？); nota de 吗
+- id: l.a-not-a
+  unit: u.ask-deny
+  section: u.ask-deny.ask
+  order: 2
+  title:
+    es: Preguntar ofreciendo las dos opciones
+    en: Asking by offering both options
+  one_line:
+    es: El verbo, 不 y el verbo otra vez ya forman una pregunta de sí o no.
+    en: The verb, 不 and the verb again already form a yes-or-no question.
+  body:
+    es:
+    - '要不要汤？ «¿quieres sopa o no?»: el verbo, 不 y otra vez el verbo.'
+    - Ya es pregunta, así que no lleva 吗.
+    - 'El 不 del medio se dice átono y rápido: shì bu shì.'
+    - 'Con 有, la negación es 没: 他有没有弟弟？'
+    - La misma idea de juntar las dos opciones aparece en reacciones hechas, como preguntar si algo es verdad o no.
+    en:
+    - '要不要汤？ "do you want soup or not?": the verb, 不 and the verb again.'
+    - It is already a question, so it takes no 吗.
+    - 'The middle 不 is said unstressed and quickly: shì bu shì.'
+    - 'With 有, the negation is 没: 他有没有弟弟？'
+    - The same idea of putting both options together appears in set reactions, such as asking whether something is true or
+      not.
+  key: [w.bu]
+  examples: [s.yao-bu-yao-tang, s.ta-piaoliang-bu-piaoliang, s.ta-shi-bu-shi-chenglong, s.ta-you-meiyou-didi]
+  entries: [w.bu, w.meiyou, w.shi]
+  structures: [st.adj-bu-adj, st.shi-bu-shi]
+  source: estructuras st.adj-bu-adj, st.shi-bu-shi; tema recurrente en sus notas (preguntas que ofrecen las dos opciones)
+- id: l.question-words
+  unit: u.ask-deny
+  section: u.ask-deny.ask
+  order: 3
+  title:
+    es: La palabra de pregunta ocupa el sitio de la respuesta
+    en: The question word takes the place of the answer
+  one_line:
+    es: Se toma la frase de respuesta y se cambia el dato por 什么, 谁, 哪里 o 怎么.
+    en: Take the answer sentence and swap the information for 什么, 谁, 哪里 or 怎么.
+  body:
+    es:
+    - 'De 他是老师 sale 他是谁？: nada se mueve al principio.'
+    - 你吃什么？ es «tú comes qué».
+    - 'Dónde está algo: lo que buscas primero y 哪里 al final: 商店在哪里？'
+    - 'Cuándo, en el sitio del tiempo: 你什么时候回家？'
+    - 怎么 + verbo pregunta la manera (这个怎么说？); 怎么样 al final pide opinión (这个怎么样？).
+    en:
+    - 'From 他是老师 you get 他是谁？: nothing moves to the front.'
+    - 你吃什么？ is "you eat what".
+    - 'Where something is: what you are looking for first and 哪里 at the end: 商店在哪里？'
+    - 'When, in the place of the time: 你什么时候回家？'
+    - 怎么 + verb asks the manner (这个怎么说？); 怎么样 at the end asks for an opinion (这个怎么样？).
+  key: [w.shenme, w.shei, w.nali]
+  examples: [s.ni-chi-shenme, s.ta-shi-shei, s.ni-jia-zai-nali, s.ni-shenme-shihou-huijia, s.zhege-zenme-shuo, s.zhege-zenmeyang]
+  entries: [w.shenme, w.shei, w.nali, e.shenmeshihou, w.zenme, w.zenmeyang, w.weishenme]
+  structures: [st.zai-nar]
+  groups: [g.question-words, g.when-howlong]
+  source: grupo g.question-words; comentarios de 谁, 什么, 什么时候 («va donde iría la respuesta»); estructura st.zai-nar
+- id: l.ji-duoshao
+  unit: u.ask-deny
+  section: u.ask-deny.ask
+  order: 4
+  title:
+    es: '几 y 多少: cuántos'
+    en: '几 and 多少: how many'
+  one_line:
+    es: 几 espera una cifra pequeña y lleva clasificador; 多少 es abierto y sirve para precios.
+    en: 几 expects a small number and takes a measure word; 多少 is open and works for prices.
+  body:
+    es:
+    - '几个人？ «¿cuántas personas?»: 几 va con clasificador.'
+    - '多少钱？ «¿cuánto cuesta?»: 多少 vale para cantidades grandes o desconocidas.'
+    - '几 pregunta también horas y fechas: 几点, 几月几号.'
+    - Como toda palabra de pregunta, ocupa el sitio del número en la respuesta.
+    en:
+    - '几个人？ "how many people?": 几 goes with a measure word.'
+    - '多少钱？ "how much does it cost?": 多少 works for large or unknown amounts.'
+    - '几 also asks about hours and dates: 几点, 几月几号.'
+    - Like every question word, it takes the place of the number in the answer.
+  key: [w.ji, w.duoshao]
+  examples: [s.ji-ge-ren, s.zhege-duoshaoqian, s.xianzai-ji-dian, s.jintian-ji-yue-ji-hao, s.ni-qu-guo-ji-ci]
+  entries: [w.ji, w.duoshao]
+  groups: [g.question-words]
+  source: grupo g.question-words (cues de 几 y 多少); matiz x.nuance.shenmeshihou-jiyuejihao-jidian
+- id: l.haishi-huozhe
+  unit: u.ask-deny
+  section: u.ask-deny.ask
+  order: 5
+  title:
+    es: 'Dos «o»: 还是 y 或者'
+    en: 'Two words for "or": 还是 and 或者'
+  one_line:
+    es: 还是 pregunta y pide elegir; 或者 solo enumera opciones.
+    en: 还是 asks and requires a choice; 或者 just lists options.
+  body:
+    es:
+    - '茶还是水？ «¿té o agua?»: te piden que elijas.'
+    - '水或者茶都可以 «agua o té, me da igual»: no se pregunta nada.'
+    - Una pregunta con 还是 no lleva 吗.
+    - Si la frase pregunta, 还是; si afirma, 或者.
+    en:
+    - '茶还是水？ "tea or water?": you are asked to choose.'
+    - '水或者茶都可以 "water or tea, either is fine": nothing is asked.'
+    - A question with 还是 takes no 吗.
+    - If the sentence asks, 还是; if it states, 或者.
+  key: [w.haishi, w.huozhe]
+  examples: [s.cha-haishi-shui, s.shui-huozhe-cha-dou-keyi, s.zai-zheli-chi-haishi-dabao, s.shi-nan-de-haishi-nv-de]
+  entries: [w.haishi, w.huozhe]
+  source: matiz x.nuance.haishi-huozhe; tip de 还是; tema recurrente en sus notas
+- id: l.bu-mei-bie
+  unit: u.ask-deny
+  section: u.ask-deny.deny
+  order: 6
+  title:
+    es: 'Tres «no»: 不, 没 y 别'
+    en: 'Three "no" words: 不, 没 and 别'
+  one_line:
+    es: 不 niega lo que haces, quieres o eres; 没, lo que no pasó o no hay; 别 pide que no se haga.
+    en: 不 negates what you do, want or are; 没, what did not happen or does not exist; 别 asks someone not to do something.
+  body:
+    es:
+    - '我不喝茶 «no tomo té»: un hábito o una decisión.'
+    - '我没吃饭 «no he comido»: algo que no ha ocurrido.'
+    - '别看我！ «¡no me mires!»: una orden; 不看我 solo describiría que alguien no me mira.'
+    - 'Delante de un adjetivo, siempre 不: 不贵, 不高.'
+    - '别的 + cosa es otra palabra: «otro», 别的东西.'
+    en:
+    - '我不喝茶 "I don''t drink tea": a habit or a decision.'
+    - '我没吃饭 "I haven''t eaten": something that has not happened.'
+    - '别看我！ "don''t look at me": a command; 不看我 would only describe that someone is not looking at me.'
+    - 'Before an adjective, always 不: 不贵, 不高.'
+    - '别的 + thing is a different word: "other", 别的东西.'
+  key: [w.bu, w.mei, w.bie]
+  examples: [s.wo-bu-he-cha, s.wo-mei-chifan, s.bie-kan-wo, s.bie-dong, s.zhege-bu-gui]
+  entries: [w.bu, w.mei, w.bie, w.biede]
+  structures: [st.bie-v, st.bu-adj]
+  groups: [g.neg]
+  source: grupo g.neg; estructura st.bie-v; matices x.nuance.bu-mei-bie, bu-adj-mei-v, bie-two
+- id: l.meiyou
+  unit: u.ask-deny
+  section: u.ask-deny.deny
+  order: 7
+  title:
+    es: 有 se niega siempre con 没
+    en: 有 is always negated with 没
+  one_line:
+    es: '有 es el único verbo que no admite 不: se dice 没有.'
+    en: '有 is the only verb that takes no 不: you say 没有.'
+  body:
+    es:
+    - 我没有钱 «no tengo dinero»; 这里没有水 «aquí no hay agua».
+    - 不有 no existe.
+    - Querer se niega con 不 (不要); tener, con 没 (没有).
+    - 'En pregunta: 有没有？'
+    en:
+    - 我没有钱 "I have no money"; 这里没有水 "there is no water here".
+    - 不有 does not exist.
+    - '"Want" is negated with 不 (不要); "have" with 没 (没有).'
+    - 'In a question: 有没有？'
+  key: [w.meiyou]
+  examples: [s.wo-meiyou-qian, s.wo-meiyou-shoubiao, s.wo-ye-meiyou-jiejie, s.ta-you-meiyou-didi]
+  entries: [w.meiyou, w.you.have, w.yao]
+  structures: [st.meiyou-n]
+  source: estructura st.meiyou-n y su nota; nota de 要 (不要 frente a 没有)
+- id: l.classifier-why
+  unit: u.count
+  section: u.count.classifiers
+  order: 1
+  title:
+    es: Por qué hace falta un clasificador
+    en: Why a measure word is needed
+  one_line:
+    es: 'Un número no se pega al nombre: 三个朋友 lleva 个 en medio.'
+    en: 'A number does not attach straight to the noun: 三个朋友 has 个 in the middle.'
+  body:
+    es:
+    - 'Número, clasificador y cosa: 三个朋友, 两个孩子.'
+    - Sin clasificador se entiende, pero suena roto.
+    - '个 es el comodín: personas y todo lo que no tiene uno propio.'
+    - 'El nombre no cambia en plural: el número y el clasificador ya cuentan.'
+    en:
+    - 'Number, measure word and thing: 三个朋友, 两个孩子.'
+    - Without a measure word you can be understood, but it sounds broken.
+    - '个 is the all-purpose one: people and everything that has no measure word of its own.'
+    - 'The noun keeps one form in the plural: the number and the measure word already do the counting.'
+  key: [w.ge]
+  examples: [s.wo-you-san-ge-pengyou, s.tamen-you-liang-ge-haizi, s.ji-ge-ren, s.ta-you-erzi-he-nver]
+  entries: [w.ge]
+  structures: [st.num-ge-n]
+  source: estructura st.num-ge-n; comentarios de 个
+- id: l.classifier-kinds
+  unit: u.count
+  section: u.count.classifiers
+  order: 2
+  title:
+    es: 'Cada cosa con su medida: 本, 杯, 只, 张…'
+    en: 'Each thing with its measure: 本, 杯, 只, 张…'
+  one_line:
+    es: Muchos clasificadores dicen la forma o el tipo de la cosa.
+    en: Many measure words tell the shape or kind of the thing.
+  body:
+    es:
+    - 本 libros, 杯 lo que se bebe en vaso, 只 animales, 张 cosas planas, 件 ropa, 棵 árboles.
+    - '杯 es el propio vaso: 一杯水 «un vaso de agua».'
+    - '块 mide trozos y también el dinero: 十块钱.'
+    - En el restaurante, 份 es una ración (两份饺子) y 位, la forma cortés de contar personas (两位).
+    - Si dudas, 个 se entiende; el clasificador propio suena natural.
+    en:
+    - 本 books, 杯 what you drink from a glass, 只 animals, 张 flat things, 件 clothes, 棵 trees.
+    - '杯 is the glass itself: 一杯水 "a glass of water".'
+    - '块 measures pieces and also money: 十块钱.'
+    - In a restaurant, 份 is a portion (两份饺子) and 位 is the polite way to count people (两位).
+    - When in doubt, 个 will be understood; the specific measure word sounds natural.
+  key: [w.ben.book, w.bei.cl]
+  examples: [s.wo-you-liang-ben-shu, s.wo-yao-yi-bei-shui, s.liang-zhi-mao, s.wo-yao-yi-fen-jiaozi, s.liang-wei]
+  entries: [w.ben.book, w.bei.cl, w.zhi.cl, w.zhang.cl, w.jian.cl, w.kuai, w.ke, w.fen.cl, w.wei.cl]
+  groups: [g.classifiers]
+  source: grupo g.classifiers; matices x.nuance.yizhimao-xiaomao, ge-fen-jiaozi; tips de 位 y 猫
+- id: l.this-that-which
+  unit: u.count
+  section: u.count.classifiers
+  order: 3
+  title:
+    es: 'Este, aquel, cuál: también con clasificador'
+    en: 'This, that, which: also with a measure word'
+  one_line:
+    es: '这, 那 y 哪 delante de una cosa llevan su clasificador: 这本书, 哪个？'
+    en: '这, 那 and 哪 before a thing take their measure word: 这本书, 哪个？'
+  body:
+    es:
+    - 这本书 «este libro», 那个人 «esa persona», 哪个？ «¿cuál?».
+    - 'Truco: cambia 一 por 哪 y deja el resto: 一本书, 哪本书.'
+    - '这 solo, «esto», va sin clasificador: 这是书.'
+    - 这个 señala una cosa; 这里, un sitio. Si cabe 个, es cosa; si cabe 在 delante, es sitio.
+    en:
+    - 这本书 "this book", 那个人 "that person", 哪个？ "which one?".
+    - 'Trick: swap 一 for 哪 and keep the rest: 一本书, 哪本书.'
+    - '这 alone, "this", takes no measure word: 这是书.'
+    - 这个 points to a thing; 这里, to a place. If 个 fits, it is a thing; if 在 fits in front, it is a place.
+  key: [w.zhe, w.na.that, w.na.which]
+  examples: [s.wo-yao-zhege, s.ni-yao-na-ge, s.wo-chuan-zhe-jian, s.nage-zui-pianyi]
+  entries: [w.zhe, w.na.that, w.na.which, w.nage, w.zheli, w.zhexie]
+  source: matices x.nuance.nage-naben, zhege-zheli, zhe-na; tips de 哪 y 这; comentario de 个
+- id: l.units-no-classifier
+  unit: u.count
+  section: u.count.classifiers
+  order: 4
+  title:
+    es: Palabras que ya son unidad
+    en: Words that are already units
+  one_line:
+    es: 天, 年 y las medidas como 斤 o 块 ocupan el sitio del clasificador.
+    en: 天, 年 and measures such as 斤 or 块 take the place of the measure word.
+  body:
+    es:
+    - '天 y 年 ya son unidades: 三天, 两年, sin 个.'
+    - 'Las medidas van en el sitio de 个: 一斤苹果, nunca 一个斤.'
+    - 'En el mercado se pesa en 斤, medio kilo, y el precio se pregunta por unidad: 多少钱一斤？'
+    - El dinero en general va sin clasificador (我没有钱); al contarlo, con 块.
+    en:
+    - '天 and 年 are already units: 三天, 两年, with no 个.'
+    - 'Measures go in the place of 个: 一斤苹果 is correct and 一个斤 is not used.'
+    - 'At the market you weigh in 斤, half a kilo, and ask the price per unit: 多少钱一斤？'
+    - Money in general goes without a measure word (我没有钱); when counting it, with 块.
+  key: [w.jin.weight]
+  examples: [s.wo-yao-yi-jin-pingguo, s.wo-yao-san-jin-pingguo, s.wo-liang-tian-qian-qu-le-shangdian, s.shi-kuai-qian]
+  entries: [w.tian, w.nian, w.jin.weight, w.kuai, w.qian]
+  structures: [st.num-jin-n]
+  groups: [g.weights]
+  source: estructura st.num-jin-n; grupo g.weights (escala); comentarios de 年, 钱 y 斤
+- id: l.er-liang
+  unit: u.count
+  section: u.count.numbers
+  order: 5
+  title:
+    es: 二 o 两
+    en: 二 or 两
+  one_line:
+    es: 'Hay dos «dos»: 二 para contar y ordenar, 两 delante de un clasificador.'
+    en: 'There are two words for "two": 二 for counting and ordering, 两 before a measure word.'
+  body:
+    es:
+    - '十二, 第二, 二月: contar, ordenar y fechas llevan 二.'
+    - '两个人, 两本书: delante de un clasificador, 两.'
+    - 'Al hablar, 两百 y 两千 también: 两千块.'
+    en:
+    - '十二, 第二, 二月: counting, ordering and dates take 二.'
+    - '两个人, 两本书: before a measure word, 两.'
+    - 'In speech, 两百 and 两千 too: 两千块.'
+  key: [w.liang, w.num.er]
+  examples: [s.liang-bei-cha, s.wo-you-liang-ben-shu, s.liangqian-kuai, s.num-12000]
+  entries: [w.liang, w.num.er]
+  groups: [g.er-liang]
+  source: grupo g.er-liang; matiz x.nuance.er-liang; estructura st.num-ge-n («两 y no 二»)
+- id: l.number-building
+  unit: u.count
+  section: u.count.numbers
+  order: 6
+  title:
+    es: Números que se leen como se escriben
+    en: Numbers read the way they are written
+  one_line:
+    es: 'Un número se dice cifra y posición: 五百一十二 es «cinco cien uno diez dos».'
+    en: 'A number is said by digit and position: 五百一十二 is "five hundred one ten two".'
+  body:
+    es:
+    - 'Dentro de un número, 十 lleva 一 delante: 一百一十二. Al principio va solo: 十二.'
+    - '零 marca los huecos: 一百零五 es 105, 一千零二 es 1002.'
+    - 'Por encima de mil se cuenta de 万 en 万, diez mil: 一万两千 es 12 000, 两万零五十 es 20 050.'
+    - 'Truco para los grandes: separa de cuatro en cuatro cifras desde la derecha.'
+    en:
+    - 'Inside a number, 十 takes 一 in front: 一百一十二. At the start it stands alone: 十二.'
+    - '零 marks the gaps: 一百零五 is 105, 一千零二 is 1002.'
+    - 'Above a thousand you count in 万, ten thousands: 一万两千 is 12,000, 两万零五十 is 20,050.'
+    - 'Trick for big numbers: split every four digits from the right.'
+  key: [w.num.shi, w.ling]
+  examples: [s.yibai-lingwu-kuai, s.num-12000, s.num-20050, s.yiwan-kuai-qian]
+  entries: [w.num.shi, w.ling, w.wan.tenk, w.qian.thousand]
+  source: matices x.nuance.yi-shi, qian-ling; tip de 万; nota de profesora sobre 512
+- id: l.ci-bian
+  unit: u.count
+  section: u.count.numbers
+  order: 7
+  title:
+    es: 'Cuántas veces: 次 y 遍'
+    en: 'How many times: 次 and 遍'
+  one_line:
+    es: Las veces también se cuentan con clasificador, detrás del verbo.
+    en: Occasions are also counted with a measure word, after the verb.
+  body:
+    es:
+    - '他来过两次 «ha venido dos veces»: 次 cuenta ocasiones.'
+    - '遍 cuenta una pasada entera, de principio a fin: 再说一遍 «repítelo entero».'
+    - 'La cuenta va detrás del verbo: 去过两次, 看了两遍.'
+    - Con dudas, 次 es la general.
+    en:
+    - '他来过两次 "he has come twice": 次 counts occasions.'
+    - '遍 counts one whole pass, from start to finish: 再说一遍 "say it all again".'
+    - 'The count goes after the verb: 去过两次, 看了两遍.'
+    - When in doubt, 次 is the general one.
+  key: [w.ci, w.bian]
+  examples: [s.ta-lai-guo-liang-ci, s.ni-qu-guo-ji-ci, s.qing-zai-shuo-yi-bian, s.zhe-ben-shu-wo-kan-le-liang-bian]
+  entries: [w.ci, w.bian, w.yixia]
+  groups: [g.ci-bian]
+  source: grupo g.ci-bian; matices x.nuance.ci-bian, yici-yibian, yibian-yidian; tips de 遍 y 再说一遍
+- id: l.approximate
+  unit: u.count
+  section: u.count.numbers
+  order: 8
+  title:
+    es: 'Más o menos: 左右 y 大概'
+    en: 'More or less: 左右 and 大概'
+  one_line:
+    es: 左右 va detrás de la cantidad y la redondea; 大概 va delante.
+    en: 左右 goes after the quantity and rounds it; 大概 goes before.
+  body:
+    es:
+    - '十点左右 «sobre las diez»: 左右, «izquierda y derecha», rodea la cifra.'
+    - '大概三十岁 «unos treinta años»: 大概 delante.'
+    - 'Se pueden juntar: 大概三十岁左右.'
+    - 'Con una cosa detrás, 左右 se queda pegado a la cantidad: 两斤左右的苹果.'
+    en:
+    - '十点左右 "around ten": 左右, "left and right", surrounds the figure.'
+    - '大概三十岁 "about thirty years old": 大概 in front.'
+    - 'They can be combined: 大概三十岁左右.'
+    - 'With a thing after it, 左右 stays attached to the quantity: 两斤左右的苹果.'
+  key: [w.zuoyou, w.dagai]
+  examples: [s.shi-dian-zuoyou, s.ta-sanshi-sui-zuoyou, s.ta-dagai-sanshi-sui-zuoyou, s.wo-you-liang-jin-zuoyou-de-pingguo]
+  entries: [w.zuoyou, w.dagai]
+  source: tip de 左右; frases de restaurante y compras
+- id: l.xiang-yao
+  unit: u.modals
+  section: u.modals.want
+  order: 1
+  title:
+    es: '想 y 要: apetecer y querer'
+    en: '想 and 要: feeling like and wanting'
+  one_line:
+    es: '想 + verbo son ganas; 要 es decidido: lo pido o lo voy a hacer.'
+    en: '想 + verb is a wish; 要 is firm: I order it or I am going to do it.'
+  body:
+    es:
+    - '我想喝茶 «me apetece un té»: lo tienes en la cabeza.'
+    - '我要水 «quiero agua, dame»: para pedir una cosa, 要.'
+    - '想 + persona es echarla de menos: 我想你.'
+    - '想 solo es pensar: 我在想, 我想想 «déjame pensar».'
+    - '要 también es «tener que» y «va a»: 我要工作, 要下雨了.'
+    en:
+    - '我想喝茶 "I feel like having tea": you have it in mind.'
+    - '我要水 "I want water, give me some": to ask for a thing, 要.'
+    - '想 + person is to miss them: 我想你.'
+    - '想 alone is to think: 我在想, 我想想 "let me think".'
+    - '要 is also "have to" and "is going to": 我要工作, 要下雨了.'
+  key: [w.xiang, w.yao]
+  examples: [s.wo-xiang-he-cha, s.wo-yao-shui, s.wo-xiang-ni, s.wo-yao-zhege, s.wo-zai-xiang]
+  entries: [w.xiang, w.yao, w.xiangyao, w.xuyao, w.xihuan]
+  structures: [st.xiang-v, st.yao-n, st.xihuan-v]
+  groups: [g.want-like]
+  source: grupo g.want-like; estructuras st.xiang-v, st.yao-n (calco 我想水); matices x.nuance.xiang-uses, yao-uses; tips de
+    想 y 要
+- id: l.rang
+  unit: u.modals
+  section: u.modals.want
+  order: 2
+  title:
+    es: '让: querer que otro lo haga'
+    en: '让: wanting someone else to do it'
+  one_line:
+    es: '«Quiero que vayas» no tiene «que»: 我想让你去, con 让 delante de quien lo hará.'
+    en: '"I want you to go" has no "to" link word: 我想让你去, with 让 before the person who will do it.'
+  body:
+    es:
+    - 我想去 «quiero ir» (yo); 我想让你去 «quiero que vayas» (tú).
+    - 让 mete en la frase a la persona que hará la acción.
+    - '让我想想 «déjame pensarlo» usa la misma idea: deja que yo….'
+    - Sin 让, 我想你 se entiende como «te echo de menos».
+    en:
+    - 我想去 "I want to go" (me); 我想让你去 "I want you to go" (you).
+    - 让 brings into the sentence the person who will do the action.
+    - '让我想想 "let me think it over" uses the same idea: let me….'
+    - Without 让, 我想你 is understood as "I miss you".
+  key: [w.rang]
+  examples: [s.wo-xiang-rang-ni-bang-wo, s.wo-xiang-rang-ni-qu, s.rang-wo-xiangxiang, s.ni-xiang-rang-wo-bang-ni-ma]
+  entries: [w.rang, w.xiang]
+  structures: [st.xiang-rang]
+  source: estructura st.xiang-rang y su tip; matiz x.nuance.xiang-ni-xiang-rang-ni
+- id: l.hui-neng
+  unit: u.modals
+  section: u.modals.can
+  order: 3
+  title:
+    es: '会 y 能: saber hacer y poder'
+    en: '会 and 能: knowing how and being able'
+  one_line:
+    es: 会 es poder porque lo aprendiste; 能, porque eres capaz o la situación lo permite.
+    en: 会 is can because you learned it; 能 is can because you are capable or the situation allows it.
+  body:
+    es:
+    - '我会游泳 «sé nadar»: lo aprendiste.'
+    - '我今天不能开车 «hoy no puedo conducir»: algo lo impide.'
+    - '会 también predice: 明天会下雨 «mañana lloverá».'
+    - '知道 es saber un dato; saber hacer algo es 会: 我会说中文.'
+    en:
+    - '我会游泳 "I can swim": you learned it.'
+    - '我今天不能开车 "I can''t drive today": something prevents it.'
+    - '会 also predicts: 明天会下雨 "it will rain tomorrow".'
+    - '知道 is knowing a fact; knowing how to do something is 会: 我会说中文.'
+  key: [w.hui.can, w.neng]
+  examples: [s.wo-hui-youyong, s.wo-hui-shuo-zhongwen, s.mingtian-hui-xiayu, s.wo-neng-jinqu-ma]
+  entries: [w.hui.can, w.neng, w.zhidao]
+  structures: [st.hui-v]
+  groups: [g.can]
+  source: grupo g.can; estructura st.hui-v (calco 我知道说中文); matiz x.nuance.hui-uses; tip de 能
+- id: l.keyi-dei
+  unit: u.modals
+  section: u.modals.can
+  order: 4
+  title:
+    es: '可以 y 得: permiso y obligación'
+    en: '可以 and 得: permission and obligation'
+  one_line:
+    es: 可以 pide o da permiso; 得 děi dice que no hay más remedio.
+    en: 可以 asks for or gives permission; 得 děi says there is no other way.
+  body:
+    es:
+    - '可以刷卡吗？ «¿puedo pagar con tarjeta?»: permiso.'
+    - 'Solo, 可以 es «vale, sirve»: 十块可以吗？'
+    - '我得走了 «me tengo que ir»: 得 děi es obligación, muy hablado.'
+    - '要 también puede ser «tener que», más suave: 你要小心 frente a 你得小心.'
+    - El 得 de 说得很好 es el mismo carácter con otra lectura (de, átono) y otro papel.
+    en:
+    - '可以刷卡吗？ "can I pay by card?": permission.'
+    - 'On its own, 可以 is "fine, that works": 十块可以吗？'
+    - '我得走了 "I have to go": 得 děi is obligation, very colloquial.'
+    - '要 can also be "have to", a softer one: 你要小心 compared with 你得小心.'
+    - The 得 in 说得很好 is the same character with another reading (de, unstressed) and another role.
+  key: [w.keyi, w.dei]
+  examples: [s.keyi-shuaka-ma, s.shi-kuai-keyi-ma, s.wo-dei-mai-xie, s.wo-dei-xian-fuxi-yixia-biji]
+  entries: [w.keyi, w.dei, w.yao, w.neng]
+  groups: [g.can]
+  source: grupo g.can; matices x.nuance.keyi-neng, yao-dei-xiaoxin, dei-de
+- id: l.know-understand
+  unit: u.modals
+  section: u.modals.can
+  order: 5
+  title:
+    es: 'Saber y entender: 知道, 懂, 明白'
+    en: 'Knowing and understanding: 知道, 懂, 明白'
+  one_line:
+    es: 知道 es tener el dato; 懂, entenderlo por dentro; 明白, que se te aclare.
+    en: 知道 is having the fact; 懂 is understanding it inside; 明白 is when it becomes clear.
+  body:
+    es:
+    - '我知道他的名字: tienes el dato.'
+    - '我听不懂: oyes, pero no entiendes el idioma.'
+    - '我明白了 «ah, ya lo pillo»: se aclara de golpe.'
+    - 'Se puede saber algo sin entenderlo: 我知道这个词，但是我不懂它的意思.'
+    en:
+    - '我知道他的名字: you have the fact.'
+    - '我听不懂: you hear it, but you do not understand the language.'
+    - '我明白了 "ah, I get it now": it becomes clear all at once.'
+    - 'You can know something without understanding it: 我知道这个词，但是我不懂它的意思.'
+  key: [w.zhidao, w.dong, w.mingbai]
+  examples: [s.wo-zhidao-zhege-ci-danshi-bu-dong, s.wo-dong-le, s.wo-ting-bu-dong, s.wo-haishi-bu-dong]
+  entries: [w.zhidao, w.dong, w.mingbai]
+  source: matices x.nuance.zhidao-mingbai, zhidao-dong, mingbai-dong, tingbudong-bumingbai
+- id: l.verb-no-tense
+  unit: u.time
+  section: u.time.done
+  order: 1
+  title:
+    es: El verbo no cambia
+    en: The verb does not change
+  one_line:
+    es: 看 es igual ayer, hoy y mañana; el tiempo lo pone una palabra como 昨天 o 明天.
+    en: 看 is the same yesterday, today and tomorrow; a word like 昨天 or 明天 sets the time.
+  body:
+    es:
+    - '我昨天在家看书 «ayer leí en casa»: ni el verbo cambia ni hace falta nada más.'
+    - El cuándo, al principio, basta para situar la frase.
+    - '你周末做什么？ pregunta por lo habitual; 你昨天做了什么？, por lo hecho: el verbo sigue igual.'
+    - Lo que añaden 了, 过 o 在 es el estado de la acción, y esa es la lección siguiente.
+    en:
+    - '我昨天在家看书 "yesterday I read at home": the verb stays the same and nothing else is needed.'
+    - The "when" at the start is enough to place the sentence.
+    - '你周末做什么？ asks about habit; 你昨天做了什么？ asks about what was done: the verb stays the same.'
+    - What 了, 过 or 在 add is the state of the action, and that is the next lesson.
+  key: [w.zuotian, w.mingtian]
+  examples: [s.wo-zuotian-zai-jia-kan-shu, s.wo-mingtian-lai, s.shangwu-gongzuo-wanshang-kan-shu, s.mingtian-hui-xiayu]
+  entries: [w.zuotian, w.mingtian, w.jintian]
+  source: matices x.nuance.zuo-shenme-le, le-mei («el chino no conjuga»); estructura st.mei-v
+- id: l.le-done
+  unit: u.time
+  section: u.time.done
+  order: 2
+  title:
+    es: '了 tras el verbo: la acción se cumplió'
+    en: '了 after the verb: the action was completed'
+  one_line:
+    es: 了 detrás del verbo dice que la acción llegó a completarse.
+    en: 了 after the verb says the action reached completion.
+  body:
+    es:
+    - '我已经买了 «ya lo he comprado»: la compra está hecha.'
+    - 'No todo lo pasado lleva 了: 我昨天在家看书 describe y va sin él.'
+    - 'Con un objeto contado, 了 va pegado al verbo: 他买了一杯咖啡.'
+    - 'Va detrás del verbo o al final de la frase, nunca delante: 我了走 no se dice.'
+    en:
+    - '我已经买了 "I have already bought it": the purchase is done.'
+    - 'Not everything in the past takes 了: 我昨天在家看书 simply describes and goes without it.'
+    - 'With a counted object, 了 sticks to the verb: 他买了一杯咖啡.'
+    - 'It goes after the verb or at the end of the sentence, never before: 我了走 is not said.'
+  key: [w.le]
+  examples: [s.wo-yijing-mai-le, s.dajia-dou-lai-le, s.wo-chi-wan-le, s.wo-liang-tian-qian-qu-le-shangdian]
+  entries: [w.le]
+  structures: [st.v-le]
+  groups: [g.aspect]
+  source: estructura st.v-le; grupo g.aspect (diagrama); matices x.nuance.le-position, le-mei
+- id: l.le-change
+  unit: u.time
+  section: u.time.done
+  order: 3
+  title:
+    es: '了 al final: algo ha cambiado'
+    en: '了 at the end: something has changed'
+  one_line:
+    es: '了 al final de la frase cuenta una novedad: ahora es así y antes no.'
+    en: '了 at the end of a sentence reports news: now it is so, and before it was not.'
+  body:
+    es:
+    - 我渴了 «ahora tengo sed».
+    - 'Con 不, algo deja de ser: 我不吃了 «ya no como más».'
+    - '我会说中文了 «ya sé hablar chino»: antes no, ahora sí.'
+    - 'Por eso aparece con adjetivos y estados, que no son acciones: 快八点了 «ya casi son las ocho».'
+    en:
+    - 我渴了 "now I am thirsty".
+    - 'With 不, something stops being so: 我不吃了 "I won''t eat any more".'
+    - '我会说中文了 "I can speak Chinese now": before I could not, now I can.'
+    - 'That is why it appears with adjectives and states, which are not actions: 快八点了 "it''s almost eight now".'
+  key: [w.le]
+  examples: [s.wo-ke-le, s.wo-bu-chi-le, s.wo-hui-shuo-zhongwen-le, s.kuai-ba-dian-le]
+  entries: [w.le]
+  groups: [g.aspect]
+  source: matiz x.nuance.le-change; nota de 了; tip de st.yao-le
+- id: l.guo
+  unit: u.time
+  section: u.time.done
+  order: 4
+  title:
+    es: '过: haberlo vivido'
+    en: '过: having lived it'
+  one_line:
+    es: '过 tras el verbo dice que lo has hecho alguna vez: es experiencia, sin fecha.'
+    en: '过 after the verb says you have done it at some point: it is experience, with no date.'
+  body:
+    es:
+    - '我去过北京 «he estado en Pekín»: lo llevas contigo.'
+    - 你看过这个电影吗？ pregunta si alguna vez la viste.
+    - 'Se niega con 没: 我没去过中国 «nunca he ido a China».'
+    - 'Las veces van detrás: 去过两次.'
+    - '在 no sirve para «haber estado en»: 我在过北京 no se dice.'
+    en:
+    - '我去过北京 "I have been to Beijing": you carry that with you.'
+    - 你看过这个电影吗？ asks whether you ever saw the film.
+    - 'It is negated with 没: 我没去过中国 "I have never been to China".'
+    - 'The number of times goes after: 去过两次.'
+    - '在 does not work for "have been to": 我在过北京 is not said.'
+  key: [w.guo.exp]
+  examples: [s.wo-qu-guo-beijing, s.ni-kan-guo-zhege-dianying-ma, s.wo-mei-qu-guo-zhongguo, s.ta-lai-guo-liang-ci]
+  entries: [w.guo.exp]
+  structures: [st.v-guo]
+  groups: [g.aspect, g.guo-guo]
+  source: estructura st.v-guo; grupo g.aspect; comentario de 过
+- id: l.shi-de
+  unit: u.time
+  section: u.time.done
+  order: 5
+  title:
+    es: '是…的: contar cómo fue algo que ya pasó'
+    en: '是…的: telling how something that already happened was'
+  one_line:
+    es: Para destacar cuándo, dónde o cómo pasó algo ya sabido, se rodea ese dato con 是…的.
+    en: To highlight when, where or how a known event happened, wrap that detail in 是…的.
+  body:
+    es:
+    - '他是二零零一年出生的 «nació en 2001»: lo que importa es el cuándo.'
+    - El hecho ya se da por sabido; 是…的 señala el detalle.
+    - Distinto del 的 de 你是做什么工作的？ «¿a qué te dedicas?», que clasifica.
+    en:
+    - '他是二零零一年出生的 "he was born in 2001": what matters is the when.'
+    - The fact is taken as known; 是…的 points to the detail.
+    - This differs from the 的 in 你是做什么工作的？ "what do you do for a living?", which classifies.
+  key: [w.shi, w.de]
+  examples: [s.ta-shi-2001-nian-chusheng-de-shu-she, s.wo-gei-le-ni-wu-xing-yinwei-wo-ziji-xiang-gei]
+  entries: [w.shi, w.de]
+  thin: true
+  source: dos frases del mazo que lo usan, sin estructura ni tarjeta propia
+- id: l.zai-progressive
+  unit: u.time
+  section: u.time.ongoing
+  order: 6
+  title:
+    es: '在 + verbo: la acción en marcha'
+    en: '在 + verb: the action in progress'
+  one_line:
+    es: El 在 de «estar en un sitio» sirve también para estar dentro de una acción.
+    en: The 在 of "being at a place" also works for being inside an action.
+  body:
+    es:
+    - '我在吃饭 «estoy comiendo»: estás dentro de la acción como dentro de un sitio.'
+    - '正在 subraya «justo ahora»: 我正在学习.'
+    - 你在做什么？ «¿qué estás haciendo?».
+    - '«Estoy leyendo» no usa 是: 我是看书 no se dice.'
+    en:
+    - '我在吃饭 "I am eating": you are inside the action as inside a place.'
+    - '正在 stresses "right now": 我正在学习.'
+    - 你在做什么？ "what are you doing?".
+    - '"I am reading" uses no 是: 我是看书 is not said.'
+  key: [w.zai.progressive]
+  examples: [s.wo-zai-kan-shu, s.ni-zai-zuo-shenme, s.wo-zhengzai-xuexi, s.wo-zai-zuofan]
+  entries: [w.zai.progressive, w.zhengzai, w.zai.at]
+  structures: [st.zai-v]
+  groups: [g.aspect]
+  source: estructura st.zai-v; matiz x.nuance.zai-uses; tip de 在 («estar dentro de algo»)
+- id: l.about-to
+  unit: u.time
+  section: u.time.ongoing
+  order: 7
+  title:
+    es: '要…了 y 快…了: a punto'
+    en: '要…了 and 快…了: about to'
+  one_line:
+    es: 要 o 快 delante del verbo y 了 al final dicen que algo va a pasar ya.
+    en: 要 or 快 before the verb and 了 at the end say something is about to happen.
+  body:
+    es:
+    - 要下雨了 «va a llover».
+    - 我要走了 «me voy ya».
+    - 我快到家了 «ya casi estoy en casa».
+    - 'Sin 要, 我到家了 es que ya llegaste: el cambio ya ocurrió.'
+    en:
+    - 要下雨了 "it's going to rain".
+    - 我要走了 "I'm leaving now".
+    - 我快到家了 "I'm almost home".
+    - 'Without 要, 我到家了 means you have already arrived: the change has already happened.'
+  key: [w.yao, w.le, w.kuai.fast]
+  examples: [s.yao-xiayu-le, s.wo-yao-zou-le, s.wo-yao-hui-jia-le, s.wo-kuai-dao-jia-le]
+  entries: [w.yao, w.le, w.kuai.fast, w.kuaiyao]
+  structures: [st.yao-le]
+  groups: [g.aspect]
+  source: estructura st.yao-le y su tip; matiz x.nuance.dao-jia-le-yao-hui-jia-le; grupo g.aspect
+- id: l.zhe
+  unit: u.time
+  section: u.time.ongoing
+  order: 8
+  title:
+    es: '着: un estado que sigue'
+    en: '着: a state that continues'
+  one_line:
+    es: 着 detrás del verbo dice que el resultado sigue ahí, como una escena.
+    en: 着 after the verb says the result is still there, like a scene.
+  body:
+    es:
+    - '门开着 «la puerta está abierta»: alguien la abrió y así sigue.'
+    - Describe cómo está algo más que lo que pasa.
+    - 你坐着吧 «quédate sentado».
+    en:
+    - '门开着 "the door is open": someone opened it and it stays that way.'
+    - It describes how something is more than what happens.
+    - 你坐着吧 "stay seated".
+  key: [w.zhe.dur]
+  examples: [s.men-kai-zhe]
+  entries: [w.zhe.dur]
+  groups: [g.zhe-zhe]
+  thin: true
+  source: comentario de 着 (una frase en el mazo)
+- id: l.mei-no-le
+  unit: u.time
+  section: u.time.not-yet
+  order: 9
+  title:
+    es: 没 y 了 no van juntos
+    en: 没 and 了 do not go together
+  one_line:
+    es: 了 dice que pasó; 没, que no pasó; juntos se contradicen.
+    en: 了 says it happened; 没 says it did not; together they contradict each other.
+  body:
+    es:
+    - 我吃饭了 «ya he comido»; 我没吃饭 «no he comido».
+    - 我没吃饭了 no se dice.
+    - 'Para preguntar, 了 y 吗: 吃饭了吗？, que también es un saludo.'
+    - 'Con 过 sí se junta: 我没去过 «nunca he ido».'
+    en:
+    - 我吃饭了 "I have eaten"; 我没吃饭 "I haven't eaten".
+    - 我没吃饭了 is not said.
+    - 'To ask, use 了 and 吗: 吃饭了吗？, which is also a greeting.'
+    - 'With 过 it does combine: 我没去过 "I have never been".'
+  key: [w.mei, w.le]
+  examples: [s.wo-mei-chifan, s.chifan-le-ma, s.ni-dao-le-ma, s.wo-mei-qu-guo-zhongguo]
+  entries: [w.mei, w.le, e.chifanlema]
+  structures: [st.mei-v]
+  source: estructura st.mei-v (calco 我没吃饭了); matiz x.nuance.le-mei
+- id: l.yijing-haimei
+  unit: u.time
+  section: u.time.not-yet
+  order: 10
+  title:
+    es: '已经 y 还没: ya y todavía no'
+    en: '已经 and 还没: already and not yet'
+  one_line:
+    es: 已经…了 dice que ya pasó; 还没, que aún no, pero se espera.
+    en: 已经…了 says it already happened; 还没 says not yet, but it is expected.
+  body:
+    es:
+    - '我已经买了 «ya lo he comprado»: 已经 casi siempre con 了.'
+    - '我还没买 «todavía no lo he comprado»: sin 了, porque nada ha ocurrido.'
+    - A «¿ya…?» se contesta 还没 o 还没有.
+    - 'Con 呢 al final suena más hablado: 你还没找钱呢.'
+    en:
+    - '我已经买了 "I have already bought it": 已经 almost always comes with 了.'
+    - '我还没买 "I haven''t bought it yet": no 了, because nothing has happened.'
+    - To "already…?" you answer 还没 or 还没有.
+    - 'With 呢 at the end it sounds more spoken: 你还没找钱呢.'
+  key: [w.yijing, w.hai.still, w.mei]
+  examples: [s.wo-yijing-mai-le, s.wo-yijing-dao-jia-le, s.wo-hai-mei-mai, s.wo-hai-mei-chifan, s.laoban-ni-hai-mei-zhaoqian-ne]
+  entries: [w.yijing, w.hai.still, w.mei]
+  structures: [st.hai-mei-v]
+  groups: [g.aspect]
+  source: estructura st.hai-mei-v; grupo g.aspect (已经 y 还没 en el diagrama)
+- id: l.zai-you
+  unit: u.time
+  section: u.time.adverbs
+  order: 11
+  title:
+    es: '再 y 又: otra vez, hacia delante y hacia atrás'
+    en: '再 and 又: again, forward and backward'
+  one_line:
+    es: 再 mira a lo que se repetirá; 又, a lo que ya se repitió.
+    en: 再 looks at what will be repeated; 又, at what was already repeated.
+  body:
+    es:
+    - '我明天再来 «vuelvo mañana»: aún no ha pasado.'
+    - '他又来了 «ha vuelto a venir»: ya pasó.'
+    - 'El 再 de 再见 es el mismo: «volver a ver».'
+    - '再 también aplaza: 我到家再看 «lo miro cuando llegue a casa».'
+    - '在 zài suena igual y es «estar»: 我在学习 frente a 我明天再学习.'
+    en:
+    - '我明天再来 "I''ll come back tomorrow": it hasn''t happened yet.'
+    - '他又来了 "he has come again": it already happened.'
+    - 'The 再 in 再见 is the same one: "see again".'
+    - '再 also postpones: 我到家再看 "I''ll look when I get home".'
+    - '在 zài sounds the same and means "be at": compare 我在学习 with 我明天再学习.'
+  key: [w.zai.again]
+  examples: [s.wo-mingtian-zai-lai, s.qing-zai-shuo-yi-bian, s.wo-dao-jia-zai-kan, s.ta-you-lai-le]
+  entries: [w.zai.again, w.you.repeat, w.zai.at]
+  groups: [g.zai-zai]
+  source: matices x.nuance.zai-you, mingtian-lai-zai-lai; tips de 再 y 又; tema recurrente en sus notas
+- id: l.hai
+  unit: u.time
+  section: u.time.adverbs
+  order: 12
+  title:
+    es: '还 y 还是: sigue, y además'
+    en: '还 and 还是: still, and also'
+  one_line:
+    es: 还 dice que algo sigue o que se suma; 还是, «sigue igual, aun así», o «o» en una pregunta.
+    en: 还 says something continues or is added; 还是 means "still the same, even so", or "or" in a question.
+  body:
+    es:
+    - '我还在家 «sigo en casa»: continúa.'
+    - '还要别的吗？ «¿algo más?»: se suma.'
+    - 我还不懂 «todavía no lo entiendo»; 我还是不懂 «sigo sin entenderlo», aun después de la explicación.
+    - '也 añade una coincidencia con otro; 还 añade algo más a lo tuyo: 我要饺子，还要汤.'
+    - 'Con 比 refuerza: 今天比昨天还冷 «hoy hace aún más frío que ayer».'
+    en:
+    - '我还在家 "I''m still at home": it continues.'
+    - '还要别的吗？ "anything else?": something is added.'
+    - 我还不懂 "I still don't understand"; 我还是不懂 "I still don't understand it", even after the explanation.
+    - '也 adds a match with someone else; 还 adds something more to your own: 我要饺子，还要汤.'
+    - 'With 比 it intensifies: 今天比昨天还冷 "today is even colder than yesterday".'
+  key: [w.hai.still, w.hai.also, w.haishi]
+  examples: [s.wo-hai-zai-jia, s.hai-yao-biede-ma, s.wo-haishi-bu-dong, s.wo-haishi-xiang-qu, s.hai-you-ma]
+  entries: [w.hai.still, w.hai.also, w.haishi, w.ye]
+  source: tip de 还; matices x.nuance.hai-still-also, hai-zai-ye, hai-haishi, haishi-hai-shi, haishi-still-or; tema recurrente
+    (也, 一样 y 还)
+- id: l.jiu-cai
+  unit: u.time
+  section: u.time.adverbs
+  order: 13
+  title:
+    es: '就 y 才: pronto o tarde'
+    en: '就 and 才: early or late'
+  one_line:
+    es: 就 presenta algo como pronto o directo; 才, como tarde o escaso.
+    en: 就 presents something as early or direct; 才, as late or scant.
+  body:
+    es:
+    - 我就来 «voy enseguida»; 就这个 «este mismo».
+    - '他十点才来 «no viene hasta las diez»: más tarde de lo esperado.'
+    - 'Tras una condición, 就 marca la consecuencia: 如果你喜欢，就买吧.'
+    - '那就这个吧 «pues este, entonces»: 那就 sirve para decidir.'
+    en:
+    - 我就来 "I'm coming right away"; 就这个 "just this one".
+    - '他十点才来 "he doesn''t come until ten": later than expected.'
+    - 'After a condition, 就 marks the consequence: 如果你喜欢，就买吧.'
+    - '那就这个吧 "then this one, in that case": 那就 helps to decide.'
+  key: [w.jiu, w.cai.only]
+  examples: [s.ta-shi-dian-cai-lai, s.na-jiu-zhege-ba, s.ruguo-ni-xihuan-jiu-mai-ba]
+  entries: [w.jiu, w.cai.only, w.ruguo, w.na.then]
+  source: tips de 就 y 才; uso de 那 («那就 sirve para decidir»)
+- id: l.xian-zai
+  unit: u.time
+  section: u.time.adverbs
+  order: 14
+  title:
+    es: '先…再: primero y luego'
+    en: '先…再: first and then'
+  one_line:
+    es: 先 delante del verbo lo pone primero; la segunda acción lleva 再 o 然后.
+    en: 先 before the verb puts it first; the second action takes 再 or 然后.
+  body:
+    es:
+    - 先洗手，再吃饭 «primero lávate las manos, y luego a comer».
+    - 我先付钱 «primero pago»; 你先说吧 «habla tú primero».
+    - '我先回家，然后去超市: con 然后 se encadena lo que sigue.'
+    - '先 ordena acciones; para ser el primero de un grupo se dice 第一个: 我想第一个说.'
+    en:
+    - 先洗手，再吃饭 "first wash your hands, and then eat".
+    - 我先付钱 "I'll pay first"; 你先说吧 "you speak first".
+    - '我先回家，然后去超市: with 然后 you chain what follows.'
+    - '先 orders actions; to be the first of a group, say 第一个: 我想第一个说.'
+  key: [w.xian.first, w.zai.again]
+  examples: [s.xian-xi-shou-zai-chifan, s.wo-xian-fuqian, s.ni-xian-shuo-ba, s.wo-xian-huijia-ranhou-qu-chaoshi, s.wo-xian-kankan]
+  entries: [w.xian.first, w.zai.again, w.ranhou, w.di.ordinal]
+  source: frases con 先; uso de 然后; tema recurrente en sus notas (先 frente a 第一个)
+- id: l.de-before-noun
+  unit: u.de
+  section: u.de.noun
+  order: 1
+  title:
+    es: '的: lo que describe va delante'
+    en: '的: what describes comes first'
+  one_line:
+    es: El dueño o la cualidad van delante del nombre, unidos con 的.
+    en: The owner or the quality goes before the noun, joined with 的.
+  body:
+    es:
+    - '我的手机 «mi móvil»: el dueño primero; no hay forma «el móvil mío».'
+    - 'Con familia y amigos cercanos se quita: 我爸, 我朋友.'
+    - 'Un adjetivo de dos sílabas, o con 很, pide 的: 漂亮的猫, 很好的老师.'
+    - 'Uno de una sílaba suele pegarse sin nada: 小猫.'
+    - 'Sin cosa detrás, 的 es «el mío»: 那些是我的.'
+    en:
+    - '我的手机 "my phone": the owner comes first; there is no "the phone of mine" form.'
+    - 'With family and close friends it is dropped: 我爸, 我朋友.'
+    - 'A two-syllable adjective, or one with 很, takes 的: 漂亮的猫, 很好的老师.'
+    - 'A one-syllable one usually attaches with nothing between: 小猫.'
+    - 'With no thing after it, 的 means "mine": 那些是我的.'
+  key: [w.de]
+  examples: [s.zhe-shi-wo-de-shu, s.wo-de-shouji-huai-le, s.zhe-shi-yi-zhi-piaoliang-de-mao, s.ta-shi-yi-ge-hen-hao-de-laoshi,
+    s.naxie-shi-wo-de]
+  entries: [w.de]
+  structures: [st.de-n, st.adj-de-n]
+  source: estructuras st.de-n, st.adj-de-n; matiz x.nuance.wo-ba
+- id: l.de-relative
+  unit: u.de
+  section: u.de.noun
+  order: 2
+  title:
+    es: 'Frases que describen: 我买的书'
+    en: 'Describing phrases: 我买的书'
+  one_line:
+    es: 'No hay «que» relativo: la frase entera va delante del nombre, con 的.'
+    en: 'There is no relative "that": the whole phrase goes before the noun, with 的.'
+  body:
+    es:
+    - 我买的书 «el libro que compré».
+    - 'Se lee desde el final: 书 es la cosa, lo de antes la describe.'
+    - 你喜欢的人 «la persona que te gusta»; 喜欢你的人 «la persona a la que le gustas».
+    - '的 no marca tiempo: 你说的话 es «lo que dices» o «lo que dijiste».'
+    - '…的时候 es «cuando…» por la misma vía: 你有时间的时候 «el momento en que tengas tiempo».'
+    en:
+    - 我买的书 "the book I bought".
+    - 'Read it from the end: 书 is the thing, and what comes before describes it.'
+    - 你喜欢的人 "the person you like"; 喜欢你的人 "the person who likes you".
+    - '的 marks no tense: 你说的话 is "what you say" or "what you said".'
+    - '…的时候 is "when…" by the same route: 你有时间的时候 "the moment when you have time".'
+  key: [w.de]
+  examples: [s.zhe-shi-wo-mai-de-shu, s.ta-zuo-de-fan-hen-haochi, s.wo-ting-bu-dong-ta-shuo-de-hua, s.ni-you-shijian-de-shihou-gei-wo-da-dianhua]
+  entries: [w.de, w.shihou]
+  structures: [st.de-relative]
+  source: estructura st.de-relative y sus comentarios; matiz x.nuance.ni-xihuan-de-ren; comentario de 时候
+- id: l.de-complement
+  unit: u.de
+  section: u.de.action
+  order: 3
+  title:
+    es: '得: cómo sale la acción'
+    en: '得: how the action turns out'
+  one_line:
+    es: Para valorar una acción, el verbo va primero y 得 lo une con la valoración.
+    en: To rate an action, the verb comes first and 得 links it to the rating.
+  body:
+    es:
+    - 你说得很好 «hablas muy bien».
+    - 'La valoración va al final, donde cae el peso: 你来得很早.'
+    - 'Se niega la valoración: 你说得不对 «lo que dices no es correcto».'
+    - 你说得对 «tienes razón» es la fórmula de siempre.
+    - 这个不对 juzga una cosa y va sin 得; 说得不对 juzga cómo salió algo dicho.
+    en:
+    - 你说得很好 "you speak very well".
+    - 'The rating goes at the end, where the weight falls: 你来得很早.'
+    - 'The rating is what gets negated: 你说得不对 "what you say is incorrect".'
+    - 你说得对 "you are right" is the standard formula.
+    - 这个不对 judges a thing and goes without 得; 说得不对 judges how something said turned out.
+  key: [w.de.complement]
+  examples: [s.ni-shuo-de-hen-hao, s.ni-shuo-de-dui, s.ni-lai-de-hen-zao, s.ta-chang-de-hen-hao, s.ni-shuo-de-bu-dui]
+  entries: [w.de.complement]
+  structures: [st.v-de-hen-adj, st.v-de-bu-adj]
+  source: estructuras st.v-de-hen-adj, st.v-de-bu-adj; matices x.nuance.zhege-budui-shuode-budui, shuo-de-bu-hao-bu-dui; tip
+    de 得
+- id: l.de-adverbial
+  unit: u.de
+  section: u.de.action
+  order: 4
+  title:
+    es: '地: de qué manera'
+    en: '地: in what manner'
+  one_line:
+    es: 地 une un adjetivo con el verbo que describe, y va delante del verbo.
+    en: 地 joins an adjective to the verb it describes, and goes before the verb.
+  body:
+    es:
+    - 他高兴地走了 «se fue contento».
+    - 地 va antes del verbo; 得, después.
+    - 'Los tres de (的, 得, 地) suenan igual: la escritura los separa.'
+    en:
+    - 他高兴地走了 "he left happily".
+    - 地 goes before the verb; 得, after it.
+    - 'All three de (的, 得, 地) sound the same: writing keeps them apart.'
+  key: [w.de.adv]
+  examples: [s.ta-gaoxing-de-zou-le]
+  entries: [w.de.adv, w.de, w.de.complement]
+  groups: [g.de-de]
+  thin: true
+  source: comentario de 地; grupo g.de-de
+- id: l.bi-zui
+  unit: u.compare
+  section: u.compare.compare
+  order: 1
+  title:
+    es: '比 y 最: más que, lo más'
+    en: '比 and 最: more than, the most'
+  one_line:
+    es: A 比 B + adjetivo ya es «A es más… que B»; 最 delante es «lo más».
+    en: A 比 B + adjective already means "A is more… than B"; 最 in front means "the most".
+  body:
+    es:
+    - '他比我高 «es más alto que yo»: 比 ya compara, no hace falta «más».'
+    - 'El adjetivo va solo, sin 很: 他比我很高 no se dice.'
+    - Para reforzar, 还 o 更 delante del adjetivo.
+    - '最 va delante del adjetivo o del verbo, nunca al final: 最便宜, 我最喜欢中国菜.'
+    - 最好的 es «el mejor»; 最好 + verbo, «será mejor que…».
+    en:
+    - '他比我高 "he is taller than me": 比 already compares, so "more" is not needed.'
+    - 'The adjective stands alone, without 很: 他比我很高 is not said.'
+    - To reinforce, put 还 or 更 before the adjective.
+    - '最 goes before the adjective or the verb, never at the end: 最便宜, 我最喜欢中国菜.'
+    - 最好的 is "the best"; 最好 + verb, "it would be best to…".
+  key: [w.bi, w.zui]
+  examples: [s.ta-bi-wo-gao, s.nage-zui-pianyi, s.wo-zui-xihuan-zhongguo-cai, s.ni-shi-zuihao-de]
+  entries: [w.bi, w.zui, w.zuihao]
+  structures: [st.bi, st.zui]
+  source: estructuras st.bi, st.zui; matiz x.nuance.zuihao-two
+- id: l.yiyang
+  unit: u.compare
+  section: u.compare.compare
+  order: 2
+  title:
+    es: 'Igual de…: 跟…一样'
+    en: 'As… as: 跟…一样'
+  one_line:
+    es: A 跟 B 一样 + adjetivo es «igual de… que»; 不一样, «distinto».
+    en: A 跟 B 一样 + adjective is "as… as"; 不一样 is "different".
+  body:
+    es:
+    - '我跟你一样高 «soy igual de alto que tú»: primero con quién, luego 一样 y el adjetivo.'
+    - 一样大 es «del mismo tamaño o edad», sin decir si es grande.
+    - 我们不一样 «somos distintos».
+    - 我也一样 «yo igual».
+    en:
+    - '我跟你一样高 "I am as tall as you": first with whom, then 一样 and the adjective.'
+    - 一样大 is "the same size or age", without saying whether it is big.
+    - 我们不一样 "we are different".
+    - 我也一样 "same here".
+  key: [w.yiyang, w.gen]
+  examples: [s.wo-gen-ni-yiyang-gao, s.jintian-gen-zuotian-yiyang-leng, s.women-yiyang-da, s.women-bu-yiyang, s.wo-ye-yiyang]
+  entries: [w.yiyang, w.gen, w.he.and]
+  structures: [st.gen-yiyang-adj]
+  source: estructura st.gen-yiyang-adj y su tip; tema recurrente (也, 一样 y 还)
+- id: l.yidian-youdian
+  unit: u.compare
+  section: u.compare.degree
+  order: 3
+  title:
+    es: '一点 y 有点: un poco'
+    en: '一点 and 有点: a little'
+  one_line:
+    es: 有点 + adjetivo se queja; adjetivo + 一点 compara; 一点 + nombre es poca cantidad.
+    en: 有点 + adjective complains; adjective + 一点 compares; 一点 + noun is a small quantity.
+  body:
+    es:
+    - 有点贵 «es un poco caro» (y no me gusta).
+    - '便宜一点 «un poco más barato»: comparas.'
+    - 一点水 «un poco de agua».
+    - 'Para pedir otro mejor en una tienda: 大一点的, 便宜一点的.'
+    - '一下 es «un poco» de una acción: 等一下.'
+    en:
+    - 有点贵 "it's a bit expensive" (and I don't like it).
+    - '便宜一点 "a little cheaper": you are comparing.'
+    - 一点水 "a little water".
+    - 'To ask for a better one in a shop: 大一点的, 便宜一点的.'
+    - '一下 is "a little" of an action: 等一下.'
+  key: [w.yidian, w.youdian]
+  examples: [s.youdian-gui, s.jintian-youdian-leng, s.zhege-gui-yidian, s.gei-wo-yidian-shui, s.qing-shuo-man-yidian]
+  entries: [w.yidian, w.youdian, w.yixia]
+  structures: [st.adj-yidian-de]
+  source: estructura st.adj-yidian-de; matices x.nuance.youdian-yidian, yidian-youdian, shao-yidian; tip de 一点 (tres yi);
+    tema recurrente
+- id: l.geng-duo
+  unit: u.compare
+  section: u.compare.degree
+  order: 4
+  title:
+    es: 更, 更多 y 多…一点
+    en: 更, 更多 and 多…一点
+  one_line:
+    es: 更 sube el grado; 更多 es «más cantidad»; 多 + verbo + 一点, hacer algo un poco más.
+    en: 更 raises the degree; 更多 is "more quantity"; 多 + verb + 一点 is doing something a little more.
+  body:
+    es:
+    - '更好, 更贵, 我更喜欢茶: 更 delante del adjetivo o del verbo.'
+    - '更多 es 更 + 多, delante del nombre: 我需要更多时间.'
+    - '你多吃一点吧 «come un poco más»: 多 delante del verbo, 一点 detrás.'
+    - 更多 cuantifica la cosa; 多…一点, la acción.
+    en:
+    - '更好, 更贵, 我更喜欢茶: 更 goes before the adjective or the verb.'
+    - '更多 is 更 + 多, before the noun: 我需要更多时间.'
+    - '你多吃一点吧 "eat a little more": 多 before the verb, 一点 after it.'
+    - 更多 quantifies the thing; 多…一点, the action.
+  key: [w.geng, w.duo]
+  examples: [s.wo-xuyao-geng-duo-shijian, s.ni-duo-chi-yidian-ba, s.wo-xiang-duo-xue-yidian-zhongwen, s.ni-neng-shuo-de-geng-man-yidian-ma]
+  entries: [w.geng, w.duo, w.yidian]
+  structures: [st.duo-v-yidian]
+  source: estructura st.duo-v-yidian y sus comentarios; matices x.nuance.gengduo-duo, gengduo-duo-yidian; tema recurrente
+    en sus notas
+- id: l.lai-qu
+  unit: u.motion
+  section: u.motion.direction
+  order: 1
+  title:
+    es: '来 y 去: hacia quien habla o lejos'
+    en: '来 and 去: toward the speaker or away'
+  one_line:
+    es: 来 se acerca a quien habla; 去 se aleja; pegados a otro verbo dicen la dirección.
+    en: 来 comes closer to the speaker; 去 moves away; attached to another verb they give the direction.
+  body:
+    es:
+    - '进来 «entra (aquí)», 进去 «entra (allí)»: 进 entra, y 来 o 去 dicen hacia quién.'
+    - 出去 «salir», 回来 «volver aquí», 回去 «volver allí».
+    - Quien está dentro dice 请进来; quien te ve entrar en otro sitio, 进去.
+    - '来 solo con 我 delante tiene otro uso: 我来 «déjame a mí» (lección «Pedir y ofrecerse»).'
+    en:
+    - '进来 "come in (here)", 进去 "go in (there)": 进 enters, and 来 or 去 say toward whom.'
+    - 出去 "go out", 回来 "come back here", 回去 "go back there".
+    - Someone inside says 请进来; someone who sees you enter somewhere else says 进去.
+    - '来 alone after 我 has another use: 我来 "let me do it" (lesson "Asking and offering").'
+  key: [w.lai, w.qu, w.jin]
+  examples: [s.qing-jinlai, s.bie-jinqu, s.women-chuqu-ba, s.ni-huilai-le, s.wo-yao-huiqu-le]
+  entries: [w.lai, w.qu, w.jin, w.jinlai, w.jinqu, w.chulai, w.chuqu, w.huilai, w.huiqu]
+  groups: [g.lai-qu-jin, g.chu-direction, g.hui-direction]
+  source: grupos g.lai-qu-jin, g.chu-direction, g.hui-direction; matices x.nuance.lai-jin, jinlai-jinqu-chulai-chuqu, chuqu-zou-likai
+- id: l.hui-qu-zou-dao
+  unit: u.motion
+  section: u.motion.direction
+  order: 2
+  title:
+    es: 去, 走, 回 y 到
+    en: 去, 走, 回 and 到
+  one_line:
+    es: 去 va a un sitio; 走, se va; 回, vuelve a lo suyo; 到, llega.
+    en: 去 goes to a place; 走 leaves; 回 returns to one's own; 到 arrives.
+  body:
+    es:
+    - '我去商店: ir a un sitio, con el sitio detrás.'
+    - '我走了 «me voy»: sin decir adónde.'
+    - '回 + sitio: 回家, 回西班牙, volver a lo tuyo.'
+    - '到 es llegar: 我到家了.'
+    - '回来 ya lleva la dirección: no hay 回来家, basta 回家.'
+    en:
+    - '我去商店: going to a place, with the place after.'
+    - '我走了 "I''m leaving": without saying where to.'
+    - '回 + place: 回家, 回西班牙, returning to your own place.'
+    - '到 is to arrive: 我到家了.'
+    - '回来 already carries the direction: there is no 回来家, 回家 is enough.'
+  key: [w.qu, w.zou, w.hui.return, w.dao.reach]
+  examples: [s.wo-xiang-hui-xibanya, s.ni-shenme-shihou-huijia, s.wo-yijing-dao-jia-le, s.xiawu-qu-shangdian]
+  entries: [w.qu, w.zou, w.hui.return, w.dao.reach, w.huijia]
+  structures: [st.hui-lugar]
+  source: estructura st.hui-lugar y su tip; matices x.nuance.qu-zou-hui, huijia-huilai; tip de 到
+- id: l.result
+  unit: u.motion
+  section: u.motion.verb
+  order: 3
+  title:
+    es: 'Conseguirlo o no: 听见, 听懂, 听不见'
+    en: 'Achieving it or not: 听见, 听懂, 听不见'
+  one_line:
+    es: Un segundo verbo dice el resultado, y con 不 en medio, que no se consigue.
+    en: A second verb gives the result, and with 不 in the middle it says the result is not achieved.
+  body:
+    es:
+    - 听 es escuchar; 听见 es oír, que te llegue el sonido.
+    - 听懂 es entenderlo al oírlo.
+    - 'Con 不 en medio, no se consigue: 我听不见 «no lo oigo», 我听不懂 «no lo entiendo».'
+    - 不听 es no querer escuchar; 听不见, querer y no poder.
+    - '吃完 «terminar de comer», 做好 «dejar hecho»: la acción llega a su fin.'
+    en:
+    - 听 is to listen; 听见 is to hear, to have the sound reach you.
+    - 听懂 is to understand it as you hear it.
+    - 'With 不 in the middle, it is not achieved: 我听不见 "I can''t hear it", 我听不懂 "I can''t understand it".'
+    - 不听 is refusing to listen; 听不见, wanting to and being unable.
+    - '吃完 "finish eating", 做好 "get it done": the action reaches its end.'
+  key: [w.ting, w.jian, w.dong]
+  examples: [s.wo-ting-bu-jian, s.wo-ting-bu-dong, s.wo-chi-wan-le, s.wo-yijing-ziji-zuo-hao-fan-le, s.ni-tingdao-le-ma]
+  entries: [w.ting, w.jian, w.dong]
+  source: tip de 听; matices x.nuance.tingbujian-tingbudong, tingbujian-buting
+- id: l.verb-object
+  unit: u.motion
+  section: u.motion.verb
+  order: 4
+  title:
+    es: Verbos que ya llevan su objeto
+    en: Verbs that already carry their object
+  one_line:
+    es: Muchos verbos son verbo + objeto (吃饭, 睡觉, 见面) y no admiten otro objeto detrás.
+    en: Many verbs are verb + object (吃饭, 睡觉, 见面) and take no other object after them.
+  body:
+    es:
+    - 吃饭 es «comer comida», 睡觉 «dormir sueño», 见面 «ver cara», 帮忙 «ayudar en lo ocupado».
+    - Por eso 见面他 y 帮忙我 no se dicen.
+    - 'La persona va delante: 跟他见面; o se usa el verbo simple: 帮我.'
+    - 'Se pueden abrir para meter algo: 帮个忙 «echar una mano».'
+    en:
+    - 吃饭 is "eat food", 睡觉 "sleep sleep", 见面 "see face", 帮忙 "help with the busy".
+    - That is why 见面他 and 帮忙我 are not said.
+    - 'The person goes before: 跟他见面; or the simple verb is used: 帮我.'
+    - 'They can be opened up to insert something: 帮个忙 "lend a hand".'
+  key: [w.jianmian, w.bangmang]
+  examples: [s.women-mingtian-jianmian-ba, s.women-zai-nali-jianmian, s.ni-keyi-bang-wo-ma, s.wo-mei-chifan]
+  entries: [w.jianmian, w.bangmang, w.bang, w.chifan, w.shuijiao]
+  structures: [st.gen-jianmian]
+  groups: [g.bang]
+  source: estructura st.gen-jianmian y su tip; grupo g.bang; matiz x.nuance.bang-bangmang
+- id: l.soften
+  unit: u.motion
+  section: u.motion.verb
+  order: 5
+  title:
+    es: 'Un momento: 一下 y el verbo repetido'
+    en: 'A moment: 一下 and the repeated verb'
+  one_line:
+    es: Verbo + 一下, o el verbo repetido, hacen la acción corta o la piden con suavidad.
+    en: Verb + 一下, or the repeated verb, make the action brief or ask for it gently.
+  body:
+    es:
+    - 你等一下 «espera un momento».
+    - '我看看 «echo un vistazo»; 我想想 «déjame pensar»: repetir el verbo es hacerlo un poco.'
+    - 'Suaviza una petición: 请你看一下.'
+    - 一下 va justo detrás del verbo; 一点 es «un poco» de cantidad.
+    en:
+    - 你等一下 "wait a moment".
+    - '我看看 "I''ll take a look"; 我想想 "let me think": repeating the verb is doing it a little.'
+    - 'It softens a request: 请你看一下.'
+    - 一下 goes right after the verb; 一点 is "a little" of quantity.
+  key: [w.yixia]
+  examples: [s.ni-deng-yixia, s.wo-kankan, s.rang-wo-xiangxiang, s.wo-keyi-shi-yixia-ma, s.qing-ni-kan-yixia]
+  entries: [w.yixia, w.kankan, w.shi.try]
+  structures: [st.v-yixia]
+  source: estructura st.v-yixia; matiz x.nuance.kankan-kan-yixia; comentarios de 看看, 想 y 试
+- id: l.he-nouns
+  unit: u.link
+  section: u.link.join
+  order: 1
+  title:
+    es: 和 une nombres
+    en: 和 joins nouns
+  one_line:
+    es: 和 «y» une nombres; entre frases o cualidades se usa otra cosa.
+    en: 和 "and" joins nouns; between sentences or qualities something else is used.
+  body:
+    es:
+    - '我喜欢咖啡和巧克力: dos nombres.'
+    - 'Entre dos frases no va: 他很高，也很帅.'
+    - Entre dos cualidades, 又…又; entre dos acciones a la vez, 一边…一边.
+    - '我和他是朋友: también para «él y yo».'
+    en:
+    - '我喜欢咖啡和巧克力: two nouns.'
+    - 'Between two sentences it does not go: 他很高，也很帅.'
+    - Between two qualities, 又…又; between two simultaneous actions, 一边…一边.
+    - '我和他是朋友: also for "he and I".'
+  key: [w.he.and]
+  examples: [s.wo-xihuan-kafei-he-qiaokeli, s.wo-he-ta-shi-pengyou, s.ta-you-erzi-he-nver, s.wo-bu-gao-ye-bu-ai]
+  entries: [w.he.and, w.ye]
+  structures: [st.n-he-n]
+  source: estructura st.n-he-n (calco 我喜欢咖啡和我喜欢巧克力)
+- id: l.two-at-once
+  unit: u.link
+  section: u.link.join
+  order: 2
+  title:
+    es: 'Dos a la vez: 又…又 y 一边…一边'
+    en: 'Two at once: 又…又 and 一边…一边'
+  one_line:
+    es: 'Cada pieza se repite delante de cada parte: 又高又漂亮, 一边吃一边说.'
+    en: 'Each piece is repeated before each part: 又高又漂亮, 一边吃一边说.'
+  body:
+    es:
+    - '又 + adjetivo + 又 + adjetivo: dos cualidades a la vez.'
+    - '一边 + verbo + 一边 + verbo: dos acciones a la vez.'
+    - '她很高和很漂亮 y 我在看书和喝茶 no se dicen: 和 no une eso.'
+    en:
+    - '又 + adjective + 又 + adjective: two qualities at once.'
+    - '一边 + verb + 一边 + verb: two actions at once.'
+    - '她很高和很漂亮 and 我在看书和喝茶 are not said: 和 does not join those.'
+  key: [w.yibian, w.you.again]
+  examples: [s.ta-you-gao-you-piaoliang, s.wo-yibian-chifan-yibian-kan-shouji, s.ta-yibian-chi-yibian-shuo, s.wo-yibian-kanshu-yibian-hecha]
+  entries: [w.yibian, w.you.again]
+  structures: [st.you-adj-you-adj, st.yibian]
+  source: estructuras st.you-adj-you-adj, st.yibian; tip de 又
+- id: l.paired-links
+  unit: u.link
+  section: u.link.join
+  order: 3
+  title:
+    es: 'Enlaces en dos piezas: 因为…所以, 虽然…但是'
+    en: 'Two-piece links: 因为…所以, 虽然…但是'
+  one_line:
+    es: La causa y la consecuencia, o el «aunque» y el «pero», se dicen las dos.
+    en: Cause and consequence, or "although" and "but", are both said.
+  body:
+    es:
+    - '因为下雨，所以我不去 «como llueve, no voy»: la causa primero.'
+    - Se puede decir solo una pieza (我很累，所以我回家睡觉), pero las dos son lo normal.
+    - '虽然很累，但是我很高兴: el 但是 no se omite.'
+    - 'Con «si», la consecuencia lleva 就: 如果你喜欢，就买吧.'
+    en:
+    - '因为下雨，所以我不去 "since it''s raining, I''m not going": the cause comes first.'
+    - You can say just one piece (我很累，所以我回家睡觉), but both is the norm.
+    - '虽然很累，但是我很高兴: the 但是 is never omitted.'
+    - 'With "if", the consequence takes 就: 如果你喜欢，就买吧.'
+  key: [w.yinwei, w.suoyi, w.suiran, w.danshi]
+  examples: [s.yinwei-xiayu-suoyi-wo-bu-qu, s.wo-hen-lei-suoyi-huijia, s.wo-xuexi-zhongwen-yinwei-xiang-qu-zhongguo, s.suiran-hen-lei-danshi,
+    s.ruguo-ni-xihuan-jiu-mai-ba]
+  entries: [w.yinwei, w.suoyi, w.suiran, w.danshi, w.ruguo, w.jiu]
+  structures: [st.suiran-danshi]
+  source: estructura st.suiran-danshi; frases de conectores; comentario de 就 tras 如果
+- id: l.ba-a
+  unit: u.link
+  section: u.link.tact
+  order: 4
+  title:
+    es: '吧 y 啊: el tono de la frase'
+    en: '吧 and 啊: the tone of the sentence'
+  one_line:
+    es: 吧 propone o suaviza; 啊 añade ganas o cercanía.
+    en: 吧 proposes or softens; 啊 adds enthusiasm or closeness.
+  body:
+    es:
+    - '我们出去吧 «salgamos»: una propuesta.'
+    - '你坐吧 «siéntate, anda»: una orden suave.'
+    - '你累了吧？ «estarás cansado, ¿no?»: una suposición.'
+    - 好啊！ «¡vale, genial!», con ganas; 好的, de acuerdo y neutro.
+    - Sin partícula, la misma frase suena seca.
+    en:
+    - '我们出去吧 "let''s go out": a proposal.'
+    - '你坐吧 "go ahead, sit down": a gentle order.'
+    - '你累了吧？ "you must be tired, right?": a guess.'
+    - 好啊！ "sure, great", with enthusiasm; 好的, agreement and neutral.
+    - With no particle, the same sentence sounds curt.
+  key: [w.ba.particle]
+  examples: [s.women-chuqu-ba, s.ni-zuo-ba, s.wo-bang-ni-ba, s.hao-a-mingtian-jian, s.qu-nali-a]
+  entries: [w.ba.particle, w.a.particle, e.haode]
+  groups: [g.ba-ne.look]
+  source: comentarios de 吧 (tres usos); matiz x.nuance.haoa-haode
+- id: l.ask-offer
+  unit: u.link
+  section: u.link.tact
+  order: 5
+  title:
+    es: 'Pedir y ofrecerse: 请 y 我来'
+    en: 'Asking and offering: 请 and 我来'
+  one_line:
+    es: 请 abre la petición delante del verbo; 我来 + verbo es «déjame a mí».
+    en: 请 opens the request before the verb; 我来 + verb is "let me do it".
+  body:
+    es:
+    - '请进来, 请再说一遍: «por favor» va al principio, delante del verbo.'
+    - '请 + persona + verbo: 请你看一下.'
+    - 我来付钱 «pago yo»; 我来介绍一下 «os presento».
+    - '我来了 es otra cosa: «ya estoy aquí».'
+    en:
+    - '请进来, 请再说一遍: "please" goes at the start, before the verb.'
+    - '请 + person + verb: 请你看一下.'
+    - 我来付钱 "I'll pay"; 我来介绍一下 "let me introduce you".
+    - '我来了 is something else: "I''m here".'
+  key: [w.qing, w.lai]
+  examples: [s.qing-jinlai, s.qing-zai-shuo-yi-bian, s.qing-ni-kan-yixia, s.wo-lai-fuqian, s.wo-lai-jieshao-yixia]
+  entries: [w.qing, w.lai, w.mafan]
+  structures: [st.qing-v]
+  source: estructura st.qing-v (calco 喝咖啡请); matiz x.nuance.wo-lai; tips de 来 y 麻烦
+- id: l.ready-replies
+  unit: u.link
+  section: u.link.tact
+  order: 6
+  title:
+    es: Respuestas hechas y formas de decir sí
+    en: Ready-made replies and ways to say yes
+  one_line:
+    es: 'No hay un «sí» para todo: cada situación tiene su respuesta hecha.'
+    en: 'There is no single "yes" for everything: each situation has its own ready-made reply.'
+  body:
+    es:
+    - 对 da la razón; 是的 confirma un hecho; 好的 acepta lo que te proponen.
+    - 谢谢 se responde con 不客气; 对不起, con 没关系; un favor, con 没问题.
+    - Para preguntar a un desconocido, 请问; por una molestia pequeña, 不好意思.
+    - 你说得对 «tienes razón» para dar la razón a lo dicho.
+    en:
+    - 对 agrees; 是的 confirms a fact; 好的 accepts what is proposed to you.
+    - 谢谢 is answered with 不客气; 对不起, with 没关系; a favor, with 没问题.
+    - To ask a stranger, 请问; for a small inconvenience, 不好意思.
+    - 你说得对 "you're right" to agree with what was said.
+  key: [w.dui, e.bukeqi, e.meiguanxi]
+  examples: [s.xiexie-bukeqi, s.duibuqi-meiguanxi, s.haode-xiexie, s.ni-shuo-de-dui]
+  entries: [w.dui, e.shide, e.haode, e.bukeqi, e.meiguanxi, e.meiwenti, e.qingwen, e.buhaoyisi]
+  groups: [g.replies, g.yes-forms, g.excuse]
+  source: grupos g.replies, g.yes-forms, g.excuse; matiz x.nuance.replies; tips de 是的 y 麻烦
+- id: l.greet-address
+  unit: u.link
+  section: u.link.tact
+  order: 7
+  title:
+    es: Saludar y llamar a la gente
+    en: Greeting and addressing people
+  one_line:
+    es: Se saluda con a quién + 好, y se llama a la gente por su papel más que por su nombre.
+    en: You greet with who + 好, and you address people by their role more than by their name.
+  body:
+    es:
+    - '你好, 您好, 大家好, 老师好, 早上好: a quién o cuándo, y 好.'
+    - 您 es el «tú» respetuoso, para mayores y clientes.
+    - 'El apellido va delante del título: 王先生, 王阿姨.'
+    - A desconocidos de la edad de tus padres, 叔叔 o 阿姨; en un bar, 服务员.
+    en:
+    - '你好, 您好, 大家好, 老师好, 早上好: to whom or when, and 好.'
+    - 您 is the respectful "you", for elders and customers.
+    - 'The surname goes before the title: 王先生, 王阿姨.'
+    - For strangers your parents' age, 叔叔 or 阿姨; in a restaurant, 服务员.
+  key: [e.nihao, w.nin]
+  examples: [s.wang-ayi-hao, s.ni-hao-ayi, s.ni-hao-ma, s.nihao-jiwei]
+  entries: [e.nihao, e.ninhao, e.dajiahao, e.laoshihao, w.nin, w.xiansheng, w.ayi]
+  groups: [g.hao-greetings, g.titles, g.how-are-you]
+  source: grupos g.hao-greetings, g.titles, g.how-are-you; tarjetas derive (x.derive.ninhao…); notas de profesora sobre 先生
+    y 贵姓
+- id: l.compounds
+  unit: u.words
+  section: u.words.compounds
+  order: 1
+  title:
+    es: Una palabra, dos piezas
+    en: One word, two pieces
+  one_line:
+    es: '手机 es «mano + máquina»: la segunda pieza suele decir qué tipo de cosa es.'
+    en: '手机 is "hand + machine": the second piece usually says what kind of thing it is.'
+  body:
+    es:
+    - 手机 «mano + máquina», 电脑 «electricidad + cerebro», 冰箱 «hielo + caja».
+    - 'La pieza final agrupa familias: 商店, 饭店, 书店 son locales; 中国, 法国 son países, y 中国人, personas de allí.'
+    - '熊猫 «oso-gato»: muchas cosas se nombran describiéndolas.'
+    - Con una pieza conocida se puede adivinar una palabra nueva.
+    en:
+    - 手机 "hand + machine", 电脑 "electricity + brain", 冰箱 "ice + box".
+    - 'The final piece groups families: 商店, 饭店, 书店 are places of business; 中国, 法国 are countries, and 中国人, people from there.'
+    - '熊猫 "bear-cat": many things are named by describing them.'
+    - With a known piece you can guess a new word.
+  key: [w.shouji]
+  examples: [s.zhe-shi-wode-shouji, s.wo-dakai-diannao, s.nali-you-liang-zhi-xiongmao, s.xiawu-qu-shangdian, s.wo-shi-xibanyaren]
+  entries: [w.shouji, w.diannao, w.bingxiang, w.xiongmao, w.erji, w.guo]
+  groups: [g.dian-places]
+  source: comentarios «palabra a palabra» (手机, 冰箱, 熊猫, 耳机); grupo g.dian-places; tip de 国
+- id: l.up-down-time
+  unit: u.words
+  section: u.words.compounds
+  order: 2
+  title:
+    es: Arriba es antes, abajo es después
+    en: Up is before, down is after
+  one_line:
+    es: '上 y 下 ordenan el tiempo: 上午 y 下午, 上次 y 下次.'
+    en: '上 and 下 order time: 上午 and 下午, 上次 and 下次.'
+  body:
+    es:
+    - 上午 «antes del mediodía», 下午 «después», 中午 «en medio».
+    - 上次 «la vez anterior», 下次 «la próxima».
+    - El tiempo se piensa en vertical, como una lista que se lee de arriba abajo.
+    - 'Ojo: 前 «delante» es lo pasado (以前) y 后 «detrás», lo que viene (以后).'
+    en:
+    - 上午 "before noon", 下午 "after", 中午 "in the middle".
+    - 上次 "the previous time", 下次 "the next time".
+    - Time is thought of vertically, like a list read from top to bottom.
+    - 'Watch out: 前 "in front" is the past (以前) and 后 "behind" is what comes next (以后).'
+  key: [w.shangwu, w.xiawu]
+  examples: [s.women-shangwu-shiyi-dian-jian, s.xiawu-qu-shangdian, s.xiaci-jian, s.xiaci-zai-lai]
+  entries: [w.shangwu, w.zhongwu, w.xiawu, w.shangci, w.xiaci, w.yiqian, w.yihou]
+  groups: [g.wu-day-parts, g.day-parts, g.ci-order, g.time-axis]
+  source: grupos g.wu-day-parts, g.day-parts (franja), g.ci-order, g.time-axis; tarjeta x.derive.xiawu; matiz x.nuance.day-parts-chars
+- id: l.da
+  unit: u.words
+  section: u.words.compounds
+  order: 3
+  title:
+    es: '打: un verbo para muchas cosas'
+    en: '打: one verb for many things'
+  one_line:
+    es: 打 es «golpear con la mano», y de ahí salen llamar, envolver, abrir o jugar.
+    en: 打 is "to hit with the hand", and from there come call, wrap, open or play.
+  body:
+    es:
+    - 打电话 «llamar por teléfono», 打包 «envolver para llevar», 打开 «abrir, encender».
+    - 'Deportes de mano: 打篮球; con el pie, 踢足球.'
+    - 'No hay un único «jugar»: el verbo dice cómo.'
+    - 'Cuando un 打 sorprende, conviene mirar la palabra entera: ahí está el sentido.'
+    en:
+    - 打电话 "make a phone call", 打包 "wrap up to take away", 打开 "open, switch on".
+    - 'Hand sports: 打篮球; with the foot, 踢足球.'
+    - 'There is no single "play": the verb says how.'
+    - 'When a 打 comes as a surprise, look at the whole word: the meaning is there.'
+  key: [w.da.play]
+  examples: [s.wo-gei-ni-da-dianhua, s.keyi-dabao-ma, s.wo-dakai-diannao, s.zai-zheli-chi-haishi-dabao]
+  entries: [w.da.play, w.dadianhua, w.dabao, w.dakai]
+  source: comentarios de 打电话, 打开; matiz x.nuance.ti-da; tema recurrente en sus notas
+- id: l.loan-calque
+  unit: u.words
+  section: u.words.borrowed
+  order: 4
+  title:
+    es: 'Palabras de fuera: por sonido o por piezas'
+    en: 'Foreign words: by sound or by pieces'
+  one_line:
+    es: Lo extranjero entra imitando el sonido (咖啡) o traduciendo las piezas (软件).
+    en: Foreign things come in by imitating the sound (咖啡) or by translating the pieces (软件).
+  body:
+    es:
+    - 咖啡 kāfēi imita el sonido de la palabra original.
+    - '软件 traduce las piezas: «blando + pieza».'
+    - 'Traducir por piezas es lo más común: las piezas se entienden.'
+    - Los nombres propios extranjeros se transcriben por sonido, eligiendo caracteres de buen sentido.
+    en:
+    - 咖啡 kāfēi imitates the sound of the original word.
+    - '软件 translates the pieces: "soft + piece".'
+    - 'Translating by pieces is the most common: the pieces make sense.'
+    - Foreign proper names are transcribed by sound, choosing characters with a good meaning.
+  key: [w.kafei]
+  examples: [s.wo-xihuan-he-kafei, s.qing-he-kafei]
+  entries: [w.kafei, w.ruanjian, w.yage]
+  theory: [t.loanword, t.loan, t.suffixes]
+  source: theory t.loanword, t.loan; matiz x.nuance.loan-calque; nota de 雅戈
+- id: l.char-pieces
+  unit: u.words
+  section: u.words.borrowed
+  order: 5
+  title:
+    es: 'Un carácter: una pieza de sentido y otra de sonido'
+    en: 'One character: a piece of meaning and a piece of sound'
+  one_line:
+    es: La mayoría de caracteres combinan una pista de significado y otra de pronunciación.
+    en: Most characters combine a hint of meaning and a hint of pronunciation.
+  body:
+    es:
+    - 妈 = 女 «mujer» + 马 mǎ, que da el sonido.
+    - '请 = 讠 «palabra» + 青 qīng: el tono cambia, la pista sigue.'
+    - 'A la izquierda, las piezas se estrechan: 亻 viene de 人, 讠 de 言.'
+    - Los dibujos puros, como 日 o 山, son pocos.
+    en:
+    - 妈 = 女 "woman" + 马 mǎ, which gives the sound.
+    - '请 = 讠 "speech" + 青 qīng: the tone changes, the hint stays.'
+    - 'On the left, pieces get narrower: 亻 comes from 人, 讠 from 言.'
+    - Pure pictures, like 日 or 山, are few.
+  key: [w.mama, w.qing]
+  examples: [s.qing-jinlai, s.ni-hao-ma]
+  entries: [w.mama, w.qing, c.side.ren, c.side.yan, w.qingchu, w.nianqing]
+  groups: [g.qing-qing.look]
+  theory: [t.phonosemantic, t.radical, t.pictogram, t.phonetic-series]
+  source: theory t.phonosemantic, t.radical, t.pictogram; matices x.nuance.radical-forms, qing-three, pictograms
+gaps:
+- key: 把
+  coverage: none
+  note: Mover o manipular un objeto (把书放在这里). El mazo no tiene ni una frase con 把.
+- key: 被
+  coverage: none
+  note: La pasiva. Sin frases.
+- key: 是…的 (enfoque)
+  coverage: thin
+  note: Contar cuándo, dónde o cómo pasó algo ya sabido. Solo dos frases lo usan de pasada, sin estructura ni tarjeta.
+- key: 着
+  coverage: thin
+  note: Estado que sigue (门开着). Una sola frase y el comentario de la entrada.
+- key: 地
+  coverage: thin
+  note: Manera antes del verbo (高兴地走了). Una sola frase.
+- key: 比
+  coverage: thin
+  note: 'Comparar: una sola frase (他比我高); 比 + 还/更 sin frase propia.'
+- key: 才
+  coverage: thin
+  note: Tarde o escaso (他十点才来). Una frase y un tip; 一…就 no aparece.
+- key: 又
+  coverage: thin
+  note: Repetición ya ocurrida (他又来了). Una frase más el 又…又 de cualidades.
+- key: 或者
+  coverage: thin
+  note: Una sola frase (水或者茶都可以), aunque el matiz está bien trabajado.
+- key: 只
+  coverage: thin
+  note: '«Solo» delante del verbo: una frase y un tip.'
+- key: 先 y 第一个
+  coverage: thin
+  note: Tema que vuelve en sus notas; el mazo tiene 先 en varias frases pero ninguna con 第一个 para contrastar.
+- key: Palabras de posición (里面, 上面, 下面, 旁边)
+  coverage: thin
+  note: Solo 里 y 上 detrás del nombre; ninguna forma con 面 o 边 como sitio.
+- key: Complementos de dirección con objeto (拿来, 带来, 送来)
+  coverage: none
+  note: Explicados en un tip, sin ninguna frase.
+- key: Complemento potencial más allá de 听不见/听不懂 (看不见, 做不完, 买不到)
+  coverage: thin
+  note: Solo dos frases de oír.
+- key: 没有…那么 (no tan… como)
+  coverage: none
+  note: Citado en un tip de 一样, sin frase.
+- key: 越来越
+  coverage: none
+  note: Cada vez más. Sin frases.
+- key: 一…就
+  coverage: none
+  note: En cuanto…, enseguida. Citado en el tip de 就, sin frase.
+- key: Tema primero (这本书我看了两遍)
+  coverage: thin
+  note: Dos frases casi iguales, sin explicar la construcción.
+- key: 除了…都/还
+  coverage: thin
+  note: Una frase y un tip.
+- key: 分之 (fracciones)
+  coverage: none
+  note: Entrada y tip, sin frase.
+- key: Verbo + 了 + tiempo (学了两年)
+  coverage: none
+  note: 'Duración de una acción: sin frases.'

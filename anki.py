@@ -39,6 +39,7 @@ import re
 import sys
 import time
 import unicodedata
+import urllib.parse
 import urllib.request
 from pathlib import Path
 
@@ -1168,6 +1169,381 @@ def load_theory():
     if not THEORY.exists():
         return []
     return (yaml.safe_load(THEORY.read_text(encoding="utf-8")) or {}).get("terms", [])
+
+
+# ---------------------------------------------------------------- lecciones
+#
+# Un libro de texto hecho con lo que ya está en el mazo (3-data/lessons.yaml): unidades por tipo de idea, apartados y
+# lecciones, cada una con su explicación corta y sus ejemplos del mazo. No son tarjetas. Lo que se calcula no se
+# escribe: el nivel de una lección es el más alto de sus entradas clave (`key`, por `level_of`), el orden del libro es
+# nivel, unidad y posición dentro de la unidad, y sus tarjetas especiales (calco, matiz, construir, comprensión) salen
+# de lo que comparten con ella. Ver docs/design.md, «Lecciones».
+
+LESSONS = DATA / "lessons.yaml"
+LESSON_CARD_TYPES = ("pattern", "nuance", "compose", "comprehension")   # las tarjetas especiales, en este orden
+LESSON_LANGS = ("es", "en")
+LESSON_URL = "https://infraphysics.net/side-quests/chinese/notebook#leccion="
+MUSEUM_URL = "https://infraphysics.net/side-quests/chinese/notebook#museo="
+# Cuánto comparte una tarjeta con una lección, de lo más concreto a lo menos: la lección la nombra (`cards`), practica
+# una de sus estructuras, uno de sus grupos, una de sus entradas clave, una de sus frases, una de sus demás entradas.
+LESSON_MATCH = {"named": 6, "structure": 5, "group": 4, "key": 3, "example": 2, "entry": 1}
+LESSON_PRACTICE_MIN = LESSON_MATCH["example"]   # desde aquí, una tarjeta especial practica la lección
+LESSONS_FLAT_MAX = 10       # más lecciones sin apartados en una unidad: se parte (`lessons-balance`)
+LESSON_STYLE = [   # (patrón, qué evitar): avisos de estilo en los textos de las lecciones
+    (re.compile(r"[—–]"), "una raya (— o –); usar coma, dos puntos o punto"),
+    (re.compile(r"→|←|->|<-|=>"), "una flecha; decirlo con palabras"),
+    (re.compile(r", (no|not) (un|una|el|la|los|las|lo|a|an|the)\b", re.I), "la forma «X, no Y»; decir lo que es"),
+    (re.compile(r"\bno\b[^.;:]*, sino\b|\brather than\b", re.I), "la forma «no X, sino Y»; decir lo que es"),
+    (re.compile(r"我叫[^…，。,.\s]|\b[Mm]e llamo [A-ZÁÉÍÓÚ]|\b[Mm]y name is [A-Z]"),
+     "un nombre como si fuera el del que aprende; para presentarse, «我叫…» o un nombre inventado en tercera persona"),
+]
+
+
+def load_lessons():
+    """{units, lessons, gaps} de 3-data/lessons.yaml, o vacío si no existe."""
+    if not LESSONS.exists():
+        return {"units": [], "lessons": [], "gaps": []}
+    data = yaml.safe_load(LESSONS.read_text(encoding="utf-8")) or {}
+    return {k: data.get(k) or [] for k in ("units", "lessons", "gaps")}
+
+
+def lesson_sets(les, eby):
+    """Lo que una tarjeta puede compartir con la lección, de lo más concreto a lo menos: [(fuerza, ids)]."""
+    sents = set(les.get("examples") or []) | {s for st in les.get("structures") or []
+                                               for s in (eby.get(st) or {}).get("examples") or []}
+    return [(LESSON_MATCH[kind], set(ids or [])) for kind, ids in (
+        ("structure", les.get("structures")), ("group", les.get("groups")), ("key", les.get("key")),
+        ("example", sents), ("entry", les.get("entries")))]
+
+
+def lesson_match(ex, les, eby, sets=None):
+    """Cuánto comparte la tarjeta `ex` con la lección `les` (LESSON_MATCH), 0 si nada. `sets`: los de lesson_sets,
+    si ya están calculados."""
+    if ex.get("id") in (les.get("cards") or []):
+        return LESSON_MATCH["named"]
+    hit = set(ex.get("targets") or []) | set(ex.get("refs") or []) | {ex.get("group"), ex.get("sentence")}
+    for score, ids in sets or lesson_sets(les, eby):
+        if hit & ids:
+            return score
+    return 0
+
+
+def lesson_levels(lessons, eby, sby, levels):
+    """{lección: (nivel, estimado, porqué)}: el más alto de sus entradas clave, o `level_override` con su motivo."""
+    out = {}
+    for les in lessons:
+        if les.get("level_override"):
+            lv = int(les["level_override"])
+            out[les["id"]] = (lv, True, f"Nivel {lv}: {str(les.get('level_reason') or '').rstrip('.')}.")
+            continue
+        lv = []
+        for k in les.get("key") or []:
+            e = eby.get(k) or {}
+            if (e.get("hanzi") or e.get("pattern") or k) in [h for _, h, _ in lv]:
+                continue
+            lv.append((level_of(k, eby, sby, levels) or 0, e.get("hanzi") or e.get("pattern") or k,
+                       e.get("kind") not in ("structure", "pronunciation", "group") and level_estimated(e, levels)))
+        level = max((v for v, _, _ in lv), default=0) or None
+        top = [x for x in lv if x[0] == level]
+        estimated = bool(top) and all(est for _, _, est in top)
+        why = f"{'Nivel' if estimated else 'HSK'} {level}: lo fija {top[0][1]}" if top else "sin nivel"
+        if len(lv) > 1:
+            why += " (" + ", ".join(f"{h} {'nivel' if est else 'HSK'} {v}"
+                                    for v, h, est in sorted(lv, key=lambda t: -t[0])) + ")"
+        out[les["id"]] = (level, estimated, why)
+    return out
+
+
+def lesson_book_order(data, lv):
+    """{lección: puesto en el libro}: nivel, luego unidad, luego su posición en la unidad."""
+    unit_pos = {u["id"]: n for n, u in enumerate(data["units"], 1)}
+    ranked = sorted(data["lessons"], key=lambda les: (lv[les["id"]][0] or 99, unit_pos.get(les.get("unit"), 99),
+                                                      les.get("order") or 0))
+    return {les["id"]: n for n, les in enumerate(ranked, 1)}
+
+
+_LESSON_CACHE = {}
+
+
+def card_lesson(ex, eby, sby=None):
+    """La lección de una tarjeta, una sola (la más concreta; a igualdad, la que el libro pone antes), o None. Para el
+    panel «Lección» del reverso. Se calcula una vez por diccionario de entradas."""
+    ctx = _LESSON_CACHE.get(id(eby))
+    if not ctx or ctx[0] is not eby:
+        data = load_lessons()
+        lv = lesson_levels(data["lessons"], eby, sby or {}, hsk_levels())
+        ctx = (eby, [(les, lesson_sets(les, eby)) for les in data["lessons"]], lesson_book_order(data, lv))
+        _LESSON_CACHE.clear()
+        _LESSON_CACHE[id(eby)] = ctx
+    _, lessons, book = ctx
+    best = max(((lesson_match(ex, les, eby, sets), -book[les["id"]], les) for les, sets in lessons),
+               key=lambda t: t[:2], default=(0, 0, None))
+    return best[2] if best[0] else None
+
+
+def lesson_panel(ex, eby, sby, lang="es"):
+    """«Lección»: el título y la idea de la lección de la tarjeta, con el enlace a la lección entera en la web."""
+    les = card_lesson(ex, eby, sby)
+    if not les:
+        return ""
+    title = (les.get("title") or {}).get(lang) or (les.get("title") or {}).get("es") or ""
+    line = (les.get("one_line") or {}).get(lang) or (les.get("one_line") or {}).get("es") or ""
+    url = LESSON_URL + urllib.parse.quote(les["id"], safe=".-")
+    return (f'<h4><a href="{esc(url)}">Lección · {esc(title)}</a></h4><p>{esc(line)}</p>'
+            f'<p class="note-more"><a href="{esc(url)}">Ver la lección</a></p>')
+
+
+def museum_link(hz):
+    """El enlace al museo de mnemotecnias de la web, en la entrada de ese hanzi."""
+    return MUSEUM_URL + urllib.parse.quote(hz or "", safe="")
+
+
+def museum_note(title, body_html, hz):
+    """Un panel de mnemotecnia con el título enlazado al museo y, al final, un «Ver en el museo» discreto. El panel
+    entero no es un enlace: en Anki del móvil, eso impide seleccionar el texto."""
+    url = esc(museum_link(hz))
+    return (f'<h4><a href="{url}">{esc(title)}</a></h4>{body_html}'
+            f'<p class="note-more"><a href="{url}">Ver en el museo</a></p>')
+
+
+def lesson_book(data, entries, sentences, exercises):
+    """Las lecciones con lo calculado: nivel y su porqué, orden del libro, tarjetas que las entrenan y sus tarjetas
+    especiales; las unidades con sus apartados; y el índice de cada entrada, frase y tarjeta especial a sus
+    lecciones. Devuelve (unidades, lecciones, índice)."""
+    eby, sby = {e["id"]: e for e in entries}, {s["id"]: s for s in sentences}
+    lv = lesson_levels(data["lessons"], eby, sby, hsk_levels())
+    book = lesson_book_order(data, lv)
+    unit_pos = {u["id"]: n for n, u in enumerate(data["units"], 1)}
+    xpos = {x["id"]: n for n, x in enumerate(exercises)}
+    touching = {}   # id de entrada o frase → las tarjetas que lo tocan (objetivo, referencia, grupo o frase)
+    for x in exercises:
+        for i in set(x.get("targets") or []) | set(x.get("refs") or []) | {x.get("group"), x.get("sentence")}:
+            if i:
+                touching.setdefault(i, []).append(x)
+    xby = {x["id"]: x for x in exercises}
+    links = {}   # tarjeta especial → {lección: fuerza}
+    out = []
+    for les in data["lessons"]:
+        concept = set(les.get("structures") or []) | set(les.get("groups") or []) | set(les.get("examples") or [])
+        sets = lesson_sets(les, eby)
+        candidates = {x["id"]: x for _, ids in sets for i in ids for x in touching.get(i, [])}
+        candidates.update({i: xby[i] for i in les.get("cards") or [] if i in xby})
+        training, special = set(), []
+        for x in sorted(candidates.values(), key=lambda x: xpos[x["id"]]):
+            score = lesson_match(x, les, eby, sets)
+            hit = set(x.get("targets") or []) | set(x.get("refs") or []) | {x.get("group"), x.get("sentence")}
+            if x["type"] in LESSON_CARD_TYPES and score >= LESSON_PRACTICE_MIN:
+                links.setdefault(x["id"], {})[les["id"]] = score
+                special.append((LESSON_CARD_TYPES.index(x["type"]), -score, xpos[x["id"]], x["id"]))
+                training.add(x["id"])
+            elif hit & concept:
+                training.add(x["id"])
+        level, estimated, why = lv[les["id"]]
+        out.append({"id": les["id"], "unit": les.get("unit"), "section": les.get("section"),
+                    "position": les.get("order"), "order": book[les["id"]], "after": les.get("after") or [],
+                    "title": les.get("title") or {}, "oneLine": les.get("one_line") or {},
+                    "body": les.get("body") or {},
+                    "level": level, "levelEstimated": estimated, "levelWhy": why,
+                    "key": les.get("key") or [], "examples": les.get("examples") or [],
+                    "entries": list(dict.fromkeys((les.get("key") or []) + (les.get("entries") or []))),
+                    "structures": les.get("structures") or [], "groups": les.get("groups") or [],
+                    "theory": les.get("theory") or [],
+                    "cardsTraining": len(training), "conceptCards": [i for *_, i in sorted(special)]})
+    out.sort(key=lambda r: r["order"])
+    out_units = []
+    for u in data["units"]:
+        mine = [r for r in out if r["unit"] == u["id"]]
+        lvs = [r["level"] for r in mine if r["level"]]
+        out_units.append({"id": u["id"], "order": unit_pos[u["id"]], "title": u.get("title") or {},
+                          "oneLine": u.get("one_line") or {}, "intro": u.get("intro") or {},
+                          "sections": [{"id": s["id"], "title": s.get("title") or {}, "oneLine": s.get("one_line") or {},
+                                        "groups": s.get("groups") or [],
+                                        "lessons": [r["id"] for r in sorted(mine, key=lambda r: r["position"] or 0)
+                                                    if r["section"] == s["id"]]}
+                                       for s in u.get("sections") or []],
+                          "level": min(lvs) if lvs else None, "lessonCount": len(mine),
+                          "levels": {str(k): lvs.count(k) for k in sorted(set(lvs))}})
+    index = {}
+    for r in out:   # en el orden del libro: la primera lección de cada id es la que la presenta
+        for i in r["entries"] + r["structures"] + r["groups"] + r["examples"]:
+            index.setdefault(i, [])
+            if r["id"] not in index[i]:
+                index[i].append(r["id"])
+    for x_id, ls in links.items():   # una tarjeta especial: primero la lección con la que más comparte
+        index[x_id] = sorted(ls, key=lambda lid: (-ls[lid], book[lid]))
+    return out_units, out, index
+
+
+def export_lessons(entries, sentences, exercises):
+    """Lo que la exportación lleva de las lecciones: ({units, lessons}, lessonIndex)."""
+    data = load_lessons()
+    if not data["lessons"]:
+        return {"units": [], "lessons": []}, {}
+    units, lessons, index = lesson_book(data, entries, sentences, exercises)
+    return {"units": units, "lessons": lessons}, index
+
+
+def lesson_text_problems(where, value, langs=LESSON_LANGS):
+    """(errores, avisos) de un texto {es, en} de una lección: falta un idioma, o choca con el estilo."""
+    errors, warnings = [], []
+    value = value if isinstance(value, dict) else {}
+    for lang in langs:
+        text = value.get(lang)
+        if not text or (isinstance(text, list) and not all(text)):
+            errors.append(f"{where}: falta el texto en `{lang}`")
+            continue
+        for line in text if isinstance(text, list) else [text]:
+            plain = re.sub(r"«[^»]*»|\"[^\"]*\"", "", str(line))   # una glosa entre comillas no cuenta
+            for pattern, what in LESSON_STYLE:
+                if pattern.search(plain):
+                    warnings.append(f"{where} ({lang}): {what}: «{line}»")
+    if isinstance(value.get("es"), list) and isinstance(value.get("en"), list) and len(value["es"]) != len(value["en"]):
+        warnings.append(f"{where}: `es` y `en` no tienen las mismas líneas")
+    return errors, warnings
+
+
+def lessons_balance(data, book):
+    """Avisos de equilibrio (`lessons-balance`): unidad › apartado › lección, cada lección en un apartado; ninguna
+    unidad mucho mayor que las demás sin partir; ningún apartado de una sola lección (salvo `keep`); los apartados
+    seguidos dentro de su unidad; y cada nivel repartido en más de dos unidades."""
+    import statistics
+    warnings = []
+    by_unit = {u["id"]: [les for les in data["lessons"] if les.get("unit") == u["id"]] for u in data["units"]}
+    sizes = [len(v) for v in by_unit.values() if v]
+    median = statistics.median(sizes) if sizes else 0
+    for u in data["units"]:
+        ls = sorted(by_unit[u["id"]], key=lambda les: les.get("order") or 0)
+        sections = u.get("sections") or []
+        flat = [les["id"] for les in ls if not les.get("section")]
+        if flat:
+            warnings.append(f"lessons.yaml: {u['id']}: {len(flat)} lección(es) sin apartado ({', '.join(flat[:3])}"
+                            f"{'…' if len(flat) > 3 else ''}); cada lección va en un apartado (`lessons-balance`)")
+        if len(flat) > LESSONS_FLAT_MAX:
+            warnings.append(f"lessons.yaml: {u['id']}: {len(flat)} lecciones sin apartados; partirla en apartados")
+        if median and len(ls) > 2 * median and len(sections) < 2:
+            warnings.append(f"lessons.yaml: {u['id']}: {len(ls)} lecciones, más del doble que la unidad típica "
+                            f"({median:g}); partirla en apartados o en dos unidades")
+        for s in sections:
+            n = sum(1 for les in ls if les.get("section") == s["id"])
+            if n == 1 and not s.get("keep"):
+                warnings.append(f"lessons.yaml: {s['id']}: un apartado de una sola lección; juntarlo con otro o "
+                                "completarlo (o `keep: <motivo>` mientras tanto)")
+            elif n == 0:
+                warnings.append(f"lessons.yaml: {s['id']}: un apartado sin lecciones")
+        seq = [les.get("section") for les in ls if les.get("section")]
+        runs = [s for n, s in enumerate(seq) if n == 0 or seq[n - 1] != s]
+        if len(runs) != len(set(runs)):
+            warnings.append(f"lessons.yaml: {u['id']}: un apartado está partido por otro; sus lecciones van seguidas "
+                            "(`order`)")
+    level_units = {}
+    for les in data["lessons"]:
+        level_units.setdefault(book[les["id"]], set()).add(les.get("unit"))
+    for level, units in sorted(level_units.items(), key=lambda t: t[0] or 99):
+        count = sum(1 for les in data["lessons"] if book[les["id"]] == level)
+        if count >= 3 and len(units) <= 2:
+            warnings.append(f"lessons.yaml: nivel {level}: sus {count} lecciones están en solo {len(units)} "
+                            "unidad(es); repartir por tipo de idea")
+    return warnings
+
+
+def validate_lessons(data, entries, sentences, exercises):
+    """(errores, avisos) de 3-data/lessons.yaml. Errores: un id que no existe, ids o posiciones repetidos, una
+    lección sin clave o con menos de dos ejemplos y entradas, un texto sin `es` o `en`. Avisos: el estilo, un nivel
+    forzado sin motivo, el equilibrio (`lessons-balance`) y una lección sin ninguna tarjeta especial que la practique
+    (`lesson-practice`)."""
+    errors, warnings = [], []
+    if not data["lessons"]:
+        return errors, warnings
+    eby, sby = {e["id"]: e for e in entries}, {s["id"]: s for s in sentences}
+    xids = {x["id"] for x in exercises}
+    theory = {t["id"] for t in load_theory()}
+    unit_ids, section_ids = set(), {}
+
+    def text(where, value):
+        e, w = lesson_text_problems(where, value)
+        errors.extend(e)
+        warnings.extend(w)
+
+    for u in data["units"]:
+        if u.get("id") in unit_ids:
+            errors.append(f"lessons.yaml: unidad {u.get('id')} repetida")
+        unit_ids.add(u.get("id"))
+        for field in ("title", "one_line", "intro"):
+            text(f"lessons.yaml: {u.get('id')} {field}", u.get(field))
+        for s in u.get("sections") or []:
+            if s.get("id") in section_ids:
+                errors.append(f"lessons.yaml: apartado {s.get('id')} repetido")
+            section_ids[s.get("id")] = u.get("id")
+            for field in ("title", "one_line"):
+                text(f"lessons.yaml: {s.get('id')} {field}", s.get(field))
+            for g in s.get("groups") or []:
+                if (eby.get(g) or {}).get("kind") != "group":
+                    errors.append(f"lessons.yaml: {s.get('id')}: el grupo {g} no existe")
+    seen, positions = set(), {}
+    lesson_ids = {les.get("id") for les in data["lessons"]}
+    for les in data["lessons"]:
+        lid = les.get("id") or "?"
+        where = f"lessons.yaml: {lid}"
+        if not str(lid).startswith("l."):
+            errors.append(f"{where}: el id de una lección empieza por «l.»")
+        if lid in seen:
+            errors.append(f"{where}: id repetido")
+        seen.add(lid)
+        if les.get("unit") not in unit_ids:
+            errors.append(f"{where}: la unidad {les.get('unit')} no existe")
+        if les.get("section") and section_ids.get(les["section"]) != les.get("unit"):
+            errors.append(f"{where}: el apartado {les['section']} no es de la unidad {les.get('unit')}")
+        if not isinstance(les.get("order"), int):
+            errors.append(f"{where}: falta `order` (su posición en la unidad)")
+        elif (les.get("unit"), les["order"]) in positions:
+            errors.append(f"{where}: la posición {les['order']} de {les.get('unit')} ya es de "
+                          f"{positions[(les.get('unit'), les['order'])]}")
+        else:
+            positions[(les.get("unit"), les["order"])] = lid
+        for field in ("title", "one_line", "body"):
+            text(f"{where} {field}", les.get(field))
+        if not les.get("key"):
+            errors.append(f"{where}: falta `key` (las entradas que fijan su nivel)")
+        for i in (les.get("key") or []) + (les.get("entries") or []):
+            if i not in eby:
+                errors.append(f"{where}: la entrada {i} no existe")
+        for i in les.get("structures") or []:
+            if (eby.get(i) or {}).get("kind") != "structure":
+                errors.append(f"{where}: la estructura {i} no existe")
+        for i in les.get("groups") or []:
+            if (eby.get(i) or {}).get("kind") != "group":
+                errors.append(f"{where}: el grupo {i} no existe")
+        for i in les.get("examples") or []:
+            if i not in sby:
+                errors.append(f"{where}: la frase {i} no existe")
+            elif sby[i].get("use") == "drop":
+                warnings.append(f"{where}: la frase {i} está descartada (`use: drop`) y no sale en la web")
+        for i in les.get("theory") or []:
+            if i not in theory:
+                errors.append(f"{where}: el término de teoría {i} no existe")
+        for i in les.get("cards") or []:
+            if i not in xids:
+                errors.append(f"{where}: la tarjeta {i} no existe")
+        for i in les.get("after") or []:
+            if i not in lesson_ids:
+                errors.append(f"{where}: `after` nombra {i}, que no es una lección")
+        if len(les.get("examples") or []) + len(set(les.get("key") or []) | set(les.get("entries") or [])) < 2:
+            errors.append(f"{where}: hace falta al menos dos ejemplos o entradas")
+        if les.get("level_override") and not les.get("level_reason"):
+            warnings.append(f"{where}: `level_override` sin `level_reason`")
+    if errors:
+        return errors, warnings
+    _, book, _ = lesson_book(data, entries, sentences, exercises)
+    order = {r["id"]: r["order"] for r in book}
+    for r in book:
+        if not r["conceptCards"]:
+            warnings.append(f"lessons.yaml: {r['id']}: ninguna tarjeta especial (calco, matiz, construir, comprensión) "
+                            "la practica (`lesson-practice`)")
+        for a in r["after"]:
+            if order[a] > r["order"]:
+                warnings.append(f"lessons.yaml: {r['id']}: va después de {a} (`after`), pero el libro la pone antes")
+    warnings += lessons_balance(data, {r["id"]: r["level"] for r in book})
+    return errors, warnings
 
 
 def deck_coverage(entries):
@@ -2950,7 +3326,8 @@ def validate(entries, sentences, exercises, require_audio=True):
             elif manifest[t].get("phonemes", "") != tts_signature(tts_readings(t, entries, sentences)):
                 errors.append(f"audio con la lectura fijada (tts) sin regenerar: {t}")
     errors += validate_conversations(load_conversations(), require_audio)
-    return errors, warnings
+    lesson_errors, lesson_warnings = validate_lessons(load_lessons(), entries, sentences, exercises)
+    return errors + lesson_errors, warnings + lesson_warnings
 
 
 def report(errors, warnings):
@@ -3116,6 +3493,10 @@ hr#answer { border: 0; border-top: 1px solid var(--line); max-width: 30em; margi
 .box { max-width: 30em; margin: 14px auto 0; text-align: left; font-size: 15px; line-height: 1.55; }
 .note { margin-top: 10px; padding: 10px 12px 11px; border-radius: 12px; border: 1px solid var(--line); background: var(--panel); }
 .note h4 { margin: 0 0 6px; font-size: 11px; font-weight: 700; letter-spacing: .09em; text-transform: uppercase; color: var(--muted); }
+.note h4 a { color: inherit; text-decoration: none; }
+.note-more { margin: 6px 0 0; font-size: 12px; text-align: right; }
+.note-more a, a.note-more { color: var(--muted); }
+.note--lesson h4::before { content: "📖 "; }
 .note--group .note-body > div { padding: 5px 8px; margin: 0 -8px; border-radius: 8px; }
 .note--group .note-body > div + div { border-top: 1px solid var(--line); }
 .note--group .is-target { background: rgba(179,48,29,.13); }
@@ -3853,6 +4234,12 @@ def card_fields(ex, eby, sby, manifest, media_files):
         add(2, f"<h4>{'Ejemplo' if len(examples) == 1 else 'Ejemplos'}</h4>" + "".join(
             f"<div class=\"example\">{render_sentence(sby[sid])}<div>{esc(sby[sid]['translation'].get(lang))}</div>"
             f"{sound(sentence_text(sby[sid]), manifest, media_files)}</div>" for sid in examples))
+    # «Lección» (interruptor `lesson-panel`): la lección del libro a la que pertenece la tarjeta, una sola, con el
+    # enlace a la lección entera en la web. Arriba de la ayuda: antes que «Para entender», que tiene el mismo rango y
+    # se añade después.
+    lesson_html = lesson_panel(ex, eby, sby, lang)
+    if lesson_html:
+        add(HELP_RANK, lesson_html, "lesson")
     # Sus caracteres: de qué está hecho cada hanzi de la palabra que se responde (tipo, qué pieza da el significado y
     # cuál el sonido), de 3-data/hanzi.yaml y sources/hanzi. Solo en tarjetas de palabras, nunca en las de frases.
     shown_hz = (prompt.get("hanzi") if ex["type"] == "charsound"            # el hanzi suelto, no su primera palabra
@@ -3867,7 +4254,7 @@ def card_fields(ex, eby, sby, manifest, media_files):
                                  own_origin=own("character"),
                                  reading=ans.get("pinyin") if ex["type"] == "charsound" else first.get("pinyin"))
     if chars_html:
-        add(6, f"<h4>{'Por qué se escribe así' if len(shown_hz or '') == 1 else 'Sus caracteres'}</h4>{chars_html}")
+        add(6, f"<h4>{'Por qué se escribe así' if len(shown_hz or '') == 1 else 'Sus caracteres'}</h4>{chars_html}", "chars")
     # Conexión con otros hanzi del mazo: un recuadro como mucho, el del primer objetivo (docs/goal.md).
     con = connection_for(first, list(eby.values())) if not sent else None
     if con and con.get("text"):
@@ -3916,11 +4303,14 @@ def card_fields(ex, eby, sby, manifest, media_files):
             if c.get("kind") == "mnemonic":
                 hz = word_of.get(id(c)) or ans.get("hanzi") or ""
                 head = f"Mnemotecnia · {hz} · imagen para recordar, no su origen" if hz else head + " · imagen para recordar, no su origen"
+                if hz:   # al museo de mnemotecnias de la web (`mnemonic-museum-link`)
+                    add(rank["mnemonic"], museum_note(head, esc(c.get("text")), hz), "mnemonic")
+                    continue
             add(rank.get(c.get("kind"), 3.5), f"<h4>{esc(head)}</h4>{esc(c.get('text'))}")
     # Las mnemotecnias de las palabras que salen en la tarjeta sin ser su objetivo (review 011: «tus mnemotecnias,
     # en todas partes»): en una frase, las de sus palabras; en una palabra, las de sus caracteres.
     for hz, py, text in spread:
-        add(3.15, f"<h4>{esc(f'Mnemotecnia · {hz} {py} · imagen para recordar, no su origen')}</h4>{esc(text)}")
+        add(3.15, museum_note(f"Mnemotecnia · {hz} {py} · imagen para recordar, no su origen", esc(text), hz), "mnemonic")
 
     typed = ans.get("typed", "")
     # Lo esperado para comparar lo escrito: tecleadas y frases para decir (en estas, escribir es opcional).
@@ -4153,7 +4543,8 @@ def character_lines(hanzi, lang="es", entries=None, max_level=None, own_memory=(
                      + (f'<span class="ch-kind">{kind}</span>' if kind else "")
                      + (f'<span class="ch-formula">{" · ".join(formula)}</span>' if formula else "")
                      + (f'<span class="ch-why">{esc(why)}</span>' if why else "")
-                     + (f'<span class="ch-memory">Para recordarlo (no es su origen): {esc(memory)}</span>' if memory else "")
+                     + (f'<span class="ch-memory">Para recordarlo (no es su origen): {esc(memory)} '
+                        f'<a class="note-more" href="{esc(museum_link(ch))}">Ver en el museo</a></span>' if memory else "")
                      + (f'<span class="ch-also">También en {"、".join(esc(w) for w in more)}</span>' if more else "")
                      + "</div>")
     return "".join(lines)
@@ -4820,6 +5211,9 @@ def export_dictionary(entries, sentences, exercises, history_cache=None, batch=N
                       f'data-audio="{(MEDIA / m.group(1)).relative_to(ROOT).as_posix()}" aria-label="Play"></button>',
                       html)
 
+    # Las lecciones (3-data/lessons.yaml), con su nivel, su orden de libro y sus tarjetas especiales calculados, y el
+    # índice de cada entrada, frase y tarjeta especial a sus lecciones (la web enlaza en las dos direcciones).
+    lessons, lesson_index = export_lessons(entries, sentences, exercises)
     history, new_cache = deck_history(exercises, card_level, history_cache)
     manifest_cards = load_manifest()
     cards = []
@@ -4847,11 +5241,13 @@ def export_dictionary(entries, sentences, exercises, history_cache=None, batch=N
         "license": "CC BY 4.0",
         "attribution": "Yago Mendoza, «apkg-chinese-structs», https://github.com/yago-mendoza/apkg-chinese-structs, CC BY 4.0",
         "audio": {"provider": "Azure AI Speech", "voice": AZURE_VOICE, "synthetic": True},
-        "counts": {"entries": len(out_entries), "sentences": len(out_sentences), "cards": len(exercises)},
+        "counts": {"entries": len(out_entries), "sentences": len(out_sentences), "cards": len(exercises),
+                   "lessons": len(lessons["lessons"])},
         "themes": [{"id": t["id"], "title": t["title"], "order": n} for n, t in enumerate(load_themes(), 1)],
         "entries": out_entries, "groups": out_groups, "sentences": out_sentences,
         # Conversaciones enteras, frase a frase con la voz de quien habla: la web las oye seguidas (no son tarjetas).
         "conversations": export_conversations(load_conversations()),
+        "lessons": lessons, "lessonIndex": lesson_index,
         "cards": cards, "history": history, "historyBatches": batch_history(exercises, card_level, batch, previous_batches), "historyCache": new_cache,
         "coverage": [{"level": lv, "total": total, "trained": have, "inDeck": in_deck}
                      for (lv, have, total), in_deck in zip(level_coverage(entries), deck_coverage(entries))],
