@@ -1171,6 +1171,78 @@ def load_theory():
     return (yaml.safe_load(THEORY.read_text(encoding="utf-8")) or {}).get("terms", [])
 
 
+
+# ---------------------------------------------------------------- ajustes del flujo
+#
+# settings/pipeline.json: cada norma del flujo de un lote como un ajuste (la fuente única de la página de ajustes y de
+# las instrucciones del agente). docs/norms.md la refleja en tablas. El código aún no lee los valores: `check` solo
+# comprueba que el archivo está bien formado y que coincide con docs/norms.md.
+
+SETTINGS = ROOT / "settings" / "pipeline.json"
+NORMS_DOC = ROOT / "docs" / "norms.md"
+SETTING_TYPES = ("toggle", "choice", "number", "order")
+
+
+def load_settings():
+    """settings/pipeline.json, o {} si no existe."""
+    return json.loads(SETTINGS.read_text(encoding="utf-8")) if SETTINGS.exists() else {}
+
+
+def validate_settings(data=None, norms_text=None):
+    """(errores, avisos) de settings/pipeline.json. Errores: un id repetido, un grupo o un tipo que no existe, un
+    valor que su tipo no admite, una frase para las instrucciones que falta. Avisos: una norma de docs/norms.md que no
+    está en el archivo, o al revés."""
+    data = load_settings() if data is None else data
+    if not data:
+        return [], []
+    errors, warnings = [], []
+    where = "settings/pipeline.json"
+    groups = {g.get("id") for g in data.get("groups") or []}
+    seen = set()
+    for s in data.get("settings") or []:
+        sid, kind, value, frag = s.get("id"), s.get("type"), s.get("value"), s.get("promptFragment") or {}
+        if sid in seen:
+            errors.append(f"{where}: {sid} repetido")
+        seen.add(sid)
+        if s.get("group") not in groups:
+            errors.append(f"{where}: {sid}: el grupo {s.get('group')} no existe")
+        if kind not in SETTING_TYPES:
+            errors.append(f"{where}: {sid}: tipo «{kind}» desconocido")
+            continue
+        for field in ("title", "explain", "enforcedBy"):
+            if not s.get(field):
+                errors.append(f"{where}: {sid}: falta `{field}`")
+        if kind == "toggle":
+            if not isinstance(value, bool):
+                errors.append(f"{where}: {sid}: un interruptor vale true o false")
+            keys = {"true", "false"}
+        elif kind == "choice":
+            options = [o.get("value") for o in s.get("options") or []]
+            if value not in options or s.get("default") not in options:
+                errors.append(f"{where}: {sid}: `value` y `default` tienen que ser una de sus opciones")
+            keys = set(options)
+        elif kind == "number":
+            if not isinstance(value, (int, float)) or isinstance(value, bool):
+                errors.append(f"{where}: {sid}: un número vale un número")
+            keys = {"*"}
+        else:
+            items = [i.get("value") for i in s.get("items") or []]
+            if sorted(value or []) != sorted(items):
+                errors.append(f"{where}: {sid}: `value` tiene que ordenar exactamente sus `items`")
+            keys = {"*"}
+        missing = sorted(k for k in keys if not frag.get(k))
+        if missing:
+            errors.append(f"{where}: {sid}: falta la frase para las instrucciones (`promptFragment`) de {', '.join(missing)}")
+    if norms_text is None:
+        norms_text = NORMS_DOC.read_text(encoding="utf-8") if NORMS_DOC.exists() else ""
+    in_norms = set(re.findall(r"^\| `([a-z0-9-]+)` \|", norms_text, re.M))
+    for sid in sorted(in_norms - seen):
+        warnings.append(f"docs/norms.md: {sid} no está en {where} (docs/norms.md lo refleja)")
+    for sid in sorted(seen - in_norms):
+        warnings.append(f"{where}: {sid} no tiene su fila en docs/norms.md")
+    return errors, warnings
+
+
 # ---------------------------------------------------------------- lecciones
 #
 # Un libro de texto hecho con lo que ya está en el mazo (3-data/lessons.yaml): unidades por tipo de idea, apartados y
@@ -3327,7 +3399,8 @@ def validate(entries, sentences, exercises, require_audio=True):
                 errors.append(f"audio con la lectura fijada (tts) sin regenerar: {t}")
     errors += validate_conversations(load_conversations(), require_audio)
     lesson_errors, lesson_warnings = validate_lessons(load_lessons(), entries, sentences, exercises)
-    return errors + lesson_errors, warnings + lesson_warnings
+    settings_errors, settings_warnings = validate_settings()
+    return errors + lesson_errors + settings_errors, warnings + lesson_warnings + settings_warnings
 
 
 def report(errors, warnings):

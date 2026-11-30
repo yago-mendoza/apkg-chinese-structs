@@ -1,0 +1,2031 @@
+{
+ "schemaVersion": 1,
+ "title": "Normas del lote de chino",
+ "about": "Cada norma del flujo de un lote como un ajuste: la fuente única para la página de ajustes (GGUF.OS) y para las instrucciones del agente del lote. docs/norms.md la refleja en tablas; la regla entera vive en su documento (docs/goal.md, docs/design.md, docs/owner.md) y su porqué en docs/decisions.md.",
+ "conventions": {
+  "value": "El valor vigente en este mazo; `default`, el recomendado para un mazo nuevo.",
+  "promptFragment": "La frase que llevan las instrucciones del agente para cada valor: claves «true» y «false» en un interruptor, el `value` de cada opción en una elección; «*» en un número o un orden, con {value} o {items} sustituidos.",
+  "deterministic": "true si el código lo aplica siempre igual; false si depende del criterio del agente.",
+  "enforcedBy": "El símbolo de anki.py que lo aplica, o «criterio del agente»; «pendiente» o «sin aplicar» si el código aún no lo hace."
+ },
+ "groups": [
+  {
+   "id": "input",
+   "title": "Entrada",
+   "order": 1
+  },
+  {
+   "id": "intake",
+   "title": "Qué entra",
+   "order": 2
+  },
+  {
+   "id": "levels",
+   "title": "Niveles",
+   "order": 3
+  },
+  {
+   "id": "sentences",
+   "title": "Frases y ejemplos",
+   "order": 4
+  },
+  {
+   "id": "card-types",
+   "title": "Tipos de tarjeta",
+   "order": 5
+  },
+  {
+   "id": "back",
+   "title": "El reverso",
+   "order": 6
+  },
+  {
+   "id": "mnemonics",
+   "title": "Mnemotecnias",
+   "order": 7
+  },
+  {
+   "id": "lessons",
+   "title": "Lecciones",
+   "order": 8
+  },
+  {
+   "id": "audio",
+   "title": "Audio",
+   "order": 9
+  },
+  {
+   "id": "new-order",
+   "title": "Orden de las nuevas",
+   "order": 10
+  },
+  {
+   "id": "attic",
+   "title": "Desván",
+   "order": 11
+  },
+  {
+   "id": "corrections",
+   "title": "Correcciones",
+   "order": 12
+  },
+  {
+   "id": "pace",
+   "title": "Ritmo y mantenimiento",
+   "order": 13
+  },
+  {
+   "id": "progress",
+   "title": "Progreso",
+   "order": 14
+  }
+ ],
+ "settings": [
+  {
+   "id": "input-chat-only",
+   "group": "input",
+   "title": "Solo el grupo de chino",
+   "explain": "La única entrada son los textos del grupo de chino de WhatsApp. Así el lote sabe siempre dónde mirar y nada se pierde por otro canal.",
+   "type": "toggle",
+   "default": true,
+   "value": true,
+   "promptFragment": {
+    "true": "La entrada son los textos del grupo de chino de WhatsApp (1-inbox/wa-*.md, «Notas de Yago» y «Material citado»); nada más.",
+    "false": "La entrada son los apuntes de texto de 1-inbox/, vengan de donde vengan."
+   },
+   "enforcedBy": "criterio (`close-batch` archiva cualquier archivo del inbox)",
+   "deterministic": false,
+   "step": "1",
+   "rule": "design «Flujo», paso 1; owner «Quién estudia»"
+  },
+  {
+   "id": "input-photos",
+   "group": "input",
+   "title": "Transcribir fotos",
+   "explain": "Leer y transcribir imágenes de apuntes. Apagado, una imagen se ignora y la ficha de control lo dice.",
+   "type": "toggle",
+   "default": false,
+   "value": false,
+   "promptFragment": {
+    "true": "Una imagen de apuntes en 1-inbox/ se lee y se transcribe como un apunte más.",
+    "false": "Una imagen en 1-inbox/ no se lee: la ficha de control dice que se ignoró."
+   },
+   "enforcedBy": "criterio",
+   "deterministic": false,
+   "step": "1",
+   "rule": "design «Flujo», paso 1"
+  },
+  {
+   "id": "input-class-materials",
+   "group": "input",
+   "title": "Materiales de clase (Drive)",
+   "explain": "Revisar los materiales de clase pendientes y sacar de ellos frases y vocabulario.",
+   "type": "toggle",
+   "default": false,
+   "value": false,
+   "promptFragment": {
+    "true": "Antes de integrar, se revisan los materiales de clase pendientes con `anki.py materials`.",
+    "false": "Los materiales de clase no se revisan."
+   },
+   "enforcedBy": "`anki.py materials` existe; el flujo no lo llama",
+   "deterministic": false,
+   "step": "1",
+   "rule": "design «Flujo», paso 1"
+  },
+  {
+   "id": "input-class-recordings",
+   "group": "input",
+   "title": "Grabaciones de clase",
+   "explain": "Transcribir la grabación de una clase y usarla de contexto, nunca como fuente segura.",
+   "type": "toggle",
+   "default": false,
+   "value": false,
+   "promptFragment": {
+    "true": "Una grabación de clase en 1-inbox/ se transcribe con tools/class_audio.py y sirve de contexto.",
+    "false": "Una grabación que llegue no se transcribe: se aparta a private/class-audio/ y la ficha lo dice."
+   },
+   "enforcedBy": "`tools/class_audio.py` existe; el flujo no lo llama (`close-batch` sigue sin cerrar con una grabación en el inbox)",
+   "deterministic": false,
+   "step": "1, 11",
+   "rule": "design «Grabaciones de clase (retirada)»"
+  },
+  {
+   "id": "class-recognition",
+   "group": "input",
+   "title": "Qué cuenta como clase",
+   "explain": "Decide qué apuntes del chat son de clase, que salen antes que todo. Con «solo si lo marco», nada se da por clase sin su marca.",
+   "type": "choice",
+   "default": "calendar-and-mark",
+   "value": "marked-only",
+   "options": [
+    {
+     "value": "calendar-and-mark",
+     "label": "Por el calendario y tu marca",
+     "effect": "Lo que escribes el día de clase o el siguiente, y lo que empieza por «clase»."
+    },
+    {
+     "value": "marked-only",
+     "label": "Solo si lo marco",
+     "effect": "Solo lo que empieza por «clase»."
+    },
+    {
+     "value": "all-own",
+     "label": "Todo lo que escribo yo",
+     "effect": "Todo lo que no es pegado."
+    }
+   ],
+   "promptFragment": {
+    "calendar-and-mark": "Es de clase lo que el que aprende escribe el día de una clase o el siguiente, y todo mensaje que empiece por «clase»; lo pegado de un asistente no, salvo que transcriba su curso.",
+    "marked-only": "Solo es de clase lo que el que aprende marca como «clase» en el chat; todo lo demás son sus notas (`source.origin: inbox`).",
+    "all-own": "Todo lo que escribe el que aprende (lo que no es «Material citado») cuenta como clase."
+   },
+   "enforcedBy": "criterio del agente",
+   "deterministic": false,
+   "answer": "respuestas a las 36 preguntas, 2026-11-30",
+   "step": "1",
+   "rule": "design «Flujo», paso 1; goal «Qué entra y qué sale primero»"
+  },
+  {
+   "id": "class-date",
+   "group": "input",
+   "title": "Fecha de clase de un apunte",
+   "explain": "La fecha que va a `source.date`, de la que salen las colas de lo de clase. Lo normal es que lo apuntado sea del mismo día o de hasta una semana antes.",
+   "type": "choice",
+   "default": "stated-or-last-class",
+   "value": "stated-or-message",
+   "options": [
+    {
+     "value": "stated-or-last-class",
+     "label": "La que escribas; si no, la última clase",
+     "effect": "Sin fecha escrita, la última clase del calendario en o antes del mensaje."
+    },
+    {
+     "value": "stated-or-message",
+     "label": "La que escribas; si no, la del mensaje",
+     "effect": "Sin fecha escrita, la del mensaje (lo apuntado suele ser de ese día o de hasta una semana antes)."
+    },
+    {
+     "value": "always-last-class",
+     "label": "Siempre la última clase",
+     "effect": "La última clase del calendario."
+    }
+   ],
+   "promptFragment": {
+    "stated-or-last-class": "Fecha de un apunte: la que el que aprende escribe; si no escribe ninguna, la última clase del calendario en o antes del mensaje.",
+    "stated-or-message": "Fecha de un apunte: la que el que aprende escribe en el mensaje; si no escribe ninguna, la del mensaje. Lo apuntado suele ser de ese día o de hasta una semana antes: ante la duda, la del mensaje.",
+    "always-last-class": "Fecha de un apunte: siempre la última clase del calendario en o antes del mensaje."
+   },
+   "enforcedBy": "criterio del agente",
+   "deterministic": false,
+   "answer": "respuestas a las 36 preguntas, 2026-11-30",
+   "step": "1",
+   "rule": "design «Flujo», paso 1"
+  },
+  {
+   "id": "course-transcriptions",
+   "group": "input",
+   "title": "Páginas del curso transcritas por un asistente",
+   "explain": "Cuentan como clase, pero un asistente añade mucho por su cuenta: se contrastan con el mazo y solo entra lo comprobable y nuevo.",
+   "type": "choice",
+   "default": "class-checked",
+   "value": "class-checked",
+   "options": [
+    {
+     "value": "class-checked",
+     "label": "Son clase, contrastadas",
+     "effect": "Clase; lo que el asistente añade se contrasta con el mazo y la lista del HSK y solo entra lo comprobable y nuevo."
+    },
+    {
+     "value": "research",
+     "label": "Investigación propia",
+     "effect": "Entran con las reglas de las consultas."
+    },
+    {
+     "value": "class-if-said",
+     "label": "Clase solo si lo digo",
+     "effect": "Investigación salvo que escribas «clase»."
+    }
+   ],
+   "promptFragment": {
+    "class-checked": "Unas páginas del curso transcritas por un asistente cuentan como clase, pero el asistente trae mucho de más: cada cosa se contrasta con lo que el mazo ya tiene y con la lista del HSK, y solo entra lo comprobable y nuevo; lo demás no entra.",
+    "research": "Unas páginas del curso transcritas por un asistente se tratan como investigación propia: su nivel o uno más, sin adelantar a la clase.",
+    "class-if-said": "Unas páginas del curso transcritas por un asistente son investigación propia, salvo que el que aprende escriba «clase»."
+   },
+   "enforcedBy": "criterio del agente",
+   "deterministic": false,
+   "answer": "respuestas a las 36 preguntas, 2026-11-30",
+   "step": "6",
+   "rule": "goal «Las clases y la investigación propia»; design «Flujo», paso 6"
+  },
+  {
+   "id": "teachers",
+   "group": "input",
+   "title": "Distinguir profesoras",
+   "explain": "Si el estado y el seguimiento separan lo que da cada profesora.",
+   "type": "choice",
+   "default": "all-class",
+   "value": "all-class",
+   "options": [
+    {
+     "value": "all-class",
+     "label": "No, todo es «clase»",
+     "effect": "Cualquier profesora cuenta igual."
+    },
+    {
+     "value": "split",
+     "label": "Sí, curso y conversación",
+     "effect": "Se separan por lo que digas en el chat."
+    }
+   ],
+   "promptFragment": {
+    "all-class": "Cualquier profesora cuenta igual: el estado y el seguimiento hablan de «las clases», sin separarlas.",
+    "split": "Las clases se separan en curso y conversación según lo que diga el chat, y el seguimiento comenta cada una aparte."
+   },
+   "enforcedBy": "criterio del agente",
+   "deterministic": false,
+   "answer": "respuestas a las 36 preguntas, 2026-11-30",
+   "step": "9",
+   "rule": "goal «Las clases y la investigación propia»; design «Seguimiento»"
+  },
+  {
+   "id": "unclear-notes",
+   "group": "input",
+   "title": "Apuntes incompletos o que no se entienden",
+   "explain": "A menudo llegan tríos incompletos (pinyin, hanzi, traducción). El agente los completa por deducción; si no saca nada, se descartan sin más.",
+   "type": "choice",
+   "default": "rebuild-if-sure",
+   "value": "deduce-or-drop",
+   "options": [
+    {
+     "value": "rebuild-if-sure",
+     "label": "Reconstruir si es casi seguro",
+     "effect": "Una sola lectura posible: entra corregido; si no, fuera, con una línea en la ficha."
+    },
+    {
+     "value": "deduce-or-drop",
+     "label": "Deducir; si no sale, fuera",
+     "effect": "Se completa lo que falta del trío; si no sale nada, fuera sin más."
+    },
+    {
+     "value": "drop",
+     "label": "Siempre fuera",
+     "effect": "Lo que no se entiende a la primera se descarta."
+    },
+    {
+     "value": "attic",
+     "label": "Al desván",
+     "effect": "Espera con la nota por si vuelve."
+    }
+   ],
+   "promptFragment": {
+    "rebuild-if-sure": "Un apunte que no se entiende se reconstruye solo si hay una sola lectura posible con el vocabulario del mazo; si no, queda fuera, con una línea en la ficha de control.",
+    "deduce-or-drop": "Un apunte incompleto (falta el pinyin, el hanzi o la traducción, o va sin tonos o cortado) se completa por deducción: el contexto del mensaje, el mazo, la lista del HSK y lo que es más probable que quisiera decir. Si no se deduce nada fiable, se descarta en silencio, sin línea en la ficha.",
+    "drop": "Un apunte que no se entiende a la primera se descarta.",
+    "attic": "Un apunte que no se entiende va al desván con su nota, por si vuelve."
+   },
+   "enforcedBy": "criterio del agente",
+   "deterministic": false,
+   "answer": "respuestas a las 36 preguntas, 2026-11-30",
+   "step": "6",
+   "rule": "goal «Cómo se le habla»; design «Flujo», paso 6"
+  },
+  {
+   "id": "standard-mandarin-only",
+   "group": "intake",
+   "title": "Solo mandarín estándar",
+   "explain": "El erhua del norte y las formas regionales se descartan, para no fijar lo que no se usa en todas partes.",
+   "type": "toggle",
+   "default": true,
+   "value": true,
+   "promptFragment": {
+    "true": "Solo mandarín estándar: el erhua del norte y las formas regionales se descartan, sin mencionarlas.",
+    "false": "Las formas regionales pueden entrar, marcadas como tales."
+   },
+   "enforcedBy": "`standard_rules` (error)",
+   "deterministic": true,
+   "step": "3",
+   "rule": "goal «Cómo se practican las frases»"
+  },
+  {
+   "id": "no-personal-content",
+   "group": "intake",
+   "title": "Nada personal",
+   "explain": "Ni el nombre del que aprende (en ningún idioma) ni nada sobre él en tarjetas, mnemotecnias, notas, frases o lecciones: el mazo y la web son públicos.",
+   "type": "toggle",
+   "default": true,
+   "value": true,
+   "promptFragment": {
+    "true": "Nada personal en el contenido: ni el nombre del que aprende, ni su nombre en chino, ni anclas del tipo «me recuerda porque yo…»; para presentarse, nombres inventados.",
+    "false": "El contenido puede llevar anclas personales del que aprende."
+   },
+   "enforcedBy": "criterio; sin aplicar en el código",
+   "deterministic": false,
+   "step": "5, 7",
+   "rule": "design «Comentarios» (nada personal)"
+  },
+  {
+   "id": "family-use",
+   "group": "intake",
+   "title": "Familias de palabras: para decir o para oír",
+   "explain": "Colores, animales, platos, adjetivos: qué parte de la familia se practica diciéndola.",
+   "type": "choice",
+   "default": "basics-say",
+   "value": "basics-say",
+   "options": [
+    {
+     "value": "basics-say",
+     "label": "Las básicas para decir",
+     "effect": "HSK 1-2 y lo de clase, para decir; el resto, para oír."
+    },
+    {
+     "value": "all-say",
+     "label": "Toda la familia para decir",
+     "effect": "Si una es para decir, todas."
+    },
+    {
+     "value": "hear-unless-asked",
+     "label": "Para oír salvo que lo pidas",
+     "effect": "Hasta que vuelva a salir o la pidas."
+    }
+   ],
+   "promptFragment": {
+    "basics-say": "En una familia de palabras (colores, animales, platos, adjetivos), las de HSK 1-2 y las que salen en clase van para decir (`use: say`); el resto, para oír.",
+    "all-say": "Si una palabra de una familia es para decir, toda la familia lo es.",
+    "hear-unless-asked": "Las palabras de una familia entran para oír hasta que una vuelva a salir o el que aprende la pida."
+   },
+   "enforcedBy": "criterio del agente",
+   "deterministic": false,
+   "answer": "respuestas a las 36 preguntas, 2026-11-30",
+   "step": "4",
+   "rule": "goal «Filtro de lo que entra»"
+  },
+  {
+   "id": "thematic-gaps",
+   "group": "intake",
+   "title": "Huecos temáticos del día a día",
+   "explain": "Si falta un tema cotidiano (pagar, taxi, casa, salud), cada lote llena uno, pero sin frenar el avance de vocabulario: lo decide una regla calculable.",
+   "type": "choice",
+   "default": "one-per-batch",
+   "value": "one-per-batch",
+   "options": [
+    {
+     "value": "one-per-batch",
+     "label": "Sí, un tema por lote",
+     "effect": "Un tema por lote, de 5 a 10 palabras con sus fórmulas, elegido por su cobertura frente a la frecuencia de sus palabras."
+    },
+    {
+     "value": "connected",
+     "label": "Solo si conecta con lo que llegó",
+     "effect": "Se llena lo que toca a lo que trajo el lote."
+    },
+    {
+     "value": "no",
+     "label": "No",
+     "effect": "Solo entra lo que traes tú."
+    }
+   ],
+   "promptFragment": {
+    "one-per-batch": "Cada lote llena un hueco temático: el tema con menos cobertura ponderada por frecuencia (palabras de su lista que faltan, pesadas por su frecuencia y por estar en el nivel actual o uno más), con 5 a 10 palabras y sus fórmulas. Solo si la cola de nuevas del nivel lo permite (la misma condición que `hsk2-frequency`); si no, el lote no lo llena y la ficha lo dice. Si algo se queda claramente corto, el agente puede meter más entradas, pero el avance de vocabulario va primero.",
+    "connected": "Solo se llena lo que conecta con lo que trajo el lote; lo demás queda anotado en el log.",
+    "no": "No se llenan huecos temáticos: solo entra lo que trae el que aprende."
+   },
+   "enforcedBy": "criterio del agente",
+   "deterministic": false,
+   "answer": "respuestas a las 36 preguntas, 2026-11-30",
+   "step": "3",
+   "rule": "goal «Huecos y propuestas»"
+  },
+  {
+   "id": "slang",
+   "group": "intake",
+   "title": "Jerga y expresiones de hoy",
+   "explain": "Sonar natural es lo más importante: lo que hoy se dice de verdad (笑死我了 «me parto», 太厉害了) entra para oír cuando llega en una frase.",
+   "type": "choice",
+   "default": "hear-in-sentence",
+   "value": "hear-in-sentence",
+   "options": [
+    {
+     "value": "hear-in-sentence",
+     "label": "Para oír, si llegan en una frase",
+     "effect": "Con su frase y una nota de registro; sin frase, fuera."
+    },
+    {
+     "value": "own-only",
+     "label": "Solo si las usas tú",
+     "effect": "Para decir, solo las que escribes tú."
+    },
+    {
+     "value": "out",
+     "label": "Fuera",
+     "effect": "Se descartan con su motivo."
+    }
+   ],
+   "promptFragment": {
+    "hear-in-sentence": "La jerga y las expresiones de hoy (笑死我了 «me parto», 太厉害了) entran para oír cuando llegan en una frase, con esa frase y una nota de registro; sin frase, fuera. Sonar natural es prioritario: las que el que aprende mande para decir entran para decir.",
+    "own-only": "La jerga entra para decir solo si la escribe el que aprende; si no, fuera.",
+    "out": "La jerga y las expresiones de internet se descartan con su motivo."
+   },
+   "enforcedBy": "criterio del agente",
+   "deterministic": false,
+   "answer": "respuestas a las 36 preguntas, 2026-11-30",
+   "step": "3",
+   "rule": "goal «Filtro de lo que entra»"
+  },
+  {
+   "id": "brands-apps",
+   "group": "intake",
+   "title": "Apps y marcas del día a día en China",
+   "explain": "微信, 支付宝 y compañía son parte de vivir en China.",
+   "type": "choice",
+   "default": "word",
+   "value": "word",
+   "options": [
+    {
+     "value": "word",
+     "label": "Sí, como palabra normal",
+     "effect": "Con su `use` según las dirías."
+    },
+    {
+     "value": "recognize",
+     "label": "Solo para oír y leer",
+     "effect": "Para reconocerlas."
+    },
+    {
+     "value": "out",
+     "label": "Fuera",
+     "effect": "Las marcas se descartan."
+    }
+   ],
+   "promptFragment": {
+    "word": "Las apps y marcas de uso diario en China (微信, 支付宝) entran como palabras normales, con su `use` según se dirían (我用微信付钱, para decir).",
+    "recognize": "Las apps y marcas entran solo para oír y leer.",
+    "out": "Las marcas se descartan."
+   },
+   "enforcedBy": "criterio del agente",
+   "deterministic": false,
+   "answer": "respuestas a las 36 preguntas, 2026-11-30",
+   "step": "3",
+   "rule": "goal «Filtro de lo que entra»"
+  },
+  {
+   "id": "use-say-hear-read",
+   "group": "intake",
+   "title": "Tarjetas por `use`",
+   "explain": "Decir, oír o leer (o descartar) decide qué tarjetas exige cada entrada y frase.",
+   "type": "toggle",
+   "default": true,
+   "value": true,
+   "promptFragment": {
+    "true": "Cada entrada y frase lleva su `use` (say, hear, read o drop) y de él salen sus tarjetas exigidas (`plan`).",
+    "false": "Las tarjetas se deciden a mano."
+   },
+   "enforcedBy": "`required_cards`, `plan`, `check` (error si falta una)",
+   "deterministic": true,
+   "step": "4, 7",
+   "rule": "design «Cobertura»"
+  },
+  {
+   "id": "hsk-official-level",
+   "group": "levels",
+   "title": "Nivel oficial del HSK",
+   "explain": "Una palabra de la lista del HSK 3.0 toma su nivel oficial; fuera de ella, uno estimado con su motivo.",
+   "type": "toggle",
+   "default": true,
+   "value": true,
+   "promptFragment": {
+    "true": "El nivel de una palabra es el oficial del HSK 3.0 si está en la lista; si no, uno estimado con `level_reason`.",
+    "false": "El nivel lo estima el agente."
+   },
+   "enforcedBy": "`level_of`; `check` (error sin nivel)",
+   "deterministic": true,
+   "step": "3",
+   "rule": "design «Niveles»"
+  },
+  {
+   "id": "sentence-level-hardest-word",
+   "group": "levels",
+   "title": "Nivel de una frase: su palabra más difícil",
+   "explain": "Una frase tiene el nivel de su palabra más alta, y no sale de ejemplo en una tarjeta de nivel inferior.",
+   "type": "toggle",
+   "default": true,
+   "value": true,
+   "promptFragment": {
+    "true": "Una frase tiene el nivel de su palabra más alta y no se usa de ejemplo en tarjetas de nivel inferior.",
+    "false": "El nivel de una frase lo decide el agente."
+   },
+   "enforcedBy": "`level_of`, `examples_for`",
+   "deterministic": true,
+   "step": "3, 7",
+   "rule": "design «Niveles»"
+  },
+  {
+   "id": "card-level-hardest-target",
+   "group": "levels",
+   "title": "Nivel de una tarjeta: su objetivo más difícil",
+   "explain": "Una tarjeta va al subdeck y al bloque de orden del nivel de su objetivo más difícil.",
+   "type": "toggle",
+   "default": true,
+   "value": true,
+   "promptFragment": {
+    "true": "Una tarjeta va al nivel de su objetivo más difícil.",
+    "false": "El nivel de una tarjeta lo decide el agente."
+   },
+   "enforcedBy": "`exercise_level`",
+   "deterministic": true,
+   "step": "7, 10",
+   "rule": "design «Niveles»"
+  },
+  {
+   "id": "hsk1-remaining",
+   "group": "levels",
+   "title": "Completar el HSK 1 que falta",
+   "explain": "Unas 90 palabras de HSK 1 no han salido en clase. Cada lote mete hasta 20, primero las que ya se leen con hanzi conocidos.",
+   "type": "choice",
+   "default": "twenty-readable-first",
+   "value": "twenty-readable-first",
+   "options": [
+    {
+     "value": "twenty-readable-first",
+     "label": "Sí, 20 por lote, primero las que ya lees",
+     "effect": "Hasta 20 por lote, por frecuencia, empezando por los huecos gratis del orden ideal."
+    },
+    {
+     "value": "free-only",
+     "label": "Solo las gratis",
+     "effect": "Solo las que se leen con hanzi que ya tienes."
+    },
+    {
+     "value": "when-they-come",
+     "label": "Solo cuando salgan",
+     "effect": "Si aparecen en clase o en el chat."
+    }
+   ],
+   "promptFragment": {
+    "twenty-readable-first": "Cada lote mete hasta 20 palabras del HSK 1 que faltan, por frecuencia, empezando por los «huecos gratis» del orden ideal (`anki.py orden`: se leen con hanzi que ya están en el mazo), cada una con su frase; la ficha las lista.",
+    "free-only": "Del HSK 1 que falta entran solo las que se leen con hanzi del mazo; las demás esperan a clase o a sus notas.",
+    "when-they-come": "El HSK 1 que falta entra solo si aparece en clase o en el chat."
+   },
+   "enforcedBy": "criterio del agente",
+   "deterministic": false,
+   "answer": "respuestas a las 36 preguntas, 2026-11-30",
+   "step": "3",
+   "rule": "goal «Huecos y propuestas»; design «Niveles»"
+  },
+  {
+   "id": "hsk2-frequency",
+   "group": "levels",
+   "title": "HSK 2 por frecuencia",
+   "explain": "Además de clase y notas, palabras de HSK 2 por frecuencia, pero solo cuando la cola de nuevas lo permite.",
+   "type": "choice",
+   "default": "when-queue-low",
+   "value": "when-queue-low",
+   "options": [
+    {
+     "value": "when-queue-low",
+     "label": "Solo cuando baje la cola",
+     "effect": "Con la cola de su nivel por debajo de 60 días, 20 por lote."
+    },
+    {
+     "value": "always",
+     "label": "Sí, 20 por lote siempre",
+     "effect": "Sea cual sea la cola."
+    },
+    {
+     "value": "never",
+     "label": "Nunca por frecuencia",
+     "effect": "Solo clase, notas o un hueco temático."
+    }
+   ],
+   "promptFragment": {
+    "when-queue-low": "Mientras la cola de nuevas del nivel pase de 60 días, solo entra lo de clase y sus notas; por debajo, cada lote añade 20 palabras del HSK 2 por frecuencia.",
+    "always": "Cada lote añade 20 palabras del HSK 2 por frecuencia.",
+    "never": "El HSK 2 entra solo por clase, por sus notas o por un hueco temático."
+   },
+   "enforcedBy": "criterio del agente",
+   "deterministic": false,
+   "answer": "respuestas a las 36 preguntas, 2026-11-30",
+   "step": "3",
+   "rule": "goal «Huecos y propuestas», «Cuánto y en qué proporción»; design «Niveles»"
+  },
+  {
+   "id": "hanzi-order-suggestions",
+   "group": "levels",
+   "title": "Huecos según el orden por hanzi",
+   "explain": "Cruza el mazo con el orden ideal de estudio por hanzi. Con el HSK 1 por completar, ya no solo propone: elige.",
+   "type": "choice",
+   "default": "choose",
+   "value": "choose",
+   "options": [
+    {
+     "value": "choose",
+     "label": "Elige",
+     "effect": "Las próximas palabras y los huecos gratis entran según `hsk1-remaining`."
+    },
+    {
+     "value": "propose",
+     "label": "Solo propone",
+     "effect": "Sale en el log; no elige nada."
+    }
+   ],
+   "promptFragment": {
+    "choose": "Cada lote ejecuta `anki.py orden` y toma de él las palabras que entran por `hsk1-remaining` (huecos gratis primero).",
+    "propose": "`anki.py orden` solo propone: sus huecos y próximas palabras salen en el log y no entran por sí solos."
+   },
+   "enforcedBy": "anki.py orden (orden_cross); la elección, criterio",
+   "deterministic": false,
+   "step": "9",
+   "rule": "design «Niveles» (huecos y propuestas)"
+  },
+  {
+   "id": "cards-for-formulas-only",
+   "group": "sentences",
+   "title": "Tarjetas para las fórmulas",
+   "explain": "Las fórmulas tienen tarjetas; un ejemplo, solo si sirve por sí solo en la vida real; los demás, solo de ejemplo.",
+   "type": "toggle",
+   "default": true,
+   "value": true,
+   "promptFragment": {
+    "true": "Solo las fórmulas tienen tarjetas propias; un ejemplo, solo si sirve por sí solo en la vida real (con su motivo); los demás ejemplos van sin tarjeta.",
+    "false": "Toda frase con `use` tiene sus tarjetas."
+   },
+   "enforcedBy": "sin aplicar: `required_cards` no mira `kind`",
+   "deterministic": false,
+   "step": "3, 7",
+   "rule": "design «Datos» (frases)"
+  },
+  {
+   "id": "pasted-lists",
+   "group": "sentences",
+   "title": "Listas de frases pegadas de un asistente",
+   "explain": "Entran las naturales y útiles, pero cada una se descompone: si solo recombina lo que el mazo ya tiene, o ya hay un ejemplo que satisface, se descarta. Trabajo arduo, pero hay que hacerlo bien.",
+   "type": "choice",
+   "default": "natural-examples",
+   "value": "natural-useful-decomposed",
+   "options": [
+    {
+     "value": "natural-examples",
+     "label": "Todas las naturales, como ejemplos",
+     "effect": "De su nivel o uno más, sin tarjeta salvo las fórmulas."
+    },
+    {
+     "value": "natural-useful-decomposed",
+     "label": "Las naturales y útiles, descompuestas",
+     "effect": "Cada frase se descompone; si solo recombina lo que ya hay o ya hay un ejemplo bueno, fuera o al desván; reemplaza solo si es mejor."
+    },
+    {
+     "value": "best-few",
+     "label": "Las 2-3 mejores por palabra",
+     "effect": "Se eligen pocas."
+    },
+    {
+     "value": "formulas-only",
+     "label": "Solo las fórmulas",
+     "effect": "El resto queda fuera."
+    }
+   ],
+   "promptFragment": {
+    "natural-examples": "De una lista pegada entran todas las frases naturales de su nivel o uno más, como ejemplos sin tarjeta; tarjeta solo para las fórmulas y las útiles por sí solas.",
+    "natural-useful-decomposed": "De una lista pegada, cada frase se descompone en sus palabras, expresiones y estructuras y se busca en el mazo (`lookup`). Si solo recombina lo que el mazo ya tiene, o ya hay un ejemplo que satisface para eso, se descarta (o va al desván si aporta algo). Entran las naturales y útiles que aportan algo, como ejemplos; tarjeta solo para las fórmulas y las útiles por sí solas. Una frase nueva sustituye a un ejemplo existente solo si es mejor. Es trabajo arduo: se hace frase a frase.",
+    "best-few": "De una lista pegada se eligen las 2-3 mejores por palabra; las demás se ignoran.",
+    "formulas-only": "De una lista pegada entran solo las fórmulas."
+   },
+   "enforcedBy": "criterio del agente",
+   "deterministic": false,
+   "answer": "respuestas a las 36 preguntas, 2026-11-30",
+   "step": "3",
+   "rule": "goal «Las clases y la investigación propia»"
+  },
+  {
+   "id": "own-sentences",
+   "group": "sentences",
+   "title": "Una frase suelta del que aprende",
+   "explain": "Una frase suya en el chat, sin pregunta ni código.",
+   "type": "choice",
+   "default": "fix-and-add",
+   "value": "fix-and-add",
+   "options": [
+    {
+     "value": "fix-and-add",
+     "label": "Corregirla y meterla",
+     "effect": "Fórmula para decir si sirve sola, ejemplo si no."
+    },
+    {
+     "value": "fix-in-sheet",
+     "label": "Solo corregirla en la ficha",
+     "effect": "No entra en el mazo."
+    },
+    {
+     "value": "as-is",
+     "label": "Meterla tal cual",
+     "effect": "Entra para decir sin tocarla."
+    }
+   ],
+   "promptFragment": {
+    "fix-and-add": "Una frase suelta del que aprende se corrige si hace falta (⚠️ en la ficha) y entra: fórmula para decir si sirve sola, ejemplo si no.",
+    "fix-in-sheet": "Una frase suelta suya no entra: la ficha dice cómo se diría.",
+    "as-is": "Una frase suelta suya entra para decir, tal cual."
+   },
+   "enforcedBy": "criterio del agente",
+   "deterministic": false,
+   "answer": "respuestas a las 36 preguntas, 2026-11-30",
+   "step": "3",
+   "rule": "goal «Cómo se practican las frases»"
+  },
+  {
+   "id": "first-person",
+   "group": "sentences",
+   "title": "Frases en primera persona",
+   "explain": "«Soy ingeniero», «voy al gimnasio»: frases de cualquiera, que se quedan mientras no nombren ni identifiquen.",
+   "type": "choice",
+   "default": "anyone",
+   "value": "anyone",
+   "options": [
+    {
+     "value": "anyone",
+     "label": "Sí, son de cualquiera",
+     "effect": "Solo se quita lo que nombra o lo que una nota cuenta de él."
+    },
+    {
+     "value": "invent",
+     "label": "Cambiarlas a datos inventados",
+     "effect": "Con ID nuevo: pierden su progreso."
+    },
+    {
+     "value": "remove",
+     "label": "Quitarlas",
+     "effect": "Fuera las que describan su vida."
+    }
+   ],
+   "promptFragment": {
+    "anyone": "Una frase en primera persona sin nombre ni dato que identifique se queda; solo se quita lo que nombra al que aprende o lo que una nota cuenta de él.",
+    "invent": "Las frases en primera persona que describen su vida se reescriben con datos inventados (ID nuevo).",
+    "remove": "Las frases que describen su vida se quitan."
+   },
+   "enforcedBy": "criterio del agente",
+   "deterministic": false,
+   "answer": "respuestas a las 36 preguntas, 2026-11-30",
+   "step": "5",
+   "rule": "goal «Cómo se explica un carácter» (nada suyo)"
+  },
+  {
+   "id": "reinforce-weak",
+   "group": "sentences",
+   "title": "Palabras difíciles en las frases nuevas",
+   "explain": "Las frases nuevas se escriben con lo que ya domina, para que lo nuevo sea lo único nuevo.",
+   "type": "choice",
+   "default": "one-or-two",
+   "value": "only-mastered",
+   "options": [
+    {
+     "value": "one-or-two",
+     "label": "Sí, una o dos por frase",
+     "effect": "Reutiliza 1-2 palabras que falla o acaba de aprender."
+    },
+    {
+     "value": "only-mastered",
+     "label": "Solo lo que ya domina",
+     "effect": "Las frases nuevas no cargan con lo difícil."
+    },
+    {
+     "value": "natural",
+     "label": "Lo más natural, sin más",
+     "effect": "Sin criterio de refuerzo."
+    }
+   ],
+   "promptFragment": {
+    "one-or-two": "Cada frase nueva reutiliza 1-2 palabras que el que aprende falla o acaba de aprender, siempre con su sentido real.",
+    "only-mastered": "Las frases nuevas se escriben con vocabulario que el que aprende ya domina (según `stats`); no cargan con lo que falla.",
+    "natural": "Las frases nuevas buscan solo sonar naturales, sin criterio de refuerzo."
+   },
+   "enforcedBy": "criterio del agente",
+   "deterministic": false,
+   "answer": "respuestas a las 36 preguntas, 2026-11-30",
+   "step": "7",
+   "rule": "goal «Cómo se practican las frases» (reutilizar)"
+  },
+  {
+   "id": "short-gradable-answer",
+   "group": "card-types",
+   "title": "Respuesta corta, explicación en un panel",
+   "explain": "La respuesta de delante se puntúa de cabeza; el porqué va en un panel; ningún párrafo hace de respuesta.",
+   "type": "toggle",
+   "default": true,
+   "value": true,
+   "promptFragment": {
+    "true": "Delante del reverso, una respuesta corta que se puntúa de cabeza; el porqué, en un panel, una frase por línea.",
+    "false": "La respuesta puede ser una explicación larga."
+   },
+   "enforcedBy": "parcial: `check` avisa por encima de `ANSWER_MAX` solo en matices y situaciones; `answer_lines` parte la explicación",
+   "deterministic": false,
+   "step": "7",
+   "rule": "design «Tarjetas»; goal «Una respuesta que se puede puntuar»"
+  },
+  {
+   "id": "listen-only-challenges",
+   "group": "card-types",
+   "title": "Oír, solo si es un reto",
+   "explain": "Una frase pide tarjeta de oír si mezcla vocabulario y no es una fórmula hecha; si ya se dice, solo si es de clase.",
+   "type": "toggle",
+   "default": true,
+   "value": true,
+   "promptFragment": {
+    "true": "Una frase pide tarjeta de oír solo si es un reto (mezcla vocabulario y no es una fórmula hecha; si ya se dice, solo si es de clase).",
+    "false": "Toda frase para oír tiene su tarjeta de oír."
+   },
+   "enforcedBy": "`listen_challenge`, `required_cards`",
+   "deterministic": true,
+   "step": "7",
+   "rule": "design «Cobertura»"
+  },
+  {
+   "id": "listening-too-easy",
+   "group": "card-types",
+   "title": "Si las de oír salen casi siempre",
+   "explain": "Oír falla un 6-7 %. Se dejan como están.",
+   "type": "choice",
+   "default": "harder",
+   "value": "keep",
+   "options": [
+    {
+     "value": "harder",
+     "label": "Hacerlas más difíciles",
+     "effect": "Por debajo del 8 % de fallos en un mes, frases más largas, números y diálogos."
+    },
+    {
+     "value": "keep",
+     "label": "No, déjalas",
+     "effect": "Se mantiene el criterio actual."
+    },
+    {
+     "value": "fewer",
+     "label": "Menos de oír",
+     "effect": "Se crean menos."
+    }
+   ],
+   "promptFragment": {
+    "harder": "Si oír falla menos de un 8 % en un mes, las nuevas de oír pasan a frases más largas, con números y diálogos turno a turno.",
+    "keep": "Las tarjetas de oír siguen el criterio de siempre, sin endurecerse por su tasa de fallos.",
+    "fewer": "Se crean menos tarjetas de oír."
+   },
+   "enforcedBy": "criterio del agente",
+   "deterministic": false,
+   "answer": "respuestas a las 36 preguntas, 2026-11-30",
+   "step": "7",
+   "rule": "goal «Cuánto y en qué proporción» (las de oír)"
+  },
+  {
+   "id": "max-cards-per-item",
+   "group": "card-types",
+   "title": "Tope de tarjetas por palabra",
+   "explain": "Pasar de este número de tarjetas por palabra pide un motivo (`accept_cards`).",
+   "type": "number",
+   "default": 6,
+   "value": 6,
+   "unit": "tarjetas",
+   "min": 1,
+   "promptFragment": {
+    "*": "Una palabra no pasa de {value} tarjetas sin un motivo escrito (`accept_cards`)."
+   },
+   "enforcedBy": "`cards_per_item`, `CARDS_PER_ITEM_MAX` (aviso)",
+   "deterministic": true,
+   "step": "7",
+   "rule": "goal «Cuánto y en qué proporción»"
+  },
+  {
+   "id": "differentiate",
+   "group": "card-types",
+   "title": "«Diferenciar X de Y»",
+   "explain": "Qué tarjeta se hace cuando pide distinguir dos cosas: la que pida su parecido.",
+   "type": "choice",
+   "default": "by-resemblance",
+   "value": "by-resemblance",
+   "options": [
+    {
+     "value": "by-resemblance",
+     "label": "La que pida el parecido",
+     "effect": "A la vista, contraste; al oído, oír las dos; en el uso, matiz con huecos."
+    },
+    {
+     "value": "contrast",
+     "label": "Siempre un contraste",
+     "effect": "Las opciones juntas y su porqué."
+    },
+    {
+     "value": "panel",
+     "label": "Solo un panel",
+     "effect": "Una nota en cada palabra."
+    }
+   ],
+   "promptFragment": {
+    "by-resemblance": "Ante «diferenciar X de Y»: si se parecen a la vista, contraste de hanzi; al oído, oír las dos; en el uso, matiz con huecos; si en varias cosas, una de cada.",
+    "contrast": "Ante «diferenciar X de Y», una tarjeta de contraste con las opciones y su porqué.",
+    "panel": "Ante «diferenciar X de Y», solo una nota en cada palabra."
+   },
+   "enforcedBy": "criterio del agente",
+   "deterministic": false,
+   "answer": "respuestas a las 36 preguntas, 2026-11-30",
+   "step": "2, 7",
+   "rule": "goal «Cómo se practican las frases» (lo que se confunde)"
+  },
+  {
+   "id": "contrast-size",
+   "group": "card-types",
+   "title": "Opciones en un matiz o un contraste",
+   "explain": "Hasta cuatro, pero en una cuadrícula de 2 × 2, nunca una encima de otra.",
+   "type": "choice",
+   "default": "two",
+   "value": "four-grid",
+   "options": [
+    {
+     "value": "two",
+     "label": "Dos",
+     "effect": "Pares; un grupo mayor se parte."
+    },
+    {
+     "value": "three",
+     "label": "Hasta tres",
+     "effect": "Tres juntas como mucho."
+    },
+    {
+     "value": "four-grid",
+     "label": "Hasta cuatro, en cuadrícula 2 × 2",
+     "effect": "Cuatro como mucho, en una matriz de 2 × 2."
+    }
+   ],
+   "promptFragment": {
+    "two": "Un matiz o un contraste compara dos cosas; un grupo de tres o más se parte en pares.",
+    "three": "Un matiz o un contraste compara tres cosas como mucho.",
+    "four-grid": "Un matiz o un contraste compara cuatro cosas como mucho, mostradas en una cuadrícula de 2 × 2, nunca apiladas una encima de otra; un grupo mayor se parte."
+   },
+   "enforcedBy": "criterio; la cuadrícula, pendiente en card_fields (stack_html apila)",
+   "deterministic": false,
+   "answer": "respuestas a las 36 preguntas, 2026-11-30",
+   "step": "7",
+   "rule": "goal «Cómo se practican las frases» (lo que se confunde); design «Tarjetas»"
+  },
+  {
+   "id": "homophone-syllable",
+   "group": "card-types",
+   "title": "«Suena una sílaba: ¿qué palabras conoces?»",
+   "explain": "Una tarjeta por sílaba que tenga varias palabras en el mazo.",
+   "type": "choice",
+   "default": "three-plus",
+   "value": "three-plus",
+   "options": [
+    {
+     "value": "three-plus",
+     "label": "Sí, con 3 o más palabras",
+     "effect": "Una por sílaba con 3+ palabras; detrás, todas con hanzi, sentido y frase."
+    },
+    {
+     "value": "two-plus",
+     "label": "Sí, con 2 o más",
+     "effect": "También de pares."
+    },
+    {
+     "value": "no",
+     "label": "No",
+     "effect": "Bastan los contrastes de homófonos."
+    }
+   ],
+   "promptFragment": {
+    "three-plus": "Cada sílaba con 3 o más palabras del mazo tiene su tarjeta «suena: ¿qué palabras conoces?»; detrás, todas con su hanzi, su sentido y una frase.",
+    "two-plus": "Cada sílaba con 2 o más palabras del mazo tiene su tarjeta de homófonos.",
+    "no": "No hay tarjeta por sílaba: bastan los contrastes de homófonos."
+   },
+   "enforcedBy": "pendiente: tipo de tarjeta nuevo",
+   "deterministic": false,
+   "answer": "respuestas a las 36 preguntas, 2026-11-30",
+   "step": "7",
+   "rule": "goal «Cómo se practican las frases» (oír las dos); design «Tarjetas»"
+  },
+  {
+   "id": "most-failed",
+   "group": "card-types",
+   "title": "Lo que más falla en Anki",
+   "explain": "Qué hace el agente, sin preguntar, con lo que se olvida mucho.",
+   "type": "choice",
+   "default": "gap-or-contrast-panel",
+   "value": "gap-or-contrast-panel",
+   "options": [
+    {
+     "value": "gap-or-contrast-panel",
+     "label": "Hueco o contraste, más un panel",
+     "effect": "Desde 4 olvidos en 30 días."
+    },
+    {
+     "value": "panel",
+     "label": "Solo un panel",
+     "effect": "Un «Para entender», sin tarjetas nuevas."
+    },
+    {
+     "value": "lower-use",
+     "label": "Bajar su `use`",
+     "effect": "Pasa a solo oír o reconocer."
+    }
+   ],
+   "promptFragment": {
+    "gap-or-contrast-panel": "Una tarjeta con 4 o más olvidos en 30 días (`stats`) recibe un hueco o un contraste sobre lo que el agente cree que falla, y su «Para entender»; la ficha lo dice.",
+    "panel": "Lo que más falla recibe un «Para entender», sin tarjetas nuevas.",
+    "lower-use": "Lo que más falla baja su `use` (oír o reconocer)."
+   },
+   "enforcedBy": "criterio del agente",
+   "deterministic": false,
+   "answer": "respuestas a las 36 preguntas, 2026-11-30",
+   "step": "6, 7",
+   "rule": "goal «Huecos y propuestas»"
+  },
+  {
+   "id": "examples-on-back",
+   "group": "back",
+   "title": "Ejemplos en el reverso",
+   "explain": "Tres frases cortas y cotidianas, y los paneles citan esas mismas: coherencia.",
+   "type": "choice",
+   "default": "three-coherent",
+   "value": "three-coherent",
+   "options": [
+    {
+     "value": "three-coherent",
+     "label": "Tres, y los mismos en los paneles",
+     "effect": "Tres frases cortas y cotidianas; un panel que cita un ejemplo usa una de esas."
+    },
+    {
+     "value": "five",
+     "label": "Hasta cinco",
+     "effect": "Más ejemplos."
+    },
+    {
+     "value": "one-two",
+     "label": "Uno o dos",
+     "effect": "Reverso más corto."
+    }
+   ],
+   "promptFragment": {
+    "three-coherent": "El reverso lleva tres ejemplos cortos y cotidianos con audio, y todo panel que cita un ejemplo usa uno de esos tres: coherencia entre ejemplos y paneles.",
+    "five": "El reverso lleva hasta cinco ejemplos.",
+    "one-two": "El reverso lleva uno o dos ejemplos."
+   },
+   "enforcedBy": "EXAMPLES_MAX, examples_for; la coherencia con los paneles, criterio (pendiente en código)",
+   "deterministic": false,
+   "answer": "respuestas a las 36 preguntas, 2026-11-30",
+   "step": "7",
+   "rule": "goal «Cómo se practican las frases» (el reverso); design «Integración de lo nuevo»"
+  },
+  {
+   "id": "explanation-panels",
+   "group": "back",
+   "title": "«Para entender» por lote",
+   "explain": "Cuántos paneles de explicación nuevos escribe cada lote.",
+   "type": "choice",
+   "default": "one-per-need",
+   "value": "one-per-need",
+   "options": [
+    {
+     "value": "one-per-need",
+     "label": "Uno por cada cosa que lo pida",
+     "effect": "Cada palabra nueva que se confunde o se falla, el suyo."
+    },
+    {
+     "value": "one",
+     "label": "Uno por lote",
+     "effect": "La minilección del lote."
+    },
+    {
+     "value": "few",
+     "label": "Dos o tres",
+     "effect": "Los más útiles."
+    }
+   ],
+   "promptFragment": {
+    "one-per-need": "Cada palabra nueva que se confunde o que se falla lleva su «Para entender» (`tip`), sin tope por lote.",
+    "one": "Cada lote escribe un «Para entender»: la minilección del lote.",
+    "few": "Cada lote escribe dos o tres «Para entender», los más útiles."
+   },
+   "enforcedBy": "criterio del agente",
+   "deterministic": false,
+   "answer": "respuestas a las 36 preguntas, 2026-11-30",
+   "step": "5",
+   "rule": "goal «Cómo se le habla»"
+  },
+  {
+   "id": "min-help-panels",
+   "group": "back",
+   "title": "Ningún reverso vacío",
+   "explain": "Toda tarjeta lleva al menos este número de paneles de ayuda bajo la línea.",
+   "type": "number",
+   "default": 2,
+   "value": 2,
+   "unit": "paneles",
+   "min": 0,
+   "promptFragment": {
+    "*": "Toda tarjeta lleva al menos {value} paneles de ayuda bajo la línea; una frase sin propios muestra los de sus palabras más difíciles."
+   },
+   "enforcedBy": "parcial: `spread_mnemonics` (solo mnemotecnias de otras palabras, hasta `SPREAD_MAX`)",
+   "deterministic": false,
+   "step": "7",
+   "rule": "design «Tarjetas» (ningún reverso vacío)"
+  },
+  {
+   "id": "no-line-diagrams",
+   "group": "back",
+   "title": "Sin diagramas de línea",
+   "explain": "Ninguna tarjeta dibuja la franja del día, la escala ni el eje de tiempo; lo que aclaraban va en palabras.",
+   "type": "toggle",
+   "default": true,
+   "value": true,
+   "promptFragment": {
+    "true": "Ninguna tarjeta dibuja diagramas de línea (franja del día, escala, eje de tiempo); lo que aclaran va en las pistas y en un «Para entender».",
+    "false": "Las tarjetas pueden dibujar los diagramas de un grupo."
+   },
+   "enforcedBy": "sin aplicar: `card_fields` dibuja `diagrams_html` (rango 8.6)",
+   "deterministic": false,
+   "step": "7",
+   "rule": "design «Tarjetas» (sin diagramas de línea); goal «Cómo se practican las frases»"
+  },
+  {
+   "id": "no-pronunciation-theory",
+   "group": "back",
+   "title": "Sin teoría de pronunciación",
+   "explain": "Ninguna tarjeta explica una regla de pronunciación; se practica de oído.",
+   "type": "toggle",
+   "default": true,
+   "value": true,
+   "promptFragment": {
+    "true": "Ninguna tarjeta ni reverso explica una regla de pronunciación: se practica de oído.",
+    "false": "Las tarjetas pueden explicar reglas de pronunciación."
+   },
+   "enforcedBy": "`card_fields`, `required_cards`",
+   "deterministic": true,
+   "step": "7",
+   "rule": "goal «El pinyin por delante»"
+  },
+  {
+   "id": "tone-colors",
+   "group": "back",
+   "title": "Colores por tono",
+   "explain": "Cada sílaba y su hanzi, del color de su tono, solo donde se ve su pinyin.",
+   "type": "toggle",
+   "default": true,
+   "value": true,
+   "promptFragment": {
+    "true": "Cada sílaba y su hanzi van del color de su tono donde se ve su pinyin.",
+    "false": "Sin colores por tono."
+   },
+   "enforcedBy": "`tone_color`",
+   "deterministic": true,
+   "step": "10",
+   "rule": "design «Tarjetas» (colores por tono)"
+  },
+  {
+   "id": "mnemonic-every-item",
+   "group": "mnemonics",
+   "title": "Mnemotecnia para todo",
+   "explain": "Cada palabra y carácter nuevo, y cada antiguo que se toca, lleva una mnemotecnia sugerida, genérica y nunca personal.",
+   "type": "toggle",
+   "default": true,
+   "value": true,
+   "promptFragment": {
+    "true": "Cada palabra y carácter nuevo, y cada entrada antigua que el lote toca, sale con una mnemotecnia sugerida, genérica y viva.",
+    "false": "Mnemotecnia solo para los hanzi difíciles."
+   },
+   "enforcedBy": "parcial: `needs_memory` solo avisa de los hanzi difíciles",
+   "deterministic": false,
+   "step": "5, 7",
+   "rule": "design «Comentarios» (mnemotecnia para todo); goal «Cómo se explica un carácter»"
+  },
+  {
+   "id": "tone-in-mnemonic",
+   "group": "mnemonics",
+   "title": "El tono dentro de la mnemotecnia",
+   "explain": "Recordar el tono es lo que más cuesta: la imagen lo mete cuando sale natural.",
+   "type": "choice",
+   "default": "when-natural",
+   "value": "when-natural",
+   "options": [
+    {
+     "value": "when-natural",
+     "label": "Sí, cuando no fuerce",
+     "effect": "La imagen mete el tono si sale natural."
+    },
+    {
+     "value": "failed-tones",
+     "label": "Solo en las que fallas de tono",
+     "effect": "Donde `stats` muestra fallos de tono."
+    },
+    {
+     "value": "no",
+     "label": "No",
+     "effect": "Forma, sonido y sentido."
+    }
+   ],
+   "promptFragment": {
+    "when-natural": "Cada mnemotecnia nueva mete el tono en la imagen (algo que sube, baja, se queda plano o se hunde y rebota) cuando sale natural, sin forzarlo.",
+    "failed-tones": "Solo las mnemotecnias de palabras con fallos de tono (`stats`) meten el tono.",
+    "no": "Las mnemotecnias van sobre la forma, el sonido o el sentido, sin el tono."
+   },
+   "enforcedBy": "criterio del agente",
+   "deterministic": false,
+   "answer": "respuestas a las 36 preguntas, 2026-11-30",
+   "step": "5",
+   "rule": "goal «Cómo se explica un carácter»"
+  },
+  {
+   "id": "mnemonic-and-origin",
+   "group": "mnemonics",
+   "title": "Mnemotecnia y origen del carácter",
+   "explain": "La mnemotecnia primero; el origen, en una línea, solo cuando de verdad ayuda. Un «ayuda fonética» a secas no ayuda: se omite.",
+   "type": "choice",
+   "default": "both-one-line",
+   "value": "both-if-helps",
+   "options": [
+    {
+     "value": "both-one-line",
+     "label": "Las dos, el origen en una línea",
+     "effect": "Mnemotecnia primero; el origen comprobado, si ayuda."
+    },
+    {
+     "value": "both-if-helps",
+     "label": "Las dos, el origen solo si de verdad ayuda",
+     "effect": "Un «ayuda fonética» a secas se omite."
+    },
+    {
+     "value": "mnemonic-only",
+     "label": "Solo la mnemotecnia",
+     "effect": "El origen, en el cuaderno y la web."
+    },
+    {
+     "value": "origin-if-helps",
+     "label": "El origen si ayuda",
+     "effect": "Si el origen ayuda, solo él."
+    }
+   ],
+   "promptFragment": {
+    "both-one-line": "La mnemotecnia primero; si el origen está comprobado y ayuda, una línea con él.",
+    "both-if-helps": "En la tarjeta, la mnemotecnia primero; el origen del carácter, en una línea, solo si está comprobado y de verdad ayuda a recordarlo. Una etiqueta sin contenido (un «ayuda fonética» a secas) no ayuda: se omite.",
+    "mnemonic-only": "En la tarjeta, solo la mnemotecnia; el origen queda en el cuaderno y la web.",
+    "origin-if-helps": "Si el origen ayuda a recordar, solo el origen; si no, la mnemotecnia."
+   },
+   "enforcedBy": "character_lines (own_memory); la línea de origen con mnemotecnia, pendiente",
+   "deterministic": false,
+   "answer": "respuestas a las 36 preguntas, 2026-11-30",
+   "step": "7",
+   "rule": "goal «Cómo se practican las frases» (el reverso)"
+  },
+  {
+   "id": "mnemonic-museum-link",
+   "group": "mnemonics",
+   "title": "Mnemotecnia enlazada al museo",
+   "explain": "El título de cada panel de mnemotecnia enlaza al museo de la web y acaba con «Ver en el museo»; el panel entero no es un enlace, para poder seleccionar el texto.",
+   "type": "toggle",
+   "default": true,
+   "value": true,
+   "promptFragment": {
+    "true": "Cada panel de mnemotecnia enlaza al museo de mnemotecnias de la web (#museo=<hanzi>).",
+    "false": "Los paneles de mnemotecnia no llevan enlace."
+   },
+   "enforcedBy": "`museum_note`, `museum_link`, `character_lines` (`MUSEUM_URL`)",
+   "deterministic": true,
+   "step": "7",
+   "rule": "design «Tarjetas» (reverso por importancia)"
+  },
+  {
+   "id": "lessons",
+   "group": "lessons",
+   "title": "Libro de lecciones",
+   "explain": "Las ideas del chino que no se traducen palabra por palabra, como un libro de texto ordenado por nivel HSK. Cada lote cuelga lo nuevo de una lección o abre una.",
+   "type": "toggle",
+   "default": true,
+   "value": true,
+   "promptFragment": {
+    "true": "Cada estructura, grupo o matiz nuevo se cuelga de una lección de 3-data/lessons.yaml o abre una nueva en la unidad y el apartado de su tipo; primero se amplía, luego se crea.",
+    "false": "Las lecciones no se tocan en el lote."
+   },
+   "enforcedBy": "`load_lessons`, `validate_lessons`, `lesson_book`, `export_lessons` (exportación: `lessons`, `lessonIndex`, `counts.lessons`)",
+   "deterministic": false,
+   "step": "8b",
+   "rule": "design «Lecciones»; design «Flujo», paso 8b"
+  },
+  {
+   "id": "lesson-practice",
+   "group": "lessons",
+   "title": "Cada lección, practicada",
+   "explain": "Toda lección tiene al menos una tarjeta especial (calco, matiz, construir, comprensión) que la practica.",
+   "type": "toggle",
+   "default": true,
+   "value": true,
+   "promptFragment": {
+    "true": "Las tarjetas especiales nuevas se escriben contra una lección, y las lecciones sin práctica que `check` señala son las primeras candidatas.",
+    "false": "Las tarjetas especiales no miran las lecciones."
+   },
+   "enforcedBy": "`check` avisa (`validate_lessons`); criterio al escribirlas",
+   "deterministic": false,
+   "step": "7, 8b",
+   "rule": "design «Lecciones»; design «Flujo», paso 8b"
+  },
+  {
+   "id": "lessons-balance",
+   "group": "lessons",
+   "title": "Lecciones anidadas y equilibradas",
+   "explain": "Unidad › apartado › lección, por tipo de idea y por nivel, sin unidades desbocadas ni apartados de una lección.",
+   "type": "toggle",
+   "default": true,
+   "value": true,
+   "promptFragment": {
+    "true": "Una lección nueva va donde le toca por nivel y por tipo, y en un apartado; si `check` avisa de desequilibrio, el lote mueve o parte apartados y unidades y lo apunta en la ficha de control.",
+    "false": "Las lecciones se colocan sin mirar el equilibrio."
+   },
+   "enforcedBy": "`lessons_balance` (avisos en `check`); el reparto, criterio",
+   "deterministic": false,
+   "step": "8b, 9",
+   "rule": "design «Lecciones»; design «Flujo», paso 8b"
+  },
+  {
+   "id": "lesson-panel",
+   "group": "lessons",
+   "title": "Panel «Lección» en el reverso",
+   "explain": "Una tarjeta que comparte algo con una lección lleva su título, su idea y el enlace a la lección entera en la web.",
+   "type": "toggle",
+   "default": true,
+   "value": true,
+   "promptFragment": {
+    "true": "El reverso de cada tarjeta lleva el panel «Lección» de la lección más concreta con la que comparte algo.",
+    "false": "Sin panel de lección."
+   },
+   "enforcedBy": "`card_lesson`, `lesson_panel`, `card_fields` (`LESSON_URL`)",
+   "deterministic": true,
+   "step": "7",
+   "rule": "design «Tarjetas» (reverso por importancia); design «Lecciones»"
+  },
+  {
+   "id": "tts-doubt",
+   "group": "audio",
+   "title": "Si no se puede comprobar cómo lee la voz",
+   "explain": "Un polífono o una sílaba suelta que la voz podría leer mal.",
+   "type": "choice",
+   "default": "fix-and-go",
+   "value": "fix-and-go",
+   "options": [
+    {
+     "value": "fix-and-go",
+     "label": "Fijar la lectura y seguir",
+     "effect": "Con `tts`; si suena mal, se corrige por el chat."
+    },
+    {
+     "value": "avoid-single",
+     "label": "Evitar sílabas sueltas",
+     "effect": "Audio siempre dentro de una palabra o frase."
+    },
+    {
+     "value": "list-in-sheet",
+     "label": "Listarlo en la ficha",
+     "effect": "La ficha dice qué escuchar."
+    }
+   ],
+   "promptFragment": {
+    "fix-and-go": "Si no se puede comprobar cómo lee la voz una sílaba, se fija su lectura con `tts` y se da por buena; si el que aprende oye algo mal, lo dice por el chat con el código de la tarjeta.",
+    "avoid-single": "El audio de una sílaba dudosa va siempre dentro de una palabra o una frase.",
+    "list-in-sheet": "La ficha de control lista los audios que conviene escuchar."
+   },
+   "enforcedBy": "tts_readings, tts_signature; la elección, criterio",
+   "deterministic": false,
+   "answer": "respuestas a las 36 preguntas, 2026-11-30",
+   "step": "10",
+   "rule": "design «Audio»"
+  },
+  {
+   "id": "class-first-order",
+   "group": "new-order",
+   "title": "Lo de clase primero, por dos colas",
+   "explain": "Lo de clase sale antes que todo, por dos colas: 7 de cada 10 de la clase más reciente hacia atrás, 3 de la más antigua hacia delante.",
+   "type": "toggle",
+   "default": true,
+   "value": true,
+   "promptFragment": {
+    "true": "Lo de clase sale primero, por dos colas (7 de cada 10 de la clase más reciente hacia atrás, 3 de la más antigua hacia delante).",
+    "false": "Lo de clase no tiene prioridad."
+   },
+   "enforcedBy": "`class_queues`, `new_card_order`, `CLASS_RECENT_SHARE`; sin interruptor: siempre encendido",
+   "deterministic": true,
+   "step": "10",
+   "rule": "goal «Qué entra y qué sale primero»; design «Niveles»"
+  },
+  {
+   "id": "source-order",
+   "group": "new-order",
+   "title": "Qué sale antes: el orden de las fuentes",
+   "explain": "Arrastra para ordenar qué sale antes entre las nuevas. Es indicativo, no 100 % determinista: dentro de cada tramo manda el nivel, se mezclan las habilidades y una tarjeta nunca sale antes que lo que enseña.",
+   "type": "order",
+   "default": [
+    "class",
+    "own-notes",
+    "agent"
+   ],
+   "value": [
+    "class",
+    "own-notes",
+    "agent"
+   ],
+   "items": [
+    {
+     "value": "class",
+     "label": "Lo de clase",
+     "effect": "Lo que marcas «clase»."
+    },
+    {
+     "value": "own-notes",
+     "label": "Tus notas",
+     "effect": "Lo demás que escribes o pegas en el chat."
+    },
+    {
+     "value": "agent",
+     "label": "Lo que añade el agente",
+     "effect": "Frecuencia, huecos temáticos y el orden por hanzi."
+    }
+   ],
+   "promptFragment": {
+    "*": "Orden indicativo de las nuevas, por fuente: {items}. Cada tramo sale mezclado y, dentro, por nivel; no es estricto: lo que una tarjeta enseña sale antes que ella."
+   },
+   "enforcedBy": "pendiente: new_card_order solo separa clase y el resto",
+   "deterministic": false,
+   "answer": "respuestas a las 36 preguntas, 2026-11-30",
+   "step": "10",
+   "rule": "goal «Qué entra y qué sale primero»"
+  },
+  {
+   "id": "linked-to-class",
+   "group": "new-order",
+   "title": "Lo que preguntas sobre una palabra de clase",
+   "explain": "Si sale con esa clase o por su nivel.",
+   "type": "choice",
+   "default": "recent-class",
+   "value": "recent-class",
+   "options": [
+    {
+     "value": "recent-class",
+     "label": "Sí, si la clase es reciente",
+     "effect": "De las dos últimas semanas, con ella; si no, por su nivel."
+    },
+    {
+     "value": "always",
+     "label": "Siempre",
+     "effect": "Con su clase."
+    },
+    {
+     "value": "no",
+     "label": "No",
+     "effect": "Por su nivel."
+    }
+   ],
+   "promptFragment": {
+    "recent-class": "Lo que el que aprende pregunta sobre una palabra de una clase de las dos últimas semanas sale con esa clase (`source.with_class`); si la clase es más antigua, va por su nivel.",
+    "always": "Lo que pregunta sobre una palabra de clase sale siempre con esa clase.",
+    "no": "Lo que pregunta sobre una palabra de clase va por su nivel."
+   },
+   "enforcedBy": "source.with_class (class_queues); la elección, criterio",
+   "deterministic": false,
+   "answer": "respuestas a las 36 preguntas, 2026-11-30",
+   "step": "10",
+   "rule": "goal «Qué entra y qué sale primero»"
+  },
+  {
+   "id": "interleave-by-skill",
+   "group": "new-order",
+   "title": "Siempre mezclado",
+   "explain": "Cualquier tramo de nuevas trae oír, decir, leer y contrastes, en proporción, y la pronunciación repartida.",
+   "type": "toggle",
+   "default": true,
+   "value": true,
+   "promptFragment": {
+    "true": "Las nuevas salen mezcladas por habilidad (oír, decir, leer, contrastes) y con la pronunciación repartida.",
+    "false": "Las nuevas salen agrupadas por tipo."
+   },
+   "enforcedBy": "`interleave_streams`, `SKILL_TARGETS`, `STREAM_WEIGHT`, `PRON_SHARE`",
+   "deterministic": true,
+   "step": "10",
+   "rule": "goal «Cuánto y en qué proporción»; design «Anki»"
+  },
+  {
+   "id": "stage-gap",
+   "group": "new-order",
+   "title": "Un día entre pasos",
+   "explain": "Los pasos de una misma palabra (leer, oír, tonos, decir), y dos contrastes de un mismo grupo, separados por este número de nuevas.",
+   "type": "number",
+   "default": 30,
+   "value": 30,
+   "unit": "nuevas",
+   "min": 0,
+   "promptFragment": {
+    "*": "Los pasos de una misma palabra, y dos contrastes de un mismo grupo, salen separados por {value} nuevas."
+   },
+   "enforcedBy": "`STAGE_GAP`",
+   "deterministic": true,
+   "step": "10",
+   "rule": "design «Anki»"
+  },
+  {
+   "id": "context-before-card",
+   "group": "new-order",
+   "title": "Lo que se ve, antes que la tarjeta",
+   "explain": "Una tarjeta no sale antes que las palabras que enseña escritas en el anverso.",
+   "type": "toggle",
+   "default": true,
+   "value": true,
+   "promptFragment": {
+    "true": "Una tarjeta no sale antes que las palabras que muestra escritas en el anverso.",
+    "false": "Sin esa restricción."
+   },
+   "enforcedBy": "`shown_context`, `context_first`",
+   "deterministic": true,
+   "step": "10",
+   "rule": "design «Anki»"
+  },
+  {
+   "id": "attic",
+   "group": "attic",
+   "title": "Desván",
+   "explain": "Lo que no entra pero merece guardarse espera con sus notas y entra cuando algo lo despierta.",
+   "type": "toggle",
+   "default": true,
+   "value": true,
+   "promptFragment": {
+    "true": "Lo que no entra pero merece guardarse va al desván (3-data/attic.yaml) con su contexto y entra cuando algo lo despierta (`attic <lote>`).",
+    "false": "Lo que no entra se descarta."
+   },
+   "enforcedBy": "`attic_awake`, `check`, `close-batch`",
+   "deterministic": true,
+   "step": "3",
+   "rule": "design «Desván»"
+  },
+  {
+   "id": "class-low-utility",
+   "group": "attic",
+   "title": "Lo de clase poco útil",
+   "explain": "Unidades raras, palabras de nicho o de las consignas.",
+   "type": "choice",
+   "default": "attic",
+   "value": "attic",
+   "options": [
+    {
+     "value": "attic",
+     "label": "Al desván, por poco útil",
+     "effect": "Entra si vuelve a salir en clase o en tus notas."
+    },
+    {
+     "value": "hear",
+     "label": "Entra para oír",
+     "effect": "Con lo mínimo."
+    },
+    {
+     "value": "always",
+     "label": "Entra como todo lo de clase",
+     "effect": "Lo de clase entra siempre."
+    }
+   ],
+   "promptFragment": {
+    "attic": "Lo de clase poco útil (unidades raras, palabras de nicho o de las consignas) va al desván con el motivo «poco útil» y entra si vuelve a salir en clase o en sus notas.",
+    "hear": "Lo de clase poco útil entra para oír, con lo mínimo.",
+    "always": "Lo de clase entra siempre, sea útil o no."
+   },
+   "enforcedBy": "criterio del agente",
+   "deterministic": false,
+   "answer": "respuestas a las 36 preguntas, 2026-11-30",
+   "step": "3",
+   "rule": "goal «Filtro de lo que entra»; design «Desván»"
+  },
+  {
+   "id": "attic-snooze",
+   "group": "attic",
+   "title": "Lo que despierta y se aplaza otra vez",
+   "explain": "Cuántas veces puede aplazarse algo del desván que despierta.",
+   "type": "choice",
+   "default": "third-hear",
+   "value": "third-hear",
+   "options": [
+    {
+     "value": "third-hear",
+     "label": "A la tercera, entra para oír",
+     "effect": "La tercera vez que despierta entra."
+    },
+    {
+     "value": "until-class",
+     "label": "Hasta que salga en clase o en tus notas",
+     "effect": "Sigue esperando."
+    },
+    {
+     "value": "third-out",
+     "label": "A la tercera, fuera",
+     "effect": "Se descarta con su motivo."
+    }
+   ],
+   "promptFragment": {
+    "third-hear": "Lo que despierta del desván y ya se aplazó dos veces (`snooze`) entra a la tercera, al menos para oír.",
+    "until-class": "Lo que despierta puede seguir aplazándose hasta que salga en clase o en sus notas.",
+    "third-out": "Lo que despierta por tercera vez sin entrar se descarta con su motivo."
+   },
+   "enforcedBy": "pendiente: attic_awake no cuenta los aplazamientos",
+   "deterministic": false,
+   "answer": "respuestas a las 36 preguntas, 2026-11-30",
+   "step": "3",
+   "rule": "design «Desván»"
+  },
+  {
+   "id": "no-questions",
+   "group": "corrections",
+   "title": "Sin preguntas",
+   "explain": "Lo ambiguo se decide con los criterios escritos y la elección queda en la ficha de control; nunca se pregunta al que aprende.",
+   "type": "toggle",
+   "default": true,
+   "value": true,
+   "promptFragment": {
+    "true": "No se pregunta nada al que aprende: lo ambiguo se decide con los criterios escritos y cada elección no obvia queda en la ficha de control.",
+    "false": "Lo ambiguo se pregunta en el review."
+   },
+   "enforcedBy": "criterio; sin aplicar en el código (`write_review_doc` y `review_rules` aún hacen y exigen el review con «Sine qua non» y líneas «>»)",
+   "deterministic": false,
+   "step": "2–9",
+   "rule": "design «Flujo», paso 6; goal «Cómo se le habla»"
+  },
+  {
+   "id": "control-sheet",
+   "group": "corrections",
+   "title": "Ficha de control",
+   "explain": "Al cerrar, una hoja seca con sus apartados fijos, en lugar del review.",
+   "type": "toggle",
+   "default": true,
+   "value": true,
+   "promptFragment": {
+    "true": "Al cerrar, 2-digests/control-<lote>.md con sus seis apartados fijos y sin líneas para contestar.",
+    "false": "Al cerrar, el review con «Sine qua non»."
+   },
+   "enforcedBy": "sin aplicar (el código escribe y comprueba `1-inbox/review-<lote>.md`)",
+   "deterministic": false,
+   "step": "9, 11",
+   "rule": "design «Log, ficha de control y estado»"
+  },
+  {
+   "id": "corrections-via-chat",
+   "group": "corrections",
+   "title": "Correcciones por el chat",
+   "explain": "Un código de tarjeta (#K7Q2M) con un comentario en el grupo de chino es una corrección que el lote aplica, al nivel que la resuelve.",
+   "type": "toggle",
+   "default": true,
+   "value": true,
+   "promptFragment": {
+    "true": "Un código de tarjeta con un comentario en el chat es una corrección: se aplica al nivel que la resuelve (`lookup #código`).",
+    "false": "Las correcciones llegan solo por el review."
+   },
+   "enforcedBy": "criterio; `lookup #código` (`card_code`, `cmd_lookup`)",
+   "deterministic": false,
+   "step": "2",
+   "rule": "design «Flujo», paso 2"
+  },
+  {
+   "id": "type-wide-fix",
+   "group": "corrections",
+   "title": "Una corrección que vale para todo un tipo",
+   "explain": "Si el fallo de una tarjeta es de todo su tipo, se arreglan todas.",
+   "type": "choice",
+   "default": "all-if-no-code",
+   "value": "all-if-no-code",
+   "options": [
+    {
+     "value": "all-if-no-code",
+     "label": "Todas, si no pide código",
+     "effect": "En los datos, todas en ese lote; si pide código, esa y el resto en la sesión de trabajo."
+    },
+    {
+     "value": "only-that",
+     "label": "Solo esa",
+     "effect": "El arreglo general espera."
+    }
+   ],
+   "promptFragment": {
+    "all-if-no-code": "Si una corrección vale para todo un tipo de tarjeta y se arregla en los datos, se arreglan todas las del tipo en ese mismo lote; si pide código, esa tarjeta ahora y el resto en la siguiente sesión de trabajo.",
+    "only-that": "Se arregla solo la tarjeta señalada; el arreglo general espera a una sesión de trabajo."
+   },
+   "enforcedBy": "criterio del agente",
+   "deterministic": false,
+   "answer": "respuestas a las 36 preguntas, 2026-11-30",
+   "step": "2",
+   "rule": "design «Flujo», paso 2; goal «El sistema se ajusta»"
+  },
+  {
+   "id": "norm-requests",
+   "group": "corrections",
+   "title": "Una norma nueva pedida en el chat",
+   "explain": "Desde cuándo vale.",
+   "type": "choice",
+   "default": "from-batch-if-no-code",
+   "value": "from-batch-if-no-code",
+   "options": [
+    {
+     "value": "from-batch-if-no-code",
+     "label": "Desde ese lote, si no pide código",
+     "effect": "Una norma de contenido se escribe y se aplica ya."
+    },
+    {
+     "value": "work-session",
+     "label": "Siempre en una sesión aparte",
+     "effect": "El lote solo la apunta."
+    }
+   ],
+   "promptFragment": {
+    "from-batch-if-no-code": "Una norma de contenido pedida en el chat (cómo se escriben frases, ejemplos o paneles) se escribe en su documento, con su entrada en docs/decisions.md, y se aplica en ese mismo lote; la que pide código, en la siguiente sesión de trabajo.",
+    "work-session": "Toda norma nueva espera a una sesión de trabajo; el lote la apunta en la ficha."
+   },
+   "enforcedBy": "criterio del agente",
+   "deterministic": false,
+   "answer": "respuestas a las 36 preguntas, 2026-11-30",
+   "step": "2",
+   "rule": "design «Flujo», paso 2; goal «El sistema se ajusta»"
+  },
+  {
+   "id": "queue-warning",
+   "group": "pace",
+   "title": "La cola de nuevas de su nivel",
+   "explain": "Cuándo es un aviso. Hoy, solo una cifra.",
+   "type": "choice",
+   "default": "figure-only",
+   "value": "figure-only",
+   "options": [
+    {
+     "value": "figure-only",
+     "label": "Nunca: solo una cifra",
+     "effect": "Sale en «Cifras»; no frena nada."
+    },
+    {
+     "value": "warn-120",
+     "label": "Aviso por encima de 120 días",
+     "effect": "En «Lo que de verdad importa»."
+    },
+    {
+     "value": "brake-60",
+     "label": "Por encima de 60, y frenar",
+     "effect": "Deja de entrar lo que no es de clase ni suyo."
+    }
+   ],
+   "promptFragment": {
+    "figure-only": "La cola de nuevas del nivel sale como cifra en «Cifras» de la ficha; no es un aviso ni frena nada.",
+    "warn-120": "Una cola de más de 120 días es un aviso en «Lo que de verdad importa».",
+    "brake-60": "Por encima de 60 días de cola, aviso y deja de entrar lo que no es de clase ni de sus notas."
+   },
+   "enforcedBy": "QUEUE_DAYS_MAX, balance_report (hoy avisa desde 21 días: pendiente)",
+   "deterministic": false,
+   "answer": "respuestas a las 36 preguntas, 2026-11-30",
+   "step": "9",
+   "rule": "goal «Cuánto y en qué proporción»; design «Log, ficha de control y estado»"
+  },
+  {
+   "id": "pace-advice",
+   "group": "pace",
+   "title": "Consejo de cuántas nuevas abrir al día",
+   "explain": "El ritmo es cosa del que aprende.",
+   "type": "choice",
+   "default": "on-change",
+   "value": "never",
+   "options": [
+    {
+     "value": "on-change",
+     "label": "Solo si cambia algo",
+     "effect": "Una vez, cuando el ritmo cambie mucho."
+    },
+    {
+     "value": "every-batch",
+     "label": "Cada lote",
+     "effect": "Como antes."
+    },
+    {
+     "value": "never",
+     "label": "Nunca",
+     "effect": "El ritmo es cosa suya."
+    }
+   ],
+   "promptFragment": {
+    "on-change": "El seguimiento aconseja el número de nuevas al día solo cuando el ritmo cambia mucho.",
+    "every-batch": "El seguimiento aconseja el número de nuevas al día en cada lote.",
+    "never": "El seguimiento no aconseja cuántas nuevas abrir al día: el ritmo es cosa del que aprende."
+   },
+   "enforcedBy": "criterio del agente",
+   "deterministic": false,
+   "answer": "respuestas a las 36 preguntas, 2026-11-30",
+   "step": "9",
+   "rule": "goal «Seguimiento»; design «Seguimiento»"
+  },
+  {
+   "id": "media-maintenance",
+   "group": "pace",
+   "title": "Borrar los audios que ya no usa nada",
+   "explain": "Cada `MAINTENANCE_EVERY` lotes.",
+   "type": "choice",
+   "default": "agent-does",
+   "value": "agent-does",
+   "options": [
+    {
+     "value": "agent-does",
+     "label": "Sí, lo hace el agente",
+     "effect": "Comprobar multimedia y borrar lo no usado, sincronizando antes y después."
+    },
+    {
+     "value": "remind",
+     "label": "Recordármelo",
+     "effect": "En «Lo que de verdad importa»."
+    },
+    {
+     "value": "no",
+     "label": "No hace falta",
+     "effect": "Se deja."
+    }
+   ],
+   "promptFragment": {
+    "agent-does": "Cada MAINTENANCE_EVERY lotes, el agente, desde Anki en el PC y con el móvil sincronizado, sincroniza, hace «Comprobar multimedia» y borra solo lo que nada usa en toda la colección, y vuelve a sincronizar; la ficha lo dice.",
+    "remind": "Cada MAINTENANCE_EVERY lotes, la ficha recuerda el mantenimiento en «Lo que de verdad importa».",
+    "no": "El mantenimiento de multimedia no se hace."
+   },
+   "enforcedBy": "MAINTENANCE_EVERY; la acción, criterio",
+   "deterministic": false,
+   "answer": "respuestas a las 36 preguntas, 2026-11-30",
+   "step": "10b",
+   "rule": "owner «Mantenimiento»"
+  },
+  {
+   "id": "fsrs-optimize",
+   "group": "pace",
+   "title": "Optimizar FSRS",
+   "explain": "Cada 10 lotes.",
+   "type": "choice",
+   "default": "agent-does",
+   "value": "agent-does",
+   "options": [
+    {
+     "value": "agent-does",
+     "label": "Sí, lo hace el agente",
+     "effect": "«Optimize Current Preset» solo en el preset del mazo, sin reprogramar."
+    },
+    {
+     "value": "remind",
+     "label": "Recordármelo",
+     "effect": "En la ficha."
+    }
+   ],
+   "promptFragment": {
+    "agent-does": "Cada 10 lotes, con el móvil sincronizado, el agente optimiza FSRS solo en el preset del mazo («Optimize Current Preset», sin reprogramar) y la ficha lo dice; el preset «Default» no se toca.",
+    "remind": "Cada 10 lotes, la ficha recuerda optimizar FSRS."
+   },
+   "enforcedBy": "criterio del agente",
+   "deterministic": false,
+   "answer": "respuestas a las 36 preguntas, 2026-11-30",
+   "step": "10b",
+   "rule": "owner «Decisiones» (FSRS)"
+  },
+  {
+   "id": "progress-snapshot",
+   "group": "progress",
+   "title": "Foto y copia antes de importar",
+   "explain": "`push` fotografía la programación de cada tarjeta y guarda una copia antes de importar, y revisa el .apkg.",
+   "type": "toggle",
+   "default": true,
+   "value": true,
+   "promptFragment": {
+    "true": "`push` fotografía el progreso y guarda una copia antes de importar, y se para si el .apkg cambiaría GUIDs o tipos de nota.",
+    "false": "`push` importa sin foto ni copia."
+   },
+   "enforcedBy": "`progress_snapshot`, `backup_collection`, `import_preflight`; `push --dry-run` lo simula sin tocar Anki",
+   "deterministic": true,
+   "step": "10",
+   "rule": "design «Lotes disruptivos»"
+  },
+  {
+   "id": "auto-restore",
+   "group": "progress",
+   "title": "Restaurar lo que se pierda",
+   "explain": "Antes de sincronizar, `push` compara con la foto y devuelve su programación a lo que la perdió.",
+   "type": "toggle",
+   "default": true,
+   "value": true,
+   "promptFragment": {
+    "true": "Antes de sincronizar, `push` restaura la programación de lo que la perdió al importar.",
+    "false": "Sin restauración automática."
+   },
+   "enforcedBy": "`progress_regressions`, `restore_progress`",
+   "deterministic": true,
+   "step": "10",
+   "rule": "design «Lotes disruptivos»"
+  },
+  {
+   "id": "stop-before-sync-if-lost",
+   "group": "progress",
+   "title": "No sincronizar si algo no vuelve",
+   "explain": "Si una tarjeta no recupera su programación, `push` se para sin sincronizar y la ficha lo pone en «Lo que de verdad importa».",
+   "type": "toggle",
+   "default": true,
+   "value": true,
+   "promptFragment": {
+    "true": "Si una tarjeta no recupera su programación, `push` se para sin sincronizar y la ficha lo dice en «Lo que de verdad importa».",
+    "false": "`push` sincroniza aunque se pierda algo."
+   },
+   "enforcedBy": "`progress_kept`",
+   "deterministic": true,
+   "step": "10",
+   "rule": "design «Lotes disruptivos»; design «Log, ficha de control y estado»"
+  },
+  {
+   "id": "full-sync-choose-download",
+   "group": "progress",
+   "title": "Sincronización completa: qué dirección",
+   "explain": "Si Anki pide una sincronización completa.",
+   "type": "choice",
+   "default": "download",
+   "value": "download",
+   "options": [
+    {
+     "value": "download",
+     "label": "Descargar de AnkiWeb",
+     "effect": "Salvo que se sepa que el dispositivo tiene lo más nuevo."
+    },
+    {
+     "value": "ask",
+     "label": "Pararse",
+     "effect": "No se elige: la ficha lo dice."
+    }
+   ],
+   "promptFragment": {
+    "download": "Si Anki pide una sincronización completa, se descarga de AnkiWeb, salvo que se sepa que este dispositivo tiene lo más nuevo.",
+    "ask": "Si Anki pide una sincronización completa, no se elige dirección: se para y la ficha lo dice."
+   },
+   "enforcedBy": "criterio (el código no elige la dirección: `import_preflight` se para antes de un cambio de esquema que la provocaría)",
+   "deterministic": false,
+   "step": "10",
+   "rule": "owner «Sincronizar sin perder nada»"
+  },
+  {
+   "id": "retire-studied",
+   "group": "progress",
+   "title": "Tarjetas estudiadas que una norma deja sobrantes",
+   "explain": "Lo estudiado nunca se borra: se conserva y se mejora en su sitio; lo dañino que no se puede arreglar se suspende.",
+   "type": "choice",
+   "default": "keep-improve-suspend",
+   "value": "keep-improve-suspend",
+   "options": [
+    {
+     "value": "keep-improve-suspend",
+     "label": "Se quedan y se mejoran; lo dañino, suspendido",
+     "effect": "Solo se retiran las que no tienen repasos; las estudiadas se mejoran en su sitio y, si no tienen arreglo y estorban, se suspenden."
+    },
+    {
+     "value": "retire-not-class",
+     "label": "Sí, salvo las de clase",
+     "effect": "Se retiran aunque tengan repasos."
+    }
+   ],
+   "promptFragment": {
+    "keep-improve-suspend": "Una norma que deja sobrantes retira solo las tarjetas sin repasos (`push --prune`, `orphans`). Las estudiadas se quedan y se mejoran en su sitio (mismo ID, contenido arreglado); si una es dañina y no tiene arreglo, se suspende en Anki, nunca se borra. La ficha dice cuántas de cada.",
+    "retire-not-class": "Las tarjetas sobrantes se retiran aunque tengan repasos, menos las de clase, con foto del progreso antes."
+   },
+   "enforcedBy": "orphans, push --prune (no borra lo estudiado); suspender, criterio",
+   "deterministic": false,
+   "answer": "respuestas a las 36 preguntas, 2026-11-30",
+   "step": "10",
+   "rule": "design «Lotes disruptivos»"
+  }
+ ]
+}
