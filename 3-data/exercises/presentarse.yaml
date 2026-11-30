@@ -1155,7 +1155,7 @@ exercises:
     prompt: {text: 'Dilo en chino, en voz alta y de dos formas: «¿De qué país eres?»'}
     answer: {meaning: '¿De qué país eres?'}
     comments:
-      - {kind: usage, private: false, date: '2026-10-26', text: '你是哪国人？ es la forma corriente al hablar; 你是哪个国家的人？ dice lo mismo con la palabra entera 国家, y 你来自哪个国家？ suena algo más formal.'}
+      - {by: agent, kind: usage, private: false, date: '2026-10-26', text: '你是哪国人？ es la forma corriente al hablar; 你是哪个国家的人？ dice lo mismo con la palabra entera 国家, y 你来自哪个国家？ suena algo más formal.'}
   - id: x.produce.wo-zai-xibanya
     added: 2026-10-01
     lang: es
@@ -1201,7 +1201,7 @@ exercises:
     prompt: {text: 'Dilo en chino, en voz alta: «Estoy estudiando chino.»'}
     answer: {meaning: Estoy estudiando chino.}
     comments:
-      - {kind: usage, private: false, date: '2026-10-26', text: 'Al hablar se dice más 中文; 汉语 es la palabra de los libros, las clases y el examen del HSK.'}
+      - {by: agent, kind: usage, private: false, date: '2026-10-26', text: 'Al hablar se dice más 中文; 汉语 es la palabra de los libros, las clases y el examen del HSK.'}
   - id: x.nuance.hui-uses
     added: 2026-10-01
     lang: es
@@ -1806,7 +1806,7 @@ exercises:
     prompt: {text: 'Dilo en chino, en voz alta: «¿Cuántos años crees que tiene?»'}
     answer: {meaning: '¿Cuántos años crees que tiene?'}
     comments:
-      - {date: '2026-10-31', kind: note, private: false, text: 'Por escrito, 他 si es un hombre y 她 si es una mujer; al decirlo suenan igual, tā.'}
+      - {by: agent, date: '2026-10-31', kind: note, private: false, text: 'Por escrito, 他 si es un hombre y 她 si es una mujer; al decirlo suenan igual, tā.'}
   - id: x.listen.wo-juede-ta-sishi-sui-zuoyou
     added: 2026-10-06
     lang: es
@@ -2216,7 +2216,7 @@ exercises:
     prompt: {text: '¿Cómo se dice «país»? Escribe el pinyin.'}
     answer: {typed: guo2 jia1, hanzi: 国家, pinyin: guójiā, meaning: país, accept: [guo2]}
     comments:
-      - {kind: linguistic, private: false, date: '2026-10-26', text: 'Suelto, «país» es 国家: 中国是一个很大的国家. 国 casi nunca va solo: vive dentro de nombres y expresiones, como 中国, 美国 o 哪国人.'}
+      - {by: agent, kind: linguistic, private: false, date: '2026-10-26', text: 'Suelto, «país» es 国家: 中国是一个很大的国家. 国 casi nunca va solo: vive dentro de nombres y expresiones, como 中国, 美国 o 哪国人.'}
   - id: x.read.guojia
     added: 2026-10-16
     lang: es
@@ -2977,7 +2977,7 @@ exercises:
     prompt: {text: 'Dilo en chino, en voz alta: «¿Cuántos años tienes?»'}
     answer: {meaning: '¿Cuántos años tienes?'}
     comments:
-      - {kind: linguistic, private: false, date: '2026-10-26', text: 'Con 了 suena más natural: pregunta la edad a la que ha llegado ahora, sin hablar del pasado. 你多大？ también se entiende y es correcto.', original: 'El 了 (le) presenta la edad como algo que se ha alcanzado hasta ahora. […] Puedes quitarlo: 你父母多大？ se entiende y es correcto. Con 了, la pregunta suele sonar más natural y completa.'}
+      - {by: yago, kind: linguistic, private: false, date: '2026-10-26', text: 'Con 了 suena más natural: pregunta la edad a la que ha llegado ahora, sin hablar del pasado. 你多大？ también se entiende y es correcto.', original: 'El 了 (le) presenta la edad como algo que se ha alcanzado hasta ahora. […] Puedes quitarlo: 你父母多大？ se entiende y es correcto. Con 了, la pregunta suele sonar más natural y completa.'}
   - id: x.choice.age-adult
     added: '2026-10-16'
     lang: es
@@ -3442,7 +3442,7 @@ exercises:
     prompt: {text: '¿哪 o 哪个? Completa en pinyin: «¿Qué día vienes?»'}
     answer: {typed: na3, hanzi: 哪, pinyin: nǎ, meaning: 'qué, cuál: 哪天, sin 个, como 一天'}
     comments:
-      - {date: '2026-11-23', kind: note, private: false, text: 'También vale 你什么时候来？ «¿cuándo vienes?», más general: 哪天 pregunta el día.'}
+      - {by: agent, date: '2026-11-23', kind: note, private: false, text: 'También vale 你什么时候来？ «¿cuándo vienes?», más general: 哪天 pregunta el día.'}
   - id: x.cloze.dou.shenme
     added: '2026-10-26'
     lang: es

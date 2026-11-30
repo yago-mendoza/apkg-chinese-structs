@@ -14,7 +14,7 @@ entries:
     contrast: {right: s.ta-hen-gao, wrong: '他是高。', why: {es: '«Es alto» lleva «es» en español; en chino el adjetivo no lleva 是, sino 很.', en: '"He is tall": a Chinese adjective takes 很, not 是.'}}
     source: {origin: review, batch: 002-2026-09-29-clima-apellidos-y-caracteres, date: '2026-09-29'}
     comments:
-      - {kind: note, private: false, date: '2026-09-29', text: 'Tu error típico: 他是高 no se dice; 他很高.'}
+      - {by: agent, kind: note, private: false, date: '2026-09-29', text: 'Tu error típico: 他是高 no se dice; 他很高.'}
   - id: st.bu-adj
     kind: structure
     use: say
@@ -375,7 +375,7 @@ entries:
     contrast: {right: s.wo-ershisan-sui, wrong: '我是二十三岁。', why: {es: '«Tengo 23 años» no lleva verbo en chino: la edad hace de predicado sin 是.', en: 'Age is the predicate itself, without 是.'}}
     source: {origin: class, batch: 006-2026-10-06-edad-numeros-y-familia, file: diapositivas 2026-10-06, date: '2026-10-06'}
     comments:
-      - {kind: linguistic, private: false, date: '2026-10-16', text: 'Persona, cifra y 岁, sin nada en medio: 他爸爸五十三岁. Ni 是 ni 有: el «tener» del español no se traduce, y 我有二十三岁 está mal.', original: 'Exactly! No connector is needed. 他爸爸五十三岁。 In Chinese, you put the person + age + 岁 (suì) directly. You don''t need 是 (shì) or any other verb.'}
+      - {by: yago, kind: linguistic, private: false, date: '2026-10-16', text: 'Persona, cifra y 岁, sin nada en medio: 他爸爸五十三岁. Ni 是 ni 有: el «tener» del español no se traduce, y 我有二十三岁 está mal.', original: 'Exactly! No connector is needed. 他爸爸五十三岁。 In Chinese, you put the person + age + 岁 (suì) directly. You don''t need 是 (shì) or any other verb.'}
   - id: st.v-yixia
     kind: structure
     use: say
@@ -396,7 +396,7 @@ entries:
     contrast: {right: s.wo-meiyou-shoubiao, wrong: '我不有手表。', why: {es: '有 es el único verbo que nunca se niega con 不: siempre 没有.', en: '有 is the one verb never negated with 不: always 没有.'}}
     source: {origin: class, batch: 008-2026-10-08-pedir-ayuda-lugares-y-finales, file: diapositivas 2026-10-08, date: '2026-10-08'}
     comments:
-      - {kind: note, private: false, date: '2026-10-08', text: 'Nunca 不有: con 有, siempre 没有.', original: 'mei you / nunca bu you!'}
+      - {by: yago, kind: note, private: false, date: '2026-10-08', text: 'Nunca 不有: con 有, siempre 没有.', original: 'mei you / nunca bu you!'}
   - id: st.v-de-hen-adj
     kind: structure
     use: say
@@ -487,8 +487,8 @@ entries:
     contrast: {right: s.zhe-shi-wo-mai-de-shu, wrong: '这是书我买的。', why: {es: 'Lo que describe va delante, con 的: 我买的书 «el libro que compré». El «que» del español no existe.', en: 'The description goes first, with 的: 我买的书. There is no relative pronoun.'}}
     source: {origin: review, batch: 014-2026-10-26-duplicados-diagramas-y-recuadros, file: review-013-2026-10-23-pagar-opinar-y-contrastes.md, date: '2026-10-26'}
     comments:
-      - {kind: linguistic, private: false, date: '2026-10-26', text: '的 no dice que sea pasado: 你说的话 es «lo que dices» o «lo que dijiste», según el contexto.', original: 'Quédate con este molde: [alguien hace algo] + 的 + [cosa/persona]. […] El tiempo lo aporta el contexto; 的 no indica pasado.'}
-      - {date: '2026-11-11', kind: tip, private: false, text: 'Cambia el orden y cambia quién hace qué: 你喜欢的人 «la persona que te gusta», 喜欢你的人 «la persona a la que le gustas». Lo de antes de 的 describe la última palabra: empieza por el final.', original: 'Fíjate: ¡solo hemos cambiado el orden de 你 y 喜欢, y el significado se ha invertido!'}
+      - {by: yago, kind: linguistic, private: false, date: '2026-10-26', text: '的 no dice que sea pasado: 你说的话 es «lo que dices» o «lo que dijiste», según el contexto.', original: 'Quédate con este molde: [alguien hace algo] + 的 + [cosa/persona]. […] El tiempo lo aporta el contexto; 的 no indica pasado.'}
+      - {by: yago, date: '2026-11-11', kind: tip, private: false, text: 'Cambia el orden y cambia quién hace qué: 你喜欢的人 «la persona que te gusta», 喜欢你的人 «la persona a la que le gustas». Lo de antes de 的 describe la última palabra: empieza por el final.', original: 'Fíjate: ¡solo hemos cambiado el orden de 你 y 喜欢, y el significado se ha invertido!'}
   - id: st.yao-le
     kind: structure
     use: say
@@ -499,7 +499,7 @@ entries:
     contrast: {right: s.wo-yao-hui-jia-le, why: {en: '"I am going to go back" is not 去: 去 is going somewhere. What is about to happen is 要…了.', es: '«Voy a volver» no se dice con 去: 去 es ir a un sitio. Lo que está a punto de pasar es 要…了.'}, wrong: 我去回家。}
     source: {batch: 015-2026-10-31-volver-a-casa-y-para-entender, date: '2026-10-31', file: review-014-2026-10-26-duplicados-diagramas-y-recuadros.md, origin: review}
     comments:
-      - {date: '2026-10-31', kind: tip, private: false, text: '了 dice que algo ya ha cambiado: 我到家了 «ya he llegado». Con 要 delante, el cambio aún no ha pasado, pero está a punto: 我要回家了 «me voy ya a casa». 快…了 es lo mismo, «ya casi»: 我快到家了.'}
+      - {by: agent, date: '2026-10-31', kind: tip, private: false, text: '了 dice que algo ya ha cambiado: 我到家了 «ya he llegado». Con 要 delante, el cambio aún no ha pasado, pero está a punto: 我要回家了 «me voy ya a casa». 快…了 es lo mismo, «ya casi»: 我快到家了.'}
   - id: st.gen-jianmian
     kind: structure
     use: say
@@ -510,7 +510,7 @@ entries:
     contrast: {right: s.wo-mingtian-gen-ta-jianmian, why: {en: '见面 is "see the face": it already has its object, so the person goes before it, with 跟.', es: '见面 es «ver la cara»: ya lleva su objeto, 面, y no admite otro detrás. Con quién va delante: 跟他见面.'}, wrong: 我明天见面他。}
     source: {batch: 015-2026-10-31-volver-a-casa-y-para-entender, date: '2026-10-31', file: review-014-2026-10-26-duplicados-diagramas-y-recuadros.md, origin: review}
     comments:
-      - {date: '2026-10-31', kind: tip, private: false, text: 'Algunos verbos llevan su objeto dentro: 见面 «ver + cara», 帮忙 «ayudar + ocupación», 吃饭, 睡觉, 唱歌. No admiten otro detrás (见面他 ✗, 帮忙我 ✗), y se pueden abrir para meter algo: 帮个忙 «echar una mano», 吃了饭再走 «come y luego te vas».'}
+      - {by: agent, date: '2026-10-31', kind: tip, private: false, text: 'Algunos verbos llevan su objeto dentro: 见面 «ver + cara», 帮忙 «ayudar + ocupación», 吃饭, 睡觉, 唱歌. No admiten otro detrás (见面他 ✗, 帮忙我 ✗), y se pueden abrir para meter algo: 帮个忙 «echar una mano», 吃了饭再走 «come y luego te vas».'}
   - id: st.gen-yiyang-adj
     kind: structure
     use: say
@@ -521,7 +521,7 @@ entries:
     contrast: {right: s.wo-gen-ni-yiyang-gao, why: {en: '"As tall as you": first who (跟你), then 一样 + the adjective, at the end.', es: '«Igual de alto que tú»: primero con quién (跟你) y luego 一样 + el adjetivo, al final.'}, wrong: 我一样高跟你。}
     source: {batch: 015-2026-10-31-volver-a-casa-y-para-entender, date: '2026-10-31', file: review-014-2026-10-26-duplicados-diagramas-y-recuadros.md, origin: review}
     comments:
-      - {date: '2026-10-31', kind: tip, private: false, text: '一样大 es «del mismo tamaño», no que los dos sean grandes. Negado, 不一样 «distinto». Y para «no tan alto como tú», otra forma: 我没有你那么高.'}
+      - {by: agent, date: '2026-10-31', kind: tip, private: false, text: '一样大 es «del mismo tamaño», no que los dos sean grandes. Negado, 不一样 «distinto». Y para «no tan alto como tú», otra forma: 我没有你那么高.'}
   - id: st.duo-v-yidian
     kind: structure
     use: say
@@ -532,8 +532,8 @@ entries:
     contrast: {right: s.ni-duo-chi-yidian-ba, why: {en: '"Eat a bit more": 多 goes before the verb and 一点 after it.', es: '«Come un poco más»: el orden del español no vale; 多 va delante del verbo y 一点 detrás.'}, wrong: 你吃一点多吧！}
     source: {batch: 015-2026-10-31-volver-a-casa-y-para-entender, date: '2026-10-31', file: review-014-2026-10-26-duplicados-diagramas-y-recuadros.md, origin: review}
     comments:
-      - {date: '2026-10-31', kind: tip, private: false, text: '更多 es «más cantidad» (我想学更多中文); 多 + verbo + 一点, «un poco más que ahora» (每天多学一点).'}
-      - {date: '2026-11-06', kind: usage, private: false, text: 'También se oye 学多一点 (el verbo y luego 多一点), sobre todo en el sur; las dos se entienden. La forma de siempre es 多学一点.'}
+      - {by: agent, date: '2026-10-31', kind: tip, private: false, text: '更多 es «más cantidad» (我想学更多中文); 多 + verbo + 一点, «un poco más que ahora» (每天多学一点).'}
+      - {by: agent, date: '2026-11-06', kind: usage, private: false, text: 'También se oye 学多一点 (el verbo y luego 多一点), sobre todo en el sur; las dos se entienden. La forma de siempre es 多学一点.'}
   - id: st.hui-lugar
     kind: structure
     use: say
@@ -547,7 +547,7 @@ entries:
       wrong: 你什么时候回来西班牙？
     source: {origin: review, batch: 016-2026-11-06-improvisar-y-la-clase-del-6, file: review-015-2026-10-31-volver-a-casa-y-para-entender.md, date: '2026-11-06'}
     comments:
-      - {date: '2026-11-06', kind: tip, private: false, text: '回家 «volver a casa»: el sitio va detrás de 回. 回来 «volver aquí» y 回去 «volver allí» ya llevan la dirección: 你什么时候回来？ «¿cuándo vuelves?». Si quieres los dos: 回家来, pero basta con 回家.'}
+      - {by: agent, date: '2026-11-06', kind: tip, private: false, text: '回家 «volver a casa»: el sitio va detrás de 回. 回来 «volver aquí» y 回去 «volver allí» ya llevan la dirección: 你什么时候回来？ «¿cuándo vuelves?». Si quieres los dos: 回家来, pero basta con 回家.'}
   - id: w.de.adv
     use: hear
     role: function
@@ -562,7 +562,7 @@ entries:
     relations: [w.de, w.de.complement]
     source: {origin: gaps, batch: 016-2026-11-06-improvisar-y-la-clase-del-6, file: 'propuesta del agente: HSK 1 por frecuencia', date: '2026-11-06'}
     comments:
-      - {date: '2026-11-06', kind: linguistic, private: false, text: 'Une un adjetivo con el verbo que describe: 他高兴地走了 «se fue contento». Suena igual que 的 y que el 得 de 说得很好: los tres son de, átonos.'}
+      - {by: agent, date: '2026-11-06', kind: linguistic, private: false, text: 'Une un adjetivo con el verbo que describe: 他高兴地走了 «se fue contento». Suena igual que 的 y que el 得 de 说得很好: los tres son de, átonos.'}
   - id: g.de-de-de
     kind: group
     basis: homophone
@@ -583,7 +583,7 @@ entries:
     meaning: {es: 'partícula: algo que dura, sigue así', en: 'particle: ongoing state'}
     source: {origin: gaps, batch: 016-2026-11-06-improvisar-y-la-clase-del-6, file: 'propuesta del agente: HSK 1 por frecuencia', date: '2026-11-06'}
     comments:
-      - {date: '2026-11-06', kind: linguistic, private: false, text: 'Detrás del verbo, un estado que sigue: 门开着 «la puerta está abierta», 你坐着吧 «quédate sentado». Con otro tono es otra palabra: 着急 zháojí [HSK 4].'}
+      - {by: agent, date: '2026-11-06', kind: linguistic, private: false, text: 'Detrás del verbo, un estado que sigue: 门开着 «la puerta está abierta», 你坐着吧 «quédate sentado». Con otro tono es otra palabra: 着急 zháojí [HSK 4].'}
   - id: st.xiang-rang
     kind: structure
     use: say
@@ -594,7 +594,7 @@ entries:
     contrast: {right: s.wo-xiang-rang-ni-bang-wo, why: {en: 'Without 让, 我想你 sounds like "I miss you": 让 makes it clear that you want the other person to act.', es: 'Sin 让, 我想你 suena a «te echo de menos»: con 让 queda claro que quieres que el otro haga algo.'}, wrong: 我想你帮我。}
     source: {origin: review, batch: 017-2026-11-11-pedir-en-el-restaurante, file: review-016-2026-11-06-improvisar-y-la-clase-del-6.md, date: '2026-11-11'}
     comments:
-      - {date: '2026-11-11', kind: tip, private: false, text: '我想去 «quiero ir» (yo); 我想让你去 «quiero que vayas» (tú). Sin 让 también se oye 我想你帮我, pero 我想你 solo es «te echo de menos».', original: 'Tu tarjeta debería expresar un patrón útil, no una prohibición: ¿Cómo digo «Quiero que me ayudes» usando 想让?'}
+      - {by: yago, date: '2026-11-11', kind: tip, private: false, text: '我想去 «quiero ir» (yo); 我想让你去 «quiero que vayas» (tú). Sin 让 también se oye 我想你帮我, pero 我想你 solo es «te echo de menos».', original: 'Tu tarjeta debería expresar un patrón útil, no una prohibición: ¿Cómo digo «Quiero que me ayudes» usando 想让?'}
   - id: st.adj-yidian-de
     kind: structure
     use: say
@@ -605,4 +605,4 @@ entries:
     contrast: {right: s.you-da-yidian-de-ma, why: {en: 'To compare ("a bit bigger"), 一点 goes after the adjective: 大一点. 有一点大 is "a bit too big", a complaint.', es: 'Para comparar («un poco más grande»), 一点 va detrás del adjetivo: 大一点. 有一点大 es «algo grande (de más)», una queja.'}, wrong: 有一点大的吗？}
     source: {origin: review, batch: 017-2026-11-11-pedir-en-el-restaurante, file: review-016-2026-11-06-improvisar-y-la-clase-del-6.md, date: '2026-11-11'}
     comments:
-      - {date: '2026-11-11', kind: tip, private: false, text: 'Cambia el adjetivo y vale para todo: 大一点的, 小一点的, 便宜一点的, 安静一点的.', original: Una estructura que te conviene memorizar especialmente es 我想要 + adjetivo + 一点的 (wǒ xiǎng yào… yìdiǎn de).}
+      - {by: yago, date: '2026-11-11', kind: tip, private: false, text: 'Cambia el adjetivo y vale para todo: 大一点的, 小一点的, 便宜一点的, 安静一点的.', original: Una estructura que te conviene memorizar especialmente es 我想要 + adjetivo + 一点的 (wǒ xiǎng yào… yìdiǎn de).}

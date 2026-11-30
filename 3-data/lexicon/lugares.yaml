@@ -10,8 +10,8 @@ entries:
     meaning: {es: dónde, en: where}
     source: {origin: inbox, batch: 003-2026-10-01-comer-dinero-y-contrastes, file: sin-fecha_pegado-en-el-chat.md, date: '2026-10-01'}
     comments:
-      - {kind: linguistic, private: false, date: '2026-10-01', text: '哪 «qué, cuál» + 里 «dentro»: ¿en qué sitio? Se dice en toda China.'}
-      - {kind: linguistic, private: false, date: '2026-10-26', text: 'Para «dónde» delante de un verbo hace falta 在: 我在哪里吃饭？ «¿dónde como?», como 我在家吃饭. En español «dónde» ya lleva el «en».', original: 'Lo que despista es que en español «dónde» ya incluye esa idea de «en qué lugar». En chino, aquí la expresas con 在 + 哪里.'}
+      - {by: agent, kind: linguistic, private: false, date: '2026-10-01', text: '哪 «qué, cuál» + 里 «dentro»: ¿en qué sitio? Se dice en toda China.'}
+      - {by: yago, kind: linguistic, private: false, date: '2026-10-26', text: 'Para «dónde» delante de un verbo hace falta 在: 我在哪里吃饭？ «¿dónde como?», como 我在家吃饭. En español «dónde» ya lleva el «en».', original: 'Lo que despista es que en español «dónde» ya incluye esa idea de «en qué lugar». En chino, aquí la expresas con 在 + 哪里.'}
   - id: w.huoche
     use: hear
     role: content
@@ -21,7 +21,7 @@ entries:
     meaning: {es: tren, en: train}
     source: {origin: class, batch: 001-2026-09-25-primeras-clases, file: sin-fecha_hojas-07-12.txt, date: '2026-09-23'}
     comments:
-      - {kind: linguistic, private: false, date: 2026-09-25, text: '火 «fuego» + 车 «vehículo»: el primero especifica el segundo.'}
+      - {by: agent, kind: linguistic, private: false, date: 2026-09-25, text: '火 «fuego» + 车 «vehículo»: el primero especifica el segundo.'}
   - id: w.rukou
     use: [read]
     role: content
@@ -53,7 +53,7 @@ entries:
     meaning: {es: salida, en: exit}
     source: {origin: inbox, batch: 002-2026-09-29-clima-apellidos-y-caracteres, file: mixto_29_y_hoy la de hace 2 dias.md, date: '2026-09-27'}
     comments:
-      - {kind: linguistic, private: false, date: '2026-09-27', text: '出 chū «salir»: una planta que sale de un tiesto.'}
+      - {by: yago, kind: linguistic, private: false, date: '2026-09-27', text: '出 chū «salir»: una planta que sale de un tiesto.'}
   - id: w.zheli
     use: say
     role: function
@@ -71,8 +71,8 @@ entries:
     meaning: {es: 'aeropuerto', en: 'airport'}
     source: {origin: class, batch: 008-2026-10-08-pedir-ayuda-lugares-y-finales, file: diapositivas 2026-10-08, date: '2026-10-08'}
     comments:
-      - {kind: linguistic, private: false, date: '2026-10-08', text: 'Palabra a palabra: 机 «avión» (de 飞机) + 场 «explanada».'}
-      - {kind: teacher, private: false, date: '2026-10-08', text: 'En clase: 她在机场。 «Está en el aeropuerto.»'}
+      - {by: agent, kind: linguistic, private: false, date: '2026-10-08', text: 'Palabra a palabra: 机 «avión» (de 飞机) + 场 «explanada».'}
+      - {by: yago, kind: teacher, private: false, date: '2026-10-08', text: 'En clase: 她在机场。 «Está en el aeropuerto.»'}
   - id: w.ditie
     use: say
     role: content
@@ -82,7 +82,7 @@ entries:
     meaning: {es: 'metro', en: 'subway'}
     source: {origin: class, batch: 008-2026-10-08-pedir-ayuda-lugares-y-finales, file: deberes 2026-10-08, date: '2026-10-08'}
     comments:
-      - {kind: linguistic, private: false, date: '2026-10-08', text: 'Palabra a palabra: 地 «tierra» + 铁 «hierro»: el tren de hierro bajo tierra.'}
+      - {by: agent, kind: linguistic, private: false, date: '2026-10-08', text: 'Palabra a palabra: 地 «tierra» + 铁 «hierro»: el tren de hierro bajo tierra.'}
   - id: w.siji
     use: say
     role: content
@@ -92,8 +92,8 @@ entries:
     meaning: {es: 'conductor (de taxi, de autobús)', en: 'driver'}
     source: {origin: class, batch: 008-2026-10-08-pedir-ayuda-lugares-y-finales, file: diapositivas 2026-10-08, date: '2026-10-08'}
     comments:
-      - {kind: linguistic, private: false, date: '2026-10-08', text: 'Es el oficio. Al taxista, al hablarle, no se le llama 司机 sino 师傅 shīfu [HSK 5].'}
-      - {kind: character, private: false, date: '2026-10-08', text: '司 sī da el sonido a 词 cí, que lleva además 讠 «palabra».'}
+      - {by: agent, kind: linguistic, private: false, date: '2026-10-08', text: 'Es el oficio. Al taxista, al hablarle, no se le llama 司机 sino 师傅 shīfu [HSK 5].'}
+      - {by: agent, kind: character, private: false, date: '2026-10-08', text: '司 sī da el sonido a 词 cí, que lleva además 讠 «palabra».'}
   - id: w.ditu
     use: hear
     role: content
@@ -103,7 +103,7 @@ entries:
     meaning: {es: 'mapa', en: 'map'}
     source: {origin: class, batch: 008-2026-10-08-pedir-ayuda-lugares-y-finales, file: diapositivas 2026-10-08, date: '2026-10-08'}
     comments:
-      - {kind: linguistic, private: false, date: '2026-10-08', text: 'Palabra a palabra: 地 «tierra» + 图 «dibujo». También la aplicación de mapas del móvil.'}
+      - {by: agent, kind: linguistic, private: false, date: '2026-10-08', text: 'Palabra a palabra: 地 «tierra» + 图 «dibujo». También la aplicación de mapas del móvil.'}
   - id: w.chuan
     use: hear
     role: content
@@ -113,7 +113,7 @@ entries:
     meaning: {es: 'barco', en: 'boat'}
     source: {origin: class, batch: 008-2026-10-08-pedir-ayuda-lugares-y-finales, file: diapositivas 2026-10-08, date: '2026-10-08'}
     comments:
-      - {kind: linguistic, private: false, date: '2026-10-08', text: 'Se va en barco como en avión, con 坐: 坐船.'}
+      - {by: agent, kind: linguistic, private: false, date: '2026-10-08', text: 'Se va en barco como en avión, con 坐: 坐船.'}
   - id: w.xuexiao
     use: say
     role: content
@@ -123,9 +123,9 @@ entries:
     meaning: {es: 'escuela, colegio', en: 'school'}
     source: {origin: inbox, batch: 008-2026-10-08-pedir-ayuda-lugares-y-finales, file: review-007-2026-10-07-fechas-ordinales-y-clasificadores.md, date: '2026-10-08'}
     comments:
-      - {kind: linguistic, private: false, date: '2026-10-08', text: 'Palabra a palabra: 学 «estudiar» + 校 «escuela».'}
-      - {kind: mnemonic, private: false, date: '2026-10-19', text: '校: un árbol 木 junto a 交, seis 六 sobre unas piernas cruzadas 乂: seis alumnos se cruzan bajo el árbol de la entrada del colegio.', original: 'Mnemotecnia para 校 (xiào): «Seis alumnos padres se cruzan bajo un árbol (木) a la entrada del colegio».'}
-      - {kind: tip, private: false, date: '2026-11-24', text: '校 se lee xiào porque 交 (jiāo) le da el sonido: se parece, cambian la consonante y el tono. 木 «madera, árbol» da el sentido. El mismo 交 suena en 饺 jiǎo (饺子).'}
+      - {by: agent, kind: linguistic, private: false, date: '2026-10-08', text: 'Palabra a palabra: 学 «estudiar» + 校 «escuela».'}
+      - {by: yago, aim: shape, kind: mnemonic, private: false, date: '2026-10-19', text: '校: un árbol 木 junto a 交, seis 六 sobre unas piernas cruzadas 乂: seis alumnos se cruzan bajo el árbol de la entrada del colegio.', original: 'Mnemotecnia para 校 (xiào): «Seis alumnos padres se cruzan bajo un árbol (木) a la entrada del colegio».'}
+      - {by: agent, kind: tip, private: false, date: '2026-11-24', text: '校 se lee xiào porque 交 (jiāo) le da el sonido: se parece, cambian la consonante y el tono. 木 «madera, árbol» da el sentido. El mismo 交 suena en 饺 jiǎo (饺子).'}
   - id: w.nali.there
     use: say
     role: function
@@ -145,7 +145,7 @@ entries:
     meaning: {es: 'dentro, en (detrás de un lugar)', en: 'inside, in'}
     source: {origin: inbox, batch: 008-2026-10-08-pedir-ayuda-lugares-y-finales, file: review-007-2026-10-07-fechas-ordinales-y-clasificadores.md, date: '2026-10-08'}
     comments:
-      - {kind: linguistic, private: false, date: '2026-10-08', text: 'Va detrás del sitio: 冰箱里 «en la nevera», 房间里 «en la habitación».'}
+      - {by: agent, kind: linguistic, private: false, date: '2026-10-08', text: 'Va detrás del sitio: 冰箱里 «en la nevera», 房间里 «en la habitación».'}
   - id: w.jiedao
     use: hear
     role: content
@@ -155,8 +155,8 @@ entries:
     meaning: {es: 'calle', en: 'street'}
     source: {origin: class, batch: 008-2026-10-08-pedir-ayuda-lugares-y-finales, file: deberes 2026-10-08, date: '2026-10-08'}
     comments:
-      - {kind: linguistic, private: false, date: '2026-10-08', text: 'Palabra a palabra: 街 «calle» + 道 «camino».'}
-      - {kind: character, private: false, date: '2026-10-08', text: '圭 da el sonido a 街 jiē y a 鞋 xié: suenan parecido.'}
+      - {by: agent, kind: linguistic, private: false, date: '2026-10-08', text: 'Palabra a palabra: 街 «calle» + 道 «camino».'}
+      - {by: agent, kind: character, private: false, date: '2026-10-08', text: '圭 da el sonido a 街 jiē y a 鞋 xié: suenan parecido.'}
   - id: w.chepiao
     use: hear
     role: content
@@ -166,7 +166,7 @@ entries:
     meaning: {es: 'billete (de tren o autobús)', en: 'ticket (train, bus)'}
     source: {origin: attic, batch: 002-2026-09-29-clima-apellidos-y-caracteres, file: mixto_29_y_hoy la de hace 2 dias.md, date: '2026-09-27', rescued: 008-2026-10-08-pedir-ayuda-lugares-y-finales}
     comments:
-      - {kind: linguistic, private: false, date: '2026-10-08', text: 'Palabra a palabra: 车 «vehículo» + 票 «billete». Para el avión, 机票.'}
+      - {by: agent, kind: linguistic, private: false, date: '2026-10-08', text: 'Palabra a palabra: 车 «vehículo» + 票 «billete». Para el avión, 机票.'}
   - id: g.here-there
     kind: group
     basis: set
@@ -187,10 +187,10 @@ entries:
     meaning: {es: volver (a un sitio), en: to return}
     source: {origin: inbox, batch: 009-2026-10-10-situaciones-huecos-y-contrastes, file: review-008-2026-10-08-pedir-ayuda-lugares-y-finales.md, date: '2026-10-09'}
     comments:
-      - {kind: linguistic, private: false, date: '2026-10-09', text: '回家 «volver a casa», 回来 «volver aquí». No confundir con 会 huì, que cae: 我会回来 «volveré».'}
-      - {kind: mnemonic, private: false, date: '2026-10-11', text: '回 parece la marca de la base en el minimapa de un videojuego: volver a la base. O una boca dentro de otra que grita «¡vuelve!».', original: 'mnemotenica para el hanz ide volver, es como una marca de minimapa del call of duty, volver a al base, base, parece una base, sabes, volver. o tmaibne parece nua boca dentro de otra gritnado, VOLVER !!!'}
-      - {kind: linguistic, private: false, date: '2026-10-11', text: 'Con un destino, 回 va solo: 回家 «volver a casa», 回中国 «volver a China». Sin destino lleva 来 o 去, que dicen hacia dónde: 他回来了 «ha vuelto (aquí)», 我要回去了 «tengo que volver (allí)».', original: 'ademsa volver aparece imsepre como huilai, hui solo enciesta el ''le'' para volver al igual que habitiacon necesita el ''espacio'' para ser habitaicon sabesa'}
-      - {date: '2026-11-06', kind: tip, private: false, text: '回 + sitio: 回家, 回西班牙. 回来 «volver aquí» y 回去 «volver allí» ya dicen hacia dónde: 你什么时候回来？. No hay 回来家: basta 回家.'}
+      - {by: agent, kind: linguistic, private: false, date: '2026-10-09', text: '回家 «volver a casa», 回来 «volver aquí». No confundir con 会 huì, que cae: 我会回来 «volveré».'}
+      - {by: yago, aim: shape, kind: mnemonic, private: false, date: '2026-10-11', text: '回 parece la marca de la base en el minimapa de un videojuego: volver a la base. O una boca dentro de otra que grita «¡vuelve!».', original: 'mnemotenica para el hanz ide volver, es como una marca de minimapa del call of duty, volver a al base, base, parece una base, sabes, volver. o tmaibne parece nua boca dentro de otra gritnado, VOLVER !!!'}
+      - {by: yago, kind: linguistic, private: false, date: '2026-10-11', text: 'Con un destino, 回 va solo: 回家 «volver a casa», 回中国 «volver a China». Sin destino lleva 来 o 去, que dicen hacia dónde: 他回来了 «ha vuelto (aquí)», 我要回去了 «tengo que volver (allí)».', original: 'ademsa volver aparece imsepre como huilai, hui solo enciesta el ''le'' para volver al igual que habitiacon necesita el ''espacio'' para ser habitaicon sabesa'}
+      - {by: agent, date: '2026-11-06', kind: tip, private: false, text: '回 + sitio: 回家, 回西班牙. 回来 «volver aquí» y 回去 «volver allí» ya dicen hacia dónde: 你什么时候回来？. No hay 回来家: basta 回家.'}
   - id: w.chu
     use: hear
     role: content
@@ -200,7 +200,7 @@ entries:
     meaning: {es: salir, en: to go out}
     source: {origin: inbox, batch: 009-2026-10-10-situaciones-huecos-y-contrastes, file: review-008-2026-10-08-pedir-ayuda-lugares-y-finales.md, date: '2026-10-09'}
     comments:
-      - {kind: mnemonic, private: false, date: '2026-10-26', text: 'Una montaña sobre otra: salir es irse afuera, a las montañas, a la naturaleza.', original: 'Salir es una montaña sobre otra porque se sale afuera a las montañas sabes hacia la naturaleza SALIR'}
+      - {by: yago, aim: shape, kind: mnemonic, private: false, date: '2026-10-26', text: 'Una montaña sobre otra: salir es irse afuera, a las montañas, a la naturaleza.', original: 'Salir es una montaña sobre otra porque se sale afuera a las montañas sabes hacia la naturaleza SALIR'}
   - id: w.kaiche
     use: hear
     role: content
@@ -210,7 +210,7 @@ entries:
     meaning: {es: conducir, en: to drive}
     source: {origin: inbox, batch: 009-2026-10-10-situaciones-huecos-y-contrastes, file: review-008-2026-10-08-pedir-ayuda-lugares-y-finales.md, date: '2026-10-09'}
     comments:
-      - {kind: linguistic, private: false, date: '2026-10-09', text: 'Para ir en un transporte se dice 坐 «sentarse»: 坐飞机, 坐火车. Si conduces tú, 开车.'}
+      - {by: agent, kind: linguistic, private: false, date: '2026-10-09', text: 'Para ir en un transporte se dice 坐 «sentarse»: 坐飞机, 坐火车. Si conduces tú, 开车.'}
   - id: w.pangbian
     use: hear
     role: content
@@ -251,7 +251,7 @@ entries:
     meaning: {es: volver (allí), en: to go back (there)}
     source: {origin: inbox, batch: 010-2026-10-11-construir-numeros-y-movimiento, file: review-009-2026-10-10-situaciones-huecos-y-contrastes.md, date: '2026-10-11'}
     comments:
-      - {kind: linguistic, private: false, date: '2026-10-11', text: '回 «volver» + 去 «hacia allí»: volver alejándose de quien habla. 我要回去了 «tengo que volver». 回来 es volver hacia aquí.'}
+      - {by: agent, kind: linguistic, private: false, date: '2026-10-11', text: '回 «volver» + 去 «hacia allí»: volver alejándose de quien habla. 我要回去了 «tengo que volver». 回来 es volver hacia aquí.'}
     accept_pinyin_mismatch: '去 va átono detrás de un verbo: huíqu'
   - id: w.nabian
     use: say
@@ -262,7 +262,7 @@ entries:
     meaning: {es: 'allí, por allí', en: over there}
     source: {origin: inbox, batch: 010-2026-10-11-construir-numeros-y-movimiento, file: review-009-2026-10-10-situaciones-huecos-y-contrastes.md, date: '2026-10-11'}
     comments:
-      - {kind: linguistic, private: false, date: '2026-10-11', text: 'Palabra a palabra: 那 «ese, aquel» + 边 «lado»: «aquel lado». 洗手间在那边 «el baño está por allí».'}
+      - {by: agent, kind: linguistic, private: false, date: '2026-10-11', text: 'Palabra a palabra: 那 «ese, aquel» + 边 «lado»: «aquel lado». 洗手间在那边 «el baño está por allí».'}
   - id: w.zhebian
     use: say
     role: content
@@ -272,7 +272,7 @@ entries:
     meaning: {es: 'aquí, por aquí', en: over here}
     source: {origin: inbox, batch: 010-2026-10-11-construir-numeros-y-movimiento, file: review-009-2026-10-10-situaciones-huecos-y-contrastes.md, date: '2026-10-11'}
     comments:
-      - {kind: linguistic, private: false, date: '2026-10-11', text: 'Palabra a palabra: 这 «este» + 边 «lado». 这边请 «por aquí, por favor», lo que dice quien te acompaña a la mesa.'}
+      - {by: agent, kind: linguistic, private: false, date: '2026-10-11', text: 'Palabra a palabra: 这 «este» + 边 «lado». 这边请 «por aquí, por favor», lo que dice quien te acompaña a la mesa.'}
   - id: w.xishoujian
     use: say
     role: content
@@ -282,9 +282,9 @@ entries:
     meaning: {es: 'baño, aseo', en: restroom}
     source: {origin: inbox, batch: 010-2026-10-11-construir-numeros-y-movimiento, file: review-009-2026-10-10-situaciones-huecos-y-contrastes.md, date: '2026-10-11'}
     comments:
-      - {kind: linguistic, private: false, date: '2026-10-11', text: 'Palabra a palabra: 洗 «lavar» + 手 «mano» + 间 «sala»: «la sala de lavarse las manos». Es la forma educada, la de restaurantes y centros comerciales. En casas y hoteles se lee 卫生间 [HSK 3]; en la calle, 厕所 [HSK 6].'}
-      - {kind: linguistic, private: false, date: '2026-10-11', text: 'En las puertas, 男 «hombres» y 女 «mujeres».'}
-      - {date: '2026-10-31', kind: linguistic, original: aseo =  lavar manos habitscion, private: false, text: 'Palabra a palabra: 洗 «lavar» + 手 «mano» + 间 «cuarto»: el cuarto para lavarse las manos, el aseo.'}
+      - {by: agent, kind: linguistic, private: false, date: '2026-10-11', text: 'Palabra a palabra: 洗 «lavar» + 手 «mano» + 间 «sala»: «la sala de lavarse las manos». Es la forma educada, la de restaurantes y centros comerciales. En casas y hoteles se lee 卫生间 [HSK 3]; en la calle, 厕所 [HSK 6].'}
+      - {by: agent, kind: linguistic, private: false, date: '2026-10-11', text: 'En las puertas, 男 «hombres» y 女 «mujeres».'}
+      - {by: yago, date: '2026-10-31', kind: linguistic, original: aseo =  lavar manos habitscion, private: false, text: 'Palabra a palabra: 洗 «lavar» + 手 «mano» + 间 «cuarto»: el cuarto para lavarse las manos, el aseo.'}
   - id: w.xiache
     use: hear
     role: content
@@ -294,7 +294,7 @@ entries:
     meaning: {es: bajarse (de un vehículo), en: to get off}
     source: {origin: inbox, batch: 010-2026-10-11-construir-numeros-y-movimiento, file: review-009-2026-10-10-situaciones-huecos-y-contrastes.md, date: '2026-10-11'}
     comments:
-      - {kind: linguistic, private: false, date: '2026-10-11', text: 'Palabra a palabra: 下 «bajar» + 车 «coche»: bajarse del taxi, del autobús o del tren. 我在这里下车 «me bajo aquí».'}
+      - {by: agent, kind: linguistic, private: false, date: '2026-10-11', text: 'Palabra a palabra: 下 «bajar» + 车 «coche»: bajarse del taxi, del autobús o del tren. 我在这里下车 «me bajo aquí».'}
   - id: g.hui-direction
     kind: group
     basis: set
@@ -314,7 +314,7 @@ entries:
     meaning: {es: 'hospital', en: 'hospital'}
     source: {origin: class, batch: 011-2026-10-16-clase-primero-edad-y-opiniones, file: 'deberes 2026-09-22', date: '2026-09-22'}
     comments:
-      - {kind: linguistic, private: false, date: '2026-09-22', text: '医 «medicina» + 院 «patio, recinto»; el mismo 医 de 医生.'}
+      - {by: agent, kind: linguistic, private: false, date: '2026-09-22', text: '医 «medicina» + 院 «patio, recinto»; el mismo 医 de 医生.'}
   - id: w.huiguo
     use: hear
     role: content
@@ -324,7 +324,7 @@ entries:
     meaning: {es: volver a su país, en: to return to one's country}
     source: {origin: review, batch: 012-2026-10-19-querer-poder-y-matices, file: review-011-2026-10-16-clase-primero-edad-y-opiniones.md, date: '2026-10-19'}
     comments:
-      - {kind: linguistic, private: false, date: '2026-10-19', text: 'Palabra a palabra: 回 «volver» + 国 «país». Del país de quien habla: 他明年回国 «vuelve a su país el año que viene».'}
+      - {by: agent, kind: linguistic, private: false, date: '2026-10-19', text: 'Palabra a palabra: 回 «volver» + 国 «país». Del país de quien habla: 他明年回国 «vuelve a su país el año que viene».'}
   - id: w.liu
     use: hear
     role: content
@@ -334,7 +334,7 @@ entries:
     meaning: {es: quedarse; dejar (algo para alguien), en: to stay; to leave (something)}
     source: {origin: review, batch: 012-2026-10-19-querer-poder-y-matices, file: review-011-2026-10-16-clase-primero-edad-y-opiniones.md, date: '2026-10-19'}
     comments:
-      - {kind: linguistic, private: false, date: '2026-10-19', text: 'Quedarse en un sitio en vez de irse: 留在中国 «quedarse en China».'}
+      - {by: agent, kind: linguistic, private: false, date: '2026-10-19', text: 'Quedarse en un sitio en vez de irse: 留在中国 «quedarse en China».'}
   - id: w.difang
     use: say
     role: content
@@ -345,8 +345,8 @@ entries:
     accept_pinyin_mismatch: '方 va en tono neutro: dìfang'
     source: {origin: gaps, batch: 012-2026-10-19-querer-poder-y-matices, file: 'propuesta del agente: HSK 1 por frecuencia', date: '2026-10-19'}
     comments:
-      - {kind: linguistic, private: false, date: '2026-10-19', text: 'Palabra a palabra: 地 «tierra» + 方 «lado»: un sitio. 这个地方很漂亮 «este sitio es muy bonito».'}
-      - {date: '2026-11-06', kind: tip, private: false, text: '«Place» en inglés son dos cosas: como sitio, 地方 (这个地方很漂亮); como «poner, colocar», 放 fàng (放在这里吧).', original: '“Place” como sustantivo se dice 地方 (dìfang), que significa “lugar”. Como verbo, “poner/colocar” se dice 放 (fàng).'}
+      - {by: agent, kind: linguistic, private: false, date: '2026-10-19', text: 'Palabra a palabra: 地 «tierra» + 方 «lado»: un sitio. 这个地方很漂亮 «este sitio es muy bonito».'}
+      - {by: yago, date: '2026-11-06', kind: tip, private: false, text: '«Place» en inglés son dos cosas: como sitio, 地方 (这个地方很漂亮); como «poner, colocar», 放 fàng (放在这里吧).', original: '“Place” como sustantivo se dice 地方 (dìfang), que significa “lugar”. Como verbo, “poner/colocar” se dice 放 (fàng).'}
   - id: w.lu
     use: say
     role: content
@@ -356,7 +356,7 @@ entries:
     meaning: {es: 'camino, calle', en: 'road, way'}
     source: {origin: gaps, batch: 012-2026-10-19-querer-poder-y-matices, file: 'propuesta del agente: HSK 1 por frecuencia', date: '2026-10-19'}
     comments:
-      - {kind: linguistic, private: false, date: '2026-10-19', text: '我认识路 «sé el camino». 路上 «por el camino».'}
+      - {by: agent, kind: linguistic, private: false, date: '2026-10-19', text: '我认识路 «sé el camino». 路上 «por el camino».'}
   - id: w.cong
     use: say
     role: function
@@ -366,10 +366,10 @@ entries:
     meaning: {es: 'desde, de (un sitio)', en: 'from'}
     source: {origin: review, batch: 013-2026-10-23-pagar-opinar-y-contrastes, file: review-012-2026-10-19-querer-poder-y-matices.md, date: '2026-10-23'}
     comments:
-      - {kind: linguistic, private: false, date: '2026-10-23', text: '从…来 «venir de»: 我从西班牙来 dice lo mismo que 我来自西班牙.'}
-      - {kind: character, private: false, date: '2026-10-23', text: 'Dos personas 人, una detrás de la otra: seguir a alguien; de ahí «desde».'}
-      - {kind: mnemonic, private: false, date: '2026-10-26', text: '从 clava una chincheta en el punto de partida: desde ahí.', original: 'Quédate con esta imagen: 从 coloca una chincheta en el punto de partid'}
-      - {kind: linguistic, private: false, date: '2026-10-26', text: 'El origen va delante del verbo, como un bloque: 我 · 从西班牙 · 来 «yo, desde España, vengo». Con 到 marca el principio y el final: 从这里到那里 «de aquí hasta allí», 我从九点工作到五点 «trabajo de nueve a cinco».', original: 'Piensa en la frase como un pequeño recorrido: yo ← desde España. […] La clave es sentir 从西班牙 como un bloque […] También puedes combinar 从…到… cóng…dào…: desde… hasta….'}
+      - {by: agent, kind: linguistic, private: false, date: '2026-10-23', text: '从…来 «venir de»: 我从西班牙来 dice lo mismo que 我来自西班牙.'}
+      - {by: agent, kind: character, private: false, date: '2026-10-23', text: 'Dos personas 人, una detrás de la otra: seguir a alguien; de ahí «desde».'}
+      - {by: yago, aim: shape, kind: mnemonic, private: false, date: '2026-10-26', text: '从 clava una chincheta en el punto de partida: desde ahí.', original: 'Quédate con esta imagen: 从 coloca una chincheta en el punto de partid'}
+      - {by: yago, kind: linguistic, private: false, date: '2026-10-26', text: 'El origen va delante del verbo, como un bloque: 我 · 从西班牙 · 来 «yo, desde España, vengo». Con 到 marca el principio y el final: 从这里到那里 «de aquí hasta allí», 我从九点工作到五点 «trabajo de nueve a cinco».', original: 'Piensa en la frase como un pequeño recorrido: yo ← desde España. […] La clave es sentir 从西班牙 como un bloque […] También puedes combinar 从…到… cóng…dào…: desde… hasta….'}
   - id: w.shangche
     use: hear
     role: content
@@ -379,7 +379,7 @@ entries:
     meaning: {es: 'subir (a un coche, a un autobús)', en: 'to get in (a car, a bus)'}
     source: {origin: class, batch: 013-2026-10-23-pagar-opinar-y-contrastes, file: 'diapositivas 2026-10-23', date: '2026-10-23'}
     comments:
-      - {kind: linguistic, private: false, date: '2026-10-23', text: 'Palabra a palabra: 上 «subir» + 车 «vehículo». Bajar es 下车 xià chē.'}
+      - {by: agent, kind: linguistic, private: false, date: '2026-10-23', text: 'Palabra a palabra: 上 «subir» + 车 «vehículo». Bajar es 下车 xià chē.'}
   - id: w.chaoshi
     use: hear
     role: content
@@ -390,8 +390,8 @@ entries:
     connection: {kind: sound, with: [绍], text: '召 zhào da el sonido a 超 chāo y a 绍 shào, el de 介绍.'}
     source: {origin: class, batch: 013-2026-10-23-pagar-opinar-y-contrastes, file: 'diapositivas 2026-10-23', date: '2026-10-23'}
     comments:
-      - {kind: character, private: false, date: '2026-09-27', text: '市 lleva 巾 «tela» con un tejado 亠: un puesto con toldo. No confundir con 师, 帅, 币 y 布, que también llevan 巾.'}
-      - {kind: mnemonic, private: false, date: '2026-10-26', text: '超市 te recuerda a alguien con sombrero mexicano comprando entre las estanterías de congelados.', original: 'Supermercado Chaoshi Me recuerfa el hanzi a un mejicano comprando stuff en unas estanterias de congelados De ahi el hanzi'}
+      - {by: agent, kind: character, private: false, date: '2026-09-27', text: '市 lleva 巾 «tela» con un tejado 亠: un puesto con toldo. No confundir con 师, 帅, 币 y 布, que también llevan 巾.'}
+      - {by: yago, aim: meaning, kind: mnemonic, private: false, date: '2026-10-26', text: '超市 te recuerda a alguien con sombrero mexicano comprando entre las estanterías de congelados.', original: 'Supermercado Chaoshi Me recuerfa el hanzi a un mejicano comprando stuff en unas estanterias de congelados De ahi el hanzi'}
   - id: w.che
     use: say
     role: content
@@ -401,7 +401,7 @@ entries:
     meaning: {es: 'coche, vehículo', en: 'car, vehicle'}
     source: {origin: gaps, batch: 013-2026-10-23-pagar-opinar-y-contrastes, file: 'propuesta del agente: HSK 1 por frecuencia', date: '2026-10-23'}
     comments:
-      - {kind: linguistic, private: false, date: '2026-10-23', text: 'Cualquier vehículo: 开车 «conducir», 上车 «subir», 火车 huǒchē «tren» [HSK 1].'}
+      - {by: agent, kind: linguistic, private: false, date: '2026-10-23', text: 'Cualquier vehículo: 开车 «conducir», 上车 «subir», 火车 huǒchē «tren» [HSK 1].'}
   - id: w.zoulu
     use: say
     role: content
@@ -411,7 +411,7 @@ entries:
     meaning: {es: 'andar, ir andando', en: 'to walk, to go on foot'}
     source: {origin: review, batch: 013-2026-10-23-pagar-opinar-y-contrastes, file: review-012-2026-10-19-querer-poder-y-matices.md, date: '2026-10-21'}
     comments:
-      - {kind: linguistic, private: false, date: '2026-10-23', text: 'Palabra a palabra: 走 «andar» + 路 «camino». 我们走路去吧 «vamos andando».'}
+      - {by: agent, kind: linguistic, private: false, date: '2026-10-23', text: 'Palabra a palabra: 走 «andar» + 路 «camino». 我们走路去吧 «vamos andando».'}
   - id: w.tui.push
     use: [read]
     use_reason: 'se lee en las puertas (推 «empuje»); al hablar casi no hace falta'
@@ -422,8 +422,8 @@ entries:
     meaning: {es: empujar, en: to push}
     source: {origin: review, batch: 014-2026-10-26-duplicados-diagramas-y-recuadros, file: review-013-2026-10-23-pagar-opinar-y-contrastes.md, date: '2026-10-26'}
     comments:
-      - {kind: mnemonic, private: false, date: '2026-10-26', text: 'Una mano 扌 intenta empujar la estantería de cabezas 隹.'}
-      - {kind: character, private: false, date: '2026-10-26', text: '推 tuī: 扌 «mano» da el sentido y 隹 el sonido, el mismo que en 谁 shéi.'}
+      - {by: agent, aim: shape, kind: mnemonic, private: false, date: '2026-10-26', text: 'Una mano 扌 intenta empujar la estantería de cabezas 隹.'}
+      - {by: agent, kind: character, private: false, date: '2026-10-26', text: '推 tuī: 扌 «mano» da el sentido y 隹 el sonido, el mismo que en 谁 shéi.'}
   - id: w.la.pull
     use: [read]
     use_reason: 'se lee en las puertas (拉 «tire»), junto a 推'
@@ -453,7 +453,7 @@ entries:
     meaning: {en: 'below, down', es: 'abajo, debajo'}
     source: {batch: 015-2026-10-31-volver-a-casa-y-para-entender, date: '2026-10-31', file: 'propuesta del agente: HSK 1 por frecuencia', origin: gaps}
     comments:
-      - {date: '2026-10-31', kind: linguistic, private: false, text: '楼下 «abajo, en la planta de abajo»; 下车 «bajar del coche». Lo contrario es 上: 楼上, 上车.'}
+      - {by: agent, date: '2026-10-31', kind: linguistic, private: false, text: '楼下 «abajo, en la planta de abajo»; 下车 «bajar del coche». Lo contrario es 上: 楼上, 上车.'}
   - id: w.zhan
     use: say
     role: content
@@ -464,7 +464,7 @@ entries:
     connection: {kind: sound, text: '占 da el sonido a 站 zhàn, 点 diǎn y 店 diàn: un punto en el reloj (点), bajo techo (店, una tienda) y de pie 立 (站, donde esperas).', with: [点, 店]}
     source: {batch: 015-2026-10-31-volver-a-casa-y-para-entender, date: '2026-10-31', file: 'propuesta del agente: HSK 1 por frecuencia', origin: gaps}
     comments:
-      - {date: '2026-10-31', kind: linguistic, private: false, text: '地铁站 «estación de metro», 车站 «estación, parada». Como verbo es «estar de pie».'}
+      - {by: agent, date: '2026-10-31', kind: linguistic, private: false, text: '地铁站 «estación de metro», 车站 «estación, parada». Como verbo es «estar de pie».'}
   - id: w.qiche
     use: say
     role: content
@@ -474,7 +474,7 @@ entries:
     meaning: {en: car, es: coche}
     source: {batch: 015-2026-10-31-volver-a-casa-y-para-entender, date: '2026-10-31', file: 'propuesta del agente: HSK 1 por frecuencia', origin: gaps}
     comments:
-      - {date: '2026-10-31', kind: linguistic, private: false, text: 'Palabra a palabra: 汽 «vapor» + 车 «vehículo». Al hablar, muchas veces basta 车: 我开车 «conduzco».'}
+      - {by: agent, date: '2026-10-31', kind: linguistic, private: false, text: 'Palabra a palabra: 汽 «vapor» + 车 «vehículo». Al hablar, muchas veces basta 车: 我开车 «conduzco».'}
   - id: w.waimian
     use: say
     role: content
@@ -484,8 +484,8 @@ entries:
     meaning: {en: outside, es: fuera}
     source: {batch: 009-2026-10-10-situaciones-huecos-y-contrastes, date: '2026-10-09', file: review-008-2026-10-08-pedir-ayuda-lugares-y-finales.md, origin: attic, rescued: 015-2026-10-31-volver-a-casa-y-para-entender}
     comments:
-      - {date: '2026-10-31', kind: linguistic, private: false, text: '你在外面吗？ «¿estás fuera?». 外 suelto casi no se usa: al hablar, 外面.'}
-      - {date: '2026-11-06', kind: linguistic, private: false, text: '面 aquí es «lado»: 外面, «el lado de fuera». En 见面 es «cara»: verse las caras. 外 «fuera» sale también en 外国 y 外语.', original: OJO ESTO PENSABA QUE MISN ERA CARA DE FORMA EXCLUSIVA ASI QUE HABRA QUE MATIZAR}
+      - {by: agent, date: '2026-10-31', kind: linguistic, private: false, text: '你在外面吗？ «¿estás fuera?». 外 suelto casi no se usa: al hablar, 外面.'}
+      - {by: yago, date: '2026-11-06', kind: linguistic, private: false, text: '面 aquí es «lado»: 外面, «el lado de fuera». En 见面 es «cara»: verse las caras. 外 «fuera» sale también en 外国 y 外语.', original: OJO ESTO PENSABA QUE MISN ERA CARA DE FORMA EXCLUSIVA ASI QUE HABRA QUE MATIZAR}
   - id: w.fei
     use: say
     role: content
@@ -495,7 +495,7 @@ entries:
     meaning: {es: volar; ir en avión, en: to fly}
     source: {origin: gaps, batch: 016-2026-11-06-improvisar-y-la-clase-del-6, file: 'propuesta del agente: HSK 1 por frecuencia', date: '2026-11-06'}
     comments:
-      - {date: '2026-11-06', kind: linguistic, private: false, text: 'El 飞 de 飞机 «avión», la máquina que vuela. 我明天飞北京 «mañana vuelo a Pekín».'}
+      - {by: agent, date: '2026-11-06', kind: linguistic, private: false, text: 'El 飞 de 飞机 «avión», la máquina que vuela. 我明天飞北京 «mañana vuelo a Pekín».'}
   - id: w.laidao
     use: hear
     role: content
@@ -514,7 +514,7 @@ entries:
     meaning: {es: plaza, en: 'square, plaza'}
     source: {origin: class, batch: 016-2026-11-06-improvisar-y-la-clase-del-6, file: hoja de clase 2026-11-06, date: '2026-11-06'}
     comments:
-      - {date: '2026-11-06', kind: linguistic, private: false, text: 'El mismo 场 de 商场 «centro comercial» y 机场 «aeropuerto»: un sitio abierto y grande.'}
+      - {by: agent, date: '2026-11-06', kind: linguistic, private: false, text: 'El mismo 场 de 商场 «centro comercial» y 机场 «aeropuerto»: un sitio abierto y grande.'}
   - id: w.huijia
     use: say
     role: content
@@ -524,7 +524,7 @@ entries:
     meaning: {es: 'volver a casa', en: 'to go home'}
     source: {origin: inbox, batch: 003-2026-10-01-comer-dinero-y-contrastes, file: sin-fecha_pegado-en-el-chat-2.md, date: '2026-10-01'}
     comments:
-      - {kind: linguistic, private: false, date: '2026-10-01', text: '回 «volver» + 家 «casa». Encadena otra acción detrás: 我回家睡觉 «me voy a casa a dormir».'}
+      - {by: agent, kind: linguistic, private: false, date: '2026-10-01', text: '回 «volver» + 家 «casa». Encadena otra acción detrás: 我回家睡觉 «me voy a casa a dormir».'}
   - id: w.huidao
     use: say
     role: content
@@ -534,7 +534,7 @@ entries:
     meaning: {en: to get back to, es: 'volver a, llegar de vuelta'}
     source: {batch: 015-2026-10-31-volver-a-casa-y-para-entender, date: '2026-10-31', file: 'propuesta del agente: HSK 1 por frecuencia', origin: gaps}
     comments:
-      - {date: '2026-10-31', kind: linguistic, private: false, text: '回 «volver» + 到 «llegar»: 我回到家了 «ya estoy de vuelta en casa». Sin 到, 回家 es solo «volver a casa».'}
+      - {by: agent, date: '2026-10-31', kind: linguistic, private: false, text: '回 «volver» + 到 «llegar»: 我回到家了 «ya estoy de vuelta en casa». Sin 到, 回家 es solo «volver a casa».'}
   - id: w.jinlai
     use: say
     role: content
@@ -544,7 +544,7 @@ entries:
     meaning: {es: entrar (hacia aquí), en: to come in}
     source: {origin: inbox, batch: 009-2026-10-10-situaciones-huecos-y-contrastes, file: review-008-2026-10-08-pedir-ayuda-lugares-y-finales.md, date: '2026-10-09'}
     comments:
-      - {kind: linguistic, private: false, date: '2026-10-09', text: '进来 es entrar hacia donde está quien habla; 进去, entrar alejándose, hacia allí. El 来 y el 去 dicen hacia dónde: 来 «venir», 去 «ir».'}
+      - {by: agent, kind: linguistic, private: false, date: '2026-10-09', text: '进来 es entrar hacia donde está quien habla; 进去, entrar alejándose, hacia allí. El 来 y el 去 dicen hacia dónde: 来 «venir», 去 «ir».'}
   - id: w.jinqu
     use: say
     role: content
@@ -563,7 +563,7 @@ entries:
     meaning: {es: salir (hacia aquí), en: to come out}
     source: {origin: inbox, batch: 010-2026-10-11-construir-numeros-y-movimiento, file: review-009-2026-10-10-situaciones-huecos-y-contrastes.md, date: '2026-10-11'}
     comments:
-      - {kind: linguistic, private: false, date: '2026-10-11', text: '出 «salir» + 来 «hacia aquí»: sales hacia donde está quien habla. 快出来！ «¡sal ya!», si te esperan fuera. 出去 es salir alejándose.'}
+      - {by: agent, kind: linguistic, private: false, date: '2026-10-11', text: '出 «salir» + 来 «hacia aquí»: sales hacia donde está quien habla. 快出来！ «¡sal ya!», si te esperan fuera. 出去 es salir alejándose.'}
     accept_pinyin_mismatch: '来 va átono detrás de un verbo: chūlai'
   - id: w.chuqu
     use: say
@@ -575,8 +575,8 @@ entries:
     accept_pinyin_mismatch: 'la segunda sílaba es átona en el habla'
     source: {origin: attic, batch: 002-2026-09-29-clima-apellidos-y-caracteres, file: mixto_29_y_hoy la de hace 2 dias.md, date: '2026-09-27', rescued: 003-2026-10-01-comer-dinero-y-contrastes}
     comments:
-      - {kind: linguistic, private: false, date: '2026-10-01', text: '出 es una planta que sale de un tiesto. 出来 chūlái es salir hacia aquí.'}
-      - {kind: linguistic, private: false, date: '2026-10-01', text: '出去啊？ «¿sales?» es un saludo al cruzarte con alguien que se va.'}
+      - {by: yago, kind: linguistic, private: false, date: '2026-10-01', text: '出 es una planta que sale de un tiesto. 出来 chūlái es salir hacia aquí.'}
+      - {by: agent, kind: linguistic, private: false, date: '2026-10-01', text: '出去啊？ «¿sales?» es un saludo al cruzarte con alguien que se va.'}
   - id: g.chu-direction
     kind: group
     basis: set
@@ -610,7 +610,7 @@ entries:
     connection: {kind: sound, with: [成], text: '成 chéng da el sonido a 城 chéng; al lado, 土 «tierra»: la muralla de tierra.'}
     source: {origin: attic, batch: 013-2026-10-23-pagar-opinar-y-contrastes, file: 'diapositivas 2026-10-23', date: '2026-10-23', rescued: 018-2026-11-23-paneles-y-contrastes}
     comments:
-      - {date: '2026-11-23', kind: linguistic, private: false, text: '长 cháng «largo» + 城 chéng «muralla, ciudad amurallada»: la muralla larga. Mide más de veinte mil kilómetros: 长城有两万多公里.'}
+      - {by: agent, date: '2026-11-23', kind: linguistic, private: false, text: '长 cháng «largo» + 城 chéng «muralla, ciudad amurallada»: la muralla larga. Mide más de veinte mil kilómetros: 长城有两万多公里.'}
   - id: w.gugong
     use: hear
     role: content
@@ -623,7 +623,7 @@ entries:
     level_reason: 'nombre propio que no está en la lista; salió en clase y es la visita más famosa de Pekín'
     source: {origin: class, batch: 018-2026-11-23-paneles-y-contrastes, file: 'review-017, «Tus notas»: apuntes de clase', date: '2026-11-23'}
     comments:
-      - {date: '2026-11-23', kind: linguistic, private: false, text: '故 «antiguo, de antes» + 宫 «palacio»: el palacio de antes. En español se la llama Ciudad Prohibida; en chino, simplemente 故宫.'}
+      - {by: agent, date: '2026-11-23', kind: linguistic, private: false, text: '故 «antiguo, de antes» + 宫 «palacio»: el palacio de antes. En español se la llama Ciudad Prohibida; en chino, simplemente 故宫.'}
   - id: e.laodifang
     use: say
     role: content
@@ -636,5 +636,5 @@ entries:
     level_reason: 'no está en la lista; 老 y 地方 son HSK 1 y 2, y es muy de diario al quedar'
     source: {origin: inbox, batch: 018-2026-11-23-paneles-y-contrastes, file: 'chat 2026-11-23', date: '2026-11-23'}
     comments:
-      - {date: '2026-11-23', kind: linguistic, private: false, text: 'Palabra a palabra: 老 «viejo, de siempre» + 地方 «sitio»: el sitio de siempre. El mismo 老 de 老朋友 «amigo de toda la vida».'}
-      - {date: '2026-11-23', kind: usage, private: false, text: 'Al quedar basta con decirlo: 老地方？ «¿en el sitio de siempre?», o 老地方见！ «¡nos vemos donde siempre!».'}
+      - {by: agent, date: '2026-11-23', kind: linguistic, private: false, text: 'Palabra a palabra: 老 «viejo, de siempre» + 地方 «sitio»: el sitio de siempre. El mismo 老 de 老朋友 «amigo de toda la vida».'}
+      - {by: agent, date: '2026-11-23', kind: usage, private: false, text: 'Al quedar basta con decirlo: 老地方？ «¿en el sitio de siempre?», o 老地方见！ «¡nos vemos donde siempre!».'}

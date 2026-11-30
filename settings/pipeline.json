@@ -1217,6 +1217,23 @@
    "rule": "design «Tarjetas» (colores por tono)"
   },
   {
+   "id": "provenance-mark",
+   "group": "back",
+   "title": "Quién lo escribió, a la vista",
+   "explain": "Cada comentario y cada imagen para recordar dice quién lo escribió: «tuya» si sale de tus apuntes, «del agente» si lo redactó o inventó el agente, en pequeño en el título del panel.",
+   "type": "toggle",
+   "default": true,
+   "value": true,
+   "promptFragment": {
+    "true": "Todo comentario nuevo lleva `by: yago` si sale de los apuntes del que aprende (lo que lleva `original`, lo de clase, sus pistas de sonido, lo copiado tal cual) y `by: agent` si lo escribe el agente; toda `memory` de hanzi.yaml, `memory_by`. En la tarjeta, una marca discreta «tuya» o «del agente».",
+    "false": "Los comentarios llevan `by`, pero las tarjetas no lo muestran."
+   },
+   "enforcedBy": "comment_provenance_problems (error en check), by_mark, public_notes",
+   "deterministic": true,
+   "step": "5, 7",
+   "rule": "design «Comentarios» (quién lo escribió)"
+  },
+  {
    "id": "mnemonic-every-item",
    "group": "mnemonics",
    "title": "Mnemotecnia para todo",
@@ -1310,6 +1327,23 @@
    "answer": "respuestas a las 36 preguntas, 2026-11-30",
    "step": "7",
    "rule": "goal «Cómo se practican las frases» (el reverso)"
+  },
+  {
+   "id": "mnemonic-aims",
+   "group": "mnemonics",
+   "title": "Forma o significado",
+   "explain": "Separa las mnemotecnias que salen de la forma del carácter (sus piezas, su aspecto) de los trucos sobre el sentido o el sonido, con dos títulos: «Para recordar la forma» y «Para recordar el significado».",
+   "type": "toggle",
+   "default": true,
+   "value": true,
+   "promptFragment": {
+    "true": "Toda mnemotecnia lleva `aim`: `shape` si la imagen sale de las piezas o del aspecto del carácter, `meaning` si es un truco sobre el sentido o el sonido sin la forma; la imagen para recordar de un carácter es siempre `shape`.",
+    "false": "Las mnemotecnias van todas bajo «Mnemotecnia»."
+   },
+   "enforcedBy": "comment_provenance_problems (error en check), mnemonic_title",
+   "deterministic": true,
+   "step": "5, 7",
+   "rule": "design «Comentarios» (forma o significado)"
   },
   {
    "id": "mnemonic-museum-link",

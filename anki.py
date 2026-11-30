@@ -1370,11 +1370,43 @@ def museum_link(hz):
     return MUSEUM_URL + urllib.parse.quote(hz or "", safe="")
 
 
-def museum_note(title, body_html, hz):
+COMMENT_BY = {"yago": "tuya", "agent": "del agente"}       # quién escribió un comentario (`by`) y su marca
+MNEMONIC_AIM = {"shape": "Para recordar la forma", "meaning": "Para recordar el significado"}   # `aim` de una mnemotecnia
+
+
+def by_mark(by):
+    """La marca discreta de quién lo escribió (interruptor `provenance-mark`): «tuya» o «del agente»; nada si no se sabe."""
+    label = COMMENT_BY.get(by)
+    return f' <span class="by by--{by}">{label}</span>' if label else ""
+
+
+def mnemonic_title(c, hz, py=""):
+    """El título de un panel de mnemotecnia según su `aim`: la forma (sus piezas, su aspecto) o el significado (un
+    truco sobre el sentido o el sonido)."""
+    head = MNEMONIC_AIM.get(c.get("aim"), "Mnemotecnia")
+    return " · ".join(x for x in (head, f"{hz} {py}".strip()) if x)
+
+
+def comment_provenance_problems(items):
+    """(errores, avisos): todo comentario dice quién lo escribió (`by`: yago o agent) y toda mnemotecnia a qué apunta
+    (`aim`: shape o meaning); un comentario con `original` lo escribió él."""
+    errors, warnings = [], []
+    for it in items:
+        for c in it.get("comments", []):
+            if c.get("by") not in COMMENT_BY:
+                errors.append(f"{it['id']}: comentario sin `by` (yago o agent): «{(c.get('text') or '')[:40]}»")
+            elif c.get("original") and c["by"] != "yago":
+                warnings.append(f"{it['id']}: comentario con `original` (lo escribió él) y `by: {c['by']}`")
+            if c.get("kind") == "mnemonic" and c.get("aim") not in MNEMONIC_AIM:
+                errors.append(f"{it['id']}: mnemotecnia sin `aim` (shape o meaning): «{(c.get('text') or '')[:40]}»")
+    return errors, warnings
+
+
+def museum_note(title, body_html, hz, by=None):
     """Un panel de mnemotecnia con el título enlazado al museo y, al final, un «Ver en el museo» discreto. El panel
-    entero no es un enlace: en Anki del móvil, eso impide seleccionar el texto."""
+    entero no es un enlace: en Anki del móvil, eso impide seleccionar el texto. `by`: quién la escribió."""
     url = esc(museum_link(hz))
-    return (f'<h4><a href="{url}">{esc(title)}</a></h4>{body_html}'
+    return (f'<h4><a href="{url}">{esc(title)}</a>{by_mark(by)}</h4>{body_html}'
             f'<p class="note-more"><a href="{url}">Ver en el museo</a></p>')
 
 
@@ -3317,6 +3349,10 @@ def validate(entries, sentences, exercises, require_audio=True):
                 any(str(x.get("added", "")) >= CARDS_CAP_SINCE for x in xs):
             warnings.append(f"{tid}: {len(xs)} tarjetas la evalúan (tope {CARDS_PER_ITEM_MAX}). Quitar una extra o "
                             f"justificarla en accept_cards (un fallo visto en stats, algo de clase)")
+    # Quién escribió cada comentario (`by`) y a qué apunta una mnemotecnia (`aim`): docs/design.md, «Comentarios».
+    prov_errors, prov_warnings = comment_provenance_problems(entries + sentences + exercises)
+    errors += prov_errors
+    warnings += prov_warnings
     # Lo que se muestra de un comentario va redactado; el apunte literal vive en `original`.
     for it in entries + sentences + exercises:
         for c in it.get("comments", []):
@@ -3372,6 +3408,8 @@ def validate(entries, sentences, exercises, require_audio=True):
         for ch, n in notes.items():
             if not ((n.get("origin") or {}).get("es") and (n.get("gloss") or {}).get("es")):
                 errors.append(f"hanzi.yaml: {ch} sin glosa u origen en español")
+            if n.get("memory") and (n.get("memory_by") not in COMMENT_BY or n.get("memory_aim") not in MNEMONIC_AIM):
+                errors.append(f"hanzi.yaml: {ch} lleva `memory` sin `memory_by` (yago o agent) o `memory_aim` (shape o meaning)")
             if n.get("memory") and not (n["memory"] or {}).get("es"):
                 errors.append(f"hanzi.yaml: {ch} lleva `memory` sin texto en español")
             if needs_memory(n) and not n.get("memory"):
@@ -3570,6 +3608,9 @@ hr#answer { border: 0; border-top: 1px solid var(--line); max-width: 30em; margi
 .note-more { margin: 6px 0 0; font-size: 12px; text-align: right; }
 .note-more a, a.note-more { color: var(--muted); }
 .note--lesson h4::before { content: "📖 "; }
+.by { float: right; margin-left: 8px; font-size: 10px; font-weight: 400; font-style: italic; letter-spacing: 0;
+      text-transform: none; color: var(--muted); opacity: .8; }
+.ch-memory .by { float: none; }
 .note--group .note-body > div { padding: 5px 8px; margin: 0 -8px; border-radius: 8px; }
 .note--group .note-body > div + div { border-top: 1px solid var(--line); }
 .note--group .is-target { background: rgba(179,48,29,.13); }
@@ -4323,7 +4364,7 @@ def card_fields(ex, eby, sby, manifest, media_files):
                                                                          eby.get(t, {}).get("comments", []), kind)}
     spread = spread_mnemonics(ex, eby, sby, note_targets)
     chars_html = character_lines(shown_hz, lang, list(eby.values()), card_lv,
-                                 own_memory=own("mnemonic") | {hz for hz, _, _ in spread if len(hz) == 1},
+                                 own_memory=own("mnemonic") | {hz for hz, _, _, _ in spread if len(hz) == 1},
                                  own_origin=own("character"),
                                  reading=ans.get("pinyin") if ex["type"] == "charsound" else first.get("pinyin"))
     if chars_html:
@@ -4357,12 +4398,14 @@ def card_fields(ex, eby, sby, manifest, media_files):
     merged = {}
     for c in comments:
         if c.get("private", True) is False and c.get("kind") == "linguistic" and id(c) not in ptheory:
-            merged.setdefault(word_of.get(id(c), ""), []).append(c.get("text", ""))
+            merged.setdefault(word_of.get(id(c), ""), []).append((c.get("text", ""), c.get("by")))
     for hz, texts in merged.items():
-        texts.sort(key=lambda t: not t.startswith("Palabra a palabra"))
+        texts.sort(key=lambda t: not t[0].startswith("Palabra a palabra"))
         # Con aspecto de nota y un título que dice de qué va (review 013: «no pongas solo NOTA»).
         title = f"Uso y significado · {hz}" if hz else "Uso y significado"
-        add(rank["linguistic"], f"<h4>{esc(title)}</h4>" + "".join(f"<p>{esc(t)}</p>" for t in texts), "linguistic")
+        bys = {by for _, by in texts}
+        add(rank["linguistic"], f"<h4>{esc(title)}{by_mark(bys.pop()) if len(bys) == 1 else ''}</h4>"
+            + "".join(f"<p>{esc(t)}</p>" for t, _ in texts), "linguistic")
     # «Por qué se escribe así» es otra forma de recordarlo: si la entrada ya tiene su mnemotecnia, manda la
     # mnemotecnia y el análisis del carácter no sale en la tarjeta (review 013); en el cuaderno se queda.
     with_mnemonic = {word_of.get(id(c)) for c in comments if c.get("kind") == "mnemonic" and c.get("private", True) is False}
@@ -4375,15 +4418,17 @@ def card_fields(ex, eby, sby, manifest, media_files):
             head = labels.get(c.get("kind"), "Comentario")
             if c.get("kind") == "mnemonic":
                 hz = word_of.get(id(c)) or ans.get("hanzi") or ""
-                head = f"Mnemotecnia · {hz} · imagen para recordar, no su origen" if hz else head + " · imagen para recordar, no su origen"
+                head = mnemonic_title(c, hz)
                 if hz:   # al museo de mnemotecnias de la web (`mnemonic-museum-link`)
-                    add(rank["mnemonic"], museum_note(head, esc(c.get("text")), hz), "mnemonic")
+                    add(rank["mnemonic"], museum_note(head, esc(c.get("text")), hz, c.get("by")), "mnemonic")
                     continue
-            add(rank.get(c.get("kind"), 3.5), f"<h4>{esc(head)}</h4>{esc(c.get('text'))}")
+                add(rank["mnemonic"], f"<h4>{esc(head)}{by_mark(c.get('by'))}</h4>{esc(c.get('text'))}", "mnemonic")
+                continue
+            add(rank.get(c.get("kind"), 3.5), f"<h4>{esc(head)}{by_mark(c.get('by'))}</h4>{esc(c.get('text'))}")
     # Las mnemotecnias de las palabras que salen en la tarjeta sin ser su objetivo (review 011: «tus mnemotecnias,
     # en todas partes»): en una frase, las de sus palabras; en una palabra, las de sus caracteres.
-    for hz, py, text in spread:
-        add(3.15, museum_note(f"Mnemotecnia · {hz} {py} · imagen para recordar, no su origen", esc(text), hz), "mnemonic")
+    for hz, py, text, c in spread:
+        add(3.15, museum_note(mnemonic_title(c, hz, py), esc(text), hz, c.get("by")), "mnemonic")
 
     typed = ans.get("typed", "")
     # Lo esperado para comparar lo escrito: tecleadas y frases para decir (en estas, escribir es opcional).
@@ -4431,7 +4476,7 @@ SPREAD_MAX = 3   # mnemotecnias de otras palabras en una tarjeta, como mucho
 
 
 def spread_mnemonics(ex, eby, sby, shown):
-    """[(hanzi, pinyin, texto)]: las mnemotecnias del que aprende (comentarios `mnemonic` públicos) de lo que aparece
+    """[(hanzi, pinyin, texto, comentario)]: las mnemotecnias (comentarios `mnemonic` públicos) de lo que aparece
     en la tarjeta sin ser su objetivo: en una frase, sus palabras; en una palabra de varios hanzi, sus caracteres
     (como palabra suelta o como carácter). Sin las de los objetivos (`shown`, ya salen) y sin repetir hanzi."""
     if ex.get("type") in ("charsound", "nuance", "contrast", "pattern"):
@@ -4455,7 +4500,7 @@ def spread_mnemonics(ex, eby, sby, shown):
             continue
         for c in e.get("comments", []):
             if c.get("kind") == "mnemonic" and c.get("private", True) is False:
-                out.append((e["hanzi"], e.get("pinyin", ""), c.get("text", "")))
+                out.append((e["hanzi"], e.get("pinyin", ""), c.get("text", ""), c))
                 seen.add(e["hanzi"])
                 break
     return out[:SPREAD_MAX]
@@ -4617,7 +4662,8 @@ def character_lines(hanzi, lang="es", entries=None, max_level=None, own_memory=(
                      + (f'<span class="ch-formula">{" · ".join(formula)}</span>' if formula else "")
                      + (f'<span class="ch-why">{esc(why)}</span>' if why else "")
                      + (f'<span class="ch-memory">Para recordarlo (no es su origen): {esc(memory)} '
-                        f'<a class="note-more" href="{esc(museum_link(ch))}">Ver en el museo</a></span>' if memory else "")
+                        f'<a class="note-more" href="{esc(museum_link(ch))}">Ver en el museo</a>'
+                        f'{by_mark(n.get("memory_by"))}</span>' if memory else "")
                      + (f'<span class="ch-also">También en {"、".join(esc(w) for w in more)}</span>' if more else "")
                      + "</div>")
     return "".join(lines)
@@ -4981,6 +5027,8 @@ def export_characters(entries, levels):
             "traditional": note.get("traditional"),
             # Una imagen para recordarlo desde su forma de hoy: se rotula como tal, nunca como su origen.
             "memory": note.get("memory"),
+            "memoryBy": note.get("memory_by") if note.get("memory") else None,
+            "memoryAim": note.get("memory_aim") if note.get("memory") else None,
             "confidence": note.get("confidence"),
             "override": note.get("override"),
             "entry": home["id"] if home else None,
@@ -5219,7 +5267,9 @@ def export_dictionary(entries, sentences, exercises, history_cache=None, batch=N
         return (MEDIA / item["file"]).relative_to(ROOT).as_posix() if item else None
 
     def public_notes(item):
-        return [{"kind": c.get("kind"), "text": c.get("text")} for c in item.get("comments", [])
+        # Quién lo escribió (`by`: yago o agent) y, en una mnemotecnia, a qué apunta (`aim`: shape o meaning).
+        return [{"kind": c.get("kind"), "text": c.get("text"), "by": c.get("by")}
+                | ({"aim": c.get("aim")} if c.get("kind") == "mnemonic" else {}) for c in item.get("comments", [])
                 if c.get("private", True) is False]
 
     groups_of = groups_by_member(entries)

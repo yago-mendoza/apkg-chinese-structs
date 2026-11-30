@@ -80,6 +80,7 @@ Pasos del flujo: los de `docs/design.md`, «Flujo de un lote»: 1 entrada · 2 c
 | `no-line-diagrams` | Sin diagramas de línea | sí | Ninguna tarjeta dibuja la franja del día, la escala ni el eje de tiempo; lo que aclaraban va en las pistas y en un «Para entender». | 7 | design «Tarjetas» (sin diagramas de línea); goal «Cómo se practican las frases» | **sin aplicar**: `card_fields` dibuja `diagrams_html` (rango 8.6) |
 | `no-pronunciation-theory` | Sin teoría de pronunciación | sí | Ninguna tarjeta ni reverso explica una regla de pronunciación; se practica de oído. | 7 | goal «El pinyin por delante» | `card_fields`, `required_cards` |
 | `tone-colors` | Colores por tono | sí | Cada sílaba y su hanzi, del color de su tono, solo donde se ve su pinyin. | 10 | design «Tarjetas» (colores por tono) | `tone_color` |
+| `provenance-mark` | Quién lo escribió, a la vista | sí | Cada comentario y cada imagen para recordar dice quién lo escribió: «tuya» si sale de tus apuntes, «del agente» si lo redactó o inventó el agente, en pequeño en el título del panel. | 5, 7 | design «Comentarios» (quién lo escribió) | comment_provenance_problems (error en check), by_mark, public_notes |
 
 ## Mnemotecnias
 
@@ -88,6 +89,7 @@ Pasos del flujo: los de `docs/design.md`, «Flujo de un lote»: 1 entrada · 2 c
 | `mnemonic-every-item` | Mnemotecnia para todo | sí | Cada palabra y carácter nuevo, y cada antiguo que se toca, lleva una mnemotecnia sugerida, genérica y nunca personal. | 5, 7 | design «Comentarios» (mnemotecnia para todo); goal «Cómo se explica un carácter» | parcial: `needs_memory` solo avisa de los hanzi difíciles |
 | `tone-in-mnemonic` | El tono dentro de la mnemotecnia | Sí, cuando no fuerce | Recordar el tono es lo que más cuesta: la imagen lo mete cuando sale natural. | 5 | goal «Cómo se explica un carácter» | criterio del agente |
 | `mnemonic-and-origin` | Mnemotecnia y origen del carácter | Las dos, el origen solo si de verdad ayuda | La mnemotecnia primero; el origen, en una línea, solo cuando de verdad ayuda. Un «ayuda fonética» a secas no ayuda: se omite. | 7 | goal «Cómo se practican las frases» (el reverso) | character_lines (own_memory); la línea de origen con mnemotecnia, pendiente |
+| `mnemonic-aims` | Forma o significado | sí | Separa las mnemotecnias que salen de la forma del carácter (sus piezas, su aspecto) de los trucos sobre el sentido o el sonido, con dos títulos: «Para recordar la forma» y «Para recordar el significado». | 5, 7 | design «Comentarios» (forma o significado) | comment_provenance_problems (error en check), mnemonic_title |
 | `mnemonic-museum-link` | Mnemotecnia enlazada al museo | sí | El título de cada panel de mnemotecnia (la propia, las de otras palabras y la imagen para recordar de un carácter) enlaza al museo de mnemotecnias de la web, y al final lleva «Ver en el museo»; el panel entero no es un enlace. | 7 | design «Tarjetas» (reverso por importancia) | `museum_note`, `museum_link`, `character_lines` (`MUSEUM_URL`) |
 
 ## Lecciones

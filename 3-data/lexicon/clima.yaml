@@ -19,9 +19,9 @@ entries:
     meaning: {es: calor; caluroso, en: hot}
     source: {origin: class, batch: 002-2026-09-29-clima-apellidos-y-caracteres, file: mixto_29_y_hoy la de hace 2 dias.md, date: '2026-09-29'}
     comments:
-      - {kind: sound, private: false, date: '2026-09-29', text: Suena un poco a «rua»., original: ri suena (rua) un poco solo un poco sabes}
-      - {kind: sound, private: false, date: '2026-10-08', text: 'Suena casi «reoa», muy rápido.', original: 'se proncuca ''reoa'' pero rapido'}
-      - {kind: mnemonic, private: false, date: '2026-10-26', text: 'Arriba, una mano 扌 sujeta una bolita 丸 sobre el fuego 灬: ¡quema! No se confunde con 日 rì «sol» ni con 丸 wán «bolita».', original: 'Arriba ves 执, que puedes separar visualmente en 扌 «mano» + 丸 «bolita». Úsalo para imaginar una mano sujetando una bolita sobre el fuego: ¡quema! […] Y separa bien estos tres: 热 rè = calor; 日 rì = sol/día; 丸 wán = bolita/píldora.'}
+      - {by: yago, kind: sound, private: false, date: '2026-09-29', text: Suena un poco a «rua»., original: ri suena (rua) un poco solo un poco sabes}
+      - {by: yago, kind: sound, private: false, date: '2026-10-08', text: 'Suena casi «reoa», muy rápido.', original: 'se proncuca ''reoa'' pero rapido'}
+      - {by: yago, aim: shape, kind: mnemonic, private: false, date: '2026-10-26', text: 'Arriba, una mano 扌 sujeta una bolita 丸 sobre el fuego 灬: ¡quema! No se confunde con 日 rì «sol» ni con 丸 wán «bolita».', original: 'Arriba ves 执, que puedes separar visualmente en 扌 «mano» + 丸 «bolita». Úsalo para imaginar una mano sujetando una bolita sobre el fuego: ¡quema! […] Y separa bien estos tres: 热 rè = calor; 日 rì = sol/día; 丸 wán = bolita/píldora.'}
   - id: w.leng
     use: say
     role: content
@@ -40,7 +40,7 @@ entries:
     meaning: {es: llover, en: to rain}
     source: {origin: inbox, batch: 002-2026-09-29-clima-apellidos-y-caracteres, file: mixto_29_y_hoy la de hace 2 dias.md, date: '2026-09-27'}
     comments:
-      - {kind: linguistic, private: false, date: '2026-09-27', text: 下 «caer» + 雨 yǔ «lluvia». 雨 también está en 需 de 需要.}
+      - {by: agent, kind: linguistic, private: false, date: '2026-09-27', text: 下 «caer» + 雨 yǔ «lluvia». 雨 también está en 需 de 需要.}
   - id: w.yun
     use: hear
     role: content
@@ -50,7 +50,7 @@ entries:
     meaning: {es: 'nube', en: 'cloud'}
     source: {origin: attic, batch: 002-2026-09-29-clima-apellidos-y-caracteres, file: mixto_29_y_hoy la de hace 2 dias.md, date: '2026-09-27', rescued: 008-2026-10-08-pedir-ayuda-lugares-y-finales}
     comments:
-      - {kind: character, private: false, date: '2026-09-27', text: 'Aparece en la parte de abajo de 会 huì.'}
+      - {by: agent, kind: character, private: false, date: '2026-09-27', text: 'Aparece en la parte de abajo de 会 huì.'}
   - id: w.xingxing
     use: hear
     role: content
@@ -61,7 +61,7 @@ entries:
     meaning: {es: 'estrella', en: 'star'}
     source: {origin: class, batch: 008-2026-10-08-pedir-ayuda-lugares-y-finales, file: diapositivas 2026-10-08, date: '2026-10-08'}
     comments:
-      - {kind: linguistic, private: false, date: '2026-10-08', text: '星 suelto casi no se usa: al hablar, 星星. Es el mismo 星 de 星期.'}
+      - {by: agent, kind: linguistic, private: false, date: '2026-10-08', text: '星 suelto casi no se usa: al hablar, 星星. Es el mismo 星 de 星期.'}
   - id: w.yueliang
     use: say
     role: content
@@ -72,8 +72,8 @@ entries:
     meaning: {es: 'luna', en: 'moon'}
     source: {origin: attic, batch: 002-2026-09-29-clima-apellidos-y-caracteres, file: mixto_29_y_hoy la de hace 2 dias.md, date: '2026-09-27', rescued: 008-2026-10-08-pedir-ayuda-lugares-y-finales}
     comments:
-      - {kind: linguistic, private: false, date: '2026-09-27', text: '月 ya es «luna» (y «mes»); 月亮 es la palabra corriente para la luna. 亮 pierde el tono: yuèliang.'}
-      - {kind: mnemonic, private: false, date: '2026-10-11', text: 'La luna 月 brilla en lo alto: 亮 «brillante» lleva arriba la parte de arriba de 高 «alto».'}
+      - {by: agent, kind: linguistic, private: false, date: '2026-09-27', text: '月 ya es «luna» (y «mes»); 月亮 es la palabra corriente para la luna. 亮 pierde el tono: yuèliang.'}
+      - {by: agent, aim: shape, kind: mnemonic, private: false, date: '2026-10-11', text: 'La luna 月 brilla en lo alto: 亮 «brillante» lleva arriba la parte de arriba de 高 «alto».'}
   - id: w.xue.snow
     use: hear
     role: content
@@ -83,7 +83,7 @@ entries:
     meaning: {es: 'nieve', en: 'snow'}
     source: {origin: class, batch: 008-2026-10-08-pedir-ayuda-lugares-y-finales, file: diapositivas 2026-10-08, date: '2026-10-08'}
     comments:
-      - {kind: linguistic, private: false, date: '2026-10-08', text: '«Nieva» es 下雪, igual que 下雨 «llueve».'}
+      - {by: agent, kind: linguistic, private: false, date: '2026-10-08', text: '«Nieva» es 下雪, igual que 下雨 «llueve».'}
   - id: w.xiaxue
     use: say
     role: content
@@ -93,7 +93,7 @@ entries:
     meaning: {es: 'nevar', en: 'to snow'}
     source: {origin: class, batch: 008-2026-10-08-pedir-ayuda-lugares-y-finales, file: diapositivas 2026-10-08, date: '2026-10-08'}
     comments:
-      - {kind: linguistic, private: false, date: '2026-10-08', text: 'Palabra a palabra: 下 «caer, bajar» + 雪 «nieve». Como 下雨: 北京下雪了 «está nevando en Pekín».'}
+      - {by: agent, kind: linguistic, private: false, date: '2026-10-08', text: 'Palabra a palabra: 下 «caer, bajar» + 雪 «nieve». Como 下雨: 北京下雪了 «está nevando en Pekín».'}
   - id: w.shan
     use: hear
     role: content
@@ -103,7 +103,7 @@ entries:
     meaning: {es: 'montaña', en: 'mountain'}
     source: {origin: class, batch: 008-2026-10-08-pedir-ayuda-lugares-y-finales, file: diapositivas 2026-10-08, date: '2026-10-08'}
     comments:
-      - {kind: linguistic, private: false, date: '2026-10-08', text: '爬山 «subir a la montaña» es una afición muy común en China.'}
+      - {by: agent, kind: linguistic, private: false, date: '2026-10-08', text: '爬山 «subir a la montaña» es una afición muy común en China.'}
   - id: w.dao
     use: hear
     role: content
@@ -113,8 +113,8 @@ entries:
     meaning: {es: 'isla', en: 'island'}
     source: {origin: class, batch: 008-2026-10-08-pedir-ayuda-lugares-y-finales, file: diapositivas 2026-10-08, date: '2026-10-08'}
     comments:
-      - {kind: mnemonic, private: false, date: '2026-10-20', text: 'Una montaña 山 en el mar con un pájaro 鸟 encima: una isla.', original: 'isla mnemotenica, es nua montaña y enicma tiene un pajaro'}
-      - {kind: linguistic, private: false, date: '2026-10-20', text: 'Suena casi como 到 dào «llegar»: 我们到岛上了 «hemos llegado a la isla» junta los dos.'}
+      - {by: yago, aim: shape, kind: mnemonic, private: false, date: '2026-10-20', text: 'Una montaña 山 en el mar con un pájaro 鸟 encima: una isla.', original: 'isla mnemotenica, es nua montaña y enicma tiene un pajaro'}
+      - {by: agent, kind: linguistic, private: false, date: '2026-10-20', text: 'Suena casi como 到 dào «llegar»: 我们到岛上了 «hemos llegado a la isla» junta los dos.'}
   - id: w.hua.flower
     use: hear
     role: content
@@ -124,7 +124,7 @@ entries:
     meaning: {es: 'flor', en: 'flower'}
     source: {origin: class, batch: 008-2026-10-08-pedir-ayuda-lugares-y-finales, file: diapositivas 2026-10-08, date: '2026-10-08'}
     comments:
-      - {kind: linguistic, private: false, date: '2026-10-08', text: 'Como verbo es «gastar»: 花钱 «gastar dinero».'}
+      - {by: agent, kind: linguistic, private: false, date: '2026-10-08', text: 'Como verbo es «gastar»: 花钱 «gastar dinero».'}
   - id: g.re-ri
     kind: group
     basis: soundalike
@@ -144,7 +144,7 @@ entries:
     meaning: {es: lluvia, en: rain}
     source: {origin: inbox, batch: 012-2026-10-19-querer-poder-y-matices, file: 'material de una clase de prueba', date: '2026-10-19'}
     comments:
-      - {kind: linguistic, private: false, date: '2026-10-19', text: 'Llover es 下雨 «cae la lluvia»: 下雨了 «está lloviendo».'}
+      - {by: agent, kind: linguistic, private: false, date: '2026-10-19', text: 'Llover es 下雨 «cae la lluvia»: 下雨了 «está lloviendo».'}
   - id: w.feng
     use: say
     role: content
@@ -154,7 +154,7 @@ entries:
     meaning: {es: 'viento', en: 'wind'}
     source: {origin: gaps, batch: 013-2026-10-23-pagar-opinar-y-contrastes, file: 'propuesta del agente: HSK 1 por frecuencia', date: '2026-10-23'}
     comments:
-      - {kind: linguistic, private: false, date: '2026-10-23', text: 'Con 大: 今天风很大 «hoy hace mucho viento». Es el fēng de tus deberes del 13: termina en -ng.'}
+      - {by: agent, kind: linguistic, private: false, date: '2026-10-23', text: 'Con 大: 今天风很大 «hoy hace mucho viento». Es el fēng de tus deberes del 13: termina en -ng.'}
   - id: w.xing.star
     use: say
     role: content
@@ -168,8 +168,8 @@ entries:
     relations: [w.xingxing]
     source: {origin: review, batch: 017-2026-11-11-pedir-en-el-restaurante, file: review-016-2026-11-06-improvisar-y-la-clase-del-6.md, date: '2026-11-11'}
     comments:
-      - {date: '2026-11-11', kind: usage, private: false, text: 'Para valorar algo: 五星 «cinco estrellas». 请给我五星！ «¡ponme cinco estrellas!».'}
-      - {date: '2026-11-11', kind: linguistic, private: false, text: El mismo 星 de 星期 «semana» y 星星 «estrellas».}
+      - {by: agent, date: '2026-11-11', kind: usage, private: false, text: 'Para valorar algo: 五星 «cinco estrellas». 请给我五星！ «¡ponme cinco estrellas!».'}
+      - {by: agent, date: '2026-11-11', kind: linguistic, private: false, text: El mismo 星 de 星期 «semana» y 星星 «estrellas».}
   - id: w.qingtian
     use: say
     role: content
@@ -180,5 +180,5 @@ entries:
     connection: {kind: sound, with: [请, 清, 睛], text: '青 qīng da el sonido a 晴 qíng, igual que a 请 qǐng y 清 qīng; en 睛 jīng (眼睛) ya suena distinto.'}
     source: {origin: class, batch: 018-2026-11-23-paneles-y-contrastes, file: 'review-017, «Tus notas»: apuntes de clase', date: '2026-11-23'}
     comments:
-      - {date: '2026-11-23', kind: sound, private: false, text: 'qíng, no míng: sube como 情, no como 明.'}
-      - {date: '2026-11-23', kind: character, private: false, text: '日 «sol» + 青 qīng, que da el sonido (como en 请 y 清): el cielo limpio con sol.'}
+      - {by: yago, date: '2026-11-23', kind: sound, private: false, text: 'qíng, no míng: sube como 情, no como 明.'}
+      - {by: agent, date: '2026-11-23', kind: character, private: false, text: '日 «sol» + 青 qīng, que da el sonido (como en 请 y 清): el cielo limpio con sol.'}

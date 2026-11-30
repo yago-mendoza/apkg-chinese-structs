@@ -14,8 +14,8 @@ entries:
     relations: []
     accept_pinyin_mismatch: segunda sílaba en tono neutro en el habla estándar
     comments:
-      - {kind: linguistic, private: false, date: '2026-10-07', text: 'Palabra a palabra: 谢 «agradecer», repetido: la repetición lo hace más amable.'}
-      - {kind: linguistic, private: false, date: '2026-10-11', text: 'A 谢谢 se responde 不客气 o 不用谢. 没关系 es para 对不起, y 没问题, para un favor que te piden.'}
+      - {by: agent, kind: linguistic, private: false, date: '2026-10-07', text: 'Palabra a palabra: 谢 «agradecer», repetido: la repetición lo hace más amable.'}
+      - {by: agent, kind: linguistic, private: false, date: '2026-10-11', text: 'A 谢谢 se responde 不客气 o 不用谢. 没关系 es para 对不起, y 没问题, para un favor que te piden.'}
   - id: w.qing
     use: say
     role: content
@@ -25,8 +25,8 @@ entries:
     meaning: {es: por favor, en: please}
     source: {origin: class, batch: 001-2026-09-25-primeras-clases, file: sin-fecha_hojas-01-06.txt, date: '2026-09-21'}
     comments:
-      - {kind: linguistic, private: false, date: 2026-09-25, text: 'Fórmula cortés: 请您 + verbo, «le ruego que…». Por ejemplo, 请您进 qǐng nín jìn, «pase, por favor».', original: 'qǐng nín [verbo] = please you <do smth> (formal)'}
-      - {kind: character, private: false, date: '2026-09-27', text: '请 = 讠 «hablar» + 青 qīng, que da el sonido. La misma pista en 清 qīng «claro» [HSK 6], 晴 qíng «despejado» [HSK 2] y 情 qíng «sentimiento» [HSK 7]; lo que aporta 青 es el sonido, no un significado de «claridad».', original: 'verde azul da como claridad y speech claridad o algo asi ?'}
+      - {by: yago, kind: linguistic, private: false, date: 2026-09-25, text: 'Fórmula cortés: 请您 + verbo, «le ruego que…». Por ejemplo, 请您进 qǐng nín jìn, «pase, por favor».', original: 'qǐng nín [verbo] = please you <do smth> (formal)'}
+      - {by: yago, kind: character, private: false, date: '2026-09-27', text: '请 = 讠 «hablar» + 青 qīng, que da el sonido. La misma pista en 清 qīng «claro» [HSK 6], 晴 qíng «despejado» [HSK 2] y 情 qíng «sentimiento» [HSK 7]; lo que aporta 青 es el sonido, no un significado de «claridad».', original: 'verde azul da como claridad y speech claridad o algo asi ?'}
   - id: w.dui
     use: say
     role: content
@@ -38,8 +38,8 @@ entries:
     meaning: {es: 'correcto; sí, eso es', en: 'right, correct'}
     source: {origin: class, batch: 001-2026-09-25-primeras-clases, file: sin-fecha_hojas-01-06.txt, date: '2026-09-21'}
     comments:
-      - {kind: note, private: false, date: 2026-09-25, text: 'Variante más natural en conversación: 对啊 duì a.', original: duì a / méi cuò (+ intenso)}
-      - {kind: sound, private: false, date: '2026-10-08', text: 'Suena casi «duei», alargando la e.', original: 'dui sonuds like dueee'}
+      - {by: yago, kind: note, private: false, date: 2026-09-25, text: 'Variante más natural en conversación: 对啊 duì a.', original: duì a / méi cuò (+ intenso)}
+      - {by: yago, kind: sound, private: false, date: '2026-10-08', text: 'Suena casi «duei», alargando la e.', original: 'dui sonuds like dueee'}
   - id: e.haode
     use: say
     role: content
@@ -52,8 +52,8 @@ entries:
     source: {origin: class, batch: 001-2026-09-25-primeras-clases, file: sin-fecha_hojas-01-06.txt, date: '2026-09-21'}
     accept_cards: 'pediste más ejemplos de cuándo 好的 y cuándo 是的 (review 015)'
     comments:
-      - {kind: linguistic, private: false, date: '2026-10-07', text: 'Palabra a palabra: 好 «bien» + 的: «bien, vale».'}
-      - {kind: note, private: false, date: 2026-09-25, text: 'Expresa acuerdo o conformidad: «vale», «muy bien», «de acuerdo».', original: 'subjetivo, muy bien, gusto'}
+      - {by: agent, kind: linguistic, private: false, date: '2026-10-07', text: 'Palabra a palabra: 好 «bien» + 的: «bien, vale».'}
+      - {by: yago, kind: note, private: false, date: 2026-09-25, text: 'Expresa acuerdo o conformidad: «vale», «muy bien», «de acuerdo».', original: 'subjetivo, muy bien, gusto'}
   - id: e.qingwen
     use: say
     role: content
@@ -63,7 +63,7 @@ entries:
     meaning: {es: disculpe (para preguntar), en: excuse me (before asking)}
     source: {origin: inbox, batch: 002-2026-09-29-clima-apellidos-y-caracteres, file: mixto_29_y_hoy la de hace 2 dias.md, date: '2026-09-27'}
     comments:
-      - {kind: linguistic, private: false, date: '2026-09-27', text: 'Palabra a palabra: 请 «por favor» + 问 wèn «preguntar»: la forma cortés de abrir una pregunta a alguien.'}
+      - {by: agent, kind: linguistic, private: false, date: '2026-09-27', text: 'Palabra a palabra: 请 «por favor» + 问 wèn «preguntar»: la forma cortés de abrir una pregunta a alguien.'}
   - id: e.qingjin
     use: say
     role: content
@@ -73,7 +73,7 @@ entries:
     meaning: {es: 'pase, por favor', en: 'come in, please'}
     source: {origin: inbox, batch: 002-2026-09-29-clima-apellidos-y-caracteres, file: mixto_29_y_hoy la de hace 2 dias.md, date: '2026-09-27'}
     comments:
-      - {kind: linguistic, private: false, date: '2026-10-07', text: 'Palabra a palabra: 请 «por favor» + 进 «entrar».'}
+      - {by: agent, kind: linguistic, private: false, date: '2026-10-07', text: 'Palabra a palabra: 请 «por favor» + 进 «entrar».'}
   - id: e.qingzuo
     use: say
     role: content
@@ -83,7 +83,7 @@ entries:
     meaning: {es: 'siéntese, por favor', en: please sit down}
     source: {origin: inbox, batch: 002-2026-09-29-clima-apellidos-y-caracteres, file: mixto_29_y_hoy la de hace 2 dias.md, date: '2026-09-27'}
     comments:
-      - {kind: linguistic, private: false, date: '2026-10-07', text: 'Palabra a palabra: 请 «por favor» + 坐 «sentarse».'}
+      - {by: agent, kind: linguistic, private: false, date: '2026-10-07', text: 'Palabra a palabra: 请 «por favor» + 坐 «sentarse».'}
   - id: e.shide
     use: say
     role: content
@@ -96,8 +96,8 @@ entries:
     source: {origin: class, batch: 002-2026-09-29-clima-apellidos-y-caracteres, file: mixto_29_y_hoy la de hace 2 dias.md, date: '2026-09-29'}
     accept_cards: 'pediste más ejemplos de cuándo 好的 y cuándo 是的 (review 015)'
     comments:
-      - {kind: linguistic, private: false, date: '2026-10-07', text: 'Palabra a palabra: 是 «ser» + 的: «así es».'}
-      - {date: '2026-11-06', kind: tip, private: false, text: '是的 confirma que algo es así: si te preguntan «¿eres tú?» o «¿es tuyo?», 是的. 好的 acepta lo que te proponen o te piden: a «¿quedamos a las siete?», 好的.'}
+      - {by: agent, kind: linguistic, private: false, date: '2026-10-07', text: 'Palabra a palabra: 是 «ser» + 的: «así es».'}
+      - {by: agent, date: '2026-11-06', kind: tip, private: false, text: '是的 confirma que algo es así: si te preguntan «¿eres tú?» o «¿es tuyo?», 是的. 好的 acepta lo que te proponen o te piden: a «¿quedamos a las siete?», 好的.'}
   - id: w.en
     use: say
     role: content
@@ -111,8 +111,8 @@ entries:
     accept_pinyin_mismatch: 'como asentimiento se dice cayendo, èn; pypinyin da ń, la lectura de «¿eh?»'
     source: {origin: class, batch: 002-2026-09-29-clima-apellidos-y-caracteres, file: mixto_29_y_hoy la de hace 2 dias.md, date: '2026-09-29'}
     comments:
-      - {kind: mnemonic, private: false, date: '2026-10-19', text: 'Una boca 口 junto a un corazón 心 con alguien dentro: el «mm» de quien escucha sin decir nada; según el tono, sí, extrañeza o «me da igual».', original: 'El èn es lit 嗯 tipo boca y corazon y un palitroque de una persona tipo el inocente que te deja como, mm, sabes, indiferente etre extañado t te da igual'}
-      - {kind: linguistic, private: false, date: '2026-10-19', text: 'Repetido, 嗯嗯 es el «ajá, ajá» de quien sigue la conversación; dicho seco, puede sonar a indiferencia.'}
+      - {by: yago, aim: shape, kind: mnemonic, private: false, date: '2026-10-19', text: 'Una boca 口 junto a un corazón 心 con alguien dentro: el «mm» de quien escucha sin decir nada; según el tono, sí, extrañeza o «me da igual».', original: 'El èn es lit 嗯 tipo boca y corazon y un palitroque de una persona tipo el inocente que te deja como, mm, sabes, indiferente etre extañado t te da igual'}
+      - {by: agent, kind: linguistic, private: false, date: '2026-10-19', text: 'Repetido, 嗯嗯 es el «ajá, ajá» de quien sigue la conversación; dicho seco, puede sonar a indiferencia.'}
   - id: w.keyi
     use: say
     role: content
@@ -123,12 +123,12 @@ entries:
     accept_cards: '会, 能 y 可以 con el mismo verbo, la confusión central de su examen del review 011'
     source: {origin: inbox, batch: 002-2026-09-29-clima-apellidos-y-caracteres, file: mixto_29_y_hoy la de hace 2 dias.md, date: '2026-09-27'}
     comments:
-      - {kind: note, private: false, date: '2026-09-29', text: 'También sirve de «vale», como 好的.', original: kê yî = okay (like ke ài) (its liek phnetical calco)}
-      - {kind: linguistic, private: false, date: '2026-09-27', text: '可 delante de un verbo lo vuelve «-able»: 可以 «se puede», 可爱 «mono, adorable», 可怕 kěpà «temible» [HSK 2].'}
-      - {kind: linguistic, private: false, date: '2026-10-01', text: 'Pregunta y respuesta a la vez: 可以吗？ —可以。 «¿Se puede? —Sí». En una tienda, 这个大小可以吗？ «¿este tamaño está bien?». Según el contexto también se dice 行 xíng [HSK 1] o 没问题 méi wèntí [问题 HSK 2], «no hay problema».', original: 'En kêyî hay que explcar que no es lo mismo poder tener permiso que 能 (néng): poder / ser capaz de. [...] keyi estaria bien hacer hincapie en que est tanto "poder" para preguntas como respuesta como ... loksea, y expresiones sinonimss segun ctx sabes'}
-      - {kind: mnemonic, private: false, date: '2026-10-09', text: 'Kěyǐ suena un poco a «can», «poder» en inglés.', original: Sound a bit like can  (jeje pa recorfar)}
-      - {kind: mnemonic, private: false, date: '2026-10-21', text: '可以: 可 es un plato sobre una mesa que hay que retirar; 以, un camarero con una patilla larga y cara triste. El camarero ve el plato y pregunta: «¿Puedo retirarlo?». ¡Sí, puede!'}
-      - {kind: mnemonic, private: false, date: '2026-10-21', text: '可 también parece el ojo de un sapo mágico que da cualidades a las cosas: 可爱, 可以.', original: 'El plato tambien me recuerda como al ojonde un sapo magiconque hacenlas cosas -iblencomo querible dabes? Adjetivozanverbos prancosas, saponque tenda culidades hahahaha sabes un poco hoax'}
+      - {by: yago, kind: note, private: false, date: '2026-09-29', text: 'También sirve de «vale», como 好的.', original: kê yî = okay (like ke ài) (its liek phnetical calco)}
+      - {by: yago, kind: linguistic, private: false, date: '2026-09-27', text: '可 delante de un verbo lo vuelve «-able»: 可以 «se puede», 可爱 «mono, adorable», 可怕 kěpà «temible» [HSK 2].'}
+      - {by: yago, kind: linguistic, private: false, date: '2026-10-01', text: 'Pregunta y respuesta a la vez: 可以吗？ —可以。 «¿Se puede? —Sí». En una tienda, 这个大小可以吗？ «¿este tamaño está bien?». Según el contexto también se dice 行 xíng [HSK 1] o 没问题 méi wèntí [问题 HSK 2], «no hay problema».', original: 'En kêyî hay que explcar que no es lo mismo poder tener permiso que 能 (néng): poder / ser capaz de. [...] keyi estaria bien hacer hincapie en que est tanto "poder" para preguntas como respuesta como ... loksea, y expresiones sinonimss segun ctx sabes'}
+      - {by: yago, aim: meaning, kind: mnemonic, private: false, date: '2026-10-09', text: 'Kěyǐ suena un poco a «can», «poder» en inglés.', original: Sound a bit like can  (jeje pa recorfar)}
+      - {by: agent, aim: shape, kind: mnemonic, private: false, date: '2026-10-21', text: '可以: 可 es un plato sobre una mesa que hay que retirar; 以, un camarero con una patilla larga y cara triste. El camarero ve el plato y pregunta: «¿Puedo retirarlo?». ¡Sí, puede!'}
+      - {by: yago, aim: shape, kind: mnemonic, private: false, date: '2026-10-21', text: '可 también parece el ojo de un sapo mágico que da cualidades a las cosas: 可爱, 可以.', original: 'El plato tambien me recuerda como al ojonde un sapo magiconque hacenlas cosas -iblencomo querible dabes? Adjetivozanverbos prancosas, saponque tenda culidades hahahaha sabes un poco hoax'}
   - id: g.yes-forms
     kind: group
     basis: set
@@ -152,9 +152,9 @@ entries:
     accept_pinyin_mismatch: 'la última sílaba es átona: yìsi'
     source: {origin: inbox, batch: 003-2026-10-01-comer-dinero-y-contrastes, file: sin-fecha_pegado-en-el-chat.md, date: '2026-10-01'}
     comments:
-      - {kind: linguistic, private: false, date: '2026-10-07', text: 'Palabra a palabra: 不 «no» + 好意思 «tener cara para algo»: «no tengo cara», qué apuro.'}
-      - {kind: linguistic, private: false, date: '2026-10-01', text: 'Para una molestia pequeña: llegar tarde, pasar, interrumpir, pedir algo. Es muy cotidiano, también entre jóvenes, y no suena formal.'}
-      - {date: '2026-11-23', kind: linguistic, private: false, text: '好意思 es «no tener reparo en algo»; 不好意思, «me da apuro». De ahí «perdona» (al molestar o pasar) y también «qué vergüenza» (si te invitan, 我不好意思). Es más suave que 对不起, que es pedir perdón de verdad.'}
+      - {by: agent, kind: linguistic, private: false, date: '2026-10-07', text: 'Palabra a palabra: 不 «no» + 好意思 «tener cara para algo»: «no tengo cara», qué apuro.'}
+      - {by: agent, kind: linguistic, private: false, date: '2026-10-01', text: 'Para una molestia pequeña: llegar tarde, pasar, interrumpir, pedir algo. Es muy cotidiano, también entre jóvenes, y no suena formal.'}
+      - {by: agent, date: '2026-11-23', kind: linguistic, private: false, text: '好意思 es «no tener reparo en algo»; 不好意思, «me da apuro». De ahí «perdona» (al molestar o pasar) y también «qué vergüenza» (si te invitan, 我不好意思). Es más suave que 对不起, que es pedir perdón de verdad.'}
   - id: w.duibuqi
     use: say
     role: content
@@ -165,8 +165,8 @@ entries:
     meaning: {es: lo siento, en: "I'm sorry"}
     source: {origin: inbox, batch: 003-2026-10-01-comer-dinero-y-contrastes, file: sin-fecha_pegado-en-el-chat.md, date: '2026-10-01'}
     comments:
-      - {kind: linguistic, private: false, date: '2026-10-06', text: '对得起 es estar a la altura con alguien; 对不起, no estarlo: te he fallado, perdón.'}
-      - {kind: mnemonic, private: false, date: '2026-10-09', text: '对不起 empieza por 对 «sí, correcto»: al pedir perdón juntas las manos, como quien afirma y reza. El que empieza por 不 «no», 不客气, es la mano que dice que no: «no hay de qué».', original: 'Cuando digo duibuqi y bukeqi me confundo. Duibuqi, bukeqi. Pero si lo pienso, el que empieza por bu, que es no. Si lo hago con la mano, como diciendo que no con la mano, es como de nada, está claro. Bukeqi. Pero si digo duibuqi, pedir perdón es como juntar las manos, como si fuera a rezar, lo cual se parece más a afirmar algo, como dui. Dui. Dui. Duibuqi. y así me acuerdo. Podrías apuntar eso en la card que toque'}
+      - {by: agent, kind: linguistic, private: false, date: '2026-10-06', text: '对得起 es estar a la altura con alguien; 对不起, no estarlo: te he fallado, perdón.'}
+      - {by: yago, aim: shape, kind: mnemonic, private: false, date: '2026-10-09', text: '对不起 empieza por 对 «sí, correcto»: al pedir perdón juntas las manos, como quien afirma y reza. El que empieza por 不 «no», 不客气, es la mano que dice que no: «no hay de qué».', original: 'Cuando digo duibuqi y bukeqi me confundo. Duibuqi, bukeqi. Pero si lo pienso, el que empieza por bu, que es no. Si lo hago con la mano, como diciendo que no con la mano, es como de nada, está claro. Bukeqi. Pero si digo duibuqi, pedir perdón es como juntar las manos, como si fuera a rezar, lo cual se parece más a afirmar algo, como dui. Dui. Dui. Duibuqi. y así me acuerdo. Podrías apuntar eso en la card que toque'}
   - id: g.excuse
     kind: group
     basis: set
@@ -188,10 +188,10 @@ entries:
     accept_pinyin_mismatch: 'la última sílaba es átona: guānxi'
     source: {origin: inbox, batch: 003-2026-10-01-comer-dinero-y-contrastes, file: sin-fecha_pegado-en-el-chat-2.md, date: '2026-10-01'}
     comments:
-      - {kind: linguistic, private: false, date: '2026-10-01', text: 'La respuesta a 对不起 o a 不好意思: «no pasa nada».'}
-      - {kind: linguistic, private: false, date: '2026-10-06', text: 'Palabra a palabra: 没 «no hay» + 关系 [HSK 3] «relación»: no tiene que ver, no importa. Para quitar importancia a algo que ha pasado; para aceptar algo que te piden, 没问题.'}
-      - {kind: mnemonic, private: false, date: '2026-10-09', text: 'Truco: «¡eso no tiene relación con nada importante!».', original: 'SUSTITUYE en el Anki la trad explicación mejor por: 🧠 Truco: «¡Eso no tiene ninguna relación con nada importante!».'}
-      - {kind: character, private: false, date: '2026-10-11', text: '关 «cerrar» y 系 «atar»: lo que está cerrado y atado a otra cosa tiene 关系, «relación». 关 sale solo en 关门 «cerrar la puerta».'}
+      - {by: agent, kind: linguistic, private: false, date: '2026-10-01', text: 'La respuesta a 对不起 o a 不好意思: «no pasa nada».'}
+      - {by: agent, kind: linguistic, private: false, date: '2026-10-06', text: 'Palabra a palabra: 没 «no hay» + 关系 [HSK 3] «relación»: no tiene que ver, no importa. Para quitar importancia a algo que ha pasado; para aceptar algo que te piden, 没问题.'}
+      - {by: yago, aim: meaning, kind: mnemonic, private: false, date: '2026-10-09', text: 'Truco: «¡eso no tiene relación con nada importante!».', original: 'SUSTITUYE en el Anki la trad explicación mejor por: 🧠 Truco: «¡Eso no tiene ninguna relación con nada importante!».'}
+      - {by: agent, kind: character, private: false, date: '2026-10-11', text: '关 «cerrar» y 系 «atar»: lo que está cerrado y atado a otra cosa tiene 关系, «relación». 关 sale solo en 关门 «cerrar la puerta».'}
     accept_cards: 'YAGO las confunde y pidió reforzarlas (review 009): elegir entre las cuatro respuestas hechas y un matiz corto.'
   - id: e.bukeqi
     use: say
@@ -203,9 +203,9 @@ entries:
     accept_pinyin_mismatch: 'la última sílaba es átona: kèqi (al hablar, 不 sube a bú)'
     source: {origin: inbox, batch: 003-2026-10-01-comer-dinero-y-contrastes, file: sin-fecha_pegado-en-el-chat-2.md, date: '2026-10-01'}
     comments:
-      - {kind: linguistic, private: false, date: '2026-10-01', text: 'La respuesta a 谢谢. Literalmente, «no hagas cumplidos».'}
-      - {kind: linguistic, private: false, date: '2026-10-06', text: 'Palabra a palabra: 客气 [HSK 5] es tener cumplidos, como un invitado 客; 不客气, «no hace falta cumplido». Su 气 qi no es el 起 qǐ de 对不起: son caracteres distintos.'}
-      - {date: '2026-10-31', kind: linguistic, original: 'Invitado se dice 客人 (kèrén)... ke es un poco eso, nvitado pero para usarlo falta el ren, como con comerciante', private: false, text: '客 kè es «invitado»: 不客气, «no hace falta tanta ceremonia». El invitado o el cliente es 客人 kèrén [HSK 2]; como con 商人 shāngrén [HSK 2], sin 人 no se usa.'}
+      - {by: agent, kind: linguistic, private: false, date: '2026-10-01', text: 'La respuesta a 谢谢. Literalmente, «no hagas cumplidos».'}
+      - {by: agent, kind: linguistic, private: false, date: '2026-10-06', text: 'Palabra a palabra: 客气 [HSK 5] es tener cumplidos, como un invitado 客; 不客气, «no hace falta cumplido». Su 气 qi no es el 起 qǐ de 对不起: son caracteres distintos.'}
+      - {by: yago, date: '2026-10-31', kind: linguistic, original: 'Invitado se dice 客人 (kèrén)... ke es un poco eso, nvitado pero para usarlo falta el ren, como con comerciante', private: false, text: '客 kè es «invitado»: 不客气, «no hace falta tanta ceremonia». El invitado o el cliente es 客人 kèrén [HSK 2]; como con 商人 shāngrén [HSK 2], sin 人 no se usa.'}
     accept_cards: 'YAGO las confunde y pidió reforzarlas (review 009): elegir entre las cuatro respuestas hechas y un matiz corto.'
   - id: w.bang
     use: say
@@ -216,10 +216,10 @@ entries:
     meaning: {es: 'ayudar (a alguien)', en: 'to help'}
     source: {origin: inbox, batch: 003-2026-10-01-comer-dinero-y-contrastes, file: sin-fecha_pegado-en-el-chat-2.md, date: '2026-10-01'}
     comments:
-      - {kind: linguistic, private: false, date: '2026-10-01', text: 'Con la persona detrás: 帮我 «ayúdame». Es la forma corriente al hablar.'}
-      - {kind: mnemonic, private: false, date: '2026-10-19', text: 'Una ciudad 阝 tan próspera 丰 que reparte telas 巾 a quien las necesita: eso es ayudar.', original: '«Una ciudad tan abundante y próspera que reparte telas entre quienes las necesitan para AYUDARLOS».'}
-      - {date: '2026-11-06', kind: mnemonic, private: false, text: '帮: todo el país 邦 se une para ayudar a alguien que se ha quedado sin ropa, y cada uno aporta un paño 巾.', original: 'Todo el país se une para ayudar a alguien que se ha quedado sin ropa, aportando cada uno un paño». ALGO QUE VISTE, en definitiva'}
-      - {date: '2026-11-06', kind: character, private: false, text: 'Arriba, 邦 bāng da el sonido (antes era «país»; hoy, al hablar, país es 国家); abajo, 巾 jīn «paño, tela», el mismo de 帅.'}
+      - {by: agent, kind: linguistic, private: false, date: '2026-10-01', text: 'Con la persona detrás: 帮我 «ayúdame». Es la forma corriente al hablar.'}
+      - {by: yago, aim: shape, kind: mnemonic, private: false, date: '2026-10-19', text: 'Una ciudad 阝 tan próspera 丰 que reparte telas 巾 a quien las necesita: eso es ayudar.', original: '«Una ciudad tan abundante y próspera que reparte telas entre quienes las necesitan para AYUDARLOS».'}
+      - {by: yago, aim: shape, date: '2026-11-06', kind: mnemonic, private: false, text: '帮: todo el país 邦 se une para ayudar a alguien que se ha quedado sin ropa, y cada uno aporta un paño 巾.', original: 'Todo el país se une para ayudar a alguien que se ha quedado sin ropa, aportando cada uno un paño». ALGO QUE VISTE, en definitiva'}
+      - {by: agent, date: '2026-11-06', kind: character, private: false, text: 'Arriba, 邦 bāng da el sonido (antes era «país»; hoy, al hablar, país es 国家); abajo, 巾 jīn «paño, tela», el mismo de 帅.'}
   - id: w.bangmang
     use: hear
     role: content
@@ -229,7 +229,7 @@ entries:
     meaning: {es: 'echar una mano', en: 'to give a hand'}
     source: {origin: inbox, batch: 003-2026-10-01-comer-dinero-y-contrastes, file: sin-fecha_pegado-en-el-chat-2.md, date: '2026-10-01'}
     comments:
-      - {kind: linguistic, private: false, date: '2026-10-01', text: 'No lleva a quién detrás: 他来帮忙 «viene a echar una mano». «Ayúdame» es 帮我.'}
+      - {by: agent, kind: linguistic, private: false, date: '2026-10-01', text: 'No lleva a quién detrás: 他来帮忙 «viene a echar una mano». «Ayúdame» es 帮我.'}
   - id: w.bangzhu
     use: hear
     role: content
@@ -239,7 +239,7 @@ entries:
     meaning: {es: 'ayudar; ayuda', en: 'to help; help'}
     source: {origin: inbox, batch: 003-2026-10-01-comer-dinero-y-contrastes, file: sin-fecha_pegado-en-el-chat-2.md, date: '2026-10-01'}
     comments:
-      - {kind: linguistic, private: false, date: '2026-10-01', text: 'Más formal que 帮, y también sustantivo: 谢谢你的帮助 «gracias por tu ayuda».'}
+      - {by: agent, kind: linguistic, private: false, date: '2026-10-01', text: 'Más formal que 帮, y también sustantivo: 谢谢你的帮助 «gracias por tu ayuda».'}
   - id: g.bang
     kind: group
     basis: set
@@ -262,7 +262,7 @@ entries:
     level_reason: elogio coloquial muy frecuente; 你 y 真 son HSK 1, 棒 suelto es más alto pero aquí va fijo
     source: {origin: class, batch: 004-2026-10-02-ser-nombres-y-describir, file: diapositivas 2026-09-29, date: '2026-09-29'}
     comments:
-      - {kind: linguistic, private: false, date: '2026-10-07', text: 'Palabra a palabra: 你 «tú» + 真 «de verdad» + 棒 «estupendo»: «eres estupendo de verdad».'}
+      - {by: agent, kind: linguistic, private: false, date: '2026-10-07', text: 'Palabra a palabra: 你 «tú» + 真 «de verdad» + 棒 «estupendo»: «eres estupendo de verdad».'}
   - id: e.nalinali
     use: drop
     use_reason: 'tradicional: YAGO quiere lo formal de trabajo o lo coloquial de la calle, no lo tradicional (review del lote 004). Hoy se contesta a un elogio con 谢谢.'
@@ -276,7 +276,7 @@ entries:
     level_reason: respuesta fija a un elogio; 哪里 es HSK 1
     source: {origin: class, batch: 004-2026-10-02-ser-nombres-y-describir, file: diapositivas 2026-09-29, date: '2026-09-29'}
     comments:
-      - {kind: linguistic, private: false, date: '2026-10-02', text: 'Respuesta modesta a 你真棒. Suena algo tradicional: hoy, sobre todo entre jóvenes, es más común contestar 谢谢.'}
+      - {by: agent, kind: linguistic, private: false, date: '2026-10-02', text: 'Respuesta modesta a 你真棒. Suena algo tradicional: hoy, sobre todo entre jóvenes, es más común contestar 谢谢.'}
   - id: e.zaishuoyibian
     use: say
     role: content
@@ -289,9 +289,9 @@ entries:
     level_reason: frase de clase desde el primer día; 再 y 说 son HSK 1 y 遍 solo aparece dentro de esta fórmula
     source: {origin: class, batch: 004-2026-10-02-ser-nombres-y-describir, file: diapositivas 2026-09-29, date: '2026-09-29'}
     comments:
-      - {kind: linguistic, private: false, date: '2026-10-07', text: 'Palabra a palabra: 再 «otra vez» + 说 «decir» + 一遍 «una vez entera»: «dilo otra vez entero».'}
-      - {kind: teacher, private: false, date: '2026-10-02', text: 'Lo que se dice en clase para pedir que repitan. Para leer otra vez, 再读一遍 zài dú yí biàn.'}
-      - {date: '2026-10-31', kind: tip, private: false, text: '遍 es «una vez entera»: 再说一遍 «dilo otra vez, todo». 再说一次 también vale, pero para pedir que te repitan, 遍 es lo natural.'}
+      - {by: agent, kind: linguistic, private: false, date: '2026-10-07', text: 'Palabra a palabra: 再 «otra vez» + 说 «decir» + 一遍 «una vez entera»: «dilo otra vez entero».'}
+      - {by: yago, kind: teacher, private: false, date: '2026-10-02', text: 'Lo que se dice en clase para pedir que repitan. Para leer otra vez, 再读一遍 zài dú yí biàn.'}
+      - {by: agent, date: '2026-10-31', kind: tip, private: false, text: '遍 es «una vez entera»: 再说一遍 «dilo otra vez, todo». 再说一次 también vale, pero para pedir que te repitan, 遍 es lo natural.'}
   - id: w.zhidao
     use: say
     role: content
@@ -303,8 +303,8 @@ entries:
     accept_pinyin_mismatch: 'la segunda sílaba se dice átona en el habla'
     source: {origin: class, batch: 006-2026-10-06-edad-numeros-y-familia, file: diapositivas 2026-10-06, date: '2026-10-06'}
     comments:
-      - {kind: linguistic, private: false, date: '2026-10-06', text: '我不知道 «no lo sé».'}
-      - {kind: linguistic, private: false, date: '2026-10-09', text: '知 suelto (不知) suena literario: al hablar, 知道.'}
+      - {by: agent, kind: linguistic, private: false, date: '2026-10-06', text: '我不知道 «no lo sé».'}
+      - {by: agent, kind: linguistic, private: false, date: '2026-10-09', text: '知 suelto (不知) suena literario: al hablar, 知道.'}
   - id: e.zhendema
     use: say
     role: content
@@ -316,7 +316,7 @@ entries:
     level_reason: '真, 的 y 吗 son HSK 1; reacción de todos los días'
     source: {origin: inbox, batch: 006-2026-10-06-edad-numeros-y-familia, file: review-005-2026-10-05-saludos-y-sonidos.md, date: '2026-10-06'}
     comments:
-      - {kind: linguistic, private: false, date: '2026-10-07', text: 'Palabra a palabra: 真的 «de verdad» + 吗: «¿de verdad?».'}
+      - {by: agent, kind: linguistic, private: false, date: '2026-10-07', text: 'Palabra a palabra: 真的 «de verdad» + 吗: «¿de verdad?».'}
   - id: w.wang.forget
     use: say
     role: content
@@ -326,8 +326,8 @@ entries:
     meaning: {es: 'olvidar', en: 'to forget'}
     source: {origin: inbox, batch: 006-2026-10-06-edad-numeros-y-familia, file: review-005-2026-10-05-saludos-y-sonidos.md, date: '2026-10-06'}
     comments:
-      - {kind: linguistic, private: false, date: '2026-10-06', text: '我忘了 «se me ha olvidado»: 了 dice que ya ha pasado.'}
-      - {kind: mnemonic, private: false, date: '2026-10-11', text: 'Arriba, una papelera; abajo, el corazón 心, que en chino también es la mente: tirar algo de la cabeza a la papelera. En 忙 «ocupado» la papelera está al lado del corazón 忄.', original: Curioso que wàng olvidar es el equivalente (parece) un cubo de basura encima de unn corazon como tirar corazon (en chino tambien representa mente) a la basura}
+      - {by: agent, kind: linguistic, private: false, date: '2026-10-06', text: '我忘了 «se me ha olvidado»: 了 dice que ya ha pasado.'}
+      - {by: yago, aim: shape, kind: mnemonic, private: false, date: '2026-10-11', text: 'Arriba, una papelera; abajo, el corazón 心, que en chino también es la mente: tirar algo de la cabeza a la papelera. En 忙 «ocupado» la papelera está al lado del corazón 忄.', original: Curioso que wàng olvidar es el equivalente (parece) un cubo de basura encima de unn corazon como tirar corazon (en chino tambien representa mente) a la basura}
   - id: w.xiaoxin
     use: say
     role: content
@@ -337,8 +337,8 @@ entries:
     meaning: {es: '¡cuidado!; tener cuidado', en: 'careful'}
     source: {origin: inbox, batch: 006-2026-10-06-edad-numeros-y-familia, file: review-005-2026-10-05-saludos-y-sonidos.md, date: '2026-10-06'}
     comments:
-      - {kind: linguistic, private: false, date: '2026-10-06', text: '小 «pequeño» + 心 «corazón»: con el corazón encogido, atento.'}
-      - {date: '2026-11-23', kind: mnemonic, private: false, text: 'Haces el corazón pequeñito para que no te lo atraviesen: cuidado. Al revés que 开心, el corazón abierto: alegría.'}
+      - {by: agent, kind: linguistic, private: false, date: '2026-10-06', text: '小 «pequeño» + 心 «corazón»: con el corazón encogido, atento.'}
+      - {by: agent, aim: meaning, date: '2026-11-23', kind: mnemonic, private: false, text: 'Haces el corazón pequeñito para que no te lo atraviesen: cuidado. Al revés que 开心, el corazón abierto: alegría.'}
   - id: e.duide
     use: say
     role: content
@@ -350,8 +350,8 @@ entries:
     level_reason: '对 y 的 son HSK 1'
     source: {origin: inbox, batch: 006-2026-10-06-edad-numeros-y-familia, file: review-005-2026-10-05-saludos-y-sonidos.md, date: '2026-10-06'}
     comments:
-      - {kind: linguistic, private: false, date: '2026-10-07', text: 'Palabra a palabra: 对 «correcto» + 的: «eso es».'}
-      - {kind: linguistic, private: false, date: '2026-10-06', text: 'Como 对, algo más enfático y coloquial.'}
+      - {by: agent, kind: linguistic, private: false, date: '2026-10-07', text: 'Palabra a palabra: 对 «correcto» + 的: «eso es».'}
+      - {by: agent, kind: linguistic, private: false, date: '2026-10-06', text: 'Como 对, algo más enfático y coloquial.'}
   - id: e.meiwenti
     use: say
     role: content
@@ -365,9 +365,9 @@ entries:
     source: {origin: inbox, batch: 006-2026-10-06-edad-numeros-y-familia, file: review-005-2026-10-05-saludos-y-sonidos.md, date: '2026-10-06'}
     accept_cards: 'el matiz 没问题 / 好问题 sale de tus notas del review 015'
     comments:
-      - {kind: linguistic, private: false, date: '2026-10-06', text: 'Palabra a palabra: 没 «no hay» + 问题 «problema». Para aceptar algo que te piden; para quitar importancia a algo que ha pasado, 没关系.'}
-      - {kind: linguistic, private: false, date: '2026-10-11', text: 'No es la respuesta a 谢谢 (eso es 不客气): se dice cuando te piden algo y aceptas. como a «¿me ayudas?».'}
-      - {date: '2026-11-11', kind: usage, private: false, text: 'También para aceptar una propuesta: —我选地方，你选时间，怎么样？ —没问题！ «yo elijo el sitio y tú la hora, ¿vale? —¡Sin problema!».', original: 'SIGNIFICA SIN PROBLEMA osea cuandoalguien te propone algo tipo 我选地方，你选时间 zenmeyang?" Tu puedes contestar mei wenti.'}
+      - {by: agent, kind: linguistic, private: false, date: '2026-10-06', text: 'Palabra a palabra: 没 «no hay» + 问题 «problema». Para aceptar algo que te piden; para quitar importancia a algo que ha pasado, 没关系.'}
+      - {by: agent, kind: linguistic, private: false, date: '2026-10-11', text: 'No es la respuesta a 谢谢 (eso es 不客气): se dice cuando te piden algo y aceptas. como a «¿me ayudas?».'}
+      - {by: yago, date: '2026-11-11', kind: usage, private: false, text: 'También para aceptar una propuesta: —我选地方，你选时间，怎么样？ —没问题！ «yo elijo el sitio y tú la hora, ¿vale? —¡Sin problema!».', original: 'SIGNIFICA SIN PROBLEMA osea cuandoalguien te propone algo tipo 我选地方，你选时间 zenmeyang?" Tu puedes contestar mei wenti.'}
   - id: w.mingbai
     use: say
     role: content
@@ -379,8 +379,8 @@ entries:
     source: {origin: inbox, batch: 006-2026-10-06-edad-numeros-y-familia, file: review-005-2026-10-05-saludos-y-sonidos.md, date: '2026-10-06'}
     accept_cards: 'pasa el tope por los contrastes y matices que pidió YAGO en sus notas del review 013 (lote 014)'
     comments:
-      - {kind: linguistic, private: false, date: '2026-10-06', text: '明 «claro» + 白 «blanco»: claro como el día. 我明白了 «ya lo entiendo».'}
-      - {kind: linguistic, private: false, date: '2026-10-11', text: 'Es verbo y adjetivo: 我明白 «entiendo»; 很明白 «muy claro». 我明白了 «ahora lo entiendo»: el 了 dice que antes no lo entendías. 懂 solo es verbo.'}
+      - {by: agent, kind: linguistic, private: false, date: '2026-10-06', text: '明 «claro» + 白 «blanco»: claro como el día. 我明白了 «ya lo entiendo».'}
+      - {by: agent, kind: linguistic, private: false, date: '2026-10-11', text: 'Es verbo y adjetivo: 我明白 «entiendo»; 很明白 «muy claro». 我明白了 «ahora lo entiendo»: el 了 dice que antes no lo entendías. 懂 solo es verbo.'}
   - id: w.yixia
     use: say
     role: function
@@ -394,10 +394,10 @@ entries:
     meaning: {es: 'un momento, un poco (detrás del verbo)', en: 'a bit, for a moment (after a verb)'}
     source: {origin: inbox, batch: 008-2026-10-08-pedir-ayuda-lugares-y-finales, file: review-007-2026-10-07-fechas-ordinales-y-clasificadores.md, date: '2026-10-08'}
     comments:
-      - {kind: linguistic, private: false, date: '2026-10-08', text: 'Detrás del verbo: 等一下 «espera un momento», 看一下 «echa un vistazo». Sirve para tres cosas: hacer algo un momento, probar a ver qué pasa y suavizar una petición. A menudo no se traduce.'}
-      - {kind: linguistic, private: false, date: '2026-10-08', text: 'Si hay algo detrás, 一下 va antes: 看一下你的手机 «déjame ver tu móvil».'}
-      - {kind: note, private: false, date: '2026-10-08', text: 'No es lo mismo que 一遍: 说一遍 es decirlo entero; 说一下, comentarlo un momento.'}
-      - {kind: linguistic, private: false, date: '2026-10-11', text: 'No dice que la acción sea superficial: la presenta como breve o ligera, y así suaviza lo que pides. 我想问一下 «quería preguntar una cosa», sin 你; 帮我拿一下 «sujétamelo un momento».'}
+      - {by: agent, kind: linguistic, private: false, date: '2026-10-08', text: 'Detrás del verbo: 等一下 «espera un momento», 看一下 «echa un vistazo». Sirve para tres cosas: hacer algo un momento, probar a ver qué pasa y suavizar una petición. A menudo no se traduce.'}
+      - {by: agent, kind: linguistic, private: false, date: '2026-10-08', text: 'Si hay algo detrás, 一下 va antes: 看一下你的手机 «déjame ver tu móvil».'}
+      - {by: agent, kind: note, private: false, date: '2026-10-08', text: 'No es lo mismo que 一遍: 说一遍 es decirlo entero; 说一下, comentarlo un momento.'}
+      - {by: agent, kind: linguistic, private: false, date: '2026-10-11', text: 'No dice que la acción sea superficial: la presenta como breve o ligera, y así suaviza lo que pides. 我想问一下 «quería preguntar una cosa», sin 你; 帮我拿一下 «sujétamelo un momento».'}
   - id: w.rang
     use: say
     role: content
@@ -408,7 +408,7 @@ entries:
     connection: {kind: sound, with: [上], text: '上 shàng da el sonido a 让 ràng: riman; 讠 «palabra» da el sentido.'}
     source: {origin: inbox, batch: 008-2026-10-08-pedir-ayuda-lugares-y-finales, file: review-007-2026-10-07-fechas-ordinales-y-clasificadores.md, date: '2026-10-08'}
     comments:
-      - {kind: linguistic, private: false, date: '2026-10-08', text: '让 + persona + verbo: 让我想一下 «déjame pensarlo un momento».'}
+      - {by: agent, kind: linguistic, private: false, date: '2026-10-08', text: '让 + persona + verbo: 让我想一下 «déjame pensarlo un momento».'}
   - id: w.jieshi
     use: say
     role: content
@@ -418,7 +418,7 @@ entries:
     meaning: {es: 'explicar', en: 'to explain'}
     source: {origin: inbox, batch: 008-2026-10-08-pedir-ayuda-lugares-y-finales, file: review-007-2026-10-07-fechas-ordinales-y-clasificadores.md, date: '2026-10-08'}
     comments:
-      - {kind: linguistic, private: false, date: '2026-10-08', text: '你可以解释一下吗？ «¿me lo puedes explicar?»: para clase y para el trabajo.'}
+      - {by: agent, kind: linguistic, private: false, date: '2026-10-08', text: '你可以解释一下吗？ «¿me lo puedes explicar?»: para clase y para el trabajo.'}
   - id: w.fanyi
     use: hear
     role: content
@@ -429,7 +429,7 @@ entries:
     meaning: {es: 'traducir; traductor', en: 'to translate; translator'}
     source: {origin: inbox, batch: 008-2026-10-08-pedir-ayuda-lugares-y-finales, file: review-006-2026-10-06-edad-numeros-y-familia.md, date: '2026-10-08'}
     comments:
-      - {kind: linguistic, private: false, date: '2026-10-08', text: '帮我翻译一下 «tradúcemelo, por favor».'}
+      - {by: agent, kind: linguistic, private: false, date: '2026-10-08', text: '帮我翻译一下 «tradúcemelo, por favor».'}
   - id: e.meicuo
     use: say
     role: content
@@ -439,7 +439,7 @@ entries:
     meaning: {es: '¡exacto!, eso es', en: 'exactly'}
     source: {origin: inbox, batch: 008-2026-10-08-pedir-ayuda-lugares-y-finales, file: review-007-2026-10-07-fechas-ordinales-y-clasificadores.md, date: '2026-10-08'}
     comments:
-      - {kind: linguistic, private: false, date: '2026-10-08', text: 'Palabra a palabra: 没 «no hay» + 错 «error»: «no hay error», ¡exacto!'}
+      - {by: agent, kind: linguistic, private: false, date: '2026-10-08', text: 'Palabra a palabra: 没 «no hay» + 错 «error»: «no hay error», ¡exacto!'}
   - id: g.can
     kind: group
     basis: set
@@ -463,7 +463,7 @@ entries:
     level_reason: 走 y 吧 son HSK 1; propuesta de todos los días
     source: {origin: inbox, batch: 009-2026-10-10-situaciones-huecos-y-contrastes, file: review-008-2026-10-08-pedir-ayuda-lugares-y-finales.md, date: '2026-10-09'}
     comments:
-      - {kind: linguistic, private: false, date: '2026-10-09', text: 'Palabra a palabra: 走 «irse, andar» + 吧, que lo propone: «vámonos».'}
+      - {by: agent, kind: linguistic, private: false, date: '2026-10-09', text: 'Palabra a palabra: 走 «irse, andar» + 吧, que lo propone: «vámonos».'}
   - id: e.wodecuo
     use: say
     role: content
@@ -475,8 +475,8 @@ entries:
     level_reason: 我, 的 y 错 son HSK 1
     source: {origin: inbox, batch: 009-2026-10-10-situaciones-huecos-y-contrastes, file: review-008-2026-10-08-pedir-ayuda-lugares-y-finales.md, date: '2026-10-09'}
     comments:
-      - {kind: linguistic, private: false, date: '2026-10-09', text: 我的错 «culpa mía» asume la culpa; 我错了 «me he equivocado» reconoce un error.}
-      - {kind: linguistic, private: false, date: '2026-10-09', text: 'Palabra a palabra: 我的 «mi» + 错 «error»: «mi error», que es como se dice «culpa mía» en chino.'}
+      - {by: agent, kind: linguistic, private: false, date: '2026-10-09', text: 我的错 «culpa mía» asume la culpa; 我错了 «me he equivocado» reconoce un error.}
+      - {by: agent, kind: linguistic, private: false, date: '2026-10-09', text: 'Palabra a palabra: 我的 «mi» + 错 «error»: «mi error», que es como se dice «culpa mía» en chino.'}
   - id: e.shaodeng
     use: say
     role: content
@@ -488,8 +488,8 @@ entries:
     level_reason: 稍 no es de los primeros niveles, pero 稍等 se oye en cada tienda y restaurante; 等 es HSK 1
     source: {origin: inbox, batch: 009-2026-10-10-situaciones-huecos-y-contrastes, file: review-008-2026-10-08-pedir-ayuda-lugares-y-finales.md, date: '2026-10-09'}
     comments:
-      - {kind: linguistic, private: false, date: '2026-10-09', text: 'Más cortés que 等一下: lo dice el que atiende. 请稍等 «espere un momento, por favor».'}
-      - {kind: linguistic, private: false, date: '2026-10-09', text: 'Palabra a palabra: 稍 «un poco» + 等 «esperar»: «espere un poco».'}
+      - {by: yago, kind: linguistic, private: false, date: '2026-10-09', text: 'Más cortés que 等一下: lo dice el que atiende. 请稍等 «espere un momento, por favor».'}
+      - {by: agent, kind: linguistic, private: false, date: '2026-10-09', text: 'Palabra a palabra: 稍 «un poco» + 等 «esperar»: «espere un poco».'}
   - id: e.buyongxie
     use: hear
     role: content
@@ -501,7 +501,7 @@ entries:
     level_reason: 不用 es HSK 1 y 谢 está en 谢谢; respuesta corriente a 谢谢.
     source: {origin: inbox, batch: 010-2026-10-11-construir-numeros-y-movimiento, file: review-009-2026-10-10-situaciones-huecos-y-contrastes.md, date: '2026-10-11'}
     comments:
-      - {kind: linguistic, private: false, date: '2026-10-11', text: 'Palabra a palabra: 不用 «no hace falta» + 谢 «agradecer». Responde a 谢谢, como 不客气.'}
+      - {by: agent, kind: linguistic, private: false, date: '2026-10-11', text: 'Palabra a palabra: 不用 «no hace falta» + 谢 «agradecer». Responde a 谢谢, como 不客气.'}
   - id: g.replies
     kind: group
     basis: set
@@ -523,8 +523,8 @@ entries:
     meaning: {es: deber (lo que toca hacer); seguramente, en: should; probably}
     source: {origin: review, batch: 012-2026-10-19-querer-poder-y-matices, file: review-011-2026-10-16-clase-primero-edad-y-opiniones.md, date: '2026-10-19'}
     comments:
-      - {kind: linguistic, private: false, date: '2026-10-19', text: 'Dos usos: lo que toca, 你应该休息 «deberías descansar»; y lo que se cree, 应该是 «seguramente sí». Para una obligación de verdad, 得 děi.'}
-      - {kind: character, private: false, date: '2026-10-19', text: '该 gāi y 孩 hái llevan 亥 hài, que les da el sonido: -ai en los tres.'}
+      - {by: agent, kind: linguistic, private: false, date: '2026-10-19', text: 'Dos usos: lo que toca, 你应该休息 «deberías descansar»; y lo que se cree, 应该是 «seguramente sí». Para una obligación de verdad, 得 děi.'}
+      - {by: agent, kind: character, private: false, date: '2026-10-19', text: '该 gāi y 孩 hái llevan 亥 hài, que les da el sonido: -ai en los tres.'}
   - id: w.buyong
     use: say
     role: function
@@ -535,7 +535,7 @@ entries:
     accept_pinyin_mismatch: '不 delante de cuarto tono se dice bú: búyòng'
     source: {origin: gaps, batch: 012-2026-10-19-querer-poder-y-matices, file: 'propuesta del agente: HSK 1 por frecuencia', date: '2026-10-19'}
     comments:
-      - {kind: linguistic, private: false, date: '2026-10-19', text: '不用谢 «de nada» (no hace falta dar las gracias); 不用了 «no, gracias, no hace falta».'}
+      - {by: yago, kind: linguistic, private: false, date: '2026-10-19', text: '不用谢 «de nada» (no hace falta dar las gracias); 不用了 «no, gracias, no hace falta».'}
   - id: e.meishenme
     use: say
     role: content
@@ -545,7 +545,7 @@ entries:
     meaning: {es: 'no es nada; no pasa nada', en: 'it''s nothing'}
     source: {origin: gaps, batch: 012-2026-10-19-querer-poder-y-matices, file: 'propuesta del agente: HSK 1 por frecuencia', date: '2026-10-19'}
     comments:
-      - {kind: linguistic, private: false, date: '2026-10-19', text: 'Palabra a palabra: 没 «no hay» + 什么 «nada»: «no hay nada». Ante un 谢谢 o una pregunta preocupada.'}
+      - {by: agent, kind: linguistic, private: false, date: '2026-10-19', text: 'Palabra a palabra: 没 «no hay» + 什么 «nada»: «no hay nada». Ante un 谢谢 o una pregunta preocupada.'}
   - id: w.tongyi
     use: say
     role: content
@@ -556,8 +556,8 @@ entries:
     use_reason: 'HSK 3, pero muy frecuente en una conversación; lo volvió a investigar en sus notas del review 012'
     source: {origin: attic, batch: 009-2026-10-10-situaciones-huecos-y-contrastes, file: review-008-2026-10-08-pedir-ayuda-lugares-y-finales.md, date: '2026-10-09', rescued: 013-2026-10-23-pagar-opinar-y-contrastes}
     comments:
-      - {kind: linguistic, private: false, date: '2026-10-23', text: '我同意 «estoy de acuerdo», 我不同意 «no estoy de acuerdo», 你同意吗？ «¿estás de acuerdo?». Para contestar rápido también valen 对 y 好的.'}
-      - {kind: mnemonic, private: false, date: '2026-10-21', text: '同 «mismo» + 意 «idea»: tenemos la misma idea, así que estamos de acuerdo.', original: 'Tenemos la misma idea, así que estamos de acuerdo'}
+      - {by: agent, kind: linguistic, private: false, date: '2026-10-23', text: '我同意 «estoy de acuerdo», 我不同意 «no estoy de acuerdo», 你同意吗？ «¿estás de acuerdo?». Para contestar rápido también valen 对 y 好的.'}
+      - {by: yago, aim: meaning, kind: mnemonic, private: false, date: '2026-10-21', text: '同 «mismo» + 意 «idea»: tenemos la misma idea, así que estamos de acuerdo.', original: 'Tenemos la misma idea, así que estamos de acuerdo'}
   - id: w.xing.ok
     use: say
     role: content
@@ -567,8 +567,8 @@ entries:
     meaning: {es: 'vale, está bien; (algo) sirve', en: 'OK, fine; will do'}
     source: {origin: gaps, batch: 016-2026-11-06-improvisar-y-la-clase-del-6, file: 'propuesta del agente: HSK 1 por frecuencia', date: '2026-11-06'}
     comments:
-      - {date: '2026-11-06', kind: usage, private: false, text: 'Para decir que algo te va bien: 行吗？ «¿te parece bien?», 行！ «¡vale!», 都行 «cualquiera me vale». Con otra lectura, háng, es el de 银行 «banco» [HSK 2].'}
-      - {date: '2026-11-23', kind: usage, private: false, text: '行 dice que algo sirve o vale: 行！ «¡vale!», 不行 «no puede ser», 都行 «cualquiera me vale», 还行 «no está mal», 这样行吗？ «¿así vale?». Frente a 可以, que además es tener permiso.'}
+      - {by: agent, date: '2026-11-06', kind: usage, private: false, text: 'Para decir que algo te va bien: 行吗？ «¿te parece bien?», 行！ «¡vale!», 都行 «cualquiera me vale». Con otra lectura, háng, es el de 银行 «banco» [HSK 2].'}
+      - {by: agent, date: '2026-11-23', kind: usage, private: false, text: '行 dice que algo sirve o vale: 行！ «¡vale!», 不行 «no puede ser», 都行 «cualquiera me vale», 还行 «no está mal», 这样行吗？ «¿así vale?». Frente a 可以, que además es tener permiso.'}
   - id: e.shima
     use: say
     role: content
@@ -580,8 +580,8 @@ entries:
     level_reason: reacción de conversación; 是 y 吗 son HSK 1
     source: {origin: review, batch: 016-2026-11-06-improvisar-y-la-clase-del-6, file: review-015-2026-10-31-volver-a-casa-y-para-entender.md, date: '2026-11-06'}
     comments:
-      - {date: '2026-11-06', kind: usage, private: false, text: 'Para reaccionar a lo que te cuentan sin dudar de ello: 是吗？ «¿ah, sí?». 真的吗？ es más sorpresa: «¿de verdad?».'}
-      - {date: '2026-11-06', kind: linguistic, private: false, text: 'Palabra a palabra: 是 «ser, así es» + 吗, la pregunta: «¿es así?».'}
+      - {by: agent, date: '2026-11-06', kind: usage, private: false, text: 'Para reaccionar a lo que te cuentan sin dudar de ello: 是吗？ «¿ah, sí?». 真的吗？ es más sorpresa: «¿de verdad?».'}
+      - {by: agent, date: '2026-11-06', kind: linguistic, private: false, text: 'Palabra a palabra: 是 «ser, así es» + 吗, la pregunta: «¿es así?».'}
   - id: w.kaiwanxiao
     use: say
     role: content
@@ -592,8 +592,8 @@ entries:
     connection: {kind: sound, with: [元], text: '元 yuán da el sonido a 玩 wán, como a 完 wán «acabar»; 王 «jade»: jugar con un jade.'}
     source: {origin: review, batch: 017-2026-11-11-pedir-en-el-restaurante, file: review-016-2026-11-06-improvisar-y-la-clase-del-6.md, date: '2026-11-11', with_class: '2026-11-09'}
     comments:
-      - {date: '2026-11-11', kind: usage, private: false, text: '开玩笑的！ «¡es broma!», tras decir algo en serio que no lo era. 你开玩笑吧？ «¿estás de broma?».'}
-      - {date: '2026-11-23', kind: usage, private: false, text: '开 + 玩笑 «broma» es «gastar una broma», y se puede partir: 他开了个玩笑 «hizo una broma». Lo de cada día: 我开玩笑的！ «¡es broma!», 别开玩笑了！ «¡no bromees!».'}
+      - {by: agent, date: '2026-11-11', kind: usage, private: false, text: '开玩笑的！ «¡es broma!», tras decir algo en serio que no lo era. 你开玩笑吧？ «¿estás de broma?».'}
+      - {by: agent, date: '2026-11-23', kind: usage, private: false, text: '开 + 玩笑 «broma» es «gastar una broma», y se puede partir: 他开了个玩笑 «hizo una broma». Lo de cada día: 我开玩笑的！ «¡es broma!», 别开玩笑了！ «¡no bromees!».'}
   - id: w.fangxin
     use: hear
     role: content
@@ -603,8 +603,8 @@ entries:
     meaning: {es: 'estar tranquilo, no preocuparse', en: to be at ease}
     source: {origin: review, batch: 017-2026-11-11-pedir-en-el-restaurante, file: review-016-2026-11-06-improvisar-y-la-clase-del-6.md, date: '2026-11-11', with_class: '2026-11-09'}
     comments:
-      - {date: '2026-11-11', kind: usage, private: false, text: '放心吧 «tranquilo, no te preocupes»: 不辣，放心吧 «no pica, tranquilo».'}
-      - {date: '2026-11-11', kind: linguistic, private: false, text: '放 «soltar, dejar» + 心 «corazón»: dejar el corazón en paz.'}
+      - {by: agent, date: '2026-11-11', kind: usage, private: false, text: '放心吧 «tranquilo, no te preocupes»: 不辣，放心吧 «no pica, tranquilo».'}
+      - {by: agent, date: '2026-11-11', kind: linguistic, private: false, text: '放 «soltar, dejar» + 心 «corazón»: dejar el corazón en paz.'}
   - id: w.mafan
     use: say
     role: content
@@ -615,8 +615,8 @@ entries:
     meaning: {es: 'molestar (al pedir un favor); molestia', en: 'to trouble; trouble'}
     source: {origin: attic, batch: 010-2026-10-11-construir-numeros-y-movimiento, file: review-009-2026-10-10-situaciones-huecos-y-contrastes.md, date: '2026-10-11', rescued: 018-2026-11-23-paneles-y-contrastes}
     comments:
-      - {date: '2026-11-23', kind: usage, private: false, text: '麻烦你 + lo que pides: 麻烦你帮我一下 «¿me echas una mano, por favor?». Al acabar, 麻烦你了 «perdona las molestias». 太麻烦了 «¡qué lío!».'}
-      - {date: '2026-11-23', kind: tip, private: false, text: 'Para llamar la atención, 不好意思; para preguntar algo, 请问; para pedir que te hagan algo, 麻烦你; si has hecho algo mal, 对不起.'}
+      - {by: agent, date: '2026-11-23', kind: usage, private: false, text: '麻烦你 + lo que pides: 麻烦你帮我一下 «¿me echas una mano, por favor?». Al acabar, 麻烦你了 «perdona las molestias». 太麻烦了 «¡qué lío!».'}
+      - {by: agent, date: '2026-11-23', kind: tip, private: false, text: 'Para llamar la atención, 不好意思; para preguntar algo, 请问; para pedir que te hagan algo, 麻烦你; si has hecho algo mal, 对不起.'}
   - id: e.youdaoli
     use: say
     role: content
@@ -628,7 +628,7 @@ entries:
     level_reason: 'no está en la lista; 道理 es HSK 3 y se dice a diario en una conversación'
     source: {origin: inbox, batch: 018-2026-11-23-paneles-y-contrastes, file: 'chat 2026-11-23', date: '2026-11-23'}
     comments:
-      - {date: '2026-11-23', kind: linguistic, private: false, text: 'Palabra a palabra: 有 «tener» + 道理 «razón, lógica»: tiene lógica. 你说得有道理 «lo que dices tiene sentido».'}
+      - {by: agent, date: '2026-11-23', kind: linguistic, private: false, text: 'Palabra a palabra: 有 «tener» + 道理 «razón, lógica»: tiene lógica. 你说得有道理 «lo que dices tiene sentido».'}
   - id: w.yijian
     use: hear
     role: content
@@ -638,7 +638,7 @@ entries:
     meaning: {es: 'opinión; objeción', en: 'opinion; objection'}
     source: {origin: inbox, batch: 018-2026-11-23-paneles-y-contrastes, file: 'chat 2026-11-23', date: '2026-11-23'}
     comments:
-      - {date: '2026-11-23', kind: usage, private: false, text: '我没意见 «por mí, bien»: literalmente «no tengo objeción». Se usa para decir que te parece bien lo que proponen.'}
+      - {by: agent, date: '2026-11-23', kind: usage, private: false, text: '我没意见 «por mí, bien»: literalmente «no tengo objeción». Se usa para decir que te parece bien lo que proponen.'}
   - id: w.lihai
     use: say
     role: content
@@ -649,7 +649,7 @@ entries:
     meaning: {es: 'impresionante, tremendo; (de algo) fuerte, intenso', en: 'impressive, formidable; intense'}
     source: {origin: class, batch: 019-2026-11-24-charla-cotidiana-y-reacciones, file: 'wa-2026-11-24-0000.md (curso reconstruido pp. 3-12)', date: '2026-11-24'}
     comments:
-      - {date: '2026-11-24', kind: usage, private: false, text: '厉害 alaba, «¡qué crack!»: 你太厉害了！ También es «fuerte, intenso» para algo duro: 今天风很厉害 «hoy hace un viento tremendo».'}
+      - {by: agent, date: '2026-11-24', kind: usage, private: false, text: '厉害 alaba, «¡qué crack!»: 你太厉害了！ También es «fuerte, intenso» para algo duro: 今天风很厉害 «hoy hace un viento tremendo».'}
   - id: e.taihaole
     use: say
     role: content
@@ -661,7 +661,7 @@ entries:
     level_reason: 'no está en la lista; reacción de alegría básica, el patrón 太…了 con 好'
     source: {origin: class, batch: 019-2026-11-24-charla-cotidiana-y-reacciones, file: 'wa-2026-11-24-0000.md (curso reconstruido pp. 3-12)', date: '2026-11-24'}
     comments:
-      - {date: '2026-11-24', kind: linguistic, private: false, text: 'Palabra a palabra: 太 «demasiado» + 好 «bien» + 了: «¡qué bien!». El patrón 太…了 marca el grado alto.'}
+      - {by: agent, date: '2026-11-24', kind: linguistic, private: false, text: 'Palabra a palabra: 太 «demasiado» + 好 «bien» + 了: «¡qué bien!». El patrón 太…了 marca el grado alto.'}
   - id: e.wodetian
     use: say
     role: content
@@ -673,7 +673,7 @@ entries:
     level_reason: 'no está en la lista; reacción de sorpresa muy usada, 我的天(啊)'
     source: {origin: class, batch: 019-2026-11-24-charla-cotidiana-y-reacciones, file: 'wa-2026-11-24-0000.md (curso reconstruido pp. 3-12)', date: '2026-11-24'}
     comments:
-      - {date: '2026-11-24', kind: linguistic, private: false, text: 'Palabra a palabra: 我的天 es «mi cielo», o sea «¡madre mía!». Reacción de sorpresa; también 我的天啊.'}
+      - {by: agent, date: '2026-11-24', kind: linguistic, private: false, text: 'Palabra a palabra: 我的天 es «mi cielo», o sea «¡madre mía!». Reacción de sorpresa; también 我的天啊.'}
   - id: e.zhendejiade
     use: say
     role: content
@@ -685,7 +685,7 @@ entries:
     level_reason: 'no está en la lista; reacción coloquial, 真的 + 假的 «¿verdad o mentira?»'
     source: {origin: class, batch: 019-2026-11-24-charla-cotidiana-y-reacciones, file: 'wa-2026-11-24-0000.md (curso reconstruido pp. 3-12)', date: '2026-11-24'}
     comments:
-      - {date: '2026-11-24', kind: linguistic, private: false, text: 'Palabra a palabra: 真的 «de verdad» + 假的 «falso»: «¿verdad o mentira?», o sea «¿en serio?». Se suelta ante algo que sorprende.'}
+      - {by: agent, date: '2026-11-24', kind: linguistic, private: false, text: 'Palabra a palabra: 真的 «de verdad» + 假的 «falso»: «¿verdad o mentira?», o sea «¿en serio?». Se suelta ante algo que sorprende.'}
   - id: e.xiaosiwole
     use: say
     role: content
@@ -697,4 +697,4 @@ entries:
     level_reason: 'no está en la lista; coloquial muy usado en chat, 笑死 + 我 + 了'
     source: {origin: class, batch: 019-2026-11-24-charla-cotidiana-y-reacciones, file: 'wa-2026-11-24-0000.md (curso reconstruido pp. 3-12)', date: '2026-11-24'}
     comments:
-      - {date: '2026-11-24', kind: linguistic, private: false, text: 'Palabra a palabra: 笑 «reír» + 死 «morir» + 我了: «me mató de risa». 死 remata el grado, no es literal.'}
+      - {by: agent, date: '2026-11-24', kind: linguistic, private: false, text: 'Palabra a palabra: 笑 «reír» + 死 «morir» + 我了: «me mató de risa». 死 remata el grado, no es literal.'}

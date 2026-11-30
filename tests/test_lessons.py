@@ -22,7 +22,11 @@ def sentence(sid, *segs, es="", use="say"):
 
 ENTRIES = [
     word("w.ta", "他", "tā", "él"), word("w.hen", "很", "hěn", "muy"), word("w.gao", "高", "gāo", "alto"),
-    word("w.shi", "是", "shì", "ser", comments=[{"kind": "mnemonic", "private": False, "text": "Un sol sobre lo recto."}]),
+    word("w.shi", "是", "shì", "ser", comments=[{"kind": "mnemonic", "by": "agent", "aim": "shape", "private": False,
+                                             "text": "Un sol sobre lo recto."}]),
+    word("w.ma.horse", "马", "mǎ", "caballo", comments=[{"kind": "mnemonic", "by": "yago", "aim": "meaning",
+                                                       "private": False, "text": "El año del caballo.",
+                                                       "original": "año del caballo"}]),
     word("w.mao", "猫", "māo", "gato"),
     {"id": "st.hen-adj", "kind": "structure", "pattern": "{S} + 很 + {Adj}", "refs": ["w.hen"],
      "examples": ["s.ta-hen-gao"], "meaning": {"es": "Describir.", "en": "Describing."}, "use": "say"},
@@ -42,6 +46,8 @@ EXERCISES = [
      "answer": {"hanzi": "猫", "pinyin": "māo", "meaning": "gato"}},
     {"id": "x.read.shi", "type": "read", "targets": ["w.shi"], "prompt": {"hanzi": "是"},
      "answer": {"hanzi": "是", "pinyin": "shì", "meaning": "ser"}},
+    {"id": "x.read.ma.horse", "type": "read", "targets": ["w.ma.horse"], "prompt": {"hanzi": "马"},
+     "answer": {"hanzi": "马", "pinyin": "mǎ", "meaning": "caballo"}},
 ]
 
 
@@ -150,6 +156,16 @@ class Export(LessonsCase):
         self.assertTrue(block["lessons"][1]["levelEstimated"])
 
 
+class Provenance(unittest.TestCase):
+    def test_comment_without_by_or_aim_is_an_error(self):
+        entries = copy.deepcopy(ENTRIES)
+        del entries[3]["comments"][0]["by"]
+        del entries[4]["comments"][0]["aim"]
+        errors, _ = anki.comment_provenance_problems(entries)
+        self.assertTrue(any("w.shi" in e and "`by`" in e for e in errors))
+        self.assertTrue(any("w.ma.horse" in e and "`aim`" in e for e in errors))
+
+
 class Panels(LessonsCase):
     def fields(self, xid):
         eby, sby = {e["id"]: e for e in ENTRIES}, {s["id"]: s for s in SENTENCES}
@@ -184,6 +200,13 @@ class Panels(LessonsCase):
         self.assertIn(anki.MUSEUM_URL + "%E6%98%AF", notes)     # 是, codificado
         self.assertIn("Ver en el museo", notes)
         self.assertIn("<h4><a ", notes.split("note--mnemonic")[1][:40])
+
+    def test_mnemonic_title_says_its_aim_and_who_wrote_it(self):
+        shape, meaning = self.fields("x.read.shi"), self.fields("x.read.ma.horse")
+        self.assertIn("Para recordar la forma · 是", shape)
+        self.assertIn('<span class="by by--agent">del agente</span>', shape)
+        self.assertIn("Para recordar el significado · 马", meaning)
+        self.assertIn('<span class="by by--yago">tuya</span>', meaning)
 
     def test_no_museum_link_without_mnemonic(self):
         self.assertNotIn("Ver en el museo", self.fields("x.read.mao"))

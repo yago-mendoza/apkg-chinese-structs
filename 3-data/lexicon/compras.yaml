@@ -10,9 +10,9 @@ entries:
     meaning: {es: querer o tener pensado (hacer algo); pensar, en: to want to; to think}
     source: {origin: class, batch: 001-2026-09-25-primeras-clases, file: sin-fecha_hojas-01-06.txt, date: '2026-09-21'}
     comments:
-      - {kind: note, private: false, date: 2026-09-25, text: 'Dos sentidos: «pensar» y «querer, tener ganas de».', original: think / desire}
-      - {kind: linguistic, private: false, date: '2026-10-26', text: '我想想 «déjame pensar»: el verbo repetido es «un momento, un poco», como 看看 «echar un vistazo».', original: 'Wo xiang xiang me encanta como dejame pensar jajajaja auqnue seria mas algo ssi como @pienso..  pensando..." no?'}
-      - {date: '2026-10-31', kind: tip, private: false, text: '想, tres usos: con un verbo, ganas (我想去); solo, pensar (我在想); con una persona, echarla de menos (我想你). Si ya está decidido, 打算: 我打算明年去中国.'}
+      - {by: yago, kind: note, private: false, date: 2026-09-25, text: 'Dos sentidos: «pensar» y «querer, tener ganas de».', original: think / desire}
+      - {by: yago, kind: linguistic, private: false, date: '2026-10-26', text: '我想想 «déjame pensar»: el verbo repetido es «un momento, un poco», como 看看 «echar un vistazo».', original: 'Wo xiang xiang me encanta como dejame pensar jajajaja auqnue seria mas algo ssi como @pienso..  pensando..." no?'}
+      - {by: agent, date: '2026-10-31', kind: tip, private: false, text: '想, tres usos: con un verbo, ganas (我想去); solo, pensar (我在想); con una persona, echarla de menos (我想你). Si ya está decidido, 打算: 我打算明年去中国.'}
   - id: w.qu
     use: say
     role: content
@@ -40,7 +40,7 @@ entries:
     meaning: {es: tienda, en: shop}
     source: {origin: class, batch: 001-2026-09-25-primeras-clases, file: sin-fecha_hojas-07-12.txt, date: '2026-09-23'}
     comments:
-      - {date: '2026-10-31', kind: mnemonic, original: En 商 (shāng) tú ves dos personas dentro de una casa negociando., private: false, text: '商: dos personas dentro de una casa, negociando: el comercio.'}
+      - {by: yago, aim: shape, date: '2026-10-31', kind: mnemonic, original: En 商 (shāng) tú ves dos personas dentro de una casa negociando., private: false, text: '商: dos personas dentro de una casa, negociando: el comercio.'}
   - id: w.zai.at
     use: say
     role: function
@@ -52,8 +52,8 @@ entries:
     meaning: {es: estar en (un lugar), en: to be at}
     source: {origin: class, batch: 001-2026-09-25-primeras-clases, file: sin-fecha_hojas-07-12.txt, date: '2026-09-23'}
     comments:
-      - {date: '2026-11-06', kind: tip, private: false, text: 'Para «estar (en un sitio)», 在: 他们不在这里 «no están aquí». 还 hái es «todavía»: 他们还在这里 «siguen aquí».'}
-      - {date: '2026-11-23', kind: tip, private: false, text: 'La idea de 在: estar dentro de algo. De un sitio: 我在家. De una acción, como si fuera un sitio: 我在吃饭 «estoy comiendo». Y 再 zài, que suena igual, es otra palabra: «otra vez, después» (再说一遍).'}
+      - {by: agent, date: '2026-11-06', kind: tip, private: false, text: 'Para «estar (en un sitio)», 在: 他们不在这里 «no están aquí». 还 hái es «todavía»: 他们还在这里 «siguen aquí».'}
+      - {by: agent, date: '2026-11-23', kind: tip, private: false, text: 'La idea de 在: estar dentro de algo. De un sitio: 我在家. De una acción, como si fuera un sitio: 我在吃饭 «estoy comiendo». Y 再 zài, que suena igual, es otra palabra: «otra vez, después» (再说一遍).'}
   - id: w.nar
     use: drop
     use_reason: 'forma del norte (erhua): el mazo es de mandarín estándar y usa 哪里 (YAGO, 2026-10-01)'
@@ -75,8 +75,8 @@ entries:
     accept_pinyin_mismatch: segunda sílaba en tono neutro en el habla
     source: {origin: inbox, batch: 002-2026-09-29-clima-apellidos-y-caracteres, file: mixto_29_y_hoy la de hace 2 dias.md, date: '2026-09-27'}
     comments:
-      - {kind: mnemonic, private: false, date: '2026-09-27', text: '喜: un tambor sobre una boca que canta: alegría.', original: xîhuan(alegria(hanzitambor y gente cantandodeabjo)+ )}
-      - {kind: linguistic, private: false, date: '2026-09-27', text: '欢 es ligada: aparece en 喜欢 y en 欢迎 huānyíng «bienvenido». 喜 también en 恭喜 gōngxǐ «¡enhorabuena!» [HSK 7], muy frecuente al hablar.'}
+      - {by: yago, aim: shape, kind: mnemonic, private: false, date: '2026-09-27', text: '喜: un tambor sobre una boca que canta: alegría.', original: xîhuan(alegria(hanzitambor y gente cantandodeabjo)+ )}
+      - {by: agent, kind: linguistic, private: false, date: '2026-09-27', text: '欢 es ligada: aparece en 喜欢 y en 欢迎 huānyíng «bienvenido». 喜 también en 恭喜 gōngxǐ «¡enhorabuena!» [HSK 7], muy frecuente al hablar.'}
   - id: w.ai.love
     use: say
     role: content
@@ -86,7 +86,7 @@ entries:
     meaning: {es: 'amar, querer (a alguien)', en: to love}
     source: {origin: inbox, batch: 002-2026-09-29-clima-apellidos-y-caracteres, file: mixto_29_y_hoy la de hace 2 dias.md, date: '2026-09-27'}
     comments:
-      - {kind: mnemonic, private: false, date: '2026-09-27', text: 'Una mano 爫 que cubre 冖 al amigo 友: amar.', original: 爫 = mano 冖 = cubierta/techo 友 yǒu = amigo}
+      - {by: yago, aim: shape, kind: mnemonic, private: false, date: '2026-09-27', text: 'Una mano 爫 que cubre 冖 al amigo 友: amar.', original: 爫 = mano 冖 = cubierta/techo 友 yǒu = amigo}
   - id: w.aihao
     use: say
     role: content
@@ -96,7 +96,7 @@ entries:
     meaning: {es: 'afición, hobby', en: hobby}
     source: {origin: inbox, batch: 002-2026-09-29-clima-apellidos-y-caracteres, file: mixto_29_y_hoy la de hace 2 dias.md, date: '2026-09-27'}
     comments:
-      - {kind: linguistic, private: false, date: '2026-09-27', text: '爱 «amar» + 好 hào «que gusta»: lo que te gusta hacer. Aquí 好 se lee hào, no hǎo.'}
+      - {by: agent, kind: linguistic, private: false, date: '2026-09-27', text: '爱 «amar» + 好 hào «que gusta»: lo que te gusta hacer. Aquí 好 se lee hào, no hǎo.'}
   - id: w.yao
     use: say
     role: content
@@ -106,12 +106,12 @@ entries:
     meaning: {es: querer (algo); hacer falta, en: to want; to need}
     source: {origin: inbox, batch: 002-2026-09-29-clima-apellidos-y-caracteres, file: mixto_29_y_hoy la de hace 2 dias.md, date: '2026-09-27'}
     comments:
-      - {kind: mnemonic, private: false, date: '2026-09-27', text: 'Unas manos que sujetan a una mujer por la cintura: desear.', original: originalmente unas manos sujetaban a una mujer por la cintura; de ahí pasó a idea de desear / querer.}
-      - {kind: character, private: false, date: '2026-10-01', text: 'El carácter antiguo dibujaba una figura con las manos en la cintura: 要 era «cintura», que después pasó a escribirse 腰 yāo [HSK 4].'}
-      - {kind: linguistic, private: false, date: '2026-10-01', text: 'Además de «querer», 要 es «tener que» (我要工作 «tengo que trabajar») y «estar a punto de» (要下雨了 «va a llover»).'}
-      - {kind: note, private: false, date: '2026-10-01', text: 'Se niega distinto que 有: 不要 «no quiero», 没有 «no tengo».', original: 'Queerer yào Y tener yôu Ponlos cerca de slguns forma que contrasten porwue los lio peinso siempre wue son los dos _O_ you you'}
-      - {kind: linguistic, private: false, date: '2026-10-23', text: 'En 重要 zhòngyào «importante», 要 aporta «esencial»; suelto no tiene ese sentido. Con un nombre también es «necesitar, llevar»: 这要时间 «esto lleva tiempo» (más formal, 这需要时间).'}
-      - {date: '2026-11-23', kind: tip, private: false, text: 'La idea de 要: algo que empuja hacia su realización. Lo quieres: 我要咖啡. Lo necesitas o debes: 你要小心. Lo vas a hacer: 明天我要去北京. Está a punto: 要下雨了 «va a llover». Frente a 想, que es tenerlo en la cabeza (me apetece), 要 es decidido.'}
+      - {by: yago, aim: shape, kind: mnemonic, private: false, date: '2026-09-27', text: 'Unas manos que sujetan a una mujer por la cintura: desear.', original: originalmente unas manos sujetaban a una mujer por la cintura; de ahí pasó a idea de desear / querer.}
+      - {by: agent, kind: character, private: false, date: '2026-10-01', text: 'El carácter antiguo dibujaba una figura con las manos en la cintura: 要 era «cintura», que después pasó a escribirse 腰 yāo [HSK 4].'}
+      - {by: agent, kind: linguistic, private: false, date: '2026-10-01', text: 'Además de «querer», 要 es «tener que» (我要工作 «tengo que trabajar») y «estar a punto de» (要下雨了 «va a llover»).'}
+      - {by: yago, kind: note, private: false, date: '2026-10-01', text: 'Se niega distinto que 有: 不要 «no quiero», 没有 «no tengo».', original: 'Queerer yào Y tener yôu Ponlos cerca de slguns forma que contrasten porwue los lio peinso siempre wue son los dos _O_ you you'}
+      - {by: agent, kind: linguistic, private: false, date: '2026-10-23', text: 'En 重要 zhòngyào «importante», 要 aporta «esencial»; suelto no tiene ese sentido. Con un nombre también es «necesitar, llevar»: 这要时间 «esto lleva tiempo» (más formal, 这需要时间).'}
+      - {by: agent, date: '2026-11-23', kind: tip, private: false, text: 'La idea de 要: algo que empuja hacia su realización. Lo quieres: 我要咖啡. Lo necesitas o debes: 你要小心. Lo vas a hacer: 明天我要去北京. Está a punto: 要下雨了 «va a llover». Frente a 想, que es tenerlo en la cabeza (me apetece), 要 es decidido.'}
     accept_cards: los huecos de 要 frente a 想, 想要, 需要, 不要 y 有 practican la confusión que señaló en el review 008
   - id: w.xuyao
     use: hear
@@ -122,8 +122,8 @@ entries:
     meaning: {es: necesitar, en: to need}
     source: {origin: inbox, batch: 002-2026-09-29-clima-apellidos-y-caracteres, file: mixto_29_y_hoy la de hace 2 dias.md, date: '2026-09-27'}
     comments:
-      - {kind: linguistic, private: false, date: '2026-09-27', text: '需要 es necesitar porque la situación lo impone; 要, querer o hacer falta. 我需要水 «necesito agua»; 我要水 «quiero agua».'}
-      - {kind: mnemonic, private: false, date: '2026-09-27', text: '需: una persona bajo la lluvia 雨 que necesita resguardo.', original: una persona bajo la lluvia 雨 necesita protección}
+      - {by: agent, kind: linguistic, private: false, date: '2026-09-27', text: '需要 es necesitar porque la situación lo impone; 要, querer o hacer falta. 我需要水 «necesito agua»; 我要水 «quiero agua».'}
+      - {by: yago, aim: shape, kind: mnemonic, private: false, date: '2026-09-27', text: '需: una persona bajo la lluvia 雨 que necesita resguardo.', original: una persona bajo la lluvia 雨 necesita protección}
   - id: g.want-like
     kind: group
     basis: set
@@ -147,8 +147,8 @@ entries:
     meaning: {es: 'billete, entrada', en: ticket}
     source: {origin: inbox, batch: 002-2026-09-29-clima-apellidos-y-caracteres, file: mixto_29_y_hoy la de hace 2 dias.md, date: '2026-09-27'}
     comments:
-      - {kind: linguistic, private: false, date: '2026-09-27', text: 'Familia: 车票 chēpiào «billete de tren o autobús», 机票 jīpiào «billete de avión», 门票 ménpiào «entrada» [HSK 1]; 发票 fāpiào «factura» [HSK 4]; 投票 tóupiào «votar» [HSK 6]. En 发票 va 发 fā «emitir» (la factura se emite); en 投票, 投 tóu «lanzar, meter» (el voto se mete en la urna).'}
-      - {kind: mnemonic, private: false, date: '2026-09-27', text: 'Un papel ritual que se quemaba: de ahí «billete»; sus cenizas flotando dan 漂 piāo «flotar», que presta el sonido a 漂亮.', original: papel ritual que se quema → billete; cenizas que vuelan → ligero}
+      - {by: agent, kind: linguistic, private: false, date: '2026-09-27', text: 'Familia: 车票 chēpiào «billete de tren o autobús», 机票 jīpiào «billete de avión», 门票 ménpiào «entrada» [HSK 1]; 发票 fāpiào «factura» [HSK 4]; 投票 tóupiào «votar» [HSK 6]. En 发票 va 发 fā «emitir» (la factura se emite); en 投票, 投 tóu «lanzar, meter» (el voto se mete en la urna).'}
+      - {by: yago, aim: meaning, kind: mnemonic, private: false, date: '2026-09-27', text: 'Un papel ritual que se quemaba: de ahí «billete»; sus cenizas flotando dan 漂 piāo «flotar», que presta el sonido a 漂亮.', original: papel ritual que se quema → billete; cenizas que vuelan → ligero}
   - id: w.jipiao
     use: hear
     role: content
@@ -158,8 +158,8 @@ entries:
     meaning: {es: billete de avión, en: plane ticket}
     source: {origin: inbox, batch: 002-2026-09-29-clima-apellidos-y-caracteres, file: mixto_29_y_hoy la de hace 2 dias.md, date: '2026-09-27'}
     comments:
-      - {kind: usage, private: false, date: '2026-10-22', text: 'Al hablar se dice 机票. 飞机票 fēijīpiào «billete de avión» también es correcto, pero suena largo.'}
-      - {kind: linguistic, private: false, date: '2026-09-27', text: 机 jī «máquina» es el mismo de 手机 «móvil» (máquina de mano) y 飞机 fēijī «avión» (máquina que vuela).}
+      - {by: agent, kind: usage, private: false, date: '2026-10-22', text: 'Al hablar se dice 机票. 飞机票 fēijīpiào «billete de avión» también es correcto, pero suena largo.'}
+      - {by: agent, kind: linguistic, private: false, date: '2026-09-27', text: 机 jī «máquina» es el mismo de 手机 «móvil» (máquina de mano) y 飞机 fēijī «avión» (máquina que vuela).}
   - id: w.dongxi
     use: say
     role: content
@@ -170,9 +170,9 @@ entries:
     accept_pinyin_mismatch: segunda sílaba en tono neutro en el habla
     source: {origin: inbox, batch: 002-2026-09-29-clima-apellidos-y-caracteres, file: mixto_29_y_hoy la de hace 2 dias.md, date: '2026-09-27'}
     comments:
-      - {kind: linguistic, private: false, date: '2026-09-27', text: Literalmente «este y oeste». 买东西 mǎi dōngxi es «ir de compras». El 西 es el de 西班牙.}
-      - {kind: mnemonic, private: false, date: '2026-09-27', text: '东: el sol 日 saliendo tras un árbol 木, por el este. 西: los pájaros vuelven al nido cuando el sol se pone, por el oeste.', original: 东 dōng = este / oriente. el sol saliendo sobre la copa de un árbol. 西 xī = oeste. nido → atardecer → oeste.}
-      - {kind: mnemonic, private: false, date: '2026-10-09', text: 'Todo lo que hay entre el este 东 y el oeste 西: las cosas.', original: 'Todo lo que hay entre oeste este son claramente COSAS sabes?'}
+      - {by: agent, kind: linguistic, private: false, date: '2026-09-27', text: Literalmente «este y oeste». 买东西 mǎi dōngxi es «ir de compras». El 西 es el de 西班牙.}
+      - {by: yago, aim: shape, kind: mnemonic, private: false, date: '2026-09-27', text: '东: el sol 日 saliendo tras un árbol 木, por el este. 西: los pájaros vuelven al nido cuando el sol se pone, por el oeste.', original: 东 dōng = este / oriente. el sol saliendo sobre la copa de un árbol. 西 xī = oeste. nido → atardecer → oeste.}
+      - {by: yago, aim: meaning, kind: mnemonic, private: false, date: '2026-10-09', text: 'Todo lo que hay entre el este 东 y el oeste 西: las cosas.', original: 'Todo lo que hay entre oeste este son claramente COSAS sabes?'}
   - id: w.daxiao
     use: hear
     role: content
@@ -182,8 +182,8 @@ entries:
     meaning: {es: tamaño, en: size}
     source: {origin: inbox, batch: 002-2026-09-29-clima-apellidos-y-caracteres, file: mixto_29_y_hoy la de hace 2 dias.md, date: '2026-09-27'}
     comments:
-      - {kind: linguistic, private: false, date: '2026-09-27', text: Grande + pequeño = el tamaño.}
-      - {kind: note, private: false, date: '2026-10-01', text: '大小 es el tamaño de cualquier cosa; la talla de la ropa es otra palabra, 尺码 chǐmǎ, de tienda y fuera de la lista del HSK.', original: 'Y tamaño != talla, asi que corrige eso que aho usamos tamaño no talla'}
+      - {by: agent, kind: linguistic, private: false, date: '2026-09-27', text: Grande + pequeño = el tamaño.}
+      - {by: yago, kind: note, private: false, date: '2026-10-01', text: '大小 es el tamaño de cualquier cosa; la talla de la ropa es otra palabra, 尺码 chǐmǎ, de tienda y fuera de la lista del HSK.', original: 'Y tamaño != talla, asi que corrige eso que aho usamos tamaño no talla'}
   - id: w.shudian
     use: hear
     role: content
@@ -202,8 +202,8 @@ entries:
     meaning: {es: 'tienda, local', en: 'shop, store'}
     source: {origin: inbox, batch: 003-2026-10-01-comer-dinero-y-contrastes, file: sin-fecha_pegado-en-el-chat.md, date: '2026-10-01'}
     comments:
-      - {kind: character, private: false, date: '2026-10-01', text: '广 es un tejado con una pared, un edificio abierto, y 占 zhàn da el sonido.'}
-      - {kind: mnemonic, private: false, date: '2026-10-01', text: 'Dentro del edificio 广, un espacio ocupado (占 también es «ocupar»): el local.', original: 'Y diàn = edificio cubieto. Y lo de dentro es "ocupado". Zona ocupada dentro sfificio. Local tienda'}
+      - {by: agent, kind: character, private: false, date: '2026-10-01', text: '广 es un tejado con una pared, un edificio abierto, y 占 zhàn da el sonido.'}
+      - {by: yago, aim: shape, kind: mnemonic, private: false, date: '2026-10-01', text: 'Dentro del edificio 广, un espacio ocupado (占 también es «ocupar»): el local.', original: 'Y diàn = edificio cubieto. Y lo de dentro es "ocupado". Zona ocupada dentro sfificio. Local tienda'}
     connection: {kind: sound, with: [点], text: '占 da el sonido a 店 diàn y a 点 diǎn: suenan casi igual.'}
   - id: g.dian-places
     kind: group
@@ -225,8 +225,8 @@ entries:
     meaning: {es: dinero, en: money}
     source: {origin: inbox, batch: 003-2026-10-01-comer-dinero-y-contrastes, file: sin-fecha_cosas_para_otro_dia.md, date: '2026-10-01'}
     comments:
-      - {kind: character, private: false, date: '2026-10-01', text: '钅 «metal» a la izquierda: el dinero era de metal.'}
-      - {kind: linguistic, private: false, date: '2026-10-01', text: 'Va sin clasificador cuando es dinero en general (这是钱, 我没有钱); al contar, con 块: 十块钱.'}
+      - {by: agent, kind: character, private: false, date: '2026-10-01', text: '钅 «metal» a la izquierda: el dinero era de metal.'}
+      - {by: agent, kind: linguistic, private: false, date: '2026-10-01', text: 'Va sin clasificador cuando es dinero en general (这是钱, 我没有钱); al contar, con 块: 十块钱.'}
   - id: w.duoshao
     use: say
     role: function
@@ -237,7 +237,7 @@ entries:
     accept_pinyin_mismatch: 'segunda sílaba átona en el habla: duōshao'
     source: {origin: inbox, batch: 003-2026-10-01-comer-dinero-y-contrastes, file: sin-fecha_cosas_para_otro_dia.md, date: '2026-10-01'}
     comments:
-      - {kind: linguistic, private: false, date: '2026-10-01', text: 'Palabra a palabra: 多 «mucho» + 少 «poco»: ¿cuánto?'}
+      - {by: agent, kind: linguistic, private: false, date: '2026-10-01', text: 'Palabra a palabra: 多 «mucho» + 少 «poco»: ¿cuánto?'}
   - id: e.duoshaoqian
     use: say
     role: content
@@ -250,7 +250,7 @@ entries:
     accept_pinyin_mismatch: 'segunda sílaba de 多少 átona en el habla'
     source: {origin: inbox, batch: 003-2026-10-01-comer-dinero-y-contrastes, file: sin-fecha_cosas_para_otro_dia.md, date: '2026-10-01'}
     comments:
-      - {kind: linguistic, private: false, date: '2026-10-07', text: 'Palabra a palabra: 多少 «cuánto» + 钱 «dinero».'}
+      - {by: agent, kind: linguistic, private: false, date: '2026-10-07', text: 'Palabra a palabra: 多少 «cuánto» + 钱 «dinero».'}
   - id: w.kuai
     use: say
     role: function
@@ -260,7 +260,7 @@ entries:
     meaning: {es: 'yuan (al hablar)', en: 'yuan (spoken)'}
     source: {origin: inbox, batch: 003-2026-10-01-comer-dinero-y-contrastes, file: sin-fecha_cosas_para_otro_dia.md, date: '2026-10-01'}
     comments:
-      - {kind: linguistic, private: false, date: '2026-10-01', text: '块 es como se dice 元 yuán [HSK 1] al hablar: 十块钱 «diez yuanes».'}
+      - {by: agent, kind: linguistic, private: false, date: '2026-10-01', text: '块 es como se dice 元 yuán [HSK 1] al hablar: 十块钱 «diez yuanes».'}
   - id: w.xiangyao
     use: say
     role: content
@@ -273,8 +273,8 @@ entries:
     level_reason: 'no está en la lista; 想 y 要 son HSK 1 y se usa a diario'
     source: {origin: inbox, batch: 003-2026-10-01-comer-dinero-y-contrastes, file: sin-fecha_pegado-en-el-chat.md, date: '2026-10-01'}
     comments:
-      - {kind: linguistic, private: false, date: '2026-10-01', text: 'Entre 想 y 要: 我想要这个 «me gustaría este», más suave que 我要这个 «quiero este, dame este».'}
-      - {kind: linguistic, private: false, date: '2026-10-09', text: '想要 + cosa: quieres conseguirla (我想要这个). 想有, que es 想 + 有, quiere tenerla como parte de tu vida: 我想有一个家 «me gustaría tener una familia».'}
+      - {by: agent, kind: linguistic, private: false, date: '2026-10-01', text: 'Entre 想 y 要: 我想要这个 «me gustaría este», más suave que 我要这个 «quiero este, dame este».'}
+      - {by: agent, kind: linguistic, private: false, date: '2026-10-09', text: '想要 + cosa: quieres conseguirla (我想要这个). 想有, que es 想 + 有, quiere tenerla como parte de tu vida: 我想有一个家 «me gustaría tener una familia».'}
   - id: w.yuan.money
     use: hear
     role: content
@@ -285,7 +285,7 @@ entries:
     connection: {kind: sound, with: [远], text: '元 yuán da el sonido a 远 yuǎn «lejos».'}
     source: {origin: class, batch: 008-2026-10-08-pedir-ayuda-lugares-y-finales, file: diapositivas 2026-10-08, date: '2026-10-08'}
     comments:
-      - {kind: linguistic, private: false, date: '2026-10-08', text: '元 es lo que pone en los precios y en los billetes; al hablar se dice 块: 五元 se lee 五块.'}
+      - {by: agent, kind: linguistic, private: false, date: '2026-10-08', text: '元 es lo que pone en los precios y en los billetes; al hablar se dice 块: 五元 se lee 五块.'}
   - id: w.xie.shoes
     use: say
     role: content
@@ -295,7 +295,7 @@ entries:
     meaning: {es: 'zapato, calzado', en: 'shoe'}
     source: {origin: class, batch: 008-2026-10-08-pedir-ayuda-lugares-y-finales, file: diapositivas 2026-10-08, date: '2026-10-08'}
     comments:
-      - {kind: linguistic, private: false, date: '2026-10-08', text: 'Lo mismo un zapato que el calzado en general: 我要买鞋 «quiero comprar zapatos». Suena igual que 谢 xiè salvo el tono.'}
+      - {by: agent, kind: linguistic, private: false, date: '2026-10-08', text: 'Lo mismo un zapato que el calzado en general: 我要买鞋 «quiero comprar zapatos». Suena igual que 谢 xiè salvo el tono.'}
   - id: g.xie-xie
     kind: group
     basis: soundalike
@@ -324,7 +324,7 @@ entries:
     meaning: {es: barato, en: cheap}
     source: {origin: inbox, batch: 010-2026-10-11-construir-numeros-y-movimiento, file: review-009-2026-10-10-situaciones-huecos-y-contrastes.md, date: '2026-10-11'}
     comments:
-      - {kind: linguistic, private: false, date: '2026-10-11', text: '可以便宜一点吗？ «¿me lo deja un poco más barato?»: así se regatea. Lo contrario es 贵 «caro».'}
+      - {by: agent, kind: linguistic, private: false, date: '2026-10-11', text: '可以便宜一点吗？ «¿me lo deja un poco más barato?»: así se regatea. Lo contrario es 贵 «caro».'}
     accept_pinyin_mismatch: '宜 va en tono neutro en el habla: piányi'
   - id: w.shao
     use: say
@@ -335,7 +335,7 @@ entries:
     meaning: {es: poco; menos, en: 'few, little; less'}
     source: {origin: inbox, batch: 010-2026-10-11-construir-numeros-y-movimiento, file: review-009-2026-10-10-situaciones-huecos-y-contrastes.md, date: '2026-10-11'}
     comments:
-      - {kind: linguistic, private: false, date: '2026-10-11', text: 'Para regatear: 能少一点吗？ «¿puede dejarlo en menos?». Es el 少 de 多少 «cuánto», literalmente «mucho-poco».'}
+      - {by: agent, kind: linguistic, private: false, date: '2026-10-11', text: 'Para regatear: 能少一点吗？ «¿puede dejarlo en menos?». Es el 少 de 多少 «cuánto», literalmente «mucho-poco».'}
   - id: w.mai.sell
     use: say
     role: content
@@ -345,8 +345,8 @@ entries:
     meaning: {es: 'vender', en: 'to sell'}
     source: {origin: review, batch: 011-2026-10-16-clase-primero-edad-y-opiniones, file: 'review-010-2026-10-11-construir-numeros-y-movimiento.md', date: '2026-10-16'}
     comments:
-      - {kind: mnemonic, private: false, date: '2026-10-16', text: '卖 es 买 con 十 encima: cuando tienes de más, lo vendes.'}
-      - {kind: linguistic, private: false, date: '2026-10-16', text: '买 mǎi «comprar», tercer tono; 卖 mài «vender», cuarto. 他卖水果 «vende fruta».'}
+      - {by: agent, aim: shape, kind: mnemonic, private: false, date: '2026-10-16', text: '卖 es 买 con 十 encima: cuando tienes de más, lo vendes.'}
+      - {by: agent, kind: linguistic, private: false, date: '2026-10-16', text: '买 mǎi «comprar», tercer tono; 卖 mài «vender», cuarto. 他卖水果 «vende fruta».'}
   - id: w.yixie
     use: say
     role: content
@@ -357,7 +357,7 @@ entries:
     accept_pinyin_mismatch: '一 se lee yì delante de primer tono.'
     source: {origin: class, batch: 011-2026-10-16-clase-primero-edad-y-opiniones, file: 'deberes 2026-09-22', date: '2026-09-22'}
     comments:
-      - {kind: linguistic, private: false, date: '2026-09-22', text: 'Va delante del nombre: 买一些水果 «comprar algo de fruta».'}
+      - {by: agent, kind: linguistic, private: false, date: '2026-09-22', text: 'Va delante del nombre: 买一些水果 «comprar algo de fruta».'}
   - id: w.jin.weight
     use: say
     role: content
@@ -367,9 +367,9 @@ entries:
     meaning: {es: 'medio kilo (unidad de peso)', en: 'jin (half a kilo)'}
     source: {origin: class, batch: 011-2026-10-16-clase-primero-edad-y-opiniones, file: 'diapositivas 2026-10-15', date: '2026-10-15'}
     comments:
-      - {kind: teacher, private: false, date: '2026-10-15', text: '1 公斤 = 2 斤: en el mercado se pesa en 斤. 一斤苹果 es medio kilo de manzanas.'}
-      - {kind: character, private: false, date: '2026-10-15', text: '斤 jīn da el sonido a 近 jìn «cerca»: mismo sonido, otro tono.'}
-      - {date: '2026-10-31', kind: tip, private: false, text: '斤 ya es la medida: 一斤苹果, nunca 一个斤苹果. En el mercado, también al revés: 苹果多少钱一斤 «¿a cuánto el 斤 de manzanas?».'}
+      - {by: yago, kind: teacher, private: false, date: '2026-10-15', text: '1 公斤 = 2 斤: en el mercado se pesa en 斤. 一斤苹果 es medio kilo de manzanas.'}
+      - {by: agent, kind: character, private: false, date: '2026-10-15', text: '斤 jīn da el sonido a 近 jìn «cerca»: mismo sonido, otro tono.'}
+      - {by: agent, date: '2026-10-31', kind: tip, private: false, text: '斤 ya es la medida: 一斤苹果, nunca 一个斤苹果. En el mercado, también al revés: 苹果多少钱一斤 «¿a cuánto el 斤 de manzanas?».'}
   - id: w.gongjin
     use: say
     role: content
@@ -379,9 +379,9 @@ entries:
     meaning: {es: 'kilo', en: 'kilogram'}
     source: {origin: class, batch: 011-2026-10-16-clase-primero-edad-y-opiniones, file: 'diapositivas 2026-10-15', date: '2026-10-15'}
     comments:
-      - {kind: linguistic, private: false, date: '2026-10-19', text: 'Palabra a palabra: 公 «oficial» + 斤: el 斤 oficial, el del sistema métrico, que pesa el doble. Es el kilo al hablar; en las etiquetas pone 千克.'}
-      - {kind: mnemonic, private: false, date: '2026-10-21', text: '公 gōng, primer tono, suena como un gong chino, y el hanzi tiene forma de gong.', original: 'el gong de kilos es primero tono que me imang oque es como osnaria un gong chino instent omsucail y ademas el hanzi tiene forma de gogn chino'}
-      - {date: '2026-11-06', kind: linguistic, private: false, text: 'El 公 de 公斤 no es el 恭 de 恭喜 ni el 工 de 工作: los tres son gōng.'}
+      - {by: agent, kind: linguistic, private: false, date: '2026-10-19', text: 'Palabra a palabra: 公 «oficial» + 斤: el 斤 oficial, el del sistema métrico, que pesa el doble. Es el kilo al hablar; en las etiquetas pone 千克.'}
+      - {by: yago, aim: shape, kind: mnemonic, private: false, date: '2026-10-21', text: '公 gōng, primer tono, suena como un gong chino, y el hanzi tiene forma de gong.', original: 'el gong de kilos es primero tono que me imang oque es como osnaria un gong chino instent omsucail y ademas el hanzi tiene forma de gogn chino'}
+      - {by: agent, date: '2026-11-06', kind: linguistic, private: false, text: 'El 公 de 公斤 no es el 恭 de 恭喜 ni el 工 de 工作: los tres son gōng.'}
   - id: g.mai-mai
     kind: group
     basis: soundalike
@@ -401,7 +401,7 @@ entries:
     meaning: {es: centro comercial, en: shopping mall}
     source: {origin: review, batch: 012-2026-10-19-querer-poder-y-matices, file: review-011-2026-10-16-clase-primero-edad-y-opiniones.md, date: '2026-10-19'}
     comments:
-      - {kind: linguistic, private: false, date: '2026-10-19', text: 'Palabra a palabra: 商 «comercio» + 场 «recinto»: el sitio grande de las tiendas. 商店 es una tienda.'}
+      - {by: agent, kind: linguistic, private: false, date: '2026-10-19', text: 'Palabra a palabra: 商 «comercio» + 场 «recinto»: el sitio grande de las tiendas. 商店 es una tienda.'}
   - id: w.quanbu
     use: hear
     role: content
@@ -411,7 +411,7 @@ entries:
     meaning: {es: 'todo, la totalidad (de un conjunto)', en: all; the whole}
     source: {origin: review, batch: 012-2026-10-19-querer-poder-y-matices, file: review-011-2026-10-16-clase-primero-edad-y-opiniones.md, date: '2026-10-19'}
     comments:
-      - {kind: linguistic, private: false, date: '2026-10-19', text: 'Todos los de un conjunto que se tiene delante: 我全部都要 «me lo llevo todo». 都 refuerza que no falta ninguno.'}
+      - {by: agent, kind: linguistic, private: false, date: '2026-10-19', text: 'Todos los de un conjunto que se tiene delante: 我全部都要 «me lo llevo todo». 都 refuerza que no falta ninguno.'}
   - id: w.ke.gram
     use: hear
     role: content
@@ -421,8 +421,8 @@ entries:
     meaning: {es: gramo, en: gram}
     source: {origin: review, batch: 012-2026-10-19-querer-poder-y-matices, file: review-011-2026-10-16-clase-primero-edad-y-opiniones.md, date: '2026-10-19', with_class: '2026-10-15'}
     comments:
-      - {kind: linguistic, private: false, date: '2026-10-19', text: 'En recetas, etiquetas y la báscula: 一百克 «cien gramos». 一斤 son 500 克.'}
-      - {kind: mnemonic, private: false, date: '2026-10-26', text: 'Un pesito con patas colgado de un cable: un gramito de algo.', original: 'kè, gramo, se ve ltieral como un peso con aptas colgado de un cable, como nu gramito de algo. gramo. MNEMOTECNIA'}
+      - {by: agent, kind: linguistic, private: false, date: '2026-10-19', text: 'En recetas, etiquetas y la báscula: 一百克 «cien gramos». 一斤 son 500 克.'}
+      - {by: yago, aim: shape, kind: mnemonic, private: false, date: '2026-10-26', text: 'Un pesito con patas colgado de un cable: un gramito de algo.', original: 'kè, gramo, se ve ltieral como un peso con aptas colgado de un cable, como nu gramito de algo. gramo. MNEMOTECNIA'}
   - id: w.qianke
     use: hear
     role: content
@@ -432,7 +432,7 @@ entries:
     meaning: {es: 'kilo (en etiquetas y textos)', en: kilogram (written)}
     source: {origin: review, batch: 012-2026-10-19-querer-poder-y-matices, file: review-011-2026-10-16-clase-primero-edad-y-opiniones.md, date: '2026-10-19', with_class: '2026-10-15'}
     comments:
-      - {kind: linguistic, private: false, date: '2026-10-19', text: 'Palabra a palabra: 千 «mil» + 克 «gramo»: mil gramos. Se lee en etiquetas y básculas; al hablar se dice 公斤.'}
+      - {by: agent, kind: linguistic, private: false, date: '2026-10-19', text: 'Palabra a palabra: 千 «mil» + 克 «gramo»: mil gramos. Se lee en etiquetas y básculas; al hablar se dice 公斤.'}
   - id: w.liang.weight
     use: hear
     role: content
@@ -447,7 +447,7 @@ entries:
     pos_reason: 'como peso, mide; la lista lo da como número'
     source: {origin: review, batch: 012-2026-10-19-querer-poder-y-matices, file: review-011-2026-10-16-clase-primero-edad-y-opiniones.md, date: '2026-10-19', with_class: '2026-10-15'}
     comments:
-      - {kind: linguistic, private: false, date: '2026-10-19', text: 'Diez 两 hacen un 斤. Ojo: 两斤 es «dos 斤» (un kilo), con 两 como número.'}
+      - {by: agent, kind: linguistic, private: false, date: '2026-10-19', text: 'Diez 两 hacen un 斤. Ojo: 两斤 es «dos 斤» (un kilo), con 两 como número.'}
   - id: g.weights
     kind: group
     basis: set
@@ -474,8 +474,8 @@ entries:
     meaning: {es: 'entrada (a un museo, un parque)', en: 'admission ticket'}
     source: {origin: attic, batch: 002-2026-09-29-clima-apellidos-y-caracteres, file: 'mixto_29_y_hoy la de hace 2 dias.md', date: '2026-09-27', rescued: 012-2026-10-19-querer-poder-y-matices}
     comments:
-      - {kind: linguistic, private: false, date: '2026-10-19', text: 'Palabra a palabra: 门 «puerta» + 票 «billete»: el billete para pasar la puerta. Para el avión, 机票.'}
-      - {kind: note, private: false, date: '2026-09-27', text: '门 mén es el mismo de 们 y 问; aquí con su tono y su sentido de «puerta».', original: '(fijate que aqui hestá el ''men'' de nimen tamen women, solo que en esos es neutro y aqui no)'}
+      - {by: agent, kind: linguistic, private: false, date: '2026-10-19', text: 'Palabra a palabra: 门 «puerta» + 票 «billete»: el billete para pasar la puerta. Para el avión, 机票.'}
+      - {by: yago, kind: note, private: false, date: '2026-09-27', text: '门 mén es el mismo de 们 y 问; aquí con su tono y su sentido de «puerta».', original: '(fijate que aqui hestá el ''men'' de nimen tamen women, solo que en esos es neutro y aqui no)'}
   - id: w.fuqian
     use: say
     role: content
@@ -490,7 +490,7 @@ entries:
     use_reason: 'pagar era un hueco señalado desde el lote 010; lo trae en sus notas (我先付钱)'
     source: {origin: review, batch: 013-2026-10-23-pagar-opinar-y-contrastes, file: review-012-2026-10-19-querer-poder-y-matices.md, date: '2026-10-21'}
     comments:
-      - {kind: linguistic, private: false, date: '2026-10-23', text: 'Palabra a palabra: 付 «entregar» + 钱 «dinero». 我先付钱 «primero pago». En China casi siempre se paga con el móvil: 扫码.'}
+      - {by: agent, kind: linguistic, private: false, date: '2026-10-23', text: 'Palabra a palabra: 付 «entregar» + 钱 «dinero». 我先付钱 «primero pago». En China casi siempre se paga con el móvil: 扫码.'}
   - id: w.saoma
     use: say
     role: content
@@ -505,7 +505,7 @@ entries:
     use_reason: 'en China casi todo se paga así: lo necesita para vivir allí'
     source: {origin: attic, batch: 010-2026-10-11-construir-numeros-y-movimiento, file: review-009-2026-10-10-situaciones-huecos-y-contrastes.md, date: '2026-10-11', rescued: 013-2026-10-23-pagar-opinar-y-contrastes}
     comments:
-      - {kind: linguistic, private: false, date: '2026-10-11', text: '刷卡还是扫码？ «¿con tarjeta o con el código?». En China casi todo se paga escaneando un código QR con el móvil.'}
+      - {by: agent, kind: linguistic, private: false, date: '2026-10-11', text: '刷卡还是扫码？ «¿con tarjeta o con el código?». En China casi todo se paga escaneando un código QR con el móvil.'}
   - id: w.bao
     use: say
     role: content
@@ -527,7 +527,7 @@ entries:
     meaning: {es: 'diez céntimos (de yuan), al hablar', en: ten cents (spoken)}
     source: {origin: gaps, batch: 017-2026-11-11-pedir-en-el-restaurante, file: 'propuesta del agente: HSK 1 por frecuencia (review 016)', date: '2026-11-11'}
     comments:
-      - {date: '2026-11-11', kind: usage, private: false, text: 'Al hablar del dinero: 块 «yuan» y 毛 «diez céntimos». 三块五毛 «tres con cincuenta». Escrito, 元 y 角.'}
+      - {by: agent, date: '2026-11-11', kind: usage, private: false, text: 'Al hablar del dinero: 块 «yuan» y 毛 «diez céntimos». 三块五毛 «tres con cincuenta». Escrito, 元 y 角.'}
   - id: g.mao-mao
     kind: group
     basis: soundalike
@@ -548,7 +548,7 @@ entries:
     connection: {kind: sound, with: [狗], text: '句 da el sonido a 够 gòu y a 狗 gǒu: solo los separa el tono. Al lado, 多 «mucho»: hay bastante.'}
     source: {origin: inbox, batch: 018-2026-11-23-paneles-y-contrastes, file: 'chat 2026-11-23', date: '2026-11-23'}
     comments:
-      - {date: '2026-11-23', kind: usage, private: false, text: '钱不够 «no llega el dinero», 时间不够 «no da tiempo». 够了！ es «ya basta», y dicho con enfado suena a «¡basta ya!»; para «ya tengo suficiente» en la mesa, 我吃饱了.'}
+      - {by: agent, date: '2026-11-23', kind: usage, private: false, text: '钱不够 «no llega el dinero», 时间不够 «no da tiempo». 够了！ es «ya basta», y dicho con enfado suena a «¡basta ya!»; para «ya tengo suficiente» en la mesa, 我吃饱了.'}
   - id: g.gou-gou
     kind: group
     basis: soundalike
