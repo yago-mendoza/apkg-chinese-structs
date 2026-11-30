@@ -5,12 +5,13 @@ Configuración y decisiones propias de este mazo (Yago Mendoza). Nada secreto: e
 ## Quién estudia y cómo
 
 - Objetivo, nivel y forma de estudiar: `docs/goal.md` (ahí se usan para decidir el contenido).
+- **Su única entrada es el grupo de chino de WhatsApp, en texto.** Lo que escribe ahí y lo que pega o reenvía llega a `1-inbox/` como `wa-<fecha>-<hora>.md`, con «Notas de Yago» y «Material citado»; lo deja allí el orquestador de GGUF.OS. Por ese mismo chat manda sus correcciones, con el código de la tarjeta. No pone fotos (no se transcriben) y no son entrada los materiales de clase de Drive ni las grabaciones de clase: sus herramientas siguen en el repositorio, apagadas (`docs/norms.md`, «Entrada»).
 - Escribe con teclado chino en el móvil (pinyin con tildes o hanzi) y estudia el mazo padre entero, mezclado: las nuevas ya salen en orden (lo de clase primero y después nivel a nivel; `docs/goal.md`). Sus otros mazos de Anki: regla en `AGENTS.md`.
 
 ## Entorno
 
 - Proyecto en `C:\Users\yagom\dev\SCADA.GGUF\apkg-chinese-structs`, Python en `.venv`, Windows.
-- Grabaciones de clase (`tools/class_audio.py`): entorno aparte `.venv-audio` con Python 3.13 (`py -3.13 -m venv .venv-audio`, luego `pip install -r tools/requirements-audio.txt`). PyAV fijado en 18.1.0 porque Smart App Control de Windows bloquea la DLL de la 19.0.0. La primera vez descarga los modelos (Whisper large-v3 y small en la caché de Hugging Face, unos 3,5 GB; la huella de voz en `.venv-audio/models/`). Todo en CPU: 4 trozos en paralelo, unos 40 minutos para una clase de 73.
+- Grabaciones de clase (`tools/class_audio.py`; entrada retirada, se conserva por si vuelve): entorno aparte `.venv-audio` con Python 3.13 (`py -3.13 -m venv .venv-audio`, luego `pip install -r tools/requirements-audio.txt`). PyAV fijado en 18.1.0 porque Smart App Control de Windows bloquea la DLL de la 19.0.0. La primera vez descarga los modelos (Whisper large-v3 y small en la caché de Hugging Face, unos 3,5 GB; la huella de voz en `.venv-audio/models/`). Todo en CPU: 4 trozos en paralelo, unos 40 minutos para una clase de 73.
 - En Anki, el mazo vive dentro de la familia `🌐 Language` (desde el 2026-11-09; antes, en la carpeta `🀄 Chinese`), junto a los mazos de idiomas de YAGO que no son de este proyecto: su ruta completa es `DECK_NAME` en `anki.py` (`🌐 Language::🀄 Chino práctico`). Si se mueve en Anki, hay que cambiar `DECK_NAME` antes del siguiente `push`, o `push` lo devolverá a la ruta antigua.
 - Anki desktop en este PC con AnkiConnect (`2055492159`) y sesión de AnkiWeb iniciada: `push` sincroniza y el móvil recibe los cambios al sincronizar.
 - El complemento `chino_practico_order` (copia de `tools/anki-order`, en la carpeta de complementos de Anki): pone las nuevas en su orden. Si `push` dice que falta, copiarlo y reiniciar Anki.
@@ -22,7 +23,7 @@ Configuración y decisiones propias de este mazo (Yago Mendoza). Nada secreto: e
 - Velocidad: -30 % en frases y -40 % en palabras sueltas, con 200 ms de silencio inicial.
 - Ritmo: 30 nuevas y 300 repasos al día como límite de Anki; lo que abre de verdad, unas 30 nuevas al día (`STUDY_PACE`, con el que se calculan los días de cola; se vuelve a 20 si los repasos pasan de una hora o el «Otra vez», del 30 %) (historia en `docs/decisions.md`). Pasos de aprendizaje: una nueva vuelve al minuto y a los 10 minutos; una fallada, a los 10 minutos. Sin FSRS, lo aprendido se repasa al día siguiente («Fácil», a los 4 días); con FSRS, que es lo que está activo, los días de «Bien» y «Fácil» los decide FSRS con sus parámetros (con los del 21 de octubre, una nueva va a 1 día con «Bien» y a 2 con «Fácil», y luego crece según cómo la recuerda). Lo fallado vuelve al día siguiente. Primero los repasos y luego las nuevas; entre los repasos, primero lo que más se está olvidando. FSRS, con retención del 90 %: se activa a mano en Anki (Opciones del mazo → FSRS) y vale para toda la colección. Un día con ganas de más: Estudio personalizado → aumentar el límite de nuevas de hoy, sin tocar el límite fijo. Lotes: cuando YAGO los pide, sin costumbre fija. `STAGE_GAP` sigue a `STUDY_PACE`: los pasos de una palabra, un día de estudio aparte. Se cambia en `anki.py`, no a mano en Anki, porque `push` lo vuelve a fijar.
 - FSRS optimizado a mano: primera vez el 2026-10-21 (670 repasos), y se repite cada 10 lotes más o menos (el próximo, hacia el lote 022), con el móvil y el ordenador sincronizados antes. En Anki: Opciones del mazo → FSRS → «Optimize Current Preset» con el preset «🐉 Chino práctico» (nunca «Optimize All Presets», que toca los de otros mazos), «Reschedule cards on change» apagado, «Save» y sincronizar. `push` conserva los parámetros: solo vuelve a fijar la retención.
-- No se corrige nada dentro de Anki: las correcciones se piden al agente.
+- No se corrige nada dentro de Anki: las correcciones van al grupo de chino, con el código de la tarjeta, y las aplica el lote siguiente.
 - **Fase de pruebas: cerrada.** El progreso de Anki se conserva siempre; `push --reset` se niega (`TESTING_PHASE = False` en `anki.py`) y solo lo haría con `--force` si YAGO lo pide expresamente.
 - `1-inbox/history/` se versiona: los apuntes no son privados.
 - Licencia: MIT para el código y CC BY 4.0 para el contenido, con cita obligatoria y uso comercial permitido.
@@ -49,7 +50,7 @@ Al sincronizar, si la misma tarjeta cambió en dos sitios, Anki se queda con la 
 
 ## Mantenimiento
 
-Cada 4 lotes (el review lo recuerda con su propio apartado) o una vez al mes:
+Cada 4 lotes (la ficha de control lo recuerda en «Lo que de verdad importa») o una vez al mes:
 
 - **Borrar los audios que ya no usa ninguna tarjeta**: en Anki desktop, Herramientas → Comprobar multimedia → Borrar no utilizados. Al cambiar o retirar tarjetas quedan audios huérfanos en la colección; no afecta a ninguna tarjeta ni a ningún progreso, y vale para toda la colección (solo borra lo que nada usa). Antes, sincronizar; después, sincronizar otra vez.
 - **Comprobar la base de datos** (Herramientas → Comprobar base de datos) si Anki avisa de algo raro.

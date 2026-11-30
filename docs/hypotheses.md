@@ -7,7 +7,7 @@ Lo que creemos que ayuda a aprender a quien estudia con este mazo, cómo se comp
 - Va: una hipótesis sobre el aprendizaje (qué tarjeta, qué orden o qué forma de explicar le funciona), con fecha, de dónde sale, cómo se mide y su estado. Al cambiar de estado se añade la fecha y la prueba; lo anterior no se reescribe.
 - No va: la regla que resulta (vive en `docs/goal.md` o `docs/design.md`, que enlazan aquí), por qué se decidió (`docs/decisions.md`), las fricciones del trabajo del agente (los logs y la retrospectiva) ni cifras sueltas sin una hipótesis detrás.
 
-**Estados**: 🧪 en prueba · ✅ confirmada · ❌ descartada. Cada review trae «¿Funciona?» con las que ya se pueden juzgar; la retrospectiva las cierra (`docs/design.md`, «Retrospectiva»).
+**Estados**: 🧪 en prueba · ✅ confirmada · ❌ descartada. La retrospectiva juzga las que ya se pueden juzgar, con `stats` y con lo que él diga en el chat, y las cierra (`docs/design.md`, «Retrospectiva»).
 
 ## En prueba
 
@@ -46,14 +46,7 @@ Lo que creemos que ayuda a aprender a quien estudia con este mazo, cómo se comp
 - **Desde**: lote 012 (2026-10-19). **De dónde**: lo pidió en el chat del 16 y en el review 011 («la parte de mnemotecnia debería ser más clara», «en las frases, el bloquecito de cada mnemotecnia»).
 - **Cómo se mide**: el «Otra vez» de las palabras con mnemotecnia propia frente a las que no la tienen, y lo que diga en el review.
 - **Regla**: `docs/design.md`, «Tarjetas» (reverso).
-
-### 🧪 Un dibujo explica mejor que una nota lo que se reparte en el tiempo
-
-- **Desde**: lote 012 (2026-10-19). **De dónde**: review 011, «¿no podrías currarte mini diagramas que ayuden a entender?», con 早上 y 上午.
-- **Cómo se mide**: si deja de confundir 早上 y 上午 en `stats` y lo que diga de la franja.
-- **Lote 014 (2026-10-26)**: le gusta el diagrama de 早上 y pide el nombre debajo de cada barra; y que haya diagramas siempre que aclaren algo. Se amplía a escalas (pesos, intensidad, frecuencia) y al eje de tiempo de 要…了, 了, 过, 在 y 已经. Se mide igual: los fallos de 了 / 过 / 要…了 y de los pesos en `stats`, y lo que diga.
-- **Lote 016 (2026-11-06)**: 上午 sigue fallando (4 de 18).
-- **Regla**: `docs/design.md`, «Tarjetas» (diagramas); `docs/goal.md`, «Diagramas sin cortarse».
+- **2026-11-30**: se amplía a todo: cada palabra y carácter nuevo lleva una mnemotecnia sugerida por el agente, genérica y nunca personal, y toda tarjeta, al menos dos paneles. Se mide igual, con las que el agente sugiere frente a las que no tienen ninguna. **Ver**: `docs/decisions.md`, 2026-11-30.
 
 ### 🧪 Una pregunta por tarjeta: sin anversos iguales, no parece que las tarjetas se repitan
 
@@ -78,7 +71,7 @@ Lo que creemos que ayuda a aprender a quien estudia con este mazo, cómo se comp
 
 ### ✅ Cada tarjeta, una sola cosa con respuesta corta
 
-- **Desde**: lote 009 (2026-10-10). Las tarjetas de «¿cuándo cada uno?» con seis opciones y un párrafo detrás no se podían puntuar: las pasaba sin saberlas. Partidas en situaciones y huecos, dejó de pedir que se borraran. **Regla**: `docs/goal.md`, «Una respuesta que se puede puntuar».
+- **Desde**: lote 009 (2026-10-10). Las tarjetas de «¿cuándo cada uno?» con seis opciones y un párrafo detrás no se podían puntuar: las pasaba sin saberlas. Partidas en situaciones y huecos, dejó de pedir que se borraran. **Regla**: `docs/goal.md`, «Una respuesta que se puede puntuar». **2026-11-30**: aún quedaban tarjetas con un párrafo como respuesta; la regla pasa a todos los tipos, con la explicación en un panel (`docs/decisions.md`, 2026-11-30).
 
 ### ✅ Oír las dos sílabas en la misma tarjeta, no una sola
 
@@ -101,3 +94,11 @@ Lo que creemos que ayuda a aprender a quien estudia con este mazo, cómo se comp
 ### ❌ Leer en voz alta con el pinyin delante
 
 - **Del lote 001 al 009**. Ya imita cada audio del mazo; con el pinyin delante no aporta. **Ver**: `docs/decisions.md`, 2026-10-10.
+
+### ❌ Un dibujo explica mejor que una nota lo que se reparte en el tiempo
+
+- **Desde**: lote 012 (2026-10-19). **De dónde**: review 011, «¿no podrías currarte mini diagramas que ayuden a entender?», con 早上 y 上午.
+- **Cómo se mide**: si deja de confundir 早上 y 上午 en `stats` y lo que diga de la franja.
+- **Lote 014 (2026-10-26)**: le gusta el diagrama de 早上 y pide el nombre debajo de cada barra; y que haya diagramas siempre que aclaren algo. Se amplía a escalas (pesos, intensidad, frecuencia) y al eje de tiempo de 要…了, 了, 过, 在 y 已经. Se mide igual: los fallos de 了 / 过 / 要…了 y de los pesos en `stats`, y lo que diga.
+- **Lote 016 (2026-11-06)**: 上午 sigue fallando (4 de 18).
+- **2026-11-30, descartada**: «no me gustan las cards en las que pones ese diagrama como de línea». Ninguna tarjeta lleva ya la franja, la escala ni el eje de tiempo; lo que aclaraban va en palabras. **Ver**: `docs/decisions.md`, 2026-11-30; regla en `docs/design.md`, «Tarjetas» (sin diagramas de línea).

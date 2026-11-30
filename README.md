@@ -6,7 +6,7 @@
 
 <p align="center">
   Raw Mandarin class notes in, a structured Anki deck out.<br>
-  Pinyin, tones, IPA, audio, and a review after every batch telling you what you're missing.
+  Pinyin, tones, IPA, audio, and a dry control sheet after every batch: what went in and what was decided.
 </p>
 
 <p align="center">
@@ -24,9 +24,9 @@
 
 ## TL;DR
 
-- **You** drop class notes in `1-inbox/`, in any format, and now and then say *process the inbox*.
+- **You** drop your notes in `1-inbox/` as plain text (mine arrive from a WhatsApp group) and now and then say *process the inbox*.
 - **The agent** turns them into dictionary entries, sentences and cards, generates the audio and loads the deck into Anki.
-- **After each batch** it leaves you a review. It opens with the few questions it really needs you to answer; below, your level, gaps, what didn't go in and why, for whenever you want to dig. You answer inline; your answers feed the next batch.
+- **After each batch** it leaves a control sheet: what went in, what it decided and on which written rule, and what truly needs your attention (usually nothing). It asks you nothing. To correct a card, send its code and a remark the same way you send your notes.
 - **You study** in Anki: what you saw in class first, then the rest, one HSK level at a time. Nothing else to maintain.
 
 <p align="center">
@@ -40,10 +40,10 @@ I built this for my own Mandarin, so the repository ships with a real, working e
 This repository is a **content worker**: it knows how a note becomes a card and nothing about *when* to run. The rules that live here, and nowhere else, are the ones about content — among them the taxonomy of what a sentence is for:
 
 - a fixed, everyday chunk you'd say verbatim (*我饿了*, "I'm full", "it's on me") becomes a **formula**, with its own production and recognition cards;
-- a sentence that only illustrates grammar or a word stays as **context** on the back of another card, no card of its own;
+- a sentence that only illustrates grammar or a word stays as an **example** on the back of another card, with no card of its own unless it is useful on its own in real life (*where can I go to eat?*);
 - a useful, generic pattern becomes one **compose** card — a scene plus the words you already know — that asks you to *say something that fits*, with model answers, instead of translating a fixed string.
 
-What this repo deliberately does **not** own is the cadence: how often a batch runs, when to re-optimize the FSRS scheduler, when a growing backlog means *stop adding and go study*. Run it by hand — *process the inbox* — or from any scheduler of your own. In my setup an external orchestrator (my own system, GGUF.OS) drives that cadence and feeds the inbox; the repo stays self-contained and unaware of it. The per-batch review is written for the human who reads it: an automated caller can leave it unanswered without any harm.
+What this repo deliberately does **not** own is the cadence: how often a batch runs, when to re-optimize the FSRS scheduler, when a growing backlog means *stop adding and go study*. Run it by hand — *process the inbox* — or from any scheduler of your own. In my setup an external orchestrator (my own system, GGUF.OS) drives that cadence and feeds the inbox; the repo stays self-contained and unaware of it. A batch never asks anything back: ambiguity is settled by written criteria and recorded on the control sheet, so an automated caller never waits on an answer. Every rule of the pipeline is also a named switch ([`docs/norms.md`](docs/norms.md)), so a settings page can build the pipeline from the switches that are on.
 
 ## How it works
 
@@ -51,11 +51,11 @@ What this repo deliberately does **not** own is the cadence: how often a batch r
   <img src="docs/assets/deck-pipeline.webp" alt="One batch as a loop: your notes go into 1-inbox; the agent reads AGENTS.md, goal.md and design.md; it writes the data (lexicon, sentences, exercises, hanzi) and goes back and forth with anki.py check until it is clean; Azure gives the new text a voice; the deck reaches Anki and your phone; the review you answer goes back into the inbox for the next batch, and GitHub publishes to infraphysics.net">
 </p>
 
-**`1-inbox/`: where you write.** Notes exactly as they come out: phone notes, transcribed photos, half-finished lists, questions. The only thing that helps is the date you wrote each thing down. The agent's review lands here too, with a line under each point for your answer.
+**`1-inbox/`: where your notes land.** Plain text, exactly as it comes out: phone notes, half-finished lists, things you paste. The only thing that helps is the date you wrote each thing down. Corrections come the same way: a card's code and a remark.
 
-**`1-inbox/history/`: the inbox's archive.** When a batch is closed, your notes and the review you answered are filed here untouched, one folder per batch.
+**`1-inbox/history/`: the inbox's archive.** When a batch is closed, your notes are filed here untouched, one folder per batch.
 
-**`2-digests/`: one log per batch.** The agent's record: what went in, what did not and why, what it corrected and what it reorganized, what got in the way of the work, plus a running reflection on your level, your classes and your method. `state.md` is the current picture (level, classes, method, open notices), rewritten every batch, every line linked to the log it comes from. Read-only; it is the system's memory.
+**`2-digests/`: one log and one control sheet per batch.** The log is the agent's record: what went in, what did not and why, what it corrected and what it reorganized, what got in the way of the work, plus a running reflection on your level, your classes and your method. `state.md` is the current picture (level, classes, method, open notices), rewritten every batch, every line linked to the log it comes from. Read-only; it is the system's memory.
 
 **`3-data/`: the database.** Everything the deck knows, one file per theme: words, expressions, characters, pronunciation rules, groups of easily confused items, sentences, cards and the generated audio. Only the agent edits it. It also holds the attic (`attic.yaml`): what came in my notes but is too advanced or too loose to enter yet, kept with all its context until a later batch brings something it connects to.
 
@@ -63,15 +63,15 @@ What this repo deliberately does **not** own is the cadence: how often a batch r
 
 **`5-output/`: what comes out.** The compiled deck (`.apkg`, downloadable from the [latest release](https://github.com/yago-mendoza/apkg-chinese-structs/releases/latest)) and the public export (`dictionary.json`: entries, sentences, every card as Anki renders it, and the day-by-day history of the deck) behind [infraphysics.net/side-quests/chinese](https://infraphysics.net/side-quests/chinese).
 
-**Batches.** A batch is whatever is in the inbox when you ask; how often is up to you, with no fixed rhythm (asking right after a class means the review arrives before the next one): small batches give you feedback sooner, large ones let the agent see more at once. The structure is never frozen: every batch, themes and groups are revisited and reorganized when needed, without losing your progress.
+**Batches.** A batch is whatever is in the inbox when you ask; how often is up to you, with no fixed rhythm (asking right after a class means its cards arrive before the next one): small batches give you feedback sooner, large ones let the agent see more at once. The structure is never frozen: every batch, themes and groups are revisited and reorganized when needed, without losing your progress.
 
 **Nothing drifts out of sync.** `3-data/` is the single source of truth; the notebook, the deck and the dictionary are generated from it. `anki.py check` validates every change before it reaches Anki, and every closed batch is committed and tagged, so any earlier state can be recovered.
 
 ## What you don't need to worry about
 
 - **Duplicate or redundant cards.** `check` flags cards that test the same thing; the agent merges them.
-- **Words you can say but never use.** Every word you want to be able to say must appear in at least one sentence; if none does, the review asks you for one.
-- **Mistakes in your notes.** The agent fixes misread glosses and readings, marks them ⚠️ in the log and asks about anything doubtful in the review.
+- **Words you can say but never use.** Every word you want to be able to say must appear in at least one sentence; if none does, the agent writes a natural one from words already in the deck.
+- **Mistakes in your notes.** The agent fixes misread glosses and readings, marks them ⚠️ in the log and settles anything doubtful by written criteria, recording the choice on the control sheet.
 - **Choosing themes up front.** Themes are reorganized whenever needed. Every card has a permanent ID, so moving or correcting it keeps its review history in Anki.
 - **How many cards, and of what kind.** `anki.py` derives them from what you need each word for: reading it, understanding it by ear, or saying it.
 - **Audio.** Only missing audio is synthesized, and it is cached; nothing is paid for twice.
@@ -79,9 +79,9 @@ What this repo deliberately does **not** own is the cadence: how often a batch r
 
 ## What makes it more than generated flashcards
 
-Generating cards is the easy part. What makes the system useful is that the agent hands work back to the learner and closes the loop:
+Generating cards is the easy part. What makes the system useful is that the agent decides by written rules and closes the loop without handing work back to the learner:
 
-- **A review after every batch**, with a line to answer under each point. The agent asks for real sentences instead of inventing them, points out thematic gaps (you can say *morning* and *evening*, but not *afternoon*) and suggests what to learn next at your level.
+- **A control sheet after every batch**, dull on purpose: what went in, every non-obvious choice with the rule behind it, and the corrections applied. It asks nothing. Thematic gaps (you can say *morning* and *evening*, but not *afternoon*) go to the log, and are filled when they connect with what just came in.
 - **Filtering, not hoarding.** Nothing is silently dropped: 🟡 recognize only, ❌ literary, archaic or obsolete, each with its reason.
 - **Recall, not rereading.** Cards ask you to produce: type the pinyin or the hanzi, mark tones with digits, say sentences aloud and compare with the audio.
 - **Grammar made visible.** Every word carries its part of speech (from the HSK list, checked), and sentence patterns are entries of their own, written with visible slots (`{S} + 很 + {Adj}`, `{Num} + 个 + {N}`) and checked against real example sentences.
@@ -103,8 +103,8 @@ The deck is ordered by difficulty using the levels of the HSK 3.0 (the 2021 stan
 - **Every item has a level.** Words on the official list (`sources/hsk/`) take their official level, computed by `anki.py`. Anything else gets a level estimated by the agent, with the reason written down. A sentence takes the highest level of its words, so it never smuggles in vocabulary from a later level.
 - **Level first, theme second.** In Anki: `🀄 Chino práctico::HSK 1::02 Saludos y despedidas`. Moving an item to another level keeps its review history.
 - **Class first, then one level at a time.** New cards from your classes come out first, whatever their level: the latest classes and the oldest pending ones, mixed, so neither waits for long. Everything else comes out level by level, so you study the whole deck. Anything from a higher level is filed under its level: from class, it still comes out with the class; from your own research, it waits.
-- **Knowing where you stand.** Every review reports how much of each level's vocabulary the deck covers. When you reach a level (at least 80% of its vocabulary, plus the agent's judgement on the sentence patterns you already handle), the agent says so clearly. Anything that arrives later from a level you already passed is flagged as a gap from that level.
-- **Gaps against a course order.** The review compares the deck with the official list and with an ideal study order (HSK 1–9, one hanzi at a time): it tells you how far the order is covered, suggests the next words that add the fewest new characters, and flags the "free" words you can already read with the characters you know. It is a suggestion, not a syllabus to pour in.
+- **Knowing where you stand.** Every batch log reports how much of each level's vocabulary the deck covers. When you reach a level (at least 80% of its vocabulary, plus the agent's judgement on the sentence patterns you already handle), the agent says so clearly. Anything that arrives later from a level you already passed is flagged as a gap from that level.
+- **Gaps against a course order.** The log compares the deck with the official list and with an ideal study order (HSK 1–9, one hanzi at a time): it tells you how far the order is covered, suggests the next words that add the fewest new characters, and flags the "free" words you can already read with the characters you know. It is a suggestion, not a syllabus to pour in.
 
 ## Getting started
 
@@ -120,9 +120,9 @@ python -m venv .venv
 
 Then, for each batch:
 
-1. Put your notes in `1-inbox/`, with the date you wrote them.
+1. Put your notes in `1-inbox/` as text, with the date you wrote them.
 2. Open a coding agent in the repository and ask it to *process the inbox*.
-3. Answer the review it leaves in `1-inbox/` whenever you like; your answers go into the next batch.
+3. Read the control sheet it leaves in `2-digests/` if you like. To correct a card, add its code (`#K7Q2M`) and a remark to your next notes.
 
 The agent pushes the deck itself, but only after you confirm your phone has synced; if you are not there, it leaves the deck ready and says so. To do it by hand:
 
@@ -146,7 +146,7 @@ The agent pushes the deck itself, but only after you confirm your phone has sync
 ## Using it with your own notes
 
 1. Fork or clone the repository.
-2. Empty the content but keep the structure: clear `1-inbox/history/`, `2-digests/` (including `state.md`), `3-data/audio/` and the review in `1-inbox/` (keep each `README.md`); delete the files in `3-data/lexicon/`, `3-data/sentences/` and `3-data/exercises/`; adjust `3-data/themes.yaml`. `4-notebook/` regenerates itself.
+2. Empty the content but keep the structure: clear `1-inbox/history/`, `2-digests/` (including `state.md`), `3-data/audio/` (keep each `README.md`); delete the files in `3-data/lexicon/`, `3-data/sentences/` and `3-data/exercises/`; adjust `3-data/themes.yaml`. `4-notebook/` regenerates itself.
 3. In `anki.py`, change `DECK_NAME` and `GUID_NAMESPACE` so your deck never collides with this one.
 4. Rewrite `docs/goal.md` for yourself (who is learning, why, what should go in, in what order), replace `docs/owner.md` with your own notes and keep or empty `docs/decisions.md` (why this deck's rules are what they are). The sound-alike pairs it proposes (`near_soundalikes`) assume a Spanish speaker.
 5. Set up Azure and Anki as above, drop your first notes in `1-inbox/` and ask your agent to *process the inbox*. `AGENTS.md` tells it everything else.
@@ -161,18 +161,19 @@ The agent pushes the deck itself, but only after you confirm your phone has sync
 - `docs/owner.md`: my own setup and the values in force for this deck.
 - `docs/decisions.md`: why the system is the way it is, one dated entry per decision; the rule documents stay in the present tense.
 - `docs/hypotheses.md`: what we believe helps the learner, how each belief is measured, and whether it was confirmed or rejected.
+- `docs/norms.md`: every rule of the pipeline as a named switch: default, where it acts and which code enforces it.
 - `sources/`: external reference lists, each with its origin and license.
 - `tools/history.py`: what each batch did to every entry, sentence and exercise, from git; `close-batch` writes it to `records/history.json`.
-- `tools/class_audio.py`: transcribes a class recording dropped in `1-inbox/` (local Whisper large-v3, chosen because it is the most accurate Whisper model for Chinese; the teacher's voice told apart from yours) into `private/`, as context for the batch. Separate environment: `tools/requirements-audio.txt`.
+- `tools/class_audio.py` (retired input, kept switched off): transcribes a class recording dropped in `1-inbox/` (local Whisper large-v3, chosen because it is the most accurate Whisper model for Chinese; the teacher's voice told apart from yours) into `private/`, as context for the batch. Separate environment: `tools/requirements-audio.txt`.
 
-**Commands** (mostly for the agent): `lookup <term>`, `hanzi <characters>` (pieces, sound and meaning of each character), `plan` (missing cards), `scaffold` (writes them in the standard format), `gaps` (how the deck is distributed), `stats` (what you fail in Anki, read-only), `retro` (the process review every 4 batches), `check`, `notebook`, `build`, `export` (the public dictionary), `close-batch <batch>` (archive, commit and tag), `materials` (class materials no batch has read yet), `attic <batch>` (what wakes up from the attic), `audio`, `push`. `push` refuses to run until you confirm your phone has synced (`--phone-synced`), so what you studied on the phone is never overwritten. `push --prune` removes cards whose exercise no longer exists (it lists them first, requires `--force` if there are many and never deletes a card with real reviews in its history); `push --reset` returns the whole deck to new, with no progress; once the testing phase is over (`TESTING_PHASE`) it refuses without `--force`. Tests: `.\.venv\Scripts\python -m unittest discover -s tests`, including a simulated AnkiConnect that checks nothing outside this deck is ever moved, deleted or reconfigured. GitHub Actions runs `check` and the tests on every push.
+**Commands** (mostly for the agent): `lookup <term>`, `hanzi <characters>` (pieces, sound and meaning of each character), `plan` (missing cards), `scaffold` (writes them in the standard format), `gaps` (how the deck is distributed), `stats` (what you fail in Anki, read-only), `retro` (the process review every 4 batches), `check`, `notebook`, `build`, `export` (the public dictionary), `close-batch <batch>` (archive, commit and tag), `materials` (class materials no batch has read yet; retired input), `attic <batch>` (what wakes up from the attic), `audio`, `push`. `push` refuses to run until you confirm your phone has synced (`--phone-synced`), so what you studied on the phone is never overwritten. `push --prune` removes cards whose exercise no longer exists (it lists them first, requires `--force` if there are many and never deletes a card with real reviews in its history); `push --reset` returns the whole deck to new, with no progress; once the testing phase is over (`TESTING_PHASE`) it refuses without `--force`. Tests: `.\.venv\Scripts\python -m unittest discover -s tests`, including a simulated AnkiConnect that checks nothing outside this deck is ever moved, deleted or reconfigured. GitHub Actions runs `check` and the tests on every push.
 
 **External lists.** Your notes and your goal decide what goes in. The HSK 3.0 word list (`sources/hsk/`, from [drkameleon/complete-hsk-vocabulary](https://github.com/drkameleon/complete-hsk-vocabulary), MIT) orders items by level and shows gaps; it is never imported wholesale. Course books and character references that cannot be redistributed are consulted locally only: nothing in the repository depends on them or copies from them.
 
 **Conventions**
 
 - File and folder names in English, lowercase, hyphenated. Pipeline folders carry their step number: `1-inbox` (with `history/`) → `2-digests` → `3-data` → `4-notebook` → `5-output`. Every folder's documentation is a `README.md`. This README is in English; the deck and the working documents are in Spanish.
-- Batches are named `NNN-YYYY-MM-DD-topic` (processing order, processing date, topic in words), shared by `1-inbox/history/<batch>/`, `2-digests/summary-<batch>.md` and `review-<batch>.md`. Archived notes are prefixed with the date they were written (`2026-10-03_bus-notes.txt`; `mixto_` for mixed days, `sin-fecha_` when undated).
+- Batches are named `NNN-YYYY-MM-DD-topic` (processing order, processing date, topic in words), shared by `1-inbox/history/<batch>/`, `2-digests/summary-<batch>.md` and `2-digests/control-<batch>.md`. Archived notes are prefixed with the date they were written (`2026-10-03_bus-notes.txt`; `mixto_` for mixed days, `sin-fecha_` when undated).
 - Dictionary and exercise IDs carry a type prefix and never change: `w.` word, `e.` expression, `c.` character, `p.` pronunciation, `g.` group, `st.` sentence structure, `s.` sentence, `x.` exercise.
 
 **Audio is synthetic**, generated with Azure AI Speech (voice `zh-CN-YunyangNeural`, slowed down for learners).
