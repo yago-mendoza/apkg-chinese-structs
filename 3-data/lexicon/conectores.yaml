@@ -80,9 +80,9 @@ entries:
     source: {origin: inbox, batch: 003-2026-10-01-comer-dinero-y-contrastes, file: sin-fecha_pegado-en-el-chat-2.md, date: '2026-10-01'}
     comments:
       - {by: agent, kind: linguistic, private: false, date: '2026-10-01', text: 'Al final, convierte la frase en propuesta: 我们下午见吧 «nos vemos por la tarde, ¿vale?»; 买吧 «cómpralo».'}
-      - {by: yago, aim: meaning, kind: mnemonic, private: false, date: '2026-10-11', text: '吧 es como el «va» de «vinga, va»: anima a hacerlo, sin mandar.', original: 'el ''ba'' de zou ba m recuerda al ''va'' en caltan, de ''vinga, va'' sabes ¿? ayuda a entneder un poco mas no?¿'}
+      - {by: yago, aim: meaning, kind: mnemonic, private: false, date: '2026-10-11', text_en: "吧 is like the \"come on\" in \"go on, come on\": it encourages without ordering.", text: '吧 es como el «va» de «vinga, va»: anima a hacerlo, sin mandar.', original: 'el ''ba'' de zou ba m recuerda al ''va'' en caltan, de ''vinga, va'' sabes ¿? ayuda a entneder un poco mas no?¿'}
       - {by: agent, kind: linguistic, private: false, date: '2026-10-11', text: 'Tres usos: propone (我们走吧 «vámonos»), suaviza una orden (你坐吧 «siéntate, anda») y supone (你累了吧？ «estarás cansado, ¿no?»). 走吧 sin sujeto vale para «vámonos» y para «vete»: 我们走吧, 你走吧.'}
-      - {by: yago, aim: shape, kind: mnemonic, private: false, date: '2026-10-19', text: 'Una boca 口 junto a media puerta 巴: «venga, vámonos», mientras la empuja para salir.', original: 'Y luego al lao boca y media puerta del oeste (el ba) sabes? Esta mnemotecnia es buenisima.'}
+      - {by: yago, aim: shape, kind: mnemonic, private: false, date: '2026-10-19', text_en: "A mouth 口 next to half a door 巴: \"come on, let's go\", while pushing it open to leave.", text: 'Una boca 口 junto a media puerta 巴: «venga, vámonos», mientras la empuja para salir.', original: 'Y luego al lao boca y media puerta del oeste (el ba) sabes? Esta mnemotecnia es buenisima.'}
       - {by: agent, date: '2026-10-31', kind: tip, private: false, text: '吧 propone o suaviza: 走吧 «vamos», 好吧 «vale». 呢 devuelve la pregunta: 你呢？ «¿y tú?». Al aceptar un plan, 好啊; 走吧 es «vámonos ya».'}
   - id: g.ba-ba
     kind: group
@@ -239,6 +239,7 @@ entries:
     source: {batch: 015-2026-10-31-volver-a-casa-y-para-entender, date: '2026-10-31', file: review-014-2026-10-26-duplicados-diagramas-y-recuadros.md, origin: review}
     comments: []
   - id: w.na.then
+    alike_seen: [w.na.which, w.na.take]
     use: say
     use_reason: otro sentido de 那 que se practica en sus frases (那你太惨了); leer y oír 那 ya tienen tarjeta
     role: function

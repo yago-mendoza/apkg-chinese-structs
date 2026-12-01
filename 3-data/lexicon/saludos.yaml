@@ -128,7 +128,7 @@ entries:
     source: {origin: inbox, batch: 002-2026-09-29-clima-apellidos-y-caracteres, file: mixto_29_y_hoy la de hace 2 dias.md, date: '2026-09-27'}
     comments:
       - {by: agent, aim: shape, kind: mnemonic, private: false, date: '2026-09-27', text: '迎 es salir al encuentro de alguien con una sonrisa; con 欢 «alegría»: recibir con alegría.'}
-      - {by: yago, aim: shape, kind: mnemonic, private: false, date: '2026-10-16', text: 'Tu imagen: 欢 es una persona con un cuchillo, y 迎 te recuerda a una pierna que camina hacia ti, como en una historia: alguien que sale a darte la bienvenida.', original: 'el segundo hanzi me recuerda una pierna/historia, por eso el bienvenido; y el primero es persona con cuchillo'}
+      - {by: yago, aim: shape, kind: mnemonic, private: false, date: '2026-10-16', text_en: "Your image: 欢 is a person with a knife, and 迎 reminds you of a leg walking towards you, like in a story: someone coming out to welcome you.", text: 'Tu imagen: 欢 es una persona con un cuchillo, y 迎 te recuerda a una pierna que camina hacia ti, como en una historia: alguien que sale a darte la bienvenida.', original: 'el segundo hanzi me recuerda una pierna/historia, por eso el bienvenido; y el primero es persona con cuchillo'}
   - id: w.zenmeyang
     use: say
     role: content
@@ -250,7 +250,7 @@ entries:
     source: {origin: class, batch: 005-2026-10-05-saludos-y-sonidos, file: sin-fecha_videos_de_mi_teacher.md, date: '2026-10-05'}
     comments:
       - {by: yago, kind: linguistic, private: false, date: '2026-10-05', text: 'Palabra a palabra: 好久 «mucho tiempo» + 不见 «sin verse». Suele seguirle 最近怎么样？, como en 好久不见，最近怎么样？ «cuánto tiempo, ¿qué tal últimamente?».'}
-      - {by: yago, aim: shape, kind: mnemonic, private: false, date: '2026-10-11', text: '久 es una grulla de cuello largo, con una pata levantada, esperando un pez sin moverse: mucho tiempo.', original: ¡Una grulla! Me gusta más esa imagen para 久 (jiǔ).}
+      - {by: yago, aim: shape, kind: mnemonic, private: false, date: '2026-10-11', text_en: "久 is a long-necked crane, one leg raised, waiting for a fish without moving: a long time.", text: '久 es una grulla de cuello largo, con una pata levantada, esperando un pez sin moverse: mucho tiempo.', original: ¡Una grulla! Me gusta más esa imagen para 久 (jiǔ).}
   - id: w.zuijin
     use: say
     role: content
@@ -567,6 +567,7 @@ entries:
       - {by: agent, date: '2026-11-11', kind: usage, private: false, text: 'Lo más de diario para «estoy contento»: 我很开心. Casi como 高兴; 快乐 es más «feliz» en general y el de las felicitaciones.'}
       - {by: agent, date: '2026-11-11', kind: linguistic, private: false, text: '开 «abrir» + 心 «corazón»: el corazón abierto.'}
   - id: w.yue
+    alike_seen: [w.yue.month]
     use: say
     role: content
     kind: word
