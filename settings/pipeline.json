@@ -685,11 +685,11 @@
    "default": true,
    "value": true,
    "promptFragment": {
-    "true": "Solo las fórmulas tienen tarjetas propias; un ejemplo, solo si sirve por sí solo en la vida real (con su motivo); los demás ejemplos van sin tarjeta.",
+    "true": "Solo las fórmulas tienen tarjetas propias; un ejemplo que sirve por sí solo en la vida real se marca `useful: true` con `useful_reason` y gana las de su `use`; los demás ejemplos van sin tarjeta (de ejemplo en el reverso, el cuaderno y la escucha).",
     "false": "Toda frase con `use` tiene sus tarjetas."
    },
-   "enforcedBy": "sin aplicar: `required_cards` no mira `kind`",
-   "deterministic": false,
+   "enforcedBy": "`plain_example` en `required_cards` (`useful`, `useful_reason`); `surplus` lista las sobrantes",
+   "deterministic": true,
    "step": "3, 7",
    "rule": "design «Datos» (frases)"
   },
@@ -855,7 +855,7 @@
     "true": "Delante del reverso, una respuesta corta que se puntúa de cabeza; el porqué, en un panel, una frase por línea.",
     "false": "La respuesta puede ser una explicación larga."
    },
-   "enforcedBy": "parcial: `check` avisa por encima de `ANSWER_MAX` solo en matices y situaciones; `answer_lines` parte la explicación",
+   "enforcedBy": "`check` avisa por encima de `ANSWER_MAX` en todos los tipos que se puntúan; `nuance_split` (`answer.short`) y el panel «Por qué»",
    "deterministic": false,
    "step": "7",
    "rule": "design «Tarjetas»; goal «Una respuesta que se puede puntuar»"
@@ -1238,15 +1238,15 @@
    "id": "provenance-mark",
    "group": "back",
    "title": "Quién lo escribió, a la vista",
-   "explain": "Cada comentario y cada imagen para recordar dice quién lo escribió: «tuya» si sale de tus apuntes, «del agente» si lo redactó o inventó el agente, en pequeño en el título del panel.",
+   "explain": "Lo que sale de tus apuntes lleva «tuya» en pequeño en el título del panel, y tu mnemotecnia va en un panel dorado; lo del agente va sin marca. Todo comentario guarda quién lo escribió.",
    "type": "toggle",
    "default": true,
    "value": true,
    "promptFragment": {
-    "true": "Todo comentario nuevo lleva `by: yago` si sale de los apuntes del que aprende (lo que lleva `original`, lo de clase, sus pistas de sonido, lo copiado tal cual) y `by: agent` si lo escribe el agente; toda `memory` de hanzi.yaml, `memory_by`. En la tarjeta, una marca discreta «tuya» o «del agente».",
+    "true": "Todo comentario nuevo lleva `by: yago` si sale de los apuntes del que aprende (lo que lleva `original`, lo de clase, sus pistas de sonido, lo copiado tal cual) y `by: agent` si lo escribe el agente; toda `memory` de hanzi.yaml, `memory_by`. En la tarjeta, «tuya» en lo suyo y su mnemotecnia en dorado; lo del agente, sin marca. Su mnemotecnia lleva además `text_en`, su versión en inglés.",
     "false": "Los comentarios llevan `by`, pero las tarjetas no lo muestran."
    },
-   "enforcedBy": "comment_provenance_problems (error en check), by_mark, public_notes",
+   "enforcedBy": "comment_provenance_problems (error en check), by_mark, mnemonic_kind, public_notes",
    "deterministic": true,
    "step": "5, 7",
    "rule": "design «Comentarios» (quién lo escribió)"

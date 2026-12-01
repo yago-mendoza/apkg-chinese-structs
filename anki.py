@@ -887,10 +887,23 @@ def is_sentence(item):
     return "segments" in item
 
 
+def plain_example(sentence):
+    """Una frase de ejemplo que no gana tarjeta propia: `kind: example` sin `useful: true`."""
+    return sentence.get("kind") == "example" and sentence.get("useful") is not True
+
+
 def required_cards(item, groups_of, tone_picks=frozenset(), eby=None):
     """Tarjetas que exige una entrada o frase según su `use`, su tipo y su rol. `tone_picks`: las palabras elegidas
     para cubrir las parejas de tonos (tone_pair_picks); `eby`, las entradas, para saber si una frase es una fórmula."""
     kind, mods, req = item.get("kind"), use_modalities(item), set()
+    if is_sentence(item) and plain_example(item):
+        # Solo las fórmulas tienen tarjetas por sí mismas (`cards-for-formulas-only`): un ejemplo va de ejemplo en el
+        # reverso de sus palabras, en el cuaderno y en la escucha de fondo. Gana las de su `use` si se marca
+        # `useful: true` (sirve por sí solo en la vida real, con `useful_reason`); oírlo, si se decidió a mano
+        # (`listen: true`).
+        if item.get("listen") is True:
+            req.add("listen")
+        return req
     if is_sentence(item):                               # frase (su `kind` es fórmula o ejemplo, no un tipo de entrada)
         # Oír una frase que ya se practica para decir, solo si es de clase (YAGO, review 011): al girar la de decir ya
         # suena, pero descifrarla sin saber qué dice es otro ejercicio, el de los dictados de la profesora.
@@ -1375,9 +1388,14 @@ MNEMONIC_AIM = {"shape": "Para recordar la forma", "meaning": "Para recordar el 
 
 
 def by_mark(by):
-    """La marca discreta de quién lo escribió (interruptor `provenance-mark`): «tuya» o «del agente»; nada si no se sabe."""
-    label = COMMENT_BY.get(by)
-    return f' <span class="by by--{by}">{label}</span>' if label else ""
+    """La marca discreta de quién lo escribió (interruptor `provenance-mark`): «tuya» en lo que escribió él; lo del
+    agente va sin marca (YAGO, 2026-12-01: «las del agente, tal cual, sin añadir by the agent»)."""
+    return f' <span class="by by--yago">{COMMENT_BY["yago"]}</span>' if by == "yago" else ""
+
+
+def mnemonic_kind(c):
+    """La clase del panel de una mnemotecnia: la suya, dorada (`note--mine`); la del agente, la de siempre."""
+    return "mnemonic mine" if c.get("by") == "yago" else "mnemonic"
 
 
 def mnemonic_title(c, hz, py=""):
@@ -1397,6 +1415,11 @@ def comment_provenance_problems(items):
                 errors.append(f"{it['id']}: comentario sin `by` (yago o agent): «{(c.get('text') or '')[:40]}»")
             elif c.get("original") and c["by"] != "yago":
                 warnings.append(f"{it['id']}: comentario con `original` (lo escribió él) y `by: {c['by']}`")
+            if "text_en" in c and not (isinstance(c["text_en"], str) and c["text_en"].strip()):
+                errors.append(f"{it['id']}: `text_en` es la versión en inglés del comentario, un texto")
+            if (c.get("kind") == "mnemonic" and c.get("by") == "yago" and c.get("private", True) is False
+                    and not c.get("text_en")):
+                warnings.append(f"{it['id']}: mnemotecnia suya sin `text_en` (la web en inglés la necesita)")
             if c.get("kind") == "mnemonic" and c.get("aim") not in MNEMONIC_AIM:
                 errors.append(f"{it['id']}: mnemotecnia sin `aim` (shape o meaning): «{(c.get('text') or '')[:40]}»")
     return errors, warnings
@@ -1961,6 +1984,89 @@ def cmd_plan(doc=None):
     return 0
 
 
+# ---------------------------------------------------------------- tarjetas sobrantes
+#
+# Una norma puede dejar sin razón de ser tarjetas que ya existen (`cards-for-formulas-only`: las de decir u oír una
+# frase de ejemplo). `surplus` las lista partidas por si tienen repasos en el historial de Anki (solo lee) y por si
+# la frase es de clase. Con --retire quita de 3-data/exercises/ solo las que nunca se estudiaron; `push --prune
+# --force` borra luego sus notas, y `orphans` vuelve a negarse a borrar cualquiera con repasos. Las estudiadas se
+# quedan y se mejoran en su sitio (`retire-studied`).
+
+SURPLUS_TYPES = {"produce", "listen"}    # las que `scaffold` escribe para una frase
+
+
+def surplus_exercises(entries, sentences, exercises):
+    """Ejercicios de decir u oír una frase cuyos objetivos ya no exigen lo que practican."""
+    groups_of, picks = groups_by_member(entries), tone_pair_picks(entries)
+    eby, sby = {e["id"]: e for e in entries}, {x["id"]: x for x in sentences}
+    out = []
+    for ex in exercises:
+        ts = ex.get("targets", [])
+        if ex.get("type") not in SURPLUS_TYPES or not ts or not all(t in sby for t in ts):
+            continue
+        if not any(satisfied(ex) & required_cards(sby[t], groups_of, picks, eby) for t in ts):
+            out.append(ex)
+    return out
+
+
+def studied_exercises(ids):
+    """De estos ejercicios, los que tienen alguna tarjeta con repasos de verdad en el historial (como `orphans`)."""
+    notes = anki_request("findNotes", query=f'"deck:{DECK_NAME}"')
+    info = anki_request("notesInfo", notes=notes) if notes else []
+    card_of = {}
+    for n in info:
+        xid = (n.get("fields", {}).get("ExerciseID") or {}).get("value")
+        if xid in ids:
+            for c in n.get("cards", []):
+                card_of[c] = xid
+    revs = anki_request("getReviewsOfCards", cards=list(card_of)) if card_of else {}
+    return {card_of[int(c)] for c, rs in (revs or {}).items()
+            if any(r.get("type") in (0, 1, 2, 3) and r.get("ease", 0) > 0 for r in rs or [])}
+
+
+def remove_exercises(ids):
+    """Quita de 3-data/exercises/*.yaml los bloques de estos ejercicios, sin tocar el resto del texto."""
+    gone = 0
+    for path in sorted((DATA / "exercises").glob("*.yaml")):
+        text = path.read_text(encoding="utf-8")
+        parts = re.split(r"(?m)^(?=  - id: )", text)
+        keep = [pt for pt in parts if not ((m := re.match(r"  - id: (\S+)", pt)) and m.group(1) in ids)]
+        if len(keep) != len(parts):
+            gone += len(parts) - len(keep)
+            path.write_text("".join(keep), encoding="utf-8")
+    return gone
+
+
+def cmd_surplus(retire=False):
+    entries, sentences, exercises = load()
+    sby = {x["id"]: x for x in sentences}
+    extra = surplus_exercises(entries, sentences, exercises)
+    ids = {ex["id"] for ex in extra}
+    if not anki_ready():
+        print(f"{len(extra)} tarjeta(s) sobrantes; Anki no responde, así que no sé cuáles tienen repasos. "
+              "Abrir Anki y repetir." + (" No quito nada." if retire else ""))
+        return 1 if retire else 0
+    studied = studied_exercises(ids)
+    is_class = lambda ex: any((sby[t].get("source") or {}).get("origin") in CLASS_ORIGINS for t in ex["targets"])
+    rows = {}
+    for ex in extra:
+        rows.setdefault((ex["id"] in studied, is_class(ex)), []).append(ex)
+    for (st, cl), xs in sorted(rows.items()):
+        print(f"\n{'con repasos' if st else 'sin repasos'} · {'de clase' if cl else 'no de clase'}: {len(xs)}")
+        for ex in xs[:400 if st else 15]:
+            t = ex["targets"][0]
+            print(f"  {ex['id']:40} {ex['type']:8} {label(sby[t])}")
+        if not st and len(xs) > 15:
+            print(f"  … y {len(xs) - 15} más")
+    fresh = ids - studied
+    print(f"\n{len(extra)} sobrante(s): {len(fresh)} sin repasos (se retiran) y {len(studied)} con repasos (se quedan y "
+          f"se mejoran en su sitio, `retire-studied`).")
+    if retire and fresh:
+        n = remove_exercises(fresh)
+        print(f"Quitadas {n} de 3-data/exercises/. Después: `check` y `push --phone-synced --prune --force`.")
+    return 0
+
+
 # ---------------------------------------------------------------- orden ideal (secuencia de curso)
 #
 # Una secuencia de curso: el orden ideal de estudio del HSK 1-9 por hanzi. Cada paso estrena un carácter
@@ -2463,6 +2569,19 @@ def answer_lines_html(text):
     return "<br>".join(esc(p) for p in answer_lines(text))
 
 
+def nuance_split(ans):
+    """La respuesta de un matiz y su porqué (interruptor `short-gradable-answer`): delante, una línea que se puntúa de
+    cabeza; el resto, en el panel «Por qué». Con `answer.short`, la respuesta es esa línea y `meaning` entero va al
+    panel. Sin ella, una respuesta corta se queda como está, y una larga deja delante su primera frase."""
+    full = (ans.get("meaning") or "").strip()
+    if ans.get("short"):
+        return ans["short"].strip(), full
+    if len(full) <= ANSWER_MAX:
+        return full, ""
+    lines = answer_lines(full)
+    return lines[0], " ".join(lines[1:])
+
+
 def annotate_pinyin(text, eby, sby):
     """Cada trozo en chino de una explicación lleva su pinyin detrás, «你好 (nǐ hǎo)», salvo si ya lo lleva. El de
     las entradas y frases del mazo si coincide; si no, el de pypinyin."""
@@ -2677,6 +2796,12 @@ def standard_rules(entries, sentences, eby, errors, warnings):
         if g.get("kind") == "group":
             refs = [m["ref"] for m in g.get("members", [])]
             together |= {(a, b) for a in refs for b in refs}
+    # Parejas ya miradas y que no piden contraste (`alike_seen` en una de las dos entradas): el aviso no se repite.
+    for e in entries:
+        for other in e.get("alike_seen") or []:
+            if other not in eby:
+                warnings.append(f"{e['id']}: alike_seen nombra {other}, que no existe")
+            together |= {(e["id"], other), (other, e["id"])}
     sound = {}
     for e in entries:
         if e.get("kind") in ("word", "expression") and use_modalities(e) & {"hear", "say"} and e.get("pinyin"):
@@ -2686,7 +2811,8 @@ def standard_rules(entries, sentences, eby, errors, warnings):
             for b in same[i + 1:]:
                 if a.get("hanzi") != b.get("hanzi") and (a["id"], b["id"]) not in together:
                     warnings.append(f"{a['id']} {a['hanzi']} y {b['id']} {b['hanzi']} suenan igual (sin tonos) y no están "
-                                    f"en ningún grupo: ¿contrastarlos (homophone o soundalike)?")
+                                    f"en ningún grupo: ¿contrastarlos (homophone o soundalike)? Si no hace falta, `alike_seen` "
+                                    f"en una de las dos")
 
 
 PINYIN_INITIALS = sorted("b p m f d t n l g k h j q x zh ch sh r z c s y w".split(), key=len, reverse=True)
@@ -3162,6 +3288,11 @@ def validate(entries, sentences, exercises, require_audio=True):
                 if target.get("pinyin") and seg.get("pinyin") and not seg.get("sandhi") and \
                         compact(target["pinyin"]) != compact(seg["pinyin"]):
                     warnings.append(f"{s['id']}: pinyin de «{seg['text']}» distinto de {seg['ref']}")
+        if "useful" in s and (not isinstance(s["useful"], bool) or (s["useful"] and not s.get("useful_reason"))):
+            errors.append(f"{s['id']}: useful (true | false) marca el ejemplo que gana tarjeta propia; con true, "
+                          f"useful_reason dice por qué sirve por sí solo")
+        if s.get("useful") and s.get("kind") != "example":
+            warnings.append(f"{s['id']}: useful solo tiene sentido en un ejemplo (una fórmula ya tiene sus tarjetas)")
         if "listen" in s and (not isinstance(s["listen"], bool) or not s.get("listen_reason")):
             errors.append(f"{s['id']}: listen (true | false) decide a mano si oírla es un reto y necesita listen_reason")
         if not s.get("translation"):
@@ -3210,7 +3341,9 @@ def validate(entries, sentences, exercises, require_audio=True):
             sound_key = ((ex.get("prompt") or {}).get("text"), tuple(ex.get("words", [])))
         if (ex.get("prompt") or {}).get("options"):
             sound_key = ((ex.get("prompt") or {}).get("text"), tuple(ex["prompt"]["options"]))
-        key = (ex.get("type"), tuple(sorted(ex.get("targets", []))), sound_key)
+        # El grupo entra en la clave: dos contrastes de una palabra en grupos distintos (这 frente a 在 por la forma, y
+        # frente a 那 por el sentido) practican cosas distintas (lote 020).
+        key = (ex.get("type"), tuple(sorted(ex.get("targets", []))), sound_key, ex.get("group"))
         if key in seen:
             warnings.append(f"{xid}: evalúa lo mismo que {seen[key]} ({key[0]}); ¿redundante?")
         seen.setdefault(key, xid)
@@ -3263,9 +3396,16 @@ def validate(entries, sentences, exercises, require_audio=True):
                     warnings.append(f"{xid}: {warn}")
         # Una tarjeta se contesta de cabeza y se puntúa: su respuesta es corta (review 008: «cards como esta,
         # bórralas»). Un matiz que necesita un párrafo se parte en situaciones o huecos.
-        if ex.get("type") in ("nuance", "speak") and len(ans.get("meaning") or "") > ANSWER_MAX:
-            warnings.append(f"{xid}: respuesta de {len(ans['meaning'])} caracteres (máximo {ANSWER_MAX}): una "
-                            f"respuesta que se puede puntuar es corta; partirla en situaciones o huecos")
+        # En un matiz cuenta la línea de delante (`answer.short`, o su primera frase); el porqué va a su panel.
+        graded = nuance_split(ans)[0] if ex.get("type") == "nuance" else (ans.get("meaning") or "")
+        # Lo que no se puntúa por su `meaning`: dónde sale un hanzi suelto, un diálogo turno a turno, leer o construir.
+        dialogue = (sby.get(ex.get("sentence")) or {}).get("speakers") or any(
+            (sby.get(t) or {}).get("speakers") for t in ex.get("targets", []))
+        if (ex.get("type") not in ("comprehension", "compose", "charsound") and not ex.get("pair") and not dialogue
+                and len(graded) > ANSWER_MAX):
+            warnings.append(f"{xid}: respuesta de {len(graded)} caracteres (máximo {ANSWER_MAX}): una "
+                            f"respuesta que se puede puntuar es corta; el porqué va a un panel (en un matiz, "
+                            f"`answer.short`), o se parte en situaciones o huecos")
         if ex.get("type") in ("contrast", "derive"):
             g = eby.get(ex.get("group"), {})
             refs = [m.get("ref") for m in g.get("members", [])]
@@ -3607,6 +3747,10 @@ hr#answer { border: 0; border-top: 1px solid var(--line); max-width: 30em; margi
 .note h4 a { color: inherit; text-decoration: none; }
 .note-more { margin: 6px 0 0; font-size: 12px; text-align: right; }
 .note-more a, a.note-more { color: var(--muted); }
+/* La lección (2026-12-01, como en el cuaderno web): un rojo suave con su filo a la izquierda. */
+.note--lesson { background: rgba(179,48,29,.065); border: 1px solid rgba(179,48,29,.22); border-left: 3px solid #b3301d; }
+.nightMode .note--lesson, .night_mode .note--lesson { background: rgba(226,96,74,.09); border-color: rgba(226,96,74,.22);
+        border-left-color: #e2604a; }
 .note--lesson h4::before { content: "📖 "; }
 .by { float: right; margin-left: 8px; font-size: 10px; font-weight: 400; font-style: italic; letter-spacing: 0;
       text-transform: none; color: var(--muted); opacity: .8; }
@@ -3635,7 +3779,18 @@ hr#answer { border: 0; border-top: 1px solid var(--line); max-width: 30em; margi
 .ch-memory { flex-basis: 100%; font-size: 14px; font-style: italic; color: var(--muted); }
 .ch-also { flex-basis: 100%; font-size: 13px; color: var(--muted); }
 .note--example { text-align: center; }
-.note--mnemonic { border: 1px dashed #c98a12; background: rgba(233,168,40,.10); }
+/* Mnemotecnias en verde; las suyas (`by: yago`), en un panel dorado con «tuya» (2026-12-01, como en el cuaderno). */
+.note--mnemonic { border: 1px dashed rgba(47,138,78,.45); background: rgba(47,138,78,.075); }
+.note--mnemonic h4 { color: #2f8a4e; }
+.nightMode .note--mnemonic, .night_mode .note--mnemonic { border-color: rgba(92,194,122,.4); background: rgba(92,194,122,.075); }
+.nightMode .note--mnemonic h4, .night_mode .note--mnemonic h4 { color: #5cc27a; }
+.note--mnemonic.note--mine { border: 0; border-radius: 6px; padding: .45rem .6rem; background: #fbf1d8;
+        box-shadow: inset 0 0 0 1px rgba(176,134,40,.4); }
+.note--mine h4, .note--mine .by, .ch-memory--mine .by { color: #8a6514; opacity: 1; }
+.nightMode .note--mnemonic.note--mine, .night_mode .note--mnemonic.note--mine { background: rgba(220,182,98,.09);
+        box-shadow: inset 0 0 0 1px rgba(220,182,98,.34); }
+.nightMode .note--mine h4, .night_mode .note--mine h4, .nightMode .note--mine .by, .night_mode .note--mine .by,
+.nightMode .ch-memory--mine .by, .night_mode .ch-memory--mine .by { color: #dcb662; }
 .timeline { margin: 8px 0 2px; }
 .tl-row { position: relative; height: 42px; }
 .tl-bar { position: absolute; top: 2px; height: 18px; line-height: 18px; border-radius: 9px; font-size: 13px; text-align: center; background: rgba(127,127,127,.18); white-space: nowrap; overflow: hidden; }
@@ -4149,6 +4304,7 @@ def card_fields(ex, eby, sby, manifest, media_files):
         # Solo ocurre con --allow-missing-audio: que la tarjeta no parezca rota.
         prompt_audio = '<div class="task">(audio pendiente)</div>'
 
+    why = ""                                     # el porqué de un matiz, aparte de su respuesta (short-gradable-answer)
     if ex["type"] == "pattern":
         st = eby.get((ex.get("targets") or [None])[0], {})
         con = st.get("contrast") or {}
@@ -4196,7 +4352,8 @@ def card_fields(ex, eby, sby, manifest, media_files):
         # (review 014: «en esta card se mezcla explicación con respuesta en el panel»).
         meaning = None if ex["type"] == "charsound" else ans.get("meaning")
         if ex["type"] == "nuance":                # una explicación con chino: cada trozo con su pinyin
-            meaning = annotate_pinyin(meaning, eby, sby)
+            short, why = nuance_split(ans)
+            meaning = annotate_pinyin(short, eby, sby)
             # Y cada palabra que compara, en su fila con su audio, todas igual (review 011: «faltan sonidos y las
             # explicaciones de abajo no están equilibradas»).
             rows = "".join(
@@ -4205,7 +4362,7 @@ def card_fields(ex, eby, sby, manifest, media_files):
                 for t in ex.get("targets", []) if (e := eby.get(t)) and e.get("kind") in ("word", "expression", "character"))
             if rows:
                 meaning = None
-                back = (f'<div class="meaning">{answer_lines_html(annotate_pinyin(ans.get("meaning"), eby, sby))}</div>'
+                back = (f'<div class="meaning">{answer_lines_html(annotate_pinyin(short, eby, sby))}</div>'
                         f'<div class="nuance-words">{rows}</div>')
             elif meaning:
                 back += f'<div class="meaning">{answer_lines_html(meaning)}</div>'
@@ -4232,6 +4389,8 @@ def card_fields(ex, eby, sby, manifest, media_files):
             f'{sound(sentence_text(sby[sid]), manifest, media_files)}</div>' for sid in alts), "alts")
     if ex.get("explanation"):
         add(0, f"<h4>Explicación</h4>{esc(ex['explanation'])}")
+    if why:                                      # el porqué del matiz, una frase por línea, justo bajo la respuesta
+        add(0, f"<h4>Por qué</h4>{answer_lines_html(annotate_pinyin(why, eby, sby))}")
     # Grupos: el del ejercicio y los de sus objetivos (se recuerda mejor por contraste). Si un objetivo
     # está en un conjunto (set) y en un patrón, basta el conjunto.
     shown_groups = [group] if group else []
@@ -4420,15 +4579,15 @@ def card_fields(ex, eby, sby, manifest, media_files):
                 hz = word_of.get(id(c)) or ans.get("hanzi") or ""
                 head = mnemonic_title(c, hz)
                 if hz:   # al museo de mnemotecnias de la web (`mnemonic-museum-link`)
-                    add(rank["mnemonic"], museum_note(head, esc(c.get("text")), hz, c.get("by")), "mnemonic")
+                    add(rank["mnemonic"], museum_note(head, esc(c.get("text")), hz, c.get("by")), mnemonic_kind(c))
                     continue
-                add(rank["mnemonic"], f"<h4>{esc(head)}{by_mark(c.get('by'))}</h4>{esc(c.get('text'))}", "mnemonic")
+                add(rank["mnemonic"], f"<h4>{esc(head)}{by_mark(c.get('by'))}</h4>{esc(c.get('text'))}", mnemonic_kind(c))
                 continue
             add(rank.get(c.get("kind"), 3.5), f"<h4>{esc(head)}{by_mark(c.get('by'))}</h4>{esc(c.get('text'))}")
     # Las mnemotecnias de las palabras que salen en la tarjeta sin ser su objetivo (review 011: «tus mnemotecnias,
     # en todas partes»): en una frase, las de sus palabras; en una palabra, las de sus caracteres.
     for hz, py, text, c in spread:
-        add(3.15, museum_note(mnemonic_title(c, hz, py), esc(text), hz, c.get("by")), "mnemonic")
+        add(3.15, museum_note(mnemonic_title(c, hz, py), esc(text), hz, c.get("by")), mnemonic_kind(c))
 
     typed = ans.get("typed", "")
     # Lo esperado para comparar lo escrito: tecleadas y frases para decir (en estas, escribir es opcional).
@@ -4661,7 +4820,8 @@ def character_lines(hanzi, lang="es", entries=None, max_level=None, own_memory=(
                      + (f'<span class="ch-kind">{kind}</span>' if kind else "")
                      + (f'<span class="ch-formula">{" · ".join(formula)}</span>' if formula else "")
                      + (f'<span class="ch-why">{esc(why)}</span>' if why else "")
-                     + (f'<span class="ch-memory">Para recordarlo (no es su origen): {esc(memory)} '
+                     + (f'<span class="ch-memory{" ch-memory--mine" if n.get("memory_by") == "yago" else ""}">'
+                        f'Para recordarlo (no es su origen): {esc(memory)} '
                         f'<a class="note-more" href="{esc(museum_link(ch))}">Ver en el museo</a>'
                         f'{by_mark(n.get("memory_by"))}</span>' if memory else "")
                      + (f'<span class="ch-also">También en {"、".join(esc(w) for w in more)}</span>' if more else "")
@@ -4681,7 +4841,8 @@ def note_section(html_note, kind=None):
     kind = kind or next((k for prefix, k in NOTE_KIND if t.startswith(prefix)), None)
     if not kind:
         kind = "group" if "<div" in body else "text"
-    return f'<section class="note note--{kind}"><h4>{title}</h4><div class="note-body">{body}</div></section>'
+    classes = " ".join(f"note--{k}" for k in kind.split())
+    return f'<section class="note {classes}"><h4>{title}</h4><div class="note-body">{body}</div></section>'
 
 
 TYPE_ES = {"read": "Leer", "listen": "Escuchar", "produce": "Decir", "speak": "En voz alta", "tones": "Tonos",
@@ -5268,8 +5429,10 @@ def export_dictionary(entries, sentences, exercises, history_cache=None, batch=N
 
     def public_notes(item):
         # Quién lo escribió (`by`: yago o agent) y, en una mnemotecnia, a qué apunta (`aim`: shape o meaning).
+        # Lo que escribió él puede traer su versión en inglés (`text_en`), para la web en inglés: `textEn`.
         return [{"kind": c.get("kind"), "text": c.get("text"), "by": c.get("by")}
-                | ({"aim": c.get("aim")} if c.get("kind") == "mnemonic" else {}) for c in item.get("comments", [])
+                | ({"aim": c.get("aim")} if c.get("kind") == "mnemonic" else {})
+                | ({"textEn": c["text_en"]} if c.get("text_en") else {}) for c in item.get("comments", [])
                 if c.get("private", True) is False]
 
     groups_of = groups_by_member(entries)
@@ -7058,6 +7221,8 @@ def main():
     pg = sub.add_parser("progress", help="tarjetas que perdieron su programación; traslado a una tarjeta nueva")
     pg.add_argument("--transfer", nargs=2, metavar=("VIEJO", "NUEVO"), help="IDs de ejercicio: programación de VIEJO a NUEVO")
     pg.add_argument("--apply", action="store_true", help="aplicar el traslado (sin esto, solo se muestra)")
+    sp = sub.add_parser("surplus", help="tarjetas que una norma deja sobrantes, con y sin repasos (solo lee)")
+    sp.add_argument("--retire", action="store_true", help="quitar de 3-data/ las sobrantes que nunca se estudiaron")
     pl = sub.add_parser("plan")
     pl.add_argument("--doc", metavar="LOTE", help="escribe 1-inbox/review-<LOTE>.md")
     od = sub.add_parser("orden")
@@ -7109,6 +7274,8 @@ def run(args):
                         args.phone_synced, args.dry_run)
     if args.cmd == "progress":
         return cmd_progress(args.transfer, args.apply)
+    if args.cmd == "surplus":
+        return cmd_surplus(args.retire)
     if args.cmd == "plan":
         return cmd_plan(args.doc)
     if args.cmd == "orden":

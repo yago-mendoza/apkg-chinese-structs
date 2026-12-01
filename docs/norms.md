@@ -51,7 +51,7 @@ Pasos del flujo: los de `docs/design.md`, «Flujo de un lote»: 1 entrada · 2 c
 
 | id | Título | Valor | Qué hace | Paso | Regla | Lo aplica hoy |
 |---|---|---|---|---|---|---|
-| `cards-for-formulas-only` | Tarjetas para las fórmulas | sí | Las fórmulas tienen tarjetas; un ejemplo, solo si el agente juzga que sirve por sí solo en la vida real; los demás, solo de ejemplo. | 3, 7 | design «Datos» (frases) | **sin aplicar**: `required_cards` no mira `kind` |
+| `cards-for-formulas-only` | Tarjetas para las fórmulas | sí | Las fórmulas tienen tarjetas; un ejemplo, solo si el agente juzga que sirve por sí solo en la vida real; los demás, solo de ejemplo. | 3, 7 | design «Datos» (frases) | `plain_example` en `required_cards` (`useful`, `useful_reason`); `surplus` lista las sobrantes |
 | `pasted-lists` | Listas de frases pegadas de un asistente | Las naturales y útiles, descompuestas | Entran las naturales y útiles, pero cada una se descompone: si solo recombina lo que el mazo ya tiene, o ya hay un ejemplo que satisface, se descarta. Trabajo arduo, pero hay que hacerlo bien. | 3 | goal «Las clases y la investigación propia» | criterio del agente |
 | `own-sentences` | Una frase suelta del que aprende | Corregirla y meterla | Una frase suya en el chat, sin pregunta ni código. | 3 | goal «Cómo se practican las frases» | criterio del agente |
 | `first-person` | Frases en primera persona | Sí, son de cualquiera | «Soy ingeniero», «voy al gimnasio»: frases de cualquiera, que se quedan mientras no nombren ni identifiquen. | 5 | goal «Cómo se explica un carácter» (nada suyo) | criterio del agente |
@@ -61,7 +61,7 @@ Pasos del flujo: los de `docs/design.md`, «Flujo de un lote»: 1 entrada · 2 c
 
 | id | Título | Valor | Qué hace | Paso | Regla | Lo aplica hoy |
 |---|---|---|---|---|---|---|
-| `short-gradable-answer` | Respuesta corta, explicación en un panel | sí | La respuesta de delante se puntúa de cabeza; el porqué va en un panel; ningún párrafo hace de respuesta. | 7 | design «Tarjetas»; goal «Una respuesta que se puede puntuar» | parcial: `check` avisa por encima de `ANSWER_MAX` solo en matices y situaciones; `answer_lines` parte la explicación |
+| `short-gradable-answer` | Respuesta corta, explicación en un panel | sí | La respuesta de delante se puntúa de cabeza; el porqué va en un panel; ningún párrafo hace de respuesta. | 7 | design «Tarjetas»; goal «Una respuesta que se puede puntuar» | `check` avisa por encima de `ANSWER_MAX` en todos los tipos que se puntúan; `nuance_split` (`answer.short`) y el panel «Por qué» |
 | `listen-only-challenges` | Oír, solo si es un reto | sí | Una frase pide tarjeta de oír si mezcla vocabulario y no es una fórmula hecha; si ya se dice, solo si es de clase. | 7 | design «Cobertura» | `listen_challenge`, `required_cards` |
 | `listening-too-easy` | Si las de oír salen casi siempre | No, déjalas | Oír falla un 6-7 %. Se dejan como están. | 7 | goal «Cuánto y en qué proporción» (las de oír) | criterio del agente |
 | `max-cards-per-item` | Tope de tarjetas por palabra | 6 | Pasar de 6 tarjetas por palabra pide un motivo (`accept_cards`). | 7 | goal «Cuánto y en qué proporción» | `cards_per_item`, `CARDS_PER_ITEM_MAX` (aviso) |
@@ -81,7 +81,7 @@ Pasos del flujo: los de `docs/design.md`, «Flujo de un lote»: 1 entrada · 2 c
 | `no-line-diagrams` | Sin diagramas de línea | sí | Ninguna tarjeta dibuja la franja del día, la escala ni el eje de tiempo; lo que aclaraban va en las pistas y en un «Para entender». | 7 | design «Tarjetas» (sin diagramas de línea); goal «Cómo se practican las frases» | **sin aplicar**: `card_fields` dibuja `diagrams_html` (rango 8.6) |
 | `no-pronunciation-theory` | Sin teoría de pronunciación | sí | Ninguna tarjeta ni reverso explica una regla de pronunciación; se practica de oído. | 7 | goal «El pinyin por delante» | `card_fields`, `required_cards` |
 | `tone-colors` | Colores por tono | sí | Cada sílaba y su hanzi, del color de su tono, solo donde se ve su pinyin. | 10 | design «Tarjetas» (colores por tono) | `tone_color` |
-| `provenance-mark` | Quién lo escribió, a la vista | sí | Cada comentario y cada imagen para recordar dice quién lo escribió: «tuya» si sale de tus apuntes, «del agente» si lo redactó o inventó el agente, en pequeño en el título del panel. | 5, 7 | design «Comentarios» (quién lo escribió) | comment_provenance_problems (error en check), by_mark, public_notes |
+| `provenance-mark` | Quién lo escribió, a la vista | sí | Lo que sale de tus apuntes lleva «tuya» en pequeño en el título del panel, y tu mnemotecnia va en un panel dorado; lo del agente va sin marca. Todo comentario guarda quién lo escribió. | 5, 7 | design «Comentarios» (quién lo escribió) | comment_provenance_problems (error en check), by_mark, mnemonic_kind, public_notes |
 
 ## Mnemotecnias
 
@@ -161,11 +161,11 @@ Pasos del flujo: los de `docs/design.md`, «Flujo de un lote»: 1 entrada · 2 c
 Lo que necesita el código para que las filas marcadas **sin aplicar** o **parcial** se cumplan. Se hace en una sesión de trabajo sobre el repositorio, con sus pruebas en `tests/`, nunca a mitad de un lote:
 
 1. **Ficha de control en lugar del review** (`control-sheet`, `no-questions`): `plan --doc` escribe `2-digests/control-<lote>.md` con sus apartados (sustituye a `write_review_doc` y a `REVIEW_HEADER`); `close-batch` la exige con sus apartados y sin líneas «>» (sustituye a `review_rules`, `SINE_QUA_NON` y `SINE_QUA_NON_MAX`) y deja de esperar un review en `1-inbox/`; `balance_section` y `orden_section` pasan a la ficha y al log; «Suenan parecido» (`near_review_lines`) y «Falta» dejan de pedir respuesta y pasan a decisiones del agente.
-2. **Tarjetas solo para fórmulas** (`cards-for-formulas-only`): un campo para el ejemplo que sí gana tarjeta, con su motivo (esquema en `3-data/README.md`), y `required_cards` que lea `kind`. Al aplicarlo, `plan` lista las tarjetas de ejemplos que sobran, y `push --prune` solo retira las que no tienen repasos (`orphans`); las estudiadas se quedan y se mejoran en su sitio, y la dañina que no tiene arreglo se suspende, nunca se borra (`retire-studied`).
+2. ~~**Tarjetas solo para fórmulas**~~ (`cards-for-formulas-only`): hecho el 2026-12-01 (`useful`, `plain_example`, `surplus`); ver `docs/decisions.md`.
 3. **Sin diagramas de línea** (`no-line-diagrams`): `card_fields` deja de añadir `diagrams_html` (los dos `add(8.6, …)`), sin borrar `timeline`, `scale` ni `aspect` de los datos; las pistas de esos grupos se reescriben en palabras.
 4. **Ningún reverso vacío** (`min-help-panels`): una frase hereda los paneles de sus palabras clave (mnemotecnia, uso, caracteres; hoy `spread_mnemonics` solo da mnemotecnias), y `check` avisa de toda tarjeta con menos de dos paneles bajo la línea (`HELP_RANK`).
 5. **Mnemotecnia para todo** (`mnemonic-every-item`): `check` avisa de cada palabra o carácter sin mnemotecnia entre lo que el lote añade o toca (hoy `needs_memory` solo cubre los hanzi difíciles).
-6. **Respuesta corta** (`short-gradable-answer`): el aviso de `ANSWER_MAX` en todos los tipos, y en el matiz la explicación sale de la respuesta a su panel.
+6. ~~**Respuesta corta**~~ (`short-gradable-answer`): hecho el 2026-12-01 (`nuance_split`, `answer.short`, el aviso en todos los tipos que se puntúan).
 7. **Nada personal** (`no-personal-content`): `check` busca en lo versionado una lista local de términos personales (como ya hace con `private/forbidden.txt`), y el lote que lo active limpia lo que encuentre (entre otras, las tarjetas con su nombre en chino).
 8. **El código lee `settings/pipeline.json`**: cada símbolo de «Lo aplica hoy» toma su valor del archivo en vez de una constante, cuando exista la página de ajustes; hasta entonces, los valores siguen fijos y `check` solo comprueba el archivo.
 9. **Cuadrícula de 2 × 2** (`contrast-size`): `stack_html` pone hasta cuatro opciones de un matiz o un contraste en dos filas de dos, en el anverso y en el recuadro del reverso.

@@ -204,9 +204,11 @@ class Panels(LessonsCase):
     def test_mnemonic_title_says_its_aim_and_who_wrote_it(self):
         shape, meaning = self.fields("x.read.shi"), self.fields("x.read.ma.horse")
         self.assertIn("Para recordar la forma · 是", shape)
-        self.assertIn('<span class="by by--agent">del agente</span>', shape)
+        self.assertNotIn("del agente", shape)                   # lo del agente va sin marca (2026-12-01)
+        self.assertNotIn("by--agent", shape)
         self.assertIn("Para recordar el significado · 马", meaning)
         self.assertIn('<span class="by by--yago">tuya</span>', meaning)
+        self.assertIn('class="note note--mnemonic note--mine"', meaning)   # la suya, en su panel dorado
 
     def test_no_museum_link_without_mnemonic(self):
         self.assertNotIn("Ver en el museo", self.fields("x.read.mao"))

@@ -1197,7 +1197,89 @@ class SentenceKindTest(unittest.TestCase):
         s = {"id": "s.t", "use": "say", "kind": "formula", "segments": [{"text": "好", "ref": "w.hao", "pinyin": "hǎo"}],
              "translation": {"es": "bien", "en": "good"}, "source": {"origin": "review"}}
         self.assertIn("produce", anki.required_cards(s, {}, eby={}))
-        self.assertIn("produce", anki.required_cards(dict(s, kind="example"), {}, eby={}))
+
+    def test_only_formulas_and_useful_examples_ask_for_cards(self):
+        # 2026-12-01 (`cards-for-formulas-only`): un ejemplo no exige tarjetas, salvo `useful: true` (con su motivo) y
+        # la de oír decidida a mano (`listen: true`).
+        s = {"id": "s.t", "use": "say", "kind": "example", "segments": [{"text": "好", "ref": "w.hao", "pinyin": "hǎo"}],
+             "translation": {"es": "bien", "en": "good"}, "source": {"origin": "review"}}
+        self.assertEqual(anki.required_cards(s, {}, eby={}), set())
+        self.assertIn("produce", anki.required_cards(dict(s, useful=True, useful_reason="sirve sola"), {}, eby={}))
+        self.assertEqual(anki.required_cards(dict(s, listen=True, listen_reason="reto"), {}, eby={}), {"listen"})
+        entries, sentences, exercises = anki.load()
+        bad = [dict(sentences[0], useful=True)] + sentences[1:]
+        errors, _ = anki.validate(entries, bad, exercises, require_audio=False)
+        self.assertTrue(any("useful_reason" in e for e in errors))
+
+    def test_surplus_lists_example_cards_and_retire_cuts_only_their_blocks(self):
+        entries, sentences, exercises = anki.load()
+        extra = anki.surplus_exercises(entries, sentences, exercises)
+        sby = {s["id"]: s for s in sentences}
+        self.assertTrue(extra)
+        for ex in extra:
+            self.assertIn(ex["type"], anki.SURPLUS_TYPES)
+            self.assertTrue(all(anki.plain_example(sby[t]) for t in ex["targets"]))
+        tmp = Path(tempfile.mkdtemp())
+        try:
+            (tmp / "exercises").mkdir()
+            text = "\n".join(["# t", "", "exercises:", "  - id: x.a", "    type: read", "    targets: [w.a]",
+                              "  - id: x.b", "    type: produce", "    prompt: {text: 'b'}", "  - id: x.c",
+                              "    type: read", ""])
+            (tmp / "exercises" / "t.yaml").write_text(text, encoding="utf-8")
+            with mock.patch.object(anki, "DATA", tmp):
+                self.assertEqual(anki.remove_exercises({"x.b"}), 1)
+            left = (tmp / "exercises" / "t.yaml").read_text(encoding="utf-8")
+            self.assertNotIn("x.b", left)
+            self.assertIn("  - id: x.a\n", left)
+            self.assertIn("  - id: x.c\n", left)
+        finally:
+            shutil.rmtree(tmp)
+
+
+class NuanceAnswer(unittest.TestCase):
+    """2026-12-01 (`short-gradable-answer`): un matiz lleva delante una línea y el porqué en su panel."""
+
+    def test_split(self):
+        self.assertEqual(anki.nuance_split({"meaning": "Corta."}), ("Corta.", ""))
+        long = "Primera frase corta. " + "Luego viene mucho más texto que explica el porqué. " * 5
+        short, why = anki.nuance_split({"meaning": long})
+        self.assertEqual(short, "Primera frase corta.")
+        self.assertTrue(why.startswith("Luego"))
+        self.assertEqual(anki.nuance_split({"meaning": long, "short": "La línea."}), ("La línea.", long.strip()))
+
+    def test_the_why_goes_to_its_panel(self):
+        entries, sentences, exercises = anki.load()
+        eby, sby = {e["id"]: e for e in entries}, {s["id"]: s for s in sentences}
+        ex = next(x for x in exercises if x["type"] == "nuance")
+        ex = dict(ex, answer=dict(ex.get("answer") or {}, short="La línea corta.",
+                                  meaning="La línea corta. Y aquí el porqué entero."))
+        fields = anki.card_fields(ex, eby, sby, {}, set())
+        text = " ".join(v for v in fields.values() if isinstance(v, str))
+        self.assertIn("Por qué", text)
+        self.assertIn("aquí el porqué entero", text)
+
+
+class SoundsAlikeSeen(unittest.TestCase):
+    def test_alike_seen_silences_the_pair(self):
+        a = {"id": "w.a", "kind": "word", "hanzi": "碗", "pinyin": "wǎn", "use": "say", "role": "content"}
+        b = {"id": "w.b", "kind": "word", "hanzi": "晚", "pinyin": "wǎn", "use": "say", "role": "content"}
+        for pair, n in (([a, b], 1), ([dict(a, alike_seen=["w.b"]), b], 0)):
+            errors, warnings = [], []
+            anki.standard_rules(pair, [], {e["id"]: e for e in pair}, errors, warnings)
+            self.assertEqual(sum("suenan igual" in w for w in warnings), n)
+
+
+class MineInGold(unittest.TestCase):
+    def test_marks_and_export(self):
+        self.assertEqual(anki.by_mark("agent"), "")
+        self.assertIn("tuya", anki.by_mark("yago"))
+        self.assertEqual(anki.mnemonic_kind({"by": "yago"}), "mnemonic mine")
+        self.assertIn(".note--mnemonic.note--mine", anki.CSS)
+        self.assertIn(".note--lesson {", anki.CSS)
+        entries, _, _ = anki.load()
+        mine = [c for e in entries for c in e.get("comments", [])
+                if c.get("kind") == "mnemonic" and c.get("by") == "yago" and c.get("private", True) is False]
+        self.assertTrue(mine and all(c.get("text_en") for c in mine))
 
 
 class ClassQueues(unittest.TestCase):
