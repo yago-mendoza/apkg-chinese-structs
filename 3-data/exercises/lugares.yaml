@@ -2295,3 +2295,93 @@ exercises:
     prompt: {text: '¿Cómo suena este hanzi? Escribe la sílaba con su tono.', hanzi: 方}
     answer: {typed: fang1, hanzi: 方, pinyin: fāng, meaning: 'Sale en 地方 dìfang «sitio, lugar», 老地方 lǎo dìfang «el sitio de siempre».'}
     comments: []
+  - id: x.dictation.cesuo
+    added: 2026-12-01
+    lang: es
+    type: listen
+    targets: [w.cesuo]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: ce4 suo3, hanzi: 厕所, pinyin: cèsuǒ, meaning: 'baño, retrete (el directo, el de la calle)'}
+    comments: []
+  - id: x.read.cesuo
+    added: 2026-12-01
+    lang: es
+    type: read
+    targets: [w.cesuo]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 厕所}
+    answer: {hanzi: 厕所, pinyin: cèsuǒ, meaning: 'baño, retrete (el directo, el de la calle)'}
+    comments: []
+  - id: x.dictation.weishengjian
+    added: 2026-12-01
+    lang: es
+    type: listen
+    targets: [w.weishengjian]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: wei4 sheng1 jian1, hanzi: 卫生间, pinyin: wèishēngjiān, meaning: 'baño, aseo (el neutro: casas, hoteles, oficinas)'}
+    comments: []
+  - id: x.read.weishengjian
+    added: 2026-12-01
+    lang: es
+    type: read
+    targets: [w.weishengjian]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 卫生间}
+    answer: {hanzi: 卫生间, pinyin: wèishēngjiān, meaning: 'baño, aseo (el neutro: casas, hoteles, oficinas)'}
+    comments: []
+  - id: x.produce.buhaoyisi-qingwen-xishoujian-zai-nali
+    added: 2026-12-01
+    lang: es
+    type: produce
+    sentence: s.buhaoyisi-qingwen-xishoujian-zai-nali
+    targets: [s.buhaoyisi-qingwen-xishoujian-zai-nali]
+    context: [e.buhaoyisi, e.qingwen, w.xishoujian, w.zai.at, w.nali]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Perdone, ¿dónde está el baño?»'}
+    answer: {meaning: 'Perdone, ¿dónde está el baño?'}
+    comments: []
+  - id: x.produce.wo-qu-yixia-xishoujian
+    added: 2026-12-01
+    lang: es
+    type: produce
+    sentence: s.wo-qu-yixia-xishoujian
+    targets: [s.wo-qu-yixia-xishoujian]
+    context: [w.wo, w.qu, w.yixia, w.xishoujian]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Voy un momento al baño.»'}
+    answer: {meaning: Voy un momento al baño.}
+    comments: []
+  - id: x.listen.cesuo-zai-nali
+    added: 2026-12-01
+    lang: es
+    type: listen
+    sentence: s.cesuo-zai-nali
+    targets: [s.cesuo-zai-nali]
+    context: [w.cesuo, w.zai.at, w.nali]
+    skills: [listening, comprehension]
+    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
+    answer: {meaning: '¿Dónde está el retrete?'}
+    comments: []
+  - id: x.listen.weishengjian-zai-er-lou
+    added: 2026-12-01
+    lang: es
+    type: listen
+    sentence: s.weishengjian-zai-er-lou
+    targets: [s.weishengjian-zai-er-lou]
+    context: [w.weishengjian, w.zai.at, w.num.er, w.lou]
+    skills: [listening, comprehension]
+    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
+    answer: {meaning: El baño está en la segunda planta.}
+    comments: []
+  - id: x.charsound.suo
+    added: 2026-12-01
+    lang: es
+    type: charsound
+    targets: [w.cesuo, w.suoyi]
+    skills: [reading, pinyin, tones]
+    prompt: {text: '¿Cómo suena este hanzi? Escribe la sílaba con su tono.', hanzi: 所}
+    answer: {typed: suo3, hanzi: 所, pinyin: suǒ, meaning: 'Sale en 厕所 cèsuǒ «baño, retrete (el directo, el de la calle)», 所以
+        suǒyǐ «así que, por eso».'}
+    comments: []

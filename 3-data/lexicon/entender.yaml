@@ -174,8 +174,9 @@ entries:
     pinyin: biéde
     meaning: {es: 'otro, otra cosa', en: 'other, something else'}
     source: {origin: gaps, batch: 013-2026-10-23-pagar-opinar-y-contrastes, file: 'propuesta del agente: HSK 1 por frecuencia', date: '2026-10-23'}
+    accept_cards: 'matiz pedido en el chat (#CVE25, lote 020): 还要别的吗 / 要别的吗 / 还要吗'
     comments:
-      - {by: agent, kind: linguistic, private: false, date: '2026-10-23', text: '我想看看别的 «quiero ver otra cosa». No confundir con 别 «no (lo hagas)».'}
+    - {by: agent, kind: linguistic, private: false, date: '2026-10-23', text: 我想看看别的 «quiero ver otra cosa». No confundir con 别 «no (lo hagas)».}
   - id: w.o.interj
     use: hear
     role: function
@@ -270,3 +271,51 @@ entries:
     source: {origin: inbox, batch: 018-2026-11-23-paneles-y-contrastes, file: 'chat 2026-11-23', date: '2026-11-23'}
     comments:
       - {by: agent, date: '2026-11-23', kind: usage, private: false, text: 'Como 一定 yídìng, «seguro que»: 你肯定累了 «seguro que estás cansado». 肯定 suena a convicción tuya; 一定, a deducción. Los dos son naturales en esa frase.'}
+  - id: w.yidiandian
+    use: say
+    role: content
+    kind: word
+    hanzi: 一点点
+    pinyin: yīdiǎndiǎn
+    meaning: {es: 'un poquito, muy poco', en: a tiny bit}
+    source: {origin: inbox, batch: 020-2026-12-01-quedar-servir-y-matices, file: wa-2026-11-27-1224.md, date: '2026-11-27'}
+    comments:
+    - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, text: '一点 «un poco» con el 点 repetido: un poco de un poco. Cuanto más repites, menos queda.', aim: meaning}
+    - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 'Más pequeño que 一点: 来一点点水 «ponme un poquito de agua».'}
+  - id: w.dian.bit
+    use: context
+    use_reason: 'solo dentro de frases: es 一点 sin el 一, y las tarjetas de 一点 ya lo practican'
+    role: function
+    kind: word
+    pos: adverbio
+    pos_reason: aquí 点 es «un poco» (一点 abreviado), no la hora ni «pedir»
+    hanzi: 点
+    pinyin: diǎn
+    meaning: {es: 'un poco (一点 sin el 一: 来点水)', en: a bit (一点 without 一)}
+    source: {origin: inbox, batch: 020-2026-12-01-quedar-servir-y-matices, file: wa-2026-11-27-1224.md, date: '2026-11-27'}
+    relations: [w.yidian]
+    comments:
+    - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 'Hablando rápido, 一点 pierde el 一: 来点水 es lo mismo que 来一点水.'}
+  - id: w.liao
+    use: say
+    use_reason: 'nivel 6 en la lista, pero es como se despide uno: 下次再聊; ya tienes 聊天'
+    role: content
+    kind: word
+    hanzi: 聊
+    pinyin: liáo
+    meaning: {es: charlar (de algo), en: to chat (about something)}
+    source: {origin: inbox, batch: 020-2026-12-01-quedar-servir-y-matices, file: wa-2026-11-28-2112.md, date: '2026-11-28'}
+    relations: [w.liaotian]
+    comments:
+    - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '聊 lleva el tema detrás: 你想聊什么？ «¿de qué quieres hablar?». 聊天 es la actividad, sin tema.'}
+    - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, text: 'La oreja 耳 a un lado: charlar es, sobre todo, escuchar al otro.', aim: shape}
+  - id: w.dasheng
+    use: say
+    role: content
+    kind: word
+    hanzi: 大声
+    pinyin: dàshēng
+    meaning: {es: 'en voz alta, alto', en: 'loudly, aloud'}
+    source: {origin: inbox, batch: 020-2026-12-01-quedar-servir-y-matices, file: wa-2026-11-24-1955.md, date: '2026-11-24'}
+    comments:
+    - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, text: '大 «grande» + 声 «voz»: hablar con la voz grande. 请大声一点 «más alto, por favor».', aim: meaning}

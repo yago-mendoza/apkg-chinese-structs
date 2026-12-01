@@ -1,0 +1,195 @@
+# Conversación entera para oírla seguida en la web: no son tarjetas ni pasan las reglas del mazo.
+# Propuesta del lote 020, a partir de una charla de taxi que YAGO marcó «una conversación entera para InfraPhysics»
+# (wa-2026-11-26-0339.md). No es una copia: es una escena propia con lo que aquel vídeo tenía de bueno (el taxista
+# que pregunta de todo, la altura, la comida del sitio, el GPS que se pierde, la broma de los estornudos), tejida con
+# lo que YAGO ya domina: 离, 多远, 一米八, 这么, 那, 对吧, 对啊, 下次再, 改天, 太棒了, 别紧张, 没事吧.
+# Formato: docs/design.md, «Conversaciones».
+id: taxi
+title:
+  zh: 在出租车上
+  es: En el taxi
+  en: In the taxi
+speakers:
+  me:
+    zh: 我
+    es: yo
+    en: me
+    voice: zh-CN-YunyangNeural
+  d:
+    zh: 司机
+    es: taxista
+    en: driver
+    voice: zh-CN-YunxiNeural
+lines:
+- scene: Para un taxi en la calle
+  icon: door
+- who: d
+  hanzi: 你好！去哪里？
+  pinyin: Nǐ hǎo! Qù nǎlǐ?
+  es: ¡Hola! ¿Adónde vamos?
+- who: me
+  hanzi: 你好！我去火车站。离这里远吗？
+  pinyin: Nǐ hǎo! Wǒ qù huǒchēzhàn. Lí zhèlǐ yuǎn ma?
+  es: ¡Hola! Voy a la estación de tren. ¿Está lejos de aquí?
+- who: d
+  hanzi: 不太远，十公里左右。不堵车的话，二十分钟就到。
+  pinyin: Bú tài yuǎn, shí gōnglǐ zuǒyòu. Bù dǔchē dehuà, èrshí fēnzhōng jiù dào.
+  es: No mucho, unos diez kilómetros. Si no hay atasco, en veinte minutos estamos.
+- who: me
+  hanzi: 太好了。我的火车一点开。
+  pinyin: Tài hǎo le. Wǒ de huǒchē yì diǎn kāi.
+  es: Genial. Mi tren sale a la una.
+- who: d
+  hanzi: 没问题，来得及。上车吧！
+  pinyin: Méi wèntí, láidejí. Shàng chē ba!
+  es: Sin problema, llegamos de sobra. ¡Sube!
+- stage: sube al coche y se pone el cinturón
+  icon: walk
+- scene: El taxista pregunta de todo
+  icon: question
+- who: d
+  hanzi: 你是哪国人？美国人吗？
+  pinyin: Nǐ shì nǎ guó rén? Měiguó rén ma?
+  es: ¿De dónde eres? ¿Estadounidense?
+- who: me
+  hanzi: 不是，我是西班牙人。
+  pinyin: Bú shì, wǒ shì Xībānyá rén.
+  es: No, soy español.
+- who: d
+  hanzi: 西班牙！我知道，西班牙足球很厉害！
+  pinyin: Xībānyá! Wǒ zhīdào, Xībānyá zúqiú hěn lìhai!
+  es: ¡España! Ya sé, ¡el fútbol español es tremendo!
+- who: me
+  hanzi: 对啊！你也喜欢踢足球吗？
+  pinyin: Duì a! Nǐ yě xǐhuan tī zúqiú ma?
+  es: ¡Ya ves! ¿A ti también te gusta jugar al fútbol?
+- who: d
+  hanzi: 以前喜欢，现在太忙了，只看电视。你的中文说得真不错！
+  pinyin: Yǐqián xǐhuan, xiànzài tài máng le, zhǐ kàn diànshì. Nǐ de Zhōngwén shuō de zhēn búcuò!
+  es: Antes sí; ahora estoy demasiado liado, solo lo veo en la tele. ¡Hablas muy bien chino!
+- who: me
+  hanzi: 哪里哪里，我还在学习。
+  pinyin: Nǎlǐ nǎlǐ, wǒ hái zài xuéxí.
+  es: Qué va, todavía estoy aprendiendo.
+- who: d
+  hanzi: 你个子真高啊！有一米八吗？
+  pinyin: Nǐ gèzi zhēn gāo a! Yǒu yì mǐ bā ma?
+  es: ¡Qué alto eres! ¿Llegas al metro ochenta?
+- who: me
+  hanzi: 差不多，我一米八二。
+  pinyin: Chàbuduō, wǒ yì mǐ bā èr.
+  es: Más o menos, mido uno ochenta y dos.
+- who: d
+  hanzi: 这么高！在我们这里，你可以当模特了。
+  pinyin: Zhème gāo! Zài wǒmen zhèlǐ, nǐ kěyǐ dāng mótè le.
+  es: ¡Qué alto! Aquí podrías ser modelo.
+- who: me
+  hanzi: 哈哈，你开玩笑吧？
+  pinyin: Hāhā, nǐ kāi wánxiào ba?
+  es: Jaja, ¿estás de broma?
+- who: d
+  hanzi: 真的！不开玩笑。
+  pinyin: Zhēn de! Bù kāi wánxiào.
+  es: ¡De verdad! Sin bromas.
+- scene: La comida del sitio
+  icon: bowl
+- who: d
+  hanzi: 你来了几天了？吃过我们这里的包子吗？
+  pinyin: Nǐ lái le jǐ tiān le? Chī guo wǒmen zhèlǐ de bāozi ma?
+  es: ¿Cuántos días llevas aquí? ¿Has probado los bollos de esta zona?
+- who: me
+  hanzi: 来了三天了。包子还没吃过。好吃吗？
+  pinyin: Lái le sān tiān le. Bāozi hái méi chī guo. Hǎochī ma?
+  es: Llevo tres días. Los bollos aún no los he probado. ¿Están buenos?
+- who: d
+  hanzi: 特别好吃！火车站旁边有一家，很有名。
+  pinyin: Tèbié hǎochī! Huǒchēzhàn pángbiān yǒu yì jiā, hěn yǒumíng.
+  es: ¡Buenísimos! Al lado de la estación hay uno muy famoso.
+- who: me
+  hanzi: 辣不辣？我不太能吃辣。
+  pinyin: Là bu là? Wǒ bú tài néng chī là.
+  es: ¿Pican? Yo no aguanto mucho el picante.
+- who: d
+  hanzi: 不辣不辣！你要一个肉的，一个菜的，都尝尝。
+  pinyin: Bú là bú là! Nǐ yào yí ge ròu de, yí ge cài de, dōu chángchang.
+  es: ¡Qué va! Pide uno de carne y uno de verdura, y pruebas los dos.
+- who: me
+  hanzi: 好，那我下车就去买。
+  pinyin: Hǎo, nà wǒ xià chē jiù qù mǎi.
+  es: Vale, pues en cuanto me baje voy a comprar.
+- scene: El GPS se pierde
+  icon: think
+- stage: suena el GPS del móvil
+  icon: note
+- who: d
+  hanzi: 哎？怎么走错了？
+  pinyin: Āi? Zěnme zǒu cuò le?
+  es: ¿Eh? ¿Cómo nos hemos equivocado de calle?
+- who: me
+  hanzi: 你没事吧？我们来得及吗？
+  pinyin: Nǐ méi shì ba? Wǒmen láidejí ma?
+  es: ¿Estás bien? ¿Llegamos a tiempo?
+- who: d
+  hanzi: 别紧张，没事。前面可以掉头，多走两分钟。
+  pinyin: Bié jǐnzhāng, méi shì. Qiánmiàn kěyǐ diàotóu, duō zǒu liǎng fēnzhōng.
+  es: Tranquilo, no pasa nada. Más adelante damos la vuelta, son dos minutos más.
+- who: me
+  hanzi: 那好吧。
+  pinyin: Nà hǎo ba.
+  es: Pues vale.
+- stage: el taxista da la vuelta; él estornuda
+  icon: clock
+- who: me
+  hanzi: 啊嚏！不好意思。
+  pinyin: Ā tì! Bù hǎoyìsi.
+  es: ¡Achís! Perdona.
+- who: d
+  hanzi: 没关系！我们说，打喷嚏是有人想你了。
+  pinyin: Méi guānxi! Wǒmen shuō, dǎ pēntì shì yǒu rén xiǎng nǐ le.
+  es: ¡No pasa nada! Aquí decimos que si estornudas es que alguien te echa de menos.
+- who: me
+  hanzi: 真的假的？那我打哈欠，是不是我的床想我了？
+  pinyin: Zhēn de jiǎ de? Nà wǒ dǎ hāqian, shì bu shì wǒ de chuáng xiǎng wǒ le?
+  es: ¿En serio? Entonces, si bostezo, ¿es que mi cama me echa de menos?
+- who: d
+  hanzi: 哈哈哈！你太幽默了！
+  pinyin: Hāhāhā! Nǐ tài yōumò le!
+  es: ¡Jajaja! ¡Qué gracioso eres!
+- scene: Llegan a la estación
+  icon: people
+- who: d
+  hanzi: 到了！火车站。
+  pinyin: Dào le! Huǒchēzhàn.
+  es: ¡Hemos llegado! La estación.
+- who: me
+  hanzi: 太棒了！多少钱？
+  pinyin: Tài bàng le! Duōshao qián?
+  es: ¡Genial! ¿Cuánto es?
+- who: d
+  hanzi: 三十五块。可以扫码。
+  pinyin: Sānshíwǔ kuài. Kěyǐ sǎo mǎ.
+  es: Treinta y cinco yuanes. Puedes pagar con el código.
+- who: me
+  hanzi: 好的。我扫了，你看一下。
+  pinyin: Hǎo de. Wǒ sǎo le, nǐ kàn yíxià.
+  es: Vale. Ya está, compruébalo.
+- who: d
+  hanzi: 收到了，谢谢！你的火车是一点的，对吧？
+  pinyin: Shōu dào le, xièxie! Nǐ de huǒchē shì yì diǎn de, duì ba?
+  es: Recibido, ¡gracias! Tu tren es el de la una, ¿verdad?
+- who: me
+  hanzi: 对，还有四十分钟。谢谢你！
+  pinyin: Duì, hái yǒu sìshí fēnzhōng. Xièxie nǐ!
+  es: Sí, me quedan cuarenta minutos. ¡Gracias!
+- who: d
+  hanzi: 不客气。别忘了去买包子！
+  pinyin: Bú kèqi. Bié wàng le qù mǎi bāozi!
+  es: De nada. ¡No te olvides de comprar los bollos!
+- who: me
+  hanzi: 一定！我们下次再聊！
+  pinyin: Yídìng! Wǒmen xiàcì zài liáo!
+  es: ¡Sin falta! ¡Ya hablaremos otra vez!
+- who: d
+  hanzi: 好的！慢走！
+  pinyin: Hǎo de! Màn zǒu!
+  es: ¡Hecho! ¡Ve con cuidado!

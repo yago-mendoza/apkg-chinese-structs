@@ -2616,7 +2616,10 @@ exercises:
     also: [s.yao-bu-yao-wo-bang-ni]
     prompt: {text: 'Dilo en chino, en voz alta: «¿Quieres que te ayude?»'}
     answer: {meaning: '¿Quieres que te ayude?'}
-    comments: []
+    comments:
+    - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 要 + persona + verbo es querer que otro lo haga (你要我帮你吗).}
+    - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 'Con 想 hace falta 让: 你想让我帮你吗？ «¿te gustaría que te ayudara?».'}
+    - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 'Sin persona, la acción es tuya: 我想去 «quiero ir»; 我要你去 «quiero que vayas».'}
   - id: x.listen.ni-xiang-rang-wo-bang-ni-ma
     added: 2026-10-31
     lang: es
@@ -3310,7 +3313,9 @@ exercises:
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: ¡Eres un crack!}
-    comments: []
+    comments:
+    - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '太 + adjetivo + 了 es una exclamación, «¡qué…!»: ese 了 no es pasado.'}
+    - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 'Igual en 太好了, 太贵了, 太累了.'}
   - id: x.produce.ni-tai-lihai-le
     added: 2026-11-24
     lang: es
@@ -3331,4 +3336,210 @@ exercises:
     prompt: {text: '¿Cómo suena este hanzi? Tiene más de una lectura: dilas.', hanzi: 假}
     answer: {hanzi: 假, pinyin: jiǎ / jià, meaning: 'Sale en 真的假的 zhēn de jiǎ de «¿en serio?, ¿va en serio?», 请假 qǐngjià «pedir
         el día libre, pedir permiso».'}
+    comments: []
+  - id: x.cloze.yinggai.hejiu
+    added: '2026-12-01'
+    lang: es
+    type: cloze
+    sentence: s.wo-keyi-he-jiu-danshi-bu-yinggai-he
+    gap: w.yinggai
+    targets: [w.yinggai]
+    context: [w.keyi, w.he.drink, w.jiu.alcohol]
+    skills: [production, discrimination]
+    prompt:
+      text: Elige. 我可以喝酒，但是我不＿喝。 «Me dejan beber, pero no debería.»
+      options: [会, 能, 可以, 应该]
+    answer: {choice: d, hanzi: 应该, pinyin: yīnggāi, meaning: '应该: deber, lo que conviene hacer.'}
+    comments:
+    - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '可以 es tener permiso; 应该, lo que conviene. 必须, lo que no tiene remedio.'}
+  - id: x.cloze.duiba
+    added: '2026-12-01'
+    lang: es
+    type: cloze
+    sentence: s.ni-mingtian-buyong-gongzuo-duiba
+    gap: e.duiba
+    targets: [e.duiba]
+    context: [w.mingtian, w.buyong, w.gongzuo]
+    skills: [production, discrimination]
+    prompt:
+      text: Elige. 你明天不用工作，＿？ «Mañana no tienes que trabajar, ¿verdad?»
+      options: [对的, 对吧, 对啊]
+    answer: {choice: b, hanzi: 对吧, pinyin: duì ba, meaning: '对吧: «¿verdad?», buscas que te den la razón.'}
+    comments:
+    - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 对的 confirma un hecho; 对啊 da la razón con ganas; 对吧 la pide.}
+  - id: x.cloze.duia
+    added: '2026-12-01'
+    lang: es
+    type: cloze
+    sentence: s.duia-tai-leng-le
+    gap: e.duia
+    targets: [e.duia]
+    context: [w.tai, w.leng]
+    skills: [production, discrimination]
+    prompt:
+      text: 'Elige. Te dicen que hoy hace muchísimo frío y le das la razón con ganas: ＿，太冷了！'
+      options: [对吧, 对啊]
+    answer: {choice: b, hanzi: 对啊, pinyin: duì a, meaning: '对啊: «¡ya ves!», das la razón con ganas.'}
+    comments:
+    - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 对吧 va al final y pregunta; 对啊 contesta y da la razón.}
+  - id: x.nuance.douxing-shenmedouxing
+    added: '2026-12-01'
+    lang: es
+    type: nuance
+    targets: [w.xing.ok, w.dou]
+    reveal: [s.dou-xing, s.shenme-dou-xing]
+    skills: [comprehension, discrimination]
+    prompt: {text: '«¿Té o café?»: ¿都行 o 什么都行?'}
+    answer: {meaning: '都行: «cualquiera de las dos». 什么都行 es «lo que sea», sin opciones delante.'}
+    comments:
+    - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 都行 contesta entre opciones que ya están sobre la mesa.}
+    - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '什么都行 es más abierto: «¿qué quieres comer?» «Lo que sea».'}
+  - id: x.contrast.bang
+    added: 2026-12-01
+    lang: es
+    type: contrast
+    group: g.bang-bang
+    targets: [w.bang]
+    skills: [listening, tones, discrimination]
+    prompt: {text: 'Escucha: ¿cuál de estas es?', audio: true}
+    answer: {hanzi: 帮, pinyin: bāng, meaning: ayudar (a alguien)}
+    comments: []
+  - id: x.dictation.duiba
+    added: 2026-12-01
+    lang: es
+    type: listen
+    targets: [e.duiba]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: dui4 ba5, hanzi: 对吧, pinyin: duì ba, meaning: '¿verdad?, ¿a que sí? (al final de la frase)'}
+    comments: []
+  - id: x.read.duiba
+    added: 2026-12-01
+    lang: es
+    type: read
+    targets: [e.duiba]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 对吧}
+    answer: {hanzi: 对吧, pinyin: duì ba, meaning: '¿verdad?, ¿a que sí? (al final de la frase)'}
+    comments: []
+  - id: x.tones.duiba
+    added: 2026-12-01
+    lang: es
+    type: tones
+    targets: [e.duiba]
+    skills: [tones, pinyin]
+    refs: [p.neutral-tone]
+    prompt: {text: 'Escribe el tono de cada sílaba (1–4, 5 = neutro).', hanzi: 对吧, pinyin: dui ba}
+    answer: {typed: '45', hanzi: 对吧, pinyin: duì ba, meaning: '¿verdad?, ¿a que sí? (al final de la frase)'}
+    comments: []
+  - id: x.dictation.duia
+    added: 2026-12-01
+    lang: es
+    type: listen
+    targets: [e.duia]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: dui4 a5, hanzi: 对啊, pinyin: duì a, meaning: '¡claro!, ¡ya ves! (dando la razón con ganas)'}
+    comments: []
+  - id: x.read.duia
+    added: 2026-12-01
+    lang: es
+    type: read
+    targets: [e.duia]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 对啊}
+    answer: {hanzi: 对啊, pinyin: duì a, meaning: '¡claro!, ¡ya ves! (dando la razón con ganas)'}
+    comments: []
+  - id: x.tones.duia
+    added: 2026-12-01
+    lang: es
+    type: tones
+    targets: [e.duia]
+    skills: [tones, pinyin]
+    refs: [p.neutral-tone]
+    prompt: {text: 'Escribe el tono de cada sílaba (1–4, 5 = neutro).', hanzi: 对啊, pinyin: dui a}
+    answer: {typed: '45', hanzi: 对啊, pinyin: duì a, meaning: '¡claro!, ¡ya ves! (dando la razón con ganas)'}
+    comments: []
+  - id: x.contrast.bang.great
+    added: 2026-12-01
+    lang: es
+    type: contrast
+    group: g.bang-bang
+    targets: [w.bang.great]
+    skills: [listening, tones, discrimination]
+    prompt: {text: 'Escucha: ¿cuál de estas es?', audio: true}
+    answer: {hanzi: 棒, pinyin: bàng, meaning: '¡genial!, muy bueno (太棒了)'}
+    comments: []
+  - id: x.dictation.bang.great
+    added: 2026-12-01
+    lang: es
+    type: listen
+    targets: [w.bang.great]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: bang4, hanzi: 棒, pinyin: bàng, meaning: '¡genial!, muy bueno (太棒了)'}
+    comments: []
+  - id: x.read.bang.great
+    added: 2026-12-01
+    lang: es
+    type: read
+    targets: [w.bang.great]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 棒}
+    answer: {hanzi: 棒, pinyin: bàng, meaning: '¡genial!, muy bueno (太棒了)'}
+    comments: []
+  - id: x.produce.shenme-dou-xing
+    added: 2026-12-01
+    lang: es
+    type: produce
+    sentence: s.shenme-dou-xing
+    targets: [s.shenme-dou-xing]
+    context: [w.shenme, w.dou, w.xing.ok]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Lo que sea.»'}
+    answer: {meaning: Lo que sea.}
+    comments: []
+  - id: x.listen.ni-tai-bang-le
+    added: 2026-12-01
+    lang: es
+    type: listen
+    sentence: s.ni-tai-bang-le
+    targets: [s.ni-tai-bang-le]
+    context: [w.ni, w.tai, w.bang.great, w.le]
+    skills: [listening, comprehension]
+    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
+    answer: {meaning: ¡Eres genial!}
+    comments: []
+  - id: x.produce.ni-meishi-ba
+    added: 2026-12-01
+    lang: es
+    type: produce
+    sentence: s.ni-meishi-ba
+    targets: [s.ni-meishi-ba]
+    context: [w.ni, w.mei, w.shi.matter, w.ba.particle]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «¿Estás bien?»'}
+    answer: {meaning: '¿Estás bien?'}
+    comments: []
+  - id: x.produce.ni-mingtian-buyong-gongzuo-duiba
+    added: 2026-12-01
+    lang: es
+    type: produce
+    sentence: s.ni-mingtian-buyong-gongzuo-duiba
+    targets: [s.ni-mingtian-buyong-gongzuo-duiba]
+    context: [w.ni, w.mingtian, w.buyong, w.gongzuo, e.duiba]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Mañana no tienes que trabajar, ¿verdad?»'}
+    answer: {meaning: 'Mañana no tienes que trabajar, ¿verdad?'}
+    comments: []
+  - id: x.listen.wo-zhidao-zenme-youyong-danshi-wo-bu-hui-youyong
+    added: 2026-12-01
+    lang: es
+    type: listen
+    sentence: s.wo-zhidao-zenme-youyong-danshi-wo-bu-hui-youyong
+    targets: [s.wo-zhidao-zenme-youyong-danshi-wo-bu-hui-youyong]
+    context: [w.wo, w.zhidao, w.zenme, w.youyong, w.danshi, w.bu, w.hui.can]
+    skills: [listening, comprehension]
+    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
+    answer: {meaning: 'Sé cómo se nada, pero no sé nadar.'}
     comments: []

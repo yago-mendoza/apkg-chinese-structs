@@ -2582,3 +2582,26 @@ exercises:
     prompt: {text: 'Completa en pinyin: «No llega el dinero.»'}
     answer: {typed: gou4, hanzi: 够, pinyin: gòu, meaning: 'bastar, haber suficiente'}
     comments: []
+  - id: x.compose.zhe-na-shu
+    added: '2026-12-01'
+    lang: es
+    type: compose
+    targets: [s.wo-xiang-mai-zhe-liang-ben-shu, s.naxie-shu-duoshao-qian]
+    words: [w.zhe, w.naxie, w.liang, w.ben.book, w.shu, w.mai]
+    skills: [production, speaking]
+    prompt: {text: 'Construye. En una librería señalas libros: unos cerca, otros al fondo. Pregunta o pide.'}
+    answer: {meaning: '这 / 那 + número + clasificador: 这两本书; sin número, con 些: 那些书.'}
+    comments: []
+  - id: x.contrast.zai.cross
+    added: '2026-12-01'
+    lang: es
+    type: contrast
+    group: g.zhe-zai
+    targets: [w.zai.at]
+    skills: [reading, discrimination]
+    prompt:
+      text: ¿Cuál es zài, «estar en (un lugar)»?
+      options: [这, 在]
+    answer: {choice: b, hanzi: 在, pinyin: zài, meaning: estar en (un lugar)}
+    comments:
+    - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 'Los dos llevan una cruz: en 这, la X de 文 sobre el camino 辶; en 在, la cruz de 土 abajo a la derecha.'}

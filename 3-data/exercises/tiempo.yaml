@@ -1467,43 +1467,6 @@ exercises:
     prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 多久}
     answer: {hanzi: 多久, pinyin: duōjiǔ, meaning: '¿cuánto tiempo?'}
     comments: []
-  - id: x.dictation.youshihou
-    added: 2026-10-11
-    lang: es
-    type: listen
-    targets: [w.youshihou]
-    skills: [listening, pinyin, tones]
-    prompt: {text: Escucha y escribe el pinyin., audio: true}
-    answer: {typed: you3 shi2 hou5, hanzi: 有时候, pinyin: yǒushíhou, meaning: a veces}
-    comments: []
-  - id: x.produce.youshihou
-    added: 2026-10-11
-    lang: es
-    type: produce
-    targets: [w.youshihou]
-    skills: [production, pinyin]
-    prompt: {text: '¿Cómo se dice «a veces»? Escribe el pinyin.'}
-    answer: {typed: you3 shi2 hou5, hanzi: 有时候, pinyin: yǒushíhou, meaning: a veces}
-    comments: []
-  - id: x.read.youshihou
-    added: 2026-10-11
-    lang: es
-    type: read
-    targets: [w.youshihou]
-    skills: [reading, pinyin]
-    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 有时候}
-    answer: {hanzi: 有时候, pinyin: yǒushíhou, meaning: a veces}
-    comments: []
-  - id: x.tones.youshihou
-    added: 2026-10-11
-    lang: es
-    type: tones
-    targets: [w.youshihou]
-    skills: [tones, pinyin]
-    refs: [p.neutral-tone]
-    prompt: {text: 'Escribe el tono de cada sílaba (1–4, 5 = neutro).', hanzi: 有时候, pinyin: you shi hou}
-    answer: {typed: '325', hanzi: 有时候, pinyin: yǒushíhou, meaning: a veces}
-    comments: []
   - id: x.produce.xianzai-ji-dian
     added: 2026-10-11
     lang: es
@@ -1851,46 +1814,6 @@ exercises:
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: 'Las diez menos cinco, las diez y cinco, las cinco y ocho de la tarde.'}
     comments: []
-  - id: x.dictation.changchang
-    added: 2026-10-19
-    lang: es
-    type: listen
-    targets: [w.changchang]
-    skills: [listening, pinyin, tones]
-    prompt: {text: Escucha y escribe el pinyin., audio: true}
-    answer: {typed: chang2 chang2, hanzi: 常常, pinyin: chángcháng, meaning: a menudo}
-    comments: []
-  - id: x.cloze.changchang
-    added: 2026-10-19
-    lang: es
-    type: cloze
-    sentence: s.wo-changchang-he-cha
-    gap: w.changchang
-    targets: [w.changchang]
-    context: [w.wo, w.he.drink, w.cha]
-    skills: [production, pinyin]
-    prompt: {text: 'Completa en pinyin: «Tomo té a menudo.»'}
-    answer: {typed: chang2 chang2, hanzi: 常常, pinyin: chángcháng, meaning: a menudo}
-    comments: []
-  - id: x.read.changchang
-    added: 2026-10-19
-    lang: es
-    type: read
-    targets: [w.changchang]
-    skills: [reading, pinyin]
-    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 常常}
-    answer: {hanzi: 常常, pinyin: chángcháng, meaning: a menudo}
-    comments: []
-  - id: x.tones.changchang
-    added: 2026-10-19
-    lang: es
-    type: tones
-    targets: [w.changchang]
-    skills: [tones, pinyin]
-    refs: []
-    prompt: {text: 'Escucha y escribe el tono de cada sílaba (1–4, 5 = neutro).', audio: true}
-    answer: {typed: '22', hanzi: 常常, pinyin: chángcháng, meaning: a menudo}
-    comments: []
   - id: x.dictation.yijing
     added: 2026-10-19
     lang: es
@@ -1977,36 +1900,6 @@ exercises:
     skills: [reading, pinyin]
     prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 马上}
     answer: {hanzi: 马上, pinyin: mǎshàng, meaning: 'enseguida, ahora mismo'}
-    comments: []
-  - id: x.dictation.mei.each
-    added: 2026-10-19
-    lang: es
-    type: listen
-    targets: [w.mei.each]
-    skills: [listening, pinyin, tones]
-    prompt: {text: Escucha y escribe el pinyin., audio: true}
-    answer: {typed: mei3, hanzi: 每, pinyin: měi, meaning: cada}
-    comments: []
-  - id: x.cloze.mei.each
-    added: 2026-10-19
-    lang: es
-    type: cloze
-    sentence: s.wo-mei-tian-dou-xuexi-zhongwen
-    gap: w.mei.each
-    targets: [w.mei.each]
-    context: [w.wo, w.tian, w.dou, w.xuexi, w.zhongwen]
-    skills: [production, pinyin]
-    prompt: {text: 'Completa en pinyin: «Estudio chino todos los días.»'}
-    answer: {typed: mei3, hanzi: 每, pinyin: měi, meaning: cada}
-    comments: []
-  - id: x.read.mei.each
-    added: 2026-10-19
-    lang: es
-    type: read
-    targets: [w.mei.each]
-    skills: [reading, pinyin]
-    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 每}
-    answer: {hanzi: 每, pinyin: měi, meaning: cada}
     comments: []
   - id: x.dictation.gang
     added: 2026-10-19
@@ -2137,15 +2030,6 @@ exercises:
     prompt: {text: 'Dilo en chino, en voz alta: «Estudio chino todos los días.»'}
     answer: {meaning: Estudio chino todos los días.}
     comments: []
-  - id: x.charsound.chang-2
-    added: 2026-10-19
-    lang: es
-    type: charsound
-    targets: [w.changchang, w.feichang]
-    skills: [reading, pinyin, tones]
-    prompt: {text: '¿Cómo suena este hanzi? Escribe la sílaba con su tono.', hanzi: 常}
-    answer: {typed: chang2, hanzi: 常, pinyin: cháng, meaning: 'Sale en 常常 chángcháng «a menudo», 非常 fēicháng «muy, muchísimo».'}
-    comments: []
   - id: x.nuance.shenmeshihou-jiyuejihao-jidian
     added: '2026-10-19'
     lang: es
@@ -2165,16 +2049,6 @@ exercises:
     skills: [listening, tones, discrimination]
     prompt: {text: 'Escucha: ¿cuál de estas es?', audio: true}
     answer: {hanzi: 正在, pinyin: zhèngzài, meaning: estar (justo ahora) haciendo}
-    comments: []
-  - id: x.contrast.mei.each
-    added: 2026-10-19
-    lang: es
-    type: contrast
-    group: g.mei-mei
-    targets: [w.mei.each]
-    skills: [listening, tones, discrimination]
-    prompt: {text: 'Escucha: ¿cuál de estas es?', audio: true}
-    answer: {hanzi: 每, pinyin: měi, meaning: cada}
     comments: []
   - id: x.dictation.dasuan
     added: 2026-10-19
@@ -2351,55 +2225,6 @@ exercises:
     prompt: {text: 'Dilo en chino, en voz alta: «Quedamos mañana.»'}
     answer: {meaning: Quedamos mañana.}
     comments: []
-  - id: x.nuance.chang-changchang
-    added: '2026-10-23'
-    lang: es
-    type: nuance
-    targets: [w.chang.often, w.changchang]
-    skills: [comprehension, discrimination]
-    prompt: {text: '我常去 y 我常常去: ¿qué cambia?'}
-    answer: {meaning: 'Casi nada: los dos son «voy a menudo»; 常常 insiste un poco más. Para negar, 不常.'}
-    comments: []
-  - id: x.dictation.chang.often
-    added: 2026-10-23
-    lang: es
-    type: listen
-    targets: [w.chang.often]
-    skills: [listening, pinyin, tones]
-    prompt: {text: Escucha y escribe el pinyin., audio: true}
-    answer: {typed: chang2, hanzi: 常, pinyin: cháng, meaning: 'a menudo, soler'}
-    comments: []
-  - id: x.cloze.chang.often
-    added: 2026-10-23
-    lang: es
-    type: cloze
-    sentence: s.wo-chang-qu-zheli
-    gap: w.chang.often
-    targets: [w.chang.often]
-    context: [w.wo, w.qu, w.zheli]
-    skills: [production, pinyin]
-    prompt: {text: 'Completa en pinyin: «Vengo aquí a menudo.»'}
-    answer: {typed: chang2, hanzi: 常, pinyin: cháng, meaning: 'a menudo, soler'}
-    comments: []
-  - id: x.read.chang.often
-    added: 2026-10-23
-    lang: es
-    type: read
-    targets: [w.chang.often]
-    skills: [reading, pinyin]
-    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 常}
-    answer: {hanzi: 常, pinyin: cháng, meaning: 'a menudo, soler'}
-    comments: []
-  - id: x.contrast.chang.often
-    added: 2026-10-23
-    lang: es
-    type: contrast
-    group: g.chang-chang
-    targets: [w.chang.often]
-    skills: [reading, discrimination]
-    prompt: {text: '¿Cuál es cháng, «a menudo»?'}
-    answer: {hanzi: 常, pinyin: cháng, meaning: 'a menudo, soler'}
-    comments: []
   - id: x.produce.wo-chang-qu-zheli
     added: 2026-10-23
     lang: es
@@ -2508,18 +2333,6 @@ exercises:
     prompt: {text: '今天 y 现在: ¿qué aporta 今 y qué 现?'}
     answer: {meaning: '今 marca el periodo en que estás: 今天 «hoy», 今年 «este año». 现 es este mismo momento: 现在 «ahora».'}
     comments: []
-  - id: x.cloze.zongshi
-    added: '2026-10-26'
-    lang: es
-    type: cloze
-    sentence: s.ta-zongshi-hen-mang
-    gap: w.zongshi
-    targets: [w.zongshi]
-    context: [w.ta.he, w.hen, w.mang]
-    skills: [production, pinyin]
-    prompt: {text: '¿常常 o 总是? Completa en pinyin: «Siempre está muy ocupado.»'}
-    answer: {typed: zong3 shi4, hanzi: 总是, pinyin: zǒngshì, meaning: 'siempre'}
-    comments: []
   - id: x.compose.quedar
     added: '2026-10-26'
     lang: es
@@ -2550,24 +2363,6 @@ exercises:
     prompt: {text: 'Léelo en voz alta. Al terminar, abre la pregunta.'}
     question: {es: '¿Por qué pide llamar por teléfono?'}
     answer: {meaning: 'Porque se ha quedado sin batería en el móvil.'}
-    comments: []
-  - id: x.dictation.zongshi
-    added: 2026-10-26
-    lang: es
-    type: listen
-    targets: [w.zongshi]
-    skills: [listening, pinyin, tones]
-    prompt: {text: Escucha y escribe el pinyin., audio: true}
-    answer: {typed: zong3 shi4, hanzi: 总是, pinyin: zǒngshì, meaning: siempre}
-    comments: []
-  - id: x.read.zongshi
-    added: 2026-10-26
-    lang: es
-    type: read
-    targets: [w.zongshi]
-    skills: [reading, pinyin]
-    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 总是}
-    answer: {hanzi: 总是, pinyin: zǒngshì, meaning: siempre}
     comments: []
   - id: x.produce.wo-cong-jiu-dian-gongzuo-dao-wu-dian
     added: 2026-10-26
@@ -3075,33 +2870,6 @@ exercises:
     prompt: {text: 'Completa en pinyin: «Estoy estudiando justo ahora.»'}
     answer: {typed: zheng4 zai4, hanzi: 正在, pinyin: zhèngzài, meaning: estar (justo ahora) haciendo}
     comments: []
-  - id: x.dictation.jingchang
-    added: 2026-11-06
-    lang: es
-    type: listen
-    targets: [w.jingchang]
-    skills: [listening, pinyin, tones]
-    prompt: {text: Escucha y escribe el pinyin., audio: true}
-    answer: {typed: jing1 chang2, hanzi: 经常, pinyin: jīngcháng, meaning: a menudo}
-    comments: []
-  - id: x.produce.jingchang
-    added: 2026-11-06
-    lang: es
-    type: produce
-    targets: [w.jingchang]
-    skills: [production, pinyin]
-    prompt: {text: '¿Cómo se dice «a menudo»? Escribe el pinyin.'}
-    answer: {typed: jing1 chang2, hanzi: 经常, pinyin: jīngcháng, meaning: a menudo}
-    comments: []
-  - id: x.read.jingchang
-    added: 2026-11-06
-    lang: es
-    type: read
-    targets: [w.jingchang]
-    skills: [reading, pinyin]
-    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 经常}
-    answer: {hanzi: 经常, pinyin: jīngcháng, meaning: a menudo}
-    comments: []
   - id: x.listen.ni-meitian-ji-dian-qichuang
     added: 2026-11-06
     lang: es
@@ -3222,24 +2990,6 @@ exercises:
     prompt: {text: '睡觉 y 觉得 llevan el mismo 觉: ¿cómo suena en cada uno?'}
     answer: {meaning: 'En 睡觉, jiào: «dormir, el sueño». En 觉得, jué: «sentir, parecer», como en 感觉. Un mismo carácter, dos lecturas: lo decide la palabra.'}
     comments: []
-  - id: x.dictation.youshi
-    added: 2026-11-11
-    lang: es
-    type: listen
-    targets: [w.youshi]
-    skills: [listening, pinyin, tones]
-    prompt: {text: Escucha y escribe el pinyin., audio: true}
-    answer: {typed: you3 shi2, hanzi: 有时, pinyin: yǒushí, meaning: a veces}
-    comments: []
-  - id: x.read.youshi
-    added: 2026-11-11
-    lang: es
-    type: read
-    targets: [w.youshi]
-    skills: [reading, pinyin]
-    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 有时}
-    answer: {hanzi: 有时, pinyin: yǒushí, meaning: a veces}
-    comments: []
   - id: x.produce.ni-jintian-yao-zuo-shenme
     added: 2026-11-11
     lang: es
@@ -3280,69 +3030,6 @@ exercises:
     skills: [comprehension, discrimination]
     prompt: {text: '现在 y 今天: ¿cuál es «ahora» y cuál «hoy»?'}
     answer: {meaning: '现在 xiànzài, ahora mismo: 现在十点. 今天 jīntiān, el día de hoy: 今天八号.'}
-    comments: []
-  - id: x.nuance.pingshi-yiban-changchang
-    added: '2026-11-24'
-    lang: es
-    type: nuance
-    targets: [w.pingshi, w.yiban.ordinary, w.changchang]
-    skills: [comprehension, discrimination]
-    prompt: {text: '平时, 一般 y 常常: ¿cuál mira a lo habitual, cuál a lo general y cuál a la frecuencia?'}
-    answer: {meaning: '平时 «de ordinario», lo normal: 我平时在家. 一般 «por lo general»: 我一般周末去健身房. 常常 «a menudo», la frecuencia: 我常常喝茶.'}
-    comments: []
-  - id: x.dictation.meitian
-    added: 2026-11-24
-    lang: es
-    type: listen
-    targets: [w.meitian]
-    skills: [listening, pinyin, tones]
-    prompt: {text: Escucha y escribe el pinyin., audio: true}
-    answer: {typed: mei3 tian1, hanzi: 每天, pinyin: měitiān, meaning: 'todos los días, cada día'}
-    comments: []
-  - id: x.produce.meitian
-    added: 2026-11-24
-    lang: es
-    type: produce
-    targets: [w.meitian]
-    skills: [production, pinyin]
-    prompt: {text: '¿Cómo se dice «todos los días, cada día»? Escribe el pinyin.'}
-    answer: {typed: mei3 tian1, hanzi: 每天, pinyin: měitiān, meaning: 'todos los días, cada día'}
-    comments: []
-  - id: x.read.meitian
-    added: 2026-11-24
-    lang: es
-    type: read
-    targets: [w.meitian]
-    skills: [reading, pinyin]
-    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 每天}
-    answer: {hanzi: 每天, pinyin: měitiān, meaning: 'todos los días, cada día'}
-    comments: []
-  - id: x.dictation.pingshi
-    added: 2026-11-24
-    lang: es
-    type: listen
-    targets: [w.pingshi]
-    skills: [listening, pinyin, tones]
-    prompt: {text: Escucha y escribe el pinyin., audio: true}
-    answer: {typed: ping2 shi2, hanzi: 平时, pinyin: píngshí, meaning: 'normalmente, de ordinario'}
-    comments: []
-  - id: x.produce.pingshi
-    added: 2026-11-24
-    lang: es
-    type: produce
-    targets: [w.pingshi]
-    skills: [production, pinyin]
-    prompt: {text: '¿Cómo se dice «normalmente, de ordinario»? Escribe el pinyin.'}
-    answer: {typed: ping2 shi2, hanzi: 平时, pinyin: píngshí, meaning: 'normalmente, de ordinario'}
-    comments: []
-  - id: x.read.pingshi
-    added: 2026-11-24
-    lang: es
-    type: read
-    targets: [w.pingshi]
-    skills: [reading, pinyin]
-    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 平时}
-    answer: {hanzi: 平时, pinyin: píngshí, meaning: 'normalmente, de ordinario'}
     comments: []
   - id: x.dictation.kong.free
     added: 2026-11-24
@@ -3436,4 +3123,83 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «¿Tienes un rato?»'}
     answer: {meaning: '¿Tienes un rato?'}
+    comments: []
+  - id: x.nuance.xian-diyige
+    added: '2026-12-01'
+    lang: es
+    type: nuance
+    targets: [w.xian.first, e.diyige]
+    reveal: [s.wo-xiang-xian-shuo, s.wo-xiang-di-yi-ge-shuo]
+    skills: [comprehension, discrimination]
+    prompt: {text: '我想先说 y 我想第一个说: ¿qué cambia?'}
+    answer: {meaning: '先: hablar antes de hacer otra cosa. 第一个: ser yo el primero de todos.'}
+    comments:
+    - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '先 ordena acciones: primero esto, luego lo demás.'}
+    - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '第一个 ordena personas: el número uno de la fila.'}
+    - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 'Igual con «último»: 我想最后说 «hablar al final», 我想最后一个说 «ser el último en hablar».'}
+  - id: x.produce.wo-xiang-gen-ni-jianmian
+    added: 2026-12-01
+    lang: es
+    type: produce
+    sentence: s.wo-xiang-gen-ni-jianmian
+    targets: [s.wo-xiang-gen-ni-jianmian]
+    context: [w.wo, w.xiang, w.gen, w.ni, w.jianmian]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Quiero que nos veamos.»'}
+    answer: {meaning: Quiero que nos veamos.}
+    comments: []
+  - id: x.produce.women-shenme-shihou-jianmian
+    added: 2026-12-01
+    lang: es
+    type: produce
+    sentence: s.women-shenme-shihou-jianmian
+    targets: [s.women-shenme-shihou-jianmian]
+    context: [w.women, e.shenmeshihou, w.jianmian]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «¿Cuándo nos vemos?»'}
+    answer: {meaning: '¿Cuándo nos vemos?'}
+    comments: []
+  - id: x.produce.shei-xian-lai
+    added: 2026-12-01
+    lang: es
+    type: produce
+    sentence: s.shei-xian-lai
+    targets: [s.shei-xian-lai]
+    context: [w.shei, w.xian.first, w.lai]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «¿Quién empieza?»'}
+    answer: {meaning: '¿Quién empieza?'}
+    comments: []
+  - id: x.produce.yijing-zheme-wan-le
+    added: 2026-12-01
+    lang: es
+    type: produce
+    sentence: s.yijing-zheme-wan-le
+    targets: [s.yijing-zheme-wan-le]
+    context: [w.yijing, w.zheme, w.wan, w.le]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «¿Ya es tan tarde?»'}
+    answer: {meaning: '¿Ya es tan tarde?'}
+    comments: []
+  - id: x.produce.ni-pingshi-ji-dian-shangban
+    added: 2026-12-01
+    lang: es
+    type: produce
+    sentence: s.ni-pingshi-ji-dian-shangban
+    targets: [s.ni-pingshi-ji-dian-shangban]
+    context: [w.ni, w.pingshi, w.ji, w.dian.oclock, w.shangban]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «¿A qué hora entras a trabajar normalmente?»'}
+    answer: {meaning: '¿A qué hora entras a trabajar normalmente?'}
+    comments: []
+  - id: x.listen.jintian-yiding-yao-zao-yidian-shui
+    added: 2026-12-01
+    lang: es
+    type: listen
+    sentence: s.jintian-yiding-yao-zao-yidian-shui
+    targets: [s.jintian-yiding-yao-zao-yidian-shui]
+    context: [w.jintian, w.yiding, w.yao, w.zao.early, w.yidian, w.shui.sleep]
+    skills: [listening, comprehension]
+    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
+    answer: {meaning: 'Hoy tengo que dormirme antes, sin falta.'}
     comments: []

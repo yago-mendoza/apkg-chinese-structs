@@ -226,3 +226,4 @@ Misma sílaba, distinto tono.
 - ✅🃏 他二十多岁。 · tā èr shí duō suì · Tiene veintitantos años.
 - ✅🃏 我和他一样大。 · wǒ hé tā yíyàng dà · Tengo la misma edad que él.
 - ✅🃏 你哪年出生？ · nǐ nǎ nián chūshēng · ¿En qué año naciste?
+- ✅ 我可以开车，但是我不会开车。 · wǒ kěyǐ kāichē dànshì wǒ bú huì kāichē · Me dejan conducir, pero no sé conducir.

@@ -808,3 +808,40 @@ sentences:
       - {text: ！}
     translation: {en: 'Don''t do that!', es: '¡Así no!'}
     source: {origin: inbox, batch: 018-2026-11-23-paneles-y-contrastes, file: 'chat 2026-11-23', date: '2026-11-23'}
+  - id: s.ni-xiang-liao-shenme
+    use: hear
+    kind: example
+    listen: false
+    listen_reason: 'ejemplo sin tarjeta propia (`cards-for-formulas-only`): sale en el reverso de sus palabras y en la web'
+    segments:
+    - {text: 你, ref: w.ni, pinyin: nǐ}
+    - {text: 想, ref: w.xiang, pinyin: xiǎng}
+    - {text: 聊, ref: w.liao, pinyin: liáo}
+    - {text: 什么, ref: w.shenme, pinyin: shénme}
+    - {text: ？}
+    translation: {es: '¿De qué quieres hablar?', en: 'What do you want to chat about?'}
+    source: {origin: inbox, batch: 020-2026-12-01-quedar-servir-y-matices, file: wa-2026-11-28-2112.md, date: '2026-11-28'}
+  - id: s.ni-xiang-gaosu-wo-shenme
+    use: hear
+    kind: example
+    listen: false
+    listen_reason: 'ejemplo sin tarjeta propia (`cards-for-formulas-only`): sale en el reverso de sus palabras y en la web'
+    segments:
+    - {text: 你, ref: w.ni, pinyin: nǐ}
+    - {text: 想, ref: w.xiang, pinyin: xiǎng}
+    - {text: 告诉, ref: w.gaosu, pinyin: gàosu}
+    - {text: 我, ref: w.wo, pinyin: wǒ}
+    - {text: 什么, ref: w.shenme, pinyin: shénme}
+    - {text: ？}
+    translation: {es: '¿Qué quieres contarme?', en: 'What do you want to tell me?'}
+    source: {origin: inbox, batch: 020-2026-12-01-quedar-servir-y-matices, file: wa-2026-11-28-2112.md, date: '2026-11-28'}
+  - id: s.qing-dasheng-yidian
+    use: say
+    kind: formula
+    segments:
+    - {text: 请, ref: w.qing, pinyin: qǐng}
+    - {text: 大声, ref: w.dasheng, pinyin: dàshēng}
+    - {text: 一点, ref: w.yidian, pinyin: yìdiǎn, sandhi: true}
+    - {text: 。}
+    translation: {es: 'Más alto, por favor.', en: 'Louder, please.'}
+    source: {origin: inbox, batch: 020-2026-12-01-quedar-servir-y-matices, file: wa-2026-11-24-1955.md, date: '2026-11-24'}

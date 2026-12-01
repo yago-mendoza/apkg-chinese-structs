@@ -638,3 +638,36 @@ entries:
     comments:
       - {by: agent, date: '2026-11-23', kind: linguistic, private: false, text: 'Palabra a palabra: 老 «viejo, de siempre» + 地方 «sitio»: el sitio de siempre. El mismo 老 de 老朋友 «amigo de toda la vida».'}
       - {by: agent, date: '2026-11-23', kind: usage, private: false, text: 'Al quedar basta con decirlo: 老地方？ «¿en el sitio de siempre?», o 老地方见！ «¡nos vemos donde siempre!».'}
+  - id: w.cesuo
+    use: hear
+    role: content
+    kind: word
+    hanzi: 厕所
+    pinyin: cèsuǒ
+    meaning: {es: 'baño, retrete (el directo, el de la calle)', en: toilet (plain word)}
+    source: {origin: inbox, batch: 020-2026-12-01-quedar-servir-y-matices, file: wa-2026-11-28-2026.md, date: '2026-11-28'}
+    comments:
+    - {by: agent, date: '2026-12-01', kind: usage, private: false, text: '厕所 es la palabra directa, la de los carteles de la calle (公厕); para preguntar, 洗手间 suena más educado.'}
+    - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, text: 'Bajo el tejadillo 厂, un cuartito con su puerta 所: el sitio al que vas solo.', aim: shape}
+  - id: w.weishengjian
+    use: hear
+    role: content
+    kind: word
+    hanzi: 卫生间
+    pinyin: wèishēngjiān
+    meaning: {es: 'baño, aseo (el neutro: casas, hoteles, oficinas)', en: bathroom (neutral word)}
+    source: {origin: inbox, batch: 020-2026-12-01-quedar-servir-y-matices, file: wa-2026-11-28-2026.md, date: '2026-11-28'}
+    comments:
+    - {by: agent, date: '2026-12-01', kind: usage, private: false, text: 'Es lo que se lee en casas, hoteles y oficinas; 洗手间, en restaurantes y centros comerciales.'}
+    - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, text: '卫生 «higiene» + 间 «sala»: la sala de la higiene.', aim: meaning}
+  - id: g.toilets
+    kind: group
+    basis: set
+    title: 洗手间, 卫生间 y 厕所
+    explanation: Tres formas de decir «baño», de más fina a más directa.
+    members:
+    - {ref: w.xishoujian, cue: 'el educado: restaurantes y centros comerciales'}
+    - {ref: w.weishengjian, cue: 'el neutro: casas, hoteles y oficinas'}
+    - {ref: w.cesuo, cue: 'el directo: el de los carteles de la calle'}
+    source: {origin: inbox, batch: 020-2026-12-01-quedar-servir-y-matices, file: wa-2026-11-28-2026.md, date: '2026-11-28'}
+    comments: []

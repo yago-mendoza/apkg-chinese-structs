@@ -63,7 +63,8 @@ entries:
     meaning: {es: disculpe (para preguntar), en: excuse me (before asking)}
     source: {origin: inbox, batch: 002-2026-09-29-clima-apellidos-y-caracteres, file: mixto_29_y_hoy la de hace 2 dias.md, date: '2026-09-27'}
     comments:
-      - {by: agent, kind: linguistic, private: false, date: '2026-09-27', text: 'Palabra a palabra: 请 «por favor» + 问 wèn «preguntar»: la forma cortés de abrir una pregunta a alguien.'}
+    - {by: agent, kind: linguistic, private: false, date: '2026-09-27', text: 'Palabra a palabra: 请 «por favor» + 问 wèn «preguntar»: la forma cortés de abrir una pregunta a alguien.'}
+    - {by: agent, date: '2026-12-01', kind: usage, private: false, text: 'Juntos, 不好意思，请问…: primero te disculpas por molestar y luego preguntas.'}
   - id: e.qingjin
     use: say
     role: content
@@ -647,9 +648,10 @@ entries:
     pinyin: lìhai
     accept_pinyin_mismatch: 'la segunda sílaba va en tono neutro: lìhai'
     meaning: {es: 'impresionante, tremendo; (de algo) fuerte, intenso', en: 'impressive, formidable; intense'}
-    source: {origin: class, batch: 019-2026-11-24-charla-cotidiana-y-reacciones, file: 'wa-2026-11-24-0000.md (curso reconstruido pp. 3-12)', date: '2026-11-24'}
+    source: {origin: class, batch: 019-2026-11-24-charla-cotidiana-y-reacciones, file: wa-2026-11-24-0000.md (curso reconstruido pp. 3-12), date: '2026-11-24'}
     comments:
-      - {by: agent, date: '2026-11-24', kind: usage, private: false, text: '厉害 alaba, «¡qué crack!»: 你太厉害了！ También es «fuerte, intenso» para algo duro: 今天风很厉害 «hoy hace un viento tremendo».'}
+    - {by: agent, date: '2026-11-24', kind: usage, private: false, text: '厉害 alaba, «¡qué crack!»: 你太厉害了！ También es «fuerte, intenso» para algo duro: 今天风很厉害 «hoy hace un viento tremendo».'}
+    - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, text: '厉 era la piedra de afilar, bajo su peñasco 厂: algo afilado, tremendo, para bien o para mal.', aim: shape}
   - id: e.taihaole
     use: say
     role: content
@@ -658,22 +660,24 @@ entries:
     pinyin: tài hǎo le
     meaning: {es: '¡qué bien!, ¡genial!', en: 'great!, awesome!'}
     level: 1
-    level_reason: 'no está en la lista; reacción de alegría básica, el patrón 太…了 con 好'
-    source: {origin: class, batch: 019-2026-11-24-charla-cotidiana-y-reacciones, file: 'wa-2026-11-24-0000.md (curso reconstruido pp. 3-12)', date: '2026-11-24'}
+    level_reason: no está en la lista; reacción de alegría básica, el patrón 太…了 con 好
+    source: {origin: class, batch: 019-2026-11-24-charla-cotidiana-y-reacciones, file: wa-2026-11-24-0000.md (curso reconstruido pp. 3-12), date: '2026-11-24'}
     comments:
-      - {by: agent, date: '2026-11-24', kind: linguistic, private: false, text: 'Palabra a palabra: 太 «demasiado» + 好 «bien» + 了: «¡qué bien!». El patrón 太…了 marca el grado alto.'}
+    - {by: agent, date: '2026-11-24', kind: linguistic, private: false, text: 'Palabra a palabra: 太 «demasiado» + 好 «bien» + 了: «¡qué bien!». El patrón 太…了 marca el grado alto.'}
+    - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, text: '太 «demasiado» + 好 «bien»: tan bien que se pasa. ¡Genial!', aim: meaning}
   - id: e.wodetian
     use: say
     role: content
     kind: expression
     hanzi: 我的天
     pinyin: wǒ de tiān
-    meaning: {es: '¡madre mía!, ¡Dios mío!', en: 'my god!'}
+    meaning: {es: '¡madre mía!, ¡Dios mío!', en: my god!}
     level: 2
-    level_reason: 'no está en la lista; reacción de sorpresa muy usada, 我的天(啊)'
-    source: {origin: class, batch: 019-2026-11-24-charla-cotidiana-y-reacciones, file: 'wa-2026-11-24-0000.md (curso reconstruido pp. 3-12)', date: '2026-11-24'}
+    level_reason: no está en la lista; reacción de sorpresa muy usada, 我的天(啊)
+    source: {origin: class, batch: 019-2026-11-24-charla-cotidiana-y-reacciones, file: wa-2026-11-24-0000.md (curso reconstruido pp. 3-12), date: '2026-11-24'}
     comments:
-      - {by: agent, date: '2026-11-24', kind: linguistic, private: false, text: 'Palabra a palabra: 我的天 es «mi cielo», o sea «¡madre mía!». Reacción de sorpresa; también 我的天啊.'}
+    - {by: agent, date: '2026-11-24', kind: linguistic, private: false, text: 'Palabra a palabra: 我的天 es «mi cielo», o sea «¡madre mía!». Reacción de sorpresa; también 我的天啊.'}
+    - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, text: '«¡Mi cielo!»: 我的 «mi» + 天 «cielo». Como nuestro «¡madre mía!».', aim: meaning}
   - id: e.zhendejiade
     use: say
     role: content
@@ -682,19 +686,67 @@ entries:
     pinyin: zhēn de jiǎ de
     meaning: {es: '¿en serio?, ¿va en serio?', en: 'seriously?, for real?'}
     level: 3
-    level_reason: 'no está en la lista; reacción coloquial, 真的 + 假的 «¿verdad o mentira?»'
-    source: {origin: class, batch: 019-2026-11-24-charla-cotidiana-y-reacciones, file: 'wa-2026-11-24-0000.md (curso reconstruido pp. 3-12)', date: '2026-11-24'}
+    level_reason: no está en la lista; reacción coloquial, 真的 + 假的 «¿verdad o mentira?»
+    source: {origin: class, batch: 019-2026-11-24-charla-cotidiana-y-reacciones, file: wa-2026-11-24-0000.md (curso reconstruido pp. 3-12), date: '2026-11-24'}
     comments:
-      - {by: agent, date: '2026-11-24', kind: linguistic, private: false, text: 'Palabra a palabra: 真的 «de verdad» + 假的 «falso»: «¿verdad o mentira?», o sea «¿en serio?». Se suelta ante algo que sorprende.'}
+    - {by: agent, date: '2026-11-24', kind: linguistic, private: false, text: 'Palabra a palabra: 真的 «de verdad» + 假的 «falso»: «¿verdad o mentira?», o sea «¿en serio?». Se suelta ante algo que sorprende.'}
+    - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, text: '«¿De verdad o de mentira?»: 真的 y 假的, las dos opciones a la vez, como 去不去.', aim: meaning}
   - id: e.xiaosiwole
     use: say
     role: content
     kind: expression
     hanzi: 笑死我了
     pinyin: xiào sǐ wǒ le
-    meaning: {es: '¡me muero de risa!, ¡me parto!', en: "I'm dying laughing!"}
+    meaning: {es: '¡me muero de risa!, ¡me parto!', en: I'm dying laughing!}
     level: 3
-    level_reason: 'no está en la lista; coloquial muy usado en chat, 笑死 + 我 + 了'
-    source: {origin: class, batch: 019-2026-11-24-charla-cotidiana-y-reacciones, file: 'wa-2026-11-24-0000.md (curso reconstruido pp. 3-12)', date: '2026-11-24'}
+    level_reason: no está en la lista; coloquial muy usado en chat, 笑死 + 我 + 了
+    source: {origin: class, batch: 019-2026-11-24-charla-cotidiana-y-reacciones, file: wa-2026-11-24-0000.md (curso reconstruido pp. 3-12), date: '2026-11-24'}
     comments:
-      - {by: agent, date: '2026-11-24', kind: linguistic, private: false, text: 'Palabra a palabra: 笑 «reír» + 死 «morir» + 我了: «me mató de risa». 死 remata el grado, no es literal.'}
+    - {by: agent, date: '2026-11-24', kind: linguistic, private: false, text: 'Palabra a palabra: 笑 «reír» + 死 «morir» + 我了: «me mató de risa». 死 remata el grado, no es literal.'}
+    - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, text: '笑 «reír» + 死 «morir»: me muero de risa, igual que en español.', aim: meaning}
+  - id: e.duiba
+    use: say
+    role: function
+    kind: expression
+    hanzi: 对吧
+    pinyin: duì ba
+    level: 1
+    level_reason: no está en la lista; 对 y 吧 son HSK 1
+    meaning: {es: '¿verdad?, ¿a que sí? (al final de la frase)', en: 'right? (tag question)'}
+    source: {origin: inbox, batch: 020-2026-12-01-quedar-servir-y-matices, file: wa-2026-11-25-1617.md, date: '2026-11-25'}
+    comments:
+    - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 'Palabra a palabra: 对 «correcto» + 吧 «¿no?»: lo dices tú y esperas un sí.'}
+    - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, text: '对吧 es el «¿verdad?» del final de la frase, cuando esperas un sí.', aim: meaning}
+  - id: e.duia
+    use: hear
+    role: function
+    kind: expression
+    hanzi: 对啊
+    pinyin: duì a
+    level: 1
+    level_reason: no está en la lista; 对 y 啊 son HSK 1
+    meaning: {es: '¡claro!, ¡ya ves! (dando la razón con ganas)', en: 'yeah, totally!'}
+    source: {origin: inbox, batch: 020-2026-12-01-quedar-servir-y-matices, file: wa-2026-11-25-1617.md, date: '2026-11-25'}
+    comments:
+    - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 'Palabra a palabra: 对 «correcto» + 啊, que pone las ganas: «¡que sí!».'}
+    - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, text: '啊 abre la boca: es el «¡ya te digo!» con que das la razón.', aim: meaning}
+  - id: w.bang.great
+    use: hear
+    role: content
+    kind: word
+    hanzi: 棒
+    pinyin: bàng
+    meaning: {es: '¡genial!, muy bueno (太棒了)', en: 'great, awesome'}
+    source: {origin: inbox, batch: 020-2026-12-01-quedar-servir-y-matices, file: wa-2026-11-29-0238.md, date: '2026-11-29'}
+    comments:
+    - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, text: '棒 es un palo firme: algo sólido, de fiar, ¡genial! Suena casi como 帮 «ayudar», pero cae.', aim: meaning}
+  - id: g.bang-bang
+    kind: group
+    basis: soundalike
+    title: 帮 y 棒
+    explanation: 'bāng y bàng: el tono separa «ayudar» de «¡genial!».'
+    members:
+    - {ref: w.bang, cue: 'alto y plano: 我帮你'}
+    - {ref: w.bang.great, cue: 'cae: 太棒了'}
+    source: {origin: inbox, batch: 020-2026-12-01-quedar-servir-y-matices, file: wa-2026-11-29-0238.md, date: '2026-11-29'}
+    comments: []

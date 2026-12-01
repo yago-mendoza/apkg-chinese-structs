@@ -2003,10 +2003,10 @@ exercises:
     added: 2026-11-23
     lang: es
     type: listen
-    targets: [w.mi]
+    targets: [w.mi, w.mi.meter]
     skills: [listening, pinyin, tones]
     prompt: {text: Escucha y escribe el pinyin., audio: true}
-    answer: {typed: mi3, hanzi: 米, pinyin: mǐ, meaning: 'arroz (el grano, sin cocer)'}
+    answer: {typed: mi3, hanzi: 米, pinyin: mǐ, meaning: arroz (el grano); metro (一米八 «uno ochenta»)}
     comments: []
   - id: x.read.mi
     added: 2026-11-23
@@ -2198,4 +2198,52 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «No bebo alcohol.»'}
     answer: {meaning: No bebo alcohol.}
+    comments: []
+  - id: x.dictation.baozi
+    added: 2026-12-01
+    lang: es
+    type: listen
+    targets: [w.baozi]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: bao1 zi5, hanzi: 包子, pinyin: bāozi, meaning: bollo relleno al vapor}
+    comments: []
+  - id: x.produce.baozi
+    added: 2026-12-01
+    lang: es
+    type: produce
+    targets: [w.baozi]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «bollo relleno al vapor»? Escribe el pinyin.'}
+    answer: {typed: bao1 zi5, hanzi: 包子, pinyin: bāozi, meaning: bollo relleno al vapor}
+    comments: []
+  - id: x.read.baozi
+    added: 2026-12-01
+    lang: es
+    type: read
+    targets: [w.baozi]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 包子}
+    answer: {hanzi: 包子, pinyin: bāozi, meaning: bollo relleno al vapor}
+    comments: []
+  - id: x.tones.baozi
+    added: 2026-12-01
+    lang: es
+    type: tones
+    targets: [w.baozi]
+    skills: [tones, pinyin]
+    refs: [p.neutral-tone]
+    prompt: {text: 'Escribe el tono de cada sílaba (1–4, 5 = neutro).', hanzi: 包子, pinyin: bao zi}
+    answer: {typed: '15', hanzi: 包子, pinyin: bāozi, meaning: bollo relleno al vapor}
+    comments: []
+  - id: x.produce.wo-yao-yi-ge-baozi
+    added: 2026-12-01
+    lang: es
+    type: produce
+    sentence: s.wo-yao-yi-ge-baozi
+    targets: [s.wo-yao-yi-ge-baozi]
+    context: [w.wo, w.yao, w.num.yi, w.ge, w.baozi]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Quiero un bollo relleno.»'}
+    answer: {meaning: Quiero un bollo relleno.}
     comments: []

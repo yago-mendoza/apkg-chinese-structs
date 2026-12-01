@@ -43,8 +43,9 @@
 - ✅🃏 嗨 hāi [xaɪ˥] · ¡hola! (informal) · _interjección_ · Préstamo del inglés hi, como 哈喽 de hello: entre amigos. Entre amigos también se saluda solo con el nombre. · 口 «boca» + 海 hǎi «mar», que da el sonido: un saludo que suena a «hi».
 - ✅🃏 周末愉快 zhōumò yúkuài [ʈʂoʊ˥ mwɔ˥˩ y˧˥ kʰwaɪ˥˩] · ¡buen fin de semana! · _expresión_ · Así se despidió la profesora el viernes 6. · Palabra a palabra: 周末 «fin de semana» + 愉快 yúkuài [HSK 6] «alegre, agradable». Igual se dice 生日快乐 para el cumpleaños.
 - ✅🃏 开心 kāixīn [kʰaɪ˥ ɕin˥] · contento, alegre · _adjetivo_ · Lo más de diario para «estoy contento»: 我很开心. Casi como 高兴; 快乐 es más «feliz» en general y el de las felicitaciones. · 开 «abrir» + 心 «corazón»: el corazón abierto.
-- ✅🃏 约 yuē [ɥœ˥] · quedar, citarse (con alguien) · _adverbio_ · 约 es quedar para verse: 下次再约 «ya quedamos otro día», 约朋友吃饭 «quedar con un amigo para comer».
-- ✅🃏 你呢 nǐ ne [ni˧˩˧ nɤ] · ¿y tú? · _expresión_ · Palabra a palabra: 你 «tú» + 呢 (partícula que devuelve la pregunta). 我很好，你呢？ «estoy bien, ¿y tú?».
+- ✅🃏 约 yuē [ɥœ˥] · quedar, citarse (con alguien) · _adverbio_ · 约 es quedar para verse: 下次再约 «ya quedamos otro día», 约朋友吃饭 «quedar con un amigo para comer». · Un hilo 纟 que ata a dos para verse: quedar es atarse a una cita. Suena como 月 «luna», pero alto y plano.
+- ✅🃏 你呢 nǐ ne [ni˧˩˧ nɤ] · ¿y tú? · _expresión_ · Palabra a palabra: 你 «tú» + 呢 (partícula que devuelve la pregunta). 我很好，你呢？ «estoy bien, ¿y tú?». · 呢 devuelve la pelota: lo que te han preguntado, ahora para el otro (我很好，你呢).
+- ✅🃏 改天 gǎitiān [kaɪ˧˩˧ tʰjɛn˥] · otro día (sin fijar cuál) · _adverbio_ · 改 «cambiar» + 天 «día»: cambiar de día. Lo dejas para otro, sin decir cuál. · 改天 deja el día sin fijar; 下次 es «la próxima vez» que toque.
 
 ## Saludos con 好
 
@@ -159,3 +160,8 @@ La misma sílaba: solo los separa el tono.
 - ✅🃏 我很开心。 · wǒ hěn kāixīn · Estoy contento.
 - ✅🃏 一切都好。 · yíqiè dōu hǎo · Todo bien.
 - ✅🃏 我们下次再约。 · wǒmen xiàcì zài yuē · Ya quedamos otra vez.
+- ✅ 我想约你。 · wǒ xiǎng yuē nǐ · Quiero quedar contigo.
+- ✅🃏 我想约你见面，认识一下。 · wǒ xiǎng yuē nǐ jiànmiàn rènshi yíxià · Me gustaría quedar contigo, para conocernos.
+- ✅🃏 我们下次再聊。 · wǒmen xiàcì zài liáo · Ya hablaremos otro día.
+- ✅🃏 下次再说吧。 · xiàcì zài shuō ba · Ya lo hablaremos la próxima vez.
+- ✅🃏 我们改天再约吧。 · wǒmen gǎitiān zài yuē ba · Ya quedaremos otro día.

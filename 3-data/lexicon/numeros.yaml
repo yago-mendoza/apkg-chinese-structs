@@ -692,3 +692,31 @@ entries:
     source: {origin: class, batch: 018-2026-11-23-paneles-y-contrastes, file: 'chat 2026-11-23: apuntes de clase', date: '2026-11-23'}
     comments:
       - {by: yago, date: '2026-11-23', kind: usage, private: false, text: '第一次 + verbo: 第一次来中国 «la primera vez que vengo a China». Delante de un sustantivo, con 的: 我们第一次见面的地方 «el sitio donde nos vimos por primera vez». 一 aquí suena yī, porque es un ordinal.'}
+  - id: e.diyige
+    use: say
+    role: content
+    kind: expression
+    hanzi: 第一个
+    pinyin: dì yī ge
+    accept_pinyin_mismatch: 个 va átono tras el número, como en el resto del mazo (yī ge)
+    level: 2
+    level_reason: no está en la lista; 第 es HSK 2
+    meaning: {es: 'el primero (de una fila, de un grupo)', en: the first one}
+    source: {origin: inbox, batch: 020-2026-12-01-quedar-servir-y-matices, file: wa-2026-11-29-2200.md, date: '2026-11-29'}
+    comments:
+    - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 'Palabra a palabra: 第 «número de orden» + 一 «uno» + 个: el número uno de la fila.'}
+    - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, text: '第 lleva bambú 竹 arriba: las cañas puestas en fila, y tú eres la primera.', aim: shape}
+  - id: w.mi.meter
+    use: say
+    role: content
+    kind: word
+    pos: clasificador
+    pos_reason: aquí 米 es la unidad «metro», no el arroz
+    hanzi: 米
+    pinyin: mǐ
+    meaning: {es: metro (la medida de longitud), en: metre}
+    source: {origin: inbox, batch: 020-2026-12-01-quedar-servir-y-matices, file: wa-2026-11-25-0422.md, date: '2026-11-25'}
+    relations: [w.mi]
+    comments:
+    - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 'Para la altura, sin verbo: 我一米八 «mido uno ochenta» (一米 y 八 decímetros).'}
+    - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, text: '米 «arroz» prestó su sonido a «metro»: mǐ, como el me- de metro.', aim: meaning}

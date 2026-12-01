@@ -139,10 +139,10 @@ exercises:
     added: 2026-09-29
     lang: es
     type: listen
-    targets: [w.na.that]
+    targets: [w.na.that, w.na.then]
     skills: [listening, pinyin, tones]
     prompt: {text: Escucha y escribe el pinyin., audio: true}
-    answer: {typed: na4, hanzi: 那, pinyin: nà, meaning: 'ese, eso; aquel'}
+    answer: {typed: na4, hanzi: 那, pinyin: nà, meaning: 'ese, eso; al empezar la frase, «pues, entonces» (那好吧)'}
     comments: []
   - id: x.cloze.na.that
     added: 2026-09-29
@@ -3423,3 +3423,66 @@ exercises:
     prompt: {text: '做什么 y 做了什么: ¿cuál pregunta por lo habitual o futuro y cuál por lo ya hecho?'}
     answer: {meaning: '做什么 pregunta por lo habitual o lo que harás: 你周末做什么？ 做了什么, con 了, por lo ya hecho: 你昨天做了什么？ El verbo no cambia; lo marca 了.'}
     comments: []
+  - id: x.nuance.zenme-zheme
+    added: '2026-12-01'
+    lang: es
+    type: nuance
+    targets: [w.zenme, w.zheme]
+    reveal: [s.ni-zenme-chi-de-zheme-kuai, s.yijing-zheme-wan-le]
+    skills: [comprehension, discrimination]
+    prompt: {text: '你怎么吃得这么快？: ¿qué hace 怎么 y qué hace 这么?'}
+    answer: {meaning: '怎么: «¿cómo es que…?», pregunta. 这么: «tan», intensifica.'}
+    comments:
+    - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 怎么 delante del verbo pregunta el porqué o el cómo (你怎么知道).}
+    - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '这么 delante de un adjetivo es «tan»: 这么贵, 这么快, 已经这么晚了.'}
+  - id: x.cloze.neng.kaiche
+    added: '2026-12-01'
+    lang: es
+    type: cloze
+    sentence: s.wo-hui-kaiche-danshi-jintian-bu-neng-kaiche
+    gap: w.neng
+    targets: [w.neng]
+    context: [w.kaiche, w.danshi, w.jintian]
+    skills: [production, discrimination]
+    prompt:
+      text: Elige. 我会开车，但是今天不＿开车。 «Sé conducir, pero hoy no puedo (me he roto el brazo).»
+      options: [会, 能, 可以, 应该]
+    answer: {choice: b, hanzi: 能, pinyin: néng, meaning: '能: poder, por cómo están las cosas.'}
+    comments:
+    - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '会 es saber hacerlo, porque lo aprendiste. 能, que hoy se puede.'}
+  - id: x.cloze.zheme
+    added: 2026-12-01
+    lang: es
+    type: cloze
+    sentence: s.weishenme-zheme-gui
+    gap: w.zheme
+    targets: [w.zheme]
+    context: [w.weishenme, w.gui]
+    skills: [production, pinyin]
+    prompt: {text: 'Completa en pinyin: «¿Por qué es tan caro?»'}
+    answer: {typed: zhe4 me5, hanzi: 这么, pinyin: zhème, meaning: 'tan, así de'}
+    comments: []
+  - id: x.listen.ni-zenme-chi-de-zheme-kuai
+    added: 2026-12-01
+    lang: es
+    type: listen
+    sentence: s.ni-zenme-chi-de-zheme-kuai
+    targets: [s.ni-zenme-chi-de-zheme-kuai]
+    context: [w.ni, w.zenme, w.chi, w.de.complement, w.zheme, w.kuai.fast]
+    skills: [listening, comprehension]
+    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
+    answer: {meaning: '¿Cómo es que comes tan rápido?'}
+    comments: []
+  - id: x.contrast.zhe.cross
+    added: '2026-12-01'
+    lang: es
+    type: contrast
+    group: g.zhe-zai
+    targets: [w.zhe]
+    skills: [reading, discrimination]
+    prompt:
+      text: ¿Cuál es zhè, «este, esto»?
+      options: [这, 在]
+    answer: {choice: a, hanzi: 这, pinyin: zhè, meaning: 'este, esto'}
+    comments:
+    - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 'Los dos llevan una cruz: en 这, la X de 文 sobre el camino 辶; en 在, la cruz de 土 abajo a la derecha.'}

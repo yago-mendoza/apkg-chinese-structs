@@ -557,3 +557,48 @@ sentences:
       - {text: ！}
     translation: {en: 'See you at the usual place!', es: '¡Nos vemos donde siempre!'}
     source: {origin: inbox, batch: 018-2026-11-23-paneles-y-contrastes, file: 'chat 2026-11-23', date: '2026-11-23'}
+  - id: s.buhaoyisi-qingwen-xishoujian-zai-nali
+    use: say
+    kind: formula
+    segments:
+    - {text: 不好意思, ref: e.buhaoyisi, pinyin: bù hǎoyìsi}
+    - {text: ，}
+    - {text: 请问, ref: e.qingwen, pinyin: qǐngwèn}
+    - {text: 洗手间, ref: w.xishoujian, pinyin: xǐshǒujiān}
+    - {text: 在, ref: w.zai.at, pinyin: zài}
+    - {text: 哪里, ref: w.nali, pinyin: nǎlǐ}
+    - {text: ？}
+    translation: {es: 'Perdone, ¿dónde está el baño?', en: 'Excuse me, where is the restroom?'}
+    source: {origin: inbox, batch: 020-2026-12-01-quedar-servir-y-matices, file: wa-2026-11-28-2026.md, date: '2026-11-28'}
+  - id: s.wo-qu-yixia-xishoujian
+    use: say
+    kind: formula
+    segments:
+    - {text: 我, ref: w.wo, pinyin: wǒ}
+    - {text: 去, ref: w.qu, pinyin: qù}
+    - {text: 一下, ref: w.yixia, pinyin: yíxià, sandhi: true}
+    - {text: 洗手间, ref: w.xishoujian, pinyin: xǐshǒujiān}
+    - {text: 。}
+    translation: {es: Voy un momento al baño., en: I'm just going to the restroom.}
+    source: {origin: inbox, batch: 020-2026-12-01-quedar-servir-y-matices, file: wa-2026-11-26-0339.md, date: '2026-11-26'}
+  - id: s.cesuo-zai-nali
+    use: hear
+    kind: example
+    segments:
+    - {text: 厕所, ref: w.cesuo, pinyin: cèsuǒ}
+    - {text: 在, ref: w.zai.at, pinyin: zài}
+    - {text: 哪里, ref: w.nali, pinyin: nǎlǐ}
+    - {text: ？}
+    translation: {es: '¿Dónde está el retrete?', en: 'Where''s the toilet?'}
+    source: {origin: inbox, batch: 020-2026-12-01-quedar-servir-y-matices, file: wa-2026-11-28-2026.md, date: '2026-11-28'}
+  - id: s.weishengjian-zai-er-lou
+    use: hear
+    kind: example
+    segments:
+    - {text: 卫生间, ref: w.weishengjian, pinyin: wèishēngjiān}
+    - {text: 在, ref: w.zai.at, pinyin: zài}
+    - {text: 二, ref: w.num.er, pinyin: èr}
+    - {text: 楼, ref: w.lou, pinyin: lóu}
+    - {text: 。}
+    translation: {es: El baño está en la segunda planta., en: The bathroom is on the second floor.}
+    source: {origin: inbox, batch: 020-2026-12-01-quedar-servir-y-matices, file: wa-2026-11-28-2026.md, date: '2026-11-28'}

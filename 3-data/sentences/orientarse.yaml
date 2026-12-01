@@ -101,3 +101,26 @@ sentences:
       - {text: 。}
     translation: {en: I don't know the time or the place., es: No sé la hora ni el lugar.}
     source: {origin: gaps, batch: 017-2026-11-11-pedir-en-el-restaurante, file: 'propuesta del agente: HSK 1 por frecuencia (review 016)', date: '2026-11-11'}
+  - id: s.li-zheli-yuan-ma
+    use: say
+    kind: formula
+    segments:
+    - {text: 离, ref: w.li.from, pinyin: lí}
+    - {text: 这里, ref: w.zheli, pinyin: zhèlǐ}
+    - {text: 远, ref: w.yuan.far, pinyin: yuǎn}
+    - {text: 吗, ref: w.ma, pinyin: ma}
+    - {text: ？}
+    translation: {es: '¿Está lejos de aquí?', en: 'Is it far from here?'}
+    source: {origin: inbox, batch: 020-2026-12-01-quedar-servir-y-matices, file: wa-2026-11-25-0422.md, date: '2026-11-25'}
+  - id: s.li-zheli-you-san-gongli
+    use: hear
+    kind: example
+    segments:
+    - {text: 离, ref: w.li.from, pinyin: lí}
+    - {text: 这里, ref: w.zheli, pinyin: zhèlǐ}
+    - {text: 有, ref: w.you.have, pinyin: yǒu}
+    - {text: 三, ref: w.num.san, pinyin: sān}
+    - {text: 公里, ref: w.gongli, pinyin: gōnglǐ}
+    - {text: 。}
+    translation: {es: Está a tres kilómetros de aquí., en: It's three kilometres from here.}
+    source: {origin: inbox, batch: 020-2026-12-01-quedar-servir-y-matices, file: wa-2026-11-25-0422.md, date: '2026-11-25'}

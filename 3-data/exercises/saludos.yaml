@@ -2341,3 +2341,97 @@ exercises:
     prompt: {text: 'Dilo en chino, en voz alta: «Ya quedamos otra vez.»'}
     answer: {meaning: Ya quedamos otra vez.}
     comments: []
+  - id: x.nuance.yue-jian-jianmian
+    added: '2026-12-01'
+    lang: es
+    type: nuance
+    targets: [w.yue, w.jian, w.jianmian]
+    reveal: [s.wo-xiang-yue-ni, s.wo-xiang-jian-ni, s.wo-xiang-gen-ni-jianmian]
+    skills: [comprehension, discrimination]
+    prompt: {text: '我想约你, 我想见你 y 我想跟你见面: ¿qué cambia?'}
+    answer: {meaning: '约: quedar, fijar la cita. 见你: verte a ti. 跟你见面: veros los dos.'}
+    comments:
+    - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 约 organiza el encuentro; 见 y 见面 son verse de verdad.}
+    - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '见面 ya lleva su objeto (面, «la cara»): 见面你 no se dice; la persona va delante, con 跟.'}
+    - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 'Según el contexto, 约 puede sonar a cita romántica; 见 y 见面 son neutros.'}
+  - id: x.compose.xiaci-zai
+    added: '2026-12-01'
+    lang: es
+    type: compose
+    targets: [s.women-xiaci-zai-liao, s.women-gaitian-zai-yue-ba, s.xiaci-zai-shuo-ba]
+    words: [w.xiaci, w.gaitian, w.zai.again, w.liao, w.yue]
+    skills: [production, speaking]
+    prompt: {text: 'Construye. Te tienes que ir y la charla se queda a medias: déjalo para otro día.'}
+    answer: {meaning: '下次 o 改天 delante, y 再 pegado al verbo: 再聊, 再约, 再说.'}
+    comments: []
+  - id: x.dictation.gaitian
+    added: 2026-12-01
+    lang: es
+    type: listen
+    targets: [w.gaitian]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: gai3 tian1, hanzi: 改天, pinyin: gǎitiān, meaning: otro día (sin fijar cuál)}
+    comments: []
+  - id: x.produce.gaitian
+    added: 2026-12-01
+    lang: es
+    type: produce
+    targets: [w.gaitian]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «otro día (sin fijar cuál)»? Escribe el pinyin.'}
+    answer: {typed: gai3 tian1, hanzi: 改天, pinyin: gǎitiān, meaning: otro día (sin fijar cuál)}
+    comments: []
+  - id: x.read.gaitian
+    added: 2026-12-01
+    lang: es
+    type: read
+    targets: [w.gaitian]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 改天}
+    answer: {hanzi: 改天, pinyin: gǎitiān, meaning: otro día (sin fijar cuál)}
+    comments: []
+  - id: x.produce.wo-xiang-yue-ni-jianmian-renshi-yixia
+    added: 2026-12-01
+    lang: es
+    type: produce
+    sentence: s.wo-xiang-yue-ni-jianmian-renshi-yixia
+    targets: [s.wo-xiang-yue-ni-jianmian-renshi-yixia]
+    context: [w.wo, w.xiang, w.yue, w.ni, w.jianmian, w.renshi, w.yixia]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Me gustaría quedar contigo, para conocernos.»'}
+    answer: {meaning: 'Me gustaría quedar contigo, para conocernos.'}
+    comments: []
+  - id: x.produce.women-xiaci-zai-liao
+    added: 2026-12-01
+    lang: es
+    type: produce
+    sentence: s.women-xiaci-zai-liao
+    targets: [s.women-xiaci-zai-liao]
+    context: [w.women, w.xiaci, w.zai.again, w.liao]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Ya hablaremos otro día.»'}
+    answer: {meaning: Ya hablaremos otro día.}
+    comments: []
+  - id: x.produce.xiaci-zai-shuo-ba
+    added: 2026-12-01
+    lang: es
+    type: produce
+    sentence: s.xiaci-zai-shuo-ba
+    targets: [s.xiaci-zai-shuo-ba]
+    context: [w.xiaci, w.zai.again, w.shuo, w.ba.particle]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Ya lo hablaremos la próxima vez.»'}
+    answer: {meaning: Ya lo hablaremos la próxima vez.}
+    comments: []
+  - id: x.produce.women-gaitian-zai-yue-ba
+    added: 2026-12-01
+    lang: es
+    type: produce
+    sentence: s.women-gaitian-zai-yue-ba
+    targets: [s.women-gaitian-zai-yue-ba]
+    context: [w.women, w.gaitian, w.zai.again, w.yue, w.ba.particle]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Ya quedaremos otro día.»'}
+    answer: {meaning: Ya quedaremos otro día.}
+    comments: []

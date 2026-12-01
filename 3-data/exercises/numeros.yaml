@@ -2924,3 +2924,69 @@ exercises:
     prompt: {text: '一次 y 一遍: ¿cuál es «una vez» y cuál «de principio a fin»?'}
     answer: {meaning: '一次 es una vez, una ocasión: 我去过一次. 一遍 es una pasada entera, de principio a fin: 再说一遍 «repítelo entero».'}
     comments: []
+  - id: x.dictation.diyige
+    added: 2026-12-01
+    lang: es
+    type: listen
+    targets: [e.diyige]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: di4 yi1 ge5, hanzi: 第一个, pinyin: dì yī ge, meaning: 'el primero (de una fila, de un grupo)'}
+    comments: []
+  - id: x.produce.diyige
+    added: 2026-12-01
+    lang: es
+    type: produce
+    targets: [e.diyige]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «el primero (de una fila, de un grupo)»? Escribe el pinyin.'}
+    answer: {typed: di4 yi1 ge5, hanzi: 第一个, pinyin: dì yī ge, meaning: 'el primero (de una fila, de un grupo)'}
+    comments: []
+  - id: x.read.diyige
+    added: 2026-12-01
+    lang: es
+    type: read
+    targets: [e.diyige]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 第一个}
+    answer: {hanzi: 第一个, pinyin: dì yī ge, meaning: 'el primero (de una fila, de un grupo)'}
+    comments: []
+  - id: x.tones.diyige
+    added: 2026-12-01
+    lang: es
+    type: tones
+    targets: [e.diyige]
+    skills: [tones, pinyin]
+    refs: [p.neutral-tone]
+    prompt: {text: 'Escribe el tono de cada sílaba (1–4, 5 = neutro).', hanzi: 第一个, pinyin: di yi ge}
+    answer: {typed: '415', hanzi: 第一个, pinyin: dì yī ge, meaning: 'el primero (de una fila, de un grupo)'}
+    comments: []
+  - id: x.produce.mi.meter
+    added: 2026-12-01
+    lang: es
+    type: produce
+    targets: [w.mi.meter]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «metro (la medida de longitud)»? Escribe el pinyin.'}
+    answer: {typed: mi3, hanzi: 米, pinyin: mǐ, meaning: metro (la medida de longitud)}
+    comments: []
+  - id: x.read.mi.meter
+    added: 2026-12-01
+    lang: es
+    type: read
+    targets: [w.mi.meter]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado de 米.', hanzi: 一米八}
+    answer: {hanzi: 米, pinyin: mǐ, meaning: metro (一米八 «uno ochenta»)}
+    comments: []
+  - id: x.produce.wo-yi-mi-ba
+    added: 2026-12-01
+    lang: es
+    type: produce
+    sentence: s.wo-yi-mi-ba
+    targets: [s.wo-yi-mi-ba]
+    context: [w.wo, w.num.yi, w.mi.meter, w.ba]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Mido uno ochenta.»'}
+    answer: {meaning: Mido uno ochenta.}
+    comments: []

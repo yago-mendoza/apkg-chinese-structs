@@ -5,27 +5,29 @@
 Todo lo aprendido, por temas. ✅ aprender · 🟡 reconocer · ❌ descartado · 🃏 en el mazo.
 
 - [Sonidos y tonos](01-sonidos.md) · 13 entradas, 0 frases
-- [Saludos y despedidas](02-saludos.md) · 48 entradas, 48 frases
-- [Cortesía y respuestas](03-cortesia.md) · 57 entradas, 89 frases
-- [Entender y preguntar](04-entender.md) · 24 entradas, 67 frases
+- [Saludos y despedidas](02-saludos.md) · 49 entradas, 53 frases
+- [Cortesía y respuestas](03-cortesia.md) · 61 entradas, 96 frases
+- [Entender y preguntar](04-entender.md) · 28 entradas, 70 frases
 - [Personas y pronombres](05-personas.md) · 60 entradas, 40 frases
-- [Presentarse](06-presentarse.md) · 58 entradas, 123 frases
+- [Presentarse](06-presentarse.md) · 58 entradas, 124 frases
 - [Familia](07-familia.md) · 25 entradas, 27 frases
-- [Describir](08-describir.md) · 78 entradas, 98 frases
-- [Colores](09-colores.md) · 6 entradas, 0 frases
-- [Compras](10-compras.md) · 49 entradas, 89 frases
-- [Comida y bebida](11-comida.md) · 57 entradas, 55 frases
-- [En el restaurante](12-restaurante.md) · 19 entradas, 68 frases
-- [Momentos del día](13-tiempo.md) · 75 entradas, 100 frases
-- [El tiempo y la naturaleza](14-clima.md) · 17 entradas, 20 frases
-- [Números](15-numeros.md) · 64 entradas, 70 frases
-- [Cosas y actividades](16-cosas.md) · 86 entradas, 93 frases
-- [Trabajo y estudio](17-trabajo.md) · 43 entradas, 41 frases
-- [Tiempo libre y deporte](18-ocio.md) · 21 entradas, 9 frases
-- [Casa y objetos](19-casa.md) · 40 entradas, 27 frases
-- [Lugares y transporte](20-lugares.md) · 60 entradas, 49 frases
-- [Orientarse](21-orientarse.md) · 12 entradas, 8 frases
-- [Animales y zodiaco](22-animales.md) · 24 entradas, 14 frases
-- [Unir frases](23-conectores.md) · 31 entradas, 40 frases
-- [Estructuras de frase](24-estructuras.md) · 58 entradas, 0 frases
-- [Caracteres y componentes](25-escritura.md) · 69 entradas, 3 frases
+- [Describir](08-describir.md) · 73 entradas, 105 frases
+- [Cómo estás y cómo te sientes](09-estados.md) · 5 entradas, 0 frases
+- [Colores](10-colores.md) · 6 entradas, 0 frases
+- [Compras](11-compras.md) · 49 entradas, 91 frases
+- [Comida y bebida](12-comida.md) · 58 entradas, 56 frases
+- [En el restaurante](13-restaurante.md) · 23 entradas, 81 frases
+- [Momentos del día](14-tiempo.md) · 65 entradas, 110 frases
+- [Frecuencia y costumbres](15-frecuencia.md) · 12 entradas, 0 frases
+- [El tiempo y la naturaleza](16-clima.md) · 17 entradas, 20 frases
+- [Números](17-numeros.md) · 66 entradas, 72 frases
+- [Cosas y actividades](18-cosas.md) · 87 entradas, 96 frases
+- [Trabajo y estudio](19-trabajo.md) · 43 entradas, 41 frases
+- [Tiempo libre y deporte](20-ocio.md) · 22 entradas, 11 frases
+- [Casa y objetos](21-casa.md) · 40 entradas, 27 frases
+- [Lugares y transporte](22-lugares.md) · 63 entradas, 53 frases
+- [Orientarse](23-orientarse.md) · 13 entradas, 10 frases
+- [Animales y zodiaco](24-animales.md) · 24 entradas, 14 frases
+- [Unir frases](25-conectores.md) · 32 entradas, 46 frases
+- [Estructuras de frase](26-estructuras.md) · 60 entradas, 0 frases
+- [Caracteres y componentes](27-escritura.md) · 69 entradas, 3 frases

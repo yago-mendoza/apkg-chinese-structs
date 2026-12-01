@@ -26,6 +26,10 @@
 - ✅🃏 感觉 gǎnjué [kan˧˩˧ tɕɥœ˧˥] · sentir; sensación · _sustantivo_ · El mismo 觉 de 觉得: 我觉得 «creo, me parece»; 感觉 «siento, me siento». 感觉很好 «me siento bien».
 - ✅🃏 记住 jìzhu [tɕi˥˩ ʈʂu] · aprenderse, acordarse (para siempre) · _verbo_ · 记 «apuntar, recordar» + 住 «quedarse fijo»: que se quede. 我记住了 «ya me lo sé».
 - ✅🃏 肯定 kěndìng [kʰən˧˩˧ tiŋ˥˩] · seguro, sin duda · _adverbio_ · Como 一定 yídìng, «seguro que»: 你肯定累了 «seguro que estás cansado». 肯定 suena a convicción tuya; 一定, a deducción. Los dos son naturales en esa frase.
+- ✅🃏 一点点 yīdiǎndiǎn [i˥ tjɛn˧˩˧ tjɛn˧˩˧] · un poquito, muy poco · _sustantivo_ · 一点 «un poco» con el 点 repetido: un poco de un poco. Cuanto más repites, menos queda. · Más pequeño que 一点: 来一点点水 «ponme un poquito de agua».
+- ✅ 点 diǎn [tjɛn˧˩˧] · un poco (一点 sin el 一: 来点水) · _adverbio_ · Hablando rápido, 一点 pierde el 一: 来点水 es lo mismo que 来一点水.
+- ✅🃏 聊 liáo [ljɑʊ˧˥] · charlar (de algo) · _verbo_ · 聊 lleva el tema detrás: 你想聊什么？ «¿de qué quieres hablar?». 聊天 es la actividad, sin tema. · La oreja 耳 a un lado: charlar es, sobre todo, escuchar al otro.
+- ✅🃏 大声 dàshēng [ta˥˩ ʂɤŋ˥] · en voz alta, alto · _adverbio_ · 大 «grande» + 声 «voz»: hablar con la voz grande. 请大声一点 «más alto, por favor».
 
 ## 话 huà y 花 huā
 
@@ -111,3 +115,6 @@ Solo los separa el tono.
 - ✅🃏 你肯定累了。 · nǐ kěndìng lèi le · Seguro que estás cansado.
 - ✅🃏 还行。 · hái xíng · No está mal.
 - ✅🃏 不要这样！ · bú yào zhèyàng · ¡Así no!
+- ✅ 你想聊什么？ · nǐ xiǎng liáo shénme · ¿De qué quieres hablar?
+- ✅ 你想告诉我什么？ · nǐ xiǎng gàosu wǒ shénme · ¿Qué quieres contarme?
+- ✅🃏 请大声一点。 · qǐng dàshēng yìdiǎn · Más alto, por favor.

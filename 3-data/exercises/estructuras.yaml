@@ -799,3 +799,27 @@ exercises:
     answer: {meaning: 'Para comparar («un poco más grande»), 一点 va detrás del adjetivo: 大一点. 有一点大 es «algo grande (de más)»,
         una queja.'}
     comments: []
+  - id: x.calque.xiaci-zai-v
+    added: 2026-12-01
+    lang: es
+    type: pattern
+    targets: [st.xiaci-zai-v]
+    context: [w.xiaci, w.zai.again]
+    sentence: s.women-xiaci-zai-liao
+    reveal: [s.xiaci-zai-shuo-ba]
+    skills: [grammar, discrimination]
+    prompt: {text: '¿Cuál se dice así en chino? «Ya hablaremos otro día.»'}
+    answer: {meaning: 下次 es el cuándo y va delante; 再 va justo delante del verbo.}
+    comments: []
+  - id: x.calque.na-jiu
+    added: 2026-12-01
+    lang: es
+    type: pattern
+    targets: [st.na-jiu]
+    context: [w.na.then, w.jiu]
+    sentence: s.na-wo-jiu-bu-qu-le
+    reveal: [s.na-women-jiu-mingtian-jian-ba]
+    skills: [grammar, discrimination]
+    prompt: {text: '¿Cuál se dice así en chino? «Pues entonces no voy.»'}
+    answer: {meaning: '就 va detrás del sujeto, pegado al verbo: 那我就….'}
+    comments: []

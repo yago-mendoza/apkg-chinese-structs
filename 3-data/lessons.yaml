@@ -374,8 +374,8 @@ lessons:
     - Learn a word with its tone from day one, just as you learn it with its letters.
   key: [w.yao, w.you.have]
   examples: [s.wo-xiang-mai-shuiguo, s.ta-mai-shuiguo, s.wo-yao-shui, s.wo-meiyou-qian]
-  entries: [w.mai, w.mai.sell, w.yao, w.you.have, w.mama, w.ma.horse, w.ma]
-  groups: [g.mai-mai, g.ma-ma]
+  entries: [w.mai, w.mai.sell, w.yao, w.you.have, w.mama, w.ma.horse, w.ma, w.youyong.useful, w.bang.great]
+  groups: [g.mai-mai, g.ma-ma, g.youyong-youyong, g.bang-bang]
   theory: [t.tones, t.syllable]
   source: theory t.tones; grupos de sonido (g.mai-mai, g.ma-ma); matiz x.nuance.yao-you
 - id: l.light-and-changing-tones
@@ -431,8 +431,8 @@ lessons:
     - 'When studying, it helps to hear each word inside a sentence: there the meaning shows by itself.'
   key: [w.ta.he, w.ta.she, w.zai.at]
   examples: [s.ta-bu-piaoliang, s.wo-zai-zheli, s.wo-mingtian-zai-lai, s.ni-shuo-de-hen-hao]
-  entries: [w.ta.he, w.ta.she, w.ta.it, w.zai.at, w.zai.again, w.de, w.de.complement, w.de.adv]
-  groups: [g.tamen-tamen, g.zai-zai, g.de-de, g.shi-try]
+  entries: [w.ta.he, w.ta.she, w.ta.it, w.zai.at, w.zai.again, w.de, w.de.complement, w.de.adv, w.dao.pour]
+  groups: [g.tamen-tamen, g.zai-zai, g.de-de, g.shi-try, g.dao-pour]
   theory: [t.homophones, t.polyphones]
   source: grupos homophone (g.zai-zai, g.de-de, g.shi-try, g.tamen-tamen); tip de 她; theory t.homophones
 - id: l.shi-links-nouns
@@ -515,12 +515,11 @@ lessons:
     - '非常 raises the degree for real; 太…了 says "too much" or celebrates: 太贵了！, 太好了！'
     - 'From less to more: 有点 (and not liked), 很, 非常, 太.'
   key: [w.hen, w.zhen, w.tai]
-  examples: [s.wo-ye-hen-hao, s.tianqi-zhen-hao, s.tai-gui-le, s.tai-hao-le, s.jintian-hen-leng]
+  examples: [s.wo-ye-hen-hao, s.tianqi-zhen-hao, s.tai-gui-le, s.tai-hao-le, s.jintian-hen-leng, s.ni-tai-bang-le]
   entries: [w.hen, w.zhen, w.feichang, w.tai, w.zhende]
   structures: [st.tai-adj-le]
   groups: [g.intensity]
-  source: grupo g.intensity (escala); estructura st.tai-adj-le; nota de 很; matices x.nuance.zhen-hen, hen-tai, xihuan-intensity,
-    zheli-keyi-henhao
+  source: grupo g.intensity (escala); estructura st.tai-adj-le; nota de 很; matices x.nuance.zhen-hen, hen-tai, xihuan-intensity, zheli-keyi-henhao
 - id: l.no-verb-age-date
   unit: u.basic
   section: u.basic.have
@@ -762,11 +761,10 @@ lessons:
     - It is already a question, so it takes no 吗.
     - 'The middle 不 is said unstressed and quickly: shì bu shì.'
     - 'With 有, the negation is 没: 他有没有弟弟？'
-    - The same idea of putting both options together appears in set reactions, such as asking whether something is true or
-      not.
+    - The same idea of putting both options together appears in set reactions, such as asking whether something is true or not.
   key: [w.bu]
   examples: [s.yao-bu-yao-tang, s.ta-piaoliang-bu-piaoliang, s.ta-shi-bu-shi-chenglong, s.ta-you-meiyou-didi]
-  entries: [w.bu, w.meiyou, w.shi]
+  entries: [w.bu, w.meiyou, w.shi, e.zhendejiade]
   structures: [st.adj-bu-adj, st.shi-bu-shi]
   source: estructuras st.adj-bu-adj, st.shi-bu-shi; tema recurrente en sus notas (preguntas que ofrecen las dos opciones)
 - id: l.question-words
@@ -954,9 +952,9 @@ lessons:
     - In a restaurant, 份 is a portion (两份饺子) and 位 is the polite way to count people (两位).
     - When in doubt, 个 will be understood; the specific measure word sounds natural.
   key: [w.ben.book, w.bei.cl]
-  examples: [s.wo-you-liang-ben-shu, s.wo-yao-yi-bei-shui, s.liang-zhi-mao, s.wo-yao-yi-fen-jiaozi, s.liang-wei]
-  entries: [w.ben.book, w.bei.cl, w.zhi.cl, w.zhang.cl, w.jian.cl, w.kuai, w.ke, w.fen.cl, w.wei.cl]
-  groups: [g.classifiers]
+  examples: [s.wo-you-liang-ben-shu, s.wo-yao-yi-bei-shui, s.liang-zhi-mao, s.wo-yao-yi-fen-jiaozi, s.liang-wei, s.wo-yao-yi-pan-jiaozi, s.wo-yao-yi-wan-mifan]
+  entries: [w.ben.book, w.bei.cl, w.zhi.cl, w.zhang.cl, w.jian.cl, w.kuai, w.ke, w.fen.cl, w.wei.cl, w.pan.cl]
+  groups: [g.classifiers, g.food-measures]
   source: grupo g.classifiers; matices x.nuance.yizhimao-xiaomao, ge-fen-jiaozi; tips de 位 y 猫
 - id: l.this-that-which
   unit: u.count
@@ -980,7 +978,7 @@ lessons:
     - '这 alone, "this", takes no measure word: 这是书.'
     - 这个 points to a thing; 这里, to a place. If 个 fits, it is a thing; if 在 fits in front, it is a place.
   key: [w.zhe, w.na.that, w.na.which]
-  examples: [s.wo-yao-zhege, s.ni-yao-na-ge, s.wo-chuan-zhe-jian, s.nage-zui-pianyi]
+  examples: [s.wo-yao-zhege, s.ni-yao-na-ge, s.wo-chuan-zhe-jian, s.nage-zui-pianyi, s.wo-xiang-mai-zhe-liang-ben-shu, s.naxie-shu-duoshao-qian]
   entries: [w.zhe, w.na.that, w.na.which, w.nage, w.zheli, w.zhexie]
   source: matices x.nuance.nage-naben, zhege-zheli, zhe-na; tips de 哪 y 这; comentario de 个
 - id: l.units-no-classifier
@@ -1005,8 +1003,8 @@ lessons:
     - 'At the market you weigh in 斤, half a kilo, and ask the price per unit: 多少钱一斤？'
     - Money in general goes without a measure word (我没有钱); when counting it, with 块.
   key: [w.jin.weight]
-  examples: [s.wo-yao-yi-jin-pingguo, s.wo-yao-san-jin-pingguo, s.wo-liang-tian-qian-qu-le-shangdian, s.shi-kuai-qian]
-  entries: [w.tian, w.nian, w.jin.weight, w.kuai, w.qian]
+  examples: [s.wo-yao-yi-jin-pingguo, s.wo-yao-san-jin-pingguo, s.wo-liang-tian-qian-qu-le-shangdian, s.shi-kuai-qian, s.wo-yi-mi-ba, s.li-zheli-you-san-gongli]
+  entries: [w.tian, w.nian, w.jin.weight, w.kuai, w.qian, w.mi.meter, w.gongli]
   structures: [st.num-jin-n]
   groups: [g.weights]
   source: estructura st.num-jin-n; grupo g.weights (escala); comentarios de 年, 钱 y 斤
@@ -1188,7 +1186,7 @@ lessons:
     - '会 also predicts: 明天会下雨 "it will rain tomorrow".'
     - '知道 is knowing a fact; knowing how to do something is 会: 我会说中文.'
   key: [w.hui.can, w.neng]
-  examples: [s.wo-hui-youyong, s.wo-hui-shuo-zhongwen, s.mingtian-hui-xiayu, s.wo-neng-jinqu-ma]
+  examples: [s.wo-hui-youyong, s.wo-hui-shuo-zhongwen, s.mingtian-hui-xiayu, s.wo-neng-jinqu-ma, s.wo-hui-kaiche-danshi-jintian-bu-neng-kaiche, s.wo-keyi-kaiche-danshi-wo-bu-hui-kaiche]
   entries: [w.hui.can, w.neng, w.zhidao]
   structures: [st.hui-v]
   groups: [g.can]
@@ -1217,8 +1215,8 @@ lessons:
     - '要 can also be "have to", a softer one: 你要小心 compared with 你得小心.'
     - The 得 in 说得很好 is the same character with another reading (de, unstressed) and another role.
   key: [w.keyi, w.dei]
-  examples: [s.keyi-shuaka-ma, s.shi-kuai-keyi-ma, s.wo-dei-mai-xie, s.wo-dei-xian-fuxi-yixia-biji]
-  entries: [w.keyi, w.dei, w.yao, w.neng]
+  examples: [s.keyi-shuaka-ma, s.shi-kuai-keyi-ma, s.wo-dei-mai-xie, s.wo-dei-xian-fuxi-yixia-biji, s.wo-keyi-he-jiu-danshi-bu-yinggai-he]
+  entries: [w.keyi, w.dei, w.yao, w.neng, w.yinggai]
   groups: [g.can]
   source: grupo g.can; matices x.nuance.keyi-neng, yao-dei-xiaoxin, dei-de
 - id: l.know-understand
@@ -1243,7 +1241,7 @@ lessons:
     - '我明白了 "ah, I get it now": it becomes clear all at once.'
     - 'You can know something without understanding it: 我知道这个词，但是我不懂它的意思.'
   key: [w.zhidao, w.dong, w.mingbai]
-  examples: [s.wo-zhidao-zhege-ci-danshi-bu-dong, s.wo-dong-le, s.wo-ting-bu-dong, s.wo-haishi-bu-dong]
+  examples: [s.wo-zhidao-zhege-ci-danshi-bu-dong, s.wo-dong-le, s.wo-ting-bu-dong, s.wo-haishi-bu-dong, s.wo-zhidao-zenme-youyong-danshi-wo-bu-hui-youyong]
   entries: [w.zhidao, w.dong, w.mingbai]
   source: matices x.nuance.zhidao-mingbai, zhidao-dong, mingbai-dong, tingbudong-bumingbai
 - id: l.verb-no-tense
@@ -1533,10 +1531,11 @@ lessons:
     - '再 also postpones: 我到家再看 "I''ll look when I get home".'
     - '在 zài sounds the same and means "be at": compare 我在学习 with 我明天再学习.'
   key: [w.zai.again]
-  examples: [s.wo-mingtian-zai-lai, s.qing-zai-shuo-yi-bian, s.wo-dao-jia-zai-kan, s.ta-you-lai-le]
-  entries: [w.zai.again, w.you.repeat, w.zai.at]
+  examples: [s.wo-mingtian-zai-lai, s.qing-zai-shuo-yi-bian, s.wo-dao-jia-zai-kan, s.ta-you-lai-le, s.women-xiaci-zai-liao, s.women-gaitian-zai-yue-ba]
+  entries: [w.zai.again, w.you.repeat, w.zai.at, w.gaitian]
   groups: [g.zai-zai]
   source: matices x.nuance.zai-you, mingtian-lai-zai-lai; tips de 再 y 又; tema recurrente en sus notas
+  structures: [st.xiaci-zai-v]
 - id: l.hai
   unit: u.time
   section: u.time.adverbs
@@ -1587,9 +1586,10 @@ lessons:
     - 'After a condition, 就 marks the consequence: 如果你喜欢，就买吧.'
     - '那就这个吧 "then this one, in that case": 那就 helps to decide.'
   key: [w.jiu, w.cai.only]
-  examples: [s.ta-shi-dian-cai-lai, s.na-jiu-zhege-ba, s.ruguo-ni-xihuan-jiu-mai-ba]
+  examples: [s.ta-shi-dian-cai-lai, s.na-jiu-zhege-ba, s.ruguo-ni-xihuan-jiu-mai-ba, s.na-wo-jiu-bu-qu-le]
   entries: [w.jiu, w.cai.only, w.ruguo, w.na.then]
   source: tips de 就 y 才; uso de 那 («那就 sirve para decidir»)
+  structures: [st.na-jiu]
 - id: l.xian-zai
   unit: u.time
   section: u.time.adverbs
@@ -1612,8 +1612,8 @@ lessons:
     - '我先回家，然后去超市: with 然后 you chain what follows.'
     - '先 orders actions; to be the first of a group, say 第一个: 我想第一个说.'
   key: [w.xian.first, w.zai.again]
-  examples: [s.xian-xi-shou-zai-chifan, s.wo-xian-fuqian, s.ni-xian-shuo-ba, s.wo-xian-huijia-ranhou-qu-chaoshi, s.wo-xian-kankan]
-  entries: [w.xian.first, w.zai.again, w.ranhou, w.di.ordinal]
+  examples: [s.xian-xi-shou-zai-chifan, s.wo-xian-fuqian, s.ni-xian-shuo-ba, s.wo-xian-huijia-ranhou-qu-chaoshi, s.wo-xian-kankan, s.shei-xian-lai]
+  entries: [w.xian.first, w.zai.again, w.ranhou, w.di.ordinal, e.diyige]
   source: frases con 先; uso de 然后; tema recurrente en sus notas (先 frente a 第一个)
 - id: l.de-before-noun
   unit: u.de
@@ -1750,8 +1750,8 @@ lessons:
     - '最 goes before the adjective or the verb, never at the end: 最便宜, 我最喜欢中国菜.'
     - 最好的 is "the best"; 最好 + verb, "it would be best to…".
   key: [w.bi, w.zui]
-  examples: [s.ta-bi-wo-gao, s.nage-zui-pianyi, s.wo-zui-xihuan-zhongguo-cai, s.ni-shi-zuihao-de]
-  entries: [w.bi, w.zui, w.zuihao]
+  examples: [s.ta-bi-wo-gao, s.nage-zui-pianyi, s.wo-zui-xihuan-zhongguo-cai, s.ni-shi-zuihao-de, s.wo-xihuan-chi-rou-tebie-shi-niurou]
+  entries: [w.bi, w.zui, w.zuihao, w.tebie]
   structures: [st.bi, st.zui]
   source: estructuras st.bi, st.zui; matiz x.nuance.zuihao-two
 - id: l.yiyang
@@ -1804,11 +1804,10 @@ lessons:
     - 'To ask for a better one in a shop: 大一点的, 便宜一点的.'
     - '一下 is "a little" of an action: 等一下.'
   key: [w.yidian, w.youdian]
-  examples: [s.youdian-gui, s.jintian-youdian-leng, s.zhege-gui-yidian, s.gei-wo-yidian-shui, s.qing-shuo-man-yidian]
-  entries: [w.yidian, w.youdian, w.yixia]
+  examples: [s.youdian-gui, s.jintian-youdian-leng, s.zhege-gui-yidian, s.gei-wo-yidian-shui, s.qing-shuo-man-yidian, s.lai-yidiandian-shui]
+  entries: [w.yidian, w.youdian, w.yixia, w.yidiandian, w.dian.bit]
   structures: [st.adj-yidian-de]
-  source: estructura st.adj-yidian-de; matices x.nuance.youdian-yidian, yidian-youdian, shao-yidian; tip de 一点 (tres yi);
-    tema recurrente
+  source: estructura st.adj-yidian-de; matices x.nuance.youdian-yidian, yidian-youdian, shao-yidian; tip de 一点 (tres yi); tema recurrente
 - id: l.geng-duo
   unit: u.compare
   section: u.compare.degree
@@ -1939,7 +1938,7 @@ lessons:
     - 'The person goes before: 跟他见面; or the simple verb is used: 帮我.'
     - 'They can be opened up to insert something: 帮个忙 "lend a hand".'
   key: [w.jianmian, w.bangmang]
-  examples: [s.women-mingtian-jianmian-ba, s.women-zai-nali-jianmian, s.ni-keyi-bang-wo-ma, s.wo-mei-chifan]
+  examples: [s.women-mingtian-jianmian-ba, s.women-zai-nali-jianmian, s.ni-keyi-bang-wo-ma, s.wo-mei-chifan, s.wo-mingtian-gen-pengyou-jianmian]
   entries: [w.jianmian, w.bangmang, w.bang, w.chifan, w.shuijiao]
   structures: [st.gen-jianmian]
   groups: [g.bang]
@@ -1966,7 +1965,7 @@ lessons:
     - 'It softens a request: 请你看一下.'
     - 一下 goes right after the verb; 一点 is "a little" of quantity.
   key: [w.yixia]
-  examples: [s.ni-deng-yixia, s.wo-kankan, s.rang-wo-xiangxiang, s.wo-keyi-shi-yixia-ma, s.qing-ni-kan-yixia]
+  examples: [s.ni-deng-yixia, s.wo-kankan, s.rang-wo-xiangxiang, s.wo-keyi-shi-yixia-ma, s.qing-ni-kan-yixia, s.wo-qu-yixia-xishoujian]
   entries: [w.yixia, w.kankan, w.shi.try]
   structures: [st.v-yixia]
   source: estructura st.v-yixia; matiz x.nuance.kankan-kan-yixia; comentarios de 看看, 想 y 试
@@ -2071,10 +2070,11 @@ lessons:
     - 好啊！ "sure, great", with enthusiasm; 好的, agreement and neutral.
     - With no particle, the same sentence sounds curt.
   key: [w.ba.particle]
-  examples: [s.women-chuqu-ba, s.ni-zuo-ba, s.wo-bang-ni-ba, s.hao-a-mingtian-jian, s.qu-nali-a]
+  examples: [s.women-chuqu-ba, s.ni-zuo-ba, s.wo-bang-ni-ba, s.hao-a-mingtian-jian, s.qu-nali-a, s.na-hao-ba]
   entries: [w.ba.particle, w.a.particle, e.haode]
   groups: [g.ba-ne.look]
   source: comentarios de 吧 (tres usos); matiz x.nuance.haoa-haode
+  cards: [x.nuance.ba-tone]
 - id: l.ask-offer
   unit: u.link
   section: u.link.tact
@@ -2123,8 +2123,8 @@ lessons:
     - To ask a stranger, 请问; for a small inconvenience, 不好意思.
     - 你说得对 "you're right" to agree with what was said.
   key: [w.dui, e.bukeqi, e.meiguanxi]
-  examples: [s.xiexie-bukeqi, s.duibuqi-meiguanxi, s.haode-xiexie, s.ni-shuo-de-dui]
-  entries: [w.dui, e.shide, e.haode, e.bukeqi, e.meiguanxi, e.meiwenti, e.qingwen, e.buhaoyisi]
+  examples: [s.xiexie-bukeqi, s.duibuqi-meiguanxi, s.haode-xiexie, s.ni-shuo-de-dui, s.ni-mingtian-buyong-gongzuo-duiba]
+  entries: [w.dui, e.shide, e.haode, e.bukeqi, e.meiguanxi, e.meiwenti, e.qingwen, e.buhaoyisi, e.duiba, e.duia]
   groups: [g.replies, g.yes-forms, g.excuse]
   source: grupos g.replies, g.yes-forms, g.excuse; matiz x.nuance.replies; tips de 是的 y 麻烦
 - id: l.greet-address
@@ -2284,6 +2284,34 @@ lessons:
   groups: [g.qing-qing.look]
   theory: [t.phonosemantic, t.radical, t.pictogram, t.phonetic-series]
   source: theory t.phonosemantic, t.radical, t.pictogram; matices x.nuance.radical-forms, qing-three, pictograms
+- id: l.na-then
+  unit: u.link
+  section: u.link.tact
+  order: 8
+  title:
+    es: '那 al empezar: «pues, entonces»'
+    en: '那 at the start: "well, then"'
+  one_line:
+    es: Al principio de la frase, 那 reacciona a lo que acabas de oír.
+    en: At the start of a sentence, 那 reacts to what you just heard.
+  body:
+    es:
+    - '那 suele ser «ese, aquel». Al empezar la frase cambia de oficio: «pues, entonces».'
+    - 'Reacciona a lo que acaba de decir el otro: 我不吃肉。那你吃面条吧 «no como carne; pues come fideos».'
+    - 'Con 就 detrás del sujeto saca la consecuencia: 那我就不去了 «pues entonces no voy».'
+    - 'Fórmulas que salen solas: 那好吧 «pues vale», 那怎么办？ «¿y ahora qué hacemos?».'
+    - '对了 también abre la frase, pero para sacar algo nuevo: «por cierto».'
+    en:
+    - '那 usually means "that". At the start of a sentence it changes job: "well, then".'
+    - 'It reacts to what the other person just said: 我不吃肉。那你吃面条吧 "I don''t eat meat; then have noodles".'
+    - 'With 就 after the subject it draws the consequence: 那我就不去了 "then I won''t go".'
+    - 'Ready-made phrases: 那好吧 "well, OK then", 那怎么办？ "so what do we do now?".'
+    - '对了 also opens a sentence, but to bring up something new: "by the way".'
+  key: [w.na.then]
+  examples: [s.na-hao-ba, s.na-zenme-ban, s.na-wo-jiu-bu-qu-le, s.na-ni-chi-miantiao-ba]
+  entries: [w.na.then, w.jiu, e.duile]
+  structures: [st.na-jiu]
+  source: chat del 25 y del 30 de noviembre (lote 020); matiz x.nuance.na-duile; estructura st.na-jiu
 gaps:
 - key: 把
   coverage: none

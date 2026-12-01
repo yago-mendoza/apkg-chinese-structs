@@ -572,10 +572,11 @@ entries:
     kind: word
     hanzi: 约
     pinyin: yuē
-    meaning: {es: 'quedar, citarse (con alguien)', en: 'to arrange to meet'}
-    source: {origin: class, batch: 019-2026-11-24-charla-cotidiana-y-reacciones, file: 'wa-2026-11-24-0000.md (curso reconstruido pp. 3-12)', date: '2026-11-24'}
+    meaning: {es: 'quedar, citarse (con alguien)', en: to arrange to meet}
+    source: {origin: class, batch: 019-2026-11-24-charla-cotidiana-y-reacciones, file: wa-2026-11-24-0000.md (curso reconstruido pp. 3-12), date: '2026-11-24'}
     comments:
-      - {by: agent, date: '2026-11-24', kind: usage, private: false, text: '约 es quedar para verse: 下次再约 «ya quedamos otro día», 约朋友吃饭 «quedar con un amigo para comer».'}
+    - {by: agent, date: '2026-11-24', kind: usage, private: false, text: '约 es quedar para verse: 下次再约 «ya quedamos otro día», 约朋友吃饭 «quedar con un amigo para comer».'}
+    - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, text: 'Un hilo 纟 que ata a dos para verse: quedar es atarse a una cita. Suena como 月 «luna», pero alto y plano.', aim: shape}
   - id: e.nine
     use: say
     role: content
@@ -584,7 +585,23 @@ entries:
     pinyin: nǐ ne
     meaning: {es: '¿y tú?', en: 'and you?'}
     level: 1
-    level_reason: 'no está en la lista; de lo más básico para devolver la pregunta, 你 + 呢'
-    source: {origin: class, batch: 019-2026-11-24-charla-cotidiana-y-reacciones, file: 'wa-2026-11-24-0000.md (curso reconstruido pp. 3-12)', date: '2026-11-24'}
+    level_reason: no está en la lista; de lo más básico para devolver la pregunta, 你 + 呢
+    source: {origin: class, batch: 019-2026-11-24-charla-cotidiana-y-reacciones, file: wa-2026-11-24-0000.md (curso reconstruido pp. 3-12), date: '2026-11-24'}
     comments:
-      - {by: agent, date: '2026-11-24', kind: linguistic, private: false, text: 'Palabra a palabra: 你 «tú» + 呢 (partícula que devuelve la pregunta). 我很好，你呢？ «estoy bien, ¿y tú?».'}
+    - {by: agent, date: '2026-11-24', kind: linguistic, private: false, text: 'Palabra a palabra: 你 «tú» + 呢 (partícula que devuelve la pregunta). 我很好，你呢？ «estoy bien, ¿y tú?».'}
+    - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, text: '呢 devuelve la pelota: lo que te han preguntado, ahora para el otro (我很好，你呢).', aim: meaning}
+  - id: w.gaitian
+    use: say
+    role: content
+    kind: word
+    pos: adverbio
+    pos_reason: fuera de la lista del HSK; hace de complemento de tiempo («otro día»)
+    level: 3
+    level_reason: no está en la lista del HSK 3.0; 改 es HSK 3 y la palabra es de charla diaria
+    hanzi: 改天
+    pinyin: gǎitiān
+    meaning: {es: otro día (sin fijar cuál), en: 'another day, some other day'}
+    source: {origin: inbox, batch: 020-2026-12-01-quedar-servir-y-matices, file: wa-2026-11-28-2112.md, date: '2026-11-28'}
+    comments:
+    - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, text: '改 «cambiar» + 天 «día»: cambiar de día. Lo dejas para otro, sin decir cuál.', aim: meaning}
+    - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 改天 deja el día sin fijar; 下次 es «la próxima vez» que toque.}

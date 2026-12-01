@@ -215,19 +215,73 @@ entries:
     pos: clasificador
     hanzi: 瓶
     pinyin: píng
-    meaning: {es: 'botella (clasificador: 一瓶)', en: 'bottle (measure word)'}
-    source: {origin: class, batch: 019-2026-11-24-charla-cotidiana-y-reacciones, file: 'wa-2026-11-24-0000.md (curso reconstruido pp. 3-12)', date: '2026-11-24'}
+    meaning: {es: 'botella (clasificador: 一瓶)', en: bottle (measure word)}
+    source: {origin: class, batch: 019-2026-11-24-charla-cotidiana-y-reacciones, file: wa-2026-11-24-0000.md (curso reconstruido pp. 3-12), date: '2026-11-24'}
     comments:
-      - {by: agent, date: '2026-11-24', kind: usage, private: false, text: '一瓶啤酒 «una botella de cerveza», 两瓶水 «dos botellas de agua». 瓶 es el envase; 杯 es el vaso o la taza.'}
+    - {by: agent, date: '2026-11-24', kind: usage, private: false, text: '一瓶啤酒 «una botella de cerveza», 两瓶水 «dos botellas de agua». 瓶 es el envase; 杯 es el vaso o la taza.'}
+    - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, text: '并, dos que van juntos, al lado de 瓦, el barro cocido: la botella de barro que se comparte.', aim: shape}
   - id: w.wan.cl
     use: say
     role: content
     kind: word
     pos: clasificador
-    pos_reason: 'aquí 碗 es el clasificador «un cuenco de» (一碗面条); la lista lo da antes como sustantivo «cuenco»'
+    pos_reason: aquí 碗 es el clasificador «un cuenco de» (一碗面条); la lista lo da antes como sustantivo «cuenco»
     hanzi: 碗
     pinyin: wǎn
-    meaning: {es: 'cuenco, bol (clasificador: 一碗)', en: 'bowl (measure word)'}
-    source: {origin: class, batch: 019-2026-11-24-charla-cotidiana-y-reacciones, file: 'wa-2026-11-24-0000.md (curso reconstruido pp. 3-12)', date: '2026-11-24'}
+    meaning: {es: 'cuenco, bol (clasificador: 一碗)', en: bowl (measure word)}
+    source: {origin: class, batch: 019-2026-11-24-charla-cotidiana-y-reacciones, file: wa-2026-11-24-0000.md (curso reconstruido pp. 3-12), date: '2026-11-24'}
     comments:
-      - {by: agent, date: '2026-11-24', kind: usage, private: false, text: '一碗面条 «un cuenco de fideos», 一碗米饭 «un bol de arroz». 碗 es el recipiente de la comida; para platos servidos, 份.'}
+    - {by: agent, date: '2026-11-24', kind: usage, private: false, text: '一碗面条 «un cuenco de fideos», 一碗米饭 «un bol de arroz». 碗 es el recipiente de la comida; para platos servidos, 份.'}
+    - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, text: '石 «piedra» a un lado y, al otro, una curva bajo techo: un cuenco hondo y curvo.', aim: shape}
+  - id: w.pan.cl
+    use: say
+    role: content
+    kind: word
+    pos: clasificador
+    pos_reason: aquí cuenta platos de comida (一盘饺子), no el plato como objeto
+    hanzi: 盘
+    pinyin: pán
+    meaning: {es: 'plato de (clasificador: 一盘饺子)', en: plate of (measure word)}
+    connection:
+      kind: sound
+      with: [般]
+      text: 'Lleva 舟 arriba, como 般 de 一般: de ahí le viene el sonido (pán, bān).'
+    source: {origin: inbox, batch: 020-2026-12-01-quedar-servir-y-matices, file: wa-2026-11-27-1224.md, date: '2026-11-27'}
+    comments:
+    - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, text: 'Abajo, 皿, un recipiente; encima, 舟, una barca: un plato llano y ancho como una barca.', aim: shape}
+    - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '杯, 碗 y 盘 cuentan lo que cabe dentro: 一盘饺子 «un plato de jiaozi». 个 cuenta piezas: 一个饺子.'}
+  - id: w.dao.pour
+    use: say
+    role: content
+    kind: word
+    hanzi: 倒
+    pinyin: dào
+    accept_pinyin_mismatch: 'polífono: al servir es dào «echar»; pypinyin da dǎo «caerse»'
+    tts: dao 4
+    meaning: {es: 'echar, servir (un líquido)', en: to pour}
+    source: {origin: inbox, batch: 020-2026-12-01-quedar-servir-y-matices, file: wa-2026-11-27-1224.md, date: '2026-11-27'}
+    comments:
+    - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, text: 'Una persona 亻 junto a 到 «llegar»: llega con la jarra y te echa el agua.', aim: shape}
+    - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 'Suena igual que 到 «llegar»: 给我倒点水 «échame un poco de agua» frente a 我到了 «ya he llegado».'}
+  - id: g.food-measures
+    kind: group
+    basis: set
+    title: 杯, 碗, 盘 y 份
+    explanation: '杯, 碗 y 盘 cuentan lo que cabe en el recipiente; 份, una ración, venga como venga. 个 cuenta piezas sueltas: 一个饺子.'
+    members:
+    - {ref: w.bei.cl, cue: 'lo que se bebe en vaso: 一杯水'}
+    - {ref: w.wan.cl, cue: 'hondo: 一碗米饭'}
+    - {ref: w.pan.cl, cue: 'en plato llano: 一盘饺子'}
+    - {ref: w.fen.cl, cue: 'venga como venga: 一份饺子'}
+    source: {origin: inbox, batch: 020-2026-12-01-quedar-servir-y-matices, file: wa-2026-11-27-1224.md, date: '2026-11-27'}
+    comments: []
+  - id: g.dao-pour
+    kind: group
+    basis: homophone
+    title: 到 y 倒
+    explanation: 'Suenan igual, dào: 到 «llegar» lleva 至 a la izquierda; 倒 «echar», una persona 亻.'
+    members:
+    - {ref: w.dao.reach, cue: '至 a la izquierda: 我到了'}
+    - {ref: w.dao.pour, cue: '亻 a la izquierda: 倒水'}
+    source: {origin: inbox, batch: 020-2026-12-01-quedar-servir-y-matices, file: wa-2026-11-27-1224.md, date: '2026-11-27'}
+    comments: []

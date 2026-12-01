@@ -327,3 +327,55 @@ exercises:
     prompt: {text: 'Escucha: ¿cuál de estas es?', audio: true}
     answer: {hanzi: 边, pinyin: biān, meaning: lado (detrás de una dirección)}
     comments: []
+  - id: x.dictation.li.from
+    added: 2026-12-01
+    lang: es
+    type: listen
+    targets: [w.li.from]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: li2, hanzi: 离, pinyin: lí, meaning: estar a (tal distancia) de}
+    comments: []
+  - id: x.cloze.li.from
+    added: 2026-12-01
+    lang: es
+    type: cloze
+    sentence: s.li-zheli-yuan-ma
+    gap: w.li.from
+    targets: [w.li.from]
+    context: [w.zheli, w.yuan.far, w.ma]
+    skills: [production, pinyin]
+    prompt: {text: 'Completa en pinyin: «¿Está lejos de aquí?»'}
+    answer: {typed: li2, hanzi: 离, pinyin: lí, meaning: estar a (tal distancia) de}
+    comments: []
+  - id: x.read.li.from
+    added: 2026-12-01
+    lang: es
+    type: read
+    targets: [w.li.from]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 离}
+    answer: {hanzi: 离, pinyin: lí, meaning: estar a (tal distancia) de}
+    comments: []
+  - id: x.produce.li-zheli-yuan-ma
+    added: 2026-12-01
+    lang: es
+    type: produce
+    sentence: s.li-zheli-yuan-ma
+    targets: [s.li-zheli-yuan-ma]
+    context: [w.li.from, w.zheli, w.yuan.far, w.ma]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «¿Está lejos de aquí?»'}
+    answer: {meaning: '¿Está lejos de aquí?'}
+    comments: []
+  - id: x.listen.li-zheli-you-san-gongli
+    added: 2026-12-01
+    lang: es
+    type: listen
+    sentence: s.li-zheli-you-san-gongli
+    targets: [s.li-zheli-you-san-gongli]
+    context: [w.li.from, w.zheli, w.you.have, w.num.san, w.gongli]
+    skills: [listening, comprehension]
+    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
+    answer: {meaning: Está a tres kilómetros de aquí.}
+    comments: []

@@ -453,7 +453,9 @@ exercises:
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: '¿Me lo pone para llevar? (lo que ha sobrado)'}
-    comments: []
+    comments:
+    - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 'En 打包, 打 no es «golpear»: es hacer la acción de 包 «envolver»: empaquetar.'}
+    - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '打 hace de verbo comodín: 打电话 «llamar», 打篮球 «jugar al baloncesto».'}
   - id: x.produce.keyi-dabao-ma
     added: 2026-11-11
     lang: es
@@ -728,7 +730,9 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «¿Para tomar aquí o para llevar?»'}
     answer: {meaning: '¿Para tomar aquí o para llevar?'}
-    comments: []
+    comments:
+    - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '还是 es la «o» de las preguntas: ¿aquí o para llevar?'}
+    - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '或者 es la «o» de lo que afirmas: 喝茶或者咖啡都行 «té o café, me da igual».'}
   - id: x.produce.bu-dabao-zai-zheli-chi
     added: 2026-11-11
     lang: es
@@ -864,7 +868,9 @@ exercises:
     prompt: {text: 'Dilo en chino, en voz alta: «¿Algo más?»'}
     answer: {meaning: '¿Algo más?'}
     comments:
-      - {by: agent, date: '2026-11-23', kind: note, private: false, text: 'El camarero también dice 还要点什么吗？ «¿quieren pedir algo más?».'}
+    - {by: agent, date: '2026-11-23', kind: note, private: false, text: 'El camarero también dice 还要点什么吗？ «¿quieren pedir algo más?».'}
+    - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '还 añade: «¿algo más, además de lo que llevas?».'}
+    - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 'Sin 还, 要别的吗？ es «¿otra cosa?», en lugar de esta.'}
   - id: x.produce.duile-zai-lai-yi-bei-shui
     added: 2026-11-11
     lang: es
@@ -908,7 +914,9 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «¿Qué carne es esta?»'}
     answer: {meaning: '¿Qué carne es esta?'}
-    comments: []
+    comments:
+    - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '什么 + 肉: «¿qué tipo de carne?». Es la forma natural de preguntarlo.'}
+    - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '这个肉是什么？ también se entiende, pero pregunta «¿qué es esta carne?» y suena menos natural.'}
   - id: x.produce.na-zhege-ne
     added: 2026-11-11
     lang: es
@@ -1477,4 +1485,180 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «Vuelva otra vez.»'}
     answer: {meaning: Vuelva otra vez.}
+    comments: []
+  - id: x.nuance.hai-yao-biede
+    added: '2026-12-01'
+    lang: es
+    type: nuance
+    targets: [w.hai.also, w.biede]
+    reveal: [s.hai-yao-biede-ma, s.ni-yao-biede-ma, s.hai-yao-ma]
+    skills: [comprehension, discrimination]
+    prompt: {text: '还要别的吗？, 你要别的吗？ y 还要吗？: ¿qué te preguntan?'}
+    answer: {meaning: '还要别的吗: ¿algo más? 要别的吗: ¿otra cosa? 还要吗: ¿más de lo mismo?'}
+    comments:
+    - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '还 añade: además de lo que ya llevas.'}
+    - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '别的 es «otra cosa», distinta de esta.'}
+  - id: x.nuance.ge-pan-jiaozi
+    added: '2026-12-01'
+    lang: es
+    type: nuance
+    targets: [w.pan.cl, w.ge]
+    reveal: [s.wo-yao-yi-pan-jiaozi, s.wo-yao-yi-ge-baozi]
+    skills: [comprehension, discrimination]
+    prompt: {text: '一个饺子 y 一盘饺子: ¿qué te traen?'}
+    answer: {meaning: 'Con 个, un jiaozi suelto. Con 盘, un plato lleno.'}
+    comments:
+    - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '杯, 碗 y 盘 cuentan lo que cabe en el recipiente; 个 cuenta piezas.'}
+    - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '份 es una ración, venga en plato o en cuenco: 一份饺子.'}
+  - id: x.dictation.pan.cl
+    added: 2026-12-01
+    lang: es
+    type: listen
+    targets: [w.pan.cl]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: pan2, hanzi: 盘, pinyin: pán, meaning: 'plato de (clasificador: 一盘饺子)'}
+    comments: []
+  - id: x.produce.pan.cl
+    added: 2026-12-01
+    lang: es
+    type: produce
+    targets: [w.pan.cl]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «plato de (clasificador: 一盘饺子)»? Escribe el pinyin.'}
+    answer: {typed: pan2, hanzi: 盘, pinyin: pán, meaning: 'plato de (clasificador: 一盘饺子)'}
+    comments: []
+  - id: x.read.pan.cl
+    added: 2026-12-01
+    lang: es
+    type: read
+    targets: [w.pan.cl]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 盘}
+    answer: {hanzi: 盘, pinyin: pán, meaning: 'plato de (clasificador: 一盘饺子)'}
+    comments: []
+  - id: x.contrast.dao.pour
+    added: 2026-12-01
+    lang: es
+    type: contrast
+    group: g.dao-pour
+    targets: [w.dao.pour]
+    skills: [reading, discrimination]
+    prompt: {text: '¿Cuál es dào, «echar, servir (un líquido)»?'}
+    answer: {hanzi: 倒, pinyin: dào, meaning: 'echar, servir (un líquido)'}
+    comments: []
+  - id: x.dictation.dao.pour
+    added: 2026-12-01
+    lang: es
+    type: listen
+    targets: [w.dao.pour]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: dao4, hanzi: 倒, pinyin: dào, meaning: 'echar, servir (un líquido)'}
+    comments: []
+  - id: x.produce.dao.pour
+    added: 2026-12-01
+    lang: es
+    type: produce
+    targets: [w.dao.pour]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «echar, servir (un líquido)»? Escribe el pinyin.'}
+    answer: {typed: dao4, hanzi: 倒, pinyin: dào, meaning: 'echar, servir (un líquido)'}
+    comments: []
+  - id: x.read.dao.pour
+    added: 2026-12-01
+    lang: es
+    type: read
+    targets: [w.dao.pour]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 倒}
+    answer: {hanzi: 倒, pinyin: dào, meaning: 'echar, servir (un líquido)'}
+    comments: []
+  - id: x.produce.lai-yidiandian-shui
+    added: 2026-12-01
+    lang: es
+    type: produce
+    sentence: s.lai-yidiandian-shui
+    targets: [s.lai-yidiandian-shui]
+    context: [w.lai.order, w.yidiandian, w.shui]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Ponme un poquito de agua.»'}
+    answer: {meaning: Ponme un poquito de agua.}
+    comments: []
+  - id: x.produce.zai-lai-dian-shui
+    added: 2026-12-01
+    lang: es
+    type: produce
+    sentence: s.zai-lai-dian-shui
+    targets: [s.zai-lai-dian-shui]
+    context: [w.zai.again, w.lai.order, w.dian.bit, w.shui]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Ponme un poco más de agua.»'}
+    answer: {meaning: Ponme un poco más de agua.}
+    comments: []
+  - id: x.produce.shao-dao-yidian-shui
+    added: 2026-12-01
+    lang: es
+    type: produce
+    sentence: s.shao-dao-yidian-shui
+    targets: [s.shao-dao-yidian-shui]
+    context: [w.shao, w.dao.pour, w.yidian, w.shui]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Echa un poco menos de agua.»'}
+    answer: {meaning: Echa un poco menos de agua.}
+    comments: []
+  - id: x.produce.gei-wo-dao-dian-shui
+    added: 2026-12-01
+    lang: es
+    type: produce
+    sentence: s.gei-wo-dao-dian-shui
+    targets: [s.gei-wo-dao-dian-shui]
+    context: [w.gei.to, w.wo, w.dao.pour, w.dian.bit, w.shui]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Échame un poco de agua.»'}
+    answer: {meaning: Échame un poco de agua.}
+    comments: []
+  - id: x.produce.zai-gei-wo-na-ge-beizi-ba
+    added: 2026-12-01
+    lang: es
+    type: produce
+    sentence: s.zai-gei-wo-na-ge-beizi-ba
+    targets: [s.zai-gei-wo-na-ge-beizi-ba]
+    context: [w.zai.again, w.gei.to, w.wo, w.na.take, w.ge, w.beizi, w.ba.particle]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Tráeme otro vaso, por favor.»'}
+    answer: {meaning: 'Tráeme otro vaso, por favor.'}
+    comments: []
+  - id: x.produce.hai-yao-ma
+    added: 2026-12-01
+    lang: es
+    type: produce
+    sentence: s.hai-yao-ma
+    targets: [s.hai-yao-ma]
+    context: [w.hai.also, w.yao, w.ma]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «¿Quieres más?»'}
+    answer: {meaning: '¿Quieres más?'}
+    comments: []
+  - id: x.produce.xiaci-wo-maidan
+    added: 2026-12-01
+    lang: es
+    type: produce
+    sentence: s.xiaci-wo-maidan
+    targets: [s.xiaci-wo-maidan]
+    context: [w.xiaci, w.wo, w.maidan]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «La próxima vez pago yo.»'}
+    answer: {meaning: La próxima vez pago yo.}
+    comments: []
+  - id: x.contrast.pan.cl
+    added: '2026-12-01'
+    lang: es
+    type: contrast
+    group: g.food-measures
+    reveal: [s.wo-yao-yi-pan-jiaozi]
+    targets: [w.pan.cl]
+    skills: [reading, discrimination]
+    prompt: {text: '¿Cuál es pán, «plato de (clasificador: 一盘饺子)»?'}
+    answer: {hanzi: 盘, pinyin: pán, meaning: 'plato de (clasificador: 一盘饺子)'}
     comments: []

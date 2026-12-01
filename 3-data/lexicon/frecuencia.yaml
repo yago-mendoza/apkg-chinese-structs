@@ -1,0 +1,143 @@
+# Diccionario · Frecuencia y costumbres. Esquema: 3-data/README.md
+
+entries:
+  - id: w.youshihou
+    use: say
+    role: content
+    kind: word
+    hanzi: 有时候
+    pinyin: yǒushíhou
+    meaning: {es: a veces, en: sometimes}
+    source: {origin: inbox, batch: 010-2026-10-11-construir-numeros-y-movimiento, file: review-009-2026-10-10-situaciones-huecos-y-contrastes.md, date: '2026-10-11'}
+    comments:
+      - {by: agent, kind: linguistic, private: false, date: '2026-10-11', text: 'Palabra a palabra: 有 «hay» + 时候 «momentos»: «hay veces que». Va delante del verbo o al principio: 我有时候很累 «a veces estoy muy cansado». Más corto, 有时.'}
+    accept_pinyin_mismatch: '候 va en tono neutro: yǒushíhou'
+  - id: w.changchang
+    use: say
+    role: function
+    kind: word
+    hanzi: 常常
+    pinyin: chángcháng
+    meaning: {es: a menudo, en: often}
+    source: {origin: review, batch: 012-2026-10-19-querer-poder-y-matices, file: review-011-2026-10-16-clase-primero-edad-y-opiniones.md, date: '2026-10-19'}
+    comments:
+      - {by: agent, kind: linguistic, private: false, date: '2026-10-19', text: 'Va delante del verbo: 我常常喝茶 «tomo té a menudo». Más que 有时候 «a veces».'}
+      - {by: agent, kind: linguistic, private: false, date: '2026-10-19', text: 'No confundir con 尝尝 chángchang «probar un poco» [HSK 5], que repite el verbo 尝 «probar».'}
+      - {by: agent, kind: linguistic, private: false, date: '2026-10-21', text: '常 solo también vale: 我常去这里. Para negar, 不常, mejor que 不常常: 我不常喝咖啡.'}
+      - {by: agent, date: '2026-11-06', kind: linguistic, private: false, text: 'No confundir con 尝尝 chángchang [HSK 5] «probar (comida)»: suena casi igual. 常常 es «a menudo»: 我常常说中文.'}
+  - id: w.mei.each
+    use: say
+    use_reason: 'HSK 3, pero 每天 y 每个 se dicen a diario desde el principio'
+    role: function
+    kind: word
+    hanzi: 每
+    pinyin: měi
+    meaning: {es: cada, en: every}
+    source: {origin: review, batch: 012-2026-10-19-querer-poder-y-matices, file: review-011-2026-10-16-clase-primero-edad-y-opiniones.md, date: '2026-10-19'}
+    comments:
+      - {by: agent, kind: linguistic, private: false, date: '2026-10-19', text: 'Va delante de lo que se repite, y casi siempre con 都 detrás: 我每天都学习 «estudio todos los días».'}
+  - id: w.chang.often
+    use: say
+    role: function
+    kind: word
+    hanzi: 常
+    pinyin: cháng
+    meaning: {es: 'a menudo, soler', en: 'often, usually'}
+    source: {origin: review, batch: 013-2026-10-23-pagar-opinar-y-contrastes, file: review-012-2026-10-19-querer-poder-y-matices.md, date: '2026-10-21'}
+    comments:
+      - {by: agent, kind: linguistic, private: false, date: '2026-10-23', text: 'Lo mismo que 常常: 我常去这里 «suelo venir aquí». Para negar, 不常, mejor que 不常常: 我不常喝咖啡.'}
+      - {by: yago, aim: shape, kind: mnemonic, private: false, date: '2026-10-21', text: 'Dos señores mayores con rulos, sentados siempre en el mismo sitio: los viejos son animales de costumbres.', original: '常 (cháng) te recuerda a dos señores viejos con rulos, siempre sentados en el mismo sitio'}
+  - id: w.zongshi
+    use: say
+    role: function
+    kind: word
+    hanzi: 总是
+    pinyin: zǒngshì
+    meaning: {es: siempre, en: always}
+    source: {origin: attic, batch: 012-2026-10-19-querer-poder-y-matices, file: 'review-011-2026-10-16-clase-primero-edad-y-opiniones.md', date: '2026-10-19', rescued: 014-2026-10-26-duplicados-diagramas-y-recuadros}
+    comments:
+      - {by: agent, kind: linguistic, private: false, date: '2026-10-19', text: '我总是喝茶 «siempre tomo té»: más que 常常 «a menudo». Va delante del verbo o del adjetivo: 他总是很忙.'}
+  - id: g.frequency
+    kind: group
+    basis: set
+    title: 'Cuántas veces: 有时候, 常常 y 总是'
+    explanation: 'Van delante del verbo, de menos a más. Para «no a menudo», 不常.'
+    members:
+      - {ref: w.youshihou, cue: '有 «hay» + 时候: hay veces'}
+      - {ref: w.changchang, cue: '常 repetido; 常 solo dice lo mismo'}
+      - {ref: w.zongshi, cue: 'el máximo, sin excepción'}
+    scale:
+      - {ref: w.youshihou, label: 'a veces'}
+      - {ref: w.changchang, label: 'a menudo'}
+      - {ref: w.zongshi, label: 'siempre'}
+    source: {origin: review, batch: 014-2026-10-26-duplicados-diagramas-y-recuadros, file: review-013-2026-10-23-pagar-opinar-y-contrastes.md, date: '2026-10-26'}
+    comments: []
+  - id: w.jingchang
+    use: say
+    role: content
+    kind: word
+    hanzi: 经常
+    pinyin: jīngcháng
+    meaning: {es: a menudo, en: often}
+    source: {origin: review, batch: 016-2026-11-06-improvisar-y-la-clase-del-6, file: review-015-2026-10-31-volver-a-casa-y-para-entender.md, date: '2026-11-06'}
+    comments:
+      - {by: agent, date: '2026-11-06', kind: linguistic, private: false, text: 'Como 常常 «a menudo»; 经常 se oye un poco más en preguntas: 你经常去吗？.'}
+  - id: w.youshi
+    use: hear
+    use_reason: 'para decir ya está 有时候, que es lo mismo'
+    role: content
+    kind: word
+    hanzi: 有时
+    pinyin: yǒushí
+    meaning: {es: a veces, en: sometimes}
+    relations: [w.youshihou]
+    source: {origin: gaps, batch: 017-2026-11-11-pedir-en-el-restaurante, file: 'propuesta del agente: HSK 1 por frecuencia (review 016)', date: '2026-11-11'}
+    comments:
+      - {by: agent, date: '2026-11-11', kind: linguistic, private: false, text: 'Igual que 有时候, más corto. Repetido para alternar: 有时…，有时… «unas veces…, otras…».'}
+  - id: w.meitian
+    use: say
+    role: content
+    kind: word
+    pos: sustantivo
+    pos_reason: 每天 es un sustantivo de tiempo (como 今天); funciona de complemento temporal delante del verbo
+    hanzi: 每天
+    pinyin: měitiān
+    meaning: {es: 'todos los días, cada día', en: every day}
+    level: 1
+    level_reason: no está en la lista; 每 y 天 son HSK 1 y es de lo más usado al hablar de la rutina
+    source: {origin: class, batch: 019-2026-11-24-charla-cotidiana-y-reacciones, file: wa-2026-11-24-0000.md (curso reconstruido pp. 3-12), date: '2026-11-24'}
+    comments:
+    - {by: agent, date: '2026-11-24', kind: linguistic, private: false, text: '每 «cada» + 天 «día»: todos los días. Va delante del verbo: 我每天学中文 «estudio chino todos los días».'}
+    - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, text: '每 «cada» + 天 «día»: cada día. 每 lleva 母 «madre», la que está ahí cada día.', aim: meaning}
+  - id: w.pingshi
+    use: say
+    role: content
+    kind: word
+    hanzi: 平时
+    pinyin: píngshí
+    meaning: {es: 'normalmente, de ordinario', en: 'normally, usually'}
+    source: {origin: class, batch: 019-2026-11-24-charla-cotidiana-y-reacciones, file: wa-2026-11-24-0000.md (curso reconstruido pp. 3-12), date: '2026-11-24'}
+    comments:
+    - {by: agent, date: '2026-11-24', kind: linguistic, private: false, text: '平时 mira a lo habitual, a las circunstancias normales: 我平时在家工作 «normalmente trabajo en casa».'}
+    - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, text: '平 «llano» + 时 «tiempo»: el tiempo llano, sin sobresaltos: lo de diario.', aim: meaning}
+  - id: w.yiban.ordinary
+    use: say
+    role: content
+    kind: word
+    hanzi: 一般
+    pinyin: yìbān
+    meaning: {es: 'normal, regular', en: 'ordinary, so-so'}
+    source: {origin: review, batch: 013-2026-10-23-pagar-opinar-y-contrastes, file: review-012-2026-10-19-querer-poder-y-matices.md, date: '2026-10-21'}
+    accept_cards: 'dos matices pedidos en el chat: #B7FRT y su pareja 平时 / 一般 (lote 020)'
+    comments:
+    - {by: agent, kind: linguistic, private: false, date: '2026-10-23', text: 'Para dar una opinión tibia: 我觉得一般 «me parece normalito». Más suave que 不太好 «no muy bien».'}
+  - id: g.yiban-yiban
+    kind: group
+    basis: soundalike
+    title: 一般 yìbān y 一半 yíbàn
+    explanation: 'Las mismas sílabas con los tonos al revés: 一般 «normal» baja y queda plano; 一半 «la mitad» sube y cae.'
+    members:
+      - {ref: w.yiban.ordinary, cue: 'baja y luego plano'}
+      - {ref: w.yiban, cue: 'sube y luego cae'}
+    source: {origin: review, batch: 013-2026-10-23-pagar-opinar-y-contrastes, file: review-012-2026-10-19-querer-poder-y-matices.md, date: '2026-10-23'}
+    comments: []

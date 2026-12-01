@@ -837,3 +837,159 @@ sentences:
       - {text: 。}
     translation: {es: 'Vuelva otra vez.', en: 'Come again next time.'}
     source: {origin: class, batch: 019-2026-11-24-charla-cotidiana-y-reacciones, file: 'wa-2026-11-24-0000.md (curso reconstruido pp. 3-12)', date: '2026-11-24'}
+  - id: s.lai-dian-shui
+    use: hear
+    kind: example
+    listen: false
+    listen_reason: 'ejemplo sin tarjeta propia (`cards-for-formulas-only`): sale en el reverso de sus palabras y en la web'
+    segments:
+    - {text: 来, ref: w.lai.order, pinyin: lái}
+    - {text: 点, ref: w.dian.bit, pinyin: diǎn}
+    - {text: 水, ref: w.shui, pinyin: shuǐ}
+    - {text: 。}
+    translation: {es: Ponme un poco de agua., en: 'Some water, please.'}
+    source: {origin: inbox, batch: 020-2026-12-01-quedar-servir-y-matices, file: wa-2026-11-27-1224.md, date: '2026-11-27'}
+  - id: s.lai-yidian-shui
+    use: hear
+    kind: example
+    listen: false
+    listen_reason: 'ejemplo sin tarjeta propia (`cards-for-formulas-only`): sale en el reverso de sus palabras y en la web'
+    segments:
+    - {text: 来, ref: w.lai.order, pinyin: lái}
+    - {text: 一点, ref: w.yidian, pinyin: yìdiǎn, sandhi: true}
+    - {text: 水, ref: w.shui, pinyin: shuǐ}
+    - {text: 。}
+    translation: {es: Ponme un poco de agua., en: 'Some water, please.'}
+    source: {origin: inbox, batch: 020-2026-12-01-quedar-servir-y-matices, file: wa-2026-11-27-1224.md, date: '2026-11-27'}
+  - id: s.lai-yidiandian-shui
+    use: say
+    kind: formula
+    segments:
+    - {text: 来, ref: w.lai.order, pinyin: lái}
+    - {text: 一点点, ref: w.yidiandian, pinyin: yìdiǎndiǎn, sandhi: true}
+    - {text: 水, ref: w.shui, pinyin: shuǐ}
+    - {text: 。}
+    translation: {es: Ponme un poquito de agua., en: 'Just a tiny bit of water, please.'}
+    source: {origin: inbox, batch: 020-2026-12-01-quedar-servir-y-matices, file: wa-2026-11-27-1224.md, date: '2026-11-27'}
+  - id: s.zai-lai-dian-shui
+    use: say
+    kind: formula
+    segments:
+    - {text: 再, ref: w.zai.again, pinyin: zài}
+    - {text: 来, ref: w.lai.order, pinyin: lái}
+    - {text: 点, ref: w.dian.bit, pinyin: diǎn}
+    - {text: 水, ref: w.shui, pinyin: shuǐ}
+    - {text: 。}
+    translation: {es: Ponme un poco más de agua., en: 'A bit more water, please.'}
+    source: {origin: inbox, batch: 020-2026-12-01-quedar-servir-y-matices, file: wa-2026-11-27-1224.md, date: '2026-11-27'}
+  - id: s.duo-lai-dian-shui
+    use: hear
+    kind: example
+    listen: false
+    listen_reason: 'ejemplo sin tarjeta propia (`cards-for-formulas-only`): sale en el reverso de sus palabras y en la web'
+    segments:
+    - {text: 多, ref: w.duo, pinyin: duō}
+    - {text: 来, ref: w.lai.order, pinyin: lái}
+    - {text: 点, ref: w.dian.bit, pinyin: diǎn}
+    - {text: 水, ref: w.shui, pinyin: shuǐ}
+    - {text: 。}
+    translation: {es: Ponme más cantidad de agua., en: 'A bigger amount of water, please.'}
+    source: {origin: inbox, batch: 020-2026-12-01-quedar-servir-y-matices, file: wa-2026-11-27-1224.md, date: '2026-11-27'}
+  - id: s.shao-dao-yidian-shui
+    use: say
+    kind: formula
+    segments:
+    - {text: 少, ref: w.shao, pinyin: shǎo}
+    - {text: 倒, ref: w.dao.pour, pinyin: dào}
+    - {text: 一点, ref: w.yidian, pinyin: yìdiǎn, sandhi: true}
+    - {text: 水, ref: w.shui, pinyin: shuǐ}
+    - {text: 。}
+    translation: {es: Echa un poco menos de agua., en: Pour a little less water.}
+    source: {origin: inbox, batch: 020-2026-12-01-quedar-servir-y-matices, file: wa-2026-11-27-1224.md, date: '2026-11-27'}
+  - id: s.gei-wo-dao-dian-shui
+    use: say
+    kind: formula
+    segments:
+    - {text: 给, ref: w.gei.to, pinyin: gěi}
+    - {text: 我, ref: w.wo, pinyin: wǒ}
+    - {text: 倒, ref: w.dao.pour, pinyin: dào}
+    - {text: 点, ref: w.dian.bit, pinyin: diǎn}
+    - {text: 水, ref: w.shui, pinyin: shuǐ}
+    - {text: 。}
+    translation: {es: Échame un poco de agua., en: Pour me some water.}
+    source: {origin: inbox, batch: 020-2026-12-01-quedar-servir-y-matices, file: wa-2026-11-27-1224.md, date: '2026-11-27'}
+  - id: s.zai-gei-wo-na-ge-beizi-ba
+    use: say
+    kind: formula
+    segments:
+    - {text: 再, ref: w.zai.again, pinyin: zài}
+    - {text: 给, ref: w.gei.to, pinyin: gěi}
+    - {text: 我, ref: w.wo, pinyin: wǒ}
+    - {text: 拿, ref: w.na.take, pinyin: ná}
+    - {text: 个, ref: w.ge, pinyin: ge}
+    - {text: 杯子, ref: w.beizi, pinyin: bēizi}
+    - {text: 吧, ref: w.ba.particle, pinyin: ba}
+    - {text: 。}
+    translation: {es: 'Tráeme otro vaso, por favor.', en: 'Could you bring me another glass?'}
+    source: {origin: inbox, batch: 020-2026-12-01-quedar-servir-y-matices, file: wa-2026-11-26-2150.md, date: '2026-11-26'}
+  - id: s.wo-yao-yi-pan-jiaozi
+    use: hear
+    kind: example
+    listen: false
+    listen_reason: 'ejemplo sin tarjeta propia (`cards-for-formulas-only`): sale en el reverso de sus palabras y en la web'
+    segments:
+    - {text: 我, ref: w.wo, pinyin: wǒ}
+    - {text: 要, ref: w.yao, pinyin: yào}
+    - {text: 一, ref: w.num.yi, pinyin: yì, sandhi: true}
+    - {text: 盘, ref: w.pan.cl, pinyin: pán}
+    - {text: 饺子, ref: w.jiaozi, pinyin: jiǎozi}
+    - {text: 。}
+    translation: {es: Quiero un plato de jiaozi., en: I'd like a plate of dumplings.}
+    source: {origin: inbox, batch: 020-2026-12-01-quedar-servir-y-matices, file: wa-2026-11-27-1224.md, date: '2026-11-27'}
+  - id: s.wo-yao-yi-wan-mifan
+    use: hear
+    kind: example
+    listen: false
+    listen_reason: 'ejemplo sin tarjeta propia (`cards-for-formulas-only`): sale en el reverso de sus palabras y en la web'
+    segments:
+    - {text: 我, ref: w.wo, pinyin: wǒ}
+    - {text: 要, ref: w.yao, pinyin: yào}
+    - {text: 一, ref: w.num.yi, pinyin: yì, sandhi: true}
+    - {text: 碗, ref: w.wan.cl, pinyin: wǎn}
+    - {text: 米饭, ref: w.mifan, pinyin: mǐfàn}
+    - {text: 。}
+    translation: {es: Quiero un cuenco de arroz., en: I'd like a bowl of rice.}
+    source: {origin: inbox, batch: 020-2026-12-01-quedar-servir-y-matices, file: wa-2026-11-25-0422.md, date: '2026-11-25'}
+  - id: s.hai-yao-ma
+    use: say
+    kind: formula
+    segments:
+    - {text: 还, ref: w.hai.also, pinyin: hái}
+    - {text: 要, ref: w.yao, pinyin: yào}
+    - {text: 吗, ref: w.ma, pinyin: ma}
+    - {text: ？}
+    translation: {es: '¿Quieres más?', en: 'Do you want more?'}
+    source: {origin: inbox, batch: 020-2026-12-01-quedar-servir-y-matices, file: wa-2026-11-30-0129.md, date: '2026-11-30'}
+  - id: s.ni-yao-biede-ma
+    use: hear
+    kind: example
+    listen: false
+    listen_reason: 'ejemplo sin tarjeta propia (`cards-for-formulas-only`): sale en el reverso de sus palabras y en la web'
+    segments:
+    - {text: 你, ref: w.ni, pinyin: nǐ}
+    - {text: 要, ref: w.yao, pinyin: yào}
+    - {text: 别的, ref: w.biede, pinyin: biéde}
+    - {text: 吗, ref: w.ma, pinyin: ma}
+    - {text: ？}
+    translation: {es: '¿Quieres otra cosa?', en: 'Do you want something else?'}
+    source: {origin: inbox, batch: 020-2026-12-01-quedar-servir-y-matices, file: wa-2026-11-30-0129.md, date: '2026-11-30'}
+  - id: s.xiaci-wo-maidan
+    use: say
+    kind: formula
+    segments:
+    - {text: 下次, ref: w.xiaci, pinyin: xiàcì}
+    - {text: 我, ref: w.wo, pinyin: wǒ}
+    - {text: 买单, ref: w.maidan, pinyin: mǎidān}
+    - {text: 。}
+    translation: {es: La próxima vez pago yo., en: Next time it's on me.}
+    source: {origin: inbox, batch: 020-2026-12-01-quedar-servir-y-matices, file: wa-2026-11-30-0449.md, date: '2026-11-30'}

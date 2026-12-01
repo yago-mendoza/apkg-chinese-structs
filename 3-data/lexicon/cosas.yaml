@@ -311,15 +311,16 @@ entries:
     comments:
       - {by: agent, kind: linguistic, private: false, date: '2026-10-09', text: '为 wèi «para, por» + 什么 «qué»: «¿por qué?». 为 suelto: 我为你高兴 «me alegro por ti».'}
   - id: w.zheme
-    use: hear
+    use: say
     role: function
     kind: word
     hanzi: 这么
-    pinyin: 'zhème'
+    pinyin: zhème
     meaning: {es: 'tan, así de', en: 'so, this (much)'}
     source: {origin: inbox, batch: 003-2026-10-01-comer-dinero-y-contrastes, file: sin-fecha_pegado-en-el-chat-2.md, date: '2026-10-01'}
     comments:
-      - {by: agent, kind: linguistic, private: false, date: '2026-10-01', text: 'Delante de un adjetivo: 你为什么这么高？ «¿por qué eres tan alto?».'}
+    - {by: agent, kind: linguistic, private: false, date: '2026-10-01', text: 'Delante de un adjetivo: 你为什么这么高？ «¿por qué eres tan alto?».'}
+    - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, text: '这 «esto» + 么: «así de esto», tan. 这么贵！ «¡tan caro!».', aim: meaning}
   - id: g.lai-qu-jin
     kind: group
     basis: set
@@ -924,4 +925,14 @@ entries:
     pinyin: dòngzuò
     meaning: {es: 'movimiento, gesto', en: 'movement, action'}
     source: {origin: gaps, batch: 017-2026-11-11-pedir-en-el-restaurante, file: 'propuesta del agente: HSK 1 por frecuencia (review 016)', date: '2026-11-11'}
+    comments: []
+  - id: g.zhe-zai
+    kind: group
+    basis: visual
+    title: 这 y 在
+    explanation: 'Los dos llevan una cruz: en 这, la X de 文 sobre el camino 辶; en 在, la cruz de 土, la tierra.'
+    members:
+    - {ref: w.zhe, cue: 'el camino 辶 por debajo, y la X de 文 encima'}
+    - {ref: w.zai.at, cue: 'sin camino: la cruz de 土 abajo a la derecha'}
+    source: {origin: inbox, batch: 020-2026-12-01-quedar-servir-y-matices, file: wa-2026-11-27-1529.md, date: '2026-11-27'}
     comments: []

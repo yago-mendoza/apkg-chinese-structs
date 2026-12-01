@@ -1438,8 +1438,11 @@ exercises:
     targets: [w.qingchu, w.nianqing, w.qing]
     skills: [comprehension, discrimination]
     prompt: {text: 'qīng en 清楚 y en 年轻, qǐng en 请: ¿qué pieza lleva cada hanzi?'}
-    answer: {meaning: '清: agua 氵 y 青, «claro». 轻: coche 车, «ligero» (joven, en 年轻). 请: palabra 讠 y 青, «por favor».'}
-    comments: []
+    answer: {meaning: '清: agua 氵. 轻: carro 车. 请: palabra 讠. Los tres suenan qing por 青.'}
+    comments:
+    - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '清楚 «claro»: 清 es agua limpia (氵 + 青); 楚 se usa aquí por su sonido.'}
+    - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '年轻 «joven»: 轻 es «ligero», con 车: un carro ligero.'}
+    - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '请 «por favor»: 讠, la palabra amable, y 青 que le da el sonido.'}
   - id: x.nuance.kending-yiding
     added: '2026-11-23'
     lang: es
@@ -1554,4 +1557,130 @@ exercises:
     skills: [comprehension, discrimination]
     prompt: {text: '还要别的吗？ y 还要一点吗？: ¿qué te ofrecen en cada una?'}
     answer: {meaning: 'Con 别的, otra cosa distinta (otro plato). Con 一点, más de lo mismo (más arroz).'}
+    comments: []
+  - id: x.nuance.dian-yidian-yidiandian
+    added: '2026-12-01'
+    lang: es
+    type: nuance
+    targets: [w.yidian, w.yidiandian]
+    reveal: [s.lai-dian-shui, s.lai-yidian-shui, s.lai-yidiandian-shui]
+    skills: [comprehension, discrimination]
+    prompt: {text: '来点水, 来一点水 y 来一点点水: ¿cuánta agua?'}
+    answer: {meaning: 'Las dos primeras, lo mismo: un poco. 一点点: un poquito.'}
+    comments:
+    - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '点 es 一点 sin el 一: hablando rápido, se cae.'}
+    - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 'Repetir el 点 achica: 一点点 es menos que 一点.'}
+  - id: x.nuance.shuo-liao-gaosu
+    added: '2026-12-01'
+    lang: es
+    type: nuance
+    targets: [w.liao, w.shuo, w.gaosu]
+    reveal: [s.ni-xiang-shuo-shenme, s.ni-xiang-liao-shenme, s.ni-xiang-gaosu-wo-shenme]
+    skills: [comprehension, discrimination]
+    prompt: {text: '你想说什么？, 你想聊什么？ y 你想告诉我什么？: ¿qué cambia?'}
+    answer: {meaning: '说: qué quieres decir. 聊: de qué quieres charlar. 告诉我: qué quieres contarme.'}
+    comments:
+    - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '聊 lleva el tema detrás: 聊什么, 聊人生. 聊天 es la actividad, sin tema.'}
+    - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '告诉 siempre lleva a quién: 告诉我, 告诉他.'}
+  - id: x.dictation.yidiandian
+    added: 2026-12-01
+    lang: es
+    type: listen
+    targets: [w.yidiandian]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: yi1 dian3 dian3, hanzi: 一点点, pinyin: yīdiǎndiǎn, meaning: 'un poquito, muy poco'}
+    comments: []
+  - id: x.produce.yidiandian
+    added: 2026-12-01
+    lang: es
+    type: produce
+    targets: [w.yidiandian]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «un poquito, muy poco»? Escribe el pinyin.'}
+    answer: {typed: yi1 dian3 dian3, hanzi: 一点点, pinyin: yīdiǎndiǎn, meaning: 'un poquito, muy poco'}
+    comments: []
+  - id: x.read.yidiandian
+    added: 2026-12-01
+    lang: es
+    type: read
+    targets: [w.yidiandian]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 一点点}
+    answer: {hanzi: 一点点, pinyin: yīdiǎndiǎn, meaning: 'un poquito, muy poco'}
+    comments: []
+  - id: x.tones.yidiandian
+    added: 2026-12-01
+    lang: es
+    type: tones
+    targets: [w.yidiandian]
+    skills: [tones, pinyin]
+    refs: [p.third-tone-sandhi]
+    prompt: {text: 'Escribe el tono de cada sílaba (1–4, 5 = neutro).', hanzi: 一点点, pinyin: yi dian dian}
+    answer: {typed: '133', hanzi: 一点点, pinyin: yīdiǎndiǎn, meaning: 'un poquito, muy poco'}
+    comments: []
+  - id: x.dictation.liao
+    added: 2026-12-01
+    lang: es
+    type: listen
+    targets: [w.liao]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: liao2, hanzi: 聊, pinyin: liáo, meaning: charlar (de algo)}
+    comments: []
+  - id: x.produce.liao
+    added: 2026-12-01
+    lang: es
+    type: produce
+    targets: [w.liao]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «charlar (de algo)»? Escribe el pinyin.'}
+    answer: {typed: liao2, hanzi: 聊, pinyin: liáo, meaning: charlar (de algo)}
+    comments: []
+  - id: x.read.liao
+    added: 2026-12-01
+    lang: es
+    type: read
+    targets: [w.liao]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 聊}
+    answer: {hanzi: 聊, pinyin: liáo, meaning: charlar (de algo)}
+    comments: []
+  - id: x.dictation.dasheng
+    added: 2026-12-01
+    lang: es
+    type: listen
+    targets: [w.dasheng]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: da4 sheng1, hanzi: 大声, pinyin: dàshēng, meaning: 'en voz alta, alto'}
+    comments: []
+  - id: x.produce.dasheng
+    added: 2026-12-01
+    lang: es
+    type: produce
+    targets: [w.dasheng]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «en voz alta, alto»? Escribe el pinyin.'}
+    answer: {typed: da4 sheng1, hanzi: 大声, pinyin: dàshēng, meaning: 'en voz alta, alto'}
+    comments: []
+  - id: x.read.dasheng
+    added: 2026-12-01
+    lang: es
+    type: read
+    targets: [w.dasheng]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 大声}
+    answer: {hanzi: 大声, pinyin: dàshēng, meaning: 'en voz alta, alto'}
+    comments: []
+  - id: x.produce.qing-dasheng-yidian
+    added: 2026-12-01
+    lang: es
+    type: produce
+    sentence: s.qing-dasheng-yidian
+    targets: [s.qing-dasheng-yidian]
+    context: [w.qing, w.dasheng, w.yidian]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Más alto, por favor.»'}
+    answer: {meaning: 'Más alto, por favor.'}
     comments: []

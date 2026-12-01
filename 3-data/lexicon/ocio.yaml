@@ -206,10 +206,11 @@ entries:
     kind: word
     hanzi: 踢
     pinyin: tī
-    meaning: {es: 'dar una patada; jugar (al fútbol)', en: 'to kick; to play (football)'}
-    source: {origin: class, batch: 019-2026-11-24-charla-cotidiana-y-reacciones, file: 'wa-2026-11-24-0000.md (curso reconstruido pp. 3-12)', date: '2026-11-24'}
+    meaning: {es: dar una patada; jugar (al fútbol), en: to kick; to play (football)}
+    source: {origin: class, batch: 019-2026-11-24-charla-cotidiana-y-reacciones, file: wa-2026-11-24-0000.md (curso reconstruido pp. 3-12), date: '2026-11-24'}
     comments:
-      - {by: agent, date: '2026-11-24', kind: usage, private: false, text: 'Al fútbol se «da patadas»: 踢足球. Al baloncesto o al tenis se «golpea con la mano»: 打篮球, 打网球. El chino no tiene un «jugar» único para los deportes.'}
+    - {by: agent, date: '2026-11-24', kind: usage, private: false, text: 'Al fútbol se «da patadas»: 踢足球. Al baloncesto o al tenis se «golpea con la mano»: 打篮球, 打网球. El chino no tiene un «jugar» único para los deportes.'}
+    - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, text: '足 «pie» a la izquierda: con el pie. Por eso 踢足球 y no 打足球.', aim: shape}
   - id: w.jianshenfang
     use: say
     role: content
@@ -217,9 +218,20 @@ entries:
     pos: sustantivo
     hanzi: 健身房
     pinyin: jiànshēnfáng
-    meaning: {es: 'gimnasio', en: 'gym'}
+    meaning: {es: gimnasio, en: gym}
     level: 2
-    level_reason: 'no está en la lista; 健身 (hacer ejercicio) + 房 «sala», y vas al gimnasio a menudo'
-    source: {origin: class, batch: 019-2026-11-24-charla-cotidiana-y-reacciones, file: 'wa-2026-11-24-0000.md (curso reconstruido pp. 3-12)', date: '2026-11-24'}
+    level_reason: no está en la lista; 健身 (hacer ejercicio) + 房 «sala», y vas al gimnasio a menudo
+    source: {origin: class, batch: 019-2026-11-24-charla-cotidiana-y-reacciones, file: wa-2026-11-24-0000.md (curso reconstruido pp. 3-12), date: '2026-11-24'}
     comments:
-      - {by: agent, date: '2026-11-24', kind: linguistic, private: false, text: '健身 «hacer ejercicio» + 房 «sala, cuarto»: el gimnasio. 我去健身房 «voy al gimnasio».'}
+    - {by: agent, date: '2026-11-24', kind: linguistic, private: false, text: '健身 «hacer ejercicio» + 房 «sala, cuarto»: el gimnasio. 我去健身房 «voy al gimnasio».'}
+    - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, text: '健 «sano» + 身 «cuerpo» + 房 «sala»: la sala para tener el cuerpo sano.', aim: meaning}
+  - id: g.youyong-youyong
+    kind: group
+    basis: soundalike
+    title: 有用 y 游泳
+    explanation: 'Las mismas sílabas con los tonos al revés: yǒuyòng «útil», yóuyǒng «nadar».'
+    members:
+    - {ref: w.youyong.useful, cue: 'baja y luego cae: 很有用'}
+    - {ref: w.youyong, cue: 'sube y luego baja: 去游泳'}
+    source: {origin: inbox, batch: 020-2026-12-01-quedar-servir-y-matices, file: wa-2026-11-29-1235.md, date: '2026-11-29'}
+    comments: []

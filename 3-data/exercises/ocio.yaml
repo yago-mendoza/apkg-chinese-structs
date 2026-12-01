@@ -600,7 +600,9 @@ exercises:
     skills: [comprehension, discrimination]
     prompt: {text: '踢 y 打: ¿con cuál «se juega» al fútbol y con cuál al baloncesto?'}
     answer: {meaning: '踢 es «dar patadas»: 踢足球. 打 es «golpear con la mano»: 打篮球, 打网球. El chino no tiene un «jugar» único para los deportes.'}
-    comments: []
+    reveal: [s.wo-xihuan-ti-zuqiu, s.women-qu-da-lanqiu-ba]
+    comments:
+    - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '踢 lleva 足 «pie»: con el pie. 打 es golpear con la mano o con la raqueta.'}
   - id: x.dictation.ti
     added: 2026-11-24
     lang: es
@@ -708,4 +710,36 @@ exercises:
     prompt: {text: '¿Cómo suena este hanzi? Escribe la sílaba con su tono.', hanzi: 健}
     answer: {typed: jian4, hanzi: 健, pinyin: jiàn, meaning: 'Sale en 健身 jiànshēn «hacer ejercicio, ir al gimnasio», 健身房 jiànshēnfáng
         «gimnasio».'}
+    comments: []
+  - id: x.contrast.youyong
+    added: 2026-12-01
+    lang: es
+    type: contrast
+    group: g.youyong-youyong
+    targets: [w.youyong]
+    skills: [listening, tones, discrimination]
+    prompt: {text: 'Escucha: ¿cuál de estas es?', audio: true}
+    answer: {hanzi: 游泳, pinyin: yóuyǒng, meaning: nadar}
+    comments: []
+  - id: x.produce.wo-jintian-xiawu-yao-qu-youyong
+    added: 2026-12-01
+    lang: es
+    type: produce
+    sentence: s.wo-jintian-xiawu-yao-qu-youyong
+    targets: [s.wo-jintian-xiawu-yao-qu-youyong]
+    context: [w.wo, w.jintian, w.xiawu, w.yao, w.qu, w.youyong]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Esta tarde voy a ir a nadar.»'}
+    answer: {meaning: Esta tarde voy a ir a nadar.}
+    comments: []
+  - id: x.produce.women-qu-da-lanqiu-ba
+    added: 2026-12-01
+    lang: es
+    type: produce
+    sentence: s.women-qu-da-lanqiu-ba
+    targets: [s.women-qu-da-lanqiu-ba]
+    context: [w.women, w.qu, w.da.play, w.lanqiu, w.ba.particle]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Vamos a jugar al baloncesto.»'}
+    answer: {meaning: Vamos a jugar al baloncesto.}
     comments: []

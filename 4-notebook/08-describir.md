@@ -22,7 +22,6 @@
 - ✅🃏 大 dà [ta˥˩] · grande · _adjetivo_ · Es una persona con los brazos abiertos: el gesto de «así de grande».
 - ✅🃏 太 tài [tʰaɪ˥˩] · demasiado; muy (en 太好了) · _adverbio_
 - ✅🃏 天 tiān [tʰjɛn˥] · día; cielo · _sustantivo_ · Aparece en 明天 míngtiān «mañana» y 天气 tiānqì «el tiempo».
-- ✅🃏 累 lèi [leɪ˥˩] · cansado · _adjetivo_
 - ✅🃏 腿 tuǐ [tʰweɪ˧˩˧] · pierna · _sustantivo_ · 月 a la izquierda es «carne» (partes del cuerpo), como en 胖. 你的腿好长啊！ es un piropo. · El mismo 月 «carne» está en 脸 «cara» [HSK 2], 脚 «pie» [HSK 2] y 脑 «cerebro», el de 电脑 «ordenador».
 - ✅🃏 长 cháng · largo · _adjetivo_ · Leído zhǎng es otro sentido, «crecer» [HSK 2]. Aquí, cháng: 好长 «qué largo».
 - ✅🃏 比 bǐ [pi˧˩˧] · que (para comparar) · _preposición_ · A 比 B + adjetivo, sin 很: 他比我高 «es más alto que yo».
@@ -50,7 +49,6 @@
 - ✅🃏 一样 yíyàng [i˧˥ jɑŋ˥˩] · igual, lo mismo · _partícula_ · Palabra a palabra: 一 «uno» + 样 «forma»: «de una misma forma». 我们一样大 «tenemos la misma edad».
 - ✅🃏 重要 zhòngyào [ʈʂʊŋ˥˩ jɑʊ˥˩] · importante · _adjetivo_ · Palabra a palabra: 重 «pesado» + 要 «necesario»: lo que pesa. 这个很重要 «esto es muy importante».
 - ✅🃏 不错 búcuò [pu˧˥ tsʰwɔ˥˩] · nada mal, bastante bien · _adjetivo_ · Palabra a palabra: 不 «no» + 错 «equivocado»: «nada mal», que en chino es un elogio de verdad. 我觉得不错 «me parece bien».
-- ✅🃏 一般 yìbān [i˥˩ pan˥] · normal, regular · _adjetivo_ · Para dar una opinión tibia: 我觉得一般 «me parece normalito». Más suave que 不太好 «no muy bien».
 - ✅🃏 有点 yǒudiǎn [joʊ˧˩˧ tjɛn˧˩˧] · un poco (algo negativo) · _adverbio_ · Va delante del adjetivo y casi siempre es una queja: 有点贵 «es un poco caro», 有点冷 «hace un poco de frío». Con 一点 detrás se compara: 贵一点 «un poco más caro».
 - ✅🃏 小 xiǎo [ɕjɑʊ˧˩˧] · pequeño · _adjetivo_
 - ✅🃏 新 xīn [ɕin˥] · nuevo · _adjetivo_
@@ -59,11 +57,10 @@
 - ✅🃏 坏 huài [xwaɪ˥˩] · malo; estropeado, roto · _adjetivo_ · Con 了, que algo se ha estropeado: 我的手机坏了 «se me ha roto el móvil».
 - ✅🃏 一定 yídìng [i˧˥ tiŋ˥˩] · seguro, sin falta · _adverbio_ · Delante del verbo: 我一定来 «vengo seguro». 你一定要来！ «¡tienes que venir sin falta!». · Bajo un techo 宀, todo está fijo en su sitio: 一定, «seguro, sin falta». · 不一定 «no necesariamente, depende»: la respuesta prudente. 他一定很累 «seguro que está cansado». · 💡 我一定来 es «vengo seguro». Para «me encargo yo»: 我来 + verbo (我来付钱 «pago yo») o, más tranquilizador, 我会处理的 «descuida, me encargo».
 - ✅🃏 笑 xiào [ɕjɑʊ˥˩] · reír, sonreír · _verbo_
-- ✅🃏 更 gèng [kɤŋ˥˩] · más (todavía) · _adverbio_ · 更 + adjetivo o verbo: «aún más». 更多 «más cantidad»: 我想学习更多知识 «quiero aprender más cosas».
+- ✅🃏 更 gèng [kɤŋ˥˩] · más (todavía) · _adverbio_ · 更 + adjetivo o verbo: «aún más». 更多 «más cantidad»: 我想学习更多知识 «quiero aprender más cosas». · Es 更 + 多, igual que 更好 es 更 + 好: 更贵 «más caro», 更多的人 «más gente».
 - ✅🃏 有的 yǒude [joʊ˧˩˧ tɤ] · algunos, unos (… otros) · _pronombre_ · Casi siempre de dos en dos: 有的人喜欢茶，有的人喜欢咖啡 «a unos les gusta el té y a otros el café».
-- ✅🃏 病 bìng [piŋ˥˩] · enfermedad; enfermar · _sustantivo_ · 他病了 «se ha puesto enfermo»: con 了, porque es un cambio. También 生病.
 - ✅🃏 重 zhòng [ʈʂʊŋ˥˩] · pesado · _adjetivo_ · El mismo 重 de 重要 «importante»: lo que pesa.
-- ✅🃏 惨 cǎn [tsʰan˧˩˧] · terrible; pobre de ti (qué mala suerte) · _adjetivo_ · En clase: 那你太惨了！ «¡pues pobre de ti!», al contarle algo que te salió mal. · 太惨了！ es una reacción de todos los días: «¡qué mal!, ¡pobre!».
+- ✅🃏 有用 yǒuyòng [joʊ˧˩˧ jʊŋ˥˩] · útil; servir (de algo) · _adjetivo_ · 有 «tener» + 用 «uso»: que tiene uso. Suena casi como 游泳 «nadar», con los tonos al revés. · Negado, 没有用 «no sirve de nada»: 是没有用的 «es inútil».
 
 ## 大, 太 y 天
 
@@ -152,13 +149,6 @@ Mismo tono y casi la misma sílaba: solo cambia el final, uo frente a ou.
 - 多 duō · uo: acaba con la boca abierta, en o
 - 都 dōu · ou: acaba cerrándose, en u
 
-## 一般 yìbān y 一半 yíbàn
-
-Las mismas sílabas con los tonos al revés: 一般 «normal» baja y queda plano; 一半 «la mitad» sube y cae.
-
-- 一般 yìbān · baja y luego plano
-- 一半 yíbàn · sube y luego cae
-
 ## 小 xiǎo y 笑 xiào
 
 La misma sílaba: 小 se hunde; 笑 cae.
@@ -188,15 +178,6 @@ Riman en -eng; uno sube el grado, el otro es poder.
 
 - 更 gèng · delante de un adjetivo, sube el grado: 更好, 更多
 - 能 néng · delante de un verbo: 我能去, 你能说慢一点吗？
-
-## Contento, feliz, a gusto
-
-Se solapan, pero cada una tiene su situación típica.
-
-- 开心 kāixīn · lo pasas genial ahora (fiesta, amigos)
-- 高兴 gāoxìng · te alegras por algo concreto (una buena noticia, conocer a alguien)
-- 快乐 kuàilè · felicitaciones: 生日快乐, 新年快乐
-- 幸福 xìngfú · tu vida te parece plena (familia, pareja)
 
 ## Frases
 
@@ -298,3 +279,10 @@ Se solapan, pero cada una tiene su situación típica.
 - ✅🃏 这个包很重。 · zhè ge bāo hěn zhòng · Esta bolsa pesa mucho.
 - ✅🃏 医院里有很多病人。 · yīyuàn lǐ yǒu hěn duō bìngrén · En el hospital hay muchos enfermos.
 - ✅🃏 快来！ · kuài lái · ¡Ven rápido!
+- ✅🃏 我喜欢吃肉，特别是牛肉，但是我最喜欢吃鸡肉。 · wǒ xǐhuan chī ròu tèbié shì niúròu dànshì wǒ zuì xǐhuan chī jīròu · Me gusta la carne, sobre todo la ternera, pero la que más me gusta es el pollo.
+- ✅🃏 这个很有用。 · zhè ge hěn yǒuyòng · Esto es muy útil.
+- ✅🃏 没有用。 · méi yǒuyòng · No sirve de nada.
+- ✅🃏 别紧张。 · bié jǐnzhāng · Tranquilo, no te pongas nervioso.
+- ✅ 我一般不看电视。 · wǒ yìbān bú kàn diànshì · Por norma no veo la tele.
+- ✅ 我一般早上喝茶。 · wǒ yìbān zǎoshang hē chá · Por lo general tomo té por la mañana.
+- ✅🃏 这个饭店很一般。 · zhè ge fàndiàn hěn yìbān · Este restaurante es normalito.

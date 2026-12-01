@@ -1015,3 +1015,98 @@ sentences:
       - {text: ！}
     translation: {es: '¡Eres un crack!', en: "You're amazing!"}
     source: {origin: class, batch: 019-2026-11-24-charla-cotidiana-y-reacciones, file: 'wa-2026-11-24-0000.md (curso reconstruido pp. 3-12)', date: '2026-11-24'}
+  - id: s.shenme-dou-xing
+    use: say
+    kind: formula
+    segments:
+    - {text: 什么, ref: w.shenme, pinyin: shénme}
+    - {text: 都, ref: w.dou, pinyin: dōu}
+    - {text: 行, ref: w.xing.ok, pinyin: xíng}
+    - {text: 。}
+    translation: {es: Lo que sea., en: Anything's fine.}
+    source: {origin: inbox, batch: 020-2026-12-01-quedar-servir-y-matices, file: wa-2026-11-27-1656.md, date: '2026-11-27'}
+  - id: s.ni-tai-bang-le
+    use: hear
+    kind: formula
+    segments:
+    - {text: 你, ref: w.ni, pinyin: nǐ}
+    - {text: 太, ref: w.tai, pinyin: tài}
+    - {text: 棒, ref: w.bang.great, pinyin: bàng}
+    - {text: 了, ref: w.le, pinyin: le}
+    - {text: ！}
+    translation: {es: ¡Eres genial!, en: You're awesome!}
+    source: {origin: inbox, batch: 020-2026-12-01-quedar-servir-y-matices, file: wa-2026-11-29-0238.md, date: '2026-11-29'}
+  - id: s.ni-meishi-ba
+    use: say
+    kind: formula
+    segments:
+    - {text: 你, ref: w.ni, pinyin: nǐ}
+    - {text: 没, ref: w.mei, pinyin: méi}
+    - {text: 事, ref: w.shi.matter, pinyin: shì}
+    - {text: 吧, ref: w.ba.particle, pinyin: ba}
+    - {text: ？}
+    translation: {es: '¿Estás bien?', en: 'Are you OK?'}
+    source: {origin: inbox, batch: 020-2026-12-01-quedar-servir-y-matices, file: wa-2026-11-29-0238.md, date: '2026-11-29'}
+  - id: s.ni-mingtian-buyong-gongzuo-duiba
+    use: say
+    kind: formula
+    segments:
+    - {text: 你, ref: w.ni, pinyin: nǐ}
+    - {text: 明天, ref: w.mingtian, pinyin: míngtiān}
+    - {text: 不用, ref: w.buyong, pinyin: búyòng}
+    - {text: 工作, ref: w.gongzuo, pinyin: gōngzuò}
+    - {text: ，}
+    - {text: 对吧, ref: e.duiba, pinyin: duì ba}
+    - {text: ？}
+    translation: {es: 'Mañana no tienes que trabajar, ¿verdad?', en: 'You don''t have to work tomorrow, right?'}
+    source: {origin: inbox, batch: 020-2026-12-01-quedar-servir-y-matices, file: wa-2026-11-25-1617.md, date: '2026-11-25'}
+  - id: s.duia-tai-leng-le
+    use: hear
+    kind: example
+    listen: false
+    listen_reason: 'ejemplo sin tarjeta propia (`cards-for-formulas-only`): sale en el reverso de sus palabras y en la web'
+    segments:
+    - {text: 对啊, ref: e.duia, pinyin: duì a}
+    - {text: ，}
+    - {text: 太, ref: w.tai, pinyin: tài}
+    - {text: 冷, ref: w.leng, pinyin: lěng}
+    - {text: 了, ref: w.le, pinyin: le}
+    - {text: ！}
+    translation: {es: '¡Ya ves, qué frío hace!', en: 'Yeah, it''s so cold!'}
+    source: {origin: inbox, batch: 020-2026-12-01-quedar-servir-y-matices, file: wa-2026-11-25-1617.md, date: '2026-11-25'}
+  - id: s.wo-keyi-he-jiu-danshi-bu-yinggai-he
+    use: hear
+    kind: example
+    listen: false
+    listen_reason: 'ejemplo sin tarjeta propia (`cards-for-formulas-only`): sale en el reverso de sus palabras y en la web'
+    segments:
+    - {text: 我, ref: w.wo, pinyin: wǒ}
+    - {text: 可以, ref: w.keyi, pinyin: kěyǐ}
+    - {text: 喝, ref: w.he.drink, pinyin: hē}
+    - {text: 酒, ref: w.jiu.alcohol, pinyin: jiǔ}
+    - {text: ，}
+    - {text: 但是, ref: w.danshi, pinyin: dànshì}
+    - {text: 我, ref: w.wo, pinyin: wǒ}
+    - {text: 不, ref: w.bu, pinyin: bù}
+    - {text: 应该, ref: w.yinggai, pinyin: yīnggāi}
+    - {text: 喝, ref: w.he.drink, pinyin: hē}
+    - {text: 。}
+    translation: {es: 'Puedo beber alcohol (me dejan), pero no debería.', en: 'I''m allowed to drink, but I shouldn''t.'}
+    source: {origin: inbox, batch: 020-2026-12-01-quedar-servir-y-matices, file: wa-2026-11-25-0013.md, date: '2026-11-25'}
+  - id: s.wo-zhidao-zenme-youyong-danshi-wo-bu-hui-youyong
+    use: hear
+    kind: example
+    segments:
+    - {text: 我, ref: w.wo, pinyin: wǒ}
+    - {text: 知道, ref: w.zhidao, pinyin: zhīdao}
+    - {text: 怎么, ref: w.zenme, pinyin: zěnme}
+    - {text: 游泳, ref: w.youyong, pinyin: yóuyǒng}
+    - {text: ，}
+    - {text: 但是, ref: w.danshi, pinyin: dànshì}
+    - {text: 我, ref: w.wo, pinyin: wǒ}
+    - {text: 不, ref: w.bu, pinyin: bú, sandhi: true}
+    - {text: 会, ref: w.hui.can, pinyin: huì}
+    - {text: 游泳, ref: w.youyong, pinyin: yóuyǒng}
+    - {text: 。}
+    translation: {es: 'Sé cómo se nada, pero no sé nadar.', en: 'I know how swimming works, but I can''t swim.'}
+    source: {origin: inbox, batch: 020-2026-12-01-quedar-servir-y-matices, file: wa-2026-11-25-0013.md, date: '2026-11-25'}

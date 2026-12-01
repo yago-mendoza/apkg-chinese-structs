@@ -3488,7 +3488,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «¿Cómo de grande es China?»'}
     answer: {meaning: '¿Cómo de grande es China?'}
-    comments: []
+    comments:
+    - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '多 + adjetivo pregunta cuánto: 多大 «cómo de grande», 多高, 多远.'}
   - id: x.pair.wen-wen
     added: '2026-10-26'
     lang: es
@@ -3972,3 +3973,18 @@ exercises:
     prompt: {text: '中国有多大？ o 中国很多大？: ¿cuál se dice?', no_audio: [中国很多大？]}
     answer: {meaning: 'Solo 中国有多大？ «¿cómo de grande es China?». 很多大 no existe; para contestar, 中国很大.'}
     comments: []
+  - id: x.cloze.hui.kaiche
+    added: '2026-12-01'
+    lang: es
+    type: cloze
+    sentence: s.wo-keyi-kaiche-danshi-wo-bu-hui-kaiche
+    gap: w.hui.can
+    targets: [w.hui.can]
+    context: [w.keyi, w.kaiche, w.danshi]
+    skills: [production, discrimination]
+    prompt:
+      text: Elige. 我可以开车，但是我不＿开车。 «Me dejan conducir, pero no sé conducir.»
+      options: [会, 能, 可以, 应该]
+    answer: {choice: a, hanzi: 会, pinyin: huì, meaning: '会: saber hacerlo, porque lo aprendiste.'}
+    comments:
+    - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '可以 es el permiso; 会, la habilidad aprendida: 我知道怎么游泳，但是我不会游泳.'}

@@ -55,7 +55,7 @@ Pasos del flujo: los de `docs/design.md`, «Flujo de un lote»: 1 entrada · 2 c
 | `pasted-lists` | Listas de frases pegadas de un asistente | Las naturales y útiles, descompuestas | Entran las naturales y útiles, pero cada una se descompone: si solo recombina lo que el mazo ya tiene, o ya hay un ejemplo que satisface, se descarta. Trabajo arduo, pero hay que hacerlo bien. | 3 | goal «Las clases y la investigación propia» | criterio del agente |
 | `own-sentences` | Una frase suelta del que aprende | Corregirla y meterla | Una frase suya en el chat, sin pregunta ni código. | 3 | goal «Cómo se practican las frases» | criterio del agente |
 | `first-person` | Frases en primera persona | Sí, son de cualquiera | «Soy ingeniero», «voy al gimnasio»: frases de cualquiera, que se quedan mientras no nombren ni identifiquen. | 5 | goal «Cómo se explica un carácter» (nada suyo) | criterio del agente |
-| `reinforce-weak` | Palabras difíciles en las frases nuevas | Solo lo que ya domina | Las frases nuevas se escriben con lo que ya domina, para que lo nuevo sea lo único nuevo. | 7 | goal «Cómo se practican las frases» (reutilizar) | criterio del agente |
+| `reinforce-weak` | Palabras difíciles en las frases nuevas | Sí, una o dos por frase | Cada frase nueva trae una sola palabra nueva y reutiliza una o dos que le cuestan o que ya domina, para no perderlas. | 7 | goal «Cómo se practican las frases» (reutilizar) | criterio del agente |
 
 ## Tipos de tarjeta
 
@@ -75,6 +75,7 @@ Pasos del flujo: los de `docs/design.md`, «Flujo de un lote»: 1 entrada · 2 c
 | id | Título | Valor | Qué hace | Paso | Regla | Lo aplica hoy |
 |---|---|---|---|---|---|---|
 | `examples-on-back` | Ejemplos en el reverso | Tres, y los mismos en los paneles | Tres frases cortas y cotidianas, y los paneles citan esas mismas: coherencia. | 7 | goal «Cómo se practican las frases» (el reverso); design «Integración de lo nuevo» | EXAMPLES_MAX, examples_for; la coherencia con los paneles, criterio (pendiente en código) |
+| `explain-the-new` | Lo raro o nuevo, explicado | sí | Toda tarjeta explica, en un panel, lo raro o nuevo que trae: una palabra con otro sentido, un orden que choca, un 了 que no es pasado. | 7 | goal «Cómo se practican las frases» (el reverso) | criterio del agente |
 | `explanation-panels` | «Para entender» por lote | Uno por cada cosa que lo pida | Cuántos paneles de explicación nuevos escribe cada lote. | 5 | goal «Cómo se le habla» | criterio del agente |
 | `min-help-panels` | Ningún reverso vacío | 2 | Toda tarjeta lleva al menos dos paneles de ayuda; una frase sin paneles propios muestra los de sus palabras más difíciles. | 7 | design «Tarjetas» (ningún reverso vacío) | parcial: `spread_mnemonics` (solo mnemotecnias de otras palabras, hasta `SPREAD_MAX`) |
 | `no-line-diagrams` | Sin diagramas de línea | sí | Ninguna tarjeta dibuja la franja del día, la escala ni el eje de tiempo; lo que aclaraban va en las pistas y en un «Para entender». | 7 | design «Tarjetas» (sin diagramas de línea); goal «Cómo se practican las frases» | **sin aplicar**: `card_fields` dibuja `diagrams_html` (rango 8.6) |

@@ -506,11 +506,14 @@ entries:
     pattern: '{S} + 跟 + {S} + 见面'
     refs: [w.gen, w.jianmian]
     meaning: {en: 'To meet someone: who goes before, with 跟; 见面 already has its object.', es: 'Quedar con alguien: con quién va delante, con 跟; 见面 ya lleva su objeto.'}
-    examples: [s.wo-mingtian-gen-ta-jianmian]
-    contrast: {right: s.wo-mingtian-gen-ta-jianmian, why: {en: '见面 is "see the face": it already has its object, so the person goes before it, with 跟.', es: '见面 es «ver la cara»: ya lleva su objeto, 面, y no admite otro detrás. Con quién va delante: 跟他见面.'}, wrong: 我明天见面他。}
+    examples: [s.wo-mingtian-gen-ta-jianmian, s.wo-mingtian-gen-pengyou-jianmian]
+    contrast:
+      right: s.wo-mingtian-gen-ta-jianmian
+      why: {en: '见面 is "see the face": it already has its object, so the person goes before it, with 跟.', es: '见面 es «ver la cara»: ya lleva su objeto, 面, y no admite otro detrás. Con quién va delante: 跟他见面.'}
+      wrong: 我明天见面他。
     source: {batch: 015-2026-10-31-volver-a-casa-y-para-entender, date: '2026-10-31', file: review-014-2026-10-26-duplicados-diagramas-y-recuadros.md, origin: review}
     comments:
-      - {by: agent, date: '2026-10-31', kind: tip, private: false, text: 'Algunos verbos llevan su objeto dentro: 见面 «ver + cara», 帮忙 «ayudar + ocupación», 吃饭, 睡觉, 唱歌. No admiten otro detrás (见面他 ✗, 帮忙我 ✗), y se pueden abrir para meter algo: 帮个忙 «echar una mano», 吃了饭再走 «come y luego te vas».'}
+    - {by: agent, date: '2026-10-31', kind: tip, private: false, text: 'Algunos verbos llevan su objeto dentro: 见面 «ver + cara», 帮忙 «ayudar + ocupación», 吃饭, 睡觉, 唱歌. No admiten otro detrás (见面他 ✗, 帮忙我 ✗), y se pueden abrir para meter algo: 帮个忙 «echar una mano», 吃了饭再走 «come y luego te vas».'}
   - id: st.gen-yiyang-adj
     kind: structure
     use: say
@@ -606,3 +609,29 @@ entries:
     source: {origin: review, batch: 017-2026-11-11-pedir-en-el-restaurante, file: review-016-2026-11-06-improvisar-y-la-clase-del-6.md, date: '2026-11-11'}
     comments:
       - {by: yago, date: '2026-11-11', kind: tip, private: false, text: 'Cambia el adjetivo y vale para todo: 大一点的, 小一点的, 便宜一点的, 安静一点的.', original: Una estructura que te conviene memorizar especialmente es 我想要 + adjetivo + 一点的 (wǒ xiǎng yào… yìdiǎn de).}
+  - id: st.xiaci-zai-v
+    kind: structure
+    use: say
+    pattern: 下次 + 再 + {V}
+    refs: [w.xiaci, w.zai.again]
+    meaning: {es: 'Dejarlo para otra vez: 下次 dice cuándo y 再 va pegado al verbo.', en: 'Leave it for another time: 下次 says when and 再 sits right before the verb.'}
+    examples: [s.women-xiaci-zai-liao, s.xiaci-zai-shuo-ba]
+    contrast:
+      right: s.women-xiaci-zai-liao
+      wrong: 我们再下次聊。
+      why: {es: 下次 es el cuándo y va delante; 再 va justo delante del verbo., en: 下次 is the when and goes first; 再 goes right before the verb.}
+    source: {origin: inbox, batch: 020-2026-12-01-quedar-servir-y-matices, file: wa-2026-11-28-2112.md, date: '2026-11-28'}
+    comments: []
+  - id: st.na-jiu
+    kind: structure
+    use: say
+    pattern: 那 + {S} + 就 + {Frase}
+    refs: [w.na.then, w.jiu]
+    meaning: {es: '«Pues entonces»: 那 reacciona a lo dicho y 就 trae la consecuencia, detrás del sujeto.', en: 'Well then: 那 reacts to what was said and 就 brings the consequence, after the subject.'}
+    examples: [s.na-wo-jiu-bu-qu-le, s.na-women-jiu-mingtian-jian-ba]
+    contrast:
+      right: s.na-wo-jiu-bu-qu-le
+      wrong: 那就我不去了。
+      why: {es: '就 va detrás del sujeto, pegado al verbo: 那我就….', en: '就 goes after the subject, next to the verb: 那我就….'}
+    source: {origin: inbox, batch: 020-2026-12-01-quedar-servir-y-matices, file: wa-2026-11-25-1617.md, date: '2026-11-25'}
+    comments: []

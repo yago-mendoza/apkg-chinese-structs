@@ -92,8 +92,9 @@ entries:
     meaning: {es: comer (una comida), en: to eat (a meal)}
     source: {origin: inbox, batch: 003-2026-10-01-comer-dinero-y-contrastes, file: sin-fecha_cosas_para_otro_dia.md, date: '2026-10-01'}
     comments:
-      - {by: agent, kind: linguistic, private: false, date: '2026-10-01', text: 'Verbo y objeto, «comer comida»: es la forma normal de decir «comer» cuando no dices qué. 吃饭了吗？ es también un saludo.'}
-      - {by: agent, kind: linguistic, private: false, date: '2026-10-09', text: '吃饭 es comer, la comida en general; 米饭 es el arroz cocido. De alguien que no come nada, como un enfermo, se dice 他不吃东西.'}
+    - {by: agent, kind: linguistic, private: false, date: '2026-10-01', text: 'Verbo y objeto, «comer comida»: es la forma normal de decir «comer» cuando no dices qué. 吃饭了吗？ es también un saludo.'}
+    - {by: agent, kind: linguistic, private: false, date: '2026-10-09', text: '吃饭 es comer, la comida en general; 米饭 es el arroz cocido. De alguien que no come nada, como un enfermo, se dice 他不吃东西.'}
+    - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '吃饭 es verbo y objeto, y se separa: 吃了饭 «haber comido», 吃什么饭？ «¿qué comemos?».'}
   - id: w.fandian
     use: say
     role: content
@@ -152,9 +153,13 @@ entries:
     role: content
     kind: word
     hanzi: 苹果
-    pinyin: 'píngguǒ'
-    meaning: {es: 'manzana', en: 'apple'}
+    pinyin: píngguǒ
+    meaning: {es: manzana, en: apple}
     source: {origin: class, batch: 006-2026-10-06-edad-numeros-y-familia, file: diapositivas 2026-10-06, date: '2026-10-06'}
+    connection:
+      kind: sound
+      with: [平]
+      text: 平 píng le da el sonido a 苹, el mismo de 平时.
     comments: []
   - id: w.yu.fish
     use: say
@@ -433,7 +438,8 @@ entries:
     level_reason: no está en la lista; 面 es HSK 2
     source: {origin: class, batch: 017-2026-11-11-pedir-en-el-restaurante, file: hoja de clase 2026-11-09, date: '2026-11-09'}
     comments:
-      - {by: agent, date: '2026-11-11', kind: linguistic, private: false, text: '面 «harina» + 条 «tira»: tiras de masa. En la carta muchas veces solo 面: 牛肉面 «fideos con ternera».'}
+    - {by: agent, date: '2026-11-11', kind: linguistic, private: false, text: '面 «harina» + 条 «tira»: tiras de masa. En la carta muchas veces solo 面: 牛肉面 «fideos con ternera».'}
+    - {by: yago, date: '2026-11-30', kind: mnemonic, private: false, text: '条 es alguien que anda despacio (夂, arriba) y estira tras de sí la madera de abajo (木): una tira larga, como un fideo.', aim: shape, original: Miantiao Tiao es como un caminar lento quee stira lo de abajo hacia adrlante aue etsa dibujado como si se estirars pues eso}
   - id: w.jiaozi
     use: say
     role: content
@@ -610,12 +616,13 @@ entries:
     pos: adjetivo
     hanzi: 好喝
     pinyin: hǎohē
-    meaning: {es: 'rico (de beber), que sabe bien', en: 'tasty (to drink)'}
+    meaning: {es: 'rico (de beber), que sabe bien', en: tasty (to drink)}
     level: 1
-    level_reason: 'no está en la lista; es el 好吃 de las bebidas, 好 + 喝, ambos HSK 1'
-    source: {origin: class, batch: 019-2026-11-24-charla-cotidiana-y-reacciones, file: 'wa-2026-11-24-0000.md (curso reconstruido pp. 3-12)', date: '2026-11-24'}
+    level_reason: no está en la lista; es el 好吃 de las bebidas, 好 + 喝, ambos HSK 1
+    source: {origin: class, batch: 019-2026-11-24-charla-cotidiana-y-reacciones, file: wa-2026-11-24-0000.md (curso reconstruido pp. 3-12), date: '2026-11-24'}
     comments:
-      - {by: agent, date: '2026-11-24', kind: usage, private: false, text: '好喝 es «rico» para lo que se bebe (好 «bien» + 喝 «beber»): 这个茶很好喝. Para lo que se come, 好吃.'}
+    - {by: agent, date: '2026-11-24', kind: usage, private: false, text: '好喝 es «rico» para lo que se bebe (好 «bien» + 喝 «beber»): 这个茶很好喝. Para lo que se come, 好吃.'}
+    - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, text: '好 «bueno» + 喝 «beber»: bueno de beber. Lo de comer es 好吃.', aim: meaning}
   - id: w.jiu.alcohol
     use: say
     role: content
@@ -623,6 +630,17 @@ entries:
     hanzi: 酒
     pinyin: jiǔ
     meaning: {es: 'alcohol, bebida alcohólica', en: 'alcohol, liquor'}
-    source: {origin: class, batch: 019-2026-11-24-charla-cotidiana-y-reacciones, file: 'wa-2026-11-24-0000.md (curso reconstruido pp. 3-12)', date: '2026-11-24'}
+    source: {origin: class, batch: 019-2026-11-24-charla-cotidiana-y-reacciones, file: wa-2026-11-24-0000.md (curso reconstruido pp. 3-12), date: '2026-11-24'}
     comments:
-      - {by: agent, date: '2026-11-24', kind: linguistic, private: false, text: '酒 es cualquier bebida con alcohol. 喝酒 «beber alcohol», 啤酒 «cerveza». En un bar: 你喝酒吗？ «¿bebes (alcohol)?».'}
+    - {by: agent, date: '2026-11-24', kind: linguistic, private: false, text: '酒 es cualquier bebida con alcohol. 喝酒 «beber alcohol», 啤酒 «cerveza». En un bar: 你喝酒吗？ «¿bebes (alcohol)?».'}
+    - {by: yago, date: '2026-11-30', kind: mnemonic, private: false, text: '氵 es el agua; al lado, 酉 parece un vaso de cóctel con su sombrillita: 酒, alcohol.', aim: shape, original: Alcohol jiu PGSRN es literslment radical de agua ya l lado un vaso con sombrillita es literal el habzi}
+  - id: w.baozi
+    use: say
+    role: content
+    kind: word
+    hanzi: 包子
+    pinyin: bāozi
+    meaning: {es: bollo relleno al vapor, en: steamed stuffed bun}
+    source: {origin: inbox, batch: 020-2026-12-01-quedar-servir-y-matices, file: wa-2026-11-25-0422.md, date: '2026-11-25'}
+    comments:
+    - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, text: '包 «envolver» + 子: la masa que envuelve el relleno.', aim: meaning}

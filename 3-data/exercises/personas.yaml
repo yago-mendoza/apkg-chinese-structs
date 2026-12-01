@@ -1555,7 +1555,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «Sígueme.»'}
     answer: {meaning: Sígueme.}
-    comments: []
+    comments:
+    - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 'Aquí 跟 es un verbo: «seguir». 跟我来 «sígueme»; con 和 no se puede decir.'}
   - id: x.produce.women-yiqi-qu-ba
     added: 2026-10-26
     lang: es
@@ -1566,7 +1567,9 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «Vamos juntos.»'}
     answer: {meaning: Vamos juntos.}
-    comments: []
+    comments:
+    - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '一起 va justo delante del verbo: 我们一起去.'}
+    - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '吧 al final lo vuelve propuesta: «¡vamos!».'}
   - id: x.produce.wo-yi-ge-ren-qu
     added: 2026-10-26
     lang: es

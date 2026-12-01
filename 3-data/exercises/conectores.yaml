@@ -1378,3 +1378,145 @@ exercises:
     prompt: {text: 'Dilo en chino, en voz alta: «Solo bebo agua.»'}
     answer: {meaning: Solo bebo agua.}
     comments: []
+  - id: x.nuance.zai-duo-lai
+    added: '2026-12-01'
+    lang: es
+    type: nuance
+    targets: [w.zai.again, w.duo]
+    reveal: [s.zai-lai-dian-shui, s.duo-lai-dian-shui, s.shao-dao-yidian-shui]
+    skills: [comprehension, discrimination]
+    prompt: {text: '再来点水 y 多来点水: ¿qué pides?'}
+    answer: {meaning: '再: agua otra vez, una ronda más. 多: más cantidad de la que te iban a poner.'}
+    comments:
+    - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 'Se pueden juntar: 再多来一点水 «otra vez, y más».'}
+    - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '少 hace lo contrario de 多: 少倒一点水 «echa un poco menos». 少 no niega, reduce.'}
+    - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 'Aquí 来 es «ponme», como al pedir: 来一杯水.'}
+  - id: x.nuance.na-duile
+    added: '2026-12-01'
+    lang: es
+    type: nuance
+    targets: [w.na.then, e.duile]
+    reveal: [s.na-ni-chi-miantiao-ba, s.na-hao-ba]
+    skills: [comprehension, discrimination]
+    prompt: {text: '那 y 对了 al empezar una frase: ¿cuál responde a lo que acabas de oír?'}
+    answer: {meaning: '那: «pues, entonces», reacciona a lo dicho. 对了: «por cierto», saca algo nuevo.'}
+    comments:
+    - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '我不吃肉。那你吃面条吧: «no como carne; pues come fideos».'}
+    - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '对了 cambia de tema: lo que te acaba de venir a la cabeza.'}
+  - id: x.cloze.na.then
+    added: 2026-12-01
+    lang: es
+    type: cloze
+    sentence: s.na-hao-ba
+    gap: w.na.then
+    targets: [w.na.then]
+    context: [w.hao, w.ba.particle]
+    skills: [production, pinyin]
+    prompt: {text: 'Completa en pinyin: «Pues vale.»'}
+    answer: {typed: na4, hanzi: 那, pinyin: nà, meaning: 'entonces, pues (para seguir lo que ha dicho otro)'}
+    comments: []
+  - id: x.read.na.then
+    added: 2026-12-01
+    lang: es
+    type: read
+    targets: [w.na.then]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado de 那.', hanzi: 那好吧}
+    answer: {hanzi: 那, pinyin: nà, meaning: 'pues, entonces (那好吧 «pues vale»)'}
+    comments: []
+  - id: x.dictation.buguo
+    added: 2026-12-01
+    lang: es
+    type: listen
+    targets: [w.buguo]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: bu4 guo4, hanzi: 不过, pinyin: bùguò, meaning: pero (más suave que 但是)}
+    comments: []
+  - id: x.cloze.buguo
+    added: 2026-12-01
+    lang: es
+    type: cloze
+    sentence: s.buguo-meishi
+    gap: w.buguo
+    targets: [w.buguo]
+    context: [w.mei, w.shi.matter]
+    skills: [production, pinyin]
+    prompt: {text: 'Completa en pinyin: «Pero no pasa nada.»'}
+    answer: {typed: bu4 guo4, hanzi: 不过, pinyin: bùguò, meaning: pero (más suave que 但是)}
+    comments: []
+  - id: x.read.buguo
+    added: 2026-12-01
+    lang: es
+    type: read
+    targets: [w.buguo]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 不过}
+    answer: {hanzi: 不过, pinyin: bùguò, meaning: pero (más suave que 但是)}
+    comments: []
+  - id: x.tones.buguo
+    added: 2026-12-01
+    lang: es
+    type: tones
+    targets: [w.buguo]
+    skills: [tones, pinyin]
+    refs: []
+    prompt: {text: 'Escribe el tono de cada sílaba (1–4, 5 = neutro).', hanzi: 不过, pinyin: bu guo}
+    answer: {typed: '44', hanzi: 不过, pinyin: bùguò, meaning: pero (más suave que 但是)}
+    comments: []
+  - id: x.produce.buguo-meishi
+    added: 2026-12-01
+    lang: es
+    type: produce
+    sentence: s.buguo-meishi
+    targets: [s.buguo-meishi]
+    context: [w.buguo, w.mei, w.shi.matter]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Pero no pasa nada.»'}
+    answer: {meaning: Pero no pasa nada.}
+    comments: []
+  - id: x.produce.na-zenme-ban
+    added: 2026-12-01
+    lang: es
+    type: produce
+    sentence: s.na-zenme-ban
+    targets: [s.na-zenme-ban]
+    context: [w.na.then, w.zenmeban]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «¿Y entonces qué hacemos?»'}
+    answer: {meaning: '¿Y entonces qué hacemos?'}
+    comments: []
+  - id: x.produce.na-hao-ba
+    added: 2026-12-01
+    lang: es
+    type: produce
+    sentence: s.na-hao-ba
+    targets: [s.na-hao-ba]
+    context: [w.na.then, w.hao, w.ba.particle]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Pues vale.»'}
+    answer: {meaning: Pues vale.}
+    comments: []
+  - id: x.produce.na-wo-jiu-bu-qu-le
+    added: 2026-12-01
+    lang: es
+    type: produce
+    sentence: s.na-wo-jiu-bu-qu-le
+    targets: [s.na-wo-jiu-bu-qu-le]
+    context: [w.na.then, w.wo, w.jiu, w.bu, w.qu, w.le]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Pues entonces no voy.»'}
+    answer: {meaning: Pues entonces no voy.}
+    comments: []
+  - id: x.nuance.ba-tone
+    added: '2026-12-01'
+    lang: es
+    type: nuance
+    targets: [w.ba.particle]
+    reveal: [s.women-yiqi-qu-ba, s.na-hao-ba]
+    skills: [comprehension, discrimination]
+    prompt: {text: '我们一起去 y 我们一起去吧: ¿qué cambia?'}
+    answer: {meaning: 'Sin 吧, lo anuncias: «vamos juntos». Con 吧, lo propones: «¡vamos juntos!, ¿no?».'}
+    comments:
+    - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '吧 al final suaviza: propone en vez de mandar.'}
+    - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 'En una pregunta, pide que te lo confirmen: 你是西班牙人吧？ «eres español, ¿no?».'}

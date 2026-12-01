@@ -212,15 +212,6 @@ entries:
       - {ref: w.tian, cue: 'una raya encima'}
     source: {origin: inbox, batch: 002-2026-09-29-clima-apellidos-y-caracteres, file: mixto_29_y_hoy la de hace 2 dias.md, date: '2026-09-27'}
     comments: []
-  - id: w.lei
-    use: say
-    role: content
-    kind: word
-    hanzi: 累
-    pinyin: 'lèi'
-    meaning: {es: 'cansado', en: 'tired'}
-    source: {origin: inbox, batch: 003-2026-10-01-comer-dinero-y-contrastes, file: sin-fecha_pegado-en-el-chat-2.md, date: '2026-10-01'}
-    comments: []
   - id: w.tui
     use: hear
     role: content
@@ -624,16 +615,6 @@ entries:
     source: {origin: review, batch: 013-2026-10-23-pagar-opinar-y-contrastes, file: review-012-2026-10-19-querer-poder-y-matices.md, date: '2026-10-21'}
     comments:
       - {by: agent, kind: linguistic, private: false, date: '2026-10-23', text: 'Palabra a palabra: 不 «no» + 错 «equivocado»: «nada mal», que en chino es un elogio de verdad. 我觉得不错 «me parece bien».'}
-  - id: w.yiban.ordinary
-    use: say
-    role: content
-    kind: word
-    hanzi: 一般
-    pinyin: yìbān
-    meaning: {es: 'normal, regular', en: 'ordinary, so-so'}
-    source: {origin: review, batch: 013-2026-10-23-pagar-opinar-y-contrastes, file: review-012-2026-10-19-querer-poder-y-matices.md, date: '2026-10-21'}
-    comments:
-      - {by: agent, kind: linguistic, private: false, date: '2026-10-23', text: 'Para dar una opinión tibia: 我觉得一般 «me parece normalito». Más suave que 不太好 «no muy bien».'}
   - id: w.youdian
     use: say
     role: function
@@ -722,16 +703,6 @@ entries:
       - {ref: w.dou, cue: 'ou: acaba cerrándose, en u'}
     source: {origin: review, batch: 013-2026-10-23-pagar-opinar-y-contrastes, file: review-012-2026-10-19-querer-poder-y-matices.md, date: '2026-10-21'}
     comments: []
-  - id: g.yiban-yiban
-    kind: group
-    basis: soundalike
-    title: 一般 yìbān y 一半 yíbàn
-    explanation: 'Las mismas sílabas con los tonos al revés: 一般 «normal» baja y queda plano; 一半 «la mitad» sube y cae.'
-    members:
-      - {ref: w.yiban.ordinary, cue: 'baja y luego plano'}
-      - {ref: w.yiban, cue: 'sube y luego cae'}
-    source: {origin: review, batch: 013-2026-10-23-pagar-opinar-y-contrastes, file: review-012-2026-10-19-querer-poder-y-matices.md, date: '2026-10-23'}
-    comments: []
   - id: g.xiao-xiao
     kind: group
     basis: soundalike
@@ -767,10 +738,11 @@ entries:
     kind: word
     hanzi: 更
     pinyin: gèng
-    meaning: {es: 'más (todavía)', en: 'even more'}
+    meaning: {es: más (todavía), en: even more}
     source: {origin: review, batch: 014-2026-10-26-duplicados-diagramas-y-recuadros, file: review-013-2026-10-23-pagar-opinar-y-contrastes.md, date: '2026-10-26'}
     comments:
-      - {by: agent, kind: linguistic, private: false, date: '2026-10-26', text: '更 + adjetivo o verbo: «aún más». 更多 «más cantidad»: 我想学习更多知识 «quiero aprender más cosas».'}
+    - {by: agent, kind: linguistic, private: false, date: '2026-10-26', text: '更 + adjetivo o verbo: «aún más». 更多 «más cantidad»: 我想学习更多知识 «quiero aprender más cosas».'}
+    - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 'Es 更 + 多, igual que 更好 es 更 + 好: 更贵 «más caro», 更多的人 «más gente».'}
   - id: w.youde
     use: say
     role: content
@@ -803,16 +775,6 @@ entries:
       - {cue: 'delante de un verbo: 我能去, 你能说慢一点吗？', ref: w.neng}
     source: {batch: 015-2026-10-31-volver-a-casa-y-para-entender, date: '2026-10-31', file: review-014-2026-10-26-duplicados-diagramas-y-recuadros.md, origin: review}
     comments: []
-  - id: w.bing
-    use: say
-    role: content
-    kind: word
-    hanzi: 病
-    pinyin: bìng
-    meaning: {en: illness; to be ill, es: enfermedad; enfermar}
-    source: {batch: 015-2026-10-31-volver-a-casa-y-para-entender, date: '2026-10-31', file: 'propuesta del agente: HSK 1 por frecuencia', origin: gaps}
-    comments:
-      - {by: agent, date: '2026-10-31', kind: linguistic, private: false, text: '他病了 «se ha puesto enfermo»: con 了, porque es un cambio. También 生病.'}
   - id: w.zhong.heavy
     use: say
     role: content
@@ -823,27 +785,14 @@ entries:
     source: {origin: gaps, batch: 016-2026-11-06-improvisar-y-la-clase-del-6, file: 'propuesta del agente: HSK 1 por frecuencia', date: '2026-11-06'}
     comments:
       - {by: agent, date: '2026-11-06', kind: linguistic, private: false, text: 'El mismo 重 de 重要 «importante»: lo que pesa.'}
-  - id: w.can
+  - id: w.youyong.useful
     use: say
     role: content
     kind: word
-    hanzi: 惨
-    pinyin: cǎn
-    meaning: {es: terrible; pobre de ti (qué mala suerte), en: 'miserable, tragic'}
-    source: {origin: class, batch: 016-2026-11-06-improvisar-y-la-clase-del-6, file: hoja de clase 2026-11-06, date: '2026-11-06'}
+    hanzi: 有用
+    pinyin: yǒuyòng
+    meaning: {es: útil; servir (de algo), en: useful}
+    source: {origin: inbox, batch: 020-2026-12-01-quedar-servir-y-matices, file: wa-2026-11-29-1235.md, date: '2026-11-29'}
     comments:
-      - {by: yago, date: '2026-11-06', kind: teacher, private: false, text: 'En clase: 那你太惨了！ «¡pues pobre de ti!», al contarle algo que te salió mal.'}
-      - {by: agent, date: '2026-11-06', kind: usage, private: false, text: '太惨了！ es una reacción de todos los días: «¡qué mal!, ¡pobre!».'}
-  - id: g.happy
-    kind: group
-    basis: set
-    title: 'Contento, feliz, a gusto'
-    explanation: 'Se solapan, pero cada una tiene su situación típica.'
-    members:
-      - {ref: w.kaixin, cue: 'lo pasas genial ahora (fiesta, amigos)'}
-      - {ref: w.gaoxing, cue: 'te alegras por algo concreto (una buena noticia, conocer a alguien)'}
-      - {ref: w.kuaile, cue: 'felicitaciones: 生日快乐, 新年快乐'}
-      - {ref: w.xingfu, cue: 'tu vida te parece plena (familia, pareja)'}
-    source: {origin: inbox, batch: 018-2026-11-23-paneles-y-contrastes, file: 'chat 2026-11-23', date: '2026-11-23'}
-    comments:
-      - {by: agent, date: '2026-11-23', kind: tip, private: false, text: 'De fiesta, 开心; con una buena noticia, 高兴; en las felicitaciones, 快乐; con la vida que tienes, 幸福. Y a gusto en un sitio, 舒服. Son tendencias, no reglas: se solapan.'}
+    - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, text: '有 «tener» + 用 «uso»: que tiene uso. Suena casi como 游泳 «nadar», con los tonos al revés.', aim: meaning}
+    - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 'Negado, 没有用 «no sirve de nada»: 是没有用的 «es inútil».'}

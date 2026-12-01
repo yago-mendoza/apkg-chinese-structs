@@ -8,7 +8,7 @@
 - ✅🃏 请 qǐng [tɕʰiŋ˧˩˧] · por favor · _verbo_ · Fórmula cortés: 请您 + verbo, «le ruego que…». Por ejemplo, 请您进 qǐng nín jìn, «pase, por favor». · 请 = 讠 «hablar» + 青 qīng, que da el sonido. La misma pista en 清 qīng «claro» [HSK 6], 晴 qíng «despejado» [HSK 2] y 情 qíng «sentimiento» [HSK 7]; lo que aporta 青 es el sonido, no un significado de «claridad».
 - ✅🃏 对 duì [tweɪ˥˩] · correcto; sí, eso es · _adjetivo_ · Variante más natural en conversación: 对啊 duì a. · Suena casi «duei», alargando la e.
 - ✅🃏 好的 hǎo de [xɑʊ˧˩˧ tɤ] · vale, de acuerdo · _expresión_ · Palabra a palabra: 好 «bien» + 的: «bien, vale». · Expresa acuerdo o conformidad: «vale», «muy bien», «de acuerdo».
-- ✅🃏 请问 qǐngwèn [tɕʰiŋ˧˩˧ wən˥˩] · disculpe (para preguntar) · _expresión_ · Palabra a palabra: 请 «por favor» + 问 wèn «preguntar»: la forma cortés de abrir una pregunta a alguien.
+- ✅🃏 请问 qǐngwèn [tɕʰiŋ˧˩˧ wən˥˩] · disculpe (para preguntar) · _expresión_ · Palabra a palabra: 请 «por favor» + 问 wèn «preguntar»: la forma cortés de abrir una pregunta a alguien. · Juntos, 不好意思，请问…: primero te disculpas por molestar y luego preguntas.
 - ✅🃏 请进 qǐng jìn [tɕʰiŋ˧˩˧ tɕin˥˩] · pase, por favor · _expresión_ · Palabra a palabra: 请 «por favor» + 进 «entrar».
 - ✅🃏 请坐 qǐng zuò [tɕʰiŋ˧˩˧ tswɔ˥˩] · siéntese, por favor · _expresión_ · Palabra a palabra: 请 «por favor» + 坐 «sentarse».
 - ✅🃏 是的 shì de [ʂɨ˥˩ tɤ] · sí, eso es · _expresión_ · Palabra a palabra: 是 «ser» + 的: «así es». · 💡 是的 confirma que algo es así: si te preguntan «¿eres tú?» o «¿es tuyo?», 是的. 好的 acepta lo que te proponen o te piden: a «¿quedamos a las siete?», 好的.
@@ -51,11 +51,14 @@
 - ✅🃏 麻烦 máfan [ma˧˥ fan] · molestar (al pedir un favor); molestia · _adjetivo_ · 麻烦你 + lo que pides: 麻烦你帮我一下 «¿me echas una mano, por favor?». Al acabar, 麻烦你了 «perdona las molestias». 太麻烦了 «¡qué lío!». · 💡 Para llamar la atención, 不好意思; para preguntar algo, 请问; para pedir que te hagan algo, 麻烦你; si has hecho algo mal, 对不起.
 - ✅🃏 有道理 yǒu dàolǐ [joʊ˧˩˧ tɑʊ˥˩ li˧˩˧] · tiene sentido; tienes razón · _expresión_ · Palabra a palabra: 有 «tener» + 道理 «razón, lógica»: tiene lógica. 你说得有道理 «lo que dices tiene sentido».
 - ✅🃏 意见 yìjiàn [i˥˩ tɕjɛn˥˩] · opinión; objeción · _sustantivo_ · 我没意见 «por mí, bien»: literalmente «no tengo objeción». Se usa para decir que te parece bien lo que proponen.
-- ✅🃏 厉害 lìhai [li˥˩ xaɪ] · impresionante, tremendo; (de algo) fuerte, intenso · _adjetivo_ · 厉害 alaba, «¡qué crack!»: 你太厉害了！ También es «fuerte, intenso» para algo duro: 今天风很厉害 «hoy hace un viento tremendo».
-- ✅🃏 太好了 tài hǎo le [tʰaɪ˥˩ xɑʊ˧˩˧ lɤ] · ¡qué bien!, ¡genial! · _expresión_ · Palabra a palabra: 太 «demasiado» + 好 «bien» + 了: «¡qué bien!». El patrón 太…了 marca el grado alto.
-- ✅🃏 我的天 wǒ de tiān [wɔ˧˩˧ tɤ tʰjɛn˥] · ¡madre mía!, ¡Dios mío! · _expresión_ · Palabra a palabra: 我的天 es «mi cielo», o sea «¡madre mía!». Reacción de sorpresa; también 我的天啊.
-- ✅🃏 真的假的 zhēn de jiǎ de [ʈʂən˥ tɤ tɕja˧˩˧ tɤ] · ¿en serio?, ¿va en serio? · _expresión_ · Palabra a palabra: 真的 «de verdad» + 假的 «falso»: «¿verdad o mentira?», o sea «¿en serio?». Se suelta ante algo que sorprende.
-- ✅🃏 笑死我了 xiào sǐ wǒ le [ɕjɑʊ˥˩ sɯ˧˩˧ wɔ˧˩˧ lɤ] · ¡me muero de risa!, ¡me parto! · _expresión_ · Palabra a palabra: 笑 «reír» + 死 «morir» + 我了: «me mató de risa». 死 remata el grado, no es literal.
+- ✅🃏 厉害 lìhai [li˥˩ xaɪ] · impresionante, tremendo; (de algo) fuerte, intenso · _adjetivo_ · 厉害 alaba, «¡qué crack!»: 你太厉害了！ También es «fuerte, intenso» para algo duro: 今天风很厉害 «hoy hace un viento tremendo». · 厉 era la piedra de afilar, bajo su peñasco 厂: algo afilado, tremendo, para bien o para mal.
+- ✅🃏 太好了 tài hǎo le [tʰaɪ˥˩ xɑʊ˧˩˧ lɤ] · ¡qué bien!, ¡genial! · _expresión_ · Palabra a palabra: 太 «demasiado» + 好 «bien» + 了: «¡qué bien!». El patrón 太…了 marca el grado alto. · 太 «demasiado» + 好 «bien»: tan bien que se pasa. ¡Genial!
+- ✅🃏 我的天 wǒ de tiān [wɔ˧˩˧ tɤ tʰjɛn˥] · ¡madre mía!, ¡Dios mío! · _expresión_ · Palabra a palabra: 我的天 es «mi cielo», o sea «¡madre mía!». Reacción de sorpresa; también 我的天啊. · «¡Mi cielo!»: 我的 «mi» + 天 «cielo». Como nuestro «¡madre mía!».
+- ✅🃏 真的假的 zhēn de jiǎ de [ʈʂən˥ tɤ tɕja˧˩˧ tɤ] · ¿en serio?, ¿va en serio? · _expresión_ · Palabra a palabra: 真的 «de verdad» + 假的 «falso»: «¿verdad o mentira?», o sea «¿en serio?». Se suelta ante algo que sorprende. · «¿De verdad o de mentira?»: 真的 y 假的, las dos opciones a la vez, como 去不去.
+- ✅🃏 笑死我了 xiào sǐ wǒ le [ɕjɑʊ˥˩ sɯ˧˩˧ wɔ˧˩˧ lɤ] · ¡me muero de risa!, ¡me parto! · _expresión_ · Palabra a palabra: 笑 «reír» + 死 «morir» + 我了: «me mató de risa». 死 remata el grado, no es literal. · 笑 «reír» + 死 «morir»: me muero de risa, igual que en español.
+- ✅🃏 对吧 duì ba [tweɪ˥˩ pa] · ¿verdad?, ¿a que sí? (al final de la frase) · _expresión_ · Palabra a palabra: 对 «correcto» + 吧 «¿no?»: lo dices tú y esperas un sí. · 对吧 es el «¿verdad?» del final de la frase, cuando esperas un sí.
+- ✅🃏 对啊 duì a [tweɪ˥˩ a] · ¡claro!, ¡ya ves! (dando la razón con ganas) · _expresión_ · Palabra a palabra: 对 «correcto» + 啊, que pone las ganas: «¡que sí!». · 啊 abre la boca: es el «¡ya te digo!» con que das la razón.
+- ✅🃏 棒 bàng [pɑŋ˥˩] · ¡genial!, muy bueno (太棒了) · _adjetivo_ · 棒 es un palo firme: algo sólido, de fiar, ¡genial! Suena casi como 帮 «ayudar», pero cae.
 
 ## Formas de decir que sí
 
@@ -100,6 +103,13 @@ Cada una contesta a una cosa distinta: a unas gracias, a una disculpa o a un fav
 - 没关系 méi guānxi · responde a 对不起
 - 没问题 méi wèntí · responde a «¿me ayudas?»
 - 不用谢 bù yòng xiè · responde a 谢谢, igual que 不客气
+
+## 帮 y 棒
+
+bāng y bàng: el tono separa «ayudar» de «¡genial!».
+
+- 帮 bāng · alto y plano: 我帮你
+- 棒 bàng · cae: 太棒了
 
 ## Frases
 
@@ -192,3 +202,10 @@ Cada una contesta a una cosa distinta: a unas gracias, a una disculpa o a un fav
 - ✅🃏 我开玩笑的！ · wǒ kāi wánxiào de · ¡Es broma!
 - ✅🃏 你得小心。 · nǐ děi xiǎoxīn · Tienes que tener cuidado.
 - ✅🃏 你太厉害了！ · nǐ tài lìhai le · ¡Eres un crack!
+- ✅🃏 什么都行。 · shénme dōu xíng · Lo que sea.
+- ✅🃏 你太棒了！ · nǐ tài bàng le · ¡Eres genial!
+- ✅🃏 你没事吧？ · nǐ méi shì ba · ¿Estás bien?
+- ✅🃏 你明天不用工作，对吧？ · nǐ míngtiān búyòng gōngzuò duì ba · Mañana no tienes que trabajar, ¿verdad?
+- ✅ 对啊，太冷了！ · duì a tài lěng le · ¡Ya ves, qué frío hace!
+- ✅ 我可以喝酒，但是我不应该喝。 · wǒ kěyǐ hē jiǔ dànshì wǒ bù yīnggāi hē · Puedo beber alcohol (me dejan), pero no debería.
+- ✅🃏 我知道怎么游泳，但是我不会游泳。 · wǒ zhīdao zěnme yóuyǒng dànshì wǒ bú huì yóuyǒng · Sé cómo se nada, pero no sé nadar.

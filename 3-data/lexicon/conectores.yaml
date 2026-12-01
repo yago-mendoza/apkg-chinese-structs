@@ -239,8 +239,8 @@ entries:
     source: {batch: 015-2026-10-31-volver-a-casa-y-para-entender, date: '2026-10-31', file: review-014-2026-10-26-duplicados-diagramas-y-recuadros.md, origin: review}
     comments: []
   - id: w.na.then
-    use: context
-    use_reason: 'otro sentido de 那 que se practica en sus frases (那你太惨了); leer y oír 那 ya tienen tarjeta'
+    use: say
+    use_reason: otro sentido de 那 que se practica en sus frases (那你太惨了); leer y oír 那 ya tienen tarjeta
     role: function
     kind: word
     hanzi: 那
@@ -249,8 +249,8 @@ entries:
     relations: [w.na.that]
     source: {origin: class, batch: 016-2026-11-06-improvisar-y-la-clase-del-6, file: hoja de clase 2026-11-06, date: '2026-11-06'}
     comments:
-      - {by: agent, date: '2026-11-06', kind: linguistic, private: false, text: 'Al principio de la frase, 那 no es «ese»: es «entonces, pues». 那你太惨了！ «¡pues pobre de ti!», 那我们走吧 «pues vámonos».'}
-      - {by: agent, date: '2026-11-23', kind: usage, private: false, text: 'En la conversación, 那 al principio es «pues, entonces»: 那好吧 «pues vale», 那我们走吧 «pues vámonos», 那就这个吧 «pues este». 那就 sirve para decidir.'}
+    - {by: agent, date: '2026-11-06', kind: linguistic, private: false, text: 'Al principio de la frase, 那 no es «ese»: es «entonces, pues». 那你太惨了！ «¡pues pobre de ti!», 那我们走吧 «pues vámonos».'}
+    - {by: agent, date: '2026-11-23', kind: usage, private: false, text: 'En la conversación, 那 al principio es «pues, entonces»: 那好吧 «pues vale», 那我们走吧 «pues vámonos», 那就这个吧 «pues este». 那就 sirve para decidir.'}
   - id: w.yuanyin
     use: say
     role: content
@@ -322,21 +322,34 @@ entries:
     kind: word
     hanzi: 除了
     pinyin: chúle
-    meaning: {es: 'excepto; además de', en: 'except; besides'}
-    source: {origin: class, batch: 019-2026-11-24-charla-cotidiana-y-reacciones, file: 'wa-2026-11-24-0000.md (curso reconstruido pp. 3-12)', date: '2026-11-24'}
+    meaning: {es: excepto; además de, en: except; besides}
+    source: {origin: class, batch: 019-2026-11-24-charla-cotidiana-y-reacciones, file: wa-2026-11-24-0000.md (curso reconstruido pp. 3-12), date: '2026-11-24'}
     comments:
-      - {by: agent, date: '2026-11-24', kind: tip, private: false, text: '除了 cambia de sentido según lo que sigue: con 都 excluye —除了咖啡，我什么都喝 «bebo de todo menos café»—; con 还 añade —除了中文，我还学英语 «además de chino, estudio inglés».'}
+    - {by: agent, date: '2026-11-24', kind: tip, private: false, text: '除了 cambia de sentido según lo que sigue: con 都 excluye —除了咖啡，我什么都喝 «bebo de todo menos café»—; con 还 añade —除了中文，我还学英语 «además de chino, estudio inglés».'}
+    - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, text: '除 «quitar» + 了: quitando esto. 除了咖啡，我什么都喝 «quitando el café, bebo de todo».', aim: meaning}
   - id: w.zhi.only
     use: [say]
-    use_reason: 'la lectura y el sonido de 只 ya los cubre 只 zhī (clasificador); este sentido, adverbio, se practica en hueco'
+    use_reason: la lectura y el sonido de 只 ya los cubre 只 zhī (clasificador); este sentido, adverbio, se practica en hueco
     role: function
     kind: word
     pos: adverbio
-    pos_reason: '只 zhǐ «solo» es adverbio; la lista lo da también como clasificador (只 zhī)'
+    pos_reason: 只 zhǐ «solo» es adverbio; la lista lo da también como clasificador (只 zhī)
     hanzi: 只
     pinyin: zhǐ
-    meaning: {es: 'solo, solamente', en: 'only'}
+    meaning: {es: 'solo, solamente', en: only}
     relations: [w.zhi.cl]
-    source: {origin: class, batch: 019-2026-11-24-charla-cotidiana-y-reacciones, file: 'wa-2026-11-24-0000.md (curso reconstruido pp. 3-12)', date: '2026-11-24'}
+    source: {origin: class, batch: 019-2026-11-24-charla-cotidiana-y-reacciones, file: wa-2026-11-24-0000.md (curso reconstruido pp. 3-12), date: '2026-11-24'}
     comments:
-      - {by: agent, date: '2026-11-24', kind: tip, private: false, text: '只 zhǐ «solo» va delante del verbo: 我只喝水 «solo bebo agua». La posición cambia el sentido: 只有我喜欢中文 «solo yo», 我只喜欢中文 «solo eso me gusta». No es el 只 zhī clasificador de animales (一只猫).'}
+    - {by: agent, date: '2026-11-24', kind: tip, private: false, text: '只 zhǐ «solo» va delante del verbo: 我只喝水 «solo bebo agua». La posición cambia el sentido: 只有我喜欢中文 «solo yo», 我只喜欢中文 «solo eso me gusta». No es el 只 zhī clasificador de animales (一只猫).'}
+    - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, text: '只 es una boca 口 sobre dos patitas: una boca y nada más, solo eso.', aim: shape}
+  - id: w.buguo
+    use: say
+    role: function
+    kind: word
+    hanzi: 不过
+    pinyin: bùguò
+    meaning: {es: pero (más suave que 但是), en: 'but, however (softer than 但是)'}
+    source: {origin: inbox, batch: 020-2026-12-01-quedar-servir-y-matices, file: wa-2026-11-28-0524.md, date: '2026-11-28'}
+    comments:
+    - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '不过 es un «pero» más suave y de charla que 但是: 不过没事 «pero no pasa nada».'}
+    - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, text: '不 «no» + 过 «pasar»: lo dicho vale, pero hasta ahí. Un «pero» que no levanta la voz.', aim: meaning}

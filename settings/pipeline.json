@@ -811,15 +811,15 @@
    "id": "reinforce-weak",
    "group": "sentences",
    "title": "Palabras difíciles en las frases nuevas",
-   "explain": "Las frases nuevas se escriben con lo que ya domina, para que lo nuevo sea lo único nuevo.",
+   "explain": "Cada frase nueva trae una sola palabra nueva y reutiliza una o dos que le cuestan o que ya domina, para no perderlas.",
    "type": "choice",
    "default": "one-or-two",
-   "value": "only-mastered",
+   "value": "one-or-two",
    "options": [
     {
      "value": "one-or-two",
      "label": "Sí, una o dos por frase",
-     "effect": "Reutiliza 1-2 palabras que falla o acaba de aprender."
+     "effect": "Una sola palabra nueva por frase, y 1-2 que falla o que ya domina, para no perderlas."
     },
     {
      "value": "only-mastered",
@@ -833,13 +833,13 @@
     }
    ],
    "promptFragment": {
-    "one-or-two": "Cada frase nueva reutiliza 1-2 palabras que el que aprende falla o acaba de aprender, siempre con su sentido real.",
+    "one-or-two": "Cada frase nueva lleva una sola palabra nueva (dos como mucho, y se dice) y reutiliza 1-2 palabras que el que aprende falla o ya domina, para no perderlas; siempre con su sentido real.",
     "only-mastered": "Las frases nuevas se escriben con vocabulario que el que aprende ya domina (según `stats`); no cargan con lo que falla.",
     "natural": "Las frases nuevas buscan solo sonar naturales, sin criterio de refuerzo."
    },
    "enforcedBy": "criterio del agente",
    "deterministic": false,
-   "answer": "respuestas a las 36 preguntas, 2026-11-30",
+   "answer": "respuestas a las 36 preguntas, 2026-11-30; cambiada en el chat el 2026-11-30 a las 04:50 (lote 020)",
    "step": "7",
    "rule": "goal «Cómo se practican las frases» (reutilizar)"
   },
@@ -1110,6 +1110,24 @@
    "answer": "respuestas a las 36 preguntas, 2026-11-30",
    "step": "7",
    "rule": "goal «Cómo se practican las frases» (el reverso); design «Integración de lo nuevo»"
+  },
+  {
+   "id": "explain-the-new",
+   "group": "back",
+   "title": "Lo raro o nuevo, explicado",
+   "explain": "Toda tarjeta explica, en un panel, lo raro o nuevo que trae: una palabra que se usa con otro sentido, un orden que choca, un 了 que no es pasado.",
+   "type": "toggle",
+   "default": true,
+   "value": true,
+   "promptFragment": {
+    "true": "Toda tarjeta nueva o tocada explica en un panel lo raro o nuevo que introduce (打 en 打包 no es «golpear»; el 了 de 太…了 no es pasado), en una o dos líneas; si la explicación vale para todas las tarjetas de una palabra, va en su entrada.",
+    "false": "Las tarjetas explican solo lo que pide el que aprende."
+   },
+   "enforcedBy": "criterio del agente",
+   "deterministic": false,
+   "answer": "chat del 2026-11-29 (#D3NWE): «las cards deben explicar lo raro o nuevo que introduzcan» (lote 020)",
+   "step": "7",
+   "rule": "goal «Cómo se practican las frases» (el reverso)"
   },
   {
    "id": "explanation-panels",

@@ -652,33 +652,6 @@ exercises:
     prompt: {text: 'Escucha: ¿cuál de estas es?', audio: true}
     answer: {hanzi: 矮, pinyin: ǎi, meaning: bajo (de estatura)}
     comments: []
-  - id: x.dictation.lei
-    added: 2026-10-01
-    lang: es
-    type: listen
-    targets: [w.lei]
-    skills: [listening, pinyin, tones]
-    prompt: {text: Escucha y escribe el pinyin., audio: true}
-    answer: {typed: lei4, hanzi: 累, pinyin: lèi, meaning: cansado}
-    comments: []
-  - id: x.produce.lei
-    added: 2026-10-01
-    lang: es
-    type: produce
-    targets: [w.lei]
-    skills: [production, pinyin]
-    prompt: {text: '¿Cómo se dice «cansado»? Escribe el pinyin.'}
-    answer: {typed: lei4, hanzi: 累, pinyin: lèi, meaning: cansado}
-    comments: []
-  - id: x.read.lei
-    added: 2026-10-01
-    lang: es
-    type: read
-    targets: [w.lei]
-    skills: [reading, pinyin]
-    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 累}
-    answer: {hanzi: 累, pinyin: lèi, meaning: cansado}
-    comments: []
   - id: x.dictation.tui
     added: 2026-10-01
     lang: es
@@ -2333,43 +2306,6 @@ exercises:
     prompt: {text: 'Escribe el tono de cada sílaba (1–4, 5 = neutro).', hanzi: 不错, pinyin: bu cuo}
     answer: {typed: '24', hanzi: 不错, pinyin: búcuò, meaning: 'nada mal, bastante bien'}
     comments: []
-  - id: x.dictation.yiban.ordinary
-    added: 2026-10-23
-    lang: es
-    type: listen
-    targets: [w.yiban.ordinary]
-    skills: [listening, pinyin, tones]
-    prompt: {text: Escucha y escribe el pinyin., audio: true}
-    answer: {typed: yi4 ban1, hanzi: 一般, pinyin: yìbān, meaning: 'normal, regular'}
-    comments: []
-  - id: x.produce.yiban.ordinary
-    added: 2026-10-23
-    lang: es
-    type: produce
-    targets: [w.yiban.ordinary]
-    skills: [production, pinyin]
-    prompt: {text: '¿Cómo se dice «normal, regular»? Escribe el pinyin.'}
-    answer: {typed: yi4 ban1, hanzi: 一般, pinyin: yìbān, meaning: 'normal, regular'}
-    comments: []
-  - id: x.read.yiban.ordinary
-    added: 2026-10-23
-    lang: es
-    type: read
-    targets: [w.yiban.ordinary]
-    skills: [reading, pinyin]
-    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 一般}
-    answer: {hanzi: 一般, pinyin: yìbān, meaning: 'normal, regular'}
-    comments: []
-  - id: x.tones.yiban.ordinary
-    added: 2026-10-23
-    lang: es
-    type: tones
-    targets: [w.yiban.ordinary]
-    skills: [tones, pinyin]
-    refs: []
-    prompt: {text: 'Escribe el tono de cada sílaba (1–4, 5 = neutro).', hanzi: 一般, pinyin: yi ban}
-    answer: {typed: '41', hanzi: 一般, pinyin: yìbān, meaning: 'normal, regular'}
-    comments: []
   - id: x.dictation.youdian
     added: 2026-10-23
     lang: es
@@ -2621,16 +2557,6 @@ exercises:
     skills: [reading, discrimination]
     prompt: {text: '¿Cuál es cháng, «largo»?'}
     answer: {hanzi: 长, pinyin: cháng, meaning: largo}
-    comments: []
-  - id: x.contrast.yiban.ordinary
-    added: 2026-10-23
-    lang: es
-    type: contrast
-    group: g.yiban-yiban
-    targets: [w.yiban.ordinary]
-    skills: [listening, tones, discrimination]
-    prompt: {text: 'Escucha: ¿cuál de estas es?', audio: true}
-    answer: {hanzi: 一般, pinyin: yìbān, meaning: 'normal, regular'}
     comments: []
   - id: x.contrast.xiao.small
     added: 2026-10-23
@@ -2955,7 +2881,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «Estás demasiado ocupado.»'}
     answer: {meaning: Estás demasiado ocupado.}
-    comments: []
+    comments:
+    - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '太 + adjetivo + 了 es una exclamación: «¡estás ocupadísimo!». Ese 了 no es pasado.'}
   - id: x.produce.bu-yiding
     added: 2026-10-26
     lang: es
@@ -2975,7 +2902,9 @@ exercises:
     skills: [comprehension, discrimination]
     prompt: {text: '我想学更多中文 y 我想多学一点中文: ¿qué cambia?'}
     answer: {meaning: '更多: más cantidad (más chino). 多 + verbo + 一点: un poco más que ahora.'}
-    comments: []
+    comments:
+    - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 'También se oye 学多一点: el verbo y luego 多一点. 多学一点 es la forma de siempre.'}
+    - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 'Las dos frases se traducen casi igual: «quiero estudiar más chino».'}
   - id: x.nuance.hen-tai
     added: '2026-10-31'
     lang: es
@@ -3140,33 +3069,6 @@ exercises:
     prompt: {text: 'Dilo en chino, en voz alta: «¡Eres el mejor!»'}
     answer: {meaning: ¡Eres el mejor!}
     comments: []
-  - id: x.dictation.bing
-    added: 2026-10-31
-    lang: es
-    type: listen
-    targets: [w.bing]
-    skills: [listening, pinyin, tones]
-    prompt: {text: Escucha y escribe el pinyin., audio: true}
-    answer: {typed: bing4, hanzi: 病, pinyin: bìng, meaning: enfermedad; enfermar}
-    comments: []
-  - id: x.produce.bing
-    added: 2026-10-31
-    lang: es
-    type: produce
-    targets: [w.bing]
-    skills: [production, pinyin]
-    prompt: {text: '¿Cómo se dice «enfermedad; enfermar»? Escribe el pinyin.'}
-    answer: {typed: bing4, hanzi: 病, pinyin: bìng, meaning: enfermedad; enfermar}
-    comments: []
-  - id: x.read.bing
-    added: 2026-10-31
-    lang: es
-    type: read
-    targets: [w.bing]
-    skills: [reading, pinyin]
-    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 病}
-    answer: {hanzi: 病, pinyin: bìng, meaning: enfermedad; enfermar}
-    comments: []
   - id: x.produce.ta-bing-le
     added: 2026-10-31
     lang: es
@@ -3216,33 +3118,6 @@ exercises:
     skills: [reading, pinyin]
     prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 重}
     answer: {hanzi: 重, pinyin: zhòng, meaning: pesado}
-    comments: []
-  - id: x.dictation.can
-    added: 2026-11-06
-    lang: es
-    type: listen
-    targets: [w.can]
-    skills: [listening, pinyin, tones]
-    prompt: {text: Escucha y escribe el pinyin., audio: true}
-    answer: {typed: can3, hanzi: 惨, pinyin: cǎn, meaning: terrible; pobre de ti (qué mala suerte)}
-    comments: []
-  - id: x.produce.can
-    added: 2026-11-06
-    lang: es
-    type: produce
-    targets: [w.can]
-    skills: [production, pinyin]
-    prompt: {text: '¿Cómo se dice «terrible; pobre de ti (qué mala suerte)»? Escribe el pinyin.'}
-    answer: {typed: can3, hanzi: 惨, pinyin: cǎn, meaning: terrible; pobre de ti (qué mala suerte)}
-    comments: []
-  - id: x.read.can
-    added: 2026-11-06
-    lang: es
-    type: read
-    targets: [w.can]
-    skills: [reading, pinyin]
-    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 惨}
-    answer: {hanzi: 惨, pinyin: cǎn, meaning: terrible; pobre de ti (qué mala suerte)}
     comments: []
   - id: x.listen.ni-gen-wo-yiqi-qu-ma
     added: 2026-11-06
@@ -3437,4 +3312,108 @@ exercises:
     skills: [comprehension, discrimination]
     prompt: {text: '有点 y 一点: ¿cuál va delante del adjetivo y suena a queja?'}
     answer: {meaning: '有点 + adjetivo, «un poco» y suele quejarse: 有点贵. Adjetivo + 一点, «un poco más»: 便宜一点. 一点 + sustantivo, poca cantidad: 喝一点水.'}
+    comments: []
+  - id: x.nuance.tebie-zui
+    added: '2026-12-01'
+    lang: es
+    type: nuance
+    targets: [w.tebie, w.zui]
+    reveal: [s.wo-xihuan-chi-rou-tebie-shi-niurou]
+    skills: [comprehension, discrimination]
+    prompt: {text: '我喜欢吃肉，特别是牛肉，但是我最喜欢吃鸡肉: ¿qué carne me gusta más?'}
+    answer: {meaning: 'El pollo: 最 es «lo que más». 特别是 solo destaca la ternera.'}
+    comments:
+    - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 特别是 «sobre todo» destaca uno dentro de un grupo.}
+    - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '最 marca el máximo: 我最喜欢 «lo que más me gusta».'}
+  - id: x.contrast.youyong.useful
+    added: 2026-12-01
+    lang: es
+    type: contrast
+    group: g.youyong-youyong
+    targets: [w.youyong.useful]
+    skills: [listening, tones, discrimination]
+    prompt: {text: 'Escucha: ¿cuál de estas es?', audio: true}
+    answer: {hanzi: 有用, pinyin: yǒuyòng, meaning: útil; servir (de algo)}
+    comments: []
+  - id: x.dictation.youyong.useful
+    added: 2026-12-01
+    lang: es
+    type: listen
+    targets: [w.youyong.useful]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: you3 yong4, hanzi: 有用, pinyin: yǒuyòng, meaning: útil; servir (de algo)}
+    comments: []
+  - id: x.produce.youyong.useful
+    added: 2026-12-01
+    lang: es
+    type: produce
+    targets: [w.youyong.useful]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «útil; servir (de algo)»? Escribe el pinyin.'}
+    answer: {typed: you3 yong4, hanzi: 有用, pinyin: yǒuyòng, meaning: útil; servir (de algo)}
+    comments: []
+  - id: x.read.youyong.useful
+    added: 2026-12-01
+    lang: es
+    type: read
+    targets: [w.youyong.useful]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 有用}
+    answer: {hanzi: 有用, pinyin: yǒuyòng, meaning: útil; servir (de algo)}
+    comments: []
+  - id: x.listen.wo-xihuan-chi-rou-tebie-shi-niurou
+    added: 2026-12-01
+    lang: es
+    type: listen
+    sentence: s.wo-xihuan-chi-rou-tebie-shi-niurou
+    targets: [s.wo-xihuan-chi-rou-tebie-shi-niurou]
+    context: [w.wo, w.xihuan, w.chi, w.rou, w.tebie, w.shi, w.niurou, w.danshi, w.zui, w.jirou]
+    skills: [listening, comprehension]
+    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
+    answer: {meaning: 'Me gusta la carne, sobre todo la ternera, pero la que más me gusta es el pollo.'}
+    comments: []
+  - id: x.produce.zhege-hen-youyong
+    added: 2026-12-01
+    lang: es
+    type: produce
+    sentence: s.zhege-hen-youyong
+    targets: [s.zhege-hen-youyong]
+    context: [w.zhe, w.ge, w.hen, w.youyong.useful]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Esto es muy útil.»'}
+    answer: {meaning: Esto es muy útil.}
+    comments: []
+  - id: x.produce.meiyou-yong
+    added: 2026-12-01
+    lang: es
+    type: produce
+    sentence: s.meiyou-yong
+    targets: [s.meiyou-yong]
+    context: [w.mei, w.youyong.useful]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «No sirve de nada.»'}
+    answer: {meaning: No sirve de nada.}
+    comments: []
+  - id: x.produce.bie-jinzhang
+    added: 2026-12-01
+    lang: es
+    type: produce
+    sentence: s.bie-jinzhang
+    targets: [s.bie-jinzhang]
+    context: [w.bie, w.jinzhang]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Tranquilo, no te pongas nervioso.»'}
+    answer: {meaning: 'Tranquilo, no te pongas nervioso.'}
+    comments: []
+  - id: x.listen.zhege-fandian-hen-yiban
+    added: 2026-12-01
+    lang: es
+    type: listen
+    sentence: s.zhege-fandian-hen-yiban
+    targets: [s.zhege-fandian-hen-yiban]
+    context: [w.zhe, w.ge, w.fandian, w.hen, w.yiban.ordinary]
+    skills: [listening, comprehension]
+    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
+    answer: {meaning: Este restaurante es normalito.}
     comments: []
