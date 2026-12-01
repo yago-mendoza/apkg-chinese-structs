@@ -125,3 +125,14 @@ Volumen: 131 tarjetas nuevas (45 de decir, 26 de oír, 19 de leer, 13 matices, 9
 **Tu método.** 29 días de 30, unos 18 minutos al día y unas 4 nuevas. 11 % de «Otra vez» y 89 % de retención. Funcionan los apuntes con código de tarjeta: catorce esta semana, y cada uno se convirtió en un arreglo concreto. Lo que más cuesta sigue siendo decir frases con 我们…吧, 帮 y 跟; este lote las mete en frases nuevas, como pediste.
 
 **Avisos.** Las tarjetas que tocaste ya tienen sus paneles: si alguna sigue sin explicar lo que trae, su código y una línea al chat. La revisión global de las tarjetas con las normas nuevas va en una sesión aparte, después de este lote.
+
+## Cambios posteriores
+
+**1 de diciembre, revisión general de las tarjetas** (la que pediste para después del lote). Se repasaron todas las tarjetas con las normas nuevas:
+
+- **Cada tarjeta explica lo que trae.** Unas 600 explicaciones cortas en su panel, unas 520 notas de lengua, unas 700 mnemotecnias nuevas del agente (en verde; las tuyas siguen en dorado) y una imagen para cada uno de los caracteres que no la tenía.
+- **Los matices, con respuesta corta.** Una línea que se puntúa y el porqué debajo, en el panel «Por qué».
+- **Fuera las tarjetas de ejemplo que sobraban** (`cards-for-formulas-only`). Se retiraron las que no tenían repasos; las que ya habías estudiado se quedan con su progreso y se mejoraron en su sitio. Salen 495 sin repasos (388 de tus notas o del agente y 107 de clase) y 6 con tu nombre; se quedan 27 estudiadas. El mazo queda en 4233 tarjetas, y las 466 con progreso, como estaban.
+- **Los dictados de clase se quedan** (`class-dictations`, nueva). Una frase de clase conserva su tarjeta de oír, como los dictados de la profesora; solo sobra la de decir.
+- **Nada tuyo en las frases.** Tu nombre chino y tu apellido salen del mazo (los ejemplos usan 王明, 王 y 大卫); tu año y día de nacimiento y las edades de tu familia pasan a otros valores (1987, el 3 de mayo, 39 años), con su audio nuevo.
+- Media: los audios que ya no usa ninguna tarjeta se borran en Anki desktop (Herramientas › Comprobar multimedia › Eliminar no usados).
