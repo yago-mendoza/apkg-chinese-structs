@@ -297,6 +297,8 @@ sentences:
   - id: s.zhongwen-hen-youyisi
     use: say
     kind: example
+    useful: true
+    useful_reason: 'Respuesta tal cual cuando te preguntan qué tal el chino.'
     segments:
       - {text: 中文, ref: w.zhongwen, pinyin: 'Zhōngwén'}
       - {text: 很, ref: w.hen, pinyin: 'hěn'}
@@ -401,6 +403,8 @@ sentences:
   - id: s.wo-tai-lei-le
     use: say
     kind: example
+    useful: true
+    useful_reason: 'Se dice tal cual al acabar un día largo.'
     segments:
       - {text: 我, ref: w.wo, pinyin: wǒ}
       - {text: 太, ref: w.tai, pinyin: tài}
@@ -502,6 +506,8 @@ sentences:
   - id: s.dlg-yifu-zhen-haokan
     use: hear
     kind: example
+    listen: true
+    listen_reason: 'Diálogo hecho para oír, turno a turno.'
     speakers: [A, B]
     segments:
       - {text: 这, ref: w.zhe, pinyin: 'zhè'}
@@ -648,6 +654,8 @@ sentences:
   - id: s.zhege-hen-zhongyao
     use: say
     kind: example
+    useful: true
+    useful_reason: 'Se dice tal cual en el trabajo para subrayar algo.'
     segments:
       - {text: 这, ref: w.zhe, pinyin: 'zhè'}
       - {text: 个, ref: w.ge, pinyin: 'ge'}
@@ -722,6 +730,8 @@ sentences:
   - id: s.jintian-youdian-leng
     use: say
     kind: example
+    useful: true
+    useful_reason: 'Comentario del tiempo que se dice tal cual para empezar a charlar.'
     segments:
       - {text: 今天, ref: w.jintian, pinyin: 'jīntiān'}
       - {text: 有点, ref: w.youdian, pinyin: 'yǒudiǎn'}
@@ -764,6 +774,8 @@ sentences:
   - id: s.wo-yiding-lai
     use: say
     kind: example
+    useful: true
+    useful_reason: 'Respuesta tal cual a una invitación.'
     segments:
       - {text: 我, ref: w.wo, pinyin: 'wǒ'}
       - {text: 一定, ref: w.yiding, pinyin: 'yídìng'}
@@ -824,6 +836,8 @@ sentences:
   - id: s.wo-de-shouji-huai-le
     use: say
     kind: example
+    useful: true
+    useful_reason: 'Se dice tal cual cuando el móvil deja de funcionar.'
     segments:
       - {text: 我, ref: w.wo, pinyin: 'wǒ'}
       - {text: 的, ref: w.de, pinyin: 'de'}
@@ -836,6 +850,8 @@ sentences:
   - id: s.dlg-ni-juede-zhege-zenmeyang
     use: hear
     kind: example
+    listen: true
+    listen_reason: 'Diálogo hecho para oír, turno a turno.'
     speakers: [A, B, A]
     segments:
       - {text: 你, ref: w.ni, pinyin: 'nǐ'}
@@ -1041,6 +1057,8 @@ sentences:
   - id: s.ni-gen-wo-yiqi-qu-ma
     use: say
     kind: example
+    useful: true
+    useful_reason: 'Invitación que se hace tal cual.'
     segments:
       - {pinyin: nǐ, ref: w.ni, text: 你}
       - {pinyin: gēn, ref: w.gen, text: 跟}
@@ -1066,6 +1084,8 @@ sentences:
   - id: s.women-yiqi-zou-ba
     use: say
     kind: example
+    useful: true
+    useful_reason: 'Se dice tal cual al salir con alguien.'
     segments:
       - {pinyin: wǒmen, ref: w.women, text: 我们}
       - {pinyin: yìqǐ, ref: w.yiqi, sandhi: true, text: 一起}

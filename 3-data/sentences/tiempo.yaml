@@ -28,6 +28,8 @@ sentences:
   - id: s.zhongwu-ni-qu-nar
     use: hear
     kind: example
+    useful: true
+    useful_reason: 'Se oye tal cual entre compañeros antes de comer.'
     segments:
       - {text: 中午, ref: w.zhongwu, pinyin: zhōngwǔ}
       - {text: 你, ref: w.ni, pinyin: nǐ}
@@ -52,6 +54,8 @@ sentences:
   - id: s.wo-huijia-shuijiao
     use: say
     kind: example
+    useful: true
+    useful_reason: 'Se dice tal cual al despedirse por la noche.'
     segments:
       - {text: 我, ref: w.wo, pinyin: wǒ}
       - {text: 回家, ref: w.huijia, pinyin: huíjiā}
@@ -61,7 +65,7 @@ sentences:
     source: {origin: inbox, batch: 003-2026-10-01-comer-dinero-y-contrastes, file: sin-fecha_pegado-en-el-chat-2.md, date: '2026-10-01'}
   - id: s.wo-meiyou-shijian
     use: say
-    kind: example
+    kind: formula
     segments:
       - {text: 我, ref: w.wo, pinyin: wǒ}
       - {text: 没有, ref: w.meiyou, pinyin: méiyǒu}
@@ -83,6 +87,8 @@ sentences:
   - id: s.jintian-hen-leng
     use: say
     kind: example
+    useful: true
+    useful_reason: 'Se dice tal cual hablando del tiempo.'
     segments:
       - {text: 今天, ref: w.jintian, pinyin: 'jīntiān'}
       - {text: 很, ref: w.hen, pinyin: 'hěn'}
@@ -171,6 +177,8 @@ sentences:
   - id: s.ni-you-shijian-de-shihou-gei-wo-da-dianhua
     use: say
     kind: example
+    useful: true
+    useful_reason: 'Se dice tal cual al despedirse.'
     segments:
       - {text: 你, ref: w.ni, pinyin: 'nǐ'}
       - {text: 有, ref: w.you.have, pinyin: 'yǒu'}
@@ -197,6 +205,8 @@ sentences:
   - id: s.dlg-shenmeshihou
     use: hear
     kind: example
+    listen: true
+    listen_reason: 'Diálogo hecho para oír, turno a turno.'
     speakers: [A, B, B]
     segments:
       - {text: 你, ref: w.ni, pinyin: nǐ}
@@ -237,6 +247,8 @@ sentences:
   - id: s.xianzai-ba-dian-shi-fen
     use: hear
     kind: example
+    listen: true
+    listen_reason: 'Una hora con minutos, para oírla: se confunde al oído.'
     segments:
       - {text: 现在, ref: w.xianzai, pinyin: xiànzài}
       - {text: 八, ref: w.ba, pinyin: bā}
@@ -314,6 +326,8 @@ sentences:
   - id: s.ni-deng-le-duojiu
     use: say
     kind: example
+    useful: true
+    useful_reason: 'Se pregunta tal cual al llegar tarde.'
     segments:
       - {text: 你, ref: w.ni, pinyin: nǐ}
       - {text: 等, ref: w.deng, pinyin: děng}
@@ -441,6 +455,8 @@ sentences:
   - id: s.dlg-ji-dian
     use: hear
     kind: example
+    listen: true
+    listen_reason: 'Diálogo hecho para oír, turno a turno.'
     speakers: [A, B, A]
     segments:
       - {text: 现在, ref: w.xianzai, pinyin: xiànzài}
@@ -477,6 +493,8 @@ sentences:
   - id: s.shi-dian-zuoyou
     use: say
     kind: example
+    useful: true
+    useful_reason: 'Es la respuesta tal cual a «¿a qué hora?».'
     segments:
       - {text: 十, ref: w.num.shi, pinyin: 'shí'}
       - {text: 点, ref: w.dian.oclock, pinyin: 'diǎn'}
@@ -487,6 +505,8 @@ sentences:
   - id: s.drill-times-zuoyou
     use: hear
     kind: example
+    listen: true
+    listen_reason: 'Dictado de clase: horas seguidas, para oírlas.'
     segments:
       - {text: 九, ref: w.num.jiu, pinyin: 'jiǔ'}
       - {text: 点, ref: w.dian.oclock, pinyin: 'diǎn'}
@@ -536,6 +556,8 @@ sentences:
   - id: s.wo-yijing-mai-le
     use: say
     kind: example
+    useful: true
+    useful_reason: 'Se dice tal cual cuando alguien se ofrece a comprarlo.'
     segments:
       - {text: 我, ref: w.wo, pinyin: 'wǒ'}
       - {text: 已经, ref: w.yijing, pinyin: 'yǐjīng'}
@@ -547,6 +569,8 @@ sentences:
   - id: s.wo-hai-mei-mai
     use: say
     kind: example
+    useful: true
+    useful_reason: 'Se dice tal cual cuando aún no lo has comprado.'
     segments:
       - {text: 我, ref: w.wo, pinyin: 'wǒ'}
       - {text: 还, ref: w.hai.still, pinyin: 'hái'}
@@ -635,6 +659,8 @@ sentences:
   - id: s.wo-shi-zuihou-yi-ge
     use: say
     kind: example
+    useful: true
+    useful_reason: 'Se dice tal cual en una cola.'
     segments:
       - {text: 我, ref: w.wo, pinyin: 'wǒ'}
       - {text: 是, ref: w.shi, pinyin: 'shì'}
@@ -723,6 +749,8 @@ sentences:
   - id: s.wo-xian-hui-jia
     use: say
     kind: example
+    useful: true
+    useful_reason: 'Se dice tal cual al despedirse.'
     segments:
       - {text: 我, ref: w.wo, pinyin: 'wǒ'}
       - {text: 先, ref: w.xian.first, pinyin: 'xiān'}
@@ -744,6 +772,8 @@ sentences:
   - id: s.wo-mingtian-lai
     use: say
     kind: example
+    useful: true
+    useful_reason: 'Se dice tal cual al quedar.'
     segments:
       - {text: 我, ref: w.wo, pinyin: 'wǒ'}
       - {text: 明天, ref: w.mingtian, pinyin: 'míngtiān'}
@@ -830,6 +860,8 @@ sentences:
   - id: s.women-zai-nali-jianmian
     use: say
     kind: example
+    useful: true
+    useful_reason: 'Se pregunta tal cual al quedar.'
     segments:
       - {text: 我们, ref: w.women, pinyin: 'wǒmen'}
       - {text: 在, ref: w.zai.at, pinyin: 'zài'}
@@ -853,6 +885,8 @@ sentences:
   - id: s.dlg-na-tian-jianmian
     use: hear
     kind: example
+    listen: true
+    listen_reason: 'Diálogo hecho para oír, turno a turno.'
     speakers: [A, B, A]
     segments:
       - {text: 我们, ref: w.women, pinyin: 'wǒmen'}
@@ -873,6 +907,8 @@ sentences:
   - id: s.ni-na-tian-lai
     use: say
     kind: example
+    useful: true
+    useful_reason: 'Se pregunta tal cual al quedar.'
     segments:
       - {text: 你, ref: w.ni, pinyin: 'nǐ'}
       - {text: 哪, ref: w.na.which, pinyin: 'nǎ'}
@@ -884,6 +920,8 @@ sentences:
   - id: s.wo-yao-hui-jia-le
     use: say
     kind: example
+    useful: true
+    useful_reason: 'Se dice tal cual al despedirse.'
     segments:
       - {pinyin: wǒ, ref: w.wo, text: 我}
       - {pinyin: yào, ref: w.yao, text: 要}
@@ -895,6 +933,8 @@ sentences:
   - id: s.wo-zai-hui-jia-de-lushang
     use: say
     kind: example
+    useful: true
+    useful_reason: 'Se dice o se escribe tal cual en un mensaje.'
     segments:
       - {pinyin: wǒ, ref: w.wo, text: 我}
       - {pinyin: zài, ref: w.zai.at, text: 在}
@@ -907,6 +947,8 @@ sentences:
   - id: s.wo-kuai-dao-jia-le
     use: say
     kind: example
+    useful: true
+    useful_reason: 'Se dice o se escribe tal cual en un mensaje.'
     segments:
       - {pinyin: wǒ, ref: w.wo, text: 我}
       - {pinyin: kuài, ref: w.kuai.fast, text: 快}
@@ -931,6 +973,8 @@ sentences:
   - id: s.wo-gang-dao-jia
     use: say
     kind: example
+    useful: true
+    useful_reason: 'Se dice o se escribe tal cual en un mensaje.'
     segments:
       - {pinyin: wǒ, ref: w.wo, text: 我}
       - {pinyin: gāng, ref: w.gang, text: 刚}
@@ -954,6 +998,8 @@ sentences:
   - id: s.wo-hai-zai-jia
     use: say
     kind: example
+    useful: true
+    useful_reason: 'Se dice o se escribe tal cual en un mensaje.'
     segments:
       - {pinyin: wǒ, ref: w.wo, text: 我}
       - {pinyin: hái, ref: w.hai.still, text: 还}
@@ -1001,6 +1047,8 @@ sentences:
   - id: s.wo-xiang-shui-yixia
     use: say
     kind: example
+    useful: true
+    useful_reason: 'Se dice tal cual cuando estás cansado.'
     segments:
       - {pinyin: wǒ, ref: w.wo, text: 我}
       - {pinyin: xiǎng, ref: w.xiang, text: 想}
@@ -1024,6 +1072,8 @@ sentences:
   - id: s.wo-xuyao-geng-duo-shijian
     use: say
     kind: example
+    useful: true
+    useful_reason: 'Se dice tal cual cuando te meten prisa.'
     segments:
       - {pinyin: wǒ, ref: w.wo, text: 我}
       - {pinyin: xūyào, ref: w.xuyao, text: 需要}
@@ -1065,6 +1115,8 @@ sentences:
   - id: s.dlg-dao-jia-le-ma
     use: hear
     kind: example
+    listen: true
+    listen_reason: 'Diálogo hecho para oír, turno a turno.'
     segments:
       - {pinyin: nǐ, ref: w.ni, text: 你}
       - {pinyin: dào, ref: w.dao.reach, text: 到}
@@ -1091,10 +1143,11 @@ sentences:
   - id: s.ni-meitian-ji-dian-qichuang
     use: say
     kind: example
+    useful: true
+    useful_reason: 'Se pregunta tal cual hablando de la rutina.'
     segments:
       - {pinyin: nǐ, ref: w.ni, text: 你}
-      - {pinyin: měi, ref: w.mei.each, text: 每}
-      - {pinyin: tiān, ref: w.tian, text: 天}
+      - {pinyin: měitiān, ref: w.meitian, text: 每天}
       - {pinyin: jǐ, ref: w.ji, text: 几}
       - {pinyin: diǎn, ref: w.dian.oclock, text: 点}
       - {pinyin: qǐchuáng, ref: w.qichuang, text: 起床}
@@ -1106,8 +1159,7 @@ sentences:
     kind: example
     segments:
       - {pinyin: wǒ, ref: w.wo, text: 我}
-      - {pinyin: měi, ref: w.mei.each, text: 每}
-      - {pinyin: tiān, ref: w.tian, text: 天}
+      - {pinyin: měitiān, ref: w.meitian, text: 每天}
       - {pinyin: qī, ref: w.num.qi, text: 七}
       - {pinyin: diǎn, ref: w.dian.oclock, text: 点}
       - {pinyin: qǐchuáng, ref: w.qichuang, text: 起床}
@@ -1117,6 +1169,8 @@ sentences:
   - id: s.ni-xue-zhongwen-duojiu-le
     use: say
     kind: example
+    useful: true
+    useful_reason: 'Es la pregunta que oye tal cual cualquiera que estudia chino.'
     segments:
       - {pinyin: nǐ, ref: w.ni, text: 你}
       - {pinyin: xué, ref: w.xue, text: 学}
@@ -1151,6 +1205,8 @@ sentences:
   - id: s.dlg-zhoumo-zuo-shenme
     use: hear
     kind: example
+    listen: true
+    listen_reason: 'Diálogo hecho para oír, turno a turno.'
     speakers: [A, B]
     segments:
       - {pinyin: nǐ, ref: w.ni, text: 你}
@@ -1184,6 +1240,8 @@ sentences:
   - id: s.ni-jintian-yao-zuo-shenme
     use: say
     kind: example
+    useful: true
+    useful_reason: 'Se pregunta tal cual, a diario.'
     segments:
       - {pinyin: nǐ, ref: w.ni, text: 你}
       - {pinyin: jīntiān, ref: w.jintian, text: 今天}

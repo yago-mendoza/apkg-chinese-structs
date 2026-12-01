@@ -119,7 +119,8 @@ exercises:
     skills: [reading, pinyin, tones]
     prompt: {text: '¿Cómo suena este hanzi? Escribe la sílaba con su tono.', hanzi: 球}
     answer: {typed: qiu2, hanzi: 球, pinyin: qiú, meaning: 'Sale en 足球 zúqiú «fútbol», 篮球 lánqiú «baloncesto».'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '求 qiú, a la derecha, le da el sonido: suenan igual.'}
   - id: x.charsound.dian
     added: 2026-10-06
     lang: es
@@ -128,7 +129,8 @@ exercises:
     skills: [reading, pinyin, tones]
     prompt: {text: '¿Cómo suena este hanzi? Escribe la sílaba con su tono.', hanzi: 电}
     answer: {typed: dian4, hanzi: 电, pinyin: diàn, meaning: 'Sale en 电影 diànyǐng «película», 电视 diànshì «televisión».'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: 'La electricidad de 电影 y 电视: siempre diàn, que cae como un rayo.'}
   - id: x.charsound.yin
     added: 2026-10-07
     lang: es
@@ -137,7 +139,8 @@ exercises:
     skills: [reading, pinyin, tones]
     prompt: {text: '¿Cómo suena este hanzi? Escribe la sílaba con su tono.', hanzi: 音}
     answer: {typed: yin1, hanzi: 音, pinyin: yīn, meaning: 'Sale en 音乐 yīnyuè «música», 拼音 pīnyīn «pinyin».'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: 'El sonido de 音乐 y de 拼音: siempre yīn, alto y sostenido como una nota.'}
   - id: x.dictation.pashan
     added: 2026-10-08
     lang: es
@@ -347,39 +350,6 @@ exercises:
     prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 唱歌}
     answer: {hanzi: 唱歌, pinyin: chànggē, meaning: cantar}
     comments: []
-  - id: x.produce.ta-xihuan-daqiu
-    added: 2026-10-31
-    lang: es
-    type: produce
-    sentence: s.ta-xihuan-daqiu
-    targets: [s.ta-xihuan-daqiu]
-    context: [w.ta.he, w.xihuan, w.daqiu]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Le gusta jugar a la pelota.»'}
-    answer: {meaning: Le gusta jugar a la pelota.}
-    comments: []
-  - id: x.produce.wo-xihuan-changge
-    added: 2026-10-31
-    lang: es
-    type: produce
-    sentence: s.wo-xihuan-changge
-    targets: [s.wo-xihuan-changge]
-    context: [w.wo, w.xihuan, w.changge]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Me gusta cantar.»'}
-    answer: {meaning: Me gusta cantar.}
-    comments: []
-  - id: x.produce.wo-xiang-xue-youyong
-    added: 2026-10-31
-    lang: es
-    type: produce
-    sentence: s.wo-xiang-xue-youyong
-    targets: [s.wo-xiang-xue-youyong]
-    context: [w.wo, w.xiang, w.xue, w.youyong]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Quiero aprender a nadar.»'}
-    answer: {meaning: Quiero aprender a nadar.}
-    comments: []
   - id: x.compose.quedar-manana
     added: '2026-11-06'
     lang: es
@@ -409,7 +379,8 @@ exercises:
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: '¿Tienes tiempo mañana? ¡Vamos a nadar juntos!'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '吧 al final convierte la frase en una propuesta: «¡vamos!».'}
   - id: x.produce.ni-mingtian-you-shijian-ma-qu-youyong
     added: 2026-11-06
     lang: es
@@ -420,7 +391,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «¿Tienes tiempo mañana? ¡Vamos a nadar juntos!»'}
     answer: {meaning: '¿Tienes tiempo mañana? ¡Vamos a nadar juntos!'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '吧 al final convierte la frase en una propuesta: «¡vamos!».'}
   - id: x.dictation.zhoumo
     added: 2026-11-06
     lang: es
@@ -512,7 +484,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «Voy al gimnasio.»'}
     answer: {meaning: Voy al gimnasio.}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '健身 ya es un verbo, «hacer ejercicio»: 去健身 es «ir a entrenar», sin decir el sitio.'}
   - id: x.produce.zheli-keyi-paizhao-ma
     added: 2026-11-11
     lang: es
@@ -599,7 +572,7 @@ exercises:
     targets: [w.ti, w.da.play]
     skills: [comprehension, discrimination]
     prompt: {text: '踢 y 打: ¿con cuál «se juega» al fútbol y con cuál al baloncesto?'}
-    answer: {meaning: '踢 es «dar patadas»: 踢足球. 打 es «golpear con la mano»: 打篮球, 打网球. El chino no tiene un «jugar» único para los deportes.'}
+    answer: {short: '踢, con el pie: 踢足球. 打, con la mano: 打篮球.', meaning: '踢 es «dar patadas»: 踢足球. 打 es «golpear con la mano»: 打篮球, 打网球. El chino no tiene un «jugar» único para los deportes.'}
     reveal: [s.wo-xihuan-ti-zuqiu, s.women-qu-da-lanqiu-ba]
     comments:
     - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '踢 lleva 足 «pie»: con el pie. 打 es golpear con la mano o con la raqueta.'}
@@ -667,18 +640,8 @@ exercises:
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: Me gusta jugar al fútbol.}
-    comments: []
-  - id: x.produce.wo-xihuan-ti-zuqiu
-    added: 2026-11-24
-    lang: es
-    type: produce
-    sentence: s.wo-xihuan-ti-zuqiu
-    targets: [s.wo-xihuan-ti-zuqiu]
-    context: [w.wo, w.xihuan, w.ti, w.zuqiu]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Me gusta jugar al fútbol.»'}
-    answer: {meaning: Me gusta jugar al fútbol.}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: 'Al fútbol se juega con el pie: 踢足球. Con la mano es 打: 打篮球.'}
   - id: x.listen.wo-changchang-qu-jianshenfang
     added: 2026-11-24
     lang: es
@@ -689,18 +652,8 @@ exercises:
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: Voy a menudo al gimnasio.}
-    comments: []
-  - id: x.produce.wo-changchang-qu-jianshenfang
-    added: 2026-11-24
-    lang: es
-    type: produce
-    sentence: s.wo-changchang-qu-jianshenfang
-    targets: [s.wo-changchang-qu-jianshenfang]
-    context: [w.wo, w.changchang, w.qu, w.jianshenfang]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Voy a menudo al gimnasio.»'}
-    answer: {meaning: Voy a menudo al gimnasio.}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '常常 va delante del verbo: 常常去 «ir a menudo».'}
   - id: x.charsound.jian-2
     added: 2026-11-24
     lang: es
@@ -710,7 +663,8 @@ exercises:
     prompt: {text: '¿Cómo suena este hanzi? Escribe la sílaba con su tono.', hanzi: 健}
     answer: {typed: jian4, hanzi: 健, pinyin: jiàn, meaning: 'Sale en 健身 jiànshēn «hacer ejercicio, ir al gimnasio», 健身房 jiànshēnfáng
         «gimnasio».'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '建 jiàn, a la derecha, le da el sonido: suenan igual.'}
   - id: x.contrast.youyong
     added: 2026-12-01
     lang: es
@@ -720,17 +674,6 @@ exercises:
     skills: [listening, tones, discrimination]
     prompt: {text: 'Escucha: ¿cuál de estas es?', audio: true}
     answer: {hanzi: 游泳, pinyin: yóuyǒng, meaning: nadar}
-    comments: []
-  - id: x.produce.wo-jintian-xiawu-yao-qu-youyong
-    added: 2026-12-01
-    lang: es
-    type: produce
-    sentence: s.wo-jintian-xiawu-yao-qu-youyong
-    targets: [s.wo-jintian-xiawu-yao-qu-youyong]
-    context: [w.wo, w.jintian, w.xiawu, w.yao, w.qu, w.youyong]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Esta tarde voy a ir a nadar.»'}
-    answer: {meaning: Esta tarde voy a ir a nadar.}
     comments: []
   - id: x.produce.women-qu-da-lanqiu-ba
     added: 2026-12-01
@@ -742,4 +685,5 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «Vamos a jugar al baloncesto.»'}
     answer: {meaning: Vamos a jugar al baloncesto.}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: 'Al baloncesto se «golpea»: 打篮球. 吧 al final lo vuelve propuesta.'}

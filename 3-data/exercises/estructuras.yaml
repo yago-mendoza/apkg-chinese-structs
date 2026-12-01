@@ -127,10 +127,10 @@ exercises:
     type: pattern
     targets: [st.jiao]
     context: [w.jiao]
-    sentence: s.wo-jiao-mengyichen
+    sentence: s.wo-jiao-dawei
     reveal: []
     skills: [grammar, discrimination]
-    prompt: {text: '¿Cuál se dice así en chino? «Me llamo Mèng Yìchén.»'}
+    prompt: {text: '¿Cuál se dice así en chino? «Me llamo David.»'}
     answer: {meaning: '叫 ya es el verbo, «llamarse»: no lleva 是.'}
     comments: []
   - id: x.calque.xing
@@ -142,8 +142,8 @@ exercises:
     sentence: s.wo-xing-meng
     reveal: []
     skills: [grammar, discrimination]
-    prompt: {text: '¿Cuál se dice así en chino? «Me apellido Mèng.»'}
-    answer: {meaning: '姓 es aquí el verbo «apellidarse»: 我姓孟. «Mi apellido Mèng» se queda sin verbo.'}
+    prompt: {text: '¿Cuál se dice así en chino? «Me apellido Wáng.»'}
+    answer: {meaning: '姓 es aquí el verbo «apellidarse»: 我姓王. «Mi apellido Wáng» se queda sin verbo.'}
     comments: []
   - id: x.calque.laizi
     added: 2026-10-01
@@ -636,7 +636,7 @@ exercises:
     targets: [st.yao-le, st.v-le]
     skills: [comprehension, discrimination]
     prompt: {text: '我到家了 y 我要回家了: ¿qué cambia?'}
-    answer: {meaning: '我到家了: ya he llegado (了: ya cambió). 我要回家了: me voy ya a casa (要…了: está a punto de pasar).'}
+    answer: {short: '我到家了: ya he llegado. 我要回家了: me voy ya.', meaning: '我到家了: ya he llegado (了: ya cambió). 我要回家了: me voy ya a casa (要…了: está a punto de pasar).'}
     comments: []
   - id: x.calque.yao-le
     added: 2026-10-31
@@ -763,8 +763,9 @@ exercises:
     targets: [st.de-relative]
     skills: [comprehension, discrimination]
     prompt: {text: '你喜欢的人 y 喜欢你的人: ¿quién quiere a quién?'}
-    answer: {meaning: '你喜欢的人: la persona que te gusta (tú la quieres). 喜欢你的人: la persona a la que le gustas (te quiere a ti). Lo que va antes de 的 describe a 人: empieza por el final.'}
-    comments: []
+    answer: {short: '你喜欢的人: quien te gusta. 喜欢你的人: a quien le gustas.', meaning: '你喜欢的人: la persona que te gusta (tú la quieres). 喜欢你的人: la persona a la que le gustas (te quiere a ti). Lo que va antes de 的 describe a 人: empieza por el final.'}
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: 'Truco: empieza por 人 y lee hacia atrás.'}
   - id: x.nuance.xiang-ni-xiang-rang-ni
     added: '2026-11-11'
     lang: es
@@ -772,8 +773,9 @@ exercises:
     targets: [st.xiang-rang]
     skills: [comprehension, discrimination]
     prompt: {text: '我想你 y 我想让你去: ¿qué cambia?'}
-    answer: {meaning: '我想你: «te echo de menos» (想 + persona, sin acción detrás). 我想让你去: «quiero que vayas»: 让 mete a la persona que hace la acción.'}
-    comments: []
+    answer: {short: '我想你: te echo de menos. 我想让你去: quiero que vayas.', meaning: '我想你: «te echo de menos» (想 + persona, sin acción detrás). 我想让你去: «quiero que vayas»: 让 mete a la persona que hace la acción.'}
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '让 mete a otra persona en la acción: 让你去 «que vayas tú».'}
   - id: x.calque.xiang-rang
     added: 2026-11-11
     lang: es
@@ -823,3 +825,25 @@ exercises:
     prompt: {text: '¿Cuál se dice así en chino? «Pues entonces no voy.»'}
     answer: {meaning: '就 va detrás del sujeto, pegado al verbo: 那我就….'}
     comments: []
+  - id: x.nuance.men-kai-zhe
+    added: 2026-12-01
+    lang: es
+    type: nuance
+    targets: [w.zhe.dur]
+    skills: [comprehension, discrimination]
+    prompt: {text: '门开着。 y 请开门。: ¿cuál describe cómo está la puerta y cuál pide hacer algo?'}
+    answer: {short: '门开着: está abierta. 请开门: ábrela.', meaning: '门开着: 着 detrás del verbo dice que se abrió y así sigue, como una foto. 请开门: 开 solo es la acción de abrir, que se pide.'}
+    reveal: [s.men-kai-zhe, s.qing-kai-men]
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '着 pinta la escena tal como queda: 门开着, 你坐着吧 «quédate sentado».'}
+  - id: x.nuance.gaoxing-de-pao-de
+    added: 2026-12-01
+    lang: es
+    type: nuance
+    targets: [w.de.adv, w.de.complement]
+    skills: [comprehension, discrimination]
+    prompt: {text: '他高兴地走了。 y 他跑得很快。: ¿dónde va cada de y qué une?'}
+    answer: {short: '地, delante del verbo: cómo lo hace. 得, detrás: cómo sale.', meaning: '高兴地走了: 地 une el adjetivo con el verbo que viene detrás. 跑得很快: 得 une el verbo con cómo salió. Suenan igual; los separa la escritura.'}
+    reveal: [s.ta-gaoxing-de-zou-le, s.ta-pao-de-hen-kuai]
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: 'Truco: delante del verbo, 地; detrás, 得.'}

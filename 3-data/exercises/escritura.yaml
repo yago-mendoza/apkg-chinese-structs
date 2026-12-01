@@ -166,7 +166,7 @@ exercises:
     targets: [c.side.ren, c.side.yan]
     skills: [comprehension, discrimination]
     prompt: {text: '¿De qué carácter vienen 亻 y 讠, y qué traen?'}
-    answer: {meaning: '亻 viene de 人 «persona» (你, 他); 讠, de 言 «palabra», y casi siempre trae la idea de hablar (请, 谢谢, 认识).
+    answer: {short: '亻 de 人, persona; 讠 de 言, hablar.', meaning: '亻 viene de 人 «persona» (你, 他); 讠, de 言 «palabra», y casi siempre trae la idea de hablar (请, 谢谢, 认识).
         A la izquierda de un carácter, las piezas se estrechan.'}
     lang: es
     comments: []
@@ -187,7 +187,7 @@ exercises:
     targets: [w.zi.char, w.ci.word]
     skills: [comprehension, discrimination]
     prompt: {text: '字 y 词: ¿qué diferencia hay?'}
-    answer: {meaning: '字 es un carácter, una sílaba escrita (学). 词 es una palabra, de uno o más caracteres (学生). 汉字 «caracteres chinos»; 生词 «palabras nuevas».'}
+    answer: {short: '字: un carácter (学). 词: una palabra (学生).', meaning: '字 es un carácter, una sílaba escrita (学). 词 es una palabra, de uno o más caracteres (学生). 汉字 «caracteres chinos»; 生词 «palabras nuevas».'}
     comments: []
   - id: x.dictation.zi.char
     added: 2026-10-07
@@ -380,28 +380,6 @@ exercises:
     prompt: {text: 'Escribe el tono de cada sílaba (1–4, 5 = neutro).', hanzi: 句子, pinyin: ju zi}
     answer: {typed: '45', hanzi: 句子, pinyin: jùzi, meaning: frase}
     comments: []
-  - id: x.produce.wo-xie-hanzi
-    added: 2026-10-07
-    lang: es
-    type: produce
-    sentence: s.wo-xie-hanzi
-    targets: [s.wo-xie-hanzi]
-    context: [w.wo, w.xie, w.hanzi]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Escribo caracteres chinos.»'}
-    answer: {meaning: Escribo caracteres chinos.}
-    comments: []
-  - id: x.produce.wo-lianxi-pinyin
-    added: 2026-10-07
-    lang: es
-    type: produce
-    sentence: s.wo-lianxi-pinyin
-    targets: [s.wo-lianxi-pinyin]
-    context: [w.wo, w.lianxi, w.pinyin]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Practico pinyin.»'}
-    answer: {meaning: Practico pinyin.}
-    comments: []
   - id: x.contrast.ci.word
     added: 2026-10-08
     lang: es
@@ -503,17 +481,6 @@ exercises:
     skills: [reading, pinyin]
     prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 毛笔}
     answer: {hanzi: 毛笔, pinyin: máobǐ, meaning: pincel (de caligrafía)}
-    comments: []
-  - id: x.produce.wo-dei-xian-fuxi-yixia-biji
-    added: 2026-10-08
-    lang: es
-    type: produce
-    sentence: s.wo-dei-xian-fuxi-yixia-biji
-    targets: [s.wo-dei-xian-fuxi-yixia-biji]
-    context: [w.wo, w.dei, w.xian.first, w.fuxi, w.yixia, w.biji]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Antes tengo que repasar los apuntes.»'}
-    answer: {meaning: Antes tengo que repasar los apuntes.}
     comments: []
   - id: x.contrast.mu.eye
     added: '2026-10-10'

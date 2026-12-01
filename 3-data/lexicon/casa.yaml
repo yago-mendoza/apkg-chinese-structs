@@ -9,7 +9,9 @@ entries:
     pinyin: shū
     meaning: {es: libro, en: book}
     source: {origin: class, batch: 001-2026-09-25-primeras-clases, file: sin-fecha_hojas-01-06.txt, date: '2026-09-21'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, aim: shape, text: 'Un libro abierto con el marcapáginas, el punto, asomando. Shū alto y plano, como un estante bien ordenado.'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 'Se cuenta con 本: 一本书. 看书 es «leer»: mirar un libro.'}
   - id: w.shouji
     use: say
     role: content
@@ -21,6 +23,7 @@ entries:
     comments:
       - {by: agent, kind: linguistic, private: false, date: 2026-09-25, text: 手 «mano» + 机 «máquina».}
       - {by: agent, kind: character, private: false, date: '2026-09-27', text: '机 jī «máquina» (con 木 a la izquierda, no 扌): 手机 es la máquina de mano; 飞机 fēijī, la que vuela; 机票 jīpiào, su billete.'}
+      - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, aim: meaning, text: 'La máquina 机 de la mano 手: el móvil, siempre en la mano. Shǒu se hunde al bajar la vista a la pantalla.'}
   - id: w.men
     use: hear
     role: content
@@ -32,6 +35,7 @@ entries:
     source: {origin: inbox, batch: 002-2026-09-29-clima-apellidos-y-caracteres, file: mixto_29_y_hoy la de hace 2 dias.md, date: '2026-09-27'}
     comments:
       - {by: agent, kind: character, private: false, date: '2026-09-27', text: El dibujo de una puerta de dos hojas.}
+      - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, aim: shape, text: 'Una puerta con su marco y la aldaba arriba. Mén sube, como la puerta que se abre hacia ti.'}
   - id: w.kuaizi
     use: hear
     role: content
@@ -42,7 +46,9 @@ entries:
     accept_pinyin_mismatch: 'sufijo átono: kuàizi'
     connection: {kind: sound, with: [快], text: '快 kuài «rápido» da el sonido a 筷 kuài, con ⺮ «bambú» encima.'}
     source: {origin: inbox, batch: 003-2026-10-01-comer-dinero-y-contrastes, file: sin-fecha_pegado-en-el-chat-2.md, date: '2026-10-01'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, aim: shape, text: 'Bambú ⺮ y rápido 快: palillos rápidos para comer. Kuài cae como los palillos sobre el arroz.'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '子 al final es un sufijo átono, como en 桌子, 椅子 y 杯子.'}
   - id: w.baozhi
     use: hear
     role: content
@@ -51,7 +57,9 @@ entries:
     pinyin: 'bàozhǐ'
     meaning: {es: 'periódico', en: 'newspaper'}
     source: {origin: inbox, batch: 003-2026-10-01-comer-dinero-y-contrastes, file: sin-fecha_pegado-en-el-chat-2.md, date: '2026-10-01'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, aim: meaning, text: 'El papel 纸 que informa 报: el periódico. Bào cae como el periódico sobre el felpudo.'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 'Se lee con 看, como un libro: 看报纸 «leer el periódico».'}
   - id: w.dianshi
     use: say
     role: content
@@ -61,7 +69,9 @@ entries:
     meaning: {es: 'televisión, la tele', en: 'television, TV'}
     source: {origin: class, batch: 004-2026-10-02-ser-nombres-y-describir, file: deberes 2026-09-24, date: '2026-09-24'}
     connection: {kind: sound, with: [礻], text: '视 shì toma el sonido de 示 shì, que a la izquierda de un carácter se escribe 礻: por eso suenan igual.'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, aim: meaning, text: 'Mirar 视 con electricidad 电: la tele. Diàn y shì caen, como el dedo que pulsa dos veces el mando.'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 'Se ve con 看: 看电视 «ver la tele».'}
   - id: w.bi.pen
     use: say
     role: content
@@ -70,7 +80,9 @@ entries:
     pinyin: 'bǐ'
     meaning: {es: 'bolígrafo, lápiz', en: 'pen'}
     source: {origin: class, batch: 006-2026-10-06-edad-numeros-y-familia, file: diapositivas 2026-10-06, date: '2026-10-06'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, aim: shape, text: 'Bambú ⺮ con pelo 毛 en la punta: el pincel de siempre, hoy también el boli. Bǐ se hunde como la punta al escribir.'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 'Vale para el bolígrafo, el lápiz y el pincel: todo lo que escribe.'}
   - id: w.beizi
     use: say
     role: content
@@ -79,7 +91,9 @@ entries:
     pinyin: 'bēizi'
     meaning: {es: 'vaso, taza', en: 'cup, glass'}
     source: {origin: class, batch: 006-2026-10-06-edad-numeros-y-familia, file: diapositivas 2026-10-06, date: '2026-10-06'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, aim: shape, text: 'Madera 木 que no 不 deja salir el agua: el vaso. Bēi alto y plano, como un vaso lleno hasta arriba.'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 'El vaso o la taza como objeto; para pedir una bebida se cuenta con 杯: 一杯水.'}
   - id: w.dianhua
     use: say
     role: content
@@ -88,7 +102,9 @@ entries:
     pinyin: 'diànhuà'
     meaning: {es: 'teléfono', en: 'telephone'}
     source: {origin: class, batch: 006-2026-10-06-edad-numeros-y-familia, file: diapositivas 2026-10-06, date: '2026-10-06'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, aim: meaning, text: 'Palabras 话 que viajan con la electricidad 电: el teléfono. Diàn-huà, dos caídas, como colgar con fuerza.'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 'Llamar por teléfono es 打电话: con 打, «dar».'}
   - id: w.zhi.paper
     alike_seen: [w.zhi.only]
     use: say
@@ -98,7 +114,9 @@ entries:
     pinyin: 'zhǐ'
     meaning: {es: 'papel', en: 'paper'}
     source: {origin: inbox, batch: 007-2026-10-07-fechas-ordinales-y-clasificadores, file: review-006-2026-10-06-edad-numeros-y-familia.md, date: '2026-10-07'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, aim: shape, text: 'Hilos 纟 prensados en una hoja: papel. Zhǐ se hunde como el papel al doblarlo.'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 'El mismo 纸 de 报纸 «periódico»: el papel que informa.'}
   - id: w.yifu
     use: say
     role: content
@@ -108,7 +126,9 @@ entries:
     meaning: {es: 'ropa', en: 'clothes'}
     accept_pinyin_mismatch: 'la segunda sílaba se dice átona'
     source: {origin: inbox, batch: 007-2026-10-07-fechas-ordinales-y-clasificadores, file: review-006-2026-10-06-edad-numeros-y-familia.md, date: '2026-10-07'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, aim: shape, text: 'La prenda 衣 con su cuello y sus faldones: la ropa. Yī plano, como la ropa doblada en el armario.'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 'Ponerse la ropa es 穿衣服, con 穿; lavarla, 洗衣服.'}
   - id: w.bingxiang
     use: say
     role: content
@@ -121,6 +141,7 @@ entries:
       - {by: agent, kind: linguistic, private: false, date: '2026-10-08', text: 'Palabra a palabra: 冰 «hielo» + 箱 «caja»: «caja de hielo».'}
       - {by: yago, kind: teacher, private: false, date: '2026-10-08', text: 'En clase: 这是一个冰箱。 «Esto es una nevera.» 个 es su clasificador.'}
       - {by: agent, kind: character, private: false, date: '2026-10-08', text: '相 xiāng da el sonido a 箱 xiāng y a 想 xiǎng; ⺮ «bambú» da el sentido de 箱: las cajas eran de bambú.'}
+      - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, aim: meaning, text: 'La caja 箱 del hielo 冰: la nevera. Bīng-xiāng, dos tonos altos y planos, fríos como un estante.'}
   - id: w.chuang
     use: hear
     role: content
@@ -131,6 +152,7 @@ entries:
     source: {origin: class, batch: 008-2026-10-08-pedir-ayuda-lugares-y-finales, file: diapositivas 2026-10-08, date: '2026-10-08'}
     comments:
       - {by: agent, kind: linguistic, private: false, date: '2026-10-08', text: '起床 qǐchuáng «levantarse» lleva 床: «salir de la cama».'}
+      - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, aim: shape, text: 'Madera 木 bajo un tejado 广: la cama. Chuáng sube, como al estirarte para levantarte.'}
   - id: w.zhong.clock
     use: hear
     role: content
@@ -142,6 +164,7 @@ entries:
     source: {origin: class, batch: 008-2026-10-08-pedir-ayuda-lugares-y-finales, file: diapositivas 2026-10-08, date: '2026-10-08'}
     comments:
       - {by: agent, kind: linguistic, private: false, date: '2026-10-08', text: '钟 es el reloj de pared o el de una torre; el de pulsera es 手表.'}
+      - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, aim: shape, text: 'Metal 钅 en el centro 中 de la torre: la campana que da la hora. Zhōng plano, como un tañido largo.'}
   - id: w.shoubiao
     use: say
     role: content
@@ -151,9 +174,10 @@ entries:
     meaning: {es: 'reloj (de pulsera)', en: 'watch'}
     source: {origin: class, batch: 008-2026-10-08-pedir-ayuda-lugares-y-finales, file: diapositivas 2026-10-08, date: '2026-10-08'}
     comments:
-      - {by: agent, kind: linguistic, private: false, date: '2026-10-08', text: 'Palabra a palabra: 手 «mano» + 表 «indicador». Dos terceros tonos: se dice shóubiǎo.'}
+      - {by: agent, kind: linguistic, private: false, date: '2026-10-08', text: 'Palabra a palabra: 手 «mano» + 表 «indicador».'}
       - {by: yago, kind: teacher, private: false, date: '2026-10-08', text: 'En clase: 我没有手表。 «No tengo reloj.»'}
       - {by: yago, kind: sound, private: false, date: '2026-10-08', text: 'En biǎo, la a bien marcada y la o floja.', original: 'shoubiao, la a es pija  y la o floja'}
+      - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, aim: meaning, text: 'Lo que se lleva a la vista 表 en la mano 手: el reloj de pulsera.'}
   - id: w.erji
     use: say
     role: content
@@ -164,6 +188,7 @@ entries:
     source: {origin: class, batch: 008-2026-10-08-pedir-ayuda-lugares-y-finales, file: diapositivas 2026-10-08, date: '2026-10-08'}
     comments:
       - {by: agent, kind: linguistic, private: false, date: '2026-10-08', text: 'Palabra a palabra: 耳 «oreja» + 机 «aparato».'}
+      - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, aim: meaning, text: 'La máquina 机 de la oreja 耳: los auriculares. Ěr se hunde como el auricular dentro de la oreja.'}
   - id: w.fangjian
     use: say
     role: content
@@ -175,6 +200,7 @@ entries:
     comments:
       - {by: agent, kind: linguistic, private: false, date: '2026-10-08', text: 'Con un lugar, 在 + sitio + 里: 我在房间里 «estoy en la habitación».'}
       - {by: yago, kind: linguistic, private: false, date: '2026-10-11', text: 'Palabra a palabra: 房 «casa» + 间 «sala, espacio». El chino suele precisar con una segunda pieza: 洗手间 es «la sala de lavarse las manos». 空间 kōngjiān [HSK 4] es «espacio».', original: 'CLARO Y YO AUQ IDIRIA ,peor porque o solo fàng si ya es hab ... porque fáng es habiticaon is pero como competne entonces par ocnifmar que es la palabra, en efecto, usamos el jian, fangjian, habitacon como espacio'}
+      - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, aim: meaning, text: 'El hueco 间 de la casa 房: una habitación. Fáng sube como la puerta al abrirse.'}
   - id: w.dadianhua
     use: say
     role: content
@@ -185,6 +211,7 @@ entries:
     source: {origin: inbox, batch: 008-2026-10-08-pedir-ayuda-lugares-y-finales, file: review-007-2026-10-07-fechas-ordinales-y-clasificadores.md, date: '2026-10-08'}
     comments:
       - {by: agent, kind: linguistic, private: false, date: '2026-10-08', text: 'Palabra a palabra: 打 «dar, golpear» + 电话 «teléfono». A quién se llama va delante, con 给: 给我打电话 «llámame».'}
+      - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, aim: meaning, text: 'Golpear 打 el teléfono 电话: en los de antes se marcaba a golpe de dedo. Llamar por teléfono.'}
   - id: w.guan
     use: hear
     role: content
@@ -195,6 +222,7 @@ entries:
     source: {origin: inbox, batch: 010-2026-10-11-construir-numeros-y-movimiento, file: review-009-2026-10-10-situaciones-huecos-y-contrastes.md, date: '2026-10-11'}
     comments:
       - {by: agent, kind: linguistic, private: false, date: '2026-10-11', text: '关门 «cerrar la puerta»; 关手机 «apagar el móvil». Es el 关 de 没关系: 关系 guānxi [HSK 3] es «relación».'}
+      - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, aim: shape, text: 'Dos cuernos sobre la tranca de la puerta: cerrar. Guān plano, como una puerta que se queda cerrada.'}
   - id: w.zhuozi
     use: hear
     role: content
@@ -203,7 +231,9 @@ entries:
     pinyin: 'zhuōzi'
     meaning: {es: 'mesa', en: 'table'}
     source: {origin: class, batch: 011-2026-10-16-clase-primero-edad-y-opiniones, file: 'diapositivas 2026-10-13', date: '2026-10-13'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, aim: shape, text: 'Madera 木 alta 卓: la mesa. Zhuō plano y alto, como su tablero.'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 'Mesa y silla van juntas: 桌子 y 椅子, las dos con 木 «madera» y el sufijo 子.'}
   - id: w.fangzi
     use: hear
     role: content
@@ -214,6 +244,7 @@ entries:
     source: {origin: class, batch: 011-2026-10-16-clase-primero-edad-y-opiniones, file: 'diapositivas 2026-10-13', date: '2026-10-13'}
     comments:
       - {by: agent, kind: linguistic, private: false, date: '2026-10-13', text: 'El edificio; tu hogar es 家.'}
+      - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, aim: shape, text: 'Una puerta 户 en un sitio 方: la casa, el edificio. Fáng sube como un tejado.'}
   - id: w.yizi
     use: hear
     role: content
@@ -222,7 +253,9 @@ entries:
     pinyin: 'yǐzi'
     meaning: {es: 'silla', en: 'chair'}
     source: {origin: class, batch: 011-2026-10-16-clase-primero-edad-y-opiniones, file: 'diapositivas 2026-10-13', date: '2026-10-13'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, aim: shape, text: 'Madera 木 con un respaldo raro 奇: la silla. Yǐ se hunde como tú al sentarte.'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 'Mesa y silla van juntas: 桌子 y 椅子, las dos con 木 «madera» y el sufijo 子.'}
   - id: w.shafa
     use: hear
     role: content
@@ -233,6 +266,7 @@ entries:
     source: {origin: class, batch: 011-2026-10-16-clase-primero-edad-y-opiniones, file: 'deberes 2026-10-13', date: '2026-10-13'}
     comments:
       - {by: agent, kind: linguistic, private: false, date: '2026-10-13', text: 'Préstamo del inglés sofa: suena casi igual.'}
+      - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, aim: shape, text: 'Arena 沙 suelta, blanda como un sofá. Shā-fā, dos tonos altos y planos, mullidos.'}
   - id: w.zhaopian
     use: hear
     role: content
@@ -241,7 +275,9 @@ entries:
     pinyin: 'zhàopiàn'
     meaning: {es: 'foto', en: 'photo'}
     source: {origin: class, batch: 011-2026-10-16-clase-primero-edad-y-opiniones, file: 'deberes 2026-10-13', date: '2026-10-13'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, aim: meaning, text: 'Una lámina 片 que la luz 照 ha retratado: la foto. Zhào cae como el clic del disparador.'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 'Palabra a palabra: 照 «alumbrar, retratar» + 片 «lámina».'}
   - id: w.maikefeng
     use: hear
     role: content
@@ -256,6 +292,7 @@ entries:
     source: {origin: class, batch: 011-2026-10-16-clase-primero-edad-y-opiniones, file: 'deberes 2026-10-13', date: '2026-10-13', rescued: 012-2026-10-19-querer-poder-y-matices}
     comments:
       - {by: agent, kind: linguistic, private: false, date: '2026-10-19', text: 'Préstamo: 麦克 imita «micro» y 风, «phone». Para recordarlo: el «viento» de la voz entra por el micro. En las videollamadas se oye 麦 a secas: 开麦 «abre el micro».'}
+      - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, aim: meaning, text: 'Mài y kè caen y fēng se queda alto: dos golpecitos al micro, «toc, toc», y un soplo.'}
   - id: w.zhu.live
     use: say
     role: content
@@ -267,6 +304,7 @@ entries:
     comments:
       - {by: agent, kind: linguistic, private: false, date: '2026-10-19', text: 'Dónde se vive o se duerme: 你住在哪里？ «¿dónde vives?». Para «vivir» en el sentido de la vida, 生活 [HSK 2].'}
       - {by: agent, date: '2026-11-06', kind: tip, private: false, text: '住 + tiempo: 我住三天 «me quedo tres días». 住在 + sitio: 我住在北京. Los dos a la vez: 我在北京住两天 «me quedo dos días en Pekín».'}
+      - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, aim: shape, text: 'Una persona 亻 junto al dueño 主 de la casa: vive ahí. Zhù cae como las maletas al llegar.'}
   - id: w.chuan.wear
     use: say
     role: content
@@ -277,6 +315,7 @@ entries:
     source: {origin: gaps, batch: 012-2026-10-19-querer-poder-y-matices, file: 'propuesta del agente: HSK 1 por frecuencia', date: '2026-10-19'}
     comments:
       - {by: agent, kind: linguistic, private: false, date: '2026-10-19', text: 'Ropa y zapatos: 穿衣服 «vestirse»; 我穿这件 «me pongo esta».'}
+      - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, aim: shape, text: 'Dientes 牙 que abren agujeros 穴: por los agujeros de la ropa metes brazos y piernas. Chuān plano, como al estirar la manga.'}
   - id: g.zhu-zhu
     kind: group
     basis: soundalike
@@ -329,6 +368,7 @@ entries:
     source: {batch: 015-2026-10-31-volver-a-casa-y-para-entender, date: '2026-10-31', file: 'propuesta del agente: HSK 1 por frecuencia', origin: gaps}
     comments:
       - {by: agent, date: '2026-10-31', kind: linguistic, private: false, text: '三楼 «el tercer piso»: el número delante, sin 第. 楼下 «abajo», 楼上 «arriba».'}
+      - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, aim: shape, text: 'Madera 木 apilada planta sobre planta: el edificio. Lóu sube como el ascensor.'}
   - id: w.xi.wash
     use: say
     role: content
@@ -352,6 +392,7 @@ entries:
     source: {origin: gaps, batch: 016-2026-11-06-improvisar-y-la-clase-del-6, file: 'propuesta del agente: HSK 1 por frecuencia', date: '2026-11-06'}
     comments:
       - {by: agent, date: '2026-11-06', kind: linguistic, private: false, text: '家里 es «en casa», dentro: 家里有人吗？ «¿hay alguien en casa?».'}
+      - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, aim: meaning, text: 'Dentro 里 de casa 家: en casa. Jiā plano y tranquilo, como una tarde en el sofá.'}
   - id: w.yusan
     use: hear
     role: content
@@ -365,6 +406,7 @@ entries:
     source: {origin: class, batch: 016-2026-11-06-improvisar-y-la-clase-del-6, file: hoja de clase 2026-11-06, date: '2026-11-06'}
     comments:
       - {by: agent, date: '2026-11-06', kind: linguistic, private: false, text: '雨 «lluvia» + 伞 «paraguas»: 伞 es un paraguas abierto dibujado.'}
+      - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, aim: shape, text: 'El paraguas 伞 para la lluvia 雨: 伞 es un paraguas abierto, con sus varillas y el mango.'}
   - id: w.qichuang
     use: say
     role: content
@@ -376,6 +418,7 @@ entries:
     comments:
       - {by: yago, date: '2026-11-06', kind: teacher, private: false, text: 'La pregunta que más marcó: 你每天几点起床？ «¿a qué hora te levantas cada día?».'}
       - {by: agent, date: '2026-11-06', kind: linguistic, private: false, text: 起 «levantarse» + 床 «cama». El mismo 起 de 一起 y de 对不起.}
+      - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, aim: meaning, text: 'Levantarse 起 de la cama 床: qǐ se hunde en la almohada y chuáng sube cuando por fin te incorporas.'}
   - id: w.anjing
     use: say
     role: content
@@ -387,6 +430,7 @@ entries:
     source: {origin: review, batch: 017-2026-11-11-pedir-en-el-restaurante, file: review-016-2026-11-06-improvisar-y-la-clase-del-6.md, date: '2026-11-11'}
     comments:
       - {by: agent, date: '2026-11-11', kind: usage, private: false, text: '我想要一个安静的房间 «quiero una habitación tranquila». Para pedir silencio: 请安静！.'}
+      - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, aim: meaning, text: 'A salvo 安 y en calma 静: silencio. Ān plano, sin ruido, y jìng cae como un «chss».'}
   - id: w.zuofan
     use: say
     role: content
@@ -397,6 +441,7 @@ entries:
     source: {origin: review, batch: 017-2026-11-11-pedir-en-el-restaurante, file: review-016-2026-11-06-improvisar-y-la-clase-del-6.md, date: '2026-11-11'}
     comments:
       - {by: agent, date: '2026-11-11', kind: usage, private: false, text: 我在做饭 «estoy cocinando». 他做的饭很好吃 «la comida que hace está muy buena».}
+      - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, aim: meaning, text: 'Hacer 做 la comida 饭: cocinar. Zuò y fàn caen, como el cuchillo sobre la tabla.'}
   - id: w.ganjing
     use: say
     role: content
@@ -407,6 +452,7 @@ entries:
     source: {origin: gaps, batch: 017-2026-11-11-pedir-en-el-restaurante, file: 'propuesta del agente: HSK 1 por frecuencia (review 016)', date: '2026-11-11'}
     comments:
       - {by: agent, date: '2026-11-11', kind: linguistic, private: false, text: 'El 干 gān de «seco», no el gàn de «hacer»: seco y limpio.'}
+      - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, aim: meaning, text: 'Seco 干 y limpio 净: como un plato recién fregado y secado. Gān plano y jìng cae: reluciente.'}
   - id: w.dishang
     use: hear
     role: content
@@ -416,4 +462,6 @@ entries:
     meaning: {es: en el suelo, en: on the ground}
     accept_pinyin_mismatch: 上 es átono en el habla
     source: {origin: gaps, batch: 017-2026-11-11-pedir-en-el-restaurante, file: 'propuesta del agente: HSK 1 por frecuencia (review 016)', date: '2026-11-11'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, aim: meaning, text: 'Encima 上 del suelo 地: en el suelo. Dì cae, como lo que se te cae al suelo.'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '上 aquí es «sobre»: 地上 «en el suelo», como 桌子上 «en la mesa».'}

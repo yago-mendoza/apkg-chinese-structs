@@ -29,6 +29,7 @@ entries:
       - {by: agent, kind: linguistic, private: false, date: 2026-09-26, text: 'También se dice 妈 mā sola, sobre todo para llamarla (妈！).
           爸妈 bàmā son papá y mamá juntos, en registro coloquial.'}
       - {by: yago, kind: note, private: false, date: '2026-10-01', text: 'Frente a 爸爸 bàba: 妈 mā va alto y plano; 爸 bà cae.', original: 'En el de mama bama baba ebserva los tonos y ponlo de manifesto contrastando'}
+      - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, aim: meaning, text: 'Ma-ma, el primer sonido de casi cualquier bebé: alto y plano, como una llamada que no se cansa.'}
   - id: w.erzi
     use: say
     role: content
@@ -39,6 +40,7 @@ entries:
     source: {origin: class, batch: 001-2026-09-25-primeras-clases, file: sin-fecha_hojas-13-15.txt, date: '2026-09-23'}
     comments:
       - {by: yago, kind: note, private: false, date: '2026-09-27', text: 'En 儿子 no hace falta marcar el género: es la forma por defecto; en 女儿 sí, con 女.', original: el hjio no hace falta poner su genero proque es bovio es basico es lo que dan por default}
+      - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, aim: shape, text: '儿 corre y 子 va envuelto en su manta: dos veces niño, el hijo. Ér sube como el «¿eh?» de un niño curioso.'}
   - id: w.nver
     use: say
     role: content
@@ -47,6 +49,9 @@ entries:
     pinyin: nǚ'ér
     meaning: {es: hija, en: daughter}
     source: {origin: class, batch: 001-2026-09-25-primeras-clases, file: sin-fecha_hojas-13-15.txt, date: '2026-09-23'}
+    comments:
+      - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, aim: shape, text: 'El niño 儿 de la mujer 女: la hija. Nǚ se hunde y ér sube, como agacharse a cogerla en brazos y levantarla.'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 'Se cuenta con 个: 一个女儿. Al revés que en 儿子, aquí 儿 va detrás.'}
   - id: w.haizi
     use: say
     role: content
@@ -57,6 +62,7 @@ entries:
     source: {origin: class, batch: 001-2026-09-25-primeras-clases, file: sin-fecha_hojas-13-15.txt, date: '2026-09-23'}
     comments:
       - {by: yago, kind: linguistic, private: false, date: '2026-10-26', text: '孩 hái suena igual que 还 hái «todavía», pero es otro carácter: lleva 子 «niño» a la izquierda.', original: 'Diferencia hái de todavia y del de háizi'}
+      - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, aim: shape, text: 'Dos niños, 孩 y 子, uno junto al otro: críos por partida doble. Hái sube como el grito de un niño que juega.'}
   - id: w.xiaohai
     use: hear
     role: content
@@ -70,6 +76,7 @@ entries:
     source: {origin: class, batch: 001-2026-09-25-primeras-clases, file: sin-fecha_hojas-13-15.txt, date: '2026-09-23'}
     comments:
       - {by: agent, kind: linguistic, private: false, date: 2026-09-25, text: 孩子 es el término general; 小孩 añade 小 «pequeño».}
+      - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, aim: meaning, text: 'Pequeño 小 + niño 孩: el crío. Xiǎo se hunde, como agacharse a su altura.'}
   - id: g.hao-nver-erzi
     kind: group
     basis: visual
@@ -128,7 +135,9 @@ entries:
     accept_pinyin_mismatch: 'la segunda sílaba es átona: jiějie'
     meaning: {es: 'hermana mayor', en: 'older sister'}
     source: {origin: inbox, batch: 003-2026-10-01-comer-dinero-y-contrastes, file: sin-fecha_pegado-en-el-chat-2.md, date: '2026-10-01'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, aim: meaning, text: 'Se dice dos veces, como mamá y papá: a los de casa se los llama en doble. Jiě se hunde y sube, como la mayor que se agacha a ayudarte.'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 'El chino no tiene una palabra corriente para «hermana» a secas: 姐姐 es la mayor y 妹妹, la pequeña.'}
   - id: w.bama
     use: hear
     role: content
@@ -140,7 +149,9 @@ entries:
     level: 1
     level_reason: forma corta y coloquial de 爸爸妈妈, ambas HSK 1
     source: {origin: class, batch: 004-2026-10-02-ser-nombres-y-describir, file: diapositivas 2026-09-29, date: '2026-09-29'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, aim: meaning, text: 'Papá 爸 y mamá 妈 en dos sílabas: bà cae firme y mā se queda alta. Los padres, en corto.'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 'Coloquial, para hablar de tus padres: 我爸妈. Más formal, 父母.'}
   - id: w.ayi
     use: say
     role: content
@@ -153,6 +164,7 @@ entries:
     comments:
       - {by: agent, kind: linguistic, private: false, date: '2026-10-06', text: 'No solo «tía»: así se llama a cualquier mujer de la edad de tus padres. 王阿姨 es «la señora Wang».'}
       - {by: yago, kind: usage, private: false, date: '2026-10-26', text: '阿姨 es la forma de todos los días para una mujer de la edad de tus padres (la de la tienda, la vecina): 阿姨，您好！. 女士 nǚshì [HSK 4] es formal y no dice edad.', original: '阿姨 (āyí) se usa para dirigirte con cercanía a una mujer de la generación de tus padres, aunque no sea familia. […] 阿姨 es familiar; 女士, formal y sin referencia a la edad.'}
+      - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, aim: shape, text: '«¡A!» 阿 para llamar y 姨, la mujer 女 del arco 弓: la señora de la edad de tus padres. Ā plano y yí sube, como un saludo amable.'}
   - id: w.shushu
     use: say
     role: content
@@ -165,6 +177,7 @@ entries:
     comments:
       - {by: agent, kind: linguistic, private: false, date: '2026-10-06', text: 'Los niños lo dicen a los amigos de sus padres.'}
       - {by: yago, kind: usage, private: false, date: '2026-10-26', text: 'A un desconocido basta con 请问; 叔叔 se dice en familia, o lo dicen los niños. Para un hombre, en registro formal, 先生.', original: '叔叔 (shūshu) también se usa, pero con tus 28 años lo reservaría para situaciones familiares; para dirigirte a un desconocido suele bastar 请问.'}
+      - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, aim: meaning, text: 'Shū alto y plano y luego shu suave, como el «¡chss!» del señor que manda callar a los niños.'}
   - id: w.yeye
     use: say
     role: content
@@ -197,6 +210,7 @@ entries:
     source: {origin: class, batch: 006-2026-10-06-edad-numeros-y-familia, file: diapositivas 2026-10-06, date: '2026-10-06'}
     comments:
       - {by: agent, kind: linguistic, private: false, date: '2026-10-26', text: 'Palabra a palabra: 父 «padre» + 母 «madre». 你父母多大年纪了？ «¿qué edad tienen tus padres?»: con 了, la edad a la que han llegado.'}
+      - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, aim: shape, text: 'Padre 父 y madre 母 en una sola palabra: los padres, la versión seria de 爸妈. Fù cae y mǔ se hunde: suena formal.'}
   - id: g.titles
     kind: group
     basis: set
@@ -244,6 +258,7 @@ entries:
     source: {origin: class, batch: 013-2026-10-23-pagar-opinar-y-contrastes, file: 'diapositivas 2026-10-23', date: '2026-10-23'}
     comments:
       - {by: agent, kind: linguistic, private: false, date: '2026-10-23', text: 'Al dirigirse a ellos se acorta: 爸！妈！ Hablando de ellos, 爸爸 y 妈妈.'}
+      - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, aim: shape, text: 'Un padre 父 sentado sobre 巴: bà cae seco, como cuando lo llamas con prisa: «¡pa!».'}
   - id: w.ma.mom
     use: say
     role: content
@@ -252,7 +267,9 @@ entries:
     pinyin: mā
     meaning: {es: 'mamá (al llamarla)', en: 'mum (when calling her)'}
     source: {origin: class, batch: 013-2026-10-23-pagar-opinar-y-contrastes, file: 'diapositivas 2026-10-23', date: '2026-10-23'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, aim: shape, text: 'Una mujer 女 junto al caballo 马: mā se queda alto y largo, como la llamada a mamá desde otra habitación.'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 'Suelto, para llamarla: 妈！ Hablando de ella, 妈妈.'}
   - id: w.jiaren
     use: say
     role: content
@@ -263,6 +280,7 @@ entries:
     source: {origin: review, batch: 016-2026-11-06-improvisar-y-la-clase-del-6, file: review-015-2026-10-31-volver-a-casa-y-para-entender.md, date: '2026-11-06'}
     comments:
       - {by: agent, date: '2026-11-06', kind: linguistic, private: false, text: '家 «casa, familia» + 人 «persona»: los de casa. 你的家人都好吗？ es una pregunta muy de cortesía.'}
+      - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, aim: meaning, text: 'La gente 人 de casa 家: tu familia, las personas. Jiā plano y rén sube, como al abrir la puerta y saludar.'}
   - id: w.meimei
     use: say
     role: content
@@ -272,7 +290,9 @@ entries:
     accept_pinyin_mismatch: el segundo 妹 es átono en el habla
     meaning: {es: hermana pequeña, en: younger sister}
     source: {origin: gaps, batch: 017-2026-11-11-pedir-en-el-restaurante, file: 'propuesta del agente: HSK 1 por frecuencia (review 016)', date: '2026-11-11'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, aim: shape, text: 'Una mujer 女 que aún no 未 es mayor, dos veces: la hermana pequeña. Mèi cae, como bajar la vista hacia ella.'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 'La hermana pequeña; la mayor es 姐姐. Hablando de ella, 我妹妹, sin 的.'}
   - id: w.xingfu
     use: hear
     role: content
@@ -281,4 +301,6 @@ entries:
     pinyin: xìngfú
     meaning: {es: 'feliz, dichoso (con la vida que tienes)', en: 'happy (with one''s life)'}
     source: {origin: inbox, batch: 018-2026-11-23-paneles-y-contrastes, file: 'chat 2026-11-23', date: '2026-11-23'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, aim: meaning, text: 'Suerte 幸 + dicha 福: la felicidad de una vida que va bien. Xìng cae y fú sube, como un suspiro satisfecho.'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 'Más hondo que 高兴: 高兴 es estar contento ahora; 幸福, ser feliz con la vida que tienes.'}

@@ -4,6 +4,8 @@ sentences:
   - id: s.ni-he-shui-ma
     use: say
     kind: example
+    useful: true
+    useful_reason: 'Se le ofrece así agua a una visita, tal cual.'
     segments:
       - {text: 你, ref: w.ni, pinyin: nǐ}
       - {text: 喝, ref: w.he.drink, pinyin: hē}
@@ -203,6 +205,8 @@ sentences:
   - id: s.wo-hai-mei-chifan
     use: hear
     kind: example
+    useful: true
+    useful_reason: 'Se contesta tal cual a 吃了吗？'
     segments:
       - {text: 我, ref: w.wo, pinyin: wǒ}
       - {text: 还, ref: w.hai.still, pinyin: hái}
@@ -246,6 +250,8 @@ sentences:
   - id: s.wo-yao-yi-bei-shui
     use: say
     kind: example
+    useful: true
+    useful_reason: 'Se pide tal cual en cualquier restaurante o cafetería.'
     segments:
       - {text: 我, ref: w.wo, pinyin: wǒ}
       - {text: 要, ref: w.yao, pinyin: yào}
@@ -283,6 +289,8 @@ sentences:
   - id: s.dlg-zenmele
     use: hear
     kind: example
+    listen: true
+    listen_reason: 'Diálogo hecho para oír, turno a turno.'
     speakers: [A, B, A]
     segments:
       - {text: 你, ref: w.ni, pinyin: nǐ}
@@ -357,6 +365,8 @@ sentences:
   - id: s.wo-ye-xiang-chi-nage
     use: hear
     kind: example
+    useful: true
+    useful_reason: 'Se dice tal cual señalando el plato de otra mesa.'
     segments:
       - {text: 我, ref: w.wo, pinyin: wǒ}
       - {text: 也, ref: w.ye, pinyin: yě}
@@ -370,6 +380,8 @@ sentences:
   - id: s.dlg-shui
     use: hear
     kind: example
+    listen: true
+    listen_reason: 'Diálogo hecho para oír, turno a turno.'
     speakers: [A, B, A]
     segments:
       - {text: 你, ref: w.ni, pinyin: nǐ}
@@ -416,7 +428,7 @@ sentences:
     source: {origin: review, batch: 012-2026-10-19-querer-poder-y-matices, file: 'review-011-2026-10-16-clase-primero-edad-y-opiniones.md', date: '2026-10-19'}
   - id: s.wo-yao-yi-ge-hanbao
     use: say
-    kind: formula
+    kind: example
     segments:
       - {text: 我, ref: w.wo, pinyin: 'wǒ'}
       - {text: 要, ref: w.yao, pinyin: 'yào'}
@@ -563,6 +575,8 @@ sentences:
   - id: s.ni-duo-chi-yidian-ba
     use: say
     kind: example
+    useful: true
+    useful_reason: 'Lo dice tal cual el anfitrión en cualquier comida.'
     segments:
       - {pinyin: nǐ, ref: w.ni, text: 你}
       - {pinyin: duō, ref: w.duo, text: 多}
@@ -605,6 +619,8 @@ sentences:
   - id: s.ni-xihuan-chi-shenme
     use: say
     kind: example
+    useful: true
+    useful_reason: 'Pregunta de charla que se hace tal cual.'
     segments:
       - {pinyin: nǐ, ref: w.ni, text: 你}
       - {pinyin: xǐhuan, ref: w.xihuan, text: 喜欢}
@@ -639,6 +655,8 @@ sentences:
   - id: s.zhe-ge-cha-hen-haohe
     use: say
     kind: example
+    useful: true
+    useful_reason: 'Se dice tal cual al probar el té que te sirven.'
     segments:
       - {text: 这, ref: w.zhe, pinyin: zhè}
       - {text: 个, ref: w.ge, pinyin: ge}
@@ -651,6 +669,8 @@ sentences:
   - id: s.wo-bu-he-jiu
     use: say
     kind: example
+    useful: true
+    useful_reason: 'Se dice tal cual para rechazar el alcohol en una cena.'
     segments:
       - {text: 我, ref: w.wo, pinyin: wǒ}
       - {text: 不, ref: w.bu, pinyin: bù}
@@ -661,7 +681,7 @@ sentences:
     source: {origin: class, batch: 019-2026-11-24-charla-cotidiana-y-reacciones, file: 'wa-2026-11-24-0000.md (curso reconstruido pp. 3-12)', date: '2026-11-24'}
   - id: s.wo-yao-yi-ge-baozi
     use: say
-    kind: formula
+    kind: example
     segments:
     - {text: 我, ref: w.wo, pinyin: wǒ}
     - {text: 要, ref: w.yao, pinyin: yào}

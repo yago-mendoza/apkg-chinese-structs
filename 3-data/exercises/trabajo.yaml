@@ -180,7 +180,8 @@ exercises:
     skills: [reading, pinyin, tones]
     prompt: {text: '¿Cómo suena este hanzi? Escribe la sílaba con su tono.', hanzi: 司}
     answer: {typed: si1, hanzi: 司, pinyin: sī, meaning: 'Sale en 公司 gōngsī «empresa», 司机 sījī «conductor (de taxi, de autobús)».'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, aim: shape, text: 'La boca 口 del encargado que da órdenes con un siseo largo y plano: sī.'}
   - id: x.dictation.zhunbei
     added: 2026-10-19
     lang: es
@@ -282,29 +283,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «¿Estás listo?»'}
     answer: {meaning: '¿Estás listo?'}
-    comments: []
-  - id: x.produce.wo-de-diannao-hen-man
-    added: 2026-10-19
-    lang: es
-    type: produce
-    sentence: s.wo-de-diannao-hen-man
-    targets: [s.wo-de-diannao-hen-man]
-    context: [w.wo, w.de, w.diannao, w.hen, w.man]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Mi ordenador va muy lento.»'}
-    answer: {meaning: Mi ordenador va muy lento.}
-    comments: []
-  - id: x.produce.wo-mingtian-shangban
-    added: 2026-10-19
-    lang: es
-    type: produce
-    sentence: s.wo-mingtian-shangban
-    targets: [s.wo-mingtian-shangban]
-    context: [w.wo, w.mingtian, w.shangban]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Mañana trabajo.»'}
-    answer: {meaning: Mañana trabajo.}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '好 detrás del verbo dice que está terminado: 准备好 «tener listo del todo». 了: ya ha pasado.'}
   - id: x.nuance.youhui-kaihui
     added: '2026-10-23'
     lang: es
@@ -312,8 +292,9 @@ exercises:
     targets: [w.kaihui]
     skills: [comprehension, discrimination]
     prompt: {text: '我今天有个会 y 我今天要开会: ¿qué cambia?'}
-    answer: {meaning: '有个会: tienes una reunión en la agenda. 要开会: vas a estar en ella, tienes que reunirte.'}
-    comments: []
+    answer: {short: '有个会: está en la agenda; 要开会: tienes que reunirte.', meaning: '有个会: tienes una reunión en la agenda. 要开会: vas a estar en ella, tienes que reunirte.'}
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '会 es aquí «reunión»: el mismo hanzi de 我会说中文 «sé hablar», con otro sentido. 个 cuenta la reunión como algo que tienes.'}
   - id: x.dictation.zhishi
     added: 2026-10-23
     lang: es
@@ -490,7 +471,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «Mañana tengo que ir a trabajar.»'}
     answer: {meaning: Mañana tengo que ir a trabajar.}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '要 aquí es «tener que». El día, 明天, va delante del verbo.'}
   - id: x.produce.ta-shi-wo-de-tongshi
     added: 2026-10-26
     lang: es
@@ -501,7 +483,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «Es mi compañero de trabajo.»'}
     answer: {meaning: Es mi compañero de trabajo.}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '同事, compañero de trabajo; 同学, de clase. Fuera de la familia, el 的 se queda: 我的同事.'}
   - id: x.produce.wo-xianzai-you-shi
     added: 2026-10-26
     lang: es
@@ -512,29 +495,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «Ahora tengo algo que hacer.»'}
     answer: {meaning: Ahora tengo algo que hacer.}
-    comments: []
-  - id: x.produce.wo-xiang-xuexi-geng-duo-zhishi
-    added: 2026-10-26
-    lang: es
-    type: produce
-    sentence: s.wo-xiang-xuexi-geng-duo-zhishi
-    targets: [s.wo-xiang-xuexi-geng-duo-zhishi]
-    context: [w.wo, w.xiang, w.xuexi, w.geng, w.duo, w.zhishi]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Quiero aprender más cosas.»'}
-    answer: {meaning: Quiero aprender más cosas.}
-    comments: []
-  - id: x.listen.ta-you-hen-duo-zhishi
-    added: 2026-10-26
-    lang: es
-    type: listen
-    sentence: s.ta-you-hen-duo-zhishi
-    targets: [s.ta-you-hen-duo-zhishi]
-    context: [w.ta.he, w.you.have, w.hen, w.duo, w.zhishi]
-    skills: [listening, comprehension]
-    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
-    answer: {meaning: Sabe muchísimo.}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '有事 «tener algo que hacer»: la excusa amable para decir que ahora no puedes, sin dar detalles.'}
   - id: x.produce.wo-yao-zhunbei-yixia
     added: 2026-10-26
     lang: es
@@ -545,7 +507,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «Tengo que prepararme un momento.»'}
     answer: {meaning: Tengo que prepararme un momento.}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '一下 detrás del verbo lo hace breve y suave: «un momento». 要: «tengo que».'}
   - id: x.produce.wo-mingtian-qingjia
     added: 2026-10-26
     lang: es
@@ -556,7 +519,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «Mañana me cojo el día libre.»'}
     answer: {meaning: Mañana me cojo el día libre.}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '请假 es «pedir permiso»: el día libre se pide. El día, 明天, va delante del verbo.'}
   - id: x.produce.wo-liu-dian-xiaban
     added: 2026-10-26
     lang: es
@@ -567,29 +531,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «Salgo de trabajar a las seis.»'}
     answer: {meaning: Salgo de trabajar a las seis.}
-    comments: []
-  - id: x.listen.ta-shi-women-de-jingli
-    added: 2026-10-26
-    lang: es
-    type: listen
-    sentence: s.ta-shi-women-de-jingli
-    targets: [s.ta-shi-women-de-jingli]
-    context: [w.ta.he, w.shi, w.women, w.de, w.jingli]
-    skills: [listening, comprehension]
-    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
-    answer: {meaning: Es nuestro jefe.}
-    comments: []
-  - id: x.produce.wo-mingtian-qu-gongsi
-    added: 2026-10-26
-    lang: es
-    type: produce
-    sentence: s.wo-mingtian-qu-gongsi
-    targets: [s.wo-mingtian-qu-gongsi]
-    context: [w.wo, w.mingtian, w.qu, w.gongsi]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Mañana voy a la oficina.»'}
-    answer: {meaning: Mañana voy a la oficina.}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: 'La hora va delante del verbo: 六点下班. En español va al final.'}
   - id: x.choice.orden-zaoshang-ba-dian
     added: '2026-10-31'
     lang: es
@@ -745,83 +688,6 @@ exercises:
     prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 作业}
     answer: {hanzi: 作业, pinyin: zuòyè, meaning: deberes}
     comments: []
-  - id: x.produce.wo-zai-daxue-xuexi-zhongwen
-    added: 2026-10-31
-    lang: es
-    type: produce
-    sentence: s.wo-zai-daxue-xuexi-zhongwen
-    targets: [s.wo-zai-daxue-xuexi-zhongwen]
-    context: [w.wo, w.zai.at, w.daxue, w.xuexi, w.zhongwen]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Estudio chino en la universidad.»'}
-    answer: {meaning: Estudio chino en la universidad.}
-    comments: []
-  - id: x.produce.laoshi-jiao-women-zhongwen
-    added: 2026-10-31
-    lang: es
-    type: produce
-    sentence: s.laoshi-jiao-women-zhongwen
-    targets: [s.laoshi-jiao-women-zhongwen]
-    context: [w.laoshi, w.jiao.teach, w.women, w.zhongwen]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «La profesora nos enseña chino.»'}
-    answer: {meaning: La profesora nos enseña chino.}
-    comments: []
-  - id: x.produce.women-ban-you-shi-ge-ren
-    added: 2026-10-31
-    lang: es
-    type: produce
-    sentence: s.women-ban-you-shi-ge-ren
-    targets: [s.women-ban-you-shi-ge-ren]
-    context: [w.women, w.ban.class, w.you.have, w.num.shi, w.ge, w.ren]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «En mi clase somos diez.»'}
-    answer: {meaning: En mi clase somos diez.}
-    comments: []
-  - id: x.produce.wo-zai-zuo-zuoye
-    added: 2026-10-31
-    lang: es
-    type: produce
-    sentence: s.wo-zai-zuo-zuoye
-    targets: [s.wo-zai-zuo-zuoye]
-    context: [w.wo, w.zai.progressive, w.zuo.do, w.zuoye]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Estoy haciendo los deberes.»'}
-    answer: {meaning: Estoy haciendo los deberes.}
-    comments: []
-  - id: x.produce.wo-zaoshang-ba-dian-qu-gongzuo
-    added: 2026-10-31
-    lang: es
-    type: produce
-    sentence: s.wo-zaoshang-ba-dian-qu-gongzuo
-    targets: [s.wo-zaoshang-ba-dian-qu-gongzuo]
-    context: [w.wo, w.zaoshang, w.ba, w.dian.oclock, w.qu, w.gongzuo]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Voy a trabajar a las ocho de la mañana.»'}
-    answer: {meaning: Voy a trabajar a las ocho de la mañana.}
-    comments: []
-  - id: x.listen.wo-xiang-xue-geng-duo-zhongwen-suoyi
-    added: 2026-10-31
-    lang: es
-    type: listen
-    sentence: s.wo-xiang-xue-geng-duo-zhongwen-suoyi
-    targets: [s.wo-xiang-xue-geng-duo-zhongwen-suoyi]
-    context: [w.wo, w.xiang, w.xue, w.geng, w.duo, w.zhongwen, w.suoyi, w.mei.each, w.tian, w.yidian]
-    skills: [listening, comprehension]
-    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
-    answer: {meaning: 'Quiero aprender más chino, así que cada día estudio un poco más.'}
-    comments: []
-  - id: x.produce.wo-xiang-duo-xue-yidian-zhongwen
-    added: 2026-10-31
-    lang: es
-    type: produce
-    sentence: s.wo-xiang-duo-xue-yidian-zhongwen
-    targets: [s.wo-xiang-duo-xue-yidian-zhongwen]
-    context: [w.wo, w.xiang, w.duo, w.xue, w.yidian, w.zhongwen]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Quiero aprender un poco más de chino.»'}
-    answer: {meaning: Quiero aprender un poco más de chino.}
-    comments: []
   - id: x.charsound.zuo
     added: 2026-10-31
     lang: es
@@ -830,7 +696,8 @@ exercises:
     skills: [reading, pinyin, tones]
     prompt: {text: '¿Cómo suena este hanzi? Escribe la sílaba con su tono.', hanzi: 作}
     answer: {typed: zuo4, hanzi: 作, pinyin: zuò, meaning: 'Sale en 工作 gōngzuò «trabajo; trabajar», 作业 zuòyè «deberes».'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, aim: shape, text: '乍 da el sonido; la persona 亻 se pone a hacer algo de golpe, y la voz cae: zuò.'}
   - id: x.contrast.jiao.teach
     added: 2026-10-31
     lang: es
@@ -908,7 +775,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «Descuida, me encargo yo.»'}
     answer: {meaning: 'Descuida, me encargo yo.'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '会…的 da seguridad: «ya me encargo yo, tranquilo». Calma a quien te lo pide.'}
   - id: x.charsound.li-2
     added: 2026-10-31
     lang: es
@@ -917,7 +785,8 @@ exercises:
     skills: [reading, pinyin, tones]
     prompt: {text: '¿Cómo suena este hanzi? Escribe la sílaba con su tono.', hanzi: 理}
     answer: {typed: li3, hanzi: 理, pinyin: lǐ, meaning: 'Sale en 经理 jīnglǐ «jefe, gerente», 处理 chǔlǐ «encargarse de, resolver».'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, aim: shape, text: '里 lǐ le da el sonido, igual: el jade 王 de la aldea 里 se dice lǐ.'}
   - id: x.dictation.dedao
     added: 2026-11-06
     lang: es
@@ -1109,7 +978,8 @@ exercises:
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: 'Mañana no voy a la oficina: trabajo desde casa.'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: 'Dónde trabajas va delante del verbo: 在家工作 «trabajar en casa». 公司 vale por «la oficina».'}
   - id: x.produce.mingtian-wo-bu-qu-gongsi-zai-jia-gongzuo
     added: 2026-11-06
     lang: es
@@ -1120,7 +990,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «Mañana no voy a la oficina: trabajo desde casa.»'}
     answer: {meaning: 'Mañana no voy a la oficina: trabajo desde casa.'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: 'Dónde trabajas va delante del verbo: 在家工作 «trabajar en casa». 公司 vale por «la oficina».'}
   - id: x.listen.laoban-hao
     added: 2026-11-06
     lang: es
@@ -1131,7 +1002,8 @@ exercises:
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: '¡Hola, jefe! (al dueño de la tienda)'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: 'Saludo = a quién + 好: 老板好, 老师好, 阿姨好. Al dueño de una tienda se le llama 老板 aunque no trabajes para él.'}
   - id: x.produce.laoban-hao
     added: 2026-11-06
     lang: es
@@ -1142,7 +1014,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «¡Hola, jefe! (al dueño de la tienda)»'}
     answer: {meaning: '¡Hola, jefe! (al dueño de la tienda)'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: 'Saludo = a quién + 好: 老板好, 老师好, 阿姨好. Al dueño de una tienda se le llama 老板 aunque no trabajes para él.'}
   - id: x.listen.ni-shi-zuo-shenme-gongzuo-de
     added: 2026-11-06
     lang: es
@@ -1153,7 +1026,8 @@ exercises:
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: '¿A qué te dedicas?'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '是…的 rodea la pregunta: «¿qué trabajo es el que haces?». Es la forma más común de preguntar a qué te dedicas.'}
   - id: x.produce.ni-shi-zuo-shenme-gongzuo-de
     added: 2026-11-06
     lang: es
@@ -1164,7 +1038,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «¿A qué te dedicas?»'}
     answer: {meaning: '¿A qué te dedicas?'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '是…的 rodea la pregunta: «¿qué trabajo es el que haces?». Es la forma más común de preguntar a qué te dedicas.'}
   - id: x.produce.dui-wo-hai-zai-xuexi-zhongwen
     added: 2026-11-06
     lang: es
@@ -1175,7 +1050,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «Sí, sigo estudiando chino.»'}
     answer: {meaning: 'Sí, sigo estudiando chino.'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '还在 + verbo: «todavía estoy en ello». 对 contesta «sí» a lo que te preguntan.'}
   - id: x.produce.dui-danshi-wo-hai-bu-tai-hui-shuo-zhongwen
     added: 2026-11-06
     lang: es
@@ -1186,29 +1062,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «Sí, pero todavía no hablo muy bien chino.»'}
     answer: {meaning: 'Sí, pero todavía no hablo muy bien chino.'}
-    comments: []
-  - id: x.produce.ni-hui-shuo-waiyu-ma
-    added: 2026-11-06
-    lang: es
-    type: produce
-    sentence: s.ni-hui-shuo-waiyu-ma
-    targets: [s.ni-hui-shuo-waiyu-ma]
-    context: [w.ni, w.hui.can, w.shuo, w.waiyu, w.ma]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «¿Hablas algún idioma extranjero?»'}
-    answer: {meaning: '¿Hablas algún idioma extranjero?'}
-    comments: []
-  - id: x.listen.ta-dedao-le-yi-ge-hao-gongzuo
-    added: 2026-11-06
-    lang: es
-    type: listen
-    sentence: s.ta-dedao-le-yi-ge-hao-gongzuo
-    targets: [s.ta-dedao-le-yi-ge-hao-gongzuo]
-    context: [w.ta.he, w.dedao, w.le, w.num.yi, w.ge, w.hao, w.gongzuo]
-    skills: [listening, comprehension]
-    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
-    answer: {meaning: Ha conseguido un buen trabajo.}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '不太 suaviza: «no muy». 会说 es «saber hablar» un idioma.'}
   - id: x.produce.wo-ji-yixia
     added: 2026-11-06
     lang: es
@@ -1219,18 +1074,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «Lo apunto.»'}
     answer: {meaning: Lo apunto.}
-    comments: []
-  - id: x.produce.jintian-wo-you-zhongwen-ke
-    added: 2026-11-06
-    lang: es
-    type: produce
-    sentence: s.jintian-wo-you-zhongwen-ke
-    targets: [s.jintian-wo-you-zhongwen-ke]
-    context: [w.jintian, w.wo, w.you.have, w.zhongwen, w.ke.class]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Hoy tengo clase de chino.»'}
-    answer: {meaning: Hoy tengo clase de chino.}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '记 es «apuntar»; 一下 lo hace breve: «déjame apuntarlo».'}
   - id: x.produce.women-ji-dian-shangke
     added: 2026-11-06
     lang: es
@@ -1241,18 +1086,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «¿A qué hora empieza la clase?»'}
     answer: {meaning: '¿A qué hora empieza la clase?'}
-    comments: []
-  - id: x.listen.women-xiake-le
-    added: 2026-11-06
-    lang: es
-    type: listen
-    sentence: s.women-xiake-le
-    targets: [s.women-xiake-le]
-    context: [w.women, w.xiake, w.le]
-    skills: [listening, comprehension]
-    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
-    answer: {meaning: Se ha acabado la clase.}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '几点 va delante del verbo, en el sitio de la respuesta: 我们八点上课.'}
   - id: x.contrast.ji.note
     added: 2026-11-06
     lang: es
@@ -1381,61 +1216,6 @@ exercises:
     prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 学院}
     answer: {hanzi: 学院, pinyin: xuéyuàn, meaning: 'facultad, escuela superior'}
     comments: []
-  - id: x.listen.ta-shi-gongren
-    added: 2026-11-11
-    lang: es
-    type: listen
-    sentence: s.ta-shi-gongren
-    targets: [s.ta-shi-gongren]
-    context: [w.ta.he, w.shi, w.gongren]
-    skills: [listening, comprehension]
-    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
-    answer: {meaning: Es obrero.}
-    comments: []
-  - id: x.produce.wo-mingtian-kao-zhongwen
-    added: 2026-11-11
-    lang: es
-    type: produce
-    sentence: s.wo-mingtian-kao-zhongwen
-    targets: [s.wo-mingtian-kao-zhongwen]
-    context: [w.wo, w.mingtian, w.kao, w.zhongwen]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Mañana tengo examen de chino.»'}
-    answer: {meaning: Mañana tengo examen de chino.}
-    comments: []
-  - id: x.listen.qing-kan-di-shi-ye
-    added: 2026-11-11
-    lang: es
-    type: listen
-    sentence: s.qing-kan-di-shi-ye
-    targets: [s.qing-kan-di-shi-ye]
-    context: [w.qing, w.kan, w.di.ordinal, w.num.shi, w.ye.page]
-    skills: [listening, comprehension]
-    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
-    answer: {meaning: Mirad la página diez.}
-    comments: []
-  - id: x.produce.wo-zai-wangshang-mai
-    added: 2026-11-11
-    lang: es
-    type: produce
-    sentence: s.wo-zai-wangshang-mai
-    targets: [s.wo-zai-wangshang-mai]
-    context: [w.wo, w.zai.at, w.wangshang, w.mai]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Lo compro por internet.»'}
-    answer: {meaning: Lo compro por internet.}
-    comments: []
-  - id: x.listen.ta-zai-xueyuan-gongzuo
-    added: 2026-11-11
-    lang: es
-    type: listen
-    sentence: s.ta-zai-xueyuan-gongzuo
-    targets: [s.ta-zai-xueyuan-gongzuo]
-    context: [w.ta.he, w.zai.at, w.xueyuan, w.gongzuo]
-    skills: [listening, comprehension]
-    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
-    answer: {meaning: Trabaja en la facultad.}
-    comments: []
   - id: x.charsound.yuan
     added: 2026-11-11
     lang: es
@@ -1444,7 +1224,8 @@ exercises:
     skills: [reading, pinyin, tones]
     prompt: {text: '¿Cómo suena este hanzi? Escribe la sílaba con su tono.', hanzi: 院}
     answer: {typed: yuan4, hanzi: 院, pinyin: yuàn, meaning: 'Sale en 学院 xuéyuàn «facultad, escuela superior», 医院 yīyuàn «hospital».'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, aim: shape, text: '完 wán da el sonido; tras el muro 阝 la voz cae al entrar en el patio: yuàn.'}
   - id: x.contrast.ye.page
     added: 2026-11-11
     lang: es
@@ -1592,17 +1373,6 @@ exercises:
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: '¿Son estudiantes universitarios?'}
     comments: []
-  - id: x.produce.tamen-shi-daxuesheng-ma
-    added: 2026-11-23
-    lang: es
-    type: produce
-    sentence: s.tamen-shi-daxuesheng-ma
-    targets: [s.tamen-shi-daxuesheng-ma]
-    context: [w.tamen, w.shi, w.daxuesheng, w.ma]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «¿Son estudiantes universitarios?»'}
-    answer: {meaning: '¿Son estudiantes universitarios?'}
-    comments: []
   - id: x.listen.xiake-yihou-ta-zai-jiaoshi-kan-shouji
     added: 2026-11-23
     lang: es
@@ -1624,7 +1394,8 @@ exercises:
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: 'Léelo (en voz alta), por favor.'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '一下 suaviza la orden: «léelo, anda». Lo dice la profesora para que leas en voz alta.'}
   - id: x.produce.ni-du-yixia
     added: 2026-11-23
     lang: es
@@ -1635,7 +1406,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «Léelo (en voz alta), por favor.»'}
     answer: {meaning: 'Léelo (en voz alta), por favor.'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '一下 suaviza la orden: «léelo, anda». Lo dice la profesora para que leas en voz alta.'}
   - id: x.listen.tamen-jixu-liaotian
     added: 2026-11-23
     lang: es

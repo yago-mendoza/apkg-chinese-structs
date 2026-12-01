@@ -375,29 +375,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'De corrido: cuenta del 1 al 10 en voz alta, lo más rápido que puedas.'}
     answer: {meaning: 'Uno, dos, tres, cuatro, cinco, seis, siete, ocho, nueve, diez.'}
-    comments: []
-  - id: x.produce.wo-you-san-ge-pengyou
-    added: 2026-09-29
-    lang: es
-    type: produce
-    sentence: s.wo-you-san-ge-pengyou
-    targets: [s.wo-you-san-ge-pengyou]
-    context: [w.wo, w.you.have, w.num.san, w.ge, w.pengyou]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Tengo tres amigos.»'}
-    answer: {meaning: Tengo tres amigos.}
-    comments: []
-  - id: x.listen.tamen-you-liang-ge-haizi
-    added: 2026-09-29
-    lang: es
-    type: listen
-    sentence: s.tamen-you-liang-ge-haizi
-    targets: [s.tamen-you-liang-ge-haizi]
-    context: [w.tamen, w.you.have, w.liang, w.ge, w.haizi]
-    skills: [listening, comprehension]
-    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
-    answer: {meaning: Tienen dos hijos.}
-    comments: []
+    comments:
+      - {by: agent, kind: tip, private: false, date: '2026-12-01', text: 'Cada número es una sola sílaba, y con ellos se forman todos los demás: 十一, 二十.'}
   - id: x.dictation.meiyou
     added: 2026-10-01
     lang: es
@@ -492,7 +471,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «No tengo dinero.»'}
     answer: {meaning: No tengo dinero.}
-    comments: []
+    comments:
+      - {by: agent, kind: tip, private: false, date: '2026-12-01', text: '有 se niega con 没, nunca con 不: 没有.'}
   - id: x.contrast.num.jiu
     added: 2026-10-01
     lang: es
@@ -564,17 +544,6 @@ exercises:
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: Tengo un libro.}
     comments: []
-  - id: x.produce.wo-you-yi-ben-shu
-    added: 2026-10-02
-    lang: es
-    type: produce
-    sentence: s.wo-you-yi-ben-shu
-    targets: [s.wo-you-yi-ben-shu]
-    context: [w.wo, w.you.have, w.num.yi, w.ben.book, w.shu]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Tengo un libro.»'}
-    answer: {meaning: Tengo un libro.}
-    comments: []
   - id: x.contrast.ben.book
     added: 2026-10-02
     lang: es
@@ -631,7 +600,7 @@ exercises:
     targets: [w.num.er, w.liang]
     skills: [comprehension, discrimination]
     prompt: {text: '二 o 两: 十_, 第_, _月, _个人, _本书, _百'}
-    answer: {meaning: '十二, 第二, 二月: contar, ordenar y fechas llevan 二. 两个人, 两本书: delante de un clasificador, 两. Y al hablar, 两百 y 两千.'}
+    answer: {short: '十二, 第二, 二月; 两个人, 两本书, 两百.', meaning: '十二, 第二, 二月: contar, ordenar y fechas llevan 二. 两个人, 两本书: delante de un clasificador, 两. Y al hablar, 两百 y 两千.'}
     comments: []
   - id: x.situation.ni-duoda
     added: 2026-10-06
@@ -983,17 +952,6 @@ exercises:
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: 'Tengo dieciocho. ¿Y tú?'}
     comments: []
-  - id: x.produce.wo-shiba-sui-ni-ne
-    added: 2026-10-06
-    lang: es
-    type: produce
-    sentence: s.wo-shiba-sui-ni-ne
-    targets: [s.wo-shiba-sui-ni-ne]
-    context: [w.wo, w.num.shi, w.ba, w.sui, w.ni, w.ne]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Tengo dieciocho. ¿Y tú?»'}
-    answer: {meaning: 'Tengo dieciocho. ¿Y tú?'}
-    comments: []
   - id: x.listen.wo-ye-shiba-sui
     added: 2026-10-06
     lang: es
@@ -1003,17 +961,6 @@ exercises:
     context: [w.wo, w.ye, w.num.shi, w.ba, w.sui]
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
-    answer: {meaning: Yo también tengo dieciocho.}
-    comments: []
-  - id: x.produce.wo-ye-shiba-sui
-    added: 2026-10-06
-    lang: es
-    type: produce
-    sentence: s.wo-ye-shiba-sui
-    targets: [s.wo-ye-shiba-sui]
-    context: [w.wo, w.ye, w.num.shi, w.ba, w.sui]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Yo también tengo dieciocho.»'}
     answer: {meaning: Yo también tengo dieciocho.}
     comments: []
   - id: x.listen.wo-ershisan-sui
@@ -1027,17 +974,6 @@ exercises:
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: Tengo veintitrés años.}
     comments: []
-  - id: x.produce.wo-ershisan-sui
-    added: 2026-10-06
-    lang: es
-    type: produce
-    sentence: s.wo-ershisan-sui
-    targets: [s.wo-ershisan-sui]
-    context: [w.wo, w.num.er, w.num.shi, w.num.san, w.sui]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Tengo veintitrés años.»'}
-    answer: {meaning: Tengo veintitrés años.}
-    comments: []
   - id: x.listen.wo-you-liang-ben-shu
     added: 2026-10-06
     lang: es
@@ -1047,17 +983,6 @@ exercises:
     context: [w.wo, w.you.have, w.liang, w.ben.book, w.shu]
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
-    answer: {meaning: Tengo dos libros.}
-    comments: []
-  - id: x.produce.wo-you-liang-ben-shu
-    added: 2026-10-06
-    lang: es
-    type: produce
-    sentence: s.wo-you-liang-ben-shu
-    targets: [s.wo-you-liang-ben-shu]
-    context: [w.wo, w.you.have, w.liang, w.ben.book, w.shu]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Tengo dos libros.»'}
     answer: {meaning: Tengo dos libros.}
     comments: []
   - id: x.listen.yibai-lingwu-kuai
@@ -1070,7 +995,8 @@ exercises:
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: Ciento cinco yuanes.}
-    comments: []
+    comments:
+      - {by: agent, kind: tip, private: false, date: '2026-12-01', text: '零 marca el hueco de las decenas: 105 es 一百零五. 块 es el yuan al hablar.'}
   - id: x.produce.yibai-lingwu-kuai
     added: 2026-10-06
     lang: es
@@ -1081,7 +1007,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «Ciento cinco yuanes.»'}
     answer: {meaning: Ciento cinco yuanes.}
-    comments: []
+    comments:
+      - {by: agent, kind: tip, private: false, date: '2026-12-01', text: '零 marca el hueco de las decenas: 105 es 一百零五. 块 es el yuan al hablar.'}
   - id: x.listen.liangqian-kuai
     added: 2026-10-06
     lang: es
@@ -1092,7 +1019,8 @@ exercises:
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: Dos mil yuanes.}
-    comments: []
+    comments:
+      - {by: agent, kind: tip, private: false, date: '2026-12-01', text: 'Delante de 千, al hablar, 两: 两千, no 二千.'}
   - id: x.produce.liangqian-kuai
     added: 2026-10-06
     lang: es
@@ -1103,7 +1031,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «Dos mil yuanes.»'}
     answer: {meaning: Dos mil yuanes.}
-    comments: []
+    comments:
+      - {by: agent, kind: tip, private: false, date: '2026-12-01', text: 'Delante de 千, al hablar, 两: 两千, no 二千.'}
   - id: x.listen.yiwan-kuai-qian
     added: 2026-10-06
     lang: es
@@ -1114,7 +1043,8 @@ exercises:
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: Diez mil yuanes.}
-    comments: []
+    comments:
+      - {by: agent, kind: tip, private: false, date: '2026-12-01', text: '万 es una unidad propia, diez mil: 一万. 块钱, «yuanes».'}
   - id: x.produce.yiwan-kuai-qian
     added: 2026-10-06
     lang: es
@@ -1125,7 +1055,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «Diez mil yuanes.»'}
     answer: {meaning: Diez mil yuanes.}
-    comments: []
+    comments:
+      - {by: agent, kind: tip, private: false, date: '2026-12-01', text: '万 es una unidad propia, diez mil: 一万. 块钱, «yuanes».'}
   - id: x.tones.num-14
     added: 2026-10-07
     lang: es
@@ -1409,39 +1340,6 @@ exercises:
     prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 件}
     answer: {hanzi: 件, pinyin: jiàn, meaning: clasificador de ropa y de asuntos}
     comments: []
-  - id: x.produce.di-yi-tian
-    added: 2026-10-07
-    lang: es
-    type: produce
-    sentence: s.di-yi-tian
-    targets: [s.di-yi-tian]
-    context: [w.di.ordinal, w.num.yi, w.tian]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «El primer día.»'}
-    answer: {meaning: El primer día.}
-    comments: []
-  - id: x.produce.ta-shi-di-er-ge
-    added: 2026-10-07
-    lang: es
-    type: produce
-    sentence: s.ta-shi-di-er-ge
-    targets: [s.ta-shi-di-er-ge]
-    context: [w.ta.he, w.shi, w.di.ordinal, w.num.er, w.ge]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Él es el segundo.»'}
-    answer: {meaning: Él es el segundo.}
-    comments: []
-  - id: x.produce.liang-zhi-mao
-    added: 2026-10-07
-    lang: es
-    type: produce
-    sentence: s.liang-zhi-mao
-    targets: [s.liang-zhi-mao]
-    context: [w.wo, w.you.have, w.liang, w.zhi.cl, w.mao]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Tengo dos gatos.»'}
-    answer: {meaning: Tengo dos gatos.}
-    comments: []
   - id: x.produce.liang-bei-cha
     added: 2026-10-07
     lang: es
@@ -1452,29 +1350,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «Quiero dos tés.»'}
     answer: {meaning: Quiero dos tés.}
-    comments: []
-  - id: x.produce.zhe-jian-yifu-hen-piaoliang
-    added: 2026-10-07
-    lang: es
-    type: produce
-    sentence: s.zhe-jian-yifu-hen-piaoliang
-    targets: [s.zhe-jian-yifu-hen-piaoliang]
-    context: [w.zhe, w.jian.cl, w.yifu, w.hen, w.piaoliang]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Esta prenda es muy bonita.»'}
-    answer: {meaning: Esta prenda es muy bonita.}
-    comments: []
-  - id: x.listen.zhongguo-you-shisi-yi-ren
-    added: 2026-10-07
-    lang: es
-    type: listen
-    sentence: s.zhongguo-you-shisi-yi-ren
-    targets: [s.zhongguo-you-shisi-yi-ren]
-    context: [w.zhongguo, w.you.have, w.num.shi, w.num.si, w.yi.hundredmillion, w.ren]
-    skills: [listening, comprehension]
-    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
-    answer: {meaning: China tiene mil cuatrocientos millones de habitantes.}
-    comments: []
+    comments:
+      - {by: agent, kind: tip, private: false, date: '2026-12-01', text: '杯 es el clasificador: número + 杯 + bebida. Y 两, no 二.'}
   - id: x.produce.wo-yao-yi-zhang-zhi
     added: 2026-10-07
     lang: es
@@ -1485,7 +1362,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «Quiero una hoja de papel.»'}
     answer: {meaning: Quiero una hoja de papel.}
-    comments: []
+    comments:
+      - {by: agent, kind: tip, private: false, date: '2026-12-01', text: '张 cuenta cosas planas: 一张纸, 一张桌子.'}
   - id: x.contrast.ci
     added: 2026-10-08
     lang: es
@@ -1544,28 +1422,6 @@ exercises:
     prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 遍}
     answer: {hanzi: 遍, pinyin: biàn, meaning: vez (de principio a fin)}
     comments: []
-  - id: x.produce.ta-lai-guo-liang-ci
-    added: 2026-10-08
-    lang: es
-    type: produce
-    sentence: s.ta-lai-guo-liang-ci
-    targets: [s.ta-lai-guo-liang-ci]
-    context: [w.ta.he, w.lai, w.guo.exp, w.liang, w.ci]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Ha venido dos veces.»'}
-    answer: {meaning: Ha venido dos veces.}
-    comments: []
-  - id: x.listen.zhe-ben-shu-wo-kan-le-liang-bian
-    added: 2026-10-08
-    lang: es
-    type: listen
-    sentence: s.zhe-ben-shu-wo-kan-le-liang-bian
-    targets: [s.zhe-ben-shu-wo-kan-le-liang-bian]
-    context: [w.zhe, w.ben.book, w.shu, w.wo, w.kan, w.le, w.liang, w.bian]
-    skills: [listening, comprehension]
-    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
-    answer: {meaning: 'Este libro lo he leído dos veces, entero.'}
-    comments: []
   - id: x.nuance.ci-bian
     added: 2026-10-08
     lang: es
@@ -1573,7 +1429,7 @@ exercises:
     targets: [w.ci, w.bian]
     skills: [comprehension, discrimination]
     prompt: {text: '次 y 遍: ¿cuál cuenta las veces que haces algo entero, de principio a fin?'}
-    answer: {meaning: '遍: algo entero, de principio a fin (再说一遍 «dilo otra vez»). 次: ocasiones (他来过两次 «ha venido dos veces»).'}
+    answer: {short: '遍: entero, de principio a fin.', meaning: '遍: algo entero, de principio a fin (再说一遍 «dilo otra vez»). 次: ocasiones (他来过两次 «ha venido dos veces»).'}
     comments: []
   - id: x.nuance.yi-shi
     added: 2026-10-08
@@ -1582,7 +1438,7 @@ exercises:
     targets: [w.num.shi, w.num.yi]
     skills: [comprehension, discrimination]
     prompt: {text: '¿Cómo se dicen 12, 112 y 512?'}
-    answer: {meaning: '十二, 一百一十二, 五百一十二. Al principio del número, 十 va solo (十二); dentro, siempre con 一 delante: 一百一十二, nunca 一百十二.'}
+    answer: {short: '十二, 一百一十二, 五百一十二.', meaning: '十二, 一百一十二, 五百一十二. Al principio del número, 十 va solo (十二); dentro, siempre con 一 delante: 一百一十二, nunca 一百十二.'}
     comments: []
   - id: x.nuance.qian-ling
     added: 2026-10-08
@@ -1591,7 +1447,7 @@ exercises:
     targets: [w.ling, w.qian.thousand]
     skills: [comprehension, discrimination]
     prompt: {text: '一千二百 y 一千零二: ¿cuál es 1200 y cuál 1002?'}
-    answer: {meaning: '一千二百 es 1200 (al hablar, también 一千二). 一千零二 es 1002: 零 marca el hueco de las cifras que faltan, como en 一百零五 (105) y 七千零三 (7003).'}
+    answer: {short: '一千二百 = 1200; 一千零二 = 1002.', meaning: '一千二百 es 1200 (al hablar, también 一千二). 一千零二 es 1002: 零 marca el hueco de las cifras que faltan, como en 一百零五 (105) y 七千零三 (7003).'}
     comments: []
   - id: x.cloze.meiyou.water
     added: '2026-10-10'
@@ -1637,7 +1493,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «Tengo tiempo.»'}
     answer: {meaning: Tengo tiempo.}
-    comments: []
+    comments:
+      - {by: agent, kind: tip, private: false, date: '2026-12-01', text: '有时间: «tener tiempo», sin artículo. Se niega con 没.'}
   - id: x.cloze.xiang-you
     added: '2026-10-10'
     lang: es
@@ -1659,7 +1516,8 @@ exercises:
     skills: [reading, comprehension]
     prompt: {text: 'Elige. ¿Qué es 三点五?', options: [las tres y cinco, 'tres coma cinco (3,5)', las cinco y tres]}
     answer: {choice: b, meaning: '点 es la coma: 3,5. «Las tres y cinco» sería 三点五分.'}
-    comments: []
+    comments:
+      - {by: agent, kind: tip, private: false, date: '2026-12-01', text: '点 tiene dos usos con números: la hora, 三点, y la coma, 三点五. Si detrás va 分, es la hora.'}
   - id: x.cloze.dian.decimal
     added: '2026-10-11'
     lang: es
@@ -1681,7 +1539,8 @@ exercises:
     skills: [production, speaking, numbers]
     prompt: {text: 'De corrido. Di rápido, en voz alta: 53 · 22 · 72 · 99 · 18 · 41'}
     answer: {meaning: 'Decena, 十 y unidad: 五十三.'}
-    comments: []
+    comments:
+      - {by: agent, kind: tip, private: false, date: '2026-12-01', text: 'Decena + 十 + unidad: 五十三. 十八 va sin 一 delante.'}
   - id: x.drill.hundreds
     added: '2026-10-11'
     lang: es
@@ -1691,7 +1550,8 @@ exercises:
     skills: [production, speaking, numbers]
     prompt: {text: 'De corrido. Di rápido, en voz alta: 105 · 320 · 999 · 200 · 608'}
     answer: {meaning: 'Un hueco en medio se dice 零: 一百零五. 200 es 两百.'}
-    comments: []
+    comments:
+      - {by: agent, kind: tip, private: false, date: '2026-12-01', text: 'Un hueco en medio se dice 零: 一百零五, 六百零八.'}
   - id: x.drill.big
     added: '2026-10-11'
     lang: es
@@ -1701,7 +1561,8 @@ exercises:
     skills: [production, speaking, numbers]
     prompt: {text: 'De corrido. Di rápido, en voz alta: 2026 · 10 005 · 3500 · 11 · mil millones'}
     answer: {meaning: 十一 «once» y 十亿 «mil millones» solo se separan por el tono del final.}
-    comments: []
+    comments:
+      - {by: agent, kind: tip, private: false, date: '2026-12-01', text: 'Aunque falten varias cifras seguidas, se dice un solo 零: 一万零五.'}
   - id: x.drill.phone
     added: '2026-10-11'
     lang: es
@@ -1711,7 +1572,8 @@ exercises:
     skills: [production, speaking, numbers]
     prompt: {text: 'De corrido. Dicta este teléfono: 138 0215 6943'}
     answer: {meaning: 'Cifra a cifra, y el 1 es yāo.'}
-    comments: []
+    comments:
+      - {by: agent, kind: tip, private: false, date: '2026-12-01', text: 'Al dictar cifras, el 1 es 幺 yāo, para no confundirlo con 七 qī.'}
   - id: x.drill.decimal
     added: '2026-10-11'
     lang: es
@@ -1721,7 +1583,8 @@ exercises:
     skills: [production, speaking, numbers]
     prompt: {text: 'De corrido. Di en voz alta: 3,5 · 0,8 · 12,3'}
     answer: {meaning: La coma es 点.}
-    comments: []
+    comments:
+      - {by: agent, kind: tip, private: false, date: '2026-12-01', text: 'La coma decimal es 点: 三点五.'}
   - id: x.drill.years
     added: '2026-10-11'
     lang: es
@@ -1731,7 +1594,8 @@ exercises:
     skills: [production, speaking, numbers]
     prompt: {text: 'De corrido. Di estos años: 1988 · 2026 · 2008'}
     answer: {meaning: 'Los años, cifra a cifra, y 年 al final.'}
-    comments: []
+    comments:
+      - {by: agent, kind: tip, private: false, date: '2026-12-01', text: 'Los años se dicen cifra a cifra, con 年 al final: 一九八八年.'}
   - id: x.pair.shiyi-shiyi
     added: '2026-10-11'
     lang: es
@@ -1770,7 +1634,8 @@ exercises:
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: '53, 22, 72, 99, 18, 41.'}
-    comments: []
+    comments:
+      - {by: agent, kind: tip, private: false, date: '2026-12-01', text: 'Decena + 十 + unidad: 五十三. 十八 va sin 一 delante.'}
   - id: x.listen.drill-hundreds
     added: 2026-10-11
     lang: es
@@ -1781,7 +1646,8 @@ exercises:
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: '105, 320, 999, 200, 608.'}
-    comments: []
+    comments:
+      - {by: agent, kind: tip, private: false, date: '2026-12-01', text: 'Un hueco en medio se dice 零: 一百零五, 六百零八.'}
   - id: x.listen.drill-big
     added: 2026-10-11
     lang: es
@@ -1793,7 +1659,8 @@ exercises:
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: '2026, 10.005, 3500, 11, mil millones.'}
-    comments: []
+    comments:
+      - {by: agent, kind: tip, private: false, date: '2026-12-01', text: 'Aunque falten varias cifras seguidas, se dice un solo 零: 一万零五.'}
   - id: x.listen.drill-phone
     added: 2026-10-11
     lang: es
@@ -1804,7 +1671,8 @@ exercises:
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: 138 0215 6943 (un número de teléfono).}
-    comments: []
+    comments:
+      - {by: agent, kind: tip, private: false, date: '2026-12-01', text: 'Al dictar cifras, el 1 es 幺 yāo, para no confundirlo con 七 qī.'}
   - id: x.listen.drill-decimal
     added: 2026-10-11
     lang: es
@@ -1815,7 +1683,8 @@ exercises:
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: '3,5; 0,8; 12,3.'}
-    comments: []
+    comments:
+      - {by: agent, kind: tip, private: false, date: '2026-12-01', text: 'La coma decimal es 点: 三点五.'}
   - id: x.listen.drill-years
     added: 2026-10-11
     lang: es
@@ -1826,7 +1695,8 @@ exercises:
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: '1988, 2026, 2008.'}
-    comments: []
+    comments:
+      - {by: agent, kind: tip, private: false, date: '2026-12-01', text: 'Los años se dicen cifra a cifra, con 年 al final: 一九八八年.'}
   - id: x.produce.ni-mingtian-neng-lai-ma
     added: 2026-10-11
     lang: es
@@ -1837,7 +1707,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «¿Puedes venir mañana?»'}
     answer: {meaning: '¿Puedes venir mañana?'}
-    comments: []
+    comments:
+      - {by: agent, kind: tip, private: false, date: '2026-12-01', text: '能 pregunta si te es posible; 会 sería saber hacerlo.'}
   - id: x.contrast.ke
     added: 2026-10-11
     lang: es
@@ -1869,17 +1740,6 @@ exercises:
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: Tiene veinte años; es muy joven.}
     comments: []
-  - id: x.produce.ta-ershi-sui-ta-hen-nianqing
-    added: 2026-10-16
-    lang: es
-    type: produce
-    sentence: s.ta-ershi-sui-ta-hen-nianqing
-    targets: [s.ta-ershi-sui-ta-hen-nianqing]
-    context: [w.ta.he, w.num.er, w.num.shi, w.sui, w.hen, w.nianqing]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Tiene veinte años; es muy joven.»'}
-    answer: {meaning: Tiene veinte años; es muy joven.}
-    comments: []
   - id: x.listen.wo-sanshier-sui
     added: 2026-10-16
     lang: es
@@ -1889,17 +1749,6 @@ exercises:
     context: [w.wo, w.num.san, w.num.shi, w.num.er, w.sui]
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
-    answer: {meaning: Tengo treinta y dos años.}
-    comments: []
-  - id: x.produce.wo-sanshier-sui
-    added: 2026-10-16
-    lang: es
-    type: produce
-    sentence: s.wo-sanshier-sui
-    targets: [s.wo-sanshier-sui]
-    context: [w.wo, w.num.san, w.num.shi, w.num.er, w.sui]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Tengo treinta y dos años.»'}
     answer: {meaning: Tengo treinta y dos años.}
     comments: []
   - id: x.listen.wo-shi-sui
@@ -1913,17 +1762,6 @@ exercises:
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: Tengo diez años.}
     comments: []
-  - id: x.produce.wo-shi-sui
-    added: 2026-10-16
-    lang: es
-    type: produce
-    sentence: s.wo-shi-sui
-    targets: [s.wo-shi-sui]
-    context: [w.wo, w.num.shi, w.sui]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Tengo diez años.»'}
-    answer: {meaning: Tengo diez años.}
-    comments: []
   - id: x.listen.ta-nianji-da-le
     added: 2026-10-16
     lang: es
@@ -1933,17 +1771,6 @@ exercises:
     context: [w.ta.he, w.nianji, w.da, w.le]
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
-    answer: {meaning: Ya es mayor.}
-    comments: []
-  - id: x.produce.ta-nianji-da-le
-    added: 2026-10-16
-    lang: es
-    type: produce
-    sentence: s.ta-nianji-da-le
-    targets: [s.ta-nianji-da-le]
-    context: [w.ta.he, w.nianji, w.da, w.le]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Ya es mayor.»'}
     answer: {meaning: Ya es mayor.}
     comments: []
   - id: x.listen.wo-chusheng-zai-1980-nian
@@ -1968,17 +1795,6 @@ exercises:
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: Tengo veinte años.}
     comments: []
-  - id: x.produce.wo-jinnian-ershi-sui
-    added: 2026-10-16
-    lang: es
-    type: produce
-    sentence: s.wo-jinnian-ershi-sui
-    targets: [s.wo-jinnian-ershi-sui]
-    context: [w.wo, w.jinnian, w.num.er, w.num.shi, w.sui]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Tengo veinte años.»'}
-    answer: {meaning: Tengo veinte años.}
-    comments: []
   - id: x.listen.ta-sanshi-sui-zuoyou
     added: 2026-10-16
     lang: es
@@ -1990,17 +1806,6 @@ exercises:
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: Tiene unos treinta años.}
     comments: []
-  - id: x.produce.ta-sanshi-sui-zuoyou
-    added: 2026-10-16
-    lang: es
-    type: produce
-    sentence: s.ta-sanshi-sui-zuoyou
-    targets: [s.ta-sanshi-sui-zuoyou]
-    context: [w.ta.he, w.num.san, w.num.shi, w.sui, w.zuoyou]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Tiene unos treinta años.»'}
-    answer: {meaning: Tiene unos treinta años.}
-    comments: []
   - id: x.listen.wo-hai-bu-dao-ershiba-sui
     added: 2026-10-16
     lang: es
@@ -2010,17 +1815,6 @@ exercises:
     context: [w.wo, w.hai.still, w.bu, w.dao.reach, w.num.er, w.num.shi, w.ba, w.sui]
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
-    answer: {meaning: Todavía no tengo veintiocho años.}
-    comments: []
-  - id: x.produce.wo-hai-bu-dao-ershiba-sui
-    added: 2026-10-16
-    lang: es
-    type: produce
-    sentence: s.wo-hai-bu-dao-ershiba-sui
-    targets: [s.wo-hai-bu-dao-ershiba-sui]
-    context: [w.wo, w.hai.still, w.bu, w.dao.reach, w.num.er, w.num.shi, w.ba, w.sui]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Todavía no tengo veintiocho años.»'}
     answer: {meaning: Todavía no tengo veintiocho años.}
     comments: []
   - id: x.listen.ni-de-pengyou-ershiba-sui-le
@@ -2045,17 +1839,6 @@ exercises:
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: Creo que tiene unos veinte años.}
     comments: []
-  - id: x.produce.wo-juede-ta-ershi-sui-zuoyou
-    added: 2026-10-16
-    lang: es
-    type: produce
-    sentence: s.wo-juede-ta-ershi-sui-zuoyou
-    targets: [s.wo-juede-ta-ershi-sui-zuoyou]
-    context: [w.wo, w.juede, w.ta.she, w.num.er, w.num.shi, w.sui, w.zuoyou]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Creo que tiene unos veinte años.»'}
-    answer: {meaning: Creo que tiene unos veinte años.}
-    comments: []
   - id: x.listen.ta-ershier-sui
     added: 2026-10-16
     lang: es
@@ -2066,17 +1849,6 @@ exercises:
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: Tiene veintidós años.}
-    comments: []
-  - id: x.produce.ta-baba-wushisan-sui
-    added: 2026-10-16
-    lang: es
-    type: produce
-    sentence: s.ta-baba-wushisan-sui
-    targets: [s.ta-baba-wushisan-sui]
-    context: [w.ta.he, w.baba, w.num.wu, w.num.shi, w.num.san, w.sui]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Su padre tiene cincuenta y tres años.»'}
-    answer: {meaning: Su padre tiene cincuenta y tres años.}
     comments: []
   - id: x.cloze.bian.times
     added: '2026-10-16'
@@ -2130,7 +1902,8 @@ exercises:
     skills: [listening, comprehension]
     prompt: {text: Escucha y escribe el número en cifras., audio: true}
     answer: {meaning: 35 781}
-    comments: []
+    comments:
+      - {by: agent, kind: tip, private: false, date: '2026-12-01', text: 'De cuatro en cuatro cifras: 3|5781, tres 万 y luego 五千七百八十一.'}
   - id: x.produce.num-35781
     added: 2026-10-19
     lang: es
@@ -2141,7 +1914,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «35 781»'}
     answer: {meaning: 35 781}
-    comments: []
+    comments:
+      - {by: agent, kind: tip, private: false, date: '2026-12-01', text: 'De cuatro en cuatro cifras: 3|5781, tres 万 y luego 五千七百八十一.'}
   - id: x.listen.num-106234
     added: 2026-10-19
     lang: es
@@ -2152,18 +1926,8 @@ exercises:
     skills: [listening, comprehension]
     prompt: {text: Escucha y escribe el número en cifras., audio: true}
     answer: {meaning: 106 234}
-    comments: []
-  - id: x.produce.num-106234
-    added: 2026-10-19
-    lang: es
-    type: produce
-    sentence: s.num-106234
-    targets: [s.num-106234]
-    context: [w.num.shi, w.wan.tenk, w.num.liu, w.qian.thousand, w.num.er, w.bai.hundred, w.num.san, w.num.si]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «106 234»'}
-    answer: {meaning: 106 234}
-    comments: []
+    comments:
+      - {by: agent, kind: tip, private: false, date: '2026-12-01', text: 'Diez 万 y luego 六千二百三十四: 10|6234.'}
   - id: x.listen.num-20050
     added: 2026-10-19
     lang: es
@@ -2174,7 +1938,8 @@ exercises:
     skills: [listening, comprehension]
     prompt: {text: Escucha y escribe el número en cifras., audio: true}
     answer: {meaning: 20 050}
-    comments: []
+    comments:
+      - {by: agent, kind: tip, private: false, date: '2026-12-01', text: '两万 al principio; el hueco de los cientos, 零: 两万零五十.'}
   - id: x.produce.num-20050
     added: 2026-10-19
     lang: es
@@ -2185,7 +1950,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «20 050»'}
     answer: {meaning: 20 050}
-    comments: []
+    comments:
+      - {by: agent, kind: tip, private: false, date: '2026-12-01', text: '两万 al principio; el hueco de los cientos, 零: 两万零五十.'}
   - id: x.listen.num-8600
     added: 2026-10-19
     lang: es
@@ -2196,18 +1962,8 @@ exercises:
     skills: [listening, comprehension]
     prompt: {text: Escucha y escribe el número en cifras., audio: true}
     answer: {meaning: '8600'}
-    comments: []
-  - id: x.produce.num-8600
-    added: 2026-10-19
-    lang: es
-    type: produce
-    sentence: s.num-8600
-    targets: [s.num-8600]
-    context: [w.ba, w.qian.thousand, w.num.liu, w.bai.hundred]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «8600»'}
-    answer: {meaning: '8600'}
-    comments: []
+    comments:
+      - {by: agent, kind: tip, private: false, date: '2026-12-01', text: 'Los ceros del final no se dicen: 八千六百.'}
   - id: x.listen.num-12000
     added: 2026-10-19
     lang: es
@@ -2218,18 +1974,8 @@ exercises:
     skills: [listening, comprehension]
     prompt: {text: Escucha y escribe el número en cifras., audio: true}
     answer: {meaning: 12 000}
-    comments: []
-  - id: x.produce.num-12000
-    added: 2026-10-19
-    lang: es
-    type: produce
-    sentence: s.num-12000
-    targets: [s.num-12000]
-    context: [w.num.yi, w.wan.tenk, w.liang, w.qian.thousand]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «12 000»'}
-    answer: {meaning: 12 000}
-    comments: []
+    comments:
+      - {by: agent, kind: tip, private: false, date: '2026-12-01', text: '一万两千: delante de 千, el 2 es 两.'}
   - id: x.listen.num-6080
     added: 2026-10-19
     lang: es
@@ -2240,18 +1986,8 @@ exercises:
     skills: [listening, comprehension]
     prompt: {text: Escucha y escribe el número en cifras., audio: true}
     answer: {meaning: '6080'}
-    comments: []
-  - id: x.produce.num-6080
-    added: 2026-10-19
-    lang: es
-    type: produce
-    sentence: s.num-6080
-    targets: [s.num-6080]
-    context: [w.num.liu, w.qian.thousand, w.ling, w.ba, w.num.shi]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «6080»'}
-    answer: {meaning: '6080'}
-    comments: []
+    comments:
+      - {by: agent, kind: tip, private: false, date: '2026-12-01', text: 'El hueco de los cientos se dice 零: 六千零八十.'}
   - id: x.listen.num-990
     added: 2026-10-19
     lang: es
@@ -2262,18 +1998,8 @@ exercises:
     skills: [listening, comprehension]
     prompt: {text: Escucha y escribe el número en cifras., audio: true}
     answer: {meaning: '990'}
-    comments: []
-  - id: x.produce.num-990
-    added: 2026-10-19
-    lang: es
-    type: produce
-    sentence: s.num-990
-    targets: [s.num-990]
-    context: [w.num.jiu, w.bai.hundred, w.num.shi]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «990»'}
-    answer: {meaning: '990'}
-    comments: []
+    comments:
+      - {by: agent, kind: tip, private: false, date: '2026-12-01', text: 'Los ceros del final no se dicen: 九百九十.'}
   - id: x.listen.num-250000
     added: 2026-10-19
     lang: es
@@ -2284,7 +2010,8 @@ exercises:
     skills: [listening, comprehension]
     prompt: {text: Escucha y escribe el número en cifras., audio: true}
     answer: {meaning: 250 000}
-    comments: []
+    comments:
+      - {by: agent, kind: tip, private: false, date: '2026-12-01', text: 'Veinticinco 万: 25|0000. Aquí el 2 es 二, porque va dentro de 二十五.'}
   - id: x.produce.num-250000
     added: 2026-10-19
     lang: es
@@ -2295,7 +2022,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «250 000»'}
     answer: {meaning: 250 000}
-    comments: []
+    comments:
+      - {by: agent, kind: tip, private: false, date: '2026-12-01', text: 'Veinticinco 万: 25|0000. Aquí el 2 es 二, porque va dentro de 二十五.'}
   - id: x.dictation.yiban
     added: 2026-10-19
     lang: es
@@ -2343,7 +2071,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «Quiero la mitad.»'}
     answer: {meaning: Quiero la mitad.}
-    comments: []
+    comments:
+      - {by: agent, kind: tip, private: false, date: '2026-12-01', text: '一半 va sin clasificador: ya es la cantidad.'}
   - id: x.nuance.you-hay-tengo
     added: '2026-10-23'
     lang: es
@@ -2352,8 +2081,9 @@ exercises:
     context: [w.zheli]
     skills: [comprehension, discrimination]
     prompt: {text: '这里有两斤左右的苹果 y 我有两斤左右的苹果: ¿qué cambia?'}
-    answer: {meaning: 'Sin nadie delante, 有 es «hay»: «aquí hay unos dos 斤 de manzanas». Con 我 delante, «tengo».'}
-    comments: []
+    answer: {short: 'Sin nadie delante, «hay»; con 我, «tengo».', meaning: 'Sin nadie delante, 有 es «hay»: «aquí hay unos dos 斤 de manzanas». Con 我 delante, «tengo».'}
+    comments:
+      - {by: agent, kind: tip, private: false, date: '2026-12-01', text: 'Lo raro: 有 es «tener» y también «hay». Lo decide si hay alguien delante.'}
   - id: x.tones.yi-jin
     added: '2026-10-23'
     lang: es
@@ -2470,7 +2200,8 @@ exercises:
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: Este libro cuesta ciento veinte yuanes.}
-    comments: []
+    comments:
+      - {by: agent, kind: tip, private: false, date: '2026-12-01', text: 'El precio va sin verbo: 这本书一百二十块.'}
   - id: x.listen.yi-jin-pingguo-ba-kuai-wu
     added: 2026-10-23
     lang: es
@@ -2481,7 +2212,8 @@ exercises:
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: El medio kilo de manzanas está a ocho cincuenta.}
-    comments: []
+    comments:
+      - {by: agent, kind: tip, private: false, date: '2026-12-01', text: '八块五 es 8,50: lo que va detrás de 块 son los décimos. Sin verbo.'}
   - id: x.listen.xianzai-san-dian-ershiwu
     added: 2026-10-23
     lang: es
@@ -2492,7 +2224,8 @@ exercises:
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: Son las tres y veinticinco.}
-    comments: []
+    comments:
+      - {by: agent, kind: tip, private: false, date: '2026-12-01', text: 'La hora, sin verbo: 现在三点二十五. El 分 del final se omite.'}
   - id: x.listen.jintian-shi-shiyue-ershisan-hao
     added: 2026-10-23
     lang: es
@@ -2503,7 +2236,8 @@ exercises:
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: Hoy es 23 de octubre.}
-    comments: []
+    comments:
+      - {by: agent, kind: tip, private: false, date: '2026-12-01', text: 'De lo grande a lo pequeño: el mes y luego el día, con 号.'}
   - id: x.listen.zhege-diannao-liuqian-babai-kuai
     added: 2026-10-23
     lang: es
@@ -2514,29 +2248,8 @@ exercises:
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: Este ordenador cuesta seis mil ochocientos yuanes.}
-    comments: []
-  - id: x.listen.beijing-you-liangqian-duo-wan-ren
-    added: 2026-10-23
-    lang: es
-    type: listen
-    sentence: s.beijing-you-liangqian-duo-wan-ren
-    targets: [s.beijing-you-liangqian-duo-wan-ren]
-    context: [w.beijing, w.you.have, w.liang, w.qian.thousand, w.duo, w.wan.tenk, w.ren]
-    skills: [listening, comprehension]
-    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
-    answer: {meaning: En Pekín viven más de veinte millones de personas.}
-    comments: []
-  - id: x.produce.wo-he-ni-nianji-yiyang-da
-    added: 2026-10-26
-    lang: es
-    type: produce
-    sentence: s.wo-he-ni-nianji-yiyang-da
-    targets: [s.wo-he-ni-nianji-yiyang-da]
-    context: [w.wo, w.he.and, w.ni, w.nianji, w.yiyang, w.da]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Tú y yo tenemos la misma edad.»'}
-    answer: {meaning: Tú y yo tenemos la misma edad.}
-    comments: []
+    comments:
+      - {by: agent, kind: tip, private: false, date: '2026-12-01', text: 'El precio, sin verbo: 这个电脑六千八百块.'}
   - id: x.choice.you-yao-weight
     added: '2026-10-26'
     lang: es
@@ -2545,17 +2258,6 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Elige. El frutero señala la caja y te dice que ahí hay unos dos 斤 de manzanas.', options: [这里有两斤左右的苹果。, 这里要两斤左右的苹果。]}
     answer: {choice: a, hanzi: '这里有两斤左右的苹果。', pinyin: 'zhèlǐ yǒu liǎng jīn zuǒyòu de píngguǒ', meaning: 'Sin nadie delante, 有 yǒu es «hay». 要 yào es «querer».'}
-    comments: []
-  - id: x.produce.wo-ershiba-sui-le
-    added: 2026-10-26
-    lang: es
-    type: produce
-    sentence: s.wo-ershiba-sui-le
-    targets: [s.wo-ershiba-sui-le]
-    context: [w.wo, w.num.er, w.num.shi, w.ba, w.sui, w.le]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Ya tengo veintiocho años.»'}
-    answer: {meaning: Ya tengo veintiocho años.}
     comments: []
   - id: x.pair.qi-ji
     added: '2026-10-31'
@@ -2567,7 +2269,7 @@ exercises:
       - {hanzi: 七, meaning: siete, pinyin: qī}
     skills: [listening, discrimination]
     prompt: {audio: true, text: 'Suenan dos. ¿Cuál es qī, la 1.ª o la 2.ª?'}
-    answer: {meaning: 'La 2.ª: qī 七 «siete». La 1.ª era jī 鸡 «pollo»: sin soplo.'}
+    answer: {meaning: 'La 2.ª: qī 七 «siete». La 1.ª era jī 鸡 «pollo».'}
     comments: []
   - id: x.dictation.dagai
     added: 2026-10-31
@@ -2606,7 +2308,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «Es la segunda vez que vengo a China.»'}
     answer: {meaning: Es la segunda vez que vengo a China.}
-    comments: []
+    comments:
+      - {by: agent, kind: tip, private: false, date: '2026-12-01', text: '第二次 + verbo: «la segunda vez que…». Con ordinal, 二, nunca 两.'}
   - id: x.listen.ta-dagai-sanshi-sui-zuoyou
     added: 2026-10-31
     lang: es
@@ -2616,17 +2319,6 @@ exercises:
     context: [w.ta.he, w.dagai, w.num.san, w.num.shi, w.sui, w.zuoyou]
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
-    answer: {meaning: Tendrá unos treinta años.}
-    comments: []
-  - id: x.produce.ta-dagai-sanshi-sui-zuoyou
-    added: 2026-10-31
-    lang: es
-    type: produce
-    sentence: s.ta-dagai-sanshi-sui-zuoyou
-    targets: [s.ta-dagai-sanshi-sui-zuoyou]
-    context: [w.ta.he, w.dagai, w.num.san, w.num.shi, w.sui, w.zuoyou]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Tendrá unos treinta años.»'}
     answer: {meaning: Tendrá unos treinta años.}
     comments: []
   - id: x.produce.wo-qu-guo-liang-ci
@@ -2639,18 +2331,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «He ido dos veces.»'}
     answer: {meaning: He ido dos veces.}
-    comments: []
-  - id: x.listen.zhe-ben-shu-wo-kan-le-san-bian
-    added: 2026-10-31
-    lang: es
-    type: listen
-    sentence: s.zhe-ben-shu-wo-kan-le-san-bian
-    targets: [s.zhe-ben-shu-wo-kan-le-san-bian]
-    context: [w.zhe, w.ben.book, w.shu, w.wo, w.kan, w.le, w.num.san, w.bian]
-    skills: [listening, comprehension]
-    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
-    answer: {meaning: 'Este libro me lo he leído tres veces, entero.'}
-    comments: []
+    comments:
+      - {by: agent, kind: tip, private: false, date: '2026-12-01', text: '过 dice que alguna vez lo has hecho; 两次 va detrás del verbo.'}
   - id: x.produce.ni-qu-guo-ji-ci
     added: 2026-10-31
     lang: es
@@ -2661,7 +2343,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «¿Cuántas veces has ido?»'}
     answer: {meaning: '¿Cuántas veces has ido?'}
-    comments: []
+    comments:
+      - {by: agent, kind: tip, private: false, date: '2026-12-01', text: '几次 va detrás del verbo: 去过几次？ «¿cuántas veces has ido?».'}
   - id: x.dictation.cha.short
     added: 2026-11-06
     lang: es
@@ -2706,40 +2389,7 @@ exercises:
     targets: [w.zhi.cl, w.xiao.small]
     skills: [comprehension, discrimination]
     prompt: {text: '一只猫 y 小猫: ¿qué hace 只 y qué hace 小?'}
-    answer: {meaning: '只 zhī cuenta animales: 一只猫 «un gato». 小 xiǎo dice el tamaño o la edad: 小猫 «gatito». Juntos: 一只小猫 «un gatito».'}
-    comments: []
-  - id: x.listen.wo-du-le-liang-bian
-    added: 2026-11-11
-    lang: es
-    type: listen
-    sentence: s.wo-du-le-liang-bian
-    targets: [s.wo-du-le-liang-bian]
-    context: [w.wo, w.du, w.le, w.liang, w.bian]
-    skills: [listening, comprehension]
-    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
-    answer: {meaning: Lo leí entero dos veces.}
-    comments: []
-  - id: x.produce.zai-ting-yi-bian
-    added: 2026-11-11
-    lang: es
-    type: produce
-    sentence: s.zai-ting-yi-bian
-    targets: [s.zai-ting-yi-bian]
-    context: [w.zai.again, w.ting, w.num.yi, w.bian]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Escúchalo entero otra vez.»'}
-    answer: {meaning: Escúchalo entero otra vez.}
-    comments: []
-  - id: x.listen.wo-qu-guo-beijing-liang-ci
-    added: 2026-11-11
-    lang: es
-    type: listen
-    sentence: s.wo-qu-guo-beijing-liang-ci
-    targets: [s.wo-qu-guo-beijing-liang-ci]
-    context: [w.wo, w.qu, w.guo.exp, w.beijing, w.liang, w.ci]
-    skills: [listening, comprehension]
-    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
-    answer: {meaning: He estado en Pekín dos veces.}
+    answer: {short: '只 cuenta animales; 小 dice el tamaño.', meaning: '只 zhī cuenta animales: 一只猫 «un gato». 小 xiǎo dice el tamaño o la edad: 小猫 «gatito». Juntos: 一只小猫 «un gatito».'}
     comments: []
   - id: x.contrast.bei.cl
     added: 2026-11-11
@@ -2913,7 +2563,7 @@ exercises:
     reveal: [s.zai-lai-yidian-shui]
     skills: [comprehension, discrimination]
     prompt: {text: '再说一遍 y 再来一点水: ¿qué añade 一遍 y qué 一点?'}
-    answer: {meaning: '一遍: una vez más la acción entera (repetirlo). 一点: un poco más de cantidad (de agua).'}
+    answer: {short: '一遍: la acción entera otra vez. 一点: un poco más.', meaning: '一遍: una vez más la acción entera (repetirlo). 一点: un poco más de cantidad (de agua).'}
     comments: []
   - id: x.nuance.yici-yibian
     added: '2026-11-24'
@@ -2922,7 +2572,7 @@ exercises:
     targets: [w.ci, w.bian]
     skills: [comprehension, discrimination]
     prompt: {text: '一次 y 一遍: ¿cuál es «una vez» y cuál «de principio a fin»?'}
-    answer: {meaning: '一次 es una vez, una ocasión: 我去过一次. 一遍 es una pasada entera, de principio a fin: 再说一遍 «repítelo entero».'}
+    answer: {short: '一次: una vez. 一遍: de principio a fin.', meaning: '一次 es una vez, una ocasión: 我去过一次. 一遍 es una pasada entera, de principio a fin: 再说一遍 «repítelo entero».'}
     comments: []
   - id: x.dictation.diyige
     added: 2026-12-01
@@ -2978,15 +2628,4 @@ exercises:
     skills: [reading, pinyin]
     prompt: {text: 'Léelo en voz alta; luego, pinyin y significado de 米.', hanzi: 一米八}
     answer: {hanzi: 米, pinyin: mǐ, meaning: metro (一米八 «uno ochenta»)}
-    comments: []
-  - id: x.produce.wo-yi-mi-ba
-    added: 2026-12-01
-    lang: es
-    type: produce
-    sentence: s.wo-yi-mi-ba
-    targets: [s.wo-yi-mi-ba]
-    context: [w.wo, w.num.yi, w.mi.meter, w.ba]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Mido uno ochenta.»'}
-    answer: {meaning: Mido uno ochenta.}
     comments: []

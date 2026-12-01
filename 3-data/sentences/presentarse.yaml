@@ -33,6 +33,8 @@ sentences:
   - id: s.ni-shi-zhongguoren-ma
     use: hear
     kind: example
+    useful: true
+    useful_reason: 'Se pregunta tal cual al conocer a alguien.'
     segments:
       - {text: 你, ref: w.ni, pinyin: nǐ}
       - {text: 是, ref: w.shi, pinyin: shì}
@@ -44,6 +46,8 @@ sentences:
   - id: s.wo-shi-xibanyaren
     use: say
     kind: example
+    useful: true
+    useful_reason: 'Se dice tal cual al presentarse.'
     segments:
       - {text: 我, ref: w.wo, pinyin: wǒ}
       - {text: 是, ref: w.shi, pinyin: shì}
@@ -68,6 +72,8 @@ sentences:
   - id: s.wo-shi-gongchengshi
     use: say
     kind: example
+    useful: true
+    useful_reason: 'Se dice tal cual al hablar del trabajo.'
     segments:
       - {text: 我, ref: w.wo, pinyin: wǒ}
       - {text: 是, ref: w.shi, pinyin: shì}
@@ -201,6 +207,8 @@ sentences:
   - id: s.mingtian-ni-lai-ma
     use: hear
     kind: example
+    useful: true
+    useful_reason: 'Se pregunta tal cual al quedar.'
     segments:
       - {text: 明天, ref: w.mingtian, pinyin: míngtiān}
       - {text: 你, ref: w.ni, pinyin: nǐ}
@@ -212,6 +220,8 @@ sentences:
   - id: s.dajia-dou-lai-le
     use: hear
     kind: example
+    useful: true
+    useful_reason: 'Se dice tal cual cuando ya ha llegado todo el grupo.'
     segments:
       - {text: 大家, ref: w.dajia, pinyin: dàjiā}
       - {text: 都, ref: w.dou, pinyin: dōu}
@@ -257,6 +267,8 @@ sentences:
   - id: s.wo-hui-shuo-zhongwen
     use: say
     kind: example
+    useful: true
+    useful_reason: 'Se dice tal cual cuando alguien duda de si hablas chino.'
     segments:
       - {text: 我, ref: w.wo, pinyin: wǒ}
       - {text: 会, ref: w.hui.can, pinyin: huì}
@@ -280,6 +292,8 @@ sentences:
   - id: s.wo-zai-xuexi-zhongwen
     use: say
     kind: example
+    useful: true
+    useful_reason: 'Se dice tal cual al explicar qué haces en China.'
     segments:
       - {text: 我, ref: w.wo, pinyin: wǒ}
       - {text: 在, ref: w.zai.progressive, pinyin: zài}
@@ -456,24 +470,24 @@ sentences:
       - {text: 我, ref: w.wo, pinyin: 'wǒ'}
       - {text: 一, ref: w.num.yi, pinyin: 'yī'}
       - {text: 九, ref: w.num.jiu, pinyin: 'jiǔ'}
-      - {text: 九, ref: w.num.jiu, pinyin: 'jiǔ'}
-      - {text: 九, ref: w.num.jiu, pinyin: 'jiǔ'}
+      - {text: 八, ref: w.ba, pinyin: 'bā'}
+      - {text: 七, ref: w.num.qi, pinyin: 'qī'}
       - {text: 年, ref: w.nian, pinyin: 'nián'}
       - {text: 出生, ref: w.chusheng, pinyin: 'chūshēng'}
       - {text: 。}
-    translation: {es: 'Nací en 1999.', en: 'I was born in 1999.'}
+    translation: {es: 'Nací en 1987.', en: 'I was born in 1987.'}
     source: {origin: inbox, batch: 007-2026-10-07-fechas-ordinales-y-clasificadores, file: review-006-2026-10-06-edad-numeros-y-familia.md, date: '2026-10-07'}
   - id: s.wo-ershiliu-sui
     use: say
     kind: example
     segments:
       - {text: 我, ref: w.wo, pinyin: 'wǒ'}
-      - {text: 二, ref: w.num.er, pinyin: 'èr'}
+      - {text: 三, ref: w.num.san, pinyin: 'sān'}
       - {text: 十, ref: w.num.shi, pinyin: 'shí'}
-      - {text: 六, ref: w.num.liu, pinyin: 'liù'}
+      - {text: 九, ref: w.num.jiu, pinyin: 'jiǔ'}
       - {text: 岁, ref: w.sui, pinyin: 'suì'}
       - {text: 。}
-    translation: {es: 'Tengo veintiséis años.', en: 'I''m twenty-six.'}
+    translation: {es: 'Tengo treinta y nueve años.', en: 'I''m thirty-nine.'}
     source: {origin: inbox, batch: 007-2026-10-07-fechas-ordinales-y-clasificadores, file: review-006-2026-10-06-edad-numeros-y-familia.md, date: '2026-10-07'}
   - id: s.wo-chusheng-shu-tu-ershiliu
     use: say
@@ -482,8 +496,8 @@ sentences:
       - {text: 我, ref: w.wo, pinyin: 'wǒ'}
       - {text: 一, ref: w.num.yi, pinyin: 'yī'}
       - {text: 九, ref: w.num.jiu, pinyin: 'jiǔ'}
-      - {text: 九, ref: w.num.jiu, pinyin: 'jiǔ'}
-      - {text: 九, ref: w.num.jiu, pinyin: 'jiǔ'}
+      - {text: 八, ref: w.ba, pinyin: 'bā'}
+      - {text: 七, ref: w.num.qi, pinyin: 'qī'}
       - {text: 年, ref: w.nian, pinyin: 'nián'}
       - {text: 出生, ref: w.chusheng, pinyin: 'chūshēng'}
       - {text: ，}
@@ -491,12 +505,12 @@ sentences:
       - {text: 兔, ref: w.tu, pinyin: 'tù'}
       - {text: ，}
       - {text: 今年, ref: w.jinnian, pinyin: 'jīnnián', optional: true}
-      - {text: 二, ref: w.num.er, pinyin: 'èr'}
+      - {text: 三, ref: w.num.san, pinyin: 'sān'}
       - {text: 十, ref: w.num.shi, pinyin: 'shí'}
-      - {text: 六, ref: w.num.liu, pinyin: 'liù'}
+      - {text: 九, ref: w.num.jiu, pinyin: 'jiǔ'}
       - {text: 岁, ref: w.sui, pinyin: 'suì'}
       - {text: 。}
-    translation: {es: 'Nací en 1999, soy conejo y este año cumplo veintiséis.', en: 'I was born in 1999, I''m a rabbit, and I''m twenty-six this year.'}
+    translation: {es: 'Nací en 1987, soy conejo y este año cumplo treinta y nueve.', en: 'I was born in 1987, I''m a rabbit, and I''m thirty-nine this year.'}
     source: {origin: inbox, batch: 007-2026-10-07-fechas-ordinales-y-clasificadores, file: review-006-2026-10-06-edad-numeros-y-familia.md, date: '2026-10-07'}
   - id: s.ta-jinnian-duoda
     use: say
@@ -510,7 +524,9 @@ sentences:
     source: {origin: inbox, batch: 007-2026-10-07-fechas-ordinales-y-clasificadores, file: review-006-2026-10-06-edad-numeros-y-familia.md, date: '2026-10-07'}
   - id: s.ni-baba-duoda-nianji-le
     use: say
-    kind: formula
+    kind: example
+    useful: true
+    useful_reason: 'Se pregunta tal cual en una charla sobre la familia.'
     segments:
       - {text: 你, ref: w.ni, pinyin: 'nǐ'}
       - {text: 爸爸, ref: w.baba, pinyin: 'bàba'}
@@ -526,12 +542,12 @@ sentences:
     segments:
       - {text: 我, ref: w.wo, pinyin: 'wǒ'}
       - {text: 妈妈, ref: w.mama, pinyin: 'māma'}
-      - {text: 五, ref: w.num.wu, pinyin: 'wǔ'}
+      - {text: 六, ref: w.num.liu, pinyin: 'liù'}
       - {text: 十, ref: w.num.shi, pinyin: 'shí'}
-      - {text: 五, ref: w.num.wu, pinyin: 'wǔ'}
+      - {text: 三, ref: w.num.san, pinyin: 'sān'}
       - {text: 岁, ref: w.sui, pinyin: 'suì'}
       - {text: 。}
-    translation: {es: 'Mi madre tiene cincuenta y cinco.', en: 'My mother is fifty-five.'}
+    translation: {es: 'Mi madre tiene sesenta y tres.', en: 'My mother is sixty-three.'}
     source: {origin: inbox, batch: 007-2026-10-07-fechas-ordinales-y-clasificadores, file: review-006-2026-10-06-edad-numeros-y-familia.md, date: '2026-10-07'}
   - id: s.ni-de-shengri-shi-ji-yue-ji-hao
     use: say
@@ -556,18 +572,18 @@ sentences:
       - {text: 的, ref: w.de, pinyin: 'de'}
       - {text: 生日, ref: w.shengri, pinyin: 'shēngrì'}
       - {text: 是, ref: w.shi, pinyin: 'shì'}
-      - {text: 十, ref: w.num.shi, pinyin: 'shí'}
-      - {text: 一, ref: w.num.yi, pinyin: 'yī'}
+      - {text: 五, ref: w.num.wu, pinyin: 'wǔ'}
       - {text: 月, ref: w.yue.month, pinyin: 'yuè'}
-      - {text: 十, ref: w.num.shi, pinyin: 'shí'}
-      - {text: 一, ref: w.num.yi, pinyin: 'yī'}
+      - {text: 三, ref: w.num.san, pinyin: 'sān'}
       - {text: 号, ref: w.hao.date, pinyin: 'hào'}
       - {text: 。}
-    translation: {es: 'Mi cumpleaños es el 11 de noviembre.', en: 'My birthday is November 11th.'}
+    translation: {es: 'Mi cumpleaños es el 3 de mayo.', en: 'My birthday is May 3rd.'}
     source: {origin: inbox, batch: 007-2026-10-07-fechas-ordinales-y-clasificadores, file: review-006-2026-10-06-edad-numeros-y-familia.md, date: '2026-10-07'}
   - id: s.wo-bu-mang
     use: say
     kind: example
+    useful: true
+    useful_reason: 'Respuesta tal cual a 你忙吗？.'
     segments:
       - {text: 我, ref: w.wo, pinyin: wǒ}
       - {text: 不, ref: w.bu, pinyin: bù}
@@ -578,6 +594,8 @@ sentences:
   - id: s.wo-he-ta-shi-pengyou
     use: say
     kind: example
+    useful: true
+    useful_reason: 'Se dice tal cual al explicar de qué conoces a alguien.'
     segments:
       - {text: 我, ref: w.wo, pinyin: wǒ}
       - {text: 和, ref: w.he.and, pinyin: hé}
@@ -590,6 +608,8 @@ sentences:
   - id: s.dlg-zhende
     use: hear
     kind: example
+    useful: true
+    useful_reason: 'Diálogo breve que se oye tal cual, para entenderlo de oído.'
     speakers: [A, B, A, A]
     segments:
       - {text: 我, ref: w.wo, pinyin: wǒ}
@@ -801,6 +821,8 @@ sentences:
   - id: s.wo-shi-waiguoren
     use: say
     kind: example
+    useful: true
+    useful_reason: 'Se dice tal cual en China cuando no entiendes algo.'
     segments:
       - {text: 我, ref: w.wo, pinyin: 'wǒ'}
       - {text: 是, ref: w.shi, pinyin: 'shì'}
@@ -905,6 +927,8 @@ sentences:
   - id: s.wo-shenme-dou-xihuan
     use: say
     kind: example
+    useful: true
+    useful_reason: 'Respuesta tal cual a «¿qué te gusta?» o «¿qué comes?».'
     segments:
       - {text: 我, ref: w.wo, pinyin: 'wǒ'}
       - {text: 什么, ref: w.shenme, pinyin: 'shénme'}
@@ -916,6 +940,8 @@ sentences:
   - id: s.wo-dou-xihuan
     use: say
     kind: example
+    useful: true
+    useful_reason: 'Se dice tal cual al elegir entre varias cosas que te enseñan.'
     segments:
       - {text: 我, ref: w.wo, pinyin: 'wǒ'}
       - {text: 都, ref: w.dou, pinyin: 'dōu'}
@@ -1150,7 +1176,7 @@ sentences:
     source: {origin: class, batch: 013-2026-10-23-pagar-opinar-y-contrastes, file: 'diapositivas 2026-10-23', date: '2026-10-23'}
   - id: s.ba-ma-wo-lai-jieshao
     use: say
-    kind: formula
+    kind: example
     segments:
       - {text: 爸, ref: w.ba.dad, pinyin: 'bà'}
       - {text: ，}
@@ -1277,9 +1303,9 @@ sentences:
     segments:
       - {text: 我, ref: w.wo, pinyin: 'wǒ'}
       - {text: 姓, ref: w.xing, pinyin: 'xìng'}
-      - {text: 孟, ref: w.meng, pinyin: 'Mèng'}
+      - {text: 王, ref: w.wang.surname, pinyin: 'Wáng'}
       - {text: 。}
-    translation: {es: 'Me apellido Mèng.', en: 'My surname is Meng.'}
+    translation: {es: 'Me apellido Wáng.', en: 'My surname is Wang.'}
     source: {origin: review, batch: 013-2026-10-23-pagar-opinar-y-contrastes, file: review-012-2026-10-19-querer-poder-y-matices.md, date: '2026-10-20'}
   - id: s.wo-jiao-mengyichen
     use: say
@@ -1287,9 +1313,9 @@ sentences:
     segments:
       - {text: 我, ref: w.wo, pinyin: 'wǒ'}
       - {text: 叫, ref: w.jiao, pinyin: 'jiào'}
-      - {text: 孟逸辰, ref: w.mengyichen, pinyin: 'Mèng Yìchén'}
+      - {text: 王明, ref: w.mengyichen, pinyin: 'Wáng Míng'}
       - {text: 。}
-    translation: {es: 'Me llamo Mèng Yìchén.', en: 'My name is Meng Yichen.'}
+    translation: {es: 'Me llamo Wáng Míng.', en: 'My name is Wang Ming.'}
     source: {origin: review, batch: 013-2026-10-23-pagar-opinar-y-contrastes, file: review-012-2026-10-19-querer-poder-y-matices.md, date: '2026-10-20'}
   - id: s.wo-cong-xibanya-lai
     use: say
@@ -1305,6 +1331,8 @@ sentences:
   - id: s.dlg-o-wo-ye-shu-long
     use: hear
     kind: example
+    useful: true
+    useful_reason: 'Diálogo breve de una charla cualquiera, para entenderlo de oído.'
     speakers: [A, B, A]
     segments:
       - {text: 你, ref: w.ni, pinyin: 'nǐ'}
@@ -1327,10 +1355,12 @@ sentences:
   - id: s.mono-wo-jiao-mengyichen
     use: hear
     kind: example
+    useful: true
+    useful_reason: 'Presentación entera para entender de oído, como las de clase.'
     segments:
       - {text: 我, ref: w.wo, pinyin: 'wǒ'}
       - {text: 叫, ref: w.jiao, pinyin: 'jiào'}
-      - {text: 孟逸辰, ref: w.mengyichen, pinyin: 'Mèng Yìchén'}
+      - {text: 王明, ref: w.mengyichen, pinyin: 'Wáng Míng'}
       - {text: ，}
       - {text: 我, ref: w.wo, pinyin: 'wǒ'}
       - {text: 从, ref: w.cong, pinyin: 'cóng'}
@@ -1352,7 +1382,7 @@ sentences:
       - {text: 很, ref: w.hen, pinyin: 'hěn'}
       - {text: 有意思, ref: w.youyisi, pinyin: 'yǒuyìsi'}
       - {text: 。}
-    translation: {es: 'Me llamo Mèng Yìchén, soy de España y soy ingeniero. Estoy aprendiendo chino y me parece muy interesante.', en: 'My name is Meng Yichen, I''m from Spain and I''m an engineer. I''m learning Chinese and I find it very interesting.'}
+    translation: {es: 'Me llamo Wáng Míng, soy de España y soy ingeniero. Estoy aprendiendo chino y me parece muy interesante.', en: 'My name is Wang Ming, I''m from Spain and I''m an engineer. I''m learning Chinese and I find it very interesting.'}
     source: {origin: review, batch: 013-2026-10-23-pagar-opinar-y-contrastes, file: review-012-2026-10-19-querer-poder-y-matices.md, date: '2026-10-23'}
   - id: s.zhongguo-shi-yi-ge-hen-da-de-guojia
     use: say
@@ -1447,6 +1477,8 @@ sentences:
   - id: s.wo-xiang-zhu-zai-zhongguo
     use: say
     kind: example
+    useful: true
+    useful_reason: 'Se dice tal cual al explicar por qué estudias chino.'
     segments:
       - {pinyin: wǒ, ref: w.wo, text: 我}
       - {pinyin: xiǎng, ref: w.xiang, text: 想}
@@ -1498,17 +1530,19 @@ sentences:
       - {text: ，}
       - {pinyin: wǒ, ref: w.wo, text: 我}
       - {pinyin: jiào, ref: w.jiao, text: 叫}
-      - {pinyin: Mèng Yìchén, ref: w.mengyichen, text: 孟逸辰}
+      - {pinyin: Wáng Míng, ref: w.mengyichen, text: 王明}
       - {text: ，}
       - {pinyin: wǒ, ref: w.wo, text: 我}
       - {pinyin: shì, ref: w.shi, text: 是}
       - {pinyin: gōngchéngshī, ref: w.gongchengshi, text: 工程师}
       - {text: 。}
-    translation: {en: 'Hi, I''m Mèng Yìchén, and I''m an engineer.', es: 'Hola, me llamo Mèng Yìchén y soy ingeniero.'}
+    translation: {en: 'Hi, I''m Wáng Míng, and I''m an engineer.', es: 'Hola, me llamo Wáng Míng y soy ingeniero.'}
     source: {origin: class, batch: 016-2026-11-06-improvisar-y-la-clase-del-6, file: hoja de clase 2026-11-06, date: '2026-11-06'}
   - id: s.renshi-ni-hen-gaoxing-ni-shi-zuo-shenme-gongzuo-de
     use: say
     kind: example
+    useful: true
+    useful_reason: 'Se dice tal cual al conocer a alguien.'
     segments:
       - {pinyin: rènshi, ref: w.renshi, text: 认识}
       - {pinyin: nǐ, ref: w.ni, text: 你}
@@ -1527,6 +1561,8 @@ sentences:
   - id: s.wo-xiang-zai-jiandao-ni
     use: say
     kind: example
+    useful: true
+    useful_reason: 'Se dice tal cual al despedirse de alguien que te ha caído bien.'
     segments:
       - {pinyin: wǒ, ref: w.wo, text: 我}
       - {pinyin: xiǎng, ref: w.xiang, text: 想}

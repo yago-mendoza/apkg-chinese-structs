@@ -10,7 +10,8 @@ exercises:
     skills: [listening, tones]
     prompt: {text: 'Escucha y escribe el tono de cada sílaba (1–4, 5 = neutro).', audio: true}
     answer: {typed: '25', hanzi: 朋友, pinyin: péngyou, meaning: amigo}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: usage, private: false, text: 'Dónde se oye: 我的朋友 «mi amigo», 好朋友 «buen amigo».'}
   - id: x.dictation.h-throat
     added: 2026-10-05
     lang: es
@@ -20,7 +21,9 @@ exercises:
     skills: [listening, pinyin]
     prompt: {text: 'Escucha y escribe el pinyin.', audio: true}
     answer: {typed: he1 shui3, hanzi: 喝水, pinyin: hē shuǐ, meaning: beber agua}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: usage, private: false, text: '喝 va con todo lo que se bebe: 喝水, 喝茶, 喝咖啡.'}
+      - {by: agent, aim: meaning, date: '2026-12-01', kind: mnemonic, private: false, text: '喝水: hē, alto y largo como el «ahh» después de beber; shuǐ cae y se hunde, como el agua en el vaso.'}
   - id: x.dictation.vowels
     added: 2026-10-07
     lang: es
@@ -30,7 +33,9 @@ exercises:
     skills: [listening, pinyin]
     prompt: {text: 'Escucha y escribe el pinyin.', audio: true}
     answer: {typed: he1 cha2, hanzi: 喝茶, pinyin: hē chá, meaning: tomar té}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: usage, private: false, text: 'Para «tomar» algo líquido se dice 喝: 喝茶 «tomar té». 吃 es para lo que se mastica.'}
+      - {by: agent, aim: meaning, date: '2026-12-01', kind: mnemonic, private: false, text: '喝茶: hē, el «ahh» alto tras el primer sorbo; chá sube, como el vapor de la taza.'}
   - id: x.dictation.y-w-u
     added: 2026-10-08
     lang: es
@@ -40,7 +45,9 @@ exercises:
     skills: [listening, pinyin]
     prompt: {text: 'Escucha y escribe el pinyin.', audio: true}
     answer: {typed: qu4 xue2 xiao4, hanzi: 去学校, pinyin: 'qù xuéxiào', meaning: ir a la escuela}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: usage, private: false, text: '去 + lugar, sin preposición: 去学校 «ir a la escuela», 去北京.'}
+      - {by: agent, aim: meaning, date: '2026-12-01', kind: mnemonic, private: false, text: '去学校: qù cae seco, el portazo al salir de casa; xué sube, la mano que se levanta en clase.'}
   - id: x.pair.shi-chi
     added: '2026-10-10'
     lang: es
@@ -50,8 +57,10 @@ exercises:
     pair: [{hanzi: 是, pinyin: shì, meaning: ser}, {hanzi: 吃, pinyin: chī, meaning: comer}]
     skills: [listening, discrimination]
     prompt: {text: 'Suenan dos sílabas. ¿Cuál es chī, la 1.ª o la 2.ª?', audio: true}
-    answer: {meaning: 'La 2.ª: chī 吃. ch empieza con un golpe de aire; sh (是 shì) es un soplo seguido.'}
-    comments: []
+    answer: {meaning: 'La 2.ª: chī 吃.'}
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '吃 chī: ch empieza con un golpe de aire; sh (是 shì) es un soplo seguido.'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 'Dónde se oyen: 是 en 我是… «soy…»; 吃 en 吃饭 «comer».'}
   - id: x.pair.shi-si
     added: '2026-10-10'
     lang: es
@@ -61,8 +70,10 @@ exercises:
     pair: [{hanzi: 四, pinyin: sì, meaning: cuatro}, {hanzi: 是, pinyin: shì, meaning: ser}]
     skills: [listening, discrimination]
     prompt: {text: 'Suenan dos sílabas. ¿Cuál es sì, la 1.ª o la 2.ª?', audio: true}
-    answer: {meaning: 'La 1.ª: sì 四, lengua plana, la s española. shì 是 suena más hueca, con la punta curvada.'}
-    comments: []
+    answer: {meaning: 'La 1.ª: sì 四.'}
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '四 sì: lengua plana, la s española. shì 是 suena más hueca, con la punta curvada.'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 'Dónde se oyen: 四 en 四个 «cuatro»; 是 en 我是… «soy…».'}
   - id: x.pair.chi-qi
     added: '2026-10-10'
     lang: es
@@ -72,8 +83,10 @@ exercises:
     pair: [{hanzi: 七, pinyin: qī, meaning: siete}, {hanzi: 吃, pinyin: chī, meaning: comer}]
     skills: [listening, discrimination]
     prompt: {text: 'Suenan dos sílabas. ¿Cuál es chī, la 1.ª o la 2.ª?', audio: true}
-    answer: {meaning: 'La 2.ª: chī 吃. Su i no es i: un zumbido con la lengua curvada. En qī 七 es una i de verdad.'}
-    comments: []
+    answer: {meaning: 'La 2.ª: chī 吃.'}
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '吃 chī: su i es un zumbido con la lengua curvada. En qī 七 es una i de verdad.'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 'Dónde se oyen: 七 en 七点 «las siete»; 吃 en 吃饭 «comer».'}
   - id: x.pair.si-ci
     added: '2026-10-10'
     lang: es
@@ -83,8 +96,10 @@ exercises:
     pair: [{hanzi: 次, pinyin: cì, meaning: vez}, {hanzi: 四, pinyin: sì, meaning: cuatro}]
     skills: [listening, discrimination]
     prompt: {text: 'Suenan dos sílabas. ¿Cuál es cì, la 1.ª o la 2.ª?', audio: true}
-    answer: {meaning: 'La 1.ª: cì 次, «ts» con un golpe de aire. sì 四 es una s seguida.'}
-    comments: []
+    answer: {meaning: 'La 1.ª: cì 次.'}
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '次 cì: «ts» con un golpe de aire. sì 四 es una s seguida.'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 'Dónde se oyen: 次 en 一次 «una vez»; 四 en 四个 «cuatro».'}
   - id: x.pair.shi-xi
     added: '2026-10-10'
     lang: es
@@ -94,8 +109,10 @@ exercises:
     pair: [{hanzi: 师, pinyin: shī, meaning: maestro}, {hanzi: 西, pinyin: xī, meaning: oeste}]
     skills: [listening, discrimination]
     prompt: {text: 'Suenan dos sílabas. ¿Cuál es xī, la 1.ª o la 2.ª?', audio: true}
-    answer: {meaning: 'La 2.ª: xī 西, lengua plana y una i de verdad. En shī 师, zumbido con la lengua curvada.'}
-    comments: []
+    answer: {meaning: 'La 2.ª: xī 西.'}
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '西 xī: lengua plana y una i de verdad. En shī 师, zumbido con la lengua curvada.'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 'Dónde se oyen: 西 en 东西 «cosa»; 师 en 老师 «profesor».'}
   - id: x.pair.zhao-zao
     added: '2026-10-10'
     lang: es
@@ -105,8 +122,10 @@ exercises:
     pair: [{hanzi: 找, pinyin: zhǎo, meaning: buscar}, {hanzi: 早, pinyin: zǎo, meaning: temprano}]
     skills: [listening, discrimination]
     prompt: {text: 'Suenan dos sílabas. ¿Cuál es zhǎo, la 1.ª o la 2.ª?', audio: true}
-    answer: {meaning: 'La 1.ª: zhǎo 找, punta curvada, hueca. zǎo 早 es «ts», lengua plana.'}
-    comments: []
+    answer: {meaning: 'La 1.ª: zhǎo 找.'}
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '找 zhǎo: punta curvada, hueca. zǎo 早 es «ts», lengua plana.'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 'Dónde se oyen: 找 en 我找人 «busco a alguien»; 早 en 早上 «por la mañana».'}
   - id: x.pair.chao-cao
     added: '2026-10-10'
     lang: es
@@ -116,8 +135,10 @@ exercises:
     pair: [{hanzi: 草, pinyin: cǎo, meaning: hierba}, {hanzi: 吵, pinyin: chǎo, meaning: ruidoso}]
     skills: [listening, discrimination]
     prompt: {text: 'Suenan dos sílabas. ¿Cuál es cǎo, la 1.ª o la 2.ª?', audio: true}
-    answer: {meaning: 'La 1.ª: cǎo 草, lengua plana, «ts» con aire. chǎo 吵 lleva la punta curvada.'}
-    comments: []
+    answer: {meaning: 'La 1.ª: cǎo 草.'}
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '草 cǎo: lengua plana, «ts» con aire. chǎo 吵 lleva la punta curvada.'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 'Dónde se oyen: 草 «hierba»; 吵 «ruidoso», cuando hay mucho jaleo.'}
   - id: x.pair.jia-xia
     added: '2026-10-10'
     lang: es
@@ -127,8 +148,10 @@ exercises:
     pair: [{hanzi: 虾, pinyin: xiā, meaning: gamba}, {hanzi: 家, pinyin: jiā, meaning: casa}]
     skills: [listening, discrimination]
     prompt: {text: 'Suenan dos sílabas. ¿Cuál es jiā, la 1.ª o la 2.ª?', audio: true}
-    answer: {meaning: 'La 2.ª: jiā 家, empieza con un cierre suave. xiā 虾 es un soplo seguido.'}
-    comments: []
+    answer: {meaning: 'La 2.ª: jiā 家.'}
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '家 jiā: empieza con un cierre suave. xiā 虾 es un soplo seguido.'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 'Dónde se oyen: 家 en 回家 «volver a casa»; 虾 «gamba», en cualquier menú.'}
   - id: x.pair.xin-qin
     added: '2026-10-10'
     lang: es
@@ -138,8 +161,10 @@ exercises:
     pair: [{hanzi: 新, pinyin: xīn, meaning: nuevo}, {hanzi: 亲, pinyin: qīn, meaning: pariente}]
     skills: [listening, discrimination]
     prompt: {text: 'Suenan dos sílabas. ¿Cuál es qīn, la 1.ª o la 2.ª?', audio: true}
-    answer: {meaning: 'La 2.ª: qīn 亲, con un golpe de aire. xīn 新 es un soplo seguido.'}
-    comments: []
+    answer: {meaning: 'La 2.ª: qīn 亲.'}
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '亲 qīn: con un golpe de aire. xīn 新 es un soplo seguido.'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 'Dónde se oyen: 新 en 新年 «año nuevo»; 亲 «pariente, cercano», de la familia.'}
   - id: x.pair.qiu-jiu
     added: '2026-10-10'
     lang: es
@@ -149,8 +174,10 @@ exercises:
     pair: [{hanzi: 球, pinyin: qiú, meaning: pelota}, {hanzi: 九, pinyin: jiǔ, meaning: nueve}]
     skills: [listening, discrimination]
     prompt: {text: 'Suenan dos sílabas. ¿Cuál es jiǔ, la 1.ª o la 2.ª?', audio: true}
-    answer: {meaning: 'La 2.ª: jiǔ 九, sin aire y baja. qiú 球 lleva golpe de aire y sube.'}
-    comments: []
+    answer: {meaning: 'La 2.ª: jiǔ 九.'}
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '九 jiǔ: sin aire y baja. qiú 球 lleva golpe de aire y sube.'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 'Dónde se oyen: 九 en 九点 «las nueve»; 球 en 足球 «fútbol».'}
   - id: x.pair.xin-xing
     added: '2026-10-10'
     lang: es
@@ -160,8 +187,10 @@ exercises:
     pair: [{hanzi: 星, pinyin: xīng, meaning: estrella}, {hanzi: 心, pinyin: xīn, meaning: corazón}]
     skills: [listening, discrimination]
     prompt: {text: 'Suenan dos sílabas. ¿Cuál es xīn, la 1.ª o la 2.ª?', audio: true}
-    answer: {meaning: 'La 2.ª: xīn 心, acaba con la lengua tras los dientes. xīng 星 acaba atrás, -ng.'}
-    comments: []
+    answer: {meaning: 'La 2.ª: xīn 心.'}
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '心 xīn: acaba con la lengua tras los dientes. xīng 星 acaba atrás, -ng.'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 'Dónde se oyen: 心 en 开心 «contento»; 星 en 星期 «semana».'}
   - id: x.pair.fan-fang
     added: '2026-10-10'
     lang: es
@@ -171,8 +200,10 @@ exercises:
     pair: [{hanzi: 饭, pinyin: fàn, meaning: comida}, {hanzi: 放, pinyin: fàng, meaning: poner}]
     skills: [listening, discrimination]
     prompt: {text: 'Suenan dos sílabas. ¿Cuál es fàng, la 1.ª o la 2.ª?', audio: true}
-    answer: {meaning: 'La 2.ª: fàng 放, acaba atrás, con la boca abierta. fàn 饭 acaba en -n, la a más clara.'}
-    comments: []
+    answer: {meaning: 'La 2.ª: fàng 放.'}
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '放 fàng: acaba atrás, con la boca abierta. fàn 饭 acaba en -n, la a más clara.'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 'Dónde se oyen: 饭 en 吃饭 «comer»; 放 «poner, dejar algo».'}
   - id: x.pair.chu-qu
     added: '2026-10-10'
     lang: es
@@ -182,8 +213,10 @@ exercises:
     pair: [{hanzi: 去, pinyin: qù, meaning: ir}, {hanzi: 出, pinyin: chū, meaning: salir}]
     skills: [listening, discrimination]
     prompt: {text: 'Suenan dos sílabas. ¿Cuál es chū, la 1.ª o la 2.ª?', audio: true}
-    answer: {meaning: 'La 2.ª: chū 出, una u de verdad, como en «tú». En qù 去 es ü: labios de u y lengua de i.'}
-    comments: []
+    answer: {meaning: 'La 2.ª: chū 出.'}
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '出 chū: una u de verdad, como en «tú». En qù 去 es ü: labios de u y lengua de i.'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 'Dónde se oyen: 出 en 出去 «salir»; 去 en 去北京 «ir a Pekín».'}
   - id: x.vowels.pengyou
     added: '2026-10-10'
     lang: es
@@ -193,7 +226,9 @@ exercises:
     skills: [listening, pinyin]
     prompt: {text: 'Escucha y completa las vocales: p_ngy_u', audio: true}
     answer: {hanzi: 朋友, pinyin: péngyou, meaning: amigo}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: usage, private: false, text: 'Dónde se oye: 我的朋友 «mi amigo», 好朋友 «buen amigo».'}
+      - {by: agent, aim: meaning, date: '2026-12-01', kind: mnemonic, private: false, text: '朋友: péng sube, como dos manos que chocan en alto; you, flojo, el abrazo que viene después.'}
   - id: x.vowels.he
     added: '2026-10-10'
     lang: es
@@ -203,7 +238,9 @@ exercises:
     skills: [listening, pinyin]
     prompt: {text: 'Escucha y completa las vocales: h_', audio: true}
     answer: {hanzi: 喝, pinyin: hē, meaning: beber}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: usage, private: false, text: '喝 va con todo lo que se bebe: 喝水, 喝茶, 喝咖啡.'}
+      - {by: agent, aim: meaning, date: '2026-12-01', kind: mnemonic, private: false, text: '喝: hē, alto y largo como el «ahh» después de beber.'}
   - id: x.vowels.xiexie
     added: '2026-10-10'
     lang: es
@@ -213,7 +250,9 @@ exercises:
     skills: [listening, pinyin]
     prompt: {text: 'Escucha y completa las vocales: x__x__', audio: true}
     answer: {hanzi: 谢谢, pinyin: xièxie, meaning: gracias}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: usage, private: false, text: '谢谢 a secas o 谢谢你; la respuesta es 不客气.'}
+      - {by: agent, aim: meaning, date: '2026-12-01', kind: mnemonic, private: false, text: 'Al dar las gracias inclinas la cabeza: xiè cae como una reverencia y la segunda sílaba casi ni suena.'}
   - id: x.vowels.hen
     added: '2026-10-10'
     lang: es
@@ -223,7 +262,9 @@ exercises:
     skills: [listening, pinyin]
     prompt: {text: 'Escucha y completa las vocales: h_n', audio: true}
     answer: {hanzi: 很, pinyin: hěn, meaning: muy}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: usage, private: false, text: '很 va delante del adjetivo: 很好, 很忙. Casi no se traduce.'}
+      - {by: agent, aim: meaning, date: '2026-12-01', kind: mnemonic, private: false, text: '很: hěn se hunde y vuelve, como un «hmm» que solo une.'}
   - id: x.vowels.xue
     added: '2026-10-10'
     lang: es
@@ -233,7 +274,9 @@ exercises:
     skills: [listening, pinyin]
     prompt: {text: 'Escucha y completa las vocales: x__', audio: true}
     answer: {hanzi: 学, pinyin: xué, meaning: estudiar}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: usage, private: false, text: '学 sale en 学生 «estudiante», 学习 «estudiar» y 学校 «escuela».'}
+      - {by: agent, aim: meaning, date: '2026-12-01', kind: mnemonic, private: false, text: '学: xué sube, como la mano que se levanta para preguntar en clase.'}
   - id: x.vowels.qu
     added: '2026-10-10'
     lang: es
@@ -243,7 +286,9 @@ exercises:
     skills: [listening, pinyin]
     prompt: {text: 'Escucha y completa las vocales: q_', audio: true}
     answer: {hanzi: 去, pinyin: qù, meaning: ir}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: usage, private: false, text: '去 + lugar, sin preposición: 去北京, 去学校.'}
+      - {by: agent, aim: meaning, date: '2026-12-01', kind: mnemonic, private: false, text: '去: qù cae seco, como el portazo al salir.'}
   - id: x.pair.zhang-jiang
     added: '2026-10-23'
     lang: es
@@ -253,8 +298,10 @@ exercises:
     pair: [{hanzi: 江, pinyin: jiāng, meaning: 'río'}, {hanzi: 张, pinyin: zhāng, meaning: 'Zhang (apellido)'}]
     skills: [listening, discrimination]
     prompt: {text: 'Suenan dos. ¿Cuál es zhāng, la 1.ª o la 2.ª?', audio: true}
-    answer: {meaning: 'La 2.ª: zhāng 张, con la lengua doblada hacia arriba. 江 jiāng tiene la lengua abajo y suena más fina.'}
-    comments: []
+    answer: {meaning: 'La 2.ª: zhāng 张.'}
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '张 zhāng: con la lengua doblada hacia arriba. 江 jiāng tiene la lengua abajo y suena más fina.'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 'Dónde se oyen: 张 es un apellido muy corriente; 江 es «río grande».'}
   - id: x.pair.re-zhe
     added: '2026-10-23'
     lang: es
@@ -264,8 +311,10 @@ exercises:
     pair: [{hanzi: 热, pinyin: rè, meaning: 'calor'}, {hanzi: 这, pinyin: zhè, meaning: 'este'}]
     skills: [listening, discrimination]
     prompt: {text: 'Suenan dos. ¿Cuál es rè, la 1.ª o la 2.ª?', audio: true}
-    answer: {meaning: 'La 1.ª: rè 热, que zumba y se alarga. 这 zhè es un golpe corto.'}
-    comments: []
+    answer: {meaning: 'La 1.ª: rè 热.'}
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '热 rè: zumba y se alarga. 这 zhè es un golpe corto.'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 'Dónde se oyen: 热 en 好热 «¡qué calor!»; 这 en 这个 «este».'}
   - id: x.pair.ge-ke
     added: '2026-10-23'
     lang: es
@@ -275,8 +324,10 @@ exercises:
     pair: [{hanzi: 课, pinyin: kè, meaning: 'clase'}, {hanzi: 个, pinyin: gè, meaning: 'clasificador general'}]
     skills: [listening, discrimination]
     prompt: {text: 'Suenan dos. ¿Cuál es gè, la 1.ª o la 2.ª?', audio: true}
-    answer: {meaning: 'La 2.ª: gè 个, sin soplo. 课 kè suelta aire.'}
-    comments: []
+    answer: {meaning: 'La 2.ª: gè 个.'}
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '个 gè: sin soplo. 课 kè suelta aire.'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 'Dónde se oyen: 个 en 一个人 «una persona»; 课 en 上课 «dar clase».'}
   - id: x.pair.zi-ci
     added: '2026-10-23'
     lang: es
@@ -286,8 +337,10 @@ exercises:
     pair: [{hanzi: 字, pinyin: zì, meaning: 'carácter'}, {hanzi: 次, pinyin: cì, meaning: 'vez'}]
     skills: [listening, discrimination]
     prompt: {text: 'Suenan dos. ¿Cuál es zì, la 1.ª o la 2.ª?', audio: true}
-    answer: {meaning: 'La 1.ª: zì 字, sin soplo. 次 cì sale con aire.'}
-    comments: []
+    answer: {meaning: 'La 1.ª: zì 字.'}
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '字 zì: sin soplo. 次 cì sale con aire.'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 'Dónde se oyen: 字 en 名字 «nombre»; 次 en 一次 «una vez».'}
   - id: x.pair.nai-mai
     added: '2026-10-23'
     lang: es
@@ -297,8 +350,10 @@ exercises:
     pair: [{hanzi: 买, pinyin: mǎi, meaning: 'comprar'}, {hanzi: 奶, pinyin: nǎi, meaning: 'leche (en 牛奶)'}]
     skills: [listening, discrimination]
     prompt: {text: 'Suenan dos. ¿Cuál es nǎi, la 1.ª o la 2.ª?', audio: true}
-    answer: {meaning: 'La 2.ª: nǎi 奶, con la lengua arriba. 买 mǎi empieza con los labios cerrados.'}
-    comments: []
+    answer: {meaning: 'La 2.ª: nǎi 奶.'}
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '奶 nǎi: con la lengua arriba. 买 mǎi empieza con los labios cerrados.'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 'Dónde se oyen: 奶 en 牛奶 «leche»; 买 en 买东西 «comprar cosas».'}
   - id: x.pair.feng-fen
     added: '2026-10-23'
     lang: es
@@ -308,8 +363,10 @@ exercises:
     pair: [{hanzi: 分, pinyin: fēn, meaning: 'minuto, céntimo'}, {hanzi: 风, pinyin: fēng, meaning: 'viento'}]
     skills: [listening, discrimination]
     prompt: {text: 'Suenan dos. ¿Cuál es fēng, la 1.ª o la 2.ª?', audio: true}
-    answer: {meaning: 'La 2.ª: fēng 风, que acaba atrás y resuena. 分 fēn acaba corto, con la lengua arriba.'}
-    comments: []
+    answer: {meaning: 'La 2.ª: fēng 风.'}
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '风 fēng: acaba atrás y resuena. 分 fēn acaba corto, con la lengua arriba.'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 'Dónde se oyen: 风 en 风很大 «hace mucho viento»; 分 en 十分钟 «diez minutos».'}
   - id: x.pair.lv-lu
     added: '2026-10-23'
     lang: es
@@ -319,8 +376,10 @@ exercises:
     pair: [{hanzi: 路, pinyin: lù, meaning: 'camino'}, {hanzi: 绿, pinyin: lǜ, meaning: 'verde'}]
     skills: [listening, discrimination]
     prompt: {text: 'Suenan dos. ¿Cuál es lǜ, la 1.ª o la 2.ª?', audio: true}
-    answer: {meaning: 'La 2.ª: lǜ 绿, con los labios redondos y la lengua de i. 路 lù es una u de verdad.'}
-    comments: []
+    answer: {meaning: 'La 2.ª: lǜ 绿.'}
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '绿 lǜ: con los labios redondos y la lengua de i. 路 lù es una u de verdad.'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 'Dónde se oyen: 绿 «verde»; 路 «camino, calle».'}
   - id: x.pair.huai-hui
     added: '2026-10-23'
     lang: es
@@ -330,8 +389,10 @@ exercises:
     pair: [{hanzi: 会, pinyin: huì, meaning: 'saber (hacer)'}, {hanzi: 坏, pinyin: huài, meaning: 'estropeado'}]
     skills: [listening, discrimination]
     prompt: {text: 'Suenan dos. ¿Cuál es huài, la 1.ª o la 2.ª?', audio: true}
-    answer: {meaning: 'La 2.ª: huài 坏, con la a bien abierta en medio. 会 huì no tiene a.'}
-    comments: []
+    answer: {meaning: 'La 2.ª: huài 坏.'}
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '坏 huài: con la a bien abierta en medio. 会 huì no tiene a.'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 'Dónde se oyen: 坏 en 坏了 «se ha estropeado»; 会 en 我会… «sé…».'}
   - id: x.pair.xian-xie
     added: '2026-10-23'
     lang: es
@@ -341,8 +402,10 @@ exercises:
     pair: [{hanzi: 先, pinyin: xiān, meaning: 'primero'}, {hanzi: 些, pinyin: xiē, meaning: 'algunos (en 一些)'}]
     skills: [listening, discrimination]
     prompt: {text: 'Suenan dos. ¿Cuál es xiān, la 1.ª o la 2.ª?', audio: true}
-    answer: {meaning: 'La 1.ª: xiān 先, que acaba en n. 些 xiē se queda en la e.'}
-    comments: []
+    answer: {meaning: 'La 1.ª: xiān 先.'}
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '先 xiān: acaba en n. 些 xiē se queda en la e.'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 'Dónde se oyen: 先 en 先生 «señor»; 些 en 一些 «algunos».'}
   - id: x.pair.duo-dou
     added: '2026-10-23'
     lang: es
@@ -352,8 +415,10 @@ exercises:
     pair: [{hanzi: 都, pinyin: dōu, meaning: 'todos'}, {hanzi: 多, pinyin: duō, meaning: 'mucho'}]
     skills: [listening, discrimination]
     prompt: {text: 'Suenan dos. ¿Cuál es duō, la 1.ª o la 2.ª?', audio: true}
-    answer: {meaning: 'La 2.ª: duō 多, que acaba con la boca abierta en o. 都 dōu acaba cerrándose en u.'}
-    comments: []
+    answer: {meaning: 'La 2.ª: duō 多.'}
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '多 duō: acaba con la boca abierta en o. 都 dōu acaba cerrándose en u.'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 'Dónde se oyen: 多 en 多少 «cuánto»; 都 en 我们都… «todos nosotros…».'}
   - id: x.pair.zou-zuo
     added: '2026-10-23'
     lang: es
@@ -363,8 +428,10 @@ exercises:
     pair: [{hanzi: 坐, pinyin: zuò, meaning: 'sentarse'}, {hanzi: 走, pinyin: zǒu, meaning: 'andar, irse'}]
     skills: [listening, discrimination]
     prompt: {text: 'Suenan dos. ¿Cuál es zǒu, la 1.ª o la 2.ª?', audio: true}
-    answer: {meaning: 'La 2.ª: zǒu 走, que baja y acaba en u. 坐 zuò cae y acaba en o.'}
-    comments: []
+    answer: {meaning: 'La 2.ª: zǒu 走.'}
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '走 zǒu: baja y acaba en u. 坐 zuò cae y acaba en o.'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 'Dónde se oyen: 走 en 走吧 «vámonos»; 坐 en 请坐 «siéntese».'}
   - id: x.pair.zao-zou
     added: '2026-10-23'
     lang: es
@@ -374,8 +441,10 @@ exercises:
     pair: [{hanzi: 走, pinyin: zǒu, meaning: 'andar, irse'}, {hanzi: 早, pinyin: zǎo, meaning: 'temprano'}]
     skills: [listening, discrimination]
     prompt: {text: 'Suenan dos. ¿Cuál es zǎo, la 1.ª o la 2.ª?', audio: true}
-    answer: {meaning: 'La 2.ª: zǎo 早, con la a abierta. 走 zǒu se cierra en u.'}
-    comments: []
+    answer: {meaning: 'La 2.ª: zǎo 早.'}
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '早 zǎo: con la a abierta. 走 zǒu se cierra en u.'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 'Dónde se oyen: 早 en 早上 «por la mañana»; 走 en 走吧 «vámonos».'}
   - id: x.pair.chi-qu
     added: '2026-10-23'
     lang: es
@@ -385,8 +454,10 @@ exercises:
     pair: [{hanzi: 去, pinyin: qù, meaning: 'ir'}, {hanzi: 吃, pinyin: chī, meaning: 'comer'}]
     skills: [listening, discrimination]
     prompt: {text: 'Suenan dos. ¿Cuál es chī, la 1.ª o la 2.ª?', audio: true}
-    answer: {meaning: 'La 2.ª: chī 吃, plana y alta, con la lengua doblada. 去 qù cae y lleva ü.'}
-    comments: []
+    answer: {meaning: 'La 2.ª: chī 吃.'}
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '吃 chī: plana y alta, con la lengua doblada. 去 qù cae y lleva ü.'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 'Dónde se oyen: 吃 en 吃饭 «comer»; 去 en 去北京 «ir a Pekín».'}
   - id: x.pair.chi-ci
     added: '2026-10-26'
     lang: es
@@ -396,8 +467,10 @@ exercises:
     pair: [{hanzi: 次, pinyin: cì, meaning: 'vez'}, {hanzi: 吃, pinyin: chī, meaning: 'comer'}]
     skills: [listening, discrimination]
     prompt: {text: 'Suenan dos. ¿Cuál es chī, la 1.ª o la 2.ª?', audio: true}
-    answer: {meaning: 'La 2.ª: chī 吃 «comer». La 1.ª era cì 次 «vez».'}
-    comments: []
+    answer: {meaning: 'La 2.ª: chī 吃.'}
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '吃 chī, con la lengua doblada hacia arriba. 次 cì es «ts» con aire y la lengua plana.'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 'Dónde se oyen: 吃 en 吃饭 «comer»; 次 en 一次 «una vez».'}
   - id: x.pair.ke-ge
     added: '2026-10-26'
     lang: es
@@ -407,16 +480,20 @@ exercises:
     pair: [{hanzi: 渴, pinyin: kě, meaning: 'tener sed'}, {hanzi: 个, pinyin: gè, meaning: 'clasificador general'}]
     skills: [listening, discrimination]
     prompt: {text: 'Suenan dos. ¿Cuál es kě, la 1.ª o la 2.ª?', audio: true}
-    answer: {meaning: 'La 1.ª: kě 渴 «tener sed». La 2.ª era gè 个, el clasificador.'}
-    comments: []
+    answer: {meaning: 'La 1.ª: kě 渴.'}
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '渴 kě suelta aire y se hunde. 个 gè, sin soplo, cae.'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 'Dónde se oyen: 渴 en 我渴了 «tengo sed»; 个 en 一个 «uno».'}
   - id: x.pair.meng-men
     added: '2026-10-26'
     lang: es
     type: listen
     targets: [p.n-ng]
     refs: [p.n-ng]
-    pair: [{hanzi: 门, pinyin: mén, meaning: 'puerta'}, {hanzi: 孟, pinyin: Mèng, meaning: 'Mèng, tu apellido'}]
+    pair: [{hanzi: 门, pinyin: mén, meaning: 'puerta'}, {hanzi: 梦, pinyin: mèng, meaning: 'sueño'}]
     skills: [listening, discrimination]
-    prompt: {text: 'Suenan dos. ¿Cuál es Mèng, la 1.ª o la 2.ª?', audio: true}
-    answer: {meaning: 'La 2.ª: Mèng 孟, tu apellido. La 1.ª era mén 门 «puerta».'}
-    comments: []
+    prompt: {text: 'Suenan dos. ¿Cuál es mèng, la 1.ª o la 2.ª?', audio: true}
+    answer: {meaning: 'La 2.ª: mèng 梦.'}
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '梦 mèng cae y acaba atrás, en -ng. 门 mén sube y acaba en -n.'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 'Dónde se oyen: 梦 en 做梦 «soñar»; 门 en 开门 «abrir la puerta».'}

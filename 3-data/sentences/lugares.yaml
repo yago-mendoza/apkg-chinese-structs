@@ -58,6 +58,8 @@ sentences:
   - id: s.ta-zai-nali
     use: say
     kind: example
+    useful: true
+    useful_reason: 'Se dice tal cual para señalar dónde está alguien.'
     segments:
       - {text: 他, ref: w.ta.he, pinyin: 'tā'}
       - {text: 在, ref: w.zai.at, pinyin: 'zài'}
@@ -89,6 +91,8 @@ sentences:
   - id: s.wo-kaiche-qu
     use: hear
     kind: example
+    useful: true
+    useful_reason: 'Es la respuesta tal cual a «¿cómo vas?».'
     segments:
       - {text: 我, ref: w.wo, pinyin: wǒ}
       - {text: 开车, ref: w.kaiche, pinyin: kāichē}
@@ -110,6 +114,8 @@ sentences:
   - id: s.ta-chuqu-le
     use: hear
     kind: example
+    useful: true
+    useful_reason: 'Es lo que te dicen tal cual cuando buscas a alguien que no está.'
     segments:
       - {text: 他, ref: w.ta.he, pinyin: tā}
       - {text: 出去, ref: w.chuqu, pinyin: chūqu}
@@ -141,6 +147,8 @@ sentences:
   - id: s.xishoujian-zai-nabian
     use: say
     kind: example
+    useful: true
+    useful_reason: 'Es la respuesta tal cual a quien pregunta por el baño.'
     segments:
       - {text: 洗手间, ref: w.xishoujian, pinyin: xǐshǒujiān}
       - {text: 在, ref: w.zai.at, pinyin: zài}
@@ -220,6 +228,8 @@ sentences:
   - id: s.zhege-difang-hen-piaoliang
     use: say
     kind: example
+    useful: true
+    useful_reason: 'Se dice tal cual de visita en un sitio bonito.'
     segments:
       - {text: 这, ref: w.zhe, pinyin: 'zhè'}
       - {text: 个, ref: w.ge, pinyin: 'ge'}
@@ -231,7 +241,7 @@ sentences:
     source: {origin: gaps, batch: 012-2026-10-19-querer-poder-y-matices, file: 'propuesta del agente: HSK 1 por frecuencia', date: '2026-10-19'}
   - id: s.wo-renshi-lu
     use: say
-    kind: example
+    kind: formula
     segments:
       - {text: 我, ref: w.wo, pinyin: 'wǒ'}
       - {text: 认识, ref: w.renshi, pinyin: 'rènshi'}
@@ -285,6 +295,8 @@ sentences:
   - id: s.ni-cong-nali-lai
     use: say
     kind: example
+    useful: true
+    useful_reason: 'Se pregunta tal cual a quien llega o a quien no es de aquí.'
     segments:
       - {text: 你, ref: w.ni, pinyin: 'nǐ'}
       - {text: 从, ref: w.cong, pinyin: 'cóng'}
@@ -316,6 +328,8 @@ sentences:
   - id: s.ni-zai-zheli-deng-wo
     use: say
     kind: example
+    useful: true
+    useful_reason: 'Se dice tal cual al separarse un momento.'
     segments:
       - {text: 你, ref: w.ni, pinyin: 'nǐ'}
       - {text: 在, ref: w.zai.at, pinyin: 'zài'}
@@ -328,6 +342,8 @@ sentences:
   - id: s.dlg-qu-nali-chifan
     use: hear
     kind: example
+    listen: true
+    listen_reason: 'Diálogo hecho para oír, turno a turno.'
     speakers: [A, B, A]
     segments:
       - {text: 我们, ref: w.women, pinyin: 'wǒmen'}
@@ -355,6 +371,8 @@ sentences:
   - id: s.wo-zai-lou-xia
     use: say
     kind: example
+    useful: true
+    useful_reason: 'Se dice tal cual por teléfono al llegar a recoger a alguien.'
     segments:
       - {pinyin: wǒ, ref: w.wo, text: 我}
       - {pinyin: zài, ref: w.zai.at, text: 在}
@@ -416,6 +434,8 @@ sentences:
   - id: s.ni-shenme-shihou-huijia
     use: say
     kind: example
+    useful: true
+    useful_reason: 'Se pregunta tal cual, a diario.'
     segments:
       - {pinyin: nǐ, ref: w.ni, text: 你}
       - {pinyin: shénme shíhou, ref: e.shenmeshihou, text: 什么时候}
@@ -426,6 +446,8 @@ sentences:
   - id: s.ni-shenme-shihou-hui-xibanya
     use: say
     kind: example
+    useful: true
+    useful_reason: 'Es lo que le preguntan tal cual a quien vive lejos de su país.'
     segments:
       - {pinyin: nǐ, ref: w.ni, text: 你}
       - {pinyin: shénme shíhou, ref: e.shenmeshihou, text: 什么时候}
@@ -524,6 +546,8 @@ sentences:
   - id: s.gugong-you-jiu-qian-duo-ge-fangjian
     use: hear
     kind: example
+    listen: true
+    listen_reason: 'Dictado de clase: un número grande dentro de una frase, para oírlo.'
     segments:
       - {pinyin: 'Gùgōng', ref: w.gugong, text: 故宫}
       - {pinyin: 'yǒu', ref: w.you.have, text: 有}
@@ -538,6 +562,8 @@ sentences:
   - id: s.changcheng-you-liang-wan-duo-gongli
     use: say
     kind: example
+    listen: true
+    listen_reason: 'Dictado de clase: un número grande dentro de una frase, para oírlo.'
     segments:
       - {pinyin: 'Chángchéng', ref: w.changcheng, text: 长城}
       - {pinyin: 'yǒu', ref: w.you.have, text: 有}

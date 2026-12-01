@@ -132,7 +132,8 @@ exercises:
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: Él es mi padre.}
     lang: es
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: 'Con la familia, el 的 se suele caer: 他是我爸爸 suena más natural. 他 es «él»; 她, que suena igual, «ella».'}
   - id: x.produce.ta-shi-wo-de-baba
     added: 2026-09-26
     type: produce
@@ -143,7 +144,8 @@ exercises:
     prompt: {text: 'Dilo en chino, en voz alta: «Él es mi padre.»'}
     answer: {meaning: Él es mi padre.}
     lang: es
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: 'Con la familia, el 的 se suele caer: 他是我爸爸 suena más natural. 他 es «él»; 她, que suena igual, «ella».'}
   - id: x.listen.ta-shi-wo-de-mama
     added: 2026-09-26
     type: listen
@@ -235,7 +237,7 @@ exercises:
     targets: [w.mama]
     skills: [comprehension, discrimination]
     prompt: {text: '日, 月, 山, 马: ¿cómo se llaman los caracteres que dibujan lo que significan?'}
-    answer: {meaning: 'Pictogramas. Son pocos: la mayoría combina una pieza de significado y otra de sonido, como 妈 = 女 «mujer»
+    answer: {short: 'Pictogramas.', meaning: 'Pictogramas. Son pocos: la mayoría combina una pieza de significado y otra de sonido, como 妈 = 女 «mujer»
         + 马 mǎ, que da el sonido.'}
     lang: es
     comments: []
@@ -284,17 +286,6 @@ exercises:
     prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 家}
     answer: {hanzi: 家, pinyin: jiā, meaning: 'casa, hogar; familia'}
     comments: []
-  - id: x.produce.ta-you-erzi-he-nver
-    added: 2026-10-01
-    lang: es
-    type: produce
-    sentence: s.ta-you-erzi-he-nver
-    targets: [s.ta-you-erzi-he-nver]
-    context: [w.ta.he, w.you.have, w.num.yi, w.ge, w.erzi, w.he.and, w.nver]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Tiene un hijo y una hija.»'}
-    answer: {meaning: Tiene un hijo y una hija.}
-    comments: []
   - id: x.produce.women-shi-yijiaren
     added: 2026-10-01
     lang: es
@@ -305,7 +296,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «Somos una familia.»'}
     answer: {meaning: Somos una familia.}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '一家人: «gente de una misma casa», sin 个 entre medias. También se dice entre amigos muy cercanos.'}
   - id: x.nuance.nver-erzi
     added: 2026-10-01
     lang: es
@@ -313,7 +305,7 @@ exercises:
     targets: [w.nver, w.erzi]
     skills: [comprehension, discrimination]
     prompt: {text: '女儿 y 儿子: ¿qué pieza comparten y cómo suena cada parte?'}
-    answer: {meaning: '儿 ér «niño». 女儿 nǚ''ér = 女 nǚ «mujer» + 儿 ér: la hija lleva delante 女. 儿子 érzi = 儿 ér + 子 zi, un sufijo átono: el hijo lleva detrás 子.'}
+    answer: {short: 'Comparten 儿 ér: 女儿 lo lleva detrás; 儿子, delante.', meaning: '儿 ér «niño». 女儿 nǚ''ér = 女 nǚ «mujer» + 儿 ér: la hija lleva delante 女. 儿子 érzi = 儿 ér + 子 zi, un sufijo átono: el hijo lleva detrás 子.'}
     comments: []
   - id: x.dictation.jiejie
     added: 2026-10-01
@@ -342,28 +334,6 @@ exercises:
     refs: [p.neutral-tone]
     prompt: {text: 'Escribe el tono de cada sílaba (1–4, 5 = neutro).', hanzi: 姐姐, pinyin: jie jie}
     answer: {typed: '35', hanzi: 姐姐, pinyin: jiějie, meaning: hermana mayor}
-    comments: []
-  - id: x.produce.mama-huilai-le
-    added: 2026-10-01
-    lang: es
-    type: produce
-    sentence: s.mama-huilai-le
-    targets: [s.mama-huilai-le]
-    context: [w.mama, w.huilai, w.le]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Mamá ha vuelto.»'}
-    answer: {meaning: Mamá ha vuelto.}
-    comments: []
-  - id: x.listen.jiejie-zai-kan-baozhi
-    added: 2026-10-01
-    lang: es
-    type: listen
-    sentence: s.jiejie-zai-kan-baozhi
-    targets: [s.jiejie-zai-kan-baozhi]
-    context: [w.jiejie, w.zai.progressive, w.kan, w.baozhi]
-    skills: [listening, comprehension]
-    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
-    answer: {meaning: Mi hermana está leyendo el periódico.}
     comments: []
   - id: x.comprehension.mi-familia
     added: 2026-10-01
@@ -454,7 +424,8 @@ exercises:
     skills: [reading, pinyin, tones]
     prompt: {text: '¿Cómo suena este hanzi? Escribe la sílaba con su tono.', hanzi: 儿}
     answer: {typed: er2, hanzi: 儿, pinyin: ér, meaning: 'Sale en 儿子 érzi «hijo», 女儿 nǚ''ér «hija».'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, aim: shape, text: 'Dos piernitas que corren y un niño que pregunta «¿eh?», subiendo: ér.'}
   - id: x.charsound.ma
     added: 2026-10-06
     lang: es
@@ -473,7 +444,8 @@ exercises:
     prompt: {text: '¿Cómo suena este hanzi? Escribe la sílaba con su tono.', hanzi: 子}
     answer: {typed: zi5, hanzi: 子, pinyin: zi, meaning: 'Sale en 儿子 érzi «hijo», 孩子 háizi «niño, niña; hijo, hija», 筷子 kuàizi
         «palillos».'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, aim: shape, text: 'Un bebé envuelto en su manta, tan quieto que casi no suena: al final de una palabra, zi va átono.'}
   - id: x.charsound.hai
     added: 2026-10-06
     lang: es
@@ -483,7 +455,8 @@ exercises:
     prompt: {text: '¿Cómo suena este hanzi? Escribe la sílaba con su tono.', hanzi: 孩}
     answer: {typed: hai2, hanzi: 孩, pinyin: hái, meaning: 'Sale en 孩子 háizi «niño, niña; hijo, hija», 小孩 xiǎohái «niño pequeño,
         crío».'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, aim: shape, text: '亥 hài da el sonido; el niño 子 de al lado lo grita subiendo, como al jugar: hái.'}
   - id: x.charsound.xiao
     added: 2026-10-06
     lang: es
@@ -493,7 +466,8 @@ exercises:
     prompt: {text: '¿Cómo suena este hanzi? Escribe la sílaba con su tono.', hanzi: 小}
     answer: {typed: xiao3, hanzi: 小, pinyin: xiǎo, meaning: 'Sale en 小孩 xiǎohái «niño pequeño, crío», 大小 dàxiǎo «tamaño», 小猫
         xiǎomāo «gatito».'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, aim: shape, text: 'Un gancho y dos gotitas: algo pequeño que se encoge y vuelve a asomar, xiǎo.'}
   - id: x.charsound.ba
     added: 2026-10-06
     lang: es
@@ -502,7 +476,8 @@ exercises:
     skills: [reading, pinyin, tones]
     prompt: {text: '¿Cómo suena este hanzi? Escribe la sílaba con su tono.', hanzi: 爸}
     answer: {typed: ba4, hanzi: 爸, pinyin: bà, meaning: 'Sale en 爸爸 bàba «papá», 爸妈 bàmā «los padres, papá y mamá (coloquial)».'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, aim: shape, text: '巴 bā da el sonido; el padre 父 de encima lo hace caer seco: bà.'}
   - id: x.situation.ayi-hao
     added: 2026-10-06
     lang: es
@@ -679,17 +654,6 @@ exercises:
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: Mi padre es profesor.}
     comments: []
-  - id: x.produce.wo-baba-shi-laoshi
-    added: 2026-10-06
-    lang: es
-    type: produce
-    sentence: s.wo-baba-shi-laoshi
-    targets: [s.wo-baba-shi-laoshi]
-    context: [w.wo, w.baba, w.shi, w.laoshi]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Mi padre es profesor.»'}
-    answer: {meaning: Mi padre es profesor.}
-    comments: []
   - id: x.listen.wo-mama-shi-yisheng
     added: 2026-10-06
     lang: es
@@ -699,17 +663,6 @@ exercises:
     context: [w.wo, w.mama, w.shi, w.yisheng]
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
-    answer: {meaning: Mi madre es médica.}
-    comments: []
-  - id: x.produce.wo-mama-shi-yisheng
-    added: 2026-10-06
-    lang: es
-    type: produce
-    sentence: s.wo-mama-shi-yisheng
-    targets: [s.wo-mama-shi-yisheng]
-    context: [w.wo, w.mama, w.shi, w.yisheng]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Mi madre es médica.»'}
     answer: {meaning: Mi madre es médica.}
     comments: []
   - id: x.listen.nage-ren-shi-ni-de-baba-ma
@@ -723,17 +676,6 @@ exercises:
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: '¿Esa persona es tu padre?'}
     comments: []
-  - id: x.produce.nage-ren-shi-ni-de-baba-ma
-    added: 2026-10-06
-    lang: es
-    type: produce
-    sentence: s.nage-ren-shi-ni-de-baba-ma
-    targets: [s.nage-ren-shi-ni-de-baba-ma]
-    context: [w.na.that, w.ge, w.ren, w.shi, w.ni, w.de, w.baba, w.ma]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «¿Esa persona es tu padre?»'}
-    answer: {meaning: '¿Esa persona es tu padre?'}
-    comments: []
   - id: x.listen.baba-he-mama-dou-hen-gao
     added: 2026-10-06
     lang: es
@@ -745,17 +687,6 @@ exercises:
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: Papá y mamá son altos los dos.}
     comments: []
-  - id: x.produce.baba-he-mama-dou-hen-gao
-    added: 2026-10-06
-    lang: es
-    type: produce
-    sentence: s.baba-he-mama-dou-hen-gao
-    targets: [s.baba-he-mama-dou-hen-gao]
-    context: [w.baba, w.he.and, w.mama, w.dou, w.hen, w.gao]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Papá y mamá son altos los dos.»'}
-    answer: {meaning: Papá y mamá son altos los dos.}
-    comments: []
   - id: x.listen.wo-yeye-he-nainai-dou-hen-hao
     added: 2026-10-06
     lang: es
@@ -765,17 +696,6 @@ exercises:
     context: [w.wo, w.yeye, w.he.and, w.nainai, w.dou, w.hen, w.hao]
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
-    answer: {meaning: Mis abuelos están bien los dos.}
-    comments: []
-  - id: x.produce.wo-yeye-he-nainai-dou-hen-hao
-    added: 2026-10-06
-    lang: es
-    type: produce
-    sentence: s.wo-yeye-he-nainai-dou-hen-hao
-    targets: [s.wo-yeye-he-nainai-dou-hen-hao]
-    context: [w.wo, w.yeye, w.he.and, w.nainai, w.dou, w.hen, w.hao]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Mis abuelos están bien los dos.»'}
     answer: {meaning: Mis abuelos están bien los dos.}
     comments: []
   - id: x.produce.jiejie
@@ -872,17 +792,6 @@ exercises:
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: Es la señora Wang.}
     comments: []
-  - id: x.produce.ta-shi-wang-ayi
-    added: 2026-10-16
-    lang: es
-    type: produce
-    sentence: s.ta-shi-wang-ayi
-    targets: [s.ta-shi-wang-ayi]
-    context: [w.ta.she, w.shi, w.wang.surname, w.ayi]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Es la señora Wang.»'}
-    answer: {meaning: Es la señora Wang.}
-    comments: []
   - id: x.listen.ta-shi-wo-ayi
     added: 2026-10-16
     lang: es
@@ -893,7 +802,8 @@ exercises:
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: Es mi tía.}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: 'Sin 的: con la familia se dice 我阿姨, 我妈妈. 阿姨 es también cualquier señora de la edad de tus padres.'}
   - id: x.produce.ta-shi-wo-ayi
     added: 2026-10-16
     lang: es
@@ -904,7 +814,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «Es mi tía.»'}
     answer: {meaning: Es mi tía.}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: 'Sin 的: con la familia se dice 我阿姨, 我妈妈. 阿姨 es también cualquier señora de la edad de tus padres.'}
   - id: x.listen.wo-you-jiejie
     added: 2026-10-16
     lang: es
@@ -914,17 +825,6 @@ exercises:
     context: [w.wo, w.you.have, w.jiejie]
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
-    answer: {meaning: Tengo una hermana mayor.}
-    comments: []
-  - id: x.produce.wo-you-jiejie
-    added: 2026-10-16
-    lang: es
-    type: produce
-    sentence: s.wo-you-jiejie
-    targets: [s.wo-you-jiejie]
-    context: [w.wo, w.you.have, w.jiejie]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Tengo una hermana mayor.»'}
     answer: {meaning: Tengo una hermana mayor.}
     comments: []
   - id: x.listen.wo-meiyou-jiejie
@@ -938,17 +838,6 @@ exercises:
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: No tengo hermana mayor.}
     comments: []
-  - id: x.produce.wo-meiyou-jiejie
-    added: 2026-10-16
-    lang: es
-    type: produce
-    sentence: s.wo-meiyou-jiejie
-    targets: [s.wo-meiyou-jiejie]
-    context: [w.wo, w.meiyou, w.jiejie]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «No tengo hermana mayor.»'}
-    answer: {meaning: No tengo hermana mayor.}
-    comments: []
   - id: x.listen.wo-ye-meiyou-jiejie
     added: 2026-10-16
     lang: es
@@ -958,17 +847,6 @@ exercises:
     context: [w.wo, w.ye, w.meiyou, w.jiejie]
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
-    answer: {meaning: Yo tampoco tengo hermana mayor.}
-    comments: []
-  - id: x.produce.wo-ye-meiyou-jiejie
-    added: 2026-10-16
-    lang: es
-    type: produce
-    sentence: s.wo-ye-meiyou-jiejie
-    targets: [s.wo-ye-meiyou-jiejie]
-    context: [w.wo, w.ye, w.meiyou, w.jiejie]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Yo tampoco tengo hermana mayor.»'}
     answer: {meaning: Yo tampoco tengo hermana mayor.}
     comments: []
   - id: x.listen.women-dou-meiyou-jiejie
@@ -982,17 +860,6 @@ exercises:
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: Ninguno de nosotros tiene hermana mayor.}
     comments: []
-  - id: x.produce.women-dou-meiyou-jiejie
-    added: 2026-10-16
-    lang: es
-    type: produce
-    sentence: s.women-dou-meiyou-jiejie
-    targets: [s.women-dou-meiyou-jiejie]
-    context: [w.women, w.dou, w.meiyou, w.jiejie]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Ninguno de nosotros tiene hermana mayor.»'}
-    answer: {meaning: Ninguno de nosotros tiene hermana mayor.}
-    comments: []
   - id: x.listen.ta-you-meiyou-didi
     added: 2026-10-16
     lang: es
@@ -1002,17 +869,6 @@ exercises:
     context: [w.ta.he, w.you.have, w.mei, w.didi]
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
-    answer: {meaning: '¿Tiene hermano pequeño?'}
-    comments: []
-  - id: x.produce.ta-you-meiyou-didi
-    added: 2026-10-16
-    lang: es
-    type: produce
-    sentence: s.ta-you-meiyou-didi
-    targets: [s.ta-you-meiyou-didi]
-    context: [w.ta.he, w.you.have, w.mei, w.didi]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «¿Tiene hermano pequeño?»'}
     answer: {meaning: '¿Tiene hermano pequeño?'}
     comments: []
   - id: x.listen.zhe-shi-ta-de-gege
@@ -1026,17 +882,6 @@ exercises:
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: Este es su hermano mayor.}
     comments: []
-  - id: x.produce.zhe-shi-ta-de-gege
-    added: 2026-10-16
-    lang: es
-    type: produce
-    sentence: s.zhe-shi-ta-de-gege
-    targets: [s.zhe-shi-ta-de-gege]
-    context: [w.zhe, w.shi, w.ta.he, w.de, w.gege]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Este es su hermano mayor.»'}
-    answer: {meaning: Este es su hermano mayor.}
-    comments: []
   - id: x.charsound.nai
     added: 2026-10-16
     lang: es
@@ -1045,7 +890,8 @@ exercises:
     skills: [reading, pinyin, tones]
     prompt: {text: '¿Cómo suena este hanzi? Escribe la sílaba con su tono.', hanzi: 奶}
     answer: {typed: nai3, hanzi: 奶, pinyin: nǎi, meaning: 'Sale en 奶奶 nǎinai «abuela (paterna)», 牛奶 niúnǎi «leche».'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, aim: shape, text: '乃 da el sonido y 女, la mujer, el sentido: nǎi se hunde y sube como el biberón al inclinarlo.'}
   - id: x.comprehension.tia-joven
     added: '2026-10-16'
     lang: es
@@ -1141,7 +987,8 @@ exercises:
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: '¿Qué edad tienen tus padres?'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: 'A los mayores no se les pregunta 几岁: 多大年纪 es lo respetuoso. El 了 final: la edad a la que han llegado.'}
   - id: x.produce.ni-fumu-duo-da-nianji-le
     added: 2026-10-23
     lang: es
@@ -1152,7 +999,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «¿Qué edad tienen tus padres?»'}
     answer: {meaning: '¿Qué edad tienen tus padres?'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: 'A los mayores no se les pregunta 几岁: 多大年纪 es lo respetuoso. El 了 final: la edad a la que han llegado.'}
   - id: x.listen.wo-baba-wushier-mama-wushi
     added: 2026-10-23
     lang: es
@@ -1163,29 +1011,20 @@ exercises:
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: 'Mi padre tiene cincuenta y dos años, y mi madre, cincuenta.'}
-    comments: []
-  - id: x.produce.wo-baba-wushier-mama-wushi
-    added: 2026-10-23
-    lang: es
-    type: produce
-    sentence: s.wo-baba-wushier-mama-wushi
-    targets: [s.wo-baba-wushier-mama-wushi]
-    context: [w.wo, w.baba, w.num.wu, w.num.shi, w.num.er, w.sui, w.mama]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Mi padre tiene cincuenta y dos años, y mi madre, cincuenta.»'}
-    answer: {meaning: 'Mi padre tiene cincuenta y dos años, y mi madre, cincuenta.'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: 'La edad no lleva 是: la persona y, detrás, número + 岁.'}
   - id: x.listen.wo-yeye-jiushisan-sui-le
     added: 2026-10-23
     lang: es
     type: listen
     sentence: s.wo-yeye-jiushisan-sui-le
     targets: [s.wo-yeye-jiushisan-sui-le]
-    context: [w.wo, w.yeye, w.num.jiu, w.num.shi, w.num.san, w.sui, w.le]
+    context: [w.wo, w.yeye, w.ba, w.num.shi, w.num.wu, w.sui, w.le]
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
-    answer: {meaning: Mi abuelo tiene ya noventa y tres años.}
-    comments: []
+    answer: {meaning: Mi abuelo tiene ya ochenta y cinco años.}
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: 'El 了 final: ya ha llegado a esa edad, «ya tiene ochenta y cinco». Sin 是, como toda edad.'}
   - id: x.dictation.jiaren
     added: 2026-11-06
     lang: es
@@ -1223,18 +1062,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «¿Está bien toda tu familia?»'}
     answer: {meaning: '¿Está bien toda tu familia?'}
-    comments: []
-  - id: x.produce.wo-ai-wo-de-jiaren
-    added: 2026-11-06
-    lang: es
-    type: produce
-    sentence: s.wo-ai-wo-de-jiaren
-    targets: [s.wo-ai-wo-de-jiaren]
-    context: [w.wo, w.ai.love, w.de, w.jiaren]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Quiero a mi familia.»'}
-    answer: {meaning: Quiero a mi familia.}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '都 va tras el sujeto y antes de 好: «¿todos bien?». Es una pregunta de cortesía, como «¿qué tal los tuyos?».'}
   - id: x.dictation.meimei
     added: 2026-11-11
     lang: es
@@ -1272,17 +1101,6 @@ exercises:
     prompt: {text: 'Escribe el tono de cada sílaba (1–4, 5 = neutro).', hanzi: 妹妹, pinyin: mei mei}
     answer: {typed: '45', hanzi: 妹妹, pinyin: mèimei, meaning: hermana pequeña}
     comments: []
-  - id: x.produce.wo-you-yi-ge-meimei
-    added: 2026-11-11
-    lang: es
-    type: produce
-    sentence: s.wo-you-yi-ge-meimei
-    targets: [s.wo-you-yi-ge-meimei]
-    context: [w.wo, w.you.have, w.num.yi, w.ge, w.meimei]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Tengo una hermana pequeña.»'}
-    answer: {meaning: Tengo una hermana pequeña.}
-    comments: []
   - id: x.charsound.ge
     added: 2026-11-11
     lang: es
@@ -1292,7 +1110,8 @@ exercises:
     prompt: {text: '¿Cómo suena este hanzi? Escribe la sílaba con su tono.', hanzi: 哥}
     answer: {typed: ge1, hanzi: 哥, pinyin: gē, meaning: 'Sale en 哥哥 gēge «hermano mayor», 帅哥 shuàigē «(para llamar a un camarero
         joven) ¡oye!, ¡perdona!».'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, aim: shape, text: 'Dos 可 apilados: el hermano mayor, que habla por encima. Gē, alto y plano.'}
   - id: x.dictation.xingfu
     added: 2026-11-23
     lang: es
@@ -1310,15 +1129,4 @@ exercises:
     skills: [reading, pinyin]
     prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 幸福}
     answer: {hanzi: 幸福, pinyin: xìngfú, meaning: 'feliz, dichoso (con la vida que tienes)'}
-    comments: []
-  - id: x.listen.tamen-hen-xingfu
-    added: 2026-11-23
-    lang: es
-    type: listen
-    sentence: s.tamen-hen-xingfu
-    targets: [s.tamen-hen-xingfu]
-    context: [w.tamen, w.hen, w.xingfu]
-    skills: [listening, comprehension]
-    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
-    answer: {meaning: Son muy felices (con su vida).}
     comments: []

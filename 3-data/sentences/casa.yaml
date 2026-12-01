@@ -26,6 +26,8 @@ sentences:
   - id: s.wo-de-erji-ne
     use: say
     kind: example
+    useful: true
+    useful_reason: 'Se dice tal cual buscando algo que no encuentras.'
     segments:
       - {text: 我, ref: w.wo, pinyin: 'wǒ'}
       - {text: 的, ref: w.de, pinyin: 'de'}
@@ -60,7 +62,7 @@ sentences:
     source: {origin: class, batch: 011-2026-10-16-clase-primero-edad-y-opiniones, file: 'deberes 2026-10-13', date: '2026-10-13'}
   - id: s.maikefeng-zai-nali
     use: hear
-    kind: formula
+    kind: example
     segments:
       - {text: 麦克风, ref: w.maikefeng, pinyin: 'màikèfēng'}
       - {text: 在, ref: w.zai.at, pinyin: 'zài'}
@@ -82,6 +84,8 @@ sentences:
   - id: s.wo-keyi-da-dianhua-ma
     use: say
     kind: example
+    useful: true
+    useful_reason: 'Se pide tal cual permiso para llamar.'
     segments:
       - {text: 我, ref: w.wo, pinyin: 'wǒ'}
       - {text: 可以, ref: w.keyi, pinyin: 'kěyǐ'}
@@ -93,6 +97,8 @@ sentences:
   - id: s.wo-de-shouji-mei-dian-le
     use: say
     kind: example
+    useful: true
+    useful_reason: 'Se dice tal cual casi a diario.'
     segments:
       - {text: 我, ref: w.wo, pinyin: 'wǒ'}
       - {text: 的, ref: w.de, pinyin: 'de'}
@@ -118,6 +124,8 @@ sentences:
   - id: s.dlg-shouji-zai-nali
     use: hear
     kind: example
+    listen: true
+    listen_reason: 'Diálogo hecho para oír, turno a turno.'
     speakers: [A, B, B, A]
     segments:
       - {text: 我, ref: w.wo, pinyin: 'wǒ'}
@@ -207,6 +215,8 @@ sentences:
   - id: s.wo-zhu-san-tian
     use: say
     kind: example
+    useful: true
+    useful_reason: 'Se dice tal cual al registrarse en un hotel.'
     segments:
       - {pinyin: wǒ, ref: w.wo, text: 我}
       - {pinyin: zhù, ref: w.zhu.live, text: 住}
@@ -231,6 +241,8 @@ sentences:
   - id: s.ni-jia-zai-nali
     use: say
     kind: example
+    useful: true
+    useful_reason: 'Se pregunta tal cual para saber dónde vive alguien.'
     segments:
       - {pinyin: nǐ, ref: w.ni, text: 你}
       - {pinyin: jiā, ref: w.jia, text: 家}
@@ -242,6 +254,8 @@ sentences:
   - id: s.jiali-you-ren-ma
     use: say
     kind: example
+    useful: true
+    useful_reason: 'Se dice tal cual al llamar a una puerta.'
     segments:
       - {pinyin: jiāli, ref: w.jiali, text: 家里}
       - {pinyin: yǒu, ref: w.you.have, text: 有}
@@ -263,6 +277,8 @@ sentences:
   - id: s.you-fangjian-ma
     use: say
     kind: example
+    useful: true
+    useful_reason: 'Se pregunta tal cual en la recepción de un hotel.'
     segments:
       - {pinyin: yǒu, ref: w.you.have, text: 有}
       - {pinyin: fángjiān, ref: w.fangjian, text: 房间}
@@ -273,6 +289,8 @@ sentences:
   - id: s.wo-xiangyao-yi-ge-anjing-de-fangjian
     use: say
     kind: example
+    useful: true
+    useful_reason: 'Se pide tal cual en un hotel.'
     segments:
       - {pinyin: wǒ, ref: w.wo, text: 我}
       - {pinyin: xiǎngyào, ref: w.xiangyao, text: 想要}
@@ -287,6 +305,8 @@ sentences:
   - id: s.zui-pianyi-de-fangjian-duoshao-qian
     use: say
     kind: example
+    useful: true
+    useful_reason: 'Se pregunta tal cual en un hotel.'
     segments:
       - {pinyin: zuì, ref: w.zui, text: 最}
       - {pinyin: piányi, ref: w.pianyi, text: 便宜}
@@ -300,6 +320,8 @@ sentences:
   - id: s.wo-dao-jia-zai-kan
     use: say
     kind: example
+    useful: true
+    useful_reason: 'Se dice tal cual para dejar algo para cuando llegues a casa.'
     segments:
       - {pinyin: wǒ, ref: w.wo, text: 我}
       - {pinyin: dào, ref: w.dao.reach, text: 到}

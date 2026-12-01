@@ -209,7 +209,9 @@ exercises:
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: Ella es mi profesora.}
     lang: es
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '我的老师 «mi profesora»: 的 marca de quién es.'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 'Al oído, 她 y 他 son el mismo tā: «ella» o «él».'}
   - id: x.produce.women-shi-pengyou
     added: 2026-09-25
     type: produce
@@ -220,7 +222,9 @@ exercises:
     prompt: {text: 'Dilo en chino, en voz alta: «Somos amigos.»'}
     answer: {meaning: Somos amigos.}
     lang: es
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '是 une dos nombres: «nosotros somos amigos».'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 'Con un adjetivo no va 是: 我们很好.'}
     also: [s.wo-he-ta-shi-pengyou]
   - id: x.contrast.ta-he
     added: 2026-09-25
@@ -532,7 +536,7 @@ exercises:
     targets: [c.men.plural, w.men]
     skills: [comprehension, discrimination]
     prompt: {text: '们 y 门: ¿cuál es una palabra y cuál va siempre pegada a otra?'}
-    answer: {meaning: '门 mén (2.º tono) es palabra: «puerta». 们 men (átono) es ligada: el plural de personas, en 我们, 你们, 他们.
+    answer: {short: '门 es palabra, «puerta»; 们 va pegada: el plural.', meaning: '门 mén (2.º tono) es palabra: «puerta». 们 men (átono) es ligada: el plural de personas, en 我们, 你们, 他们.
         门 le presta el sonido.'}
     lang: es
     comments: []
@@ -576,17 +580,6 @@ exercises:
     prompt: {text: 'Escucha: ¿cuál de estas es?', audio: true}
     answer: {hanzi: 大家, pinyin: dàjiā, meaning: 'todos, todo el mundo'}
     comments: []
-  - id: x.listen.dlg-ni-shi-shei
-    added: 2026-10-01
-    lang: es
-    type: listen
-    sentence: s.dlg-ni-shi-shei
-    targets: [s.dlg-ni-shi-shei]
-    context: [w.ni, w.shi, w.shei, w.bu, w.dui, w.shenme, w.dongxi, w.weishenme, w.zheme, w.gao]
-    skills: [listening, comprehension]
-    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
-    answer: {meaning: '¿Quién eres? No, espera: ¿qué eres? ¿Por qué eres tan alto?'}
-    comments: []
   - id: x.comprehension.la-profesora
     added: 2026-10-02
     lang: es
@@ -616,7 +609,8 @@ exercises:
     skills: [reading, pinyin, tones]
     prompt: {text: '¿Cómo suena este hanzi? Escribe la sílaba con su tono.', hanzi: 学}
     answer: {typed: xue2, hanzi: 学, pinyin: xué, meaning: 'Sale en 学生 xuéshēng «estudiante», 学习 xuéxí «estudiar, aprender».'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '学 es «estudiar»: 学生 es el que estudia, y 学习, estudiar.'}
   - id: x.charsound.gong
     added: 2026-10-06
     lang: es
@@ -626,7 +620,8 @@ exercises:
     prompt: {text: '¿Cómo suena este hanzi? Escribe la sílaba con su tono.', hanzi: 工}
     answer: {typed: gong1, hanzi: 工, pinyin: gōng, meaning: 'Sale en 工程师 gōngchéngshī «ingeniero, ingeniera», 工作 gōngzuò «trabajo;
         trabajar».'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '工 es «trabajo, obra»: 工作 «trabajo»; 工程师, el maestro de las obras.'}
   - id: x.situation.fuwuyuan
     added: 2026-10-06
     lang: es
@@ -757,17 +752,6 @@ exercises:
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: Esta persona es mi amigo.}
     comments: []
-  - id: x.produce.zhege-ren-shi-wo-de-pengyou
-    added: 2026-10-06
-    lang: es
-    type: produce
-    sentence: s.zhege-ren-shi-wo-de-pengyou
-    targets: [s.zhege-ren-shi-wo-de-pengyou]
-    context: [w.zhe, w.ge, w.ren, w.shi, w.wo, w.de, w.pengyou]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Esta persona es mi amigo.»'}
-    answer: {meaning: Esta persona es mi amigo.}
-    comments: []
   - id: x.charsound.you
     added: 2026-10-06
     lang: es
@@ -777,7 +761,8 @@ exercises:
     prompt: {text: '¿Cómo suena este hanzi? Escribe la sílaba con su tono.', hanzi: 友}
     answer: {typed: you3, hanzi: 友, pinyin: yǒu, meaning: 'Sale en 朋友 péngyou «amigo, amiga», 小朋友 xiǎopéngyǒu «niño, niña (al
         hablarle)».'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '友 es «amigo»: está en 朋友, en 小朋友 y en 室友 «compañero de piso».'}
   - id: x.charsound.jie
     added: 2026-10-06
     lang: es
@@ -787,7 +772,8 @@ exercises:
     prompt: {text: '¿Cómo suena este hanzi? Escribe la sílaba con su tono.', hanzi: 姐}
     answer: {typed: jie3, hanzi: 姐, pinyin: jiě, meaning: 'Sale en 小姐 xiǎojiě «señorita (tras el apellido)», 姐姐 jiějie «hermana
         mayor».'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '姐 es «hermana mayor», 姐姐; en 小姐, la «señorita».'}
   - id: x.charsound.peng
     added: 2026-10-06
     lang: es
@@ -797,7 +783,8 @@ exercises:
     prompt: {text: '¿Cómo suena este hanzi? Escribe la sílaba con su tono.', hanzi: 朋}
     answer: {typed: peng2, hanzi: 朋, pinyin: péng, meaning: 'Sale en 朋友 péngyou «amigo, amiga», 小朋友 xiǎopéngyǒu «niño, niña
         (al hablarle)».'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '朋 casi siempre va con 友: 朋友 «amigo», 小朋友 «niño».'}
   - id: x.contrast.yisheng
     added: 2026-10-07
     lang: es
@@ -816,7 +803,8 @@ exercises:
     skills: [reading, pinyin, tones]
     prompt: {text: '¿Cómo suena este hanzi? Escribe la sílaba con su tono.', hanzi: 服}
     answer: {typed: fu2, hanzi: 服, pinyin: fú, meaning: 'Sale en 服务员 fúwùyuán «camarero, camarera», 衣服 yīfu «ropa».'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '服 es «ropa» y «servir»: 衣服 «ropa»; 服务员, el que sirve.'}
   - id: x.dictation.gen
     added: 2026-10-08
     lang: es
@@ -925,17 +913,6 @@ exercises:
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: No es mi profesor.}
     comments: []
-  - id: x.produce.ta-bu-shi-wo-de-laoshi
-    added: 2026-10-08
-    lang: es
-    type: produce
-    sentence: s.ta-bu-shi-wo-de-laoshi
-    targets: [s.ta-bu-shi-wo-de-laoshi]
-    context: [w.ta.he, w.bu, w.shi, w.wo, w.de, w.laoshi]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «No es mi profesor.»'}
-    answer: {meaning: No es mi profesor.}
-    comments: []
   - id: x.produce.ni-xiang-gen-wo-yiqi-chifan-ma
     added: 2026-10-08
     lang: es
@@ -946,7 +923,9 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «¿Quieres comer conmigo?»'}
     answer: {meaning: '¿Quieres comer conmigo?'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '跟我 «conmigo» va delante del verbo: 跟我吃饭.'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '吗 al final la vuelve pregunta, sin cambiar el orden.'}
   - id: x.produce.shei-lai-le
     added: 2026-10-08
     lang: es
@@ -957,7 +936,9 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «¿Quién ha venido?»'}
     answer: {meaning: '¿Quién ha venido?'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '谁 va donde iría la persona que llega.'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 'El 了 dice que ya ha pasado: alguien ha llegado.'}
   - id: x.dictation.nan.male
     added: 2026-10-11
     lang: es
@@ -1030,17 +1011,6 @@ exercises:
     skills: [reading, discrimination]
     prompt: {text: '¿Cuál es nán, «hombre, masculino»?'}
     answer: {hanzi: 男, pinyin: nán, meaning: 'hombre, masculino (en carteles: 男)'}
-    comments: []
-  - id: x.listen.ta-shi-wo-de-tongxue
-    added: 2026-10-11
-    lang: es
-    type: listen
-    sentence: s.ta-shi-wo-de-tongxue
-    targets: [s.ta-shi-wo-de-tongxue]
-    context: [w.ta.he, w.shi, w.wo, w.de, w.tongxue]
-    skills: [listening, comprehension]
-    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
-    answer: {meaning: Es mi compañero de clase.}
     comments: []
   - id: x.dictation.nianqingren
     added: 2026-10-16
@@ -1218,17 +1188,6 @@ exercises:
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: Todos ellos son jóvenes.}
     comments: []
-  - id: x.produce.tamen-dou-shi-nianqingren
-    added: 2026-10-16
-    lang: es
-    type: produce
-    sentence: s.tamen-dou-shi-nianqingren
-    targets: [s.tamen-dou-shi-nianqingren]
-    context: [w.tamen, w.dou, w.shi, w.nianqingren]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Todos ellos son jóvenes.»'}
-    answer: {meaning: Todos ellos son jóvenes.}
-    comments: []
   - id: x.listen.zhege-shi-ni-de-pengyou-ma
     added: 2026-10-16
     lang: es
@@ -1270,7 +1229,8 @@ exercises:
     skills: [reading, pinyin, tones]
     prompt: {text: '¿Cómo suena este hanzi? Escribe la sílaba con su tono.', hanzi: 医}
     answer: {typed: yi1, hanzi: 医, pinyin: yī, meaning: 'Sale en 医生 yīshēng «médico, médica», 医院 yīyuàn «hospital».'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '医 es «curar, medicina»: 医生 «médico», 医院 «hospital».'}
   - id: x.charsound.fa
     added: 2026-10-16
     lang: es
@@ -1279,7 +1239,8 @@ exercises:
     skills: [reading, pinyin, tones]
     prompt: {text: '¿Cómo suena este hanzi? Escribe la sílaba con su tono.', hanzi: 发}
     answer: {typed: fa1, hanzi: 发, pinyin: fā, meaning: 'Sale en 头发 tóufa «pelo (de la cabeza)», 沙发 shāfā «sofá».'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: 'En 头发, 发 es «pelo»; en 沙发 solo pone el sonido de «sofá».'}
   - id: x.charsound.tong
     added: 2026-10-16
     lang: es
@@ -1289,7 +1250,8 @@ exercises:
     prompt: {text: '¿Cómo suena este hanzi? Escribe la sílaba con su tono.', hanzi: 同}
     answer: {typed: tong2, hanzi: 同, pinyin: tóng, meaning: 'Sale en 同学 tóngxué «compañero de clase», 同事 tóngshì «compañero
         de trabajo».'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '同 es «mismo»: 同学, los que estudian juntos; 同事, los que trabajan juntos.'}
   - id: x.charsound.zi-2
     added: 2026-10-16
     lang: es
@@ -1299,7 +1261,8 @@ exercises:
     prompt: {text: '¿Cómo suena este hanzi? Escribe la sílaba con su tono.', hanzi: 自}
     answer: {typed: zi4, hanzi: 自, pinyin: zì, meaning: 'Sale en 自己 zìjǐ «uno mismo (yo mismo, tú mismo…)», 来自 láizì «venir
         de, ser de».'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '自 es «uno mismo» y «desde»: 自己 «uno mismo»; 来自 «venir de».'}
   - id: x.charsound.qing
     added: 2026-10-16
     lang: es
@@ -1308,7 +1271,8 @@ exercises:
     skills: [reading, pinyin, tones]
     prompt: {text: '¿Cómo suena este hanzi? Escribe la sílaba con su tono.', hanzi: 轻}
     answer: {typed: qing1, hanzi: 轻, pinyin: qīng, meaning: 'Sale en 年轻人 niánqīngrén «joven; los jóvenes», 年轻 niánqīng «joven».'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '轻 es «ligero»: 年轻, de pocos años; 年轻人, un joven.'}
   - id: x.dictation.lian
     added: 2026-10-16
     lang: es
@@ -1413,17 +1377,6 @@ exercises:
     answer: {typed: '15', hanzi: 关系, pinyin: guānxi, meaning: relación (entre personas o cosas)}
     accept_pinyin_mismatch: '系 va en tono neutro: guānxi'
     comments: []
-  - id: x.produce.shengbing-bu-neng-youyong
-    added: 2026-10-19
-    lang: es
-    type: produce
-    sentence: s.shengbing-bu-neng-youyong
-    targets: [s.shengbing-bu-neng-youyong]
-    context: [w.wo, w.xihuan, w.youyong, w.danshi, w.jintian, w.shengbing, w.le, w.bu, w.neng]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Me gusta nadar, pero hoy estoy enfermo y no puedo.»'}
-    answer: {meaning: 'Me gusta nadar, pero hoy estoy enfermo y no puedo.'}
-    comments: []
   - id: x.listen.zhe-gen-ni-mei-guanxi
     added: 2026-10-19
     lang: es
@@ -1434,18 +1387,9 @@ exercises:
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: Esto no tiene nada que ver contigo.}
-    comments: []
-  - id: x.listen.women-guanxi-hen-hao
-    added: 2026-10-19
-    lang: es
-    type: listen
-    sentence: s.women-guanxi-hen-hao
-    targets: [s.women-guanxi-hen-hao]
-    context: [w.women, w.guanxi, w.hen, w.hao]
-    skills: [listening, comprehension]
-    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
-    answer: {meaning: Nos llevamos muy bien.}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '跟你 «contigo» va delante: «no tiene relación contigo».'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '没关系 solo es «no pasa nada»; con 跟你 delante, «no es asunto tuyo».'}
   - id: x.produce.ni-shi-shei
     added: 2026-10-19
     lang: es
@@ -1456,7 +1400,9 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «¿Quién eres?»'}
     answer: {meaning: '¿Quién eres?'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '谁 ocupa el sitio de la persona por la que preguntas.'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 'No lleva 吗: 谁 ya hace la pregunta.'}
   - id: x.dictation.bieren
     added: 2026-10-19
     lang: es
@@ -1494,17 +1440,6 @@ exercises:
     prompt: {text: 'Escribe el tono de cada sílaba (1–4, 5 = neutro).', hanzi: 别人, pinyin: bie ren}
     answer: {typed: '25', hanzi: 别人, pinyin: biéren, meaning: 'los demás, otra gente'}
     comments: []
-  - id: x.produce.bieren-dou-lai-le
-    added: 2026-10-19
-    lang: es
-    type: produce
-    sentence: s.bieren-dou-lai-le
-    targets: [s.bieren-dou-lai-le]
-    context: [w.bieren, w.dou, w.lai, w.le]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Todos los demás ya han venido.»'}
-    answer: {meaning: 'Todos los demás ya han venido.'}
-    comments: []
   - id: x.pair.pengyou-pingguo
     added: '2026-10-23'
     lang: es
@@ -1514,7 +1449,7 @@ exercises:
     pair: [{hanzi: 苹果, pinyin: píngguǒ, meaning: 'manzana'}, {hanzi: 朋友, pinyin: péngyou, meaning: 'amigo'}]
     skills: [listening, discrimination]
     prompt: {text: 'Suenan dos. ¿Cuál es péngyou, la 1.ª o la 2.ª?', audio: true}
-    answer: {meaning: 'La 2.ª: péngyou 朋友: péng con e y you átono. 苹果 píngguǒ: píng con i y guǒ con su tono.'}
+    answer: {meaning: 'La 2.ª: 朋友 péngyou. La 1.ª, 苹果 píngguǒ.'}
     comments: []
   - id: x.contrast.ni
     added: 2026-10-23
@@ -1543,7 +1478,7 @@ exercises:
     targets: [w.gen, w.yiqi]
     skills: [comprehension, discrimination]
     prompt: {text: '我跟你去 y 我们一起去: ¿qué cambia?'}
-    answer: {meaning: '跟 dice con quién: 跟你 «contigo». 一起 dice que juntos, sin nombrar a nadie. A menudo van juntos: 我跟你(一起)去.'}
+    answer: {short: '跟: con quién. 一起: juntos.', meaning: '跟 dice con quién: 跟你 «contigo». 一起 dice que juntos, sin nombrar a nadie. A menudo van juntos: 我跟你(一起)去.'}
     comments: []
   - id: x.produce.gen-wo-lai
     added: 2026-10-26
@@ -1580,7 +1515,9 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «Voy solo.»'}
     answer: {meaning: Voy solo.}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '一个人 delante del verbo es «solo»: voy solo.'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 'Palabra a palabra: «yo, una persona, voy».'}
   - id: x.produce.wo-gen-ni-yiqi-qu
     added: 2026-10-26
     lang: es
@@ -1591,7 +1528,9 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «Voy contigo.»'}
     answer: {meaning: Voy contigo.}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '跟你 dice con quién; 一起, que juntos. Los dos van delante del verbo.'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 'Sin 一起 también vale: 我跟你去.'}
   - id: x.listen.dlg-yi-ge-ren-qu
     added: 2026-10-26
     lang: es
@@ -1602,7 +1541,9 @@ exercises:
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: '—¿Vas solo o con amigos? —Voy con unos amigos.'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '还是 es la «o» de las preguntas: ¿solo o con amigos?'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '一个人 y 跟朋友一起 van delante del verbo 去.'}
   - id: x.nuance.yigeren-ziji
     added: '2026-10-31'
     lang: es
@@ -1610,7 +1551,7 @@ exercises:
     targets: [e.yigeren, w.ziji]
     skills: [comprehension, discrimination]
     prompt: {text: '我一个人去 y 我自己去: ¿qué cambia?'}
-    answer: {meaning: '一个人: solo, sin compañía. 自己: yo mismo, sin que nadie lo haga por mí.'}
+    answer: {short: '一个人: solo. 自己: yo mismo.', meaning: '一个人: solo, sin compañía. 自己: yo mismo, sin que nadie lo haga por mí.'}
     comments: []
   - id: x.comprehension.vivo-solo
     added: '2026-10-31'
@@ -1680,7 +1621,9 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «Vivo solo.»'}
     answer: {meaning: Vivo solo.}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '一个人 delante de 住: vivo solo, sin nadie.'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '住 es vivir en un sitio.'}
   - id: x.listen.ni-yi-ge-ren-zhu-ma
     added: 2026-10-31
     lang: es
@@ -1691,29 +1634,9 @@ exercises:
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: '¿Vives solo?'}
-    comments: []
-  - id: x.produce.wo-ziji-qu
-    added: 2026-10-31
-    lang: es
-    type: produce
-    sentence: s.wo-ziji-qu
-    targets: [s.wo-ziji-qu]
-    context: [w.wo, w.ziji, w.qu]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Voy yo mismo.»'}
-    answer: {meaning: Voy yo mismo.}
-    comments: []
-  - id: x.listen.wo-yi-ge-ren-zhu-jintian-xiang-chuqu
-    added: 2026-10-31
-    lang: es
-    type: listen
-    sentence: s.wo-yi-ge-ren-zhu-jintian-xiang-chuqu
-    targets: [s.wo-yi-ge-ren-zhu-jintian-xiang-chuqu]
-    context: [w.wo, e.yigeren, w.zhu.live, w.jintian, w.xiang, w.chuqu, w.yixia]
-    skills: [listening, comprehension]
-    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
-    answer: {meaning: 'Vivo solo, y hoy quiero salir un rato.'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 'Es 我一个人住 con 吗 al final: ¿vives solo?'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '一个人 va delante del verbo 住 «vivir».'}
   - id: x.dictation.nanren
     added: 2026-11-06
     lang: es
@@ -1842,7 +1765,9 @@ exercises:
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: Es mi compañero de piso.}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '我的 «mi»: 的 marca de quién es.'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 'Al oído, 他 y 她 suenan igual: puede ser «él» o «ella».'}
   - id: x.produce.ta-shi-wo-de-shiyou
     added: 2026-11-06
     lang: es
@@ -1853,29 +1778,9 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «Es mi compañero de piso.»'}
     answer: {meaning: Es mi compañero de piso.}
-    comments: []
-  - id: x.listen.dajia-dou-xihuan-he-cha
-    added: 2026-11-06
-    lang: es
-    type: listen
-    sentence: s.dajia-dou-xihuan-he-cha
-    targets: [s.dajia-dou-xihuan-he-cha]
-    context: [w.dajia, w.dou, w.xihuan, w.he.drink, w.cha]
-    skills: [listening, comprehension]
-    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
-    answer: {meaning: A todos les gusta el té.}
-    comments: []
-  - id: x.produce.wo-you-pengyou-danshi-tamen-bu-zai-zheli
-    added: 2026-11-06
-    lang: es
-    type: produce
-    sentence: s.wo-you-pengyou-danshi-tamen-bu-zai-zheli
-    targets: [s.wo-you-pengyou-danshi-tamen-bu-zai-zheli]
-    context: [w.wo, w.you.have, w.pengyou, w.danshi, w.tamen, w.bu, w.zai.at, w.zheli]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Tengo amigos, pero no están aquí.»'}
-    answer: {meaning: 'Tengo amigos, pero no están aquí.'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '我的 «mi»: 的 marca de quién es.'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 'Al oído, 他 y 她 suenan igual: puede ser «él» o «ella».'}
   - id: x.produce.wo-gei-ni-da-dianhua
     added: 2026-11-06
     lang: es
@@ -1886,40 +1791,9 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «Te llamo (por teléfono).»'}
     answer: {meaning: Te llamo (por teléfono).}
-    comments: []
-  - id: x.produce.nage-nanren-shi-shei
-    added: 2026-11-06
-    lang: es
-    type: produce
-    sentence: s.nage-nanren-shi-shei
-    targets: [s.nage-nanren-shi-shei]
-    context: [w.na.that, w.ge, w.nanren, w.shi, w.shei]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «¿Quién es ese hombre?»'}
-    answer: {meaning: '¿Quién es ese hombre?'}
-    comments: []
-  - id: x.listen.nage-nvren-shi-wo-de-laoshi
-    added: 2026-11-06
-    lang: es
-    type: listen
-    sentence: s.nage-nvren-shi-wo-de-laoshi
-    targets: [s.nage-nvren-shi-wo-de-laoshi]
-    context: [w.na.that, w.ge, w.nvren, w.shi, w.wo, w.de, w.laoshi]
-    skills: [listening, comprehension]
-    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
-    answer: {meaning: Esa mujer es mi profesora.}
-    comments: []
-  - id: x.produce.tamen-shi-wo-de-pengyou.she
-    added: 2026-11-06
-    lang: es
-    type: produce
-    sentence: s.tamen-shi-wo-de-pengyou.she
-    targets: [s.tamen-shi-wo-de-pengyou.she]
-    context: [w.tamen.she, w.shi, w.wo, w.de, w.pengyou]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Son mis amigas.»'}
-    answer: {meaning: Son mis amigas.}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '给你 «a ti» va delante del verbo: 给你打电话 «llamarte».'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '打 aquí no es «golpear»: 打电话 es «llamar por teléfono».'}
   - id: x.charsound.shen-2
     added: 2026-11-06
     lang: es
@@ -1929,7 +1803,8 @@ exercises:
     prompt: {text: '¿Cómo suena este hanzi? Escribe la sílaba con su tono.', hanzi: 身}
     answer: {typed: shen1, hanzi: 身, pinyin: shēn, meaning: 'Sale en 身体 shēntǐ «cuerpo; salud», 身上 shēnshang «encima (de uno),
         en el cuerpo».'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '身 es «cuerpo»: 身体 «cuerpo, salud»; 身上 «encima de uno».'}
   - id: x.dictation.bingren
     added: 2026-11-06
     lang: es
@@ -2051,17 +1926,6 @@ exercises:
     refs: []
     prompt: {text: 'Escucha y escribe el tono de cada sílaba (1–4, 5 = neutro).', audio: true}
     answer: {typed: '32', hanzi: 老人, pinyin: lǎorén, meaning: 'persona mayor, anciano'}
-    comments: []
-  - id: x.produce.nage-laoren-shi-wo-yeye
-    added: 2026-11-11
-    lang: es
-    type: produce
-    sentence: s.nage-laoren-shi-wo-yeye
-    targets: [s.nage-laoren-shi-wo-yeye]
-    context: [w.na.that, w.ge, w.laoren, w.shi, w.wo, w.yeye]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Ese señor mayor es mi abuelo.»'}
-    answer: {meaning: Ese señor mayor es mi abuelo.}
     comments: []
   - id: x.contrast.wo
     added: 2026-11-23
@@ -2223,7 +2087,9 @@ exercises:
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: '¿Tienes novia?'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '有 «tener» + 吗: ¿tienes…?'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '女朋友 es «novia»; una amiga a secas es 朋友.'}
   - id: x.produce.ni-you-nvpengyou-ma
     added: 2026-11-23
     lang: es
@@ -2234,7 +2100,9 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «¿Tienes novia?»'}
     answer: {meaning: '¿Tienes novia?'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '有 «tener» + 吗: ¿tienes…?'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '女朋友 es «novia»; una amiga a secas es 朋友.'}
   - id: x.listen.ta-you-nanpengyou
     added: 2026-11-23
     lang: es
@@ -2256,7 +2124,9 @@ exercises:
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: No me encuentro bien.}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '不舒服, «no estoy a gusto»: así se dice que estás malo sin dar detalles.'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '舒服 es un adjetivo: va sin 是.'}
   - id: x.produce.wo-bu-shufu
     added: 2026-11-23
     lang: es
@@ -2267,7 +2137,9 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «No me encuentro bien.»'}
     answer: {meaning: No me encuentro bien.}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '不舒服, «no estoy a gusto»: así se dice que estás malo sin dar detalles.'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '舒服 es un adjetivo: va sin 是.'}
   - id: x.charsound.shi-4
     added: 2026-11-23
     lang: es
@@ -2276,4 +2148,5 @@ exercises:
     skills: [reading, pinyin, tones]
     prompt: {text: '¿Cómo suena este hanzi? Escribe la sílaba con su tono.', hanzi: 室}
     answer: {typed: shi4, hanzi: 室, pinyin: shì, meaning: 'Sale en 室友 shìyǒu «compañero de piso», 教室 jiàoshì «aula (el sitio)».'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '室 es «cuarto, sala»: 教室 «aula»; 室友 «compañero de piso».'}

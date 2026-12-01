@@ -119,7 +119,8 @@ exercises:
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: Hace mucho frío.}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '很 aquí casi no se traduce: sostiene al adjetivo. Sin él, 天气冷 suena a comparación.'}
   - id: x.produce.tianqi-hen-leng
     added: 2026-09-29
     lang: es
@@ -130,7 +131,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «Hace mucho frío.»'}
     answer: {meaning: Hace mucho frío.}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '很 aquí casi no se traduce: sostiene al adjetivo. Sin él, 天气冷 suena a comparación.'}
   - id: x.listen.tianqi-bu-leng
     added: 2026-09-29
     lang: es
@@ -140,17 +142,6 @@ exercises:
     context: [w.tianqi, w.bu, w.leng]
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
-    answer: {meaning: No hace frío.}
-    comments: []
-  - id: x.produce.tianqi-bu-leng
-    added: 2026-09-29
-    lang: es
-    type: produce
-    sentence: s.tianqi-bu-leng
-    targets: [s.tianqi-bu-leng]
-    context: [w.tianqi, w.bu, w.leng]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «No hace frío.»'}
     answer: {meaning: No hace frío.}
     comments: []
   - id: x.listen.tianqi-leng-ma
@@ -186,17 +177,6 @@ exercises:
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: En Pekín hace mucho calor.}
     comments: []
-  - id: x.produce.beijing-hen-re
-    added: 2026-09-29
-    lang: es
-    type: produce
-    sentence: s.beijing-hen-re
-    targets: [s.beijing-hen-re]
-    context: [w.beijing, w.hen, w.re]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «En Pekín hace mucho calor.»'}
-    answer: {meaning: En Pekín hace mucho calor.}
-    comments: []
   - id: x.listen.xiayu-le
     added: 2026-09-29
     lang: es
@@ -207,18 +187,8 @@ exercises:
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: Se ha puesto a llover.}
-    comments: []
-  - id: x.listen.beijing-xiayu-ma
-    added: 2026-09-29
-    lang: es
-    type: listen
-    sentence: s.beijing-xiayu-ma
-    targets: [s.beijing-xiayu-ma]
-    context: [w.beijing, w.xiayu, w.ma]
-    skills: [listening, comprehension]
-    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
-    answer: {meaning: '¿Llueve en Pekín?'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '了 al final dice que algo ha cambiado: antes no llovía y ahora sí.'}
   - id: x.listen.yao-xiayu-le
     added: 2026-10-01
     lang: es
@@ -240,7 +210,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «Mañana lloverá.»'}
     answer: {meaning: Mañana lloverá.}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '会 aquí es una predicción, «va a». Su otro sentido es «saber hacer».'}
   - id: x.comprehension.beijing-calor-lluvia
     added: 2026-10-01
     lang: es
@@ -479,17 +450,6 @@ exercises:
     prompt: {text: 'Dilo en chino, en voz alta: «¡Qué buen tiempo hace!»'}
     answer: {meaning: ¡Qué buen tiempo hace!}
     comments: []
-  - id: x.produce.beijing-xiaxue-le
-    added: 2026-10-08
-    lang: es
-    type: produce
-    sentence: s.beijing-xiaxue-le
-    targets: [s.beijing-xiaxue-le]
-    context: [w.beijing, w.xiaxue, w.le]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Está nevando en Pekín.»'}
-    answer: {meaning: Está nevando en Pekín.}
-    comments: []
   - id: x.comprehension.un-plan
     added: 2026-10-08
     lang: es
@@ -511,7 +471,8 @@ exercises:
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: ¡Qué frío!}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '好 delante de un adjetivo significa «¡qué…!»: 好冷, 好热.'}
   - id: x.produce.yueliang
     added: 2026-10-11
     lang: es
@@ -520,17 +481,6 @@ exercises:
     skills: [production, pinyin]
     prompt: {text: '¿Cómo se dice «luna»? Escribe el pinyin.'}
     answer: {typed: yue4 liang5, hanzi: 月亮, pinyin: yuèliang, meaning: luna}
-    comments: []
-  - id: x.listen.jintian-de-yueliang-hen-liang
-    added: 2026-10-11
-    lang: es
-    type: listen
-    sentence: s.jintian-de-yueliang-hen-liang
-    targets: [s.jintian-de-yueliang-hen-liang]
-    context: [w.jintian, w.de, w.yueliang, w.hen, w.liang.bright]
-    skills: [listening, comprehension]
-    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
-    answer: {meaning: Hoy la luna brilla mucho.}
     comments: []
   - id: x.contrast.dao
     added: 2026-10-16
@@ -551,17 +501,6 @@ exercises:
     context: [w.ni, w.juede, w.jintian, w.re, w.ma]
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
-    answer: {meaning: '¿Te parece que hoy hace calor?'}
-    comments: []
-  - id: x.produce.ni-juede-jintian-re-ma
-    added: 2026-10-16
-    lang: es
-    type: produce
-    sentence: s.ni-juede-jintian-re-ma
-    targets: [s.ni-juede-jintian-re-ma]
-    context: [w.ni, w.juede, w.jintian, w.re, w.ma]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «¿Te parece que hoy hace calor?»'}
     answer: {meaning: '¿Te parece que hoy hace calor?'}
     comments: []
   - id: x.contrast.yu.rain
@@ -650,18 +589,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «Hoy hace mucho viento.»'}
     answer: {meaning: Hoy hace mucho viento.}
-    comments: []
-  - id: x.listen.women-dao-dao-shang-le
-    added: 2026-10-23
-    lang: es
-    type: listen
-    sentence: s.women-dao-dao-shang-le
-    targets: [s.women-dao-dao-shang-le]
-    context: [w.women, w.dao.reach, w.dao, w.shang.on, w.le]
-    skills: [listening, comprehension]
-    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
-    answer: {meaning: ¡Hemos llegado a la isla!}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: 'El viento es «grande»: 风很大, sin «hacer».'}
   - id: x.produce.hao-re
     added: 2026-10-26
     lang: es
@@ -672,29 +601,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «¡Qué calor!»'}
     answer: {meaning: ¡Qué calor!}
-    comments: []
-  - id: x.produce.jintian-gen-zuotian-yiyang-leng
-    added: 2026-10-31
-    lang: es
-    type: produce
-    sentence: s.jintian-gen-zuotian-yiyang-leng
-    targets: [s.jintian-gen-zuotian-yiyang-leng]
-    context: [w.jintian, w.gen, w.zuotian, w.yiyang, w.leng]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Hoy hace tanto frío como ayer.»'}
-    answer: {meaning: Hoy hace tanto frío como ayer.}
-    comments: []
-  - id: x.produce.waimian-haishi-hen-leng
-    added: 2026-10-31
-    lang: es
-    type: produce
-    sentence: s.waimian-haishi-hen-leng
-    targets: [s.waimian-haishi-hen-leng]
-    context: [w.waimian, w.haishi, w.hen, w.leng]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Fuera sigue haciendo mucho frío.»'}
-    answer: {meaning: Fuera sigue haciendo mucho frío.}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '好 delante de un adjetivo significa «¡qué…!»: 好冷, 好热.'}
   - id: x.contrast.xue.snow
     added: 2026-10-31
     lang: es
@@ -779,7 +687,8 @@ exercises:
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: Hoy hace sol.}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: 'Aquí sí va 是, porque 晴天 es un nombre: «día de sol».'}
   - id: x.produce.jintian-shi-qingtian
     added: 2026-11-23
     lang: es
@@ -790,4 +699,5 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «Hoy hace sol.»'}
     answer: {meaning: Hoy hace sol.}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: 'Aquí sí va 是, porque 晴天 es un nombre: «día de sol».'}

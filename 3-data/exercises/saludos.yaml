@@ -67,7 +67,8 @@ exercises:
     prompt: {text: 'Dilo en chino, en voz alta: «Estoy bien, ¿y tú?»'}
     answer: {meaning: 'Estoy bien, ¿y tú?'}
     lang: es
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '呢 devuelve la pregunta sin repetirla: «¿y tú?».'}
   - id: x.derive.ninhao
     added: 2026-09-25
     type: derive
@@ -205,7 +206,8 @@ exercises:
     prompt: {text: 'Dilo en chino, en voz alta: «Yo también estoy bien.»'}
     answer: {meaning: Yo también estoy bien.}
     lang: es
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '也 va delante del verbo o del adjetivo, nunca al final: 我也很好.'}
   - id: x.dictation.nihao
     added: 2026-09-27
     lang: es
@@ -315,7 +317,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «¡Bienvenido!»'}
     answer: {meaning: ¡Bienvenido!}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '欢迎 + persona: «te doy la bienvenida». El español no necesita el «te».'}
   - id: x.dictation.zenmeyang
     added: 2026-10-01
     lang: es
@@ -376,7 +379,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «¿Has comido? (como saludo)»'}
     answer: {meaning: '¿Has comido? (como saludo)'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: 'Pregunta de saludo, no invitación: se contesta corto y se sigue.'}
   - id: x.dictation.wanan
     added: 2026-10-01
     lang: es
@@ -469,7 +473,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Tu compañero de piso entra por la puerta. Salúdale como lo haría un chino. En voz alta.'}
     answer: {meaning: ¡Ya has vuelto!}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: 'No es una pregunta: es el saludo al ver llegar a alguien. 了: ya ha pasado.'}
   - id: x.produce.qu-nali-a
     added: 2026-10-01
     lang: es
@@ -480,7 +485,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Te cruzas con un vecino que sale de casa. Salúdale preguntándole adónde va. En voz alta.'}
     answer: {meaning: '¿Adónde vas?'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: 'Saludo de paso, no interrogatorio: 啊 lo hace cercano. Basta con decir adónde vas.'}
   - id: x.listen.chuqu-a
     added: 2026-10-01
     lang: es
@@ -491,7 +497,8 @@ exercises:
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: '¿Sales?'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: 'Saludo de paso: preguntas lo que ves que hace el otro. 啊 lo suaviza, y no espera explicaciones.'}
   - id: x.produce.women-xiawu-jian-ba
     added: 2026-10-01
     lang: es
@@ -502,7 +509,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «Nos vemos por la tarde, ¿vale?»'}
     answer: {meaning: 'Nos vemos por la tarde, ¿vale?'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: 'El cuándo + 见: 下午见. 吧 lo propone: «¿vale?».'}
   - id: x.comprehension.saludo-y-quedada
     added: 2026-10-02
     lang: es
@@ -524,7 +532,8 @@ exercises:
     prompt: {text: 'Lee el diálogo en voz alta. Al terminar, abre la pregunta.'}
     question: {es: '¿Ha comido el que acaba de volver?'}
     answer: {meaning: 'No, no ha comido.'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: 'No es una pregunta: es el saludo al ver llegar a alguien. 了: ya ha pasado.'}
   - id: x.tones.baibai
     added: 2026-10-02
     lang: es
@@ -996,7 +1005,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «Cuánto tiempo, ¿qué tal últimamente?»'}
     answer: {meaning: 'Cuánto tiempo, ¿qué tal últimamente?'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '好久不见 «cuánto tiempo»: 好 delante de 久 intensifica. Detrás, la pregunta.'}
   - id: x.produce.zuijin-mang-ma
     added: 2026-10-05
     lang: es
@@ -1029,7 +1039,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «Sí, ya he comido, ¿y tú?»'}
     answer: {meaning: 'Sí, ya he comido, ¿y tú?'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: 'Se contesta solo con el verbo + 了: 吃了. 呢 devuelve la pregunta.'}
   - id: x.produce.wo-zuijin-hen-mang
     added: 2026-10-05
     lang: es
@@ -1040,7 +1051,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «Últimamente estoy muy liado.»'}
     answer: {meaning: Últimamente estoy muy liado.}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '最近 va delante del verbo o del adjetivo, como un marco de tiempo.'}
   - id: x.listen.zaoshang-hao-laoshi
     added: 2026-10-05
     lang: es
@@ -1051,7 +1063,8 @@ exercises:
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: '¡Buenos días, profe!'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: 'A la profesora no se la llama por su nombre: se le dice 老师, el cargo.'}
   - id: x.produce.zaoshang-hao-laoshi
     added: 2026-10-05
     lang: es
@@ -1062,7 +1075,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «¡Buenos días, profe!»'}
     answer: {meaning: '¡Buenos días, profe!'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: 'A la profesora no se la llama por su nombre: se le dice 老师, el cargo.'}
   - id: x.situation.zhege-zenmeyang
     added: 2026-10-05
     accept_pinyin_mismatch: '个 y 么 en tono neutro, como en la entrada 这个怎么样'
@@ -1157,17 +1171,6 @@ exercises:
     skills: [production, pinyin]
     prompt: {text: '¿Cómo se dice «¡cuánto tiempo (sin vernos)!»? Escribe el pinyin.'}
     answer: {typed: hao3 jiu3 bu2 jian4, hanzi: 好久不见, pinyin: hǎojiǔ bú jiàn, meaning: ¡cuánto tiempo (sin vernos)!}
-    comments: []
-  - id: x.produce.wo-zaoshang-he-cha
-    added: 2026-10-05
-    lang: es
-    type: produce
-    sentence: s.wo-zaoshang-he-cha
-    targets: [s.wo-zaoshang-he-cha]
-    context: [w.wo, w.zaoshang, w.he.drink, w.cha]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Por la mañana tomo té.»'}
-    answer: {meaning: Por la mañana tomo té.}
     comments: []
   - id: x.charsound.shang
     added: 2026-10-06
@@ -1266,7 +1269,8 @@ exercises:
     prompt: {text: '¿Cómo suena este hanzi? Escribe la sílaba con su tono.', hanzi: 近}
     answer: {typed: jin4, hanzi: 近, pinyin: jìn, meaning: 'Sale en 最近 zuìjìn «últimamente, estos días», 最近怎么样 zuìjìn zěnmeyàng
         «¿qué tal últimamente?», 最近忙吗 zuìjìn máng ma «¿mucho lío últimamente?».'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '近 jìn «cerca» suena igual que 进 «entrar»: los separa la pieza de dentro, 斤 o 井.'}
   - id: x.dictation.kuaile
     added: 2026-10-08
     lang: es
@@ -1357,17 +1361,6 @@ exercises:
     prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 恭喜}
     answer: {hanzi: 恭喜, pinyin: gōngxǐ, meaning: ¡enhorabuena!}
     comments: []
-  - id: x.produce.xiexie-ni-de-liwu
-    added: 2026-10-08
-    lang: es
-    type: produce
-    sentence: s.xiexie-ni-de-liwu
-    targets: [s.xiexie-ni-de-liwu]
-    context: [e.xiexie, w.ni, w.de, w.liwu]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «¡Gracias por tu regalo!»'}
-    answer: {meaning: ¡Gracias por tu regalo!}
-    comments: []
   - id: x.charsound.le
     added: 2026-10-08
     lang: es
@@ -1377,7 +1370,8 @@ exercises:
     prompt: {text: '¿Cómo suena este hanzi? Tiene más de una lectura: dilas.', hanzi: 乐}
     answer: {hanzi: 乐, pinyin: lè / yuè, meaning: 'Sale en 快乐 kuàilè «feliz, alegre», 生日快乐 shēngrì kuàilè «¡feliz cumpleaños!»,
         可乐 kělè «refresco de cola», 音乐 yīnyuè «música».'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '乐 tiene dos lecturas: lè «alegre» en 快乐 y 可乐; yuè «música» en 音乐.'}
   - id: x.charsound.xi-3
     added: 2026-10-08
     lang: es
@@ -1396,7 +1390,8 @@ exercises:
     prompt: {text: '¿Cómo suena este hanzi? Escribe la sílaba con su tono.', hanzi: 快}
     answer: {typed: kuai4, hanzi: 快, pinyin: kuài, meaning: 'Sale en 快乐 kuàilè «feliz, alegre», 生日快乐 shēngrì kuàilè «¡feliz
         cumpleaños!».'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: 'Suelto, 快 es «rápido» (很快); en 快乐 suena igual, pero la palabra es «feliz».'}
   - id: x.charsound.wu
     added: 2026-10-08
     lang: es
@@ -1405,7 +1400,8 @@ exercises:
     skills: [reading, pinyin, tones]
     prompt: {text: '¿Cómo suena este hanzi? Escribe la sílaba con su tono.', hanzi: 物}
     answer: {typed: wu4, hanzi: 物, pinyin: wù, meaning: 'Sale en 礼物 lǐwù «regalo», 食物 shíwù «alimentos, comida (lo que se come)».'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '物 es «cosa»: 礼物, la cosa que se regala; 食物, la cosa que se come.'}
   - id: x.situation.shengrikuaile
     added: 2026-10-08
     lang: es
@@ -1445,7 +1441,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: Situación. Ves a un conocido que sale de casa con prisa. Salúdalo preguntándole adónde va.}
     answer: {meaning: '¿adónde vas?'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: 'Saludo de paso, no interrogatorio: 啊 lo hace cercano. Basta con decir adónde vas.'}
   - id: x.situation.zuijin-zenmeyang
     added: '2026-10-10'
     lang: es
@@ -1473,7 +1470,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Situación. Te preguntan esto. Contesta que bien y devuélvele la pregunta.', said: 你好吗？}
     answer: {meaning: 'estoy bien, ¿y tú?'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '呢 devuelve la pregunta sin repetirla: «¿y tú?».'}
   - id: x.situation.mingtian-zenmeyang
     added: '2026-10-10'
     lang: es
@@ -1483,7 +1481,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: Situación. Propones a un amigo ir juntos mañana. Pregúntale qué le parece.}
     answer: {meaning: '¿qué tal si vamos mañana?'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: 'Propones algo y, detrás, 怎么样: «¿qué tal si…?».'}
   - id: x.situation.zenmele
     added: '2026-10-10'
     lang: es
@@ -1502,7 +1501,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: Situación. Tu amiga vuelve de un viaje. Dale la bienvenida.}
     answer: {meaning: ¡bienvenida de nuevo!}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '欢迎 + verbo: 欢迎回来, «bienvenido de vuelta».'}
   - id: x.contrast.zuijin
     added: 2026-10-10
     lang: es
@@ -1579,7 +1579,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «¿Qué tal si vamos mañana?»'}
     answer: {meaning: '¿Qué tal si vamos mañana?'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: 'Propones algo y, detrás, 怎么样: «¿qué tal si…?».'}
   - id: x.produce.huanying-huilai
     added: 2026-10-10
     lang: es
@@ -1590,7 +1591,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «¡Bienvenido de nuevo!»'}
     answer: {meaning: ¡Bienvenido de nuevo!}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '欢迎 + verbo: 欢迎回来, «bienvenido de vuelta».'}
   - id: x.listen.ni-hai-zai-ma
     added: 2026-10-10
     lang: es
@@ -1601,7 +1603,8 @@ exercises:
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: '¿Sigues ahí?'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '还 «todavía» + 在 «estar»: «¿sigues ahí?». Para comprobar al teléfono o en un chat si el otro sigue.'}
   - id: x.listen.dlg-huilai
     added: 2026-10-10
     lang: es
@@ -1612,7 +1615,8 @@ exercises:
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: —¡Ya has vuelto! —Ya estoy aquí. ¡Qué frío hace hoy!}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '你回来了 no pregunta: es el saludo al ver llegar a alguien. En 好冷, 好 delante intensifica: «qué frío».'}
   - id: x.nuance.zaoshang-mingtian
     added: '2026-10-10'
     lang: es
@@ -1620,7 +1624,7 @@ exercises:
     targets: [w.zaoshang, w.mingtian]
     skills: [comprehension]
     prompt: {text: '早上 y 明天: los dos se traducen «mañana». ¿Cuál es cada uno?'}
-    answer: {meaning: '早上: la mañana, temprano (早上好). 明天: el día de mañana (明天见). Juntos, 明天早上: mañana por la mañana.'}
+    answer: {short: '早上: la mañana temprano. 明天: el día de mañana.', meaning: '早上: la mañana, temprano (早上好). 明天: el día de mañana (明天见). Juntos, 明天早上: mañana por la mañana.'}
     comments: []
   - id: x.situation.wanan-choice
     added: '2026-10-11'
@@ -1658,7 +1662,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Situación. En el trabajo quieres preguntarle algo a una compañera que está tecleando sin parar. Antes, pregúntale si está ocupada ahora.'}
     answer: {meaning: '¿Estás ocupada ahora?'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '现在 «ahora» va delante del adjetivo. En la pregunta con 吗, 忙 va sin 很.'}
   - id: x.produce.ni-xianzai-mang-ma
     added: 2026-10-11
     lang: es
@@ -1669,7 +1674,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «¿Estás ocupado ahora?»'}
     answer: {meaning: '¿Estás ocupado ahora?'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '现在 «ahora» va delante del adjetivo. En la pregunta con 吗, 忙 va sin 很.'}
   - id: x.produce.xiaci-jian
     added: 2026-10-11
     lang: es
@@ -1680,7 +1686,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «¡Hasta la próxima!»'}
     answer: {meaning: ¡Hasta la próxima!}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '见 con el cuándo delante: 下次见, «hasta la próxima».'}
   - id: x.charsound.jiu
     added: 2026-10-11
     lang: es
@@ -1690,7 +1697,8 @@ exercises:
     prompt: {text: '¿Cómo suena este hanzi? Escribe la sílaba con su tono.', hanzi: 久}
     answer: {typed: jiu3, hanzi: 久, pinyin: jiǔ, meaning: 'Sale en 好久不见 hǎojiǔ bú jiàn «¡cuánto tiempo (sin vernos)!», 多久 duōjiǔ
         «¿cuánto tiempo?».'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '久 «mucho tiempo» suena como 九 jiǔ «nueve», con el mismo tono.'}
   - id: x.produce.zao.early
     added: 2026-10-11
     lang: es
@@ -1765,7 +1773,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «¿En qué andas liado?»'}
     answer: {meaning: '¿En qué andas liado?'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '在 delante del verbo: algo que pasa ahora. 忙什么, «en qué andas liado».'}
   - id: x.produce.ni-xian-mang-ba
     added: 2026-10-19
     lang: es
@@ -1776,7 +1785,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «Sigue con lo tuyo (no te entretengo).»'}
     answer: {meaning: Sigue con lo tuyo (no te entretengo).}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '先 «primero» + 忙: sigue con lo tuyo. Para dejar trabajar a alguien sin entretenerlo.'}
   - id: x.produce.zuijin-hai-hao-ma
     added: 2026-10-19
     lang: es
@@ -1787,7 +1797,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «¿Sigue todo bien últimamente?»'}
     answer: {meaning: '¿Sigue todo bien últimamente?'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '还好吗 «¿sigue bien?»; con 最近, «¿todo bien estos días?».'}
   - id: x.contrast.hai.still
     added: 2026-10-19
     lang: es
@@ -1818,7 +1829,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «¿Todavía te acuerdas de mí?»'}
     answer: {meaning: '¿Todavía te acuerdas de mí?'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '还 «todavía» + 记得 «acordarse»: «¿todavía te acuerdas de mí?».'}
   - id: x.listen.yiqie-dou-hen-hao
     added: 2026-10-19
     lang: es
@@ -1829,7 +1841,8 @@ exercises:
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: Todo va bien.}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '一切 «todo» pide 都 delante del verbo: 一切都很好.'}
   - id: x.listen.nimen-chifan-le-ma
     added: 2026-10-11
     lang: es
@@ -1840,7 +1853,8 @@ exercises:
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: '¿Ya habéis comido?'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '了 + 吗: «¿ya…?». Como saludo a un grupo, es interés, no invitación.'}
   - id: x.listen.wang-ayi-hao
     added: 2026-10-10
     lang: es
@@ -1851,7 +1865,8 @@ exercises:
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: '¡Hola, señora Wang!'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: 'Apellido + 阿姨 + 好: así se saluda a una señora conocida. El 好 va al final, detrás de a quién saludas.'}
   - id: x.listen.ni-hao-ayi
     added: 2026-10-06
     lang: es
@@ -1862,7 +1877,8 @@ exercises:
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: '¡Hola, señora!'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '阿姨 es «tía», pero se llama así a cualquier señora mayor que tú: la vecina, la dependienta.'}
   - id: x.produce.ni-hao-ayi
     added: 2026-10-06
     lang: es
@@ -1873,7 +1889,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «¡Hola, señora!»'}
     answer: {meaning: '¡Hola, señora!'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '阿姨 es «tía», pero se llama así a cualquier señora mayor que tú: la vecina, la dependienta.'}
   - id: x.listen.shushu-ayi-hao
     added: 2026-10-06
     lang: es
@@ -1884,7 +1901,8 @@ exercises:
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: '¡Hola, señores!'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: 'A los padres de un amigo: 叔叔 «tío» y 阿姨 «tía», con un solo 好 al final para los dos.'}
   - id: x.produce.shushu-ayi-hao
     added: 2026-10-06
     lang: es
@@ -1895,7 +1913,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «¡Hola, señores!»'}
     answer: {meaning: '¡Hola, señores!'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: 'A los padres de un amigo: 叔叔 «tío» y 阿姨 «tía», con un solo 好 al final para los dos.'}
   - id: x.produce.mingtian-jian
     added: 2026-09-25
     type: produce
@@ -1915,7 +1934,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: Elige. Te despides de un compañero al que verás mañana., options: [晚上好！, 早上好！, 你好！, 欢迎！, 明天见！]}
     answer: {choice: e, hanzi: 明天见！, pinyin: míngtiān jiàn, meaning: '«Hasta mañana»: 明天 «mañana» + 见 «ver».'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '见 con el cuándo delante: 明天见. 晚上好 y 早上好 son para llegar, no para irse.'}
   - id: x.produce.wo-zou-le
     added: 2026-09-29
     lang: es
@@ -1926,7 +1946,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «Me voy.»'}
     answer: {meaning: Me voy.}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '了 aquí dice que la acción empieza ya: «me voy», no «me fui».'}
   - id: x.produce.wo-yao-zou-le
     added: 2026-10-11
     lang: es
@@ -1937,7 +1958,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «Me tengo que ir.»'}
     answer: {meaning: Me tengo que ir.}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '要…了: está a punto de pasar. «Ya me voy», con algo de prisa.'}
   - id: x.produce.wo-yao-huiqu-le
     added: 2026-10-11
     lang: es
@@ -1948,7 +1970,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «Tengo que volver.»'}
     answer: {meaning: Tengo que volver.}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '要…了: algo está a punto de pasar. 回去 es volver allí, lejos de aquí.'}
   - id: x.nuance.zhege-ni-zenmeyang
     added: '2026-10-23'
     lang: es
@@ -1956,7 +1979,7 @@ exercises:
     targets: [w.zenmeyang]
     skills: [comprehension, discrimination]
     prompt: {text: '这个怎么样？ y 这个你怎么样？: ¿cuál falla?', no_audio: ['这个你怎么样？']}
-    answer: {meaning: '这个你怎么样？ no se dice. Para pedir opinión: 这个怎么样？ o 这个你觉得怎么样？'}
+    answer: {short: 'Falla 这个你怎么样？', meaning: '这个你怎么样？ no se dice. Para pedir opinión: 这个怎么样？ o 这个你觉得怎么样？'}
     comments: []
   - id: x.compose.conocer-a-sus-padres
     added: '2026-10-23'
@@ -1967,18 +1990,20 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Construye. Vas por primera vez a casa de un compañero de clase y te presenta a sus padres.'}
     answer: {meaning: 'A los padres de un amigo se les dice 叔叔 y 阿姨; 你真年轻！ es un cumplido de siempre.'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: 'A los padres de un amigo: 叔叔 «tío» y 阿姨 «tía», con un solo 好 al final para los dos.'}
   - id: x.produce.meng-xiansheng-ninhao
     added: 2026-10-23
     lang: es
     type: produce
     sentence: s.meng-xiansheng-ninhao
     targets: [s.meng-xiansheng-ninhao]
-    context: [w.meng, w.xiansheng, e.ninhao]
+    context: [w.wang.surname, w.xiansheng, e.ninhao]
     skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «¡Buenos días, señor Mèng!»'}
-    answer: {meaning: '¡Buenos días, señor Mèng!'}
-    comments: []
+    prompt: {text: 'Dilo en chino, en voz alta y con respeto: «¡Hola, señor Wang!»'}
+    answer: {meaning: '¡Hola, señor Wang!'}
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: 'El apellido va delante del trato: 王先生, «señor Wang». Y 您好, con respeto.'}
   - id: x.nuance.nihaoma-nizenmeyang
     added: '2026-10-26'
     lang: es
@@ -1986,7 +2011,7 @@ exercises:
     targets: [e.nihaoma, w.zenmeyang]
     skills: [comprehension, discrimination]
     prompt: {text: '你好吗？ y 你怎么样？: ¿cuál suena a libro de texto?'}
-    answer: {meaning: '你好吗？: es correcto, pero de libro. Entre conocidos se oye más 你怎么样？, o 最近怎么样？ si hace tiempo que no os veis.'}
+    answer: {short: '你好吗？ suena a libro de texto.', meaning: '你好吗？: es correcto, pero de libro. Entre conocidos se oye más 你怎么样？, o 最近怎么样？ si hace tiempo que no os veis.'}
     comments: []
   - id: x.nuance.henhao-haihao
     added: '2026-10-26'
@@ -1995,7 +2020,7 @@ exercises:
     targets: [w.hai.still, w.juede]
     skills: [comprehension, discrimination]
     prompt: {text: '我很好, 我还好 y 我觉得很好: ¿qué dice cada uno?'}
-    answer: {meaning: '我很好 «estoy bien»; 我还好 «voy tirando, no estoy mal»; 我觉得很好 «me parece muy bien»: una opinión, no cómo estás.'}
+    answer: {short: '很好: bien. 还好: voy tirando. 觉得很好: me parece bien.', meaning: '我很好 «estoy bien»; 我还好 «voy tirando, no estoy mal»; 我觉得很好 «me parece muy bien»: una opinión, no cómo estás.'}
     comments: []
   - id: x.nuance.hai-haishi
     added: '2026-10-26'
@@ -2004,7 +2029,7 @@ exercises:
     targets: [w.hai.still, w.haishi]
     skills: [comprehension, discrimination]
     prompt: {text: '我还不懂 y 我还是不懂: ¿qué cambia?'}
-    answer: {meaning: '我还不懂 «todavía no lo entiendo». 我还是不懂 «sigo sin entenderlo», aun después de que te lo hayan explicado.'}
+    answer: {short: '还不懂: todavía no. 还是不懂: sigo sin entenderlo.', meaning: '我还不懂 «todavía no lo entiendo». 我还是不懂 «sigo sin entenderlo», aun después de que te lo hayan explicado.'}
     comments: []
   - id: x.situation.gongxi-ni
     added: '2026-10-26'
@@ -2015,7 +2040,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Situación. Un compañero te cuenta que va a ser padre. ¿Qué le dices?'}
     answer: {hanzi: '恭喜你！', pinyin: 'gōngxǐ nǐ', meaning: '¡felicidades!'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '恭喜 + persona: 恭喜你, «te felicito». Para un logro: un trabajo, una boda, un examen.'}
   - id: x.produce.gongxi-ni
     added: 2026-10-26
     lang: es
@@ -2037,7 +2063,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «Voy tirando.»'}
     answer: {meaning: Voy tirando.}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '还好 aquí no es «todavía bien»: es «bastante bien», «voy tirando».'}
   - id: x.dictation.mingtianjian
     added: 2026-10-26
     lang: es
@@ -2065,7 +2092,8 @@ exercises:
     accept_pinyin_mismatch: '啊 átono: hǎo a'
     prompt: {options: [走吧！, 好啊，明天见！, 不客气。], said: 我们明天见面吧！, said_es: ¡Quedamos mañana!, text: 'Elige. Un amigo te propone quedar mañana. ¿Qué le contestas?'}
     answer: {choice: b, hanzi: 好啊，明天见！, meaning: '走吧 es «vámonos ya»; para aceptar el plan, 好啊，明天见！', pinyin: 'hǎo a, míngtiān jiàn'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '好啊 acepta con ganas; con 好的 sonaría más formal.'}
   - id: x.produce.hao-a-mingtian-jian
     added: 2026-10-31
     lang: es
@@ -2076,7 +2104,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «¡Vale, hasta mañana!»'}
     answer: {meaning: '¡Vale, hasta mañana!'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '好啊 acepta con ganas; con 好的 sonaría más formal.'}
   - id: x.dictation.zhoumoyukuai
     added: 2026-11-06
     lang: es
@@ -2114,7 +2143,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «¿Cuándo vuelves (aquí)?»'}
     answer: {meaning: '¿Cuándo vuelves (aquí)?'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '什么时候 «cuándo» va delante del verbo, no al principio de la frase.'}
   - id: x.charsound.zhou
     added: 2026-11-06
     lang: es
@@ -2124,7 +2154,8 @@ exercises:
     prompt: {text: '¿Cómo suena este hanzi? Escribe la sílaba con su tono.', hanzi: 周}
     answer: {typed: zhou1, hanzi: 周, pinyin: zhōu, meaning: 'Sale en 周末愉快 zhōumò yúkuài «¡buen fin de semana!», 周末 zhōumò «fin
         de semana».'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '周 es «semana»: 周末, el final 末 de la semana.'}
   - id: x.charsound.mo
     added: 2026-11-06
     lang: es
@@ -2134,7 +2165,8 @@ exercises:
     prompt: {text: '¿Cómo suena este hanzi? Escribe la sílaba con su tono.', hanzi: 末}
     answer: {typed: mo4, hanzi: 末, pinyin: mò, meaning: 'Sale en 周末愉快 zhōumò yúkuài «¡buen fin de semana!», 周末 zhōumò «fin de
         semana».'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '末 es «final»: la raya larga de arriba marca la punta del árbol 木. 周末, el final de la semana.'}
   - id: x.nuance.gaoxing-kuaile-kaixin
     added: '2026-11-11'
     lang: es
@@ -2143,7 +2175,7 @@ exercises:
     context: [w.gaoxing]
     skills: [comprehension, discrimination]
     prompt: {text: '我太高兴了, 我很快乐 y 我很开心: ¿qué cambia?'}
-    answer: {meaning: '高兴: contento por algo concreto, ahora. 快乐: feliz en general, una etapa; y el de 生日快乐. 开心: lo de diario para «estoy contento».'}
+    answer: {short: '高兴: por algo concreto. 快乐: feliz en general. 开心: lo de diario.', meaning: '高兴: contento por algo concreto, ahora. 快乐: feliz en general, una etapa; y el de 生日快乐. 开心: lo de diario para «estoy contento».'}
     comments: []
   - id: x.produce.kuaile
     added: 2026-11-11
@@ -2201,18 +2233,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «¡Feliz cumpleaños!»'}
     answer: {meaning: ¡Feliz cumpleaños!}
-    comments: []
-  - id: x.produce.gen-ni-zai-yiqi-hen-kuaile
-    added: 2026-11-11
-    lang: es
-    type: produce
-    sentence: s.gen-ni-zai-yiqi-hen-kuaile
-    targets: [s.gen-ni-zai-yiqi-hen-kuaile]
-    context: [w.gen, w.ni, w.zai.at, w.yiqi, w.hen, w.kuaile]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Soy feliz estando contigo.»'}
-    answer: {meaning: Soy feliz estando contigo.}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: 'El orden es el de «cumpleaños feliz»: lo que se celebra, y luego 快乐.'}
   - id: x.produce.wo-hen-kaixin
     added: 2026-11-11
     lang: es
@@ -2223,7 +2245,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «Estoy contento.»'}
     answer: {meaning: Estoy contento.}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '很 delante del adjetivo, sin 是: 我很开心.'}
   - id: x.charsound.an
     added: 2026-11-11
     lang: es
@@ -2233,7 +2256,8 @@ exercises:
     prompt: {text: '¿Cómo suena este hanzi? Escribe la sílaba con su tono.', hanzi: 安}
     answer: {typed: an1, hanzi: 安, pinyin: ān, meaning: 'Sale en 晚安 wǎn''ān «buenas noches (al irse a dormir)», 安静 ānjìng «tranquilo,
         silencioso».'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '安 es «paz, tranquilidad»: 晚安, noche tranquila; 安静, en silencio.'}
   - id: x.charsound.xin
     added: 2026-11-11
     lang: es
@@ -2243,7 +2267,8 @@ exercises:
     prompt: {text: '¿Cómo suena este hanzi? Escribe la sílaba con su tono.', hanzi: 心}
     answer: {typed: xin1, hanzi: 心, pinyin: xīn, meaning: 'Sale en 开心 kāixīn «contento, alegre», 小心 xiǎoxīn «¡cuidado!; tener
         cuidado», 放心 fàngxīn «estar tranquilo, no preocuparse».'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '心 es «corazón»: 开心, abierto; 小心, encogido; 放心, suelto.'}
   - id: x.produce.yiqie-dou-hao
     added: 2026-11-23
     lang: es
@@ -2254,7 +2279,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «Todo bien.»'}
     answer: {meaning: Todo bien.}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '一切 «todo» pide 都 delante: 一切都好.'}
   - id: x.dictation.yue
     added: 2026-11-24
     lang: es
@@ -2329,7 +2355,8 @@ exercises:
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: Ya quedamos otra vez.}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '再 delante del verbo: «otra vez, más adelante». 下次再约 deja la cita para otra ocasión.'}
   - id: x.produce.women-xiaci-zai-yue
     added: 2026-11-24
     lang: es
@@ -2340,7 +2367,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «Ya quedamos otra vez.»'}
     answer: {meaning: Ya quedamos otra vez.}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '再 delante del verbo: «otra vez, más adelante». 下次再约 deja la cita para otra ocasión.'}
   - id: x.nuance.yue-jian-jianmian
     added: '2026-12-01'
     lang: es
@@ -2349,7 +2377,7 @@ exercises:
     reveal: [s.wo-xiang-yue-ni, s.wo-xiang-jian-ni, s.wo-xiang-gen-ni-jianmian]
     skills: [comprehension, discrimination]
     prompt: {text: '我想约你, 我想见你 y 我想跟你见面: ¿qué cambia?'}
-    answer: {meaning: '约: quedar, fijar la cita. 见你: verte a ti. 跟你见面: veros los dos.'}
+    answer: {short: '约: quedar. 见你: verte. 跟你见面: veros.', meaning: '约: quedar, fijar la cita. 见你: verte a ti. 跟你见面: veros los dos.'}
     comments:
     - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 约 organiza el encuentro; 见 y 见面 son verse de verdad.}
     - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '见面 ya lleva su objeto (面, «la cara»): 见面你 no se dice; la persona va delante, con 跟.'}
@@ -2363,7 +2391,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Construye. Te tienes que ir y la charla se queda a medias: déjalo para otro día.'}
     answer: {meaning: '下次 o 改天 delante, y 再 pegado al verbo: 再聊, 再约, 再说.'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '下次 «la próxima vez» va delante del verbo, con 再.'}
   - id: x.dictation.gaitian
     added: 2026-12-01
     lang: es
@@ -2401,7 +2430,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «Me gustaría quedar contigo, para conocernos.»'}
     answer: {meaning: 'Me gustaría quedar contigo, para conocernos.'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '约你见面: quedar contigo para veros. 认识一下: conocerse un poco; 一下 lo hace ligero.'}
   - id: x.produce.women-xiaci-zai-liao
     added: 2026-12-01
     lang: es
@@ -2412,7 +2442,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «Ya hablaremos otro día.»'}
     answer: {meaning: Ya hablaremos otro día.}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '下次 «la próxima vez» va delante del verbo, con 再.'}
   - id: x.produce.xiaci-zai-shuo-ba
     added: 2026-12-01
     lang: es
@@ -2423,7 +2454,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «Ya lo hablaremos la próxima vez.»'}
     answer: {meaning: Ya lo hablaremos la próxima vez.}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '再说 es aplazar: «ya lo hablaremos». 吧 lo deja en propuesta.'}
   - id: x.produce.women-gaitian-zai-yue-ba
     added: 2026-12-01
     lang: es
@@ -2434,4 +2466,5 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «Ya quedaremos otro día.»'}
     answer: {meaning: Ya quedaremos otro día.}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '改天 «otro día» + 再 + 吧, que lo propone: aplazar sin poner fecha.'}

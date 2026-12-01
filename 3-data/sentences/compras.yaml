@@ -24,6 +24,8 @@ sentences:
   - id: s.wo-xihuan-kan-shu
     use: say
     kind: example
+    useful: true
+    useful_reason: 'Se dice tal cual al hablar de aficiones.'
     segments:
       - {text: 我, ref: w.wo, pinyin: wǒ}
       - {text: 喜欢, ref: w.xihuan, pinyin: xǐhuan}
@@ -47,6 +49,8 @@ sentences:
   - id: s.wo-xiang-mai-dongxi
     use: say
     kind: example
+    useful: true
+    useful_reason: 'Se dice tal cual al proponer ir de compras.'
     segments:
       - {text: 我, ref: w.wo, pinyin: wǒ}
       - {text: 想, ref: w.xiang, pinyin: xiǎng}
@@ -69,6 +73,8 @@ sentences:
   - id: s.wo-qu-mai-piao
     use: hear
     kind: example
+    useful: true
+    useful_reason: 'Se dice tal cual al ir a la taquilla.'
     segments:
       - {text: 我, ref: w.wo, pinyin: wǒ}
       - {text: 去, ref: w.qu, pinyin: qù}
@@ -80,6 +86,8 @@ sentences:
   - id: s.zhege-daxiao-keyi-ma
     use: hear
     kind: example
+    useful: true
+    useful_reason: 'Se pregunta tal cual en una tienda.'
     segments:
       - {text: 这, ref: w.zhe, pinyin: zhè}
       - {text: 个, ref: w.ge, pinyin: ge}
@@ -111,6 +119,8 @@ sentences:
   - id: s.shi-kuai-qian
     use: say
     kind: example
+    useful: true
+    useful_reason: 'Así se oye un precio en cualquier tienda.'
     segments:
       - {text: 十, ref: w.num.shi, pinyin: shí}
       - {text: 块, ref: w.kuai, pinyin: kuài}
@@ -287,7 +297,9 @@ sentences:
     source: {origin: inbox, batch: 010-2026-10-11-construir-numeros-y-movimiento, file: review-009-2026-10-10-situaciones-huecos-y-contrastes.md, date: '2026-10-11'}
   - id: s.zhe-ben-shu-duoshao-qian
     use: say
-    kind: formula
+    kind: example
+    useful: true
+    useful_reason: 'Se pregunta tal cual en una librería; vale para cualquier cosa que se señala.'
     segments:
       - {text: 这, ref: w.zhe, pinyin: 'zhè'}
       - {text: 本, ref: w.ben.book, pinyin: 'běn'}
@@ -389,6 +401,8 @@ sentences:
   - id: s.wo-xihuan-youyong
     use: say
     kind: example
+    useful: true
+    useful_reason: 'Se dice tal cual al hablar de aficiones.'
     segments:
       - {text: 我, ref: w.wo, pinyin: 'wǒ'}
       - {text: 喜欢, ref: w.xihuan, pinyin: 'xǐhuan'}
@@ -456,7 +470,9 @@ sentences:
     source: {origin: review, batch: 012-2026-10-19-querer-poder-y-matices, file: 'review-011-2026-10-16-clase-primero-edad-y-opiniones.md', date: '2026-10-19'}
   - id: s.yi-jin-pingguo-duoshao-qian
     use: say
-    kind: formula
+    kind: example
+    useful: true
+    useful_reason: 'Se pregunta tal cual en el mercado.'
     segments:
       - {text: 一, ref: w.num.yi, pinyin: 'yì', sandhi: true}
       - {text: 斤, ref: w.jin.weight, pinyin: 'jīn'}
@@ -468,7 +484,9 @@ sentences:
     source: {origin: review, batch: 012-2026-10-19-querer-poder-y-matices, file: 'review-011-2026-10-16-clase-primero-edad-y-opiniones.md', date: '2026-10-19', with_class: '2026-10-15'}
   - id: s.wo-yao-liang-jin
     use: say
-    kind: formula
+    kind: example
+    useful: true
+    useful_reason: 'Se pide tal cual en el mercado.'
     segments:
       - {text: 我, ref: w.wo, pinyin: 'wǒ'}
       - {text: 要, ref: w.yao, pinyin: 'yào'}
@@ -518,6 +536,8 @@ sentences:
   - id: s.women-qu-shangchang-ba
     use: say
     kind: example
+    useful: true
+    useful_reason: 'Se propone tal cual un plan de compras.'
     segments:
       - {text: 我们, ref: w.women, pinyin: 'wǒmen'}
       - {text: 去, ref: w.qu, pinyin: 'qù'}
@@ -582,6 +602,8 @@ sentences:
   - id: s.zhege-beizi-duoshao-qian-35
     use: hear
     kind: example
+    useful: true
+    useful_reason: 'Un intercambio real de tienda, para entender el precio que te dicen.'
     segments:
       - {text: 这, ref: w.zhe, pinyin: 'zhè'}
       - {text: 个, ref: w.ge, pinyin: 'ge'}
@@ -629,6 +651,8 @@ sentences:
   - id: s.zheli-you-hen-duo-ren
     use: say
     kind: example
+    useful: true
+    useful_reason: 'Se comenta tal cual al llegar a un sitio lleno.'
     segments:
       - {text: 这里, ref: w.zheli, pinyin: 'zhèlǐ'}
       - {text: 有, ref: w.you.have, pinyin: 'yǒu'}
@@ -653,6 +677,8 @@ sentences:
   - id: s.wo-yao-yi-jin-pingguo
     use: say
     kind: example
+    useful: true
+    useful_reason: 'Se pide tal cual en el mercado.'
     segments:
       - {text: 我, ref: w.wo, pinyin: 'wǒ'}
       - {text: 要, ref: w.yao, pinyin: 'yào'}
@@ -664,7 +690,9 @@ sentences:
     source: {origin: review, batch: 013-2026-10-23-pagar-opinar-y-contrastes, file: review-012-2026-10-19-querer-poder-y-matices.md, date: '2026-10-21'}
   - id: s.pingguo-duoshao-qian-yi-jin
     use: say
-    kind: formula
+    kind: example
+    useful: true
+    useful_reason: 'Es como se pregunta de verdad en el mercado.'
     segments:
       - {text: 苹果, ref: w.pingguo, pinyin: 'píngguǒ'}
       - {text: 多少钱, ref: e.duoshaoqian, pinyin: 'duōshao qián'}
@@ -739,6 +767,8 @@ sentences:
   - id: s.dlg-zai-chaoshi
     use: hear
     kind: example
+    useful: true
+    useful_reason: 'Un regateo real, de principio a fin.'
     speakers: [A, B, A, B]
     segments:
       - {text: 这, ref: w.zhe, pinyin: 'zhè'}
@@ -769,6 +799,8 @@ sentences:
   - id: s.dlg-xian-fuqian-saoma
     use: hear
     kind: example
+    useful: true
+    useful_reason: 'Un pago real en la caja.'
     speakers: [A, A, B]
     segments:
       - {text: 我, ref: w.wo, pinyin: 'wǒ'}
@@ -797,6 +829,8 @@ sentences:
   - id: s.wo-lai-fuqian
     use: say
     kind: example
+    useful: true
+    useful_reason: 'Se dice tal cual al ofrecerse a pagar.'
     segments:
       - {text: 我, ref: w.wo, pinyin: 'wǒ'}
       - {text: 来, ref: w.lai, pinyin: 'lái'}
@@ -807,6 +841,8 @@ sentences:
   - id: s.wo-zai-nali-keyi-mai-jipiao
     use: say
     kind: example
+    useful: true
+    useful_reason: 'Se pregunta tal cual en un aeropuerto o una agencia.'
     segments:
       - {text: 我, ref: w.wo, pinyin: 'wǒ'}
       - {text: 在, ref: w.zai.at, pinyin: 'zài'}
@@ -820,6 +856,8 @@ sentences:
   - id: s.zhexie-duoshao-qian
     use: say
     kind: example
+    useful: true
+    useful_reason: 'Se pregunta tal cual señalando varias cosas.'
     segments:
       - {text: 这些, ref: w.zhexie, pinyin: 'zhèxiē'}
       - {text: 多少钱, ref: e.duoshaoqian, pinyin: 'duōshao qián'}
@@ -829,6 +867,8 @@ sentences:
   - id: s.wo-yao-zhege-bu-yao-nage
     use: say
     kind: example
+    useful: true
+    useful_reason: 'Se dice tal cual al elegir en una tienda.'
     segments:
       - {text: 我, ref: w.wo, pinyin: 'wǒ'}
       - {text: 要, ref: w.yao, pinyin: 'yào'}
@@ -845,6 +885,8 @@ sentences:
   - id: s.dlg-yao-nage
     use: hear
     kind: example
+    useful: true
+    useful_reason: 'Una elección real en una tienda, para entenderla de oído.'
     speakers: [A, B, B]
     segments:
       - {text: 你, ref: w.ni, pinyin: 'nǐ'}
@@ -907,6 +949,8 @@ sentences:
   - id: s.wo-de-bao-zai-nali
     use: say
     kind: example
+    useful: true
+    useful_reason: 'Se pregunta tal cual buscando el bolso.'
     segments:
       - {pinyin: wǒ, ref: w.wo, text: 我}
       - {pinyin: de, ref: w.de, text: 的}
@@ -949,6 +993,8 @@ sentences:
   - id: s.nage-zui-pianyi
     use: say
     kind: example
+    useful: true
+    useful_reason: 'Se pregunta tal cual al comparar precios.'
     segments:
       - {pinyin: nǎge, ref: w.nage, text: 哪个}
       - {pinyin: zuì, ref: w.zui, text: 最}
@@ -959,6 +1005,8 @@ sentences:
   - id: s.zhege-shi-zui-pianyi-de-ma
     use: say
     kind: example
+    useful: true
+    useful_reason: 'Se pregunta tal cual al comparar precios.'
     segments:
       - {pinyin: zhè, ref: w.zhe, text: 这}
       - {pinyin: ge, ref: w.ge, text: 个}
@@ -973,6 +1021,8 @@ sentences:
   - id: s.weishenme-zheme-gui
     use: say
     kind: example
+    useful: true
+    useful_reason: 'Se dice tal cual al ver un precio alto.'
     segments:
       - {pinyin: wèishénme, ref: w.weishenme, text: 为什么}
       - {pinyin: zhème, ref: w.zheme, text: 这么}
@@ -983,6 +1033,8 @@ sentences:
   - id: s.shi-kuai-keyi-ma
     use: say
     kind: example
+    useful: true
+    useful_reason: 'Se ofrece tal cual al regatear.'
     segments:
       - {pinyin: shí, ref: w.num.shi, text: 十}
       - {pinyin: kuài, ref: w.kuai, text: 块}
@@ -994,6 +1046,8 @@ sentences:
   - id: s.wo-xiangyao-pianyi-yidian-de
     use: say
     kind: example
+    useful: true
+    useful_reason: 'Se pide tal cual en una tienda.'
     segments:
       - {pinyin: wǒ, ref: w.wo, text: 我}
       - {pinyin: xiǎngyào, ref: w.xiangyao, text: 想要}
@@ -1006,6 +1060,8 @@ sentences:
   - id: s.you-da-yidian-de-ma
     use: say
     kind: example
+    useful: true
+    useful_reason: 'Se pregunta tal cual al probarse algo.'
     segments:
       - {pinyin: yǒu, ref: w.you.have, text: 有}
       - {pinyin: dà, ref: w.da, text: 大}
@@ -1018,6 +1074,8 @@ sentences:
   - id: s.you-xiao-yidian-de-ma
     use: say
     kind: example
+    useful: true
+    useful_reason: 'Se pregunta tal cual al probarse algo.'
     segments:
       - {pinyin: yǒu, ref: w.you.have, text: 有}
       - {pinyin: xiǎo, ref: w.xiao.small, text: 小}
@@ -1030,6 +1088,8 @@ sentences:
   - id: s.zhege-tai-da-le
     use: hear
     kind: example
+    useful: true
+    useful_reason: 'Se dice tal cual al probarse algo.'
     segments:
       - {pinyin: zhè, ref: w.zhe, text: 这}
       - {pinyin: ge, ref: w.ge, text: 个}
@@ -1042,6 +1102,8 @@ sentences:
   - id: s.zui-xiao-de-duoshao-qian
     use: say
     kind: example
+    useful: true
+    useful_reason: 'Se pregunta tal cual ante varios tamaños.'
     segments:
       - {pinyin: zuì, ref: w.zui, text: 最}
       - {pinyin: xiǎo, ref: w.xiao.small, text: 小}
@@ -1054,6 +1116,8 @@ sentences:
   - id: s.you-baise-de-ma
     use: say
     kind: example
+    useful: true
+    useful_reason: 'Se pregunta tal cual por un color en una tienda.'
     segments:
       - {pinyin: yǒu, ref: w.you.have, text: 有}
       - {pinyin: báisè, ref: w.baise, text: 白色}
@@ -1065,6 +1129,8 @@ sentences:
   - id: s.san-kuai-wu-mao
     use: hear
     kind: example
+    useful: true
+    useful_reason: 'Así se oye un precio con céntimos.'
     segments:
       - {pinyin: sān, ref: w.num.san, text: 三}
       - {pinyin: kuài, ref: w.kuai, text: 块}
@@ -1076,6 +1142,8 @@ sentences:
   - id: s.qian-bu-gou
     use: say
     kind: example
+    useful: true
+    useful_reason: 'Se dice tal cual al pagar.'
     segments:
       - {pinyin: 'qián', ref: w.qian, text: 钱}
       - {pinyin: 'bú', ref: w.bu, text: 不, sandhi: true}
@@ -1086,6 +1154,8 @@ sentences:
   - id: s.laoban-ni-hai-mei-zhaoqian-ne
     use: hear
     kind: example
+    useful: true
+    useful_reason: 'Se dice tal cual cuando falta el cambio.'
     segments:
       - {pinyin: 'lǎobǎn', ref: w.laoban, text: 老板}
       - {text: ，}

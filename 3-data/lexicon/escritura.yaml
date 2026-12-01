@@ -22,7 +22,8 @@ entries:
     meaning: {es: 'vaca, buey', en: cow}
     standalone: 'yes'
     source: {origin: class, batch: 001-2026-09-25-primeras-clases, file: sin-fecha_hojas-01-06.txt, date: '2026-09-21'}
-    comments: []
+    comments:
+      - {by: agent, aim: shape, date: '2026-12-01', kind: mnemonic, private: false, text: 'Una cabeza de buey vista de frente, con un cuerno que sobresale arriba. niú sube, como el «muuu» del final.'}
   - id: c.sheng.life
     use: read
     kind: character
@@ -286,6 +287,7 @@ entries:
     source: {origin: inbox, batch: 007-2026-10-07-fechas-ordinales-y-clasificadores, file: review-006-2026-10-06-edad-numeros-y-familia.md, date: '2026-10-07'}
     comments:
       - {by: agent, kind: linguistic, private: false, date: '2026-10-07', text: '名字 «nombre» lleva este 字.'}
+      - {by: agent, aim: shape, date: '2026-12-01', kind: mnemonic, private: false, text: 'Un niño 子 bajo el techo 宀 aprende sus caracteres; 子 zǐ le presta el sonido. zì cae, como el pincel sobre el papel.'}
   - id: w.ci.word
     use: say
     role: content
@@ -294,7 +296,8 @@ entries:
     pinyin: 'cí'
     meaning: {es: 'palabra', en: 'word'}
     source: {origin: inbox, batch: 007-2026-10-07-fechas-ordinales-y-clasificadores, file: review-006-2026-10-06-edad-numeros-y-familia.md, date: '2026-10-07'}
-    comments: []
+    comments:
+      - {by: agent, aim: shape, date: '2026-12-01', kind: mnemonic, private: false, text: 'Lo que se habla 讠 junto a 司 sī, que le da el sonido: la palabra. cí sube, como la voz al pronunciarla.'}
   - id: w.hanzi
     use: say
     role: content
@@ -305,6 +308,7 @@ entries:
     source: {origin: inbox, batch: 007-2026-10-07-fechas-ordinales-y-clasificadores, file: review-006-2026-10-06-edad-numeros-y-familia.md, date: '2026-10-07'}
     comments:
       - {by: agent, kind: linguistic, private: false, date: '2026-10-07', text: '汉 «Han», la etnia y la lengua china + 字 «carácter».'}
+      - {by: agent, aim: meaning, date: '2026-12-01', kind: mnemonic, private: false, text: '汉 «chino» + 字 «carácter». Los dos caen, hàn zì, como dos golpes de pincel.'}
   - id: w.pinyin
     use: say
     role: content
@@ -318,6 +322,7 @@ entries:
     source: {origin: inbox, batch: 007-2026-10-07-fechas-ordinales-y-clasificadores, file: review-006-2026-10-06-edad-numeros-y-familia.md, date: '2026-10-07'}
     comments:
       - {by: agent, kind: linguistic, private: false, date: '2026-10-07', text: '拼 «juntar» + 音 «sonido»: sonidos juntados, la escritura con letras.'}
+      - {by: agent, aim: meaning, date: '2026-12-01', kind: mnemonic, private: false, text: '拼 «juntar» + 音 «sonido»: sonidos juntados con letras. pīn y yīn, altos y planos, como una línea escrita.'}
   - id: w.xie
     use: say
     role: content
@@ -326,7 +331,9 @@ entries:
     pinyin: 'xiě'
     meaning: {es: 'escribir', en: 'to write'}
     source: {origin: inbox, batch: 007-2026-10-07-fechas-ordinales-y-clasificadores, file: review-006-2026-10-06-edad-numeros-y-familia.md, date: '2026-10-07'}
-    comments: []
+    comments:
+      - {by: agent, aim: shape, date: '2026-12-01', kind: mnemonic, private: false, text: 'Una tapa 冖 y debajo la mano que va trazando: escribir. xiě baja y sube, como la mano al doblar un trazo.'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '写 + lo que se escribe: 写汉字, 写名字. «Escribir» a secas es 写字.'}
   - id: w.lianxi
     use: say
     role: content
@@ -335,7 +342,9 @@ entries:
     pinyin: 'liànxí'
     meaning: {es: 'practicar; ejercicio', en: 'to practise; exercise'}
     source: {origin: inbox, batch: 007-2026-10-07-fechas-ordinales-y-clasificadores, file: review-006-2026-10-06-edad-numeros-y-familia.md, date: '2026-10-07'}
-    comments: []
+    comments:
+      - {by: agent, aim: meaning, date: '2026-12-01', kind: mnemonic, private: false, text: '练 «refinar» + 习 «batir las alas»: repetir hasta que sale. liàn cae y xí sube, como quien vuelve a intentarlo.'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 'Es verbo y nombre: 练习拼音 «practicar pinyin», 做练习 «hacer ejercicios».'}
   - id: w.juzi
     use: hear
     role: content
@@ -344,7 +353,9 @@ entries:
     pinyin: 'jùzi'
     meaning: {es: 'frase', en: 'sentence'}
     source: {origin: inbox, batch: 007-2026-10-07-fechas-ordinales-y-clasificadores, file: review-006-2026-10-06-edad-numeros-y-familia.md, date: '2026-10-07'}
-    comments: []
+    comments:
+      - {by: agent, aim: meaning, date: '2026-12-01', kind: mnemonic, private: false, text: '句 «frase» + 子: jù cae al cerrar la frase y zi, flojo, es el punto final.'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '句子 es la frase como unidad: 这个句子. 句 solo hace de clasificador: 一句话 «una frase».'}
   - id: g.zi-ci
     kind: group
     basis: set
@@ -365,6 +376,7 @@ entries:
     source: {origin: class, batch: 008-2026-10-08-pedir-ayuda-lugares-y-finales, file: deberes 2026-10-08, date: '2026-10-08'}
     comments:
       - {by: agent, kind: linguistic, private: false, date: '2026-10-08', text: '复习 es repasar lo que ya se vio; 学习, estudiar algo nuevo. Comparten 习.'}
+      - {by: agent, aim: meaning, date: '2026-12-01', kind: mnemonic, private: false, text: '复 «volver» + 习 «practicar»: volver sobre lo practicado. fù cae hacia atrás y xí vuelve a subir.'}
   - id: w.biji
     use: say
     role: content
@@ -375,6 +387,7 @@ entries:
     source: {origin: inbox, batch: 008-2026-10-08-pedir-ayuda-lugares-y-finales, file: review-007-2026-10-07-fechas-ordinales-y-clasificadores.md, date: '2026-10-08'}
     comments:
       - {by: agent, kind: linguistic, private: false, date: '2026-10-08', text: 'Palabra a palabra: 笔 «bolígrafo» + 记 «anotar».'}
+      - {by: agent, aim: meaning, date: '2026-12-01', kind: mnemonic, private: false, text: 'Lo que el pincel 笔 anota 记: los apuntes. bǐ se hunde en el papel y jì cae al terminar.'}
   - id: w.maobi
     use: hear
     role: content
@@ -385,6 +398,7 @@ entries:
     source: {origin: class, batch: 008-2026-10-08-pedir-ayuda-lugares-y-finales, file: diapositivas 2026-10-08, date: '2026-10-08'}
     comments:
       - {by: agent, kind: linguistic, private: false, date: '2026-10-08', text: 'Palabra a palabra: 毛 «pelo» + 笔 «instrumento para escribir»: el pincel de pelo.'}
+      - {by: agent, aim: meaning, date: '2026-12-01', kind: mnemonic, private: false, text: '毛 «pelo» + 笔 «pincel»: el pincel de pelo. máo sube y bǐ se hunde en la tinta.'}
   - id: g.xi-si
     kind: group
     basis: visual

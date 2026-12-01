@@ -28,7 +28,7 @@ exercises:
     targets: [w.hai.also, w.hai.still]
     skills: [comprehension, discrimination]
     prompt: {text: '我还没吃饭 y 我要饺子，还要汤: ¿qué hace 还 en cada una?'}
-    answer: {meaning: 'En la primera, «todavía»: aún no he comido. En la segunda, «además, también»: suma algo más a lo que pides.'}
+    answer: {short: 'La primera, «todavía»; la segunda, «además».', meaning: 'En la primera, «todavía»: aún no he comido. En la segunda, «además, también»: suma algo más a lo que pides.'}
     comments: []
   - id: x.dictation.caidan
     added: 2026-11-11
@@ -331,7 +331,9 @@ exercises:
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: 'Hola, ¿cuántos son?'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '几 pregunta por un número pequeño; 位 es el 个 educado de personas.'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 'Es lo primero que te dicen al entrar.'}
   - id: x.produce.nihao-jiwei
     added: 2026-11-11
     lang: es
@@ -342,7 +344,9 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «Hola, ¿cuántos son?»'}
     answer: {meaning: 'Hola, ¿cuántos son?'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '几 pregunta por un número pequeño; 位 es el 个 educado de personas.'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 'Es lo primero que te dicen al entrar.'}
   - id: x.listen.liang-wei
     added: 2026-11-11
     lang: es
@@ -353,7 +357,9 @@ exercises:
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: Dos (personas).}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 'Delante de un clasificador, «dos» se dice 两: 两位, 两个.'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 'Basta con el número y 位: las personas se sobreentienden.'}
   - id: x.produce.liang-wei
     added: 2026-11-11
     lang: es
@@ -364,7 +370,9 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «Dos (personas).»'}
     answer: {meaning: Dos (personas).}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 'Delante de un clasificador, «dos» se dice 两: 两位, 两个.'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 'Basta con el número y 位: las personas se sobreentienden.'}
   - id: x.listen.zhe-shi-caidan
     added: 2026-11-11
     lang: es
@@ -375,7 +383,9 @@ exercises:
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: Aquí tiene la carta.}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '这是 «esto es»: lo dice el camarero al darte la carta.'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '菜单: la lista 单 de platos 菜.'}
   - id: x.produce.zhe-shi-caidan
     added: 2026-11-11
     lang: es
@@ -386,7 +396,9 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «Aquí tiene la carta.»'}
     answer: {meaning: Aquí tiene la carta.}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '这是 «esto es»: lo dice el camarero al darte la carta.'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '菜单: la lista 单 de platos 菜.'}
   - id: x.listen.wo-yao-jiaozi-hai-yao-tang
     added: 2026-11-11
     lang: es
@@ -397,18 +409,9 @@ exercises:
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: 'Quiero jiaozi, y también sopa.'}
-    comments: []
-  - id: x.produce.wo-yao-jiaozi-hai-yao-tang
-    added: 2026-11-11
-    lang: es
-    type: produce
-    sentence: s.wo-yao-jiaozi-hai-yao-tang
-    targets: [s.wo-yao-jiaozi-hai-yao-tang]
-    context: [w.wo, w.yao, w.jiaozi, w.hai.also, w.tang]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Quiero jiaozi, y también sopa.»'}
-    answer: {meaning: 'Quiero jiaozi, y también sopa.'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '还要 suma: «y además…».'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 'El segundo 要 no lleva 我: se sobreentiende.'}
   - id: x.listen.yibai-yuan
     added: 2026-11-11
     lang: es
@@ -432,6 +435,8 @@ exercises:
     answer: {meaning: 'Vale, pago yo (la cuenta).'}
     comments:
       - {by: agent, date: '2026-11-23', kind: note, private: false, text: '买单: 买 «comprar» + 单 «la lista, la cuenta» (el mismo 单 de 菜单 «la lista de platos»).'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '好 al principio es «vale».'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '买单 con persona delante: «pago yo».'}
   - id: x.produce.hao-wo-maidan
     added: 2026-11-11
     lang: es
@@ -442,7 +447,10 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «Vale, pago yo (la cuenta).»'}
     answer: {meaning: 'Vale, pago yo (la cuenta).'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '好 al principio es «vale».'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '买单 con persona delante: «pago yo».'}
+      - {by: agent, date: '2026-12-01', kind: note, private: false, text: '买单: 买 «comprar» + 单 «la lista, la cuenta» (el mismo 单 de 菜单 «la lista de platos»).'}
   - id: x.listen.keyi-dabao-ma
     added: 2026-11-11
     lang: es
@@ -466,7 +474,9 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «¿Me lo pone para llevar? (lo que ha sobrado)»'}
     answer: {meaning: '¿Me lo pone para llevar? (lo que ha sobrado)'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 'En 打包, 打 no es «golpear»: es hacer la acción de 包 «envolver»: empaquetar.'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '打 hace de verbo comodín: 打电话 «llamar», 打篮球 «jugar al baloncesto».'}
   - id: x.listen.ni-yao-jirou-haishi-zhurou
     added: 2026-11-11
     lang: es
@@ -477,18 +487,9 @@ exercises:
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: '¿Quieres pollo o cerdo?'}
-    comments: []
-  - id: x.produce.ni-yao-jirou-haishi-zhurou
-    added: 2026-11-11
-    lang: es
-    type: produce
-    sentence: s.ni-yao-jirou-haishi-zhurou
-    targets: [s.ni-yao-jirou-haishi-zhurou]
-    context: [w.ni, w.yao, w.jirou, w.haishi, w.zhurou]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «¿Quieres pollo o cerdo?»'}
-    answer: {meaning: '¿Quieres pollo o cerdo?'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '还是 es la «o» de las preguntas: ¿pollo o cerdo?'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 'No lleva 吗: 还是 ya pregunta.'}
   - id: x.listen.ni-yao-mifan-haishi-miantiao
     added: 2026-11-11
     lang: es
@@ -498,17 +499,6 @@ exercises:
     context: [w.ni, w.yao, w.mifan, w.haishi, w.miantiao]
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
-    answer: {meaning: '¿Quieres arroz o fideos?'}
-    comments: []
-  - id: x.produce.ni-yao-mifan-haishi-miantiao
-    added: 2026-11-11
-    lang: es
-    type: produce
-    sentence: s.ni-yao-mifan-haishi-miantiao
-    targets: [s.ni-yao-mifan-haishi-miantiao]
-    context: [w.ni, w.yao, w.mifan, w.haishi, w.miantiao]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «¿Quieres arroz o fideos?»'}
     answer: {meaning: '¿Quieres arroz o fideos?'}
     comments: []
   - id: x.listen.cha-haishi-shui
@@ -522,17 +512,6 @@ exercises:
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: '¿Té o agua?'}
     comments: []
-  - id: x.produce.cha-haishi-shui
-    added: 2026-11-11
-    lang: es
-    type: produce
-    sentence: s.cha-haishi-shui
-    targets: [s.cha-haishi-shui]
-    context: [w.cha, w.haishi, w.shui]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «¿Té o agua?»'}
-    answer: {meaning: '¿Té o agua?'}
-    comments: []
   - id: x.listen.zhege-cai-hen-haochi-ni-yao-bu-yao
     added: 2026-11-11
     lang: es
@@ -542,17 +521,6 @@ exercises:
     context: [w.zhe, w.ge, w.cai, w.hen, w.haochi, w.ni, w.yao, w.bu]
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
-    answer: {meaning: 'Este plato está muy bueno, ¿lo quieres?'}
-    comments: []
-  - id: x.produce.zhege-cai-hen-haochi-ni-yao-bu-yao
-    added: 2026-11-11
-    lang: es
-    type: produce
-    sentence: s.zhege-cai-hen-haochi-ni-yao-bu-yao
-    targets: [s.zhege-cai-hen-haochi-ni-yao-bu-yao]
-    context: [w.zhe, w.ge, w.cai, w.hen, w.haochi, w.ni, w.yao, w.bu]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Este plato está muy bueno, ¿lo quieres?»'}
     answer: {meaning: 'Este plato está muy bueno, ¿lo quieres?'}
     comments: []
   - id: x.listen.yao-bu-yao-tang
@@ -566,17 +534,6 @@ exercises:
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: '¿Quieres sopa?'}
     comments: []
-  - id: x.produce.yao-bu-yao-tang
-    added: 2026-11-11
-    lang: es
-    type: produce
-    sentence: s.yao-bu-yao-tang
-    targets: [s.yao-bu-yao-tang]
-    context: [w.yao, w.bu, w.tang]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «¿Quieres sopa?»'}
-    answer: {meaning: '¿Quieres sopa?'}
-    comments: []
   - id: x.listen.dabao-ma
     added: 2026-11-11
     lang: es
@@ -587,7 +544,9 @@ exercises:
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: '¿Se lo envuelvo para llevar?'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 'Lo pregunta el camarero: «¿se lo envuelvo?».'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 'Sin sujeto: en chino se cae cuando se entiende.'}
   - id: x.produce.dabao-ma
     added: 2026-11-11
     lang: es
@@ -598,7 +557,9 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «¿Se lo envuelvo para llevar?»'}
     answer: {meaning: '¿Se lo envuelvo para llevar?'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 'Lo pregunta el camarero: «¿se lo envuelvo?».'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 'Sin sujeto: en chino se cae cuando se entiende.'}
   - id: x.listen.ni-meiyou-kan-caidan
     added: 2026-11-11
     lang: es
@@ -631,7 +592,9 @@ exercises:
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: '¿Me pone un vaso de agua?'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '我可以…吗？ es «¿puedo…?»: la forma educada de pedir.'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '一杯水: 杯 es el clasificador del vaso.'}
   - id: x.produce.wo-keyi-yao-yi-bei-shui-ma
     added: 2026-11-11
     lang: es
@@ -642,7 +605,9 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «¿Me pone un vaso de agua?»'}
     answer: {meaning: '¿Me pone un vaso de agua?'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '我可以…吗？ es «¿puedo…?»: la forma educada de pedir.'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '一杯水: 杯 es el clasificador del vaso.'}
   - id: x.listen.lai-yi-bei-kele
     added: 2026-11-11
     lang: es
@@ -652,17 +617,6 @@ exercises:
     context: [w.lai.order, w.num.yi, w.bei.cl, w.kele]
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
-    answer: {meaning: 'Una cola, por favor.'}
-    comments: []
-  - id: x.produce.lai-yi-bei-kele
-    added: 2026-11-11
-    lang: es
-    type: produce
-    sentence: s.lai-yi-bei-kele
-    targets: [s.lai-yi-bei-kele]
-    context: [w.lai.order, w.num.yi, w.bei.cl, w.kele]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Una cola, por favor.»'}
     answer: {meaning: 'Una cola, por favor.'}
     comments: []
   - id: x.listen.meinv-maidan
@@ -675,7 +629,9 @@ exercises:
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: '¡Perdona (a la camarera), la cuenta!'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '美女 aquí es solo «¡perdona!», para llamar a una camarera joven.'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '买单 solo ya es «¡la cuenta!».'}
   - id: x.produce.meinv-maidan
     added: 2026-11-11
     lang: es
@@ -686,7 +642,9 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «¡Perdona (a la camarera), la cuenta!»'}
     answer: {meaning: '¡Perdona (a la camarera), la cuenta!'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '美女 aquí es solo «¡perdona!», para llamar a una camarera joven.'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '买单 solo ya es «¡la cuenta!».'}
   - id: x.listen.shuaige-women-yao-dian-cai
     added: 2026-11-11
     lang: es
@@ -697,7 +655,9 @@ exercises:
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: '¡Perdona (al camarero), queremos pedir!'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '帅哥 aquí es solo «¡perdona!», para llamar a un camarero joven.'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '点菜 es «pedir los platos»: 点 es señalar en la carta.'}
   - id: x.produce.shuaige-women-yao-dian-cai
     added: 2026-11-11
     lang: es
@@ -708,7 +668,9 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «¡Perdona (al camarero), queremos pedir!»'}
     answer: {meaning: '¡Perdona (al camarero), queremos pedir!'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '帅哥 aquí es solo «¡perdona!», para llamar a un camarero joven.'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '点菜 es «pedir los platos»: 点 es señalar en la carta.'}
   - id: x.listen.huanying-xiaci-zai-lai
     added: 2026-11-11
     lang: es
@@ -719,7 +681,9 @@ exercises:
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: ¡Vuelvan pronto!}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '欢迎 «bienvenido» + 下次再来 «vuelva la próxima vez»: te lo dicen al salir.'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '再 es «otra vez», para lo que aún no ha pasado.'}
   - id: x.produce.zai-zheli-chi-haishi-dabao
     added: 2026-11-11
     lang: es
@@ -745,19 +709,7 @@ exercises:
     answer: {meaning: 'Para llevar no, gracias: comemos aquí.'}
     comments:
       - {by: agent, date: '2026-11-23', kind: note, private: false, text: 'Al pedir, 打包 y 带走 valen las dos; 不带走，我们在这里吃 también está bien. Para lo que sobra, solo 打包.'}
-  - id: x.listen.dlg-dian-cai
-    added: 2026-11-11
-    lang: es
-    type: listen
-    sentence: s.dlg-dian-cai
-    targets: [s.dlg-dian-cai]
-    context: [e.nihao, w.ji, w.wei.cl, w.liang, w.zai.at, w.zheli, w.chi, w.haishi, w.dabao, w.bu, w.women, w.zhe, w.shi, w.caidan,
-      w.wo, w.yao, w.jiaozi, w.hai.also, w.tang, w.duoshao, w.qian, w.yigong, w.num.wu, w.num.shi, w.kuai, w.hao, w.maidan]
-    skills: [listening, comprehension]
-    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
-    answer: {meaning: '—Hola, ¿cuántos son? —Dos. —¿Para tomar aquí o para llevar? —Para llevar no: comemos aquí. —Aquí tiene
-        la carta. —Quiero jiaozi, y también sopa. ¿Cuánto es? —Cincuenta en total. —Vale, pago yo.'}
-    comments: []
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '在这里 va delante del verbo: 在这里吃 «comer aquí».'}
   - id: x.produce.buhaoyisi-keyi-gei-wo-caidan-ma
     added: 2026-11-11
     lang: es
@@ -768,18 +720,9 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «Perdone, ¿me da la carta?»'}
     answer: {meaning: 'Perdone, ¿me da la carta?'}
-    comments: []
-  - id: x.listen.caidan-zai-zheli-nimen-kan-yixia
-    added: 2026-11-11
-    lang: es
-    type: listen
-    sentence: s.caidan-zai-zheli-nimen-kan-yixia
-    targets: [s.caidan-zai-zheli-nimen-kan-yixia]
-    context: [w.caidan, w.zai.at, w.zheli, w.nimen, w.kan, w.yixia]
-    skills: [listening, comprehension]
-    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
-    answer: {meaning: La carta está aquí; mírenla con calma.}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '不好意思 abre la petición, como «perdone».'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 'Aquí 给 es el verbo «dar»: 给我菜单 «deme la carta».'}
   - id: x.listen.nimen-xiang-hao-le-ma
     added: 2026-11-11
     lang: es
@@ -790,7 +733,9 @@ exercises:
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: '¿Ya saben qué van a pedir?'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '想好: 好 detrás del verbo dice que ya está pensado.'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '了吗 al final: ¿ya…?'}
   - id: x.produce.wo-hai-mei-jueding
     added: 2026-11-11
     lang: es
@@ -801,7 +746,9 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «Todavía no he decidido.»'}
     answer: {meaning: Todavía no he decidido.}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '还没 «todavía no»: con 没, porque aún no ha pasado.'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 'Con 没 no se pone 了.'}
   - id: x.produce.nimen-zheli-you-shenme-haochi-de
     added: 2026-11-11
     lang: es
@@ -812,7 +759,9 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «¿Qué tienen de bueno aquí?»'}
     answer: {meaning: '¿Qué tienen de bueno aquí?'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '你们这里 «aquí, en vuestro local»: 这里 va detrás de la persona.'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '好吃的 «algo rico»: con 的, el adjetivo hace de cosa.'}
   - id: x.produce.wo-yao-yi-fen-jiaozi
     added: 2026-11-11
     lang: es
@@ -823,7 +772,9 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «Una de jiaozi.»'}
     answer: {meaning: Una de jiaozi.}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '份 es «ración»: 一份饺子, una de jiaozi.'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '我要 + lo que pides: la forma más simple de pedir.'}
   - id: x.produce.bu-yao-la
     added: 2026-11-11
     lang: es
@@ -834,7 +785,9 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «Sin picante.»'}
     answer: {meaning: Sin picante.}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '不要 + lo que no quieres: así se pide «sin…».'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 'Palabra a palabra: «no quiero picante».'}
   - id: x.produce.zhege-la-ma
     added: 2026-11-11
     lang: es
@@ -845,18 +798,9 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «¿Esto pica?»'}
     answer: {meaning: '¿Esto pica?'}
-    comments: []
-  - id: x.listen.bu-la-fangxin-ba
-    added: 2026-11-11
-    lang: es
-    type: listen
-    sentence: s.bu-la-fangxin-ba
-    targets: [s.bu-la-fangxin-ba]
-    context: [w.bu, w.la, w.fangxin, w.ba.particle]
-    skills: [listening, comprehension]
-    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
-    answer: {meaning: 'No pica, tranquilo.'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '辣 es un adjetivo y va sin 是.'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '吗 al final: ¿esto pica?'}
   - id: x.produce.hai-yao-biede-ma
     added: 2026-11-11
     lang: es
@@ -881,7 +825,9 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «Ah, y otro vaso de agua.»'}
     answer: {meaning: 'Ah, y otro vaso de agua.'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '对了 al principio es «ah, por cierto».'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '再来 «que venga otra vez»: otro vaso.'}
   - id: x.produce.ni-jueding-ba
     added: 2026-11-11
     lang: es
@@ -892,7 +838,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «¡Decide tú!»'}
     answer: {meaning: ¡Decide tú!}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '吧 al final suaviza: «¡decide tú!», como una invitación.'}
   - id: x.produce.na-wo-yao-kele
     added: 2026-11-11
     lang: es
@@ -903,7 +850,9 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «Pues yo quiero una cola.»'}
     answer: {meaning: Pues yo quiero una cola.}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '那 al principio es «pues, entonces».'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '我要 + lo que pides: «yo quiero una cola».'}
   - id: x.produce.zhe-shi-shenme-rou
     added: 2026-11-11
     lang: es
@@ -927,7 +876,9 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «¿Y esto?»'}
     answer: {meaning: '¿Y esto?'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '那 al principio es «entonces, pues».'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '呢 pregunta «¿y…?» sin repetir la pregunta.'}
   - id: x.listen.qing-man-yong
     added: 2026-11-11
     lang: es
@@ -938,7 +889,9 @@ exercises:
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: Que aproveche.}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 'Palabra a palabra: «por favor, coma despacio».'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 'Es el «que aproveche» del camarero al servir.'}
   - id: x.produce.wo-chi-bao-le
     added: 2026-11-11
     lang: es
@@ -949,7 +902,9 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «Estoy lleno.»'}
     answer: {meaning: Estoy lleno.}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '饱 detrás de 吃 dice el resultado: comer hasta estar lleno.'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '了: ya ha pasado, ya estoy lleno.'}
   - id: x.listen.zenmeyang-hai-manyi-ma
     added: 2026-11-11
     lang: es
@@ -960,7 +915,9 @@ exercises:
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: '¿Qué tal? ¿Todo bien?'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '怎么样？ «¿qué tal?», solo, sin nada delante.'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '还 aquí suaviza: «¿está a su gusto?».'}
   - id: x.produce.buhaoyisi-maidan
     added: 2026-11-11
     lang: es
@@ -971,7 +928,9 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «Perdone, ¡la cuenta!»'}
     answer: {meaning: 'Perdone, ¡la cuenta!'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '不好意思 llama la atención con educación: «perdone».'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '买单 solo ya es «¡la cuenta!».'}
   - id: x.listen.haode-mashang-lai
     added: 2026-11-11
     lang: es
@@ -982,7 +941,9 @@ exercises:
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: Enseguida.}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '马上 «enseguida» va delante del verbo: 马上来 «ya voy».'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '好的 es «de acuerdo», más amable que 好 a secas.'}
   - id: x.produce.yigong-duoshao-qian
     added: 2026-11-11
     lang: es
@@ -993,29 +954,9 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «¿Cuánto es en total?»'}
     answer: {meaning: '¿Cuánto es en total?'}
-    comments: []
-  - id: x.listen.yigong-yibai-kuai
-    added: 2026-11-11
-    lang: es
-    type: listen
-    sentence: s.yigong-yibai-kuai
-    targets: [s.yigong-yibai-kuai]
-    context: [w.yigong, w.num.yi, w.bai.hundred, w.kuai]
-    skills: [listening, comprehension]
-    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
-    answer: {meaning: Cien en total.}
-    comments: []
-  - id: x.produce.wo-qingke-kaiwanxiao-de
-    added: 2026-11-11
-    lang: es
-    type: produce
-    sentence: s.wo-qingke-kaiwanxiao-de
-    targets: [s.wo-qingke-kaiwanxiao-de]
-    context: [w.wo, w.qingke, w.kaiwanxiao, w.de]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «¡Invito yo! ¡Es broma!»'}
-    answer: {meaning: ¡Invito yo! ¡Es broma!}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '一共 va delante: «en total, ¿cuánto?».'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '多少钱 pregunta el precio sin verbo.'}
   - id: x.produce.keyi-shuaka-ma
     added: 2026-11-11
     lang: es
@@ -1026,18 +967,9 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «¿Puedo pagar con tarjeta?»'}
     answer: {meaning: '¿Puedo pagar con tarjeta?'}
-    comments: []
-  - id: x.listen.buhaoyisi-women-bu-neng-shuaka
-    added: 2026-11-11
-    lang: es
-    type: listen
-    sentence: s.buhaoyisi-women-bu-neng-shuaka
-    targets: [s.buhaoyisi-women-bu-neng-shuaka]
-    context: [e.buhaoyisi, w.women, w.bu, w.neng, w.shuaka]
-    skills: [listening, comprehension]
-    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
-    answer: {meaning: 'Lo siento, no aceptamos tarjeta.'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '可以…吗？ pide permiso: «¿se puede…?».'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '刷卡: pasar la tarjeta. En China casi todo se paga con el móvil.'}
   - id: x.listen.man-zou
     added: 2026-11-11
     lang: es
@@ -1048,18 +980,9 @@ exercises:
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: ¡Que vaya bien! (al despedir a quien se va)}
-    comments: []
-  - id: x.produce.zhege-fandian-zenmeyang
-    added: 2026-11-11
-    lang: es
-    type: produce
-    sentence: s.zhege-fandian-zenmeyang
-    targets: [s.zhege-fandian-zenmeyang]
-    context: [w.zhe, w.ge, w.fandian, w.zenmeyang]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «¿Qué tal este restaurante?»'}
-    answer: {meaning: '¿Qué tal este restaurante?'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 'Palabra a palabra: «ande despacio».'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 'Se dice al que se va, al despedirle en la puerta.'}
   - id: x.produce.women-yiqi-chi-ba
     added: 2026-11-11
     lang: es
@@ -1070,18 +993,9 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «¡Comamos juntos!»'}
     answer: {meaning: ¡Comamos juntos!}
-    comments: []
-  - id: x.produce.fandian-zai-er-lou
-    added: 2026-11-11
-    lang: es
-    type: produce
-    sentence: s.fandian-zai-er-lou
-    targets: [s.fandian-zai-er-lou]
-    context: [w.fandian, w.zai.at, w.num.er, w.lou]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «El restaurante está en el segundo piso.»'}
-    answer: {meaning: El restaurante está en el segundo piso.}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '一起 va delante del verbo: 一起吃 «comer juntos».'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '吧 al final lo vuelve propuesta: «¡comamos!».'}
   - id: x.charsound.dan
     added: 2026-11-11
     lang: es
@@ -1091,7 +1005,8 @@ exercises:
     prompt: {text: '¿Cómo suena este hanzi? Escribe la sílaba con su tono.', hanzi: 单}
     answer: {typed: dan1, hanzi: 单, pinyin: dān, meaning: 'Sale en 菜单 càidān «carta, menú», 买单 mǎidān «pagar la cuenta; ¡la
         cuenta!».'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '单 es «lista»: 菜单, la lista de platos; 买单, pagar la lista, la cuenta.'}
   - id: x.contrast.fen.cl
     added: 2026-11-11
     lang: es
@@ -1139,7 +1054,9 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «¿Para tomar aquí o para llevar? (lo más natural al pedir)»'}
     answer: {meaning: '¿Para tomar aquí o para llevar? (lo más natural al pedir)'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '还是 es la «o» de las preguntas.'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '带走 «llevarse»: lo más natural al pedir para llevar.'}
   - id: x.nuance.dabao-daizou
     added: '2026-11-23'
     lang: es
@@ -1148,7 +1065,7 @@ exercises:
     reveal: [s.zai-zheli-chi-haishi-daizou, s.keyi-dabao-ma]
     skills: [comprehension, discrimination]
     prompt: {text: '打包 y 带走: ¿cuál vale al pedir y cuál para llevarte lo que sobra?'}
-    answer: {meaning: 'Al pedir valen las dos: 带走 «me lo llevo», 打包 «envuélvamelo». Para lo que sobra, solo 打包.'}
+    answer: {short: 'Al pedir, las dos; para lo que sobra, solo 打包.', meaning: 'Al pedir valen las dos: 带走 «me lo llevo», 打包 «envuélvamelo». Para lo que sobra, solo 打包.'}
     comments: []
   - id: x.nuance.zhao-zhaoqian
     added: '2026-11-23'
@@ -1158,7 +1075,7 @@ exercises:
     reveal: [s.laoban-ni-hai-mei-zhaoqian-ne]
     skills: [comprehension, discrimination]
     prompt: {text: '我找钱 y 他还没找钱: ¿qué hace 找 en cada una?'}
-    answer: {meaning: 'En la primera, «buscar»: busco dinero. En la segunda, 找钱 es «dar el cambio».'}
+    answer: {short: '找: buscar. 找钱: dar el cambio.', meaning: 'En la primera, «buscar»: busco dinero. En la segunda, 找钱 es «dar el cambio».'}
     comments: []
   - id: x.nuance.hai-zai-ye
     added: '2026-11-23'
@@ -1168,7 +1085,7 @@ exercises:
     reveal: [s.wo-hai-yao-yi-bei, s.wo-ye-yao-yi-bei]
     skills: [comprehension, discrimination]
     prompt: {text: '我还要一杯, 再来一杯 y 我也要一杯: ¿qué cambia?'}
-    answer: {meaning: '还要: uno más de lo que ya tienes. 再来: lo mismo otra vez. 也要: tú también, como otro que ya pidió.'}
+    answer: {short: '还: uno más. 再: otra vez. 也: tú también.', meaning: '还要: uno más de lo que ya tienes. 再来: lo mismo otra vez. 也要: tú también, como otro que ya pidió.'}
     comments: []
   - id: x.nuance.ge-fen-jiaozi
     added: '2026-11-23'
@@ -1178,7 +1095,7 @@ exercises:
     reveal: [s.wo-yao-liang-ge-jiaozi, s.wo-yao-liang-fen-jiaozi]
     skills: [comprehension, discrimination]
     prompt: {text: '我要两个饺子 y 我要两份饺子: ¿cuántos jiaozi te traen?'}
-    answer: {meaning: 'Con 个, dos jiaozi sueltos. Con 份, dos raciones, con los que lleve cada una.'}
+    answer: {short: '个: dos jiaozi. 份: dos raciones.', meaning: 'Con 个, dos jiaozi sueltos. Con 份, dos raciones, con los que lleve cada una.'}
     comments: []
   - id: x.dictation.waimai
     added: 2026-11-23
@@ -1244,7 +1161,9 @@ exercises:
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: '¿Ya estás lleno? Si no es bastante, hay más.'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '吃饱了吗？ «¿has comido bastante?»: lo pregunta el anfitrión.'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '不够还有 «si no basta, hay más»: sin «si», el orden lo dice.'}
   - id: x.produce.wo-xiang-dian-waimai
     added: 2026-11-23
     lang: es
@@ -1255,29 +1174,9 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «Quiero pedir comida a domicilio.»'}
     answer: {meaning: Quiero pedir comida a domicilio.}
-    comments: []
-  - id: x.produce.wo-yao-yi-fen-chaofan
-    added: 2026-11-23
-    lang: es
-    type: produce
-    sentence: s.wo-yao-yi-fen-chaofan
-    targets: [s.wo-yao-yi-fen-chaofan]
-    context: [w.wo, w.yao, w.num.yi, w.fen.cl, w.chaofan]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Quiero una de arroz frito.»'}
-    answer: {meaning: Quiero una de arroz frito.}
-    comments: []
-  - id: x.produce.zhege-chaomian-tai-haochi-le
-    added: 2026-11-23
-    lang: es
-    type: produce
-    sentence: s.zhege-chaomian-tai-haochi-le
-    targets: [s.zhege-chaomian-tai-haochi-le]
-    context: [w.zhe, w.ge, w.chaomian, w.tai, w.haochi, w.le]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «¡Estos fideos salteados están buenísimos!»'}
-    answer: {meaning: ¡Estos fideos salteados están buenísimos!}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '点外卖 «pedir comida a domicilio»: 点 es pedir, como en el restaurante.'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '想 + verbo: «quiero, me apetece».'}
   - id: x.produce.na-jiu-zhege-ba
     added: 2026-11-23
     lang: es
@@ -1288,40 +1187,9 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «Pues este, entonces.»'}
     answer: {meaning: 'Pues este, entonces.'}
-    comments: []
-  - id: x.listen.women-yao-san-ge-cai-hai-yao-mifan
-    added: 2026-11-23
-    lang: es
-    type: listen
-    sentence: s.women-yao-san-ge-cai-hai-yao-mifan
-    targets: [s.women-yao-san-ge-cai-hai-yao-mifan]
-    context: [w.women, w.yao, w.num.san, w.ge, w.cai, w.hai.also, w.mifan]
-    skills: [listening, comprehension]
-    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
-    answer: {meaning: 'Queremos tres platos, y también arroz.'}
-    comments: []
-  - id: x.listen.wo-yao-liang-ge-jiaozi
-    added: 2026-11-23
-    lang: es
-    type: listen
-    sentence: s.wo-yao-liang-ge-jiaozi
-    targets: [s.wo-yao-liang-ge-jiaozi]
-    context: [w.wo, w.yao, w.liang, w.ge, w.jiaozi]
-    skills: [listening, comprehension]
-    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
-    answer: {meaning: Quiero dos jiaozi (dos unidades).}
-    comments: []
-  - id: x.listen.wo-yao-liang-fen-jiaozi
-    added: 2026-11-23
-    lang: es
-    type: listen
-    sentence: s.wo-yao-liang-fen-jiaozi
-    targets: [s.wo-yao-liang-fen-jiaozi]
-    context: [w.wo, w.yao, w.liang, w.fen.cl, w.jiaozi]
-    skills: [listening, comprehension]
-    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
-    answer: {meaning: Quiero dos raciones de jiaozi.}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '那就… «pues entonces…»: lo dices al decidirte.'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '吧 suaviza: «este, venga».'}
   - id: x.produce.zai-lai-yidian-shui
     added: 2026-11-23
     lang: es
@@ -1332,29 +1200,9 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «Un poco más de agua, por favor.»'}
     answer: {meaning: 'Un poco más de agua, por favor.'}
-    comments: []
-  - id: x.listen.wo-hai-yao-yi-bei
-    added: 2026-11-23
-    lang: es
-    type: listen
-    sentence: s.wo-hai-yao-yi-bei
-    targets: [s.wo-hai-yao-yi-bei]
-    context: [w.wo, w.hai.also, w.yao, w.num.yi, w.bei.cl]
-    skills: [listening, comprehension]
-    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
-    answer: {meaning: Quiero otro vaso (uno más).}
-    comments: []
-  - id: x.listen.wo-ye-yao-yi-bei
-    added: 2026-11-23
-    lang: es
-    type: listen
-    sentence: s.wo-ye-yao-yi-bei
-    targets: [s.wo-ye-yao-yi-bei]
-    context: [w.wo, w.ye, w.yao, w.num.yi, w.bei.cl]
-    skills: [listening, comprehension]
-    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
-    answer: {meaning: Yo también quiero uno.}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '再来 «que venga otra vez»: más de lo mismo.'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '一点 detrás de 来: «un poco».'}
   - id: x.listen.hai-yao-yidian-ma
     added: 2026-11-23
     lang: es
@@ -1365,7 +1213,8 @@ exercises:
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: '¿Quieres un poco más?'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '还要 «querer más»; 一点 «un poco»: ¿un poco más?'}
   - id: x.dictation.ping.cl
     added: 2026-11-24
     lang: es
@@ -1430,18 +1279,9 @@ exercises:
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: Quiero una botella de cerveza.}
-    comments: []
-  - id: x.produce.wo-yao-yi-ping-pijiu
-    added: 2026-11-24
-    lang: es
-    type: produce
-    sentence: s.wo-yao-yi-ping-pijiu
-    targets: [s.wo-yao-yi-ping-pijiu]
-    context: [w.wo, w.yao, w.num.yi, w.ping.cl, w.pijiu]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Quiero una botella de cerveza.»'}
-    answer: {meaning: Quiero una botella de cerveza.}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '瓶 es el clasificador de la botella: 一瓶啤酒.'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '我要 + cantidad + cosa: así se pide.'}
   - id: x.listen.wo-yao-yi-wan-miantiao
     added: 2026-11-24
     lang: es
@@ -1452,18 +1292,9 @@ exercises:
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: Quiero un cuenco de fideos.}
-    comments: []
-  - id: x.produce.wo-yao-yi-wan-miantiao
-    added: 2026-11-24
-    lang: es
-    type: produce
-    sentence: s.wo-yao-yi-wan-miantiao
-    targets: [s.wo-yao-yi-wan-miantiao]
-    context: [w.wo, w.yao, w.num.yi, w.wan.cl, w.miantiao]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Quiero un cuenco de fideos.»'}
-    answer: {meaning: Quiero un cuenco de fideos.}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '碗 es el clasificador del cuenco: 一碗面条.'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '我要 + cantidad + cosa: así se pide.'}
   - id: x.listen.xiaci-zai-lai
     added: 2026-11-24
     lang: es
@@ -1474,7 +1305,9 @@ exercises:
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: Vuelva otra vez.}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '下次 «la próxima vez» va delante.'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '再 «otra vez», para lo que aún no ha pasado.'}
   - id: x.produce.xiaci-zai-lai
     added: 2026-11-24
     lang: es
@@ -1485,7 +1318,9 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «Vuelva otra vez.»'}
     answer: {meaning: Vuelva otra vez.}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '下次 «la próxima vez» va delante.'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '再 «otra vez», para lo que aún no ha pasado.'}
   - id: x.nuance.hai-yao-biede
     added: '2026-12-01'
     lang: es
@@ -1494,7 +1329,7 @@ exercises:
     reveal: [s.hai-yao-biede-ma, s.ni-yao-biede-ma, s.hai-yao-ma]
     skills: [comprehension, discrimination]
     prompt: {text: '还要别的吗？, 你要别的吗？ y 还要吗？: ¿qué te preguntan?'}
-    answer: {meaning: '还要别的吗: ¿algo más? 要别的吗: ¿otra cosa? 还要吗: ¿más de lo mismo?'}
+    answer: {short: '¿Algo más? / ¿Otra cosa? / ¿Más de lo mismo?', meaning: '还要别的吗: ¿algo más? 要别的吗: ¿otra cosa? 还要吗: ¿más de lo mismo?'}
     comments:
     - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '还 añade: además de lo que ya llevas.'}
     - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '别的 es «otra cosa», distinta de esta.'}
@@ -1506,7 +1341,7 @@ exercises:
     reveal: [s.wo-yao-yi-pan-jiaozi, s.wo-yao-yi-ge-baozi]
     skills: [comprehension, discrimination]
     prompt: {text: '一个饺子 y 一盘饺子: ¿qué te traen?'}
-    answer: {meaning: 'Con 个, un jiaozi suelto. Con 盘, un plato lleno.'}
+    answer: {short: '个: uno suelto. 盘: un plato lleno.', meaning: 'Con 个, un jiaozi suelto. Con 盘, un plato lleno.'}
     comments:
     - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '杯, 碗 y 盘 cuentan lo que cabe en el recipiente; 个 cuenta piezas.'}
     - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '份 es una ración, venga en plato o en cuenco: 一份饺子.'}
@@ -1584,7 +1419,9 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «Ponme un poquito de agua.»'}
     answer: {meaning: Ponme un poquito de agua.}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '来 al pedir es «póngame».'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '一点点 es menos que 一点: un poquito.'}
   - id: x.produce.zai-lai-dian-shui
     added: 2026-12-01
     lang: es
@@ -1595,7 +1432,9 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «Ponme un poco más de agua.»'}
     answer: {meaning: Ponme un poco más de agua.}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '再来 «otra vez»: más de lo mismo.'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '点 es 一点 sin el 一: un poco.'}
   - id: x.produce.shao-dao-yidian-shui
     added: 2026-12-01
     lang: es
@@ -1606,7 +1445,9 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «Echa un poco menos de agua.»'}
     answer: {meaning: Echa un poco menos de agua.}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '少 delante del verbo: «echa menos».'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '倒 dào aquí es «echar (un líquido)».'}
   - id: x.produce.gei-wo-dao-dian-shui
     added: 2026-12-01
     lang: es
@@ -1617,7 +1458,9 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «Échame un poco de agua.»'}
     answer: {meaning: Échame un poco de agua.}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '给我 «a mí» va delante del verbo: 给我倒 «échame».'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '点 es 一点 sin el 一.'}
   - id: x.produce.zai-gei-wo-na-ge-beizi-ba
     added: 2026-12-01
     lang: es
@@ -1628,7 +1471,9 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «Tráeme otro vaso, por favor.»'}
     answer: {meaning: 'Tráeme otro vaso, por favor.'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '拿个杯子: hablando rápido, 一个 pierde el 一.'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '再 «otra vez»: un vaso más.'}
   - id: x.produce.hai-yao-ma
     added: 2026-12-01
     lang: es
@@ -1639,7 +1484,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «¿Quieres más?»'}
     answer: {meaning: '¿Quieres más?'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '还要 «querer más» de lo mismo, sin decir qué.'}
   - id: x.produce.xiaci-wo-maidan
     added: 2026-12-01
     lang: es
@@ -1650,7 +1496,9 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «La próxima vez pago yo.»'}
     answer: {meaning: La próxima vez pago yo.}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '下次 va delante: «la próxima vez, pago yo».'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '买单 con persona delante es «pagar (yo)».'}
   - id: x.contrast.pan.cl
     added: '2026-12-01'
     lang: es

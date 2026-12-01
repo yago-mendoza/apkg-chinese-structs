@@ -14,7 +14,7 @@ entries:
     contrast: {right: s.ta-hen-gao, wrong: '他是高。', why: {es: '«Es alto» lleva «es» en español; en chino el adjetivo no lleva 是, sino 很.', en: '"He is tall": a Chinese adjective takes 很, not 是.'}}
     source: {origin: review, batch: 002-2026-09-29-clima-apellidos-y-caracteres, date: '2026-09-29'}
     comments:
-      - {by: agent, kind: note, private: false, date: '2026-09-29', text: 'Tu error típico: 他是高 no se dice; 他很高.'}
+      - {by: agent, kind: note, private: false, date: '2026-09-29', text: 'Error típico al empezar: 他是高 no se dice; se dice 他很高.'}
   - id: st.bu-adj
     kind: structure
     use: say
@@ -24,7 +24,8 @@ entries:
     examples: [s.ta-bu-gao, s.tianqi-bu-leng, s.ta-bu-piaoliang]
     contrast: {right: s.ta-bu-gao, wrong: '他不是高。', why: {es: '«No es alto»: el adjetivo se niega con 不 solo, sin 是.', en: '"He is not tall": the adjective is negated with 不 alone, no 是.'}}
     source: {origin: review, batch: 002-2026-09-29-clima-apellidos-y-caracteres, date: '2026-09-29'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '不 ocupa el sitio de 很: 他很高, 他不高.'}
   - id: st.adj-ma
     kind: structure
     use: say
@@ -34,7 +35,8 @@ entries:
     examples: [s.tianqi-leng-ma, s.ta-piaoliang-ma]
     contrast: {right: s.tianqi-leng-ma, wrong: '天气是冷吗？', why: {es: 'Tampoco en la pregunta lleva 是: el adjetivo solo y 吗.', en: 'No 是 in the question either: the bare adjective and 吗.'}}
     source: {origin: review, batch: 002-2026-09-29-clima-apellidos-y-caracteres, date: '2026-09-29'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '吗 al final convierte la frase en pregunta sin cambiar el orden: 天气冷吗？ «¿hace frío?».'}
   - id: st.adj-bu-adj
     kind: structure
     use: say
@@ -44,7 +46,8 @@ entries:
     examples: [s.ta-piaoliang-bu-piaoliang]
     contrast: {right: s.ta-piaoliang-bu-piaoliang, wrong: '她漂亮不漂亮吗？', why: {es: '漂亮不漂亮 ya es la pregunta; con 吗 sobra.', en: '漂亮不漂亮 is already the question; 吗 is one too many.'}}
     source: {origin: review, batch: 002-2026-09-29-clima-apellidos-y-caracteres, date: '2026-09-29'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: 'Se pregunta ofreciendo el sí y el no a la vez, como en 是不是 o 好不好.'}
   - id: st.tai-adj-le
     kind: structure
     use: say
@@ -54,7 +57,8 @@ entries:
     examples: [s.tai-hao-le]
     contrast: {right: s.tai-hao-le, wrong: '太好！', why: {es: 'Para exclamar, 太 pide 了 al final: 太好了！', en: 'To exclaim, 太 needs 了 at the end: 太好了！'}}
     source: {origin: review, batch: 002-2026-09-29-clima-apellidos-y-caracteres, date: '2026-09-29'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '太…了 es una exclamación: 太好了 «¡genial!», 太贵了 «¡qué caro!».'}
   - id: st.ye-hen-adj
     kind: structure
     use: say
@@ -64,7 +68,8 @@ entries:
     examples: [s.wo-ye-hen-hao]
     contrast: {right: s.wo-ye-hen-hao, wrong: '也我很好。', why: {es: '«También yo»: 也 no va delante del sujeto, sino detrás, antes de 很.', en: '"Also I": 也 goes after the subject, before 很, never before it.'}}
     source: {origin: review, batch: 002-2026-09-29-clima-apellidos-y-caracteres, date: '2026-09-29'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '也 y 都 van siempre detrás del sujeto: 我也很好, 我们都很好.'}
   - id: st.shi-n
     kind: structure
     use: say
@@ -74,7 +79,8 @@ entries:
     examples: [s.wo-shi-gongchengshi, s.women-shi-pengyou, s.zhe-shi-wode-shouji]
     contrast: {right: s.wo-shi-gongchengshi, wrong: '我工程师。', why: {es: 'Entre dos nombres sí hace falta 是. Lo que va sin 是 es el adjetivo.', en: 'Between two nouns 是 is needed. Only adjectives go without it.'}}
     source: {origin: review, batch: 002-2026-09-29-clima-apellidos-y-caracteres, date: '2026-09-29'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '是 dice qué o quién es algo: 我是工程师, 这是我的手机. Para describir, el adjetivo va sin él.'}
   - id: st.bu-shi-n
     kind: structure
     use: say
@@ -84,7 +90,8 @@ entries:
     examples: [s.wo-bu-shi-xuesheng]
     contrast: {right: s.wo-bu-shi-xuesheng, wrong: '我是不学生，我是老师。', why: {es: '不 va delante de 是, no detrás: 不是 «no es».', en: '不 goes before 是, not after: 不是.'}}
     source: {origin: review, batch: 002-2026-09-29-clima-apellidos-y-caracteres, date: '2026-09-29'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '不 va siempre delante de lo que niega: 不是, 不好, 不去.'}
   - id: st.shi-ren
     kind: structure
     use: say
@@ -94,7 +101,8 @@ entries:
     examples: [s.wo-shi-xibanyaren]
     contrast: {right: s.wo-shi-xibanyaren, wrong: '我是西班牙。', why: {es: '西班牙 es el país; la persona es 西班牙人.', en: '西班牙 is the country; the person is 西班牙人.'}}
     source: {origin: review, batch: 002-2026-09-29-clima-apellidos-y-caracteres, date: '2026-09-29'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: 'País + 人 es la persona: 中国人, 西班牙人.'}
   - id: st.de-n
     kind: structure
     use: say
@@ -104,17 +112,19 @@ entries:
     examples: [s.zhe-shi-wode-shouji]
     contrast: {right: s.zhe-shi-wode-shouji, wrong: '这是手机我的。', why: {es: 'El poseedor va delante, con 的: 我的手机. Nunca «el móvil mío».', en: 'The owner comes first, with 的: 我的手机, never "the phone of mine".'}}
     source: {origin: review, batch: 002-2026-09-29-clima-apellidos-y-caracteres, date: '2026-09-29'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: 'Con la familia y la gente cercana, 的 se suele quitar: 我妈妈, 我朋友.'}
   - id: st.jiao
     kind: structure
     use: say
     pattern: '{S} + 叫 + {Nombre}'
     refs: [w.jiao]
     meaning: {es: 'Decir cómo se llama alguien.', en: 'Saying what someone is called.'}
-    examples: [s.wo-jiao-mengyichen]
-    contrast: {right: s.wo-jiao-mengyichen, wrong: '我是叫孟逸辰。', why: {es: '叫 ya es el verbo, «llamarse»: no lleva 是.', en: '叫 is already the verb, "to be called": no 是.'}}
+    examples: [s.wo-jiao-dawei, s.wo-jiao-mengyichen]
+    contrast: {right: s.wo-jiao-dawei, wrong: '我是叫大卫。', why: {es: '叫 ya es el verbo, «llamarse»: no lleva 是.', en: '叫 is already the verb, "to be called": no 是.'}}
     source: {origin: review, batch: 002-2026-09-29-clima-apellidos-y-caracteres, date: '2026-09-29'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '叫 es el verbo «llamarse» y el nombre va detrás. Para preguntarlo: 你叫什么名字？ «¿cómo te llamas?».'}
   - id: st.xing
     kind: structure
     use: say
@@ -122,9 +132,10 @@ entries:
     refs: [w.xing]
     meaning: {es: 'Decir el apellido.', en: 'Saying your surname.'}
     examples: [s.wo-xing-meng]
-    contrast: {right: s.wo-xing-meng, wrong: '我的姓孟。', why: {es: '姓 es aquí el verbo «apellidarse»: 我姓孟. «Mi apellido Mèng» se queda sin verbo.', en: '姓 is the verb here, "to be surnamed": 我姓孟. "My surname Meng" has no verb.'}}
+    contrast: {right: s.wo-xing-meng, wrong: '我的姓王。', why: {es: '姓 es aquí el verbo «apellidarse»: 我姓王. «Mi apellido Wáng» se queda sin verbo.', en: '姓 is the verb here, "to be surnamed": 我姓王. "My surname Wang" has no verb.'}}
     source: {origin: review, batch: 002-2026-09-29-clima-apellidos-y-caracteres, date: '2026-09-29'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: 'Para preguntar el apellido con respeto, 您贵姓？ Se contesta con 我姓….'}
   - id: st.laizi
     kind: structure
     use: say
@@ -134,7 +145,8 @@ entries:
     examples: [s.wo-laizi-xibanya]
     contrast: {right: s.wo-laizi-xibanya, wrong: '我来从西班牙。', why: {es: '«Vengo de España» calcado: el origen va delante del verbo (我从西班牙来, con 从 cóng [HSK 1] «desde») o detrás de 来自.', en: '"I come from Spain" copied word by word: the origin goes before the verb (我从西班牙来) or after 来自.'}}
     source: {origin: review, batch: 002-2026-09-29-clima-apellidos-y-caracteres, date: '2026-09-29'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '来自 suena algo formal. Al hablar se oye mucho 我是西班牙人 o 我从西班牙来.'}
   - id: st.ne
     kind: structure
     use: say
@@ -144,7 +156,8 @@ entries:
     examples: [s.wo-hen-hao-ni-ne]
     contrast: {right: s.wo-hen-hao-ni-ne, wrong: '我很好，和你？', why: {es: '«¿Y tú?» no se dice con 和: la pregunta se devuelve con 你呢？', en: '"And you?" is not 和: you return the question with 你呢？'}}
     source: {origin: review, batch: 002-2026-09-29-clima-apellidos-y-caracteres, date: '2026-09-29'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '呢 devuelve la pregunta sin repetirla. Con un nombre solo pregunta dónde está: 妈妈呢？ «¿y mamá?».'}
   - id: st.dou-v
     kind: structure
     use: say
@@ -154,7 +167,8 @@ entries:
     examples: [s.women-dou-shi-xuesheng, s.women-dou-xihuan-da-lanqiu, s.dajia-dou-lai-le]
     contrast: {right: s.women-dou-shi-xuesheng, wrong: '都我们是学生。', why: {es: '«Todos nosotros»: 都 va detrás del sujeto, delante del verbo.', en: '"All of us": 都 goes after the subject, before the verb.'}}
     source: {origin: review, batch: 002-2026-09-29-clima-apellidos-y-caracteres, date: '2026-09-29'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '都 resume a todos los que van delante: 我们都…, 大家都….'}
   - id: st.qing-v
     kind: structure
     use: say
@@ -164,7 +178,8 @@ entries:
     examples: [s.qing-he-kafei]
     contrast: {right: s.qing-he-kafei, wrong: '喝咖啡请。', why: {es: '«…, por favor» al final es un calco: 请 va delante del verbo.', en: '"..., please" at the end is a calque: 请 goes before the verb.'}}
     source: {origin: review, batch: 002-2026-09-29-clima-apellidos-y-caracteres, date: '2026-09-29'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '请 va delante y la petición detrás: 请坐, 请进, 请喝咖啡.'}
   - id: st.xiang-v
     kind: structure
     use: say
@@ -174,7 +189,8 @@ entries:
     examples: [s.wo-xiang-mai-dongxi, s.wo-xiang-qu-shangdian]
     contrast: {right: s.wo-xiang-mai-dongxi, wrong: '我有想买东西。', why: {es: '«Tengo ganas de…»: las ganas son 想 solo, sin 有.', en: '"I have the wish to...": the wish is just 想, no 有.'}}
     source: {origin: review, batch: 002-2026-09-29-clima-apellidos-y-caracteres, date: '2026-09-29'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '想 + verbo es tener ganas de hacer algo. 想 + persona es echarla de menos.'}
   - id: st.yao-n
     kind: structure
     use: say
@@ -184,7 +200,8 @@ entries:
     examples: [s.wo-yao-shui, s.wo-yao-niurou]
     contrast: {right: s.wo-yao-shui, wrong: '我想水。', why: {es: '想 delante de un nombre es «echar de menos» (我想你 «te echo de menos»); para pedir una cosa, 要.', en: '想 before a noun means "to miss" (我想你); to ask for a thing, 要.'}}
     source: {origin: review, batch: 002-2026-09-29-clima-apellidos-y-caracteres, date: '2026-09-29'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '要 + cosa es lo de pedir en una tienda o un bar. Más suave, 我想要….'}
   - id: st.xihuan-v
     kind: structure
     use: say
@@ -194,7 +211,8 @@ entries:
     examples: [s.wo-xihuan-he-kafei, s.wo-xihuan-kan-shu]
     contrast: {right: s.wo-xihuan-he-kafei, wrong: '喝咖啡喜欢我。', why: {es: 'En español la cosa es el sujeto («me gusta tomar café»); en chino el sujeto es quien disfruta: 我喜欢….', en: 'In Spanish the thing is the subject; in Chinese the subject is who enjoys it: 我喜欢….'}}
     source: {origin: review, batch: 002-2026-09-29-clima-apellidos-y-caracteres, date: '2026-09-29'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '喜欢 admite detrás una cosa o una acción: 我喜欢咖啡, 我喜欢喝咖啡.'}
   - id: st.zai-v
     kind: structure
     use: say
@@ -224,7 +242,8 @@ entries:
     examples: [s.wo-you-san-ge-pengyou, s.tamen-you-liang-ge-haizi]
     contrast: {right: s.wo-you-san-ge-pengyou, wrong: '我有三朋友。', why: {es: 'Entre el número y la cosa va el clasificador: 三个朋友. Sin él se entiende, pero suena como «tengo tres amigo».', en: 'A measure word goes between number and noun: 三个朋友. Without it, it sounds like "I have three friend".'}}
     source: {origin: review, batch: 002-2026-09-29-clima-apellidos-y-caracteres, date: '2026-09-29'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '«Dos» delante del clasificador es 两: 两个人. 二 es para contar y para las cifras.'}
   - id: st.zai-nar
     kind: structure
     use: say
@@ -234,7 +253,8 @@ entries:
     examples: [s.shangdian-zai-nar]
     contrast: {right: s.shangdian-zai-nar, wrong: '哪里在商店？', why: {es: '«¿Dónde está la tienda?» con el orden del español: en chino va primero lo que buscas, y 哪里 al final, en el sitio de la respuesta.', en: 'Spanish word order: in Chinese, what you look for comes first and 哪里 last, where the answer would go.'}}
     source: {origin: review, batch: 002-2026-09-29-clima-apellidos-y-caracteres, date: '2026-09-29'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '哪里 va en el sitio de la respuesta: 商店在哪里？ 商店在那里.'}
   - id: st.n-he-n
     kind: structure
     use: say
@@ -244,7 +264,8 @@ entries:
     examples: [s.wo-xihuan-kafei-he-qiaokeli]
     contrast: {right: s.wo-xihuan-kafei-he-qiaokeli, wrong: '我喜欢咖啡和我喜欢巧克力。', why: {es: '和 une nombres, no frases: 我喜欢咖啡和巧克力. Para dos frases o dos adjetivos se usa otra cosa: 他很高，也很帅.', en: '和 joins nouns, not clauses: 我喜欢咖啡和巧克力. Two clauses or adjectives take something else: 他很高，也很帅.'}}
     source: {origin: inbox, batch: 003-2026-10-01-comer-dinero-y-contrastes, file: sin-fecha_pegado-en-el-chat.md, date: '2026-10-01'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '和 solo entre nombres: 我和你, 咖啡和茶. Para «y además», 也: 他很高，也很帅.'}
   - id: st.stpvo
     kind: structure
     use: say
@@ -254,7 +275,8 @@ entries:
     examples: [s.wo-zuotian-zai-jia-kan-shu]
     contrast: {right: s.wo-zuotian-zai-jia-kan-shu, wrong: '我在家看书昨天。', why: {es: 'El cuándo no va al final, como en español o en inglés: va pronto, detrás del sujeto (o delante, para destacarlo: 昨天我在家看书).', en: 'Time does not go at the end: it comes early, after the subject (or first, for emphasis).'}}
     source: {origin: inbox, batch: 003-2026-10-01-comer-dinero-y-contrastes, file: sin-fecha_pegado-en-el-chat-2.md, date: '2026-10-01'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: 'Primero cuándo, luego dónde y al final la acción: 我昨天在家看书.'}
   - id: st.mei-v
     kind: structure
     use: say
@@ -264,7 +286,8 @@ entries:
     examples: [s.wo-mei-chifan]
     contrast: {right: s.wo-mei-chifan, wrong: '我没吃饭了。', why: {es: '没 ya dice que no pasó; no lleva 了. Con 了 y sin 没 es lo contrario: 我吃饭了 «ya he comido».', en: '没 already says it did not happen; no 了. With 了 and no 没 it means the opposite.'}}
     source: {origin: inbox, batch: 003-2026-10-01-comer-dinero-y-contrastes, file: sin-fecha_pegado-en-el-chat-2.md, date: '2026-10-01'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '不 niega lo que haces o harás; 没, lo que no pasó: 我不吃, 我没吃.'}
   - id: st.v-guo
     kind: structure
     use: say
@@ -274,7 +297,8 @@ entries:
     examples: [s.wo-qu-guo-beijing, s.ni-kan-guo-zhege-dianying-ma]
     contrast: {right: s.wo-qu-guo-beijing, wrong: '我在过北京。', why: {es: '«He estado en Pekín» no se dice con 在: es 去过, «haber ido».', en: '"I have been to Beijing" is not 在: it is 去过, "have gone".'}}
     source: {origin: inbox, batch: 003-2026-10-01-comer-dinero-y-contrastes, file: sin-fecha_pegado-en-el-chat-2.md, date: '2026-10-01'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '过 cuenta una experiencia, «alguna vez». Negada: 我没去过北京.'}
   - id: st.bi
     kind: structure
     use: say
@@ -284,7 +308,8 @@ entries:
     examples: [s.ta-bi-wo-gao]
     contrast: {right: s.ta-bi-wo-gao, wrong: '他比我很高。', why: {es: 'Con 比 el adjetivo va solo, sin 很.', en: 'With 比 the adjective stands alone, no 很.'}}
     source: {origin: inbox, batch: 003-2026-10-01-comer-dinero-y-contrastes, file: sin-fecha_pegado-en-el-chat-2.md, date: '2026-10-01'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: 'Cuánto más, al final: 他比我高一点 «un poco más alto que yo».'}
   - id: st.zui
     kind: structure
     use: say
@@ -294,7 +319,8 @@ entries:
     examples: [s.wo-zui-xihuan-zhongguo-cai]
     contrast: {right: s.wo-zui-xihuan-zhongguo-cai, wrong: '我喜欢中国菜最。', why: {es: '最 va delante del verbo, no al final como «most» o «lo que más».', en: '最 goes before the verb, not at the end like "most".'}}
     source: {origin: inbox, batch: 003-2026-10-01-comer-dinero-y-contrastes, file: sin-fecha_pegado-en-el-chat-2.md, date: '2026-10-01'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '最 va delante de un verbo o de un adjetivo: 最喜欢, 最好.'}
   - id: st.suiran-danshi
     kind: structure
     use: say
@@ -304,7 +330,8 @@ entries:
     examples: [s.suiran-hen-lei-danshi]
     contrast: {right: s.suiran-hen-lei-danshi, wrong: '虽然很累，我很高兴。', why: {es: 'Calcado del español («aunque estoy cansado, estoy contento»): en chino la segunda parte lleva 但是.', en: 'Copied from Spanish or English: in Chinese the second half takes 但是.'}}
     source: {origin: inbox, batch: 003-2026-10-01-comer-dinero-y-contrastes, file: sin-fecha_pegado-en-el-chat-2.md, date: '2026-10-01'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: 'Al hablar, 虽然 se puede quitar; 但是 se queda: 很累，但是很高兴.'}
   - id: st.you-adj-you-adj
     kind: structure
     use: say
@@ -314,7 +341,8 @@ entries:
     examples: [s.ta-you-gao-you-piaoliang]
     contrast: {right: s.ta-you-gao-you-piaoliang, wrong: '她很高和很漂亮。', why: {es: '和 no une adjetivos, solo nombres. Para «alta y guapa», 又高又漂亮.', en: '和 does not join adjectives, only nouns.'}}
     source: {origin: inbox, batch: 003-2026-10-01-comer-dinero-y-contrastes, file: sin-fecha_pegado-en-el-chat-2.md, date: '2026-10-01'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '又…又 junta dos cualidades del mismo lado: las dos buenas o las dos malas.'}
   - id: st.yibian
     kind: structure
     use: say
@@ -324,7 +352,8 @@ entries:
     examples: [s.wo-yibian-chifan-yibian-kan-shouji, s.ta-yibian-chi-yibian-shuo]
     contrast: {right: s.wo-yibian-kanshu-yibian-hecha, wrong: '我在看书和喝茶。', why: {es: '和 no une acciones. Para «leo y tomo té a la vez», 一边看书一边喝茶.', en: '和 does not join actions; use 一边…一边….'}}
     source: {origin: inbox, batch: 003-2026-10-01-comer-dinero-y-contrastes, file: sin-fecha_pegado-en-el-chat-2.md, date: '2026-10-01'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: 'Dos acciones a la vez, cada una con su 一边 delante.'}
   - id: st.hui-v
     kind: structure
     use: say
@@ -334,7 +363,8 @@ entries:
     examples: [s.wo-hui-shuo-zhongwen, s.mingtian-hui-xiayu]
     contrast: {right: s.wo-hui-shuo-zhongwen, wrong: '我知道说中文。', why: {es: '«Sé hablar chino»: saber hacer algo es 会. 知道 es saber un dato.', en: '"I can speak Chinese": a skill is 会; 知道 is knowing a fact.'}}
     source: {origin: inbox, batch: 003-2026-10-01-comer-dinero-y-contrastes, file: sin-fecha_pegado-en-el-chat-2.md, date: '2026-10-01'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '会 es lo aprendido: 我会游泳. 能 es poder en ese momento: 我今天不能去.'}
   - id: st.bie-v
     kind: structure
     use: say
@@ -344,7 +374,8 @@ entries:
     examples: [s.bie-kan-wo]
     contrast: {right: s.bie-kan-wo, wrong: '不看我！', why: {es: 'Para prohibir, 别. 不看我 no es una orden: dice que alguien no me mira.', en: 'To forbid, 别. 不看我 is a statement, not an order.'}}
     source: {origin: inbox, batch: 003-2026-10-01-comer-dinero-y-contrastes, file: sin-fecha_pegado-en-el-chat-2.md, date: '2026-10-01'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '别 + verbo es «no hagas»: 别走 «no te vayas». 不要 + verbo dice lo mismo.'}
   - id: st.action-chain
     kind: structure
     use: say
@@ -354,7 +385,8 @@ entries:
     examples: [s.wo-zuo-feiji-qu-zhongguo]
     contrast: {right: s.wo-zuo-feiji-qu-zhongguo, wrong: '我去中国坐飞机。', why: {es: 'Primero cómo (坐飞机), luego adónde (去中国). Al revés dice «voy a China a coger un avión».', en: 'First how, then where. The other way round means "I go to China to take a plane".'}}
     source: {origin: inbox, batch: 003-2026-10-01-comer-dinero-y-contrastes, file: sin-fecha_pegado-en-el-chat-2.md, date: '2026-10-01'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: 'El chino cuenta en el orden en que pasa: primero subes al avión, luego llegas.'}
   - id: st.shi-bu-shi
     kind: structure
     use: say
@@ -364,7 +396,8 @@ entries:
     examples: [s.ta-shi-bu-shi-chenglong]
     contrast: {right: s.ta-shi-bu-shi-chenglong, wrong: '他是不是成龙吗？', why: {es: '是不是 ya es la pregunta; con 吗 sobra.', en: '是不是 is already the question; 吗 is one too many.'}}
     source: {origin: class, batch: 004-2026-10-02-ser-nombres-y-describir, file: diapositivas 2026-09-29, date: '2026-09-29'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: 'El 不 del medio va átono: shì bu shì. Igual con otros verbos: 去不去, 好不好.'}
   - id: st.age-no-shi
     kind: structure
     use: say
@@ -385,7 +418,8 @@ entries:
     examples: [s.ni-deng-yixia, s.wo-xiang-wen-yixia, s.qing-ni-kan-yixia, s.women-xiuxi-yixia-ba, s.wo-keyi-shi-yixia-ma]
     contrast: {right: s.ni-deng-yixia, wrong: '你等一点。', why: {es: '«Un poco» de una acción es 一下, detrás del verbo. 一点 es «un poco» de una cantidad (多一点 «un poco más»), y no va detrás de 等.', en: 'A little of an action is 一下 after the verb; 一点 is a little of an amount.'}}
     source: {origin: inbox, batch: 008-2026-10-08-pedir-ayuda-lugares-y-finales, file: review-007-2026-10-07-fechas-ordinales-y-clasificadores.md, date: '2026-10-08'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '一下 suaviza la petición: 等一下, 看一下. Sin él suena más seco.'}
   - id: st.meiyou-n
     kind: structure
     use: say
@@ -406,7 +440,8 @@ entries:
     examples: [s.ni-lai-de-hen-zao, s.ni-shuo-de-hen-hao, s.ta-pao-de-hen-kuai, s.ni-xie-de-hen-hao, s.ni-zuo-de-hen-hao, s.ta-chang-de-hen-hao]
     contrast: {right: s.ni-lai-de-hen-zao, wrong: 你很早来。, why: {es: 'Para valorar cómo salió la acción, el verbo va primero y 得 lo une con cómo: 你来得很早.', en: 'To assess how an action went, the verb comes first and 得 links it to how: 你来得很早.'}}
     source: {origin: inbox, batch: 010-2026-10-11-construir-numeros-y-movimiento, file: review-009-2026-10-10-situaciones-huecos-y-contrastes.md, date: '2026-10-11'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '得 va justo detrás del verbo, y después cómo salió: 说得很好, 跑得很快.'}
   - id: st.adj-de-n
     kind: structure
     use: say
@@ -416,7 +451,8 @@ entries:
     examples: [s.zhe-shi-yi-zhi-piaoliang-de-mao]
     contrast: {right: s.zhe-shi-yi-zhi-piaoliang-de-mao, wrong: 这是一只漂亮猫。, why: {es: '漂亮 tiene dos sílabas: delante de 猫 pide 的. 小猫 o 大猫 van sin él.', en: '漂亮 has two syllables, so it needs 的 before 猫; 小猫 does not.'}}
     source: {origin: inbox, batch: 010-2026-10-11-construir-numeros-y-movimiento, file: review-009-2026-10-10-situaciones-huecos-y-contrastes.md, date: '2026-10-11'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: 'Con un adjetivo de una sílaba el 的 suele sobrar: 小猫, 好人. Con dos sílabas se pone: 漂亮的猫.'}
   - id: st.time-qian
     kind: structure
     use: say
@@ -426,7 +462,8 @@ entries:
     examples: [s.wo-liang-tian-qian-qu-le-shangdian]
     contrast: {right: s.wo-liang-tian-qian-qu-le-shangdian, wrong: 我去了商店两天前。, why: {es: '«Hace dos días» va delante del verbo, no al final como en español: 我两天前去了商店.', en: '«Two days ago» goes before the verb, not at the end: 我两天前去了商店.'}}
     source: {origin: inbox, batch: 010-2026-10-11-construir-numeros-y-movimiento, file: review-009-2026-10-10-situaciones-huecos-y-contrastes.md, date: '2026-10-11'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '前 detrás de un tiempo es «hace»: 两天前, 三年前. Va delante del verbo, como todo cuándo.'}
   - id: st.num-jin-n
     kind: structure
     use: say
@@ -436,7 +473,8 @@ entries:
     examples: [s.wo-yao-san-jin-pingguo, s.wo-yao-yi-jin-pingguo]
     contrast: {right: s.wo-yao-yi-jin-pingguo, wrong: '我要一个斤苹果。', why: {es: '斤 ya es la medida: va en el sitio de 个, nunca los dos juntos.', en: '斤 is already the measure word: it takes the place of 个, never both.'}}
     source: {origin: review, batch: 013-2026-10-23-pagar-opinar-y-contrastes, file: review-012-2026-10-19-querer-poder-y-matices.md, date: '2026-10-21'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '斤 es medio kilo, el peso del mercado chino. Ocupa el sitio del clasificador.'}
   - id: st.lugar-you-n
     kind: structure
     use: say
@@ -446,7 +484,8 @@ entries:
     examples: [s.shangdian-you-shui-ma, s.fandian-you-yu-ma]
     contrast: {right: s.shangdian-you-shui-ma, wrong: '商店是水吗？', why: {es: '«Hay» es 有. 是 iguala dos cosas: 商店是水吗 preguntaría si la tienda es agua.', en: '"There is" is 有. 是 equates two things.'}}
     source: {origin: review, batch: 013-2026-10-23-pagar-opinar-y-contrastes, file: review-012-2026-10-19-querer-poder-y-matices.md, date: '2026-10-21'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: 'Para preguntar si hay algo: sitio + 有 + cosa + 吗: 商店有水吗？ «¿hay agua en la tienda?».'}
   - id: st.v-de-bu-adj
     kind: structure
     use: say
@@ -456,7 +495,8 @@ entries:
     examples: [s.ni-shuo-de-bu-dui]
     contrast: {right: s.ni-shuo-de-bu-dui, wrong: '你说不是对。', why: {es: 'Para valorar lo que alguien dice va 得; y 不对 ya es «incorrecto», sin 是.', en: 'To judge what someone says, use 得; and 不对 already means "wrong", no 是.'}}
     source: {origin: review, batch: 013-2026-10-23-pagar-opinar-y-contrastes, file: review-012-2026-10-19-querer-poder-y-matices.md, date: '2026-10-20'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: 'Para negar cómo salió, el 不 va detrás de 得: 说得不对, 做得不好.'}
   - id: st.cong-dao
     kind: structure
     use: say
@@ -466,7 +506,8 @@ entries:
     examples: [s.wo-cong-jiu-dian-gongzuo-dao-wu-dian]
     contrast: {right: s.wo-cong-jiu-dian-gongzuo-dao-wu-dian, wrong: '我工作从九点到五点。', why: {es: 'En chino, desde cuándo va delante del verbo: 从九点工作, y el hasta cuándo, detrás: 工作到五点.', en: 'The starting point goes before the verb: 从九点工作; the end point after it: 工作到五点.'}}
     source: {origin: review, batch: 014-2026-10-26-duplicados-diagramas-y-recuadros, file: review-013-2026-10-23-pagar-opinar-y-contrastes.md, date: '2026-10-26'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '从 marca de dónde se parte y 到 adónde se llega; vale para horas y para sitios: 从北京到上海.'}
   - id: st.hai-mei-v
     kind: structure
     use: say
@@ -499,7 +540,7 @@ entries:
     contrast: {right: s.wo-yao-hui-jia-le, why: {en: '"I am going to go back" is not 去: 去 is going somewhere. What is about to happen is 要…了.', es: '«Voy a volver» no se dice con 去: 去 es ir a un sitio. Lo que está a punto de pasar es 要…了.'}, wrong: 我去回家。}
     source: {batch: 015-2026-10-31-volver-a-casa-y-para-entender, date: '2026-10-31', file: review-014-2026-10-26-duplicados-diagramas-y-recuadros.md, origin: review}
     comments:
-      - {by: agent, date: '2026-10-31', kind: tip, private: false, text: '了 dice que algo ya ha cambiado: 我到家了 «ya he llegado». Con 要 delante, el cambio aún no ha pasado, pero está a punto: 我要回家了 «me voy ya a casa». 快…了 es lo mismo, «ya casi»: 我快到家了.'}
+      - {by: agent, date: '2026-10-31', kind: tip, private: false, text: '了 dice que algo ya cambió: 我到家了 «ya he llegado». Con 要 delante, está a punto: 我要回家了. 快…了 es «ya casi».'}
   - id: st.gen-jianmian
     kind: structure
     use: say
@@ -513,7 +554,7 @@ entries:
       wrong: 我明天见面他。
     source: {batch: 015-2026-10-31-volver-a-casa-y-para-entender, date: '2026-10-31', file: review-014-2026-10-26-duplicados-diagramas-y-recuadros.md, origin: review}
     comments:
-    - {by: agent, date: '2026-10-31', kind: tip, private: false, text: 'Algunos verbos llevan su objeto dentro: 见面 «ver + cara», 帮忙 «ayudar + ocupación», 吃饭, 睡觉, 唱歌. No admiten otro detrás (见面他 ✗, 帮忙我 ✗), y se pueden abrir para meter algo: 帮个忙 «echar una mano», 吃了饭再走 «come y luego te vas».'}
+    - {by: agent, date: '2026-10-31', kind: tip, private: false, text: 'Algunos verbos ya llevan su objeto: 见面, 帮忙, 吃饭, 唱歌. No admiten otro detrás; la persona va delante, con 跟.'}
   - id: st.gen-yiyang-adj
     kind: structure
     use: say
@@ -550,7 +591,7 @@ entries:
       wrong: 你什么时候回来西班牙？
     source: {origin: review, batch: 016-2026-11-06-improvisar-y-la-clase-del-6, file: review-015-2026-10-31-volver-a-casa-y-para-entender.md, date: '2026-11-06'}
     comments:
-      - {by: agent, date: '2026-11-06', kind: tip, private: false, text: '回家 «volver a casa»: el sitio va detrás de 回. 回来 «volver aquí» y 回去 «volver allí» ya llevan la dirección: 你什么时候回来？ «¿cuándo vuelves?». Si quieres los dos: 回家来, pero basta con 回家.'}
+      - {by: agent, date: '2026-11-06', kind: tip, private: false, text: '回家 «volver a casa»: el sitio va detrás de 回. 回来 «volver aquí» y 回去 «volver allí» ya llevan la dirección.'}
   - id: w.de.adv
     use: hear
     role: function
@@ -566,6 +607,7 @@ entries:
     source: {origin: gaps, batch: 016-2026-11-06-improvisar-y-la-clase-del-6, file: 'propuesta del agente: HSK 1 por frecuencia', date: '2026-11-06'}
     comments:
       - {by: agent, date: '2026-11-06', kind: linguistic, private: false, text: 'Une un adjetivo con el verbo que describe: 他高兴地走了 «se fue contento». Suena igual que 的 y que el 得 de 说得很好: los tres son de, átonos.'}
+      - {by: agent, aim: meaning, date: '2026-12-01', kind: mnemonic, private: false, text: '地 es la tierra que se pisa: dice cómo pisa la acción, de qué manera. Aquí suena de, flojo, como 的 y 得.'}
   - id: g.de-de-de
     kind: group
     basis: homophone
@@ -587,6 +629,7 @@ entries:
     source: {origin: gaps, batch: 016-2026-11-06-improvisar-y-la-clase-del-6, file: 'propuesta del agente: HSK 1 por frecuencia', date: '2026-11-06'}
     comments:
       - {by: agent, date: '2026-11-06', kind: linguistic, private: false, text: 'Detrás del verbo, un estado que sigue: 门开着 «la puerta está abierta», 你坐着吧 «quédate sentado». Con otro tono es otra palabra: 着急 zháojí [HSK 4].'}
+      - {by: agent, aim: shape, date: '2026-12-01', kind: mnemonic, private: false, text: '着 lleva un ojo 目 abajo: mira la escena, que sigue tal cual. Aquí suena zhe, flojo, sin tono.'}
   - id: st.xiang-rang
     kind: structure
     use: say
@@ -621,7 +664,8 @@ entries:
       wrong: 我们再下次聊。
       why: {es: 下次 es el cuándo y va delante; 再 va justo delante del verbo., en: 下次 is the when and goes first; 再 goes right before the verb.}
     source: {origin: inbox, batch: 020-2026-12-01-quedar-servir-y-matices, file: wa-2026-11-28-2112.md, date: '2026-11-28'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '再 mira hacia delante: «otra vez, más adelante». 下次再说 «ya lo hablaremos».'}
   - id: st.na-jiu
     kind: structure
     use: say
@@ -634,4 +678,5 @@ entries:
       wrong: 那就我不去了。
       why: {es: '就 va detrás del sujeto, pegado al verbo: 那我就….', en: '就 goes after the subject, next to the verb: 那我就….'}
     source: {origin: inbox, batch: 020-2026-12-01-quedar-servir-y-matices, file: wa-2026-11-25-1617.md, date: '2026-11-25'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '那 recoge lo que ha dicho el otro y 就 trae la decisión: 那我就不去了.'}

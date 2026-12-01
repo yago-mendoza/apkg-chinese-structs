@@ -4,6 +4,8 @@ sentences:
   - id: s.ta-shi-wo-de-baba
     use: say
     kind: example
+    useful: true
+    useful_reason: 'Se dice tal cual al presentar a un familiar o enseñar una foto.'
     source: {origin: class, batch: 001-2026-09-25-primeras-clases, file: sin-fecha_hojas-01-06.txt, date: '2026-09-21'}
     segments:
       - {text: 他, ref: w.ta.he, pinyin: tā}
@@ -44,6 +46,8 @@ sentences:
   - id: s.women-shi-yijiaren
     use: say
     kind: example
+    useful: true
+    useful_reason: 'Se dice tal cual, también entre amigos muy cercanos.'
     segments:
       - {text: 我们, ref: w.women, pinyin: wǒmen}
       - {text: 是, ref: w.shi, pinyin: shì}
@@ -272,16 +276,18 @@ sentences:
   - id: s.wo-yeye-jiushisan-sui-le
     use: hear
     kind: example
+    listen: true
+    listen_reason: 'Dictado con un número, como los de clase.'
     segments:
       - {text: 我, ref: w.wo, pinyin: 'wǒ'}
       - {text: 爷爷, ref: w.yeye, pinyin: 'yéye'}
-      - {text: 九, ref: w.num.jiu, pinyin: 'jiǔ'}
+      - {text: 八, ref: w.ba, pinyin: 'bā'}
       - {text: 十, ref: w.num.shi, pinyin: 'shí'}
-      - {text: 三, ref: w.num.san, pinyin: 'sān'}
+      - {text: 五, ref: w.num.wu, pinyin: 'wǔ'}
       - {text: 岁, ref: w.sui, pinyin: 'suì'}
       - {text: 了, ref: w.le, pinyin: 'le'}
       - {text: 。}
-    translation: {es: 'Mi abuelo tiene ya noventa y tres años.', en: 'My grandfather is ninety-three.'}
+    translation: {es: 'Mi abuelo tiene ya ochenta y cinco años.', en: 'My grandfather is eighty-five.'}
     source: {origin: review, batch: 013-2026-10-23-pagar-opinar-y-contrastes, file: review-012-2026-10-19-querer-poder-y-matices.md, date: '2026-10-22'}
   - id: s.ni-de-jiaren-dou-hao-ma
     use: say

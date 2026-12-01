@@ -465,17 +465,6 @@ exercises:
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: Está en el aeropuerto.}
     comments: []
-  - id: x.produce.ta-zai-jichang
-    added: 2026-10-08
-    lang: es
-    type: produce
-    sentence: s.ta-zai-jichang
-    targets: [s.ta-zai-jichang]
-    context: [w.ta.she, w.zai.at, w.jichang]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Está en el aeropuerto.»'}
-    answer: {meaning: Está en el aeropuerto.}
-    comments: []
   - id: x.listen.ta-shi-siji
     added: 2026-10-08
     lang: es
@@ -486,39 +475,6 @@ exercises:
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: Es conductor.}
-    comments: []
-  - id: x.produce.ta-shi-siji
-    added: 2026-10-08
-    lang: es
-    type: produce
-    sentence: s.ta-shi-siji
-    targets: [s.ta-shi-siji]
-    context: [w.ta.he, w.shi, w.siji]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Es conductor.»'}
-    answer: {meaning: Es conductor.}
-    comments: []
-  - id: x.produce.wo-zuo-ditie-qu-jichang
-    added: 2026-10-08
-    lang: es
-    type: produce
-    sentence: s.wo-zuo-ditie-qu-jichang
-    targets: [s.wo-zuo-ditie-qu-jichang]
-    context: [w.wo, w.zuo.sit, w.ditie, w.qu, w.jichang]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Voy al aeropuerto en metro.»'}
-    answer: {meaning: Voy al aeropuerto en metro.}
-    comments: []
-  - id: x.produce.ta-zai-xuexiao
-    added: 2026-10-08
-    lang: es
-    type: produce
-    sentence: s.ta-zai-xuexiao
-    targets: [s.ta-zai-xuexiao]
-    context: [w.ta.he, w.zai.at, w.xuexiao]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Está en la escuela.»'}
-    answer: {meaning: Está en la escuela.}
     comments: []
   - id: x.listen.nali-you-liang-zhi-xiongmao
     added: 2026-10-08
@@ -531,17 +487,6 @@ exercises:
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: Allí hay dos pandas.}
     comments: []
-  - id: x.produce.nali-you-liang-zhi-xiongmao
-    added: 2026-10-08
-    lang: es
-    type: produce
-    sentence: s.nali-you-liang-zhi-xiongmao
-    targets: [s.nali-you-liang-zhi-xiongmao]
-    context: [w.nali.there, w.you.have, w.liang, w.zhi.cl, w.xiongmao]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Allí hay dos pandas.»'}
-    answer: {meaning: Allí hay dos pandas.}
-    comments: []
   - id: x.charsound.di
     added: 2026-10-08
     lang: es
@@ -550,7 +495,8 @@ exercises:
     skills: [reading, pinyin, tones]
     prompt: {text: '¿Cómo suena este hanzi? Escribe la sílaba con su tono.', hanzi: 地}
     answer: {typed: di4, hanzi: 地, pinyin: dì, meaning: 'Sale en 地铁 dìtiě «metro», 地图 dìtú «mapa».'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '地 es «tierra», el suelo que pisas: 地铁, el tren bajo tierra; 地图, la tierra dibujada.'}
   - id: x.charsound.che
     added: 2026-10-08
     lang: es
@@ -559,7 +505,8 @@ exercises:
     skills: [reading, pinyin, tones]
     prompt: {text: '¿Cómo suena este hanzi? Escribe la sílaba con su tono.', hanzi: 车}
     answer: {typed: che1, hanzi: 车, pinyin: chē, meaning: 'Sale en 火车 huǒchē «tren», 车票 chēpiào «billete (de tren o autobús)».'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '车 suena igual en todas sus palabras: 火车, 车票, 上车, 开车.'}
   - id: x.produce.ta-zai-nali
     added: 2026-10-08
     lang: es
@@ -570,7 +517,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «Está allí.»'}
     answer: {meaning: Está allí.}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '在 es «estar en»: 他在那里, sin otro verbo.'}
   - id: x.comprehension.al-aeropuerto
     added: 2026-10-08
     lang: es
@@ -695,28 +643,6 @@ exercises:
     prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 西}
     answer: {hanzi: 西, pinyin: xī, meaning: oeste}
     comments: []
-  - id: x.produce.wo-hui-hui-jia
-    added: 2026-10-10
-    lang: es
-    type: produce
-    sentence: s.wo-hui-hui-jia
-    targets: [s.wo-hui-hui-jia]
-    context: [w.wo, w.hui.can, w.hui.return, w.jia]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Volveré a casa.»'}
-    answer: {meaning: Volveré a casa.}
-    comments: []
-  - id: x.listen.wo-hui-huilai
-    added: 2026-10-10
-    lang: es
-    type: listen
-    sentence: s.wo-hui-huilai
-    targets: [s.wo-hui-huilai]
-    context: [w.wo, w.hui.can, w.huilai]
-    skills: [listening, comprehension]
-    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
-    answer: {meaning: Volveré.}
-    comments: []
   - id: x.listen.wo-kaiche-qu
     added: 2026-10-10
     lang: es
@@ -727,18 +653,8 @@ exercises:
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: Voy en coche (conduzco yo).}
-    comments: []
-  - id: x.listen.ta-zai-wo-pangbian
-    added: 2026-10-10
-    lang: es
-    type: listen
-    sentence: s.ta-zai-wo-pangbian
-    targets: [s.ta-zai-wo-pangbian]
-    context: [w.ta.he, w.zai.at, w.wo, w.pangbian]
-    skills: [listening, comprehension]
-    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
-    answer: {meaning: Está a mi lado.}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '开车 va delante de 去: primero cómo, luego qué. Si te llevan, 坐车去.'}
   - id: x.listen.ta-chuqu-le
     added: 2026-10-10
     lang: es
@@ -749,7 +665,8 @@ exercises:
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: Ha salido.}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '了: ya ha salido y no está. 出去, hacia fuera, lejos de quien habla.'}
   - id: x.charsound.bian
     added: 2026-10-10
     lang: es
@@ -928,28 +845,6 @@ exercises:
     prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 下车}
     answer: {hanzi: 下车, pinyin: xià chē, meaning: bajarse (de un vehículo)}
     comments: []
-  - id: x.listen.ta-huilai-le
-    added: 2026-10-11
-    lang: es
-    type: listen
-    sentence: s.ta-huilai-le
-    targets: [s.ta-huilai-le]
-    context: [w.ta.he, w.huilai, w.le]
-    skills: [listening, comprehension]
-    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
-    answer: {meaning: Ha vuelto.}
-    comments: []
-  - id: x.produce.wo-qu-nabian-zuo
-    added: 2026-10-11
-    lang: es
-    type: produce
-    sentence: s.wo-qu-nabian-zuo
-    targets: [s.wo-qu-nabian-zuo]
-    context: [w.wo, w.qu, w.nabian, w.zuo.sit]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Voy a sentarme allí.»'}
-    answer: {meaning: Voy a sentarme allí.}
-    comments: []
   - id: x.produce.xishoujian-zai-nabian
     added: 2026-10-11
     lang: es
@@ -960,7 +855,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «El baño está por allí.»'}
     answer: {meaning: El baño está por allí.}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '在 es «estar»: el baño está por allí, sin otro verbo.'}
   - id: x.listen.zhebian-zou
     added: 2026-10-11
     lang: es
@@ -971,7 +867,8 @@ exercises:
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: ¡Por aquí!}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '走 aquí es «ir, caminar»: «venga por aquí». Lo dice quien te acompaña.'}
   - id: x.listen.zai-zhebian-ni-gen-wo-zou-ba
     added: 2026-10-11
     lang: es
@@ -982,7 +879,8 @@ exercises:
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: 'Está por aquí, ven conmigo.'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '跟我 «conmigo» va delante del verbo: 跟我走. 吧 suaviza la orden.'}
   - id: x.listen.wo-zai-zheli-xiache
     added: 2026-10-11
     lang: es
@@ -993,7 +891,8 @@ exercises:
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: Me bajo aquí.}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '在这里 va delante del verbo: el sitio, antes de la acción.'}
   - id: x.dictation.yiyuan
     added: 2026-10-16
     lang: es
@@ -1023,17 +922,6 @@ exercises:
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: '¿Dónde está mi libro?'}
     comments: []
-  - id: x.produce.wo-de-shu-zai-nali
-    added: 2026-10-16
-    lang: es
-    type: produce
-    sentence: s.wo-de-shu-zai-nali
-    targets: [s.wo-de-shu-zai-nali]
-    context: [w.wo, w.de, w.shu, w.zai.at, w.nali]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «¿Dónde está mi libro?»'}
-    answer: {meaning: '¿Dónde está mi libro?'}
-    comments: []
   - id: x.dictation.huiguo
     added: 2026-10-19
     lang: es
@@ -1051,17 +939,6 @@ exercises:
     skills: [reading, pinyin]
     prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 回国}
     answer: {hanzi: 回国, pinyin: huíguó, meaning: volver a su país}
-    comments: []
-  - id: x.listen.ta-mingnian-huiguo
-    added: 2026-10-19
-    lang: es
-    type: listen
-    sentence: s.ta-mingnian-huiguo
-    targets: [s.ta-mingnian-huiguo]
-    context: [w.ta.he, w.mingnian, w.huiguo]
-    skills: [listening, comprehension]
-    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
-    answer: {meaning: El año que viene vuelve a su país.}
     comments: []
   - id: x.contrast.liu
     added: 2026-10-19
@@ -1090,17 +967,6 @@ exercises:
     skills: [reading, pinyin]
     prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 留}
     answer: {hanzi: 留, pinyin: liú, meaning: quedarse; dejar (algo para alguien)}
-    comments: []
-  - id: x.listen.ta-xiang-liu-zai-zhongguo
-    added: 2026-10-19
-    lang: es
-    type: listen
-    sentence: s.ta-xiang-liu-zai-zhongguo
-    targets: [s.ta-xiang-liu-zai-zhongguo]
-    context: [w.ta.he, w.xiang, w.liu, w.zai.at, w.zhongguo]
-    skills: [listening, comprehension]
-    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
-    answer: {meaning: Quiere quedarse en China.}
     comments: []
   - id: x.dictation.difang
     added: 2026-10-19
@@ -1176,7 +1042,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «Este sitio es muy bonito.»'}
     answer: {meaning: Este sitio es muy bonito.}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '很 une el sitio con el adjetivo, sin 是; casi no suma «muy».'}
   - id: x.produce.wo-renshi-lu
     added: 2026-10-19
     lang: es
@@ -1187,7 +1054,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «Sé el camino.»'}
     answer: {meaning: Sé el camino.}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '认识 «conocer»: el camino se conoce como a una persona.'}
   - id: x.contrast.chuan
     added: 2026-10-19
     lang: es
@@ -1208,7 +1076,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «¿Dónde estás?»'}
     answer: {meaning: '¿Dónde estás?'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '哪里 se queda donde iría la respuesta: 你在哪里？ «¿dónde estás?», 我在家 «estoy en casa».'}
   - id: x.produce.shangdian-zai-nar
     added: 2026-09-25
     type: produce
@@ -1230,7 +1099,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «Perdone, ¿dónde hay un restaurante?»'}
     answer: {meaning: 'Perdone, ¿dónde hay un restaurante?'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '请问 «perdone, una pregunta» va delante de cualquier pregunta a un desconocido.'}
   - id: x.comprehension.restaurante
     added: 2026-10-02
     lang: es
@@ -1362,17 +1232,6 @@ exercises:
     prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 走路}
     answer: {hanzi: 走路, pinyin: zǒulù, meaning: 'andar, ir andando'}
     comments: []
-  - id: x.produce.ni-de-che-zai-nali
-    added: 2026-10-23
-    lang: es
-    type: produce
-    sentence: s.ni-de-che-zai-nali
-    targets: [s.ni-de-che-zai-nali]
-    context: [w.ni, w.de, w.che, w.zai.at, w.nali]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «¿Dónde está tu coche?»'}
-    answer: {meaning: '¿Dónde está tu coche?'}
-    comments: []
   - id: x.nuance.zhege-zheli
     added: '2026-10-26'
     lang: es
@@ -1380,7 +1239,7 @@ exercises:
     targets: [w.zheli, w.zhe]
     skills: [comprehension, discrimination]
     prompt: {text: '这个 y 这里: ¿cuál señala una cosa y cuál un sitio?'}
-    answer: {meaning: '这个 «este», una cosa: 个 cuenta cosas. 这里 «aquí», un sitio. Igual 那个 «aquel» y 那里 «allí»; 哪个 «cuál» y 哪里 «dónde».'}
+    answer: {short: '这个: una cosa. 这里: un sitio.', meaning: '这个 «este», una cosa: 个 cuenta cosas. 这里 «aquí», un sitio. Igual 那个 «aquel» y 那里 «allí»; 哪个 «cuál» y 哪里 «dónde».'}
     comments: []
   - id: x.choice.zheli-zhege
     added: '2026-10-26'
@@ -1428,7 +1287,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «¿De dónde vienes?»'}
     answer: {meaning: '¿De dónde vienes?'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '从 «desde» va delante del verbo: 从哪里来, «desde dónde vienes».'}
   - id: x.listen.kuai-shangche
     added: 2026-10-26
     lang: es
@@ -1439,18 +1299,8 @@ exercises:
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: '¡Sube, rápido!'}
-    comments: []
-  - id: x.produce.wo-zai-jia-chifan
-    added: 2026-10-26
-    lang: es
-    type: produce
-    sentence: s.wo-zai-jia-chifan
-    targets: [s.wo-zai-jia-chifan]
-    context: [w.wo, w.zai.at, w.jia, w.chifan]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Como en casa.»'}
-    answer: {meaning: Como en casa.}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '快 delante del verbo: «¡rápido, sube!». 上 aquí es «subir».'}
   - id: x.produce.ni-zai-zheli-deng-wo
     added: 2026-10-26
     lang: es
@@ -1461,7 +1311,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «Espérame aquí.»'}
     answer: {meaning: Espérame aquí.}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '在这里 va delante de 等: el sitio, antes de la acción.'}
   - id: x.listen.dlg-qu-nali-chifan
     added: 2026-10-26
     lang: es
@@ -1472,7 +1323,8 @@ exercises:
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: '—¿Dónde vamos a comer? —Vamos allí. —Allí está demasiado lejos; comamos aquí.'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '去哪里吃饭: dos verbos seguidos, ir y luego comer. 吧 lo convierte en propuesta.'}
   - id: x.pair.chaoshi-chaoji
     added: '2026-10-31'
     lang: es
@@ -1613,7 +1465,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «Estoy abajo.»'}
     answer: {meaning: Estoy abajo.}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '楼下 «abajo»: 下 va detrás de 楼 «edificio». Arriba es 楼上.'}
   - id: x.produce.ditie-zhan-zai-nali
     added: 2026-10-31
     lang: es
@@ -1624,18 +1477,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «¿Dónde está la estación de metro?»'}
     answer: {meaning: '¿Dónde está la estación de metro?'}
-    comments: []
-  - id: x.produce.wo-meiyou-qiche
-    added: 2026-10-31
-    lang: es
-    type: produce
-    sentence: s.wo-meiyou-qiche
-    targets: [s.wo-meiyou-qiche]
-    context: [w.wo, w.meiyou, w.qiche]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «No tengo coche.»'}
-    answer: {meaning: No tengo coche.}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '站 «estación» va detrás de lo que la nombra: 地铁站.'}
   - id: x.nuance.huijia-huilai
     added: '2026-11-06'
     lang: es
@@ -1643,7 +1486,7 @@ exercises:
     targets: [w.huijia, w.huilai]
     skills: [comprehension, discrimination]
     prompt: {text: '你什么时候回家？ y 你什么时候回来？: ¿qué cambia?'}
-    answer: {meaning: '回家: volver a casa (el sitio lo dice 家). 回来: volver aquí, donde estoy yo; si te vas lejos, 回去.'}
+    answer: {short: '回家: a casa. 回来: aquí, donde estoy yo.', meaning: '回家: volver a casa (el sitio lo dice 家). 回来: volver aquí, donde estoy yo; si te vas lejos, 回去.'}
     comments: []
   - id: x.produce.yiyuan
     added: 2026-11-06
@@ -1738,17 +1581,6 @@ exercises:
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: Mañana voy al hospital.}
     comments: []
-  - id: x.produce.wo-mingtian-qu-yiyuan
-    added: 2026-11-06
-    lang: es
-    type: produce
-    sentence: s.wo-mingtian-qu-yiyuan
-    targets: [s.wo-mingtian-qu-yiyuan]
-    context: [w.wo, w.mingtian, w.qu, w.yiyuan]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Mañana voy al hospital.»'}
-    answer: {meaning: Mañana voy al hospital.}
-    comments: []
   - id: x.listen.wo-mingtian-qu-chaoshi-ni-gen-wo-qu-ma
     added: 2026-11-06
     lang: es
@@ -1758,17 +1590,6 @@ exercises:
     context: [w.wo, w.mingtian, w.qu, w.chaoshi, w.ni, w.gen, w.yiqi, w.ma]
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
-    answer: {meaning: 'Mañana voy al súper, ¿vienes conmigo?'}
-    comments: []
-  - id: x.produce.wo-mingtian-qu-chaoshi-ni-gen-wo-qu-ma
-    added: 2026-11-06
-    lang: es
-    type: produce
-    sentence: s.wo-mingtian-qu-chaoshi-ni-gen-wo-qu-ma
-    targets: [s.wo-mingtian-qu-chaoshi-ni-gen-wo-qu-ma]
-    context: [w.wo, w.mingtian, w.qu, w.chaoshi, w.ni, w.gen, w.yiqi, w.ma]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Mañana voy al súper, ¿vienes conmigo?»'}
     answer: {meaning: 'Mañana voy al súper, ¿vienes conmigo?'}
     comments: []
   - id: x.produce.ni-shenme-shihou-huijia
@@ -1793,17 +1614,6 @@ exercises:
     prompt: {text: 'Dilo en chino, en voz alta: «¿Cuándo vuelves a España?»'}
     answer: {meaning: '¿Cuándo vuelves a España?'}
     comments: []
-  - id: x.produce.wo-mingtian-fei-beijing
-    added: 2026-11-06
-    lang: es
-    type: produce
-    sentence: s.wo-mingtian-fei-beijing
-    targets: [s.wo-mingtian-fei-beijing]
-    context: [w.wo, w.mingtian, w.fei, w.beijing]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Mañana vuelo a Pekín.»'}
-    answer: {meaning: Mañana vuelo a Pekín.}
-    comments: []
   - id: x.listen.huanying-laidao-zhongguo
     added: 2026-11-06
     lang: es
@@ -1814,7 +1624,8 @@ exercises:
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: ¡Bienvenido a China!}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '来到 «llegar a»: suena a bienvenida. Se oye en carteles y aeropuertos.'}
   - id: x.dictation.huijia
     added: 2026-10-01
     lang: es
@@ -1926,7 +1737,7 @@ exercises:
     targets: [w.jinlai, w.jinqu, w.chulai, w.chuqu]
     skills: [comprehension, discrimination]
     prompt: {text: '进来, 进去, 出来, 出去: ¿hacia dónde va cada uno?'}
-    answer: {meaning: 进 entra y 出 sale; 来 viene hacia quien habla y 去 se aleja. 请进来 «pasa (aquí)»; 我出去一下 «salgo un momento».}
+    answer: {short: '进 entra y 出 sale; 来 hacia quien habla y 去 lejos.', meaning: 进 entra y 出 sale; 来 viene hacia quien habla y 去 se aleja. 请进来 «pasa (aquí)»; 我出去一下 «salgo un momento».}
     comments: []
   - id: x.cloze.jinqu
     added: '2026-10-10'
@@ -2045,18 +1856,7 @@ exercises:
     targets: [w.chuqu, w.zou, w.likai]
     skills: [comprehension, discrimination]
     prompt: {text: '出去, 走 y 离开: ¿qué cambia?'}
-    answer: {meaning: '出去: salir afuera (我出去一下). 走: irse (我要走了). 离开: dejar un sitio, a menudo para tiempo (他离开中国了).'}
-    comments: []
-  - id: x.produce.wo-xiang-hui-xibanya
-    added: 2026-11-06
-    lang: es
-    type: produce
-    sentence: s.wo-xiang-hui-xibanya
-    targets: [s.wo-xiang-hui-xibanya]
-    context: [w.wo, w.xiang, w.hui.return, w.xibanya]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Quiero volver a España.»'}
-    answer: {meaning: Quiero volver a España.}
+    answer: {short: '出去: salir afuera. 走: irse. 离开: dejar un sitio.', meaning: '出去: salir afuera (我出去一下). 走: irse (我要走了). 离开: dejar un sitio, a menudo por una temporada (他离开中国了).'}
     comments: []
   - id: x.contrast.li.inside
     added: 2026-11-11
@@ -2124,7 +1924,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «¡Ya he llegado!»'}
     answer: {meaning: ¡Ya he llegado!}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '了 marca el cambio: antes no estabas, ahora sí. Sin 了 no se dice.'}
   - id: x.produce.ni-dao-le-ma
     added: 2026-11-11
     lang: es
@@ -2146,29 +1947,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «Ya estoy de camino.»'}
     answer: {meaning: Ya estoy de camino.}
-    comments: []
-  - id: x.produce.jintian-bu-yao-chuqu
-    added: 2026-11-11
-    lang: es
-    type: produce
-    sentence: s.jintian-bu-yao-chuqu
-    targets: [s.jintian-bu-yao-chuqu]
-    context: [w.jintian, w.bu, w.yao, w.chuqu]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Hoy no salgas.»'}
-    answer: {meaning: Hoy no salgas.}
-    comments: []
-  - id: x.listen.cheshang-you-hen-duo-ren
-    added: 2026-11-11
-    lang: es
-    type: listen
-    sentence: s.cheshang-you-hen-duo-ren
-    targets: [s.cheshang-you-hen-duo-ren]
-    context: [w.cheshang, w.you.have, w.hen, w.duo, w.ren]
-    skills: [listening, comprehension]
-    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
-    answer: {meaning: En el autobús hay mucha gente.}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '在路上 «en el camino»; el 了 dice que ya has salido.'}
   - id: x.dictation.changcheng
     added: 2026-11-23
     lang: es
@@ -2252,7 +2032,8 @@ exercises:
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: La Ciudad Prohibida tiene más de nueve mil habitaciones.}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '多 detrás del número: 九千多 «más de nueve mil». 个 cuenta las habitaciones.'}
   - id: x.listen.changcheng-you-liang-wan-duo-gongli
     added: 2026-11-23
     lang: es
@@ -2263,18 +2044,8 @@ exercises:
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: La Gran Muralla mide más de veinte mil kilómetros.}
-    comments: []
-  - id: x.produce.changcheng-you-liang-wan-duo-gongli
-    added: 2026-11-23
-    lang: es
-    type: produce
-    sentence: s.changcheng-you-liang-wan-duo-gongli
-    targets: [s.changcheng-you-liang-wan-duo-gongli]
-    context: [w.changcheng, w.you.have, w.liang, w.wan.tenk, w.duo, w.gongli]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «La Gran Muralla mide más de veinte mil kilómetros.»'}
-    answer: {meaning: La Gran Muralla mide más de veinte mil kilómetros.}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '万 «diez mil» es una unidad: 两万 «veinte mil», con 两; 多, «y pico».'}
   - id: x.produce.lao-difang-jian
     added: 2026-11-23
     lang: es
@@ -2285,7 +2056,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «¡Nos vemos donde siempre!»'}
     answer: {meaning: ¡Nos vemos donde siempre!}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '见 al final: «nos vemos». El sitio o el día, delante: 老地方见, 明天见.'}
   - id: x.charsound.fang-2
     added: 2026-11-23
     lang: es
@@ -2294,7 +2066,8 @@ exercises:
     skills: [reading, pinyin, tones]
     prompt: {text: '¿Cómo suena este hanzi? Escribe la sílaba con su tono.', hanzi: 方}
     answer: {typed: fang1, hanzi: 方, pinyin: fāng, meaning: 'Sale en 地方 dìfang «sitio, lugar», 老地方 lǎo dìfang «el sitio de siempre».'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '方 es «lado, cuadrado»: 地方, un trozo de tierra. Da el sonido a 房 fáng y a 旁 páng.'}
   - id: x.dictation.cesuo
     added: 2026-12-01
     lang: es
@@ -2341,7 +2114,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «Perdone, ¿dónde está el baño?»'}
     answer: {meaning: 'Perdone, ¿dónde está el baño?'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '不好意思 abre con cortesía y 请问 anuncia la pregunta.'}
   - id: x.produce.wo-qu-yixia-xishoujian
     added: 2026-12-01
     lang: es
@@ -2352,28 +2126,6 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «Voy un momento al baño.»'}
     answer: {meaning: Voy un momento al baño.}
-    comments: []
-  - id: x.listen.cesuo-zai-nali
-    added: 2026-12-01
-    lang: es
-    type: listen
-    sentence: s.cesuo-zai-nali
-    targets: [s.cesuo-zai-nali]
-    context: [w.cesuo, w.zai.at, w.nali]
-    skills: [listening, comprehension]
-    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
-    answer: {meaning: '¿Dónde está el retrete?'}
-    comments: []
-  - id: x.listen.weishengjian-zai-er-lou
-    added: 2026-12-01
-    lang: es
-    type: listen
-    sentence: s.weishengjian-zai-er-lou
-    targets: [s.weishengjian-zai-er-lou]
-    context: [w.weishengjian, w.zai.at, w.num.er, w.lou]
-    skills: [listening, comprehension]
-    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
-    answer: {meaning: El baño está en la segunda planta.}
     comments: []
   - id: x.charsound.suo
     added: 2026-12-01

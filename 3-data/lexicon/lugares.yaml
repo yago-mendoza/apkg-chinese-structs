@@ -12,6 +12,7 @@ entries:
     comments:
       - {by: agent, kind: linguistic, private: false, date: '2026-10-01', text: '哪 «qué, cuál» + 里 «dentro»: ¿en qué sitio? Se dice en toda China.'}
       - {by: yago, kind: linguistic, private: false, date: '2026-10-26', text: 'Para «dónde» delante de un verbo hace falta 在: 我在哪里吃饭？ «¿dónde como?», como 我在家吃饭. En español «dónde» ya lleva el «en».', original: 'Lo que despista es que en español «dónde» ya incluye esa idea de «en qué lugar». En chino, aquí la expresas con 在 + 哪里.'}
+      - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, aim: shape, text: '哪 es 那 «aquel» con una boca 口 que pregunta: ¿cuál de aquellos sitios?, ¿dónde?'}
   - id: w.huoche
     use: hear
     role: content
@@ -22,6 +23,7 @@ entries:
     source: {origin: class, batch: 001-2026-09-25-primeras-clases, file: sin-fecha_hojas-07-12.txt, date: '2026-09-23'}
     comments:
       - {by: agent, kind: linguistic, private: false, date: 2026-09-25, text: '火 «fuego» + 车 «vehículo»: el primero especifica el segundo.'}
+      - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, aim: meaning, text: '火 «fuego» + 车 «vehículo»: el vehículo de fuego, la vieja locomotora de vapor.'}
   - id: w.rukou
     use: [read]
     role: content
@@ -31,7 +33,9 @@ entries:
     pinyin: rùkǒu
     meaning: {es: entrada, en: entrance}
     source: {origin: class, batch: 001-2026-09-25-primeras-clases, file: sin-fecha_hojas-07-12.txt, date: '2026-09-23'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, aim: shape, text: '入 son dos piernas que entran + 口 «boca»: la boca por la que entras.'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '入 rù «entrar» casi solo se lee, en carteles; al hablar, entrar es 进.'}
   - id: w.feiji
     use: hear
     role: content
@@ -40,7 +44,9 @@ entries:
     pinyin: fēijī
     meaning: {es: avión, en: plane}
     source: {origin: inbox, batch: 002-2026-09-29-clima-apellidos-y-caracteres, file: mixto_29_y_hoy la de hace 2 dias.md, date: '2026-09-27'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, aim: meaning, text: '飞 «volar» + 机 «máquina»: la máquina que vuela. Dos tonos altos y planos, como el avión en crucero.'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 'Ir en avión es 坐飞机, con 坐 «sentarse», como cualquier transporte: 我想坐飞机去.'}
   - id: w.chukou
     use: [read]
     use_reason: 'cartel de salida, pareja de 入口: se lee más que se dice'
@@ -54,6 +60,7 @@ entries:
     source: {origin: inbox, batch: 002-2026-09-29-clima-apellidos-y-caracteres, file: mixto_29_y_hoy la de hace 2 dias.md, date: '2026-09-27'}
     comments:
       - {by: yago, kind: linguistic, private: false, date: '2026-09-27', text: '出 chū «salir»: una planta que sale de un tiesto.'}
+      - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, aim: meaning, text: '出 «salir» + 口 «boca»: la boca por la que sales. La pareja de 入口.'}
   - id: w.zheli
     use: say
     role: function
@@ -62,6 +69,9 @@ entries:
     pinyin: zhèlǐ
     meaning: {es: aquí, en: here}
     source: {origin: inbox, batch: 003-2026-10-01-comer-dinero-y-contrastes, file: sin-fecha_pegado-en-el-chat-2.md, date: '2026-10-01'}
+    comments:
+      - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, aim: meaning, text: '这 «este» + 里 «lugar»: este lugar, aquí. 这 cae, como el dedo que señala el suelo.'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '这里 es un sitio: 你在这里等我 «espérame aquí». Para una cosa, 这个.'}
   - id: w.jichang
     use: say
     role: content
@@ -73,6 +83,7 @@ entries:
     comments:
       - {by: agent, kind: linguistic, private: false, date: '2026-10-08', text: 'Palabra a palabra: 机 «avión» (de 飞机) + 场 «explanada».'}
       - {by: yago, kind: teacher, private: false, date: '2026-10-08', text: 'En clase: 她在机场。 «Está en el aeropuerto.»'}
+      - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, aim: meaning, text: 'Una explanada 场 llena de máquinas 机 que vuelan: el aeropuerto.'}
   - id: w.ditie
     use: say
     role: content
@@ -83,6 +94,7 @@ entries:
     source: {origin: class, batch: 008-2026-10-08-pedir-ayuda-lugares-y-finales, file: deberes 2026-10-08, date: '2026-10-08'}
     comments:
       - {by: agent, kind: linguistic, private: false, date: '2026-10-08', text: 'Palabra a palabra: 地 «tierra» + 铁 «hierro»: el tren de hierro bajo tierra.'}
+      - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, aim: meaning, text: 'Hierro 铁 bajo tierra 地: el tren que corre por debajo de la ciudad.'}
   - id: w.siji
     use: say
     role: content
@@ -94,6 +106,7 @@ entries:
     comments:
       - {by: agent, kind: linguistic, private: false, date: '2026-10-08', text: 'Es el oficio. Al taxista, al hablarle, no se le llama 司机 sino 师傅 shīfu [HSK 5].'}
       - {by: agent, kind: character, private: false, date: '2026-10-08', text: '司 sī da el sonido a 词 cí, que lleva además 讠 «palabra».'}
+      - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, aim: meaning, text: '司 «encargarse» + 机 «máquina»: el que se encarga de la máquina, el conductor.'}
   - id: w.ditu
     use: hear
     role: content
@@ -104,6 +117,7 @@ entries:
     source: {origin: class, batch: 008-2026-10-08-pedir-ayuda-lugares-y-finales, file: diapositivas 2026-10-08, date: '2026-10-08'}
     comments:
       - {by: agent, kind: linguistic, private: false, date: '2026-10-08', text: 'Palabra a palabra: 地 «tierra» + 图 «dibujo». También la aplicación de mapas del móvil.'}
+      - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, aim: shape, text: '图 es un dibujo dentro de un marco 囗: la tierra 地 dibujada en un papel.'}
   - id: w.chuan
     use: hear
     role: content
@@ -114,6 +128,7 @@ entries:
     source: {origin: class, batch: 008-2026-10-08-pedir-ayuda-lugares-y-finales, file: diapositivas 2026-10-08, date: '2026-10-08'}
     comments:
       - {by: agent, kind: linguistic, private: false, date: '2026-10-08', text: 'Se va en barco como en avión, con 坐: 坐船.'}
+      - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, aim: meaning, text: '船 sube, como la proa del barco sobre la ola.'}
   - id: w.xuexiao
     use: say
     role: content
@@ -134,6 +149,9 @@ entries:
     pinyin: 'nàlǐ'
     meaning: {es: 'allí', en: 'there'}
     source: {origin: inbox, batch: 008-2026-10-08-pedir-ayuda-lugares-y-finales, file: review-007-2026-10-07-fechas-ordinales-y-clasificadores.md, date: '2026-10-08'}
+    comments:
+      - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, aim: meaning, text: '那 «aquel» + 里: aquel lugar, allí. 那 cae, señalando; 哪 «dónde» se hunde, preguntando.'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '那里 es un sitio: 那里有两只熊猫 «allí hay dos pandas». Para una cosa, 那个.'}
   - id: w.li.inside
     alike_seen: [w.li.from]
     use: say
@@ -147,6 +165,7 @@ entries:
     source: {origin: inbox, batch: 008-2026-10-08-pedir-ayuda-lugares-y-finales, file: review-007-2026-10-07-fechas-ordinales-y-clasificadores.md, date: '2026-10-08'}
     comments:
       - {by: agent, kind: linguistic, private: false, date: '2026-10-08', text: 'Va detrás del sitio: 冰箱里 «en la nevera», 房间里 «en la habitación».'}
+      - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, aim: meaning, text: '里 se hunde, hacia dentro: lo que hay dentro. 房间里 «en la habitación».'}
   - id: w.jiedao
     use: hear
     role: content
@@ -158,6 +177,7 @@ entries:
     comments:
       - {by: agent, kind: linguistic, private: false, date: '2026-10-08', text: 'Palabra a palabra: 街 «calle» + 道 «camino».'}
       - {by: agent, kind: character, private: false, date: '2026-10-08', text: '圭 da el sonido a 街 jiē y a 鞋 xié: suenan parecido.'}
+      - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, aim: shape, text: '街: dentro de un cruce 行, dos montones de tierra 土: la calzada de la calle.'}
   - id: w.chepiao
     use: hear
     role: content
@@ -168,6 +188,7 @@ entries:
     source: {origin: attic, batch: 002-2026-09-29-clima-apellidos-y-caracteres, file: mixto_29_y_hoy la de hace 2 dias.md, date: '2026-09-27', rescued: 008-2026-10-08-pedir-ayuda-lugares-y-finales}
     comments:
       - {by: agent, kind: linguistic, private: false, date: '2026-10-08', text: 'Palabra a palabra: 车 «vehículo» + 票 «billete». Para el avión, 机票.'}
+      - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, aim: shape, text: '票 lleva 示 «mostrar»: el papel que enseñas al subir al 车.'}
   - id: g.here-there
     kind: group
     basis: set
@@ -212,6 +233,7 @@ entries:
     source: {origin: inbox, batch: 009-2026-10-10-situaciones-huecos-y-contrastes, file: review-008-2026-10-08-pedir-ayuda-lugares-y-finales.md, date: '2026-10-09'}
     comments:
       - {by: agent, kind: linguistic, private: false, date: '2026-10-09', text: 'Para ir en un transporte se dice 坐 «sentarse»: 坐飞机, 坐火车. Si conduces tú, 开车.'}
+      - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, aim: meaning, text: '开 «abrir, poner en marcha» + 车: poner en marcha el coche, conducir. Dos tonos altos y planos, como el motor en la autopista.'}
   - id: w.pangbian
     use: hear
     role: content
@@ -220,7 +242,9 @@ entries:
     pinyin: pángbiān
     meaning: {es: al lado, en: 'beside, next to'}
     source: {origin: inbox, batch: 009-2026-10-10-situaciones-huecos-y-contrastes, file: review-008-2026-10-08-pedir-ayuda-lugares-y-finales.md, date: '2026-10-09'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, aim: meaning, text: '旁 «junto» + 边 «lado»: el lado de al lado. 旁 sube, como quien se arrima.'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 'Va detrás de la persona o del sitio, con 在 delante: 他在我旁边 «está a mi lado».'}
     connection: {kind: sound, with: [房, 放], text: '方 fāng da el sonido a 旁 páng, a 房 fáng (el de 房间) y a 放 fàng «poner».'}
   - id: w.xi.west
     use: say
@@ -232,7 +256,9 @@ entries:
     meaning: {es: oeste, en: west}
     standalone: rare
     source: {origin: inbox, batch: 009-2026-10-10-situaciones-huecos-y-contrastes, file: review-008-2026-10-08-pedir-ayuda-lugares-y-finales.md, date: '2026-10-09'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, aim: meaning, text: '西 alto y plano, como el horizonte por donde se pone el sol: el oeste.'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 'Suelto casi no se dice; está en 东西 «cosa» y en 西班牙 «España».'}
   - id: g.hui-hui
     kind: group
     basis: soundalike
@@ -253,6 +279,7 @@ entries:
     source: {origin: inbox, batch: 010-2026-10-11-construir-numeros-y-movimiento, file: review-009-2026-10-10-situaciones-huecos-y-contrastes.md, date: '2026-10-11'}
     comments:
       - {by: agent, kind: linguistic, private: false, date: '2026-10-11', text: '回 «volver» + 去 «hacia allí»: volver alejándose de quien habla. 我要回去了 «tengo que volver». 回来 es volver hacia aquí.'}
+      - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, aim: meaning, text: '回 «volver» + 去 «ir»: volver yéndote, lejos de aquí.'}
     accept_pinyin_mismatch: '去 va átono detrás de un verbo: huíqu'
   - id: w.nabian
     use: say
@@ -264,6 +291,7 @@ entries:
     source: {origin: inbox, batch: 010-2026-10-11-construir-numeros-y-movimiento, file: review-009-2026-10-10-situaciones-huecos-y-contrastes.md, date: '2026-10-11'}
     comments:
       - {by: agent, kind: linguistic, private: false, date: '2026-10-11', text: 'Palabra a palabra: 那 «ese, aquel» + 边 «lado»: «aquel lado». 洗手间在那边 «el baño está por allí».'}
+      - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, aim: meaning, text: '那 «aquel» + 边 «lado»: aquel lado. 那 cae, como el brazo que señala a lo lejos.'}
   - id: w.zhebian
     use: say
     role: content
@@ -274,6 +302,7 @@ entries:
     source: {origin: inbox, batch: 010-2026-10-11-construir-numeros-y-movimiento, file: review-009-2026-10-10-situaciones-huecos-y-contrastes.md, date: '2026-10-11'}
     comments:
       - {by: agent, kind: linguistic, private: false, date: '2026-10-11', text: 'Palabra a palabra: 这 «este» + 边 «lado». 这边请 «por aquí, por favor», lo que dice quien te acompaña a la mesa.'}
+      - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, aim: meaning, text: '这 «este» + 边 «lado»: este lado. 这 cae, como la mano que indica el camino.'}
   - id: w.xishoujian
     use: say
     role: content
@@ -283,9 +312,10 @@ entries:
     meaning: {es: 'baño, aseo', en: restroom}
     source: {origin: inbox, batch: 010-2026-10-11-construir-numeros-y-movimiento, file: review-009-2026-10-10-situaciones-huecos-y-contrastes.md, date: '2026-10-11'}
     comments:
-      - {by: agent, kind: linguistic, private: false, date: '2026-10-11', text: 'Palabra a palabra: 洗 «lavar» + 手 «mano» + 间 «sala»: «la sala de lavarse las manos». Es la forma educada, la de restaurantes y centros comerciales. En casas y hoteles se lee 卫生间 [HSK 3]; en la calle, 厕所 [HSK 6].'}
+      - {by: agent, kind: linguistic, private: false, date: '2026-10-11', text: 'La forma educada, la de restaurantes y centros comerciales. En casas y hoteles se lee 卫生间; en la calle, 厕所.'}
       - {by: agent, kind: linguistic, private: false, date: '2026-10-11', text: 'En las puertas, 男 «hombres» y 女 «mujeres».'}
       - {by: yago, date: '2026-10-31', kind: linguistic, original: aseo =  lavar manos habitscion, private: false, text: 'Palabra a palabra: 洗 «lavar» + 手 «mano» + 间 «cuarto»: el cuarto para lavarse las manos, el aseo.'}
+      - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, aim: shape, text: '洗 lleva agua 氵: el cuarto 间 donde el agua lava las manos 手.'}
   - id: w.xiache
     use: hear
     role: content
@@ -296,6 +326,7 @@ entries:
     source: {origin: inbox, batch: 010-2026-10-11-construir-numeros-y-movimiento, file: review-009-2026-10-10-situaciones-huecos-y-contrastes.md, date: '2026-10-11'}
     comments:
       - {by: agent, kind: linguistic, private: false, date: '2026-10-11', text: 'Palabra a palabra: 下 «bajar» + 车 «coche»: bajarse del taxi, del autobús o del tren. 我在这里下车 «me bajo aquí».'}
+      - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, aim: meaning, text: '下 «bajar» + 车: bajar del coche. 下 cae, como el pie que toca el suelo.'}
   - id: g.hui-direction
     kind: group
     basis: set
@@ -316,6 +347,7 @@ entries:
     source: {origin: class, batch: 011-2026-10-16-clase-primero-edad-y-opiniones, file: 'deberes 2026-09-22', date: '2026-09-22'}
     comments:
       - {by: agent, kind: linguistic, private: false, date: '2026-09-22', text: '医 «medicina» + 院 «patio, recinto»; el mismo 医 de 医生.'}
+      - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, aim: meaning, text: '医 «medicina» + 院 «recinto»: el recinto de los médicos, con el mismo 医 de 医生.'}
   - id: w.huiguo
     use: hear
     role: content
@@ -326,6 +358,7 @@ entries:
     source: {origin: review, batch: 012-2026-10-19-querer-poder-y-matices, file: review-011-2026-10-16-clase-primero-edad-y-opiniones.md, date: '2026-10-19'}
     comments:
       - {by: agent, kind: linguistic, private: false, date: '2026-10-19', text: 'Palabra a palabra: 回 «volver» + 国 «país». Del país de quien habla: 他明年回国 «vuelve a su país el año que viene».'}
+      - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, aim: shape, text: '回 «volver» + 国: un tesoro 玉 dentro de su frontera 囗. Volver a lo tuyo, a tu país.'}
   - id: w.liu
     use: hear
     role: content
@@ -336,6 +369,7 @@ entries:
     source: {origin: review, batch: 012-2026-10-19-querer-poder-y-matices, file: review-011-2026-10-16-clase-primero-edad-y-opiniones.md, date: '2026-10-19'}
     comments:
       - {by: agent, kind: linguistic, private: false, date: '2026-10-19', text: 'Quedarse en un sitio en vez de irse: 留在中国 «quedarse en China».'}
+      - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, aim: meaning, text: '留 sube, como la mano que se levanta para pedir quedarse un poco más.'}
   - id: w.difang
     use: say
     role: content
@@ -348,6 +382,7 @@ entries:
     comments:
       - {by: agent, kind: linguistic, private: false, date: '2026-10-19', text: 'Palabra a palabra: 地 «tierra» + 方 «lado»: un sitio. 这个地方很漂亮 «este sitio es muy bonito».'}
       - {by: yago, date: '2026-11-06', kind: tip, private: false, text: '«Place» en inglés son dos cosas: como sitio, 地方 (这个地方很漂亮); como «poner, colocar», 放 fàng (放在这里吧).', original: '“Place” como sustantivo se dice 地方 (dìfang), que significa “lugar”. Como verbo, “poner/colocar” se dice 放 (fàng).'}
+      - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, aim: meaning, text: '地 «tierra» + 方 «cuadrado, lado»: un cuadrado de tierra, un sitio.'}
   - id: w.lu
     use: say
     role: content
@@ -358,6 +393,7 @@ entries:
     source: {origin: gaps, batch: 012-2026-10-19-querer-poder-y-matices, file: 'propuesta del agente: HSK 1 por frecuencia', date: '2026-10-19'}
     comments:
       - {by: agent, kind: linguistic, private: false, date: '2026-10-19', text: '我认识路 «sé el camino». 路上 «por el camino».'}
+      - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, aim: meaning, text: '路 cae seco, como un pie que pisa el camino: 走路 «ir andando».'}
   - id: w.cong
     use: say
     role: function
@@ -381,6 +417,7 @@ entries:
     source: {origin: class, batch: 013-2026-10-23-pagar-opinar-y-contrastes, file: 'diapositivas 2026-10-23', date: '2026-10-23'}
     comments:
       - {by: agent, kind: linguistic, private: false, date: '2026-10-23', text: 'Palabra a palabra: 上 «subir» + 车 «vehículo». Bajar es 下车 xià chē.'}
+      - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, aim: meaning, text: '上 «subir» + 车: subir al coche. 上 cae, como al dejarse caer en el asiento.'}
   - id: w.chaoshi
     use: hear
     role: content
@@ -403,6 +440,7 @@ entries:
     source: {origin: gaps, batch: 013-2026-10-23-pagar-opinar-y-contrastes, file: 'propuesta del agente: HSK 1 por frecuencia', date: '2026-10-23'}
     comments:
       - {by: agent, kind: linguistic, private: false, date: '2026-10-23', text: 'Cualquier vehículo: 开车 «conducir», 上车 «subir», 火车 huǒchē «tren» [HSK 1].'}
+      - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, aim: meaning, text: '车 alto y plano, como una carretera recta: el coche, cualquier vehículo.'}
   - id: w.zoulu
     use: say
     role: content
@@ -413,6 +451,7 @@ entries:
     source: {origin: review, batch: 013-2026-10-23-pagar-opinar-y-contrastes, file: review-012-2026-10-19-querer-poder-y-matices.md, date: '2026-10-21'}
     comments:
       - {by: agent, kind: linguistic, private: false, date: '2026-10-23', text: 'Palabra a palabra: 走 «andar» + 路 «camino». 我们走路去吧 «vamos andando».'}
+      - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, aim: meaning, text: '走 «andar» + 路 «camino»: ir a pie. 走 baja y sube y 路 cae: un paso arriba, un paso abajo.'}
   - id: w.tui.push
     use: [read]
     use_reason: 'se lee en las puertas (推 «empuje»); al hablar casi no hace falta'
@@ -434,7 +473,8 @@ entries:
     pinyin: lā
     meaning: {es: tirar (de algo), en: to pull}
     source: {origin: review, batch: 014-2026-10-26-duplicados-diagramas-y-recuadros, file: review-013-2026-10-23-pagar-opinar-y-contrastes.md, date: '2026-10-26'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, aim: meaning, text: '拉 alto y plano, como un tirón largo de la puerta hacia ti: «tire».'}
   - id: g.tui-la
     kind: group
     basis: set
@@ -455,6 +495,7 @@ entries:
     source: {batch: 015-2026-10-31-volver-a-casa-y-para-entender, date: '2026-10-31', file: 'propuesta del agente: HSK 1 por frecuencia', origin: gaps}
     comments:
       - {by: agent, date: '2026-10-31', kind: linguistic, private: false, text: '楼下 «abajo, en la planta de abajo»; 下车 «bajar del coche». Lo contrario es 上: 楼上, 上车.'}
+      - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, aim: meaning, text: '下 cae: la voz baja, como lo que va hacia abajo.'}
   - id: w.zhan
     use: say
     role: content
@@ -466,6 +507,7 @@ entries:
     source: {batch: 015-2026-10-31-volver-a-casa-y-para-entender, date: '2026-10-31', file: 'propuesta del agente: HSK 1 por frecuencia', origin: gaps}
     comments:
       - {by: agent, date: '2026-10-31', kind: linguistic, private: false, text: '地铁站 «estación de metro», 车站 «estación, parada». Como verbo es «estar de pie».'}
+      - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, aim: meaning, text: '站 cae seco, como el autobús que frena en la parada.'}
   - id: w.qiche
     use: say
     role: content
@@ -476,6 +518,7 @@ entries:
     source: {batch: 015-2026-10-31-volver-a-casa-y-para-entender, date: '2026-10-31', file: 'propuesta del agente: HSK 1 por frecuencia', origin: gaps}
     comments:
       - {by: agent, date: '2026-10-31', kind: linguistic, private: false, text: 'Palabra a palabra: 汽 «vapor» + 车 «vehículo». Al hablar, muchas veces basta 车: 我开车 «conduzco».'}
+      - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, aim: meaning, text: '汽 «vapor» + 车 «vehículo»: el vehículo que iba con vapor, el coche.'}
   - id: w.waimian
     use: say
     role: content
@@ -487,6 +530,7 @@ entries:
     comments:
       - {by: agent, date: '2026-10-31', kind: linguistic, private: false, text: '你在外面吗？ «¿estás fuera?». 外 suelto casi no se usa: al hablar, 外面.'}
       - {by: yago, date: '2026-11-06', kind: linguistic, private: false, text: '面 aquí es «lado»: 外面, «el lado de fuera». En 见面 es «cara»: verse las caras. 外 «fuera» sale también en 外国 y 外语.', original: OJO ESTO PENSABA QUE MISN ERA CARA DE FORMA EXCLUSIVA ASI QUE HABRA QUE MATIZAR}
+      - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, aim: meaning, text: '外 «fuera» + 面 «lado»: el lado de fuera. Los dos caen, como la puerta que se cierra al salir.'}
   - id: w.fei
     use: say
     role: content
@@ -497,6 +541,7 @@ entries:
     source: {origin: gaps, batch: 016-2026-11-06-improvisar-y-la-clase-del-6, file: 'propuesta del agente: HSK 1 por frecuencia', date: '2026-11-06'}
     comments:
       - {by: agent, date: '2026-11-06', kind: linguistic, private: false, text: 'El 飞 de 飞机 «avión», la máquina que vuela. 我明天飞北京 «mañana vuelo a Pekín».'}
+      - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, aim: meaning, text: '飞 suena «fei», como el silbido del viento al volar. El mismo de 飞机, la máquina que vuela.'}
   - id: w.laidao
     use: hear
     role: content
@@ -505,7 +550,9 @@ entries:
     pinyin: láidào
     meaning: {es: llegar a (un sitio), en: to arrive at}
     source: {origin: gaps, batch: 016-2026-11-06-improvisar-y-la-clase-del-6, file: 'propuesta del agente: HSK 1 por frecuencia', date: '2026-11-06'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, aim: meaning, text: '来 «venir» + 到 «llegar»: venir hasta llegar. 来 sube y 到 cae: despegas y aterrizas.'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 'El destino va detrás: 欢迎来到中国！ «¡bienvenido a China!». Más de bienvenida que el 到 de cada día.'}
   - id: w.guangchang
     use: hear
     role: content
@@ -516,6 +563,7 @@ entries:
     source: {origin: class, batch: 016-2026-11-06-improvisar-y-la-clase-del-6, file: hoja de clase 2026-11-06, date: '2026-11-06'}
     comments:
       - {by: agent, date: '2026-11-06', kind: linguistic, private: false, text: 'El mismo 场 de 商场 «centro comercial» y 机场 «aeropuerto»: un sitio abierto y grande.'}
+      - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, aim: shape, text: 'Un techo 广 abierto sobre una explanada 场: un espacio amplio, la plaza.'}
   - id: w.huijia
     use: say
     role: content
@@ -526,6 +574,7 @@ entries:
     source: {origin: inbox, batch: 003-2026-10-01-comer-dinero-y-contrastes, file: sin-fecha_pegado-en-el-chat-2.md, date: '2026-10-01'}
     comments:
       - {by: agent, kind: linguistic, private: false, date: '2026-10-01', text: '回 «volver» + 家 «casa». Encadena otra acción detrás: 我回家睡觉 «me voy a casa a dormir».'}
+      - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, aim: meaning, text: '回 sube y 家 se queda arriba y plano: al llegar a casa, por fin descansas.'}
   - id: w.huidao
     use: say
     role: content
@@ -536,6 +585,7 @@ entries:
     source: {batch: 015-2026-10-31-volver-a-casa-y-para-entender, date: '2026-10-31', file: 'propuesta del agente: HSK 1 por frecuencia', origin: gaps}
     comments:
       - {by: agent, date: '2026-10-31', kind: linguistic, private: false, text: '回 «volver» + 到 «llegar»: 我回到家了 «ya estoy de vuelta en casa». Sin 到, 回家 es solo «volver a casa».'}
+      - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, aim: meaning, text: '回 «volver» + 到 «llegar»: ya estás de vuelta. 到 cae, como las llaves que sueltas al llegar.'}
   - id: w.jinlai
     use: say
     role: content
@@ -546,6 +596,7 @@ entries:
     source: {origin: inbox, batch: 009-2026-10-10-situaciones-huecos-y-contrastes, file: review-008-2026-10-08-pedir-ayuda-lugares-y-finales.md, date: '2026-10-09'}
     comments:
       - {by: agent, kind: linguistic, private: false, date: '2026-10-09', text: '进来 es entrar hacia donde está quien habla; 进去, entrar alejándose, hacia allí. El 来 y el 去 dicen hacia dónde: 来 «venir», 去 «ir».'}
+      - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, aim: meaning, text: '进 «entrar» + 来 «venir»: entra hacia mí. 来 sube, hacia quien te llama.'}
   - id: w.jinqu
     use: say
     role: content
@@ -554,7 +605,9 @@ entries:
     pinyin: jìnqù
     meaning: {es: entrar (hacia allí), en: to go in}
     source: {origin: inbox, batch: 009-2026-10-10-situaciones-huecos-y-contrastes, file: review-008-2026-10-08-pedir-ayuda-lugares-y-finales.md, date: '2026-10-09'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, aim: meaning, text: '进 «entrar» + 去 «ir»: entra hacia allí, lejos de mí. 去 cae, como algo que se aleja.'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '去 aleja de quien habla: 我能进去吗？ «¿puedo entrar?», cuando la puerta está allí.'}
   - id: w.chulai
     use: say
     role: content
@@ -565,6 +618,7 @@ entries:
     source: {origin: inbox, batch: 010-2026-10-11-construir-numeros-y-movimiento, file: review-009-2026-10-10-situaciones-huecos-y-contrastes.md, date: '2026-10-11'}
     comments:
       - {by: agent, kind: linguistic, private: false, date: '2026-10-11', text: '出 «salir» + 来 «hacia aquí»: sales hacia donde está quien habla. 快出来！ «¡sal ya!», si te esperan fuera. 出去 es salir alejándose.'}
+      - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, aim: meaning, text: '出 «salir» + 来 «venir»: sal hacia mí, que te espero fuera.'}
     accept_pinyin_mismatch: '来 va átono detrás de un verbo: chūlai'
   - id: w.chuqu
     use: say
@@ -578,6 +632,7 @@ entries:
     comments:
       - {by: yago, kind: linguistic, private: false, date: '2026-10-01', text: '出 es una planta que sale de un tiesto. 出来 chūlái es salir hacia aquí.'}
       - {by: agent, kind: linguistic, private: false, date: '2026-10-01', text: '出去啊？ «¿sales?» es un saludo al cruzarte con alguien que se va.'}
+      - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, aim: meaning, text: '出 «salir» + 去 «ir»: sal y vete, lejos de aquí.'}
   - id: g.chu-direction
     kind: group
     basis: set
@@ -599,7 +654,9 @@ entries:
     meaning: {es: 'en el coche, en el autobús', en: 'in the car, on the bus'}
     accept_pinyin_mismatch: 上 es átono en el habla
     source: {origin: gaps, batch: 017-2026-11-11-pedir-en-el-restaurante, file: 'propuesta del agente: HSK 1 por frecuencia (review 016)', date: '2026-11-11'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, aim: meaning, text: '车 + 上 «encima»: a bordo del vehículo, en el coche o en el autobús.'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '上 aquí es «en»: 车上有很多人 «en el autobús hay mucha gente». Igual en 路上 «por el camino».'}
   - id: w.changcheng
     use: hear
     role: content
@@ -612,6 +669,7 @@ entries:
     source: {origin: attic, batch: 013-2026-10-23-pagar-opinar-y-contrastes, file: 'diapositivas 2026-10-23', date: '2026-10-23', rescued: 018-2026-11-23-paneles-y-contrastes}
     comments:
       - {by: agent, date: '2026-11-23', kind: linguistic, private: false, text: '长 cháng «largo» + 城 chéng «muralla, ciudad amurallada»: la muralla larga. Mide más de veinte mil kilómetros: 长城有两万多公里.'}
+      - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, aim: meaning, text: '长 «largo» + 城 «muralla»: la muralla larga. Los dos suben, como la muralla trepando por los montes.'}
   - id: w.gugong
     use: hear
     role: content
@@ -625,6 +683,7 @@ entries:
     source: {origin: class, batch: 018-2026-11-23-paneles-y-contrastes, file: 'review-017, «Tus notas»: apuntes de clase', date: '2026-11-23'}
     comments:
       - {by: agent, date: '2026-11-23', kind: linguistic, private: false, text: '故 «antiguo, de antes» + 宫 «palacio»: el palacio de antes. En español se la llama Ciudad Prohibida; en chino, simplemente 故宫.'}
+      - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, aim: shape, text: '宫: bajo un tejado 宀, dos bocas 口, una sala tras otra: el palacio de antes 故.'}
   - id: e.laodifang
     use: say
     role: content
@@ -639,6 +698,7 @@ entries:
     comments:
       - {by: agent, date: '2026-11-23', kind: linguistic, private: false, text: 'Palabra a palabra: 老 «viejo, de siempre» + 地方 «sitio»: el sitio de siempre. El mismo 老 de 老朋友 «amigo de toda la vida».'}
       - {by: agent, date: '2026-11-23', kind: usage, private: false, text: 'Al quedar basta con decirlo: 老地方？ «¿en el sitio de siempre?», o 老地方见！ «¡nos vemos donde siempre!».'}
+      - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, aim: meaning, text: '老 «viejo» + 地方 «sitio»: el sitio viejo, el de siempre, como un viejo amigo.'}
   - id: w.cesuo
     use: hear
     role: content

@@ -458,6 +458,8 @@ sentences:
   - id: s.wo-hai-bu-mingbai
     use: say
     kind: example
+    useful: true
+    useful_reason: 'Lo dices tal cual cuando te lo han explicado y aún no lo pillas.'
     segments:
       - {text: 我, ref: w.wo, pinyin: 'wǒ'}
       - {text: 还, ref: w.hai.still, pinyin: 'hái'}
@@ -469,6 +471,8 @@ sentences:
   - id: s.wo-haishi-bu-dong
     use: say
     kind: example
+    useful: true
+    useful_reason: 'Lo dices tal cual tras una segunda explicación.'
     segments:
       - {text: 我, ref: w.wo, pinyin: 'wǒ'}
       - {text: 还是, ref: w.haishi, pinyin: 'háishi'}
@@ -491,6 +495,8 @@ sentences:
   - id: s.wo-ting-bu-dong-ta-shuo-de-hua
     use: say
     kind: example
+    useful: true
+    useful_reason: 'Lo dices tal cual cuando alguien habla rápido o con acento.'
     segments:
       - {text: 我, ref: w.wo, pinyin: 'wǒ'}
       - {text: 听, ref: w.ting, pinyin: 'tīng'}
@@ -605,6 +611,8 @@ sentences:
   - id: s.ni-neng-ting-dong-wo-shuo-de-ma
     use: say
     kind: example
+    useful: true
+    useful_reason: 'Se pregunta tal cual para comprobar que el otro te sigue.'
     segments:
       - {pinyin: nǐ, ref: w.ni, text: 你}
       - {pinyin: néng, ref: w.neng, text: 能}
@@ -620,6 +628,8 @@ sentences:
   - id: s.wo-kan-bu-dao-ni
     use: say
     kind: example
+    useful: true
+    useful_reason: 'Lo dices tal cual en una videollamada o buscando a alguien.'
     segments:
       - {pinyin: wǒ, ref: w.wo, text: 我}
       - {pinyin: kàn, ref: w.kan, text: 看}
@@ -674,6 +684,8 @@ sentences:
   - id: s.keneng-shi-zheyang
     use: hear
     kind: example
+    useful: true
+    useful_reason: 'Respuesta hecha para dar la razón a medias.'
     segments:
       - {pinyin: kěnéng, ref: w.keneng, text: 可能}
       - {pinyin: shì, ref: w.shi, text: 是}
@@ -738,7 +750,7 @@ sentences:
     source: {origin: gaps, batch: 017-2026-11-11-pedir-en-el-restaurante, file: 'propuesta del agente: HSK 1 por frecuencia (review 016)', date: '2026-11-11'}
   - id: s.ni-shuo-de-you-daoli
     use: say
-    kind: example
+    kind: formula
     segments:
       - {pinyin: 'nǐ', ref: w.ni, text: 你}
       - {pinyin: 'shuō', ref: w.shuo, text: 说}

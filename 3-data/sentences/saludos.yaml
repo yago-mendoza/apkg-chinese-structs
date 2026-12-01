@@ -231,6 +231,8 @@ sentences:
   - id: s.dlg-huilai
     use: hear
     kind: example
+    listen: true
+    listen_reason: 'diálogo para oír: entender una miniescena turno a turno (docs/goal.md, monólogos y diálogos)'
     speakers: [A, B, B]
     segments:
       - {text: 你, ref: w.ni, pinyin: nǐ}
@@ -408,12 +410,12 @@ sentences:
     use: say
     kind: formula
     segments:
-      - {text: 孟, ref: w.meng, pinyin: 'Mèng'}
+      - {text: 王, ref: w.wang.surname, pinyin: 'Wáng'}
       - {text: 先生, ref: w.xiansheng, pinyin: 'xiānsheng'}
       - {text: ，}
       - {text: 您好, ref: e.ninhao, pinyin: 'nín hǎo'}
       - {text: ！}
-    translation: {es: '¡Buenos días, señor Mèng!', en: 'Hello, Mr Meng!'}
+    translation: {es: '¡Hola, señor Wang!', en: 'Hello, Mr Wang!'}
     source: {origin: review, batch: 013-2026-10-23-pagar-opinar-y-contrastes, file: review-012-2026-10-19-querer-poder-y-matices.md, date: '2026-10-20'}
   - id: s.gongxi-ni
     use: say
@@ -448,6 +450,8 @@ sentences:
   - id: s.ni-shenme-shihou-huilai
     use: say
     kind: example
+    useful: true
+    useful_reason: 'se pregunta tal cual al despedir a alguien que se va de viaje'
     segments:
       - {pinyin: nǐ, ref: w.ni, text: 你}
       - {pinyin: shénme shíhou, ref: e.shenmeshihou, text: 什么时候}
@@ -480,6 +484,8 @@ sentences:
   - id: s.wo-hen-kaixin
     use: say
     kind: example
+    useful: true
+    useful_reason: 'se dice tal cual para decir que estás contento'
     segments:
       - {pinyin: wǒ, ref: w.wo, text: 我}
       - {pinyin: hěn, ref: w.hen, text: 很}

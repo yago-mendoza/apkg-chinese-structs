@@ -270,7 +270,9 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «No lo entiendo (al oírlo).»'}
     answer: {meaning: No lo entiendo (al oírlo).}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '听 «oír» + 不懂 «no entender»: lo oyes, pero no lo entiendes.'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 'El 不 en medio dice que no se consigue.'}
   - id: x.produce.qing-zai-shuo-yi-bian
     added: 2026-10-11
     lang: es
@@ -281,7 +283,9 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «¿Puede repetirlo, por favor?»'}
     answer: {meaning: '¿Puede repetirlo, por favor?'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '再 «otra vez» va delante del verbo.'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '一遍 cuenta las veces que se hace algo de principio a fin.'}
   - id: x.produce.qing-shuo-man-yidian
     added: 2026-10-11
     lang: es
@@ -292,7 +296,9 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «Más despacio, por favor.»'}
     answer: {meaning: 'Más despacio, por favor.'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '慢一点 va detrás del verbo: «habla más despacio».'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '一点 detrás del adjetivo: «un poco más así».'}
   - id: x.produce.duibuqi-wo-mei-ting-qingchu
     added: 2026-10-11
     lang: es
@@ -303,7 +309,9 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «Perdón, no lo he oído bien.»'}
     answer: {meaning: 'Perdón, no lo he oído bien.'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '听清楚 «oír con claridad»: 清楚 dice cómo salió.'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '没: no lo he conseguido.'}
   - id: x.produce.laoshi-wo-you-yi-ge-wenti
     added: 2026-10-11
     lang: es
@@ -314,7 +322,9 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «Profesora, tengo una pregunta.»'}
     answer: {meaning: 'Profesora, tengo una pregunta.'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '老师 sirve para llamar al profesor: «¡profesora!».'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '问题 aquí es «pregunta».'}
   - id: x.produce.zhege-yong-zhongwen-zenme-shuo
     added: 2026-10-11
     lang: es
@@ -325,7 +335,9 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «¿Cómo se dice esto en chino?»'}
     answer: {meaning: '¿Cómo se dice esto en chino?'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '用中文 «en chino» va delante del verbo: 用 es «usar».'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '怎么说 «cómo se dice».'}
   - id: x.produce.zhege-zi-zenme-du
     added: 2026-10-11
     lang: es
@@ -336,7 +348,9 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «¿Cómo se lee este carácter?»'}
     answer: {meaning: '¿Cómo se lee este carácter?'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '字 es «carácter»; 读, «leerlo en voz alta».'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '怎么 + verbo: «¿cómo se…?».'}
   - id: x.produce.zhege-zi-zenme-xie
     added: 2026-10-11
     lang: es
@@ -347,7 +361,9 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «¿Cómo se escribe este carácter?»'}
     answer: {meaning: '¿Cómo se escribe este carácter?'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '字 es «carácter»; 写, «escribir».'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '怎么 + verbo: «¿cómo se…?».'}
   - id: x.produce.zheyang-shuo-dui-ma
     added: 2026-10-11
     lang: es
@@ -358,7 +374,9 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «¿Se dice así?»'}
     answer: {meaning: '¿Se dice así?'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '这样 «así» va delante del verbo: 这样说 «decirlo así».'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '对吗？ «¿está bien?».'}
   - id: x.produce.zenme-shuo-ne
     added: 2026-10-11
     lang: es
@@ -369,7 +387,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «¿Cómo lo digo…?»'}
     answer: {meaning: '¿Cómo lo digo…?'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '呢 al final alarga la duda: lo dices mientras buscas la palabra.'}
   - id: x.produce.wo-xiangxiang
     added: 2026-10-11
     lang: es
@@ -380,7 +399,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «Déjame pensar.»'}
     answer: {meaning: Déjame pensar.}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 'Verbo repetido, 想想: pensar un momento.'}
   - id: x.produce.wo-xiang-wen-ni-yi-ge-wenti
     added: 2026-10-11
     lang: es
@@ -391,7 +411,9 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «Quería hacerte una pregunta.»'}
     answer: {meaning: Quería hacerte una pregunta.}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '想 + verbo: «quería…», educado.'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '问 lleva detrás a quién y qué: 问你一个问题.'}
   - id: x.produce.wo-xiang-wen-yixia-xishoujian-zai-nali
     added: 2026-10-11
     lang: es
@@ -402,7 +424,9 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «Una pregunta: ¿dónde está el baño?»'}
     answer: {meaning: 'Una pregunta: ¿dónde está el baño?'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '一下 suaviza: «una preguntita».'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '在哪里 va al final: «¿dónde está?».'}
   - id: x.listen.neige-wo-xiang-wen-yixia
     added: 2026-10-11
     lang: es
@@ -413,19 +437,9 @@ exercises:
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: Esto… quería preguntar una cosa.}
-    comments: []
-  - id: x.listen.dlg-shenme-yisi
-    added: 2026-10-11
-    lang: es
-    type: listen
-    sentence: s.dlg-shenme-yisi
-    targets: [s.dlg-shenme-yisi]
-    context: [w.zhe, w.ge, w.shi, w.shenme, w.yisi, w.wo, w.ye, w.bu, w.zhidao, e.meiguanxi, w.women, w.wen, w.yixia, w.laoshi,
-      w.ba.particle]
-    skills: [listening, comprehension]
-    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
-    answer: {meaning: '—¿Qué significa esto? —Yo tampoco lo sé. —No pasa nada, ¡preguntemos a la profesora!'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '那个…… es la muletilla «esto…» para ganar tiempo.'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '一下 suaviza la pregunta.'}
   - id: x.produce.wo-mei-ting-mingbai
     added: 2026-10-11
     lang: es
@@ -436,18 +450,9 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «No lo he entendido (al oírlo).»'}
     answer: {meaning: No lo he entendido (al oírlo).}
-    comments: []
-  - id: x.listen.qing-zai-shuo-liang-bian
-    added: 2026-10-16
-    lang: es
-    type: listen
-    sentence: s.qing-zai-shuo-liang-bian
-    targets: [s.qing-zai-shuo-liang-bian]
-    context: [w.qing, w.zai.again, w.shuo, w.liang, w.bian]
-    skills: [listening, comprehension]
-    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
-    answer: {meaning: 'Dilo otras dos veces, por favor.'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '听明白 «oír y entender»: 明白 dice cómo salió.'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '没: no lo he conseguido.'}
   - id: x.dictation.shuohua
     added: 2026-10-19
     lang: es
@@ -502,17 +507,6 @@ exercises:
     prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 聊天}
     answer: {hanzi: 聊天, pinyin: liáotiān, meaning: charlar}
     comments: []
-  - id: x.produce.yao-shuijiao-hai-xiang-liaotian
-    added: 2026-10-19
-    lang: es
-    type: produce
-    sentence: s.yao-shuijiao-hai-xiang-liaotian
-    targets: [s.yao-shuijiao-hai-xiang-liaotian]
-    context: [w.wo, w.yao, w.shuijiao, w.le, w.danshi, w.hai.still, w.xiang, w.gen, w.ni, w.liaotian]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Me voy a dormir, pero aún me apetece seguir charlando contigo.»'}
-    answer: {meaning: 'Me voy a dormir, pero aún me apetece seguir charlando contigo.'}
-    comments: []
   - id: x.produce.bie-shuohua
     added: 2026-10-19
     lang: es
@@ -523,7 +517,9 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «¡No hables! (¡Calla!)»'}
     answer: {meaning: ¡No hables! (¡Calla!)}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '别 + verbo: «no hagas…».'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '说话 es «hablar», sin decir de qué.'}
   - id: x.produce.you-wenti-ma
     added: 2026-10-19
     lang: es
@@ -534,7 +530,9 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «¿Hay algún problema? (¿alguna pregunta?)»'}
     answer: {meaning: '¿Hay algún problema? (¿alguna pregunta?)'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 'Vale para «¿alguna pregunta?» y para «¿algún problema?».'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 'Sin sujeto: 有 solo es «hay».'}
   - id: x.compose.chat-de-noche
     added: '2026-10-19'
     lang: es
@@ -647,7 +645,9 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «Dímelo, por favor.»'}
     answer: {meaning: 'Dímelo, por favor.'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '告诉 lleva detrás a quién: 告诉我 «dime».'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '请 delante: «por favor».'}
   - id: x.charsound.ji-2
     added: 2026-10-19
     lang: es
@@ -657,7 +657,8 @@ exercises:
     prompt: {text: '¿Cómo suena este hanzi? Escribe la sílaba con su tono.', hanzi: 记}
     answer: {typed: ji4, hanzi: 记, pinyin: jì, meaning: 'Sale en 记得 jìde «acordarse, recordar», 忘记 wàngjì «olvidar», 笔记 bǐjì
         «apuntes, notas».'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '记 es «apuntar, retener»: 记得 «acordarse», 忘记 «olvidar», 笔记 «apuntes».'}
   - id: x.produce.wo-mingbai-le
     added: 2026-10-06
     lang: es
@@ -669,7 +670,9 @@ exercises:
     also: [s.wo-dong-le]
     prompt: {text: 'Dilo en chino, en voz alta: «Ya lo entiendo.»'}
     answer: {meaning: Ya lo entiendo.}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '了 al final marca el cambio: ahora ya lo entiendo.'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '明白 y 懂 valen las dos aquí: 我懂了 también.'}
   - id: x.produce.wo-xiang-wen-yixia
     added: 2026-10-08
     lang: es
@@ -680,7 +683,9 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «Quería preguntar una cosa.»'}
     answer: {meaning: Quería preguntar una cosa.}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '一下 detrás del verbo suaviza: «una preguntita».'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '想 + verbo: «quería…».'}
   - id: x.produce.rang-wo-xiang-yixia
     added: 2026-10-08
     lang: es
@@ -691,7 +696,9 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «Déjame pensarlo un momento.»'}
     answer: {meaning: Déjame pensarlo un momento.}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '让我 «déjame»: 让 + persona + verbo.'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '一下: un momento.'}
   - id: x.produce.ni-keyi-jieshi-yixia-ma
     added: 2026-10-08
     lang: es
@@ -702,7 +709,9 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «¿Me lo puedes explicar?»'}
     answer: {meaning: '¿Me lo puedes explicar?'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '你可以…吗？ pide algo con educación.'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '一下 suaviza: «explícamelo un momento».'}
   - id: x.produce.wo-keyi-wen-ni-ma
     added: 2026-09-29
     lang: es
@@ -713,7 +722,9 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «¿Te puedo preguntar algo?»'}
     answer: {meaning: '¿Te puedo preguntar algo?'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '我可以…吗？ pide permiso.'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '问你 «preguntarte»: la persona va justo detrás.'}
   - id: x.compose.cena-mesa-al-lado
     added: '2026-10-11'
     lang: es
@@ -734,7 +745,9 @@ exercises:
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: 'Perdone, ¿qué es eso?'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '请问 abre una pregunta a un desconocido: «perdone».'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '那 «eso», lo que está lejos.'}
   - id: x.produce.na-shi-shenme
     added: 2026-09-29
     lang: es
@@ -745,7 +758,9 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «¿Qué es eso?»'}
     answer: {meaning: '¿Qué es eso?'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '那 «eso», lejos; 这 «esto», cerca.'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '什么 va donde iría la respuesta.'}
   - id: x.produce.zenme-shuo
     added: 2026-10-01
     lang: es
@@ -756,7 +771,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «¿Cómo se dice?»'}
     answer: {meaning: '¿Cómo se dice?'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '怎么 + verbo: «¿cómo se…?», sin sujeto.'}
   - id: x.produce.zhege-zi-zenme-shuo
     added: 2026-10-07
     lang: es
@@ -767,7 +783,9 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «¿Cómo se dice este carácter?»'}
     answer: {meaning: '¿Cómo se dice este carácter?'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '字 es «carácter»; 怎么说, «¿cómo se dice?».'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 'Para leerlo en voz alta, también 怎么读.'}
   - id: x.nuance.yidian-youdian
     added: '2026-10-23'
     lang: es
@@ -775,7 +793,7 @@ exercises:
     targets: [w.yidian, w.youdian]
     skills: [comprehension, discrimination]
     prompt: {text: '贵一点 y 有点贵: ¿qué cambia?'}
-    answer: {meaning: '贵一点: un poco más caro (comparas). 有点贵: es un poco caro (te quejas).'}
+    answer: {short: '贵一点: más caro. 有点贵: algo caro, como queja.', meaning: '贵一点: un poco más caro (comparas). 有点贵: es un poco caro (te quejas).'}
     comments: []
   - id: x.dictation.hua.words
     added: 2026-10-23
@@ -937,7 +955,9 @@ exercises:
     also: [s.zhege-shi-shenme-yisi]
     prompt: {text: 'Dilo en chino, en voz alta: «¿Qué significa esto?»'}
     answer: {meaning: '¿Qué significa esto?'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '意思 es «significado»: ¿qué significado tiene esto?'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 'Con 这 o con 这个 delante, las dos valen.'}
   - id: x.produce.wo-bu-mingbai-ni-de-yisi
     added: 2026-10-23
     lang: es
@@ -948,7 +968,9 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «No entiendo lo que quieres decir.»'}
     answer: {meaning: No entiendo lo que quieres decir.}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '你的意思 «lo que quieres decir», literalmente «tu significado».'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '明白 es «entender la idea».'}
   - id: x.produce.hen-you-yisi
     added: 2026-10-23
     lang: es
@@ -959,18 +981,9 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «¡Qué interesante!»'}
     answer: {meaning: ¡Qué interesante!}
-    comments: []
-  - id: x.produce.wo-bu-mingbai-ta-de-hua
-    added: 2026-10-23
-    lang: es
-    type: produce
-    sentence: s.wo-bu-mingbai-ta-de-hua
-    targets: [s.wo-bu-mingbai-ta-de-hua]
-    context: [w.wo, w.bu, w.mingbai, w.ta.he, w.de, w.hua.words]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «No entiendo lo que dice.»'}
-    answer: {meaning: No entiendo lo que dice.}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '有意思 «tener significado» es «interesante».'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '很 delante lo deja como frase completa.'}
   - id: x.produce.ni-tingdao-le-ma
     added: 2026-10-23
     lang: es
@@ -981,7 +994,9 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «¿Lo has oído?»'}
     answer: {meaning: '¿Lo has oído?'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '听到 «llegar a oír»: 到 dice que se consigue.'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '了吗 al final: ¿ya…?'}
   - id: x.nuance.tingbujian-tingbudong
     added: '2026-10-26'
     lang: es
@@ -989,7 +1004,7 @@ exercises:
     targets: [w.dong, w.ting]
     skills: [comprehension, discrimination]
     prompt: {text: '我听不懂 y 我听不见: ¿qué cambia?'}
-    answer: {meaning: '听不见: no te llega el sonido. 听不懂: lo oyes, pero no lo entiendes.'}
+    answer: {short: '听不见: no lo oyes. 听不懂: no lo entiendes.', meaning: '听不见: no te llega el sonido. 听不懂: lo oyes, pero no lo entiendes.'}
     comments: []
   - id: x.nuance.tingbudong-bumingbai
     added: '2026-10-26'
@@ -998,7 +1013,7 @@ exercises:
     targets: [w.dong, w.mingbai]
     skills: [comprehension, discrimination]
     prompt: {text: '我听不懂他说的话 y 我不明白他的话: ¿qué cambia?'}
-    answer: {meaning: '听不懂: no entiendes lo que oyes, el idioma o las palabras. 不明白: entiendes las palabras, pero no lo que quiere decir.'}
+    answer: {short: '听不懂: las palabras. 不明白: la idea.', meaning: '听不懂: no entiendes lo que oyes, el idioma o las palabras. 不明白: entiendes las palabras, pero no lo que quiere decir.'}
     comments: []
   - id: x.situation.ting-bu-jian
     added: '2026-10-26'
@@ -1010,7 +1025,9 @@ exercises:
     accept_pinyin_mismatch: '不 átono entre 听 y 见: tīng bu jiàn'
     prompt: {text: 'Situación. Te llaman por teléfono desde un sitio con mucho ruido y no oyes nada. ¿Qué dices?'}
     answer: {hanzi: '我听不见。', pinyin: 'wǒ tīng bu jiàn', meaning: 'no lo oigo'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '听不见: el sonido no te llega.'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 'El 不 en medio dice que no se consigue.'}
   - id: x.compose.reunion-no-entiendo
     added: '2026-10-26'
     lang: es
@@ -1031,7 +1048,9 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «Todavía no lo entiendo.»'}
     answer: {meaning: Todavía no lo entiendo.}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '还 + 不: «todavía no».'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '明白 es «entender la idea».'}
   - id: x.produce.wo-haishi-bu-dong
     added: 2026-10-26
     lang: es
@@ -1042,7 +1061,9 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «Sigo sin entenderlo.»'}
     answer: {meaning: Sigo sin entenderlo.}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '还是 aquí es «sigue igual»: sigo sin entenderlo.'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 'Es otro 还是 que el de las preguntas «¿A o B?».'}
   - id: x.produce.wo-ting-bu-jian
     added: 2026-10-26
     lang: es
@@ -1053,7 +1074,9 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «No lo oigo.»'}
     answer: {meaning: No lo oigo.}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '听不见: el sonido no te llega.'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 'El 不 en medio dice que no se consigue.'}
   - id: x.produce.wo-ting-bu-dong-ta-shuo-de-hua
     added: 2026-10-26
     lang: es
@@ -1064,18 +1087,9 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «No le entiendo cuando habla.»'}
     answer: {meaning: No le entiendo cuando habla.}
-    comments: []
-  - id: x.produce.wo-shuo-le-wo-bu-yao-shui
-    added: 2026-10-26
-    lang: es
-    type: produce
-    sentence: s.wo-shuo-le-wo-bu-yao-shui
-    targets: [s.wo-shuo-le-wo-bu-yao-shui]
-    context: [w.wo, w.shuo, w.le, w.bu, w.yao, w.shui]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «¡Ya te he dicho que no quiero agua!»'}
-    answer: {meaning: ¡Ya te he dicho que no quiero agua!}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '他说的话 «lo que él dice»: 的 une lo que dice con 话.'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '听不懂: lo oyes, pero no lo entiendes.'}
   - id: x.choice.telefono-tingbudong
     added: '2026-10-31'
     lang: es
@@ -1085,7 +1099,9 @@ exercises:
     accept_pinyin_mismatch: '不 átono entre 听 y 懂: tīng bu dǒng'
     prompt: {options: [我听不见。, 我听不懂。, 我看不见。], text: 'Elige. Hablas por teléfono con un amigo chino: lo oyes perfectamente, pero no conoces las palabras que usa.'}
     answer: {choice: b, hanzi: 我听不懂。, meaning: '听不懂: lo oyes, pero no lo entiendes. 听不见: no te llega el sonido.', pinyin: wǒ tīng bu dǒng}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '听 «oír» + 不懂 «no entender»: lo oyes, pero no lo entiendes.'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 'El 不 en medio dice que no se consigue.'}
   - id: x.pair.qi-ti
     added: '2026-10-31'
     lang: es
@@ -1098,28 +1114,6 @@ exercises:
     prompt: {audio: true, text: 'Suenan dos. ¿Cuál es tí, el de 问题, la 1.ª o la 2.ª?'}
     answer: {meaning: 'La 1.ª: tí 题, el de 问题. La 2.ª era qǐ 起, el de 对不起.'}
     comments: []
-  - id: x.produce.wo-zhidao-zhege-ci-danshi-bu-dong
-    added: 2026-10-31
-    lang: es
-    type: produce
-    sentence: s.wo-zhidao-zhege-ci-danshi-bu-dong
-    targets: [s.wo-zhidao-zhege-ci-danshi-bu-dong]
-    context: [w.wo, w.zhidao, w.zhe, w.ge, w.ci.word, w.danshi, w.bu, w.dong, w.ta.it, w.de, w.yisi]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Conozco esta palabra, pero no entiendo lo que significa.»'}
-    answer: {meaning: 'Conozco esta palabra, pero no entiendo lo que significa.'}
-    comments: []
-  - id: x.listen.wo-bu-zhidao-ni-dong-ma
-    added: 2026-10-31
-    lang: es
-    type: listen
-    sentence: s.wo-bu-zhidao-ni-dong-ma
-    targets: [s.wo-bu-zhidao-ni-dong-ma]
-    context: [w.wo, w.bu, w.zhidao, w.ni, w.dong, w.ma]
-    skills: [listening, comprehension]
-    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
-    answer: {meaning: 'No lo sé. ¿Tú lo entiendes?'}
-    comments: []
   - id: x.produce.ni-neng-shuo-de-geng-man-yidian-ma
     added: 2026-10-31
     lang: es
@@ -1130,7 +1124,9 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «¿Puedes hablar un poco más despacio?»'}
     answer: {meaning: '¿Puedes hablar un poco más despacio?'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '说得 + cómo: 得 dice cómo se hace la acción.'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '更 «más»; 一点 «un poco».'}
   - id: x.produce.wo-you-yi-ge-wenti
     added: 2026-10-31
     lang: es
@@ -1141,18 +1137,9 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «Tengo una pregunta.»'}
     answer: {meaning: Tengo una pregunta.}
-    comments: []
-  - id: x.produce.zhege-wenti-hen-nan
-    added: 2026-10-31
-    lang: es
-    type: produce
-    sentence: s.zhege-wenti-hen-nan
-    targets: [s.zhege-wenti-hen-nan]
-    context: [w.zhe, w.ge, w.wenti, w.hen, w.nan]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Esta pregunta es muy difícil.»'}
-    answer: {meaning: Esta pregunta es muy difícil.}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '问题 aquí es «pregunta».'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '有 + 一个: tengo una.'}
   - id: x.produce.ni-zai-shuo-shenme
     added: 2026-10-31
     lang: es
@@ -1163,7 +1150,9 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «¿Qué estás diciendo?»'}
     answer: {meaning: '¿Qué estás diciendo?'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '在 delante del verbo: está pasando ahora.'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 'Según el tono, suena a enfado: «¿pero qué dices?».'}
   - id: x.cloze.yi.xia-ding-dian.c
     added: '2026-11-06'
     lang: es
@@ -1213,7 +1202,9 @@ exercises:
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: '¿Entiendes lo que digo?'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '能听懂 «poder entender al oírlo».'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '我说的 «lo que digo»: con 的 y sin nombre detrás.'}
   - id: x.produce.ni-neng-ting-dong-wo-shuo-de-ma
     added: 2026-11-06
     lang: es
@@ -1224,7 +1215,9 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «¿Entiendes lo que digo?»'}
     answer: {meaning: '¿Entiendes lo que digo?'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '能听懂 «poder entender al oírlo».'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '我说的 «lo que digo»: con 的 y sin nombre detrás.'}
   - id: x.produce.wo-kan-bu-dao-ni
     added: 2026-11-06
     lang: es
@@ -1235,7 +1228,9 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «No te veo.»'}
     answer: {meaning: No te veo.}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '看不到: miras, pero no llegas a ver.'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 'El 不 en medio dice que no se consigue.'}
   - id: x.produce.wo-juede-bu-shi
     added: 2026-11-06
     lang: es
@@ -1246,7 +1241,9 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «Creo que no.»'}
     answer: {meaning: Creo que no.}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '我觉得 + lo que crees: «creo que…».'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '不是 solo: «que no».'}
   - id: x.produce.hao-wenti
     added: 2026-11-06
     lang: es
@@ -1257,7 +1254,9 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «¡Buena pregunta!»'}
     answer: {meaning: ¡Buena pregunta!}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '好 + nombre: «¡buena pregunta!».'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 'Aquí 问题 es «pregunta».'}
   - id: x.produce.wo-bu-zhidao-zenme-shuo
     added: 2026-11-06
     lang: es
@@ -1268,7 +1267,9 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «No sé cómo decirlo.»'}
     answer: {meaning: No sé cómo decirlo.}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '不知道 + 怎么说: «no sé cómo decirlo».'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 'La pregunta va dentro, sin 吗.'}
   - id: x.produce.ni-juede-ne
     added: 2026-11-06
     lang: es
@@ -1279,7 +1280,9 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «¿Y tú qué opinas?»'}
     answer: {meaning: '¿Y tú qué opinas?'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '呢 devuelve la pregunta: «¿y tú?».'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '觉得 «opinar, parecer».'}
   - id: x.listen.keneng-shi-zheyang
     added: 2026-11-06
     lang: es
@@ -1290,7 +1293,9 @@ exercises:
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: Puede que sea así.}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '可能 delante del verbo: «puede que».'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '这样 «así».'}
   - id: x.dictation.ganjue
     added: 2026-11-06
     lang: es
@@ -1375,7 +1380,9 @@ exercises:
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: '¿Cómo se dice esto?'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '这个 «esto» + 怎么说 «¿cómo se dice?».'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 'Señalando algo, sirve para aprender cualquier palabra.'}
   - id: x.produce.zhege-zenme-shuo
     added: 2026-11-11
     lang: es
@@ -1386,7 +1393,9 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «¿Cómo se dice esto?»'}
     answer: {meaning: '¿Cómo se dice esto?'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '这个 «esto» + 怎么说 «¿cómo se dice?».'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 'Señalando algo, sirve para aprender cualquier palabra.'}
   - id: x.listen.ni-shuo-shenme-zai-shuo-yi-bian
     added: 2026-11-11
     lang: es
@@ -1397,7 +1406,9 @@ exercises:
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: '¿Qué dices? Repítelo.'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '再说一遍: 再 «otra vez» delante y 一遍 «una vez entera» detrás.'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '你说什么？, con tono de sorpresa, es «¿cómo?».'}
   - id: x.produce.ni-shuo-shenme-zai-shuo-yi-bian
     added: 2026-11-11
     lang: es
@@ -1408,7 +1419,9 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «¿Qué dices? Repítelo.»'}
     answer: {meaning: '¿Qué dices? Repítelo.'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '再说一遍: 再 «otra vez» delante y 一遍 «una vez entera» detrás.'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '你说什么？, con tono de sorpresa, es «¿cómo?».'}
   - id: x.produce.wo-mei-ting-qingchu-zai-shuo-yi-bian
     added: 2026-11-11
     lang: es
@@ -1419,7 +1432,9 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «No lo he oído bien, ¿puedes repetirlo?»'}
     answer: {meaning: 'No lo he oído bien, ¿puedes repetirlo?'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '没听清楚: no lo he oído con claridad.'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '能再说一遍吗？ «¿puedes repetirlo?», con 能 «poder».'}
   - id: x.produce.wo-jizhu-le
     added: 2026-11-11
     lang: es
@@ -1430,7 +1445,9 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «Ya me lo sé (no se me olvida).»'}
     answer: {meaning: Ya me lo sé (no se me olvida).}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '记住: 住 dice que se queda fijo.'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '了: ya está, ya me lo sé.'}
   - id: x.nuance.qing-three
     added: '2026-11-23'
     lang: es
@@ -1438,7 +1455,7 @@ exercises:
     targets: [w.qingchu, w.nianqing, w.qing]
     skills: [comprehension, discrimination]
     prompt: {text: 'qīng en 清楚 y en 年轻, qǐng en 请: ¿qué pieza lleva cada hanzi?'}
-    answer: {meaning: '清: agua 氵. 轻: carro 车. 请: palabra 讠. Los tres suenan qing por 青.'}
+    answer: {short: '清 agua 氵, 轻 carro 车, 请 palabra 讠.', meaning: '清: agua 氵. 轻: carro 车. 请: palabra 讠. Los tres suenan qing por 青.'}
     comments:
     - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '清楚 «claro»: 清 es agua limpia (氵 + 青); 楚 se usa aquí por su sonido.'}
     - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '年轻 «joven»: 轻 es «ligero», con 车: un carro ligero.'}
@@ -1451,7 +1468,7 @@ exercises:
     reveal: [s.ni-kending-lei-le]
     skills: [comprehension, discrimination]
     prompt: {text: '你肯定累了 y 你一定累了: ¿qué cambia?'}
-    answer: {meaning: 'Casi nada: «seguro que estás cansado». 肯定 suena a convicción tuya; 一定, a lo que deduces al verte.'}
+    answer: {short: 'Casi nada: «seguro que estás cansado».', meaning: 'Casi nada: «seguro que estás cansado». 肯定 suena a convicción tuya; 一定, a lo que deduces al verte.'}
     comments: []
   - id: x.dictation.kending
     added: 2026-11-23
@@ -1481,7 +1498,9 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «Lo que dices tiene sentido.»'}
     answer: {meaning: Lo que dices tiene sentido.}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '说得 + cómo: 得 dice cómo se dice.'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '道理 es «la razón de las cosas»: 有道理 «tiene sentido».'}
   - id: x.produce.rang-wo-xiangxiang
     added: 2026-11-23
     lang: es
@@ -1492,7 +1511,9 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «Déjame pensarlo.»'}
     answer: {meaning: Déjame pensarlo.}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '让我 «déjame».'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '想想: verbo repetido, pensar un momento.'}
   - id: x.produce.ting-qilai-bucuo
     added: 2026-11-23
     lang: es
@@ -1503,7 +1524,9 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «Suena bien.»'}
     answer: {meaning: Suena bien.}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '听起来 «al oírlo, parece»: 起来 da la impresión.'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '不错 «nada mal», es decir, «bien».'}
   - id: x.produce.wo-mei-yijian
     added: 2026-11-23
     lang: es
@@ -1514,18 +1537,9 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «Por mí, bien.»'}
     answer: {meaning: 'Por mí, bien.'}
-    comments: []
-  - id: x.listen.ni-kending-lei-le
-    added: 2026-11-23
-    lang: es
-    type: listen
-    sentence: s.ni-kending-lei-le
-    targets: [s.ni-kending-lei-le]
-    context: [w.ni, w.kending, w.lei, w.le]
-    skills: [listening, comprehension]
-    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
-    answer: {meaning: Seguro que estás cansado.}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '意见 es «objeción»: no tengo nada en contra.'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 'Es la forma de decir «por mí, bien».'}
   - id: x.produce.hai-xing
     added: 2026-11-23
     lang: es
@@ -1536,7 +1550,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «No está mal.»'}
     answer: {meaning: No está mal.}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '还 aquí es «más o menos»; 行, «vale»: no está mal.'}
   - id: x.produce.bu-yao-zheyang
     added: 2026-11-23
     lang: es
@@ -1547,7 +1562,9 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «¡Así no!»'}
     answer: {meaning: ¡Así no!}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '不要 + algo: «no hagas eso».'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '这样 «así».'}
   - id: x.nuance.biede-yidian
     added: '2026-11-23'
     lang: es
@@ -1556,7 +1573,7 @@ exercises:
     reveal: [s.hai-yao-biede-ma, s.hai-yao-yidian-ma]
     skills: [comprehension, discrimination]
     prompt: {text: '还要别的吗？ y 还要一点吗？: ¿qué te ofrecen en cada una?'}
-    answer: {meaning: 'Con 别的, otra cosa distinta (otro plato). Con 一点, más de lo mismo (más arroz).'}
+    answer: {short: '别的: otra cosa. 一点: más de lo mismo.', meaning: 'Con 别的, otra cosa distinta (otro plato). Con 一点, más de lo mismo (más arroz).'}
     comments: []
   - id: x.nuance.dian-yidian-yidiandian
     added: '2026-12-01'
@@ -1566,7 +1583,7 @@ exercises:
     reveal: [s.lai-dian-shui, s.lai-yidian-shui, s.lai-yidiandian-shui]
     skills: [comprehension, discrimination]
     prompt: {text: '来点水, 来一点水 y 来一点点水: ¿cuánta agua?'}
-    answer: {meaning: 'Las dos primeras, lo mismo: un poco. 一点点: un poquito.'}
+    answer: {short: '点 y 一点: un poco. 一点点: un poquito.', meaning: 'Las dos primeras, lo mismo: un poco. 一点点: un poquito.'}
     comments:
     - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '点 es 一点 sin el 一: hablando rápido, se cae.'}
     - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 'Repetir el 点 achica: 一点点 es menos que 一点.'}
@@ -1578,7 +1595,7 @@ exercises:
     reveal: [s.ni-xiang-shuo-shenme, s.ni-xiang-liao-shenme, s.ni-xiang-gaosu-wo-shenme]
     skills: [comprehension, discrimination]
     prompt: {text: '你想说什么？, 你想聊什么？ y 你想告诉我什么？: ¿qué cambia?'}
-    answer: {meaning: '说: qué quieres decir. 聊: de qué quieres charlar. 告诉我: qué quieres contarme.'}
+    answer: {short: '说: decir. 聊: charlar. 告诉我: contarme.', meaning: '说: qué quieres decir. 聊: de qué quieres charlar. 告诉我: qué quieres contarme.'}
     comments:
     - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '聊 lleva el tema detrás: 聊什么, 聊人生. 聊天 es la actividad, sin tema.'}
     - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '告诉 siempre lleva a quién: 告诉我, 告诉他.'}
@@ -1683,4 +1700,6 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «Más alto, por favor.»'}
     answer: {meaning: 'Más alto, por favor.'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '大声 «en voz alta»; 一点 detrás: «un poco más».'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '请 delante: «por favor».'}

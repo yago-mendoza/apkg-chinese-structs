@@ -4,6 +4,8 @@ sentences:
   - id: s.tianqi-hen-leng
     use: say
     kind: example
+    useful: true
+    useful_reason: 'Comentario del tiempo que se dice tal cual, al salir a la calle o al saludar.'
     segments:
       - {text: 天气, ref: w.tianqi, pinyin: tiānqì}
       - {text: 很, ref: w.hen, pinyin: hěn}
@@ -24,6 +26,8 @@ sentences:
   - id: s.tianqi-leng-ma
     use: say
     kind: example
+    useful: true
+    useful_reason: 'Pregunta corriente, tal cual, a quien está en otro sitio o acaba de entrar.'
     segments:
       - {text: 天气, ref: w.tianqi, pinyin: tiānqì}
       - {text: 冷, ref: w.leng, pinyin: lěng}
@@ -44,6 +48,8 @@ sentences:
   - id: s.xiayu-le
     use: hear
     kind: example
+    useful: true
+    useful_reason: 'Lo que se dice tal cual al ver que empieza a llover.'
     segments:
       - {text: 下雨, ref: w.xiayu, pinyin: xiàyǔ}
       - {text: 了, ref: w.le, pinyin: le}
@@ -63,6 +69,8 @@ sentences:
   - id: s.yao-xiayu-le
     use: hear
     kind: example
+    useful: true
+    useful_reason: 'Lo que se dice tal cual al ver el cielo cargado.'
     segments:
       - {text: 要, ref: w.yao, pinyin: yào}
       - {text: 下雨, ref: w.xiayu, pinyin: xiàyǔ}
@@ -73,6 +81,8 @@ sentences:
   - id: s.mingtian-hui-xiayu
     use: say
     kind: example
+    useful: true
+    useful_reason: 'Se dice tal cual al hablar del pronóstico o al hacer planes.'
     segments:
       - {text: 明天, ref: w.mingtian, pinyin: míngtiān}
       - {text: 会, ref: w.hui.can, pinyin: huì}
@@ -136,6 +146,8 @@ sentences:
   - id: s.jintian-tianqi-bu-leng-bu-re
     use: hear
     kind: example
+    listen: true
+    listen_reason: 'Diálogo breve de clase para entender de corrido: pregunta de opinión y respuesta con 不…不….'
     segments:
       - {text: 你, ref: w.ni, pinyin: 'nǐ'}
       - {text: 觉得, ref: w.juede, pinyin: 'juéde'}
@@ -162,6 +174,8 @@ sentences:
   - id: s.jintian-feng-hen-da
     use: say
     kind: example
+    useful: true
+    useful_reason: 'Comentario del tiempo que se dice tal cual.'
     segments:
       - {text: 今天, ref: w.jintian, pinyin: 'jīntiān'}
       - {text: 风, ref: w.feng, pinyin: 'fēng'}
@@ -217,6 +231,8 @@ sentences:
   - id: s.jintian-shi-qingtian
     use: say
     kind: example
+    useful: true
+    useful_reason: 'Se dice tal cual para contar que hace sol.'
     segments:
       - {pinyin: 'jīntiān', ref: w.jintian, text: 今天}
       - {pinyin: 'shì', ref: w.shi, text: 是}

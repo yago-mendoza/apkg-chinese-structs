@@ -12,7 +12,9 @@ entries:
     source: {origin: class, batch: 001-2026-09-25-primeras-clases, file: sin-fecha_hojas-01-06.txt, date: '2026-09-21'}
     frequency: {}
     relations: []
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: mnemonic, aim: meaning, private: false, text: 'Te señalas el pecho y preguntas «¿wǒ?»: la voz se hunde y rebota, como quien duda de que le toque a él: yo.'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '我 no cambia de forma: es «yo» y también «me», «mí». 我是学生 «soy estudiante»; 跟我来 «ven conmigo».'}
   - id: w.ni
     use: say
     role: content
@@ -21,7 +23,9 @@ entries:
     pinyin: nǐ
     meaning: {es: tú, en: you}
     source: {origin: class, batch: 001-2026-09-25-primeras-clases, file: sin-fecha_hojas-01-06.txt, date: '2026-09-21'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: mnemonic, aim: meaning, private: false, text: '«Nǐ»: la voz baja y vuelve a subir, como el dedo que baja hasta el otro y sube hasta su cara: tú.'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '你 tampoco cambia: «tú», «te», «ti». 你好 es, palabra a palabra, «tú bien».'}
   - id: w.nin
     use: say
     role: content
@@ -32,6 +36,7 @@ entries:
     source: {origin: class, batch: 001-2026-09-25-primeras-clases, file: sin-fecha_hojas-01-06.txt, date: '2026-09-21'}
     comments:
       - {by: yago, kind: note, private: false, date: 2026-09-25, text: 'Forma respetuosa de 你: para personas mayores, clientes o desconocidos.', original: formal / respetuoso}
+      - {by: agent, date: '2026-12-01', kind: mnemonic, aim: meaning, private: false, text: 'Para hablar con respeto la voz sube, nín, como quien levanta la mirada hacia alguien mayor: usted.'}
   - id: w.women
     use: say
     role: content
@@ -40,7 +45,9 @@ entries:
     pinyin: wǒmen
     meaning: {es: nosotros, en: we}
     source: {origin: class, batch: 001-2026-09-25-primeras-clases, file: sin-fecha_hojas-01-06.txt, date: '2026-09-21'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: mnemonic, aim: shape, private: false, text: 'Yo 我 cruzo la puerta 门 de 们 con más gente 亻 detrás: ya no soy solo yo, somos nosotros.'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '们 hace el plural solo de personas: 我们, 你们, 他们. Las cosas no lo llevan: 三本书 «tres libros».'}
   - id: w.nimen
     use: say
     role: content
@@ -49,7 +56,9 @@ entries:
     pinyin: nǐmen
     meaning: {es: vosotros, en: you (plural)}
     source: {origin: class, batch: 001-2026-09-25-primeras-clases, file: sin-fecha_hojas-01-06.txt, date: '2026-09-21'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: mnemonic, aim: shape, private: false, text: 'Señalas a uno, 你, y detrás de él asoma por la puerta 门 de 们 todo su grupo: vosotros.'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '你们 sirve para «vosotros» y para «ustedes»: el camarero dice 你们点什么？ «¿qué van a pedir?».'}
   - id: w.ta.he
     use: say
     role: content
@@ -58,7 +67,9 @@ entries:
     pinyin: tā
     meaning: {es: él, en: he}
     source: {origin: class, batch: 001-2026-09-25-primeras-clases, file: sin-fecha_hojas-01-06.txt, date: '2026-09-21'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: mnemonic, aim: meaning, private: false, text: 'Tā, alto y plano, como el brazo extendido que señala a alguien a lo lejos: él.'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 'Por escrito, 他 es «él»; al oído, 他, 她 y 它 son el mismo tā y lo aclara el contexto.'}
   - id: w.ta.she
     use: [read]
     role: content
@@ -70,6 +81,7 @@ entries:
     source: {origin: class, batch: 001-2026-09-25-primeras-clases, file: sin-fecha_hojas-01-06.txt, date: '2026-09-21'}
     comments:
       - {by: agent, date: '2026-10-31', kind: tip, private: false, text: '他 «él», 她 «ella» y 它 «ello» suenan igual, tā: al hablar no se distinguen; por escrito, según quién.'}
+      - {by: agent, date: '2026-12-01', kind: mnemonic, aim: shape, private: false, text: 'La persona 亻 de 他 se cambia por una mujer 女: ella. Suena igual, tā, alto y plano.'}
   - id: w.ta.it
     use: [read]
     role: content
@@ -81,6 +93,7 @@ entries:
     source: {origin: class, batch: 001-2026-09-25-primeras-clases, file: sin-fecha_hojas-13-15.txt, date: '2026-09-23'}
     comments:
       - {by: yago, kind: note, private: false, date: 2026-09-25, text: Se usa para animales y cosas., original: animals}
+      - {by: agent, date: '2026-12-01', kind: mnemonic, aim: shape, private: false, text: 'Un techo 宀 sin nadie debajo, solo algo enroscado: ni él ni ella, ello: una cosa o un animal.'}
   - id: w.tamen
     use: say
     role: content
@@ -89,7 +102,9 @@ entries:
     pinyin: tāmen
     meaning: {es: ellos, en: they}
     source: {origin: class, batch: 001-2026-09-25-primeras-clases, file: sin-fecha_hojas-01-06.txt, date: '2026-09-21'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: mnemonic, aim: shape, private: false, text: 'Él 他 cruza la puerta 门 de 们 con más gente detrás: ya no es él solo, son ellos.'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '他们 es un grupo de hombres o mixto; si son solo mujeres, 她们. Suenan igual.'}
   - id: w.dajia
     use: say
     role: content
@@ -100,7 +115,9 @@ entries:
     source: {origin: class, batch: 001-2026-09-25-primeras-clases, file: sin-fecha_hojas-01-06.txt, date: '2026-09-21'}
     comments:
       - {by: yago, kind: linguistic, private: false, date: '2026-09-29', text: 'Suele ir con 都: 大家都来了 «ya estamos todos».', original: (¡ah claor es dice dajia dou'!!)}
-      - {by: yago, kind: linguistic, private: false, date: '2026-10-01', text: '大 «grande» + 家 «familia, casa»: era «la gran familia», todo el grupo, y de ahí «todos». Es el mismo 家 de 一家人 «una familia» y del clasificador de negocios: 一家饭店 «un restaurante».', original: 'le vendria bien explicacion cruzada conectar con lo de que tb se usa clasificsdor de familia under roof edifico o nosek ehabias contado'}
+      - {by: yago, kind: linguistic, private: false, date: '2026-10-01', text: '大 «grande» + 家 «familia, casa»: era «la gran familia», todo el grupo, y de ahí «todos».', original: 'le vendria bien explicacion cruzada conectar con lo de que tb se usa clasificsdor de familia under roof edifico o nosek ehabias contado'}
+      - {by: yago, kind: linguistic, private: false, date: '2026-10-01', text: 'Es el mismo 家 de 一家人 «una familia» y del clasificador de negocios: 一家饭店 «un restaurante».'}
+      - {by: agent, date: '2026-12-01', kind: mnemonic, aim: meaning, private: false, text: 'Una casa 家 enorme 大 donde cabe todo el mundo: todos. Dà cae con fuerza y jiā se queda arriba, como quien llama a todos desde la puerta.'}
   - id: w.laoshi
     use: say
     role: content
@@ -110,7 +127,9 @@ entries:
     meaning: {es: 'profesor, profesora', en: teacher}
     relations: [p.third-tone-half]
     source: {origin: class, batch: 001-2026-09-25-primeras-clases, file: sin-fecha_hojas-01-06.txt, date: '2026-09-21'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: mnemonic, aim: meaning, private: false, text: 'El maestro 师 de pelo blanco 老 que lleva años enseñando. Lǎo se hunde como una cabeza que asiente; shī se queda alta, como la voz que dicta.'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 'El 老 de 老师 no dice la edad: es de respeto. Un profesor joven también es 老师, y se le saluda así: 老师好！.'}
   - id: w.xuesheng
     use: say
     role: content
@@ -121,6 +140,7 @@ entries:
     source: {origin: class, batch: 001-2026-09-25-primeras-clases, file: sin-fecha_hojas-01-06.txt, date: '2026-09-21'}
     comments:
       - {by: yago, aim: shape, kind: mnemonic, private: false, date: 2026-09-25, text_en: "A child studying under a roof, surrounded by their school things.", text: 'Un niño que estudia bajo un techo, rodeado de sus útiles de aprendizaje.', original: niño estudiando bajo un techo con utensilios de aprendizaje}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 'Palabra a palabra: 学 «estudiar» + 生 «persona que…»: el que estudia. El mismo 生 está en 医生 «médico».'}
   - id: w.pengyou
     use: say
     role: content
@@ -130,7 +150,9 @@ entries:
     meaning: {es: 'amigo, amiga', en: friend}
     accept_pinyin_mismatch: tono neutro en la segunda sílaba en el habla estándar; los diccionarios dan el tono de cita
     source: {origin: class, batch: 001-2026-09-25-primeras-clases, file: sin-fecha_hojas-01-06.txt, date: '2026-09-21'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: mnemonic, aim: meaning, private: false, text: 'Péng sube, como dos manos que chocan en alto; you, flojo, como el abrazo que viene después: amigo.'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '朋友 vale para «amigo» y «amiga». Con 女 o 男 delante cambia de sentido: 女朋友 es «novia».'}
   - id: w.gongchengshi
     use: say
     role: content
@@ -140,8 +162,8 @@ entries:
     meaning: {es: 'ingeniero, ingeniera', en: engineer}
     source: {origin: class, batch: 001-2026-09-25-primeras-clases, file: sin-fecha_hojas-07-12.txt, date: '2026-09-23'}
     comments:
-      - {by: yago, kind: note, private: false, date: 2026-09-25, text: Mi profesión., original: mi profession}
       - {by: agent, kind: linguistic, private: false, date: 2026-09-25, text: '师 aparece en profesiones y maestros, como en 老师.'}
+      - {by: agent, date: '2026-12-01', kind: mnemonic, aim: meaning, private: false, text: 'El maestro 师 de las obras 工程: el ingeniero. Gōng y shī, altos y planos a los lados, y chéng sube en medio como una grúa.'}
   - id: w.ren
     use: say
     role: content
@@ -152,7 +174,9 @@ entries:
     standalone: 'yes'
     connection: {kind: sound, with: [认], text: '人 rén da el sonido a 认 rèn (认识), con 讠 «palabra»: reconocer a alguien.'}
     source: {origin: class, batch: 001-2026-09-25-primeras-clases, file: sin-fecha_hojas-01-06.txt, date: '2026-09-21'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: mnemonic, aim: shape, private: false, text: 'Dos piernas que se ponen de pie: rén sube, como una persona que se levanta.'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 'Para contar personas va el clasificador: 三个人 «tres personas». País + 人 da la nacionalidad: 中国人 «chino».'}
   - id: g.ta-ta-ta
     kind: group
     basis: homophone
@@ -232,6 +256,7 @@ entries:
     source: {origin: class, batch: 006-2026-10-06-edad-numeros-y-familia, file: diapositivas 2026-10-06, date: '2026-10-06'}
     comments:
       - {by: yago, aim: shape, kind: mnemonic, private: false, date: '2026-10-11', text_en: "In 医, the arrow 矢 inside a box is a bullet that's been taken out, on a tray; 生 is life: the one who saves it.", text: 'En 医, la flecha 矢 dentro de una caja es una bala extraída, en una bandeja; 生 es la vida: el que te la salva.', original: El componente de flecha en el cuadrado (yī） de yisheng doctor es como una flecha en una bandeja  ñtipo bala extraida dabes Y lo de vida pues por supuesto}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 'Palabra a palabra: 医 «curar» + 生 «persona que…»: el que cura. El mismo 生 está en 学生.'}
   - id: w.fuwuyuan
     use: say
     role: content
@@ -243,6 +268,7 @@ entries:
     comments:
       - {by: agent, kind: linguistic, private: false, date: '2026-10-06', text: 'Para llamarle se dice 服务员！ 小姐 «señorita» ya no se usa para eso: puede sonar mal.'}
       - {by: yago, date: '2026-11-11', kind: teacher, private: false, text: 'En clase, para llamar al que te atiende: 美女 (a una camarera joven) o 帅哥 (a un camarero joven).'}
+      - {by: agent, date: '2026-12-01', kind: mnemonic, aim: meaning, private: false, text: 'La persona 员 que hace el servicio 服务: el que te sirve. Fú sube para llamarle, wù cae al pedir y yuán vuelve a subir.'}
   - id: w.xiaojie
     use: hear
     role: content
@@ -251,7 +277,9 @@ entries:
     pinyin: 'xiǎojiě'
     meaning: {es: 'señorita (tras el apellido)', en: 'Miss'}
     source: {origin: class, batch: 006-2026-10-06-edad-numeros-y-familia, file: diapositivas 2026-10-06, date: '2026-10-06'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: mnemonic, aim: meaning, private: false, text: 'La hermana mayor 姐, pero pequeña 小: la señorita, joven y formal.'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 'Va detrás del apellido: 王小姐 «la señorita Wang». Para llamar a una camarera ya no se usa: puede sonar mal.'}
   - id: w.xiaopengyou
     use: hear
     role: content
@@ -263,6 +291,7 @@ entries:
     source: {origin: class, batch: 006-2026-10-06-edad-numeros-y-familia, file: diapositivas 2026-10-06, date: '2026-10-06'}
     comments:
       - {by: agent, kind: linguistic, private: false, date: '2026-10-06', text: 'Así se llama a un niño que no conoces: 小朋友，你几岁？.'}
+      - {by: agent, date: '2026-12-01', kind: mnemonic, aim: meaning, private: false, text: 'El amigo 朋友 pequeño 小: así se llama a cualquier niño, como un «amiguito».'}
   - id: g.yi-guo
     kind: group
     basis: visual
@@ -285,6 +314,7 @@ entries:
     comments:
       - {by: agent, kind: linguistic, private: false, date: '2026-10-08', text: '跟 + persona + verbo: 你想跟我一起吃饭吗？ «¿quieres comer conmigo?». Suele ir con 一起.'}
       - {by: yago, kind: linguistic, private: false, date: '2026-10-26', text: '跟我来 «sígueme»: 跟 también es «seguir». 跟 dice con quién y 一起, que juntos; se juntan a menudo: 我跟你(一起)去 «voy contigo».', original: '跟 (gēn) significa «seguir» o «ir con alguien». 跟我来。 Sígueme / Ven conmigo. […] Gēn (跟) indica con quién; yìqǐ (一起) indica que hacéis algo juntos.'}
+      - {by: agent, date: '2026-12-01', kind: mnemonic, aim: meaning, private: false, text: 'Gēn, alto y plano, como una sombra que va siempre a tu misma altura: con alguien, pegado a él.'}
   - id: w.yiqi
     use: say
     role: content
@@ -309,6 +339,7 @@ entries:
     source: {origin: inbox, batch: 008-2026-10-08-pedir-ayuda-lugares-y-finales, file: review-007-2026-10-07-fechas-ordinales-y-clasificadores.md, date: '2026-10-08'}
     comments:
       - {by: agent, kind: linguistic, private: false, date: '2026-10-08', text: '给 + persona va delante del verbo: 给我打电话 «llámame». Suelto, el verbo 给 es «dar».'}
+      - {by: agent, date: '2026-12-01', kind: mnemonic, aim: meaning, private: false, text: 'Gěi baja y sube, como la mano que baja a coger algo y sube para dártelo: para ti.'}
   - id: w.nan.male
     use: hear
     role: content
@@ -319,6 +350,7 @@ entries:
     source: {origin: inbox, batch: 010-2026-10-11-construir-numeros-y-movimiento, file: review-009-2026-10-10-situaciones-huecos-y-contrastes.md, date: '2026-10-11'}
     comments:
       - {by: agent, kind: linguistic, private: false, date: '2026-10-11', text: 'En las puertas de los baños: 男 «hombres», 女 «mujeres». 男朋友 «novio».'}
+      - {by: agent, date: '2026-12-01', kind: mnemonic, aim: shape, private: false, text: 'El campo 田 y la fuerza 力: el hombre que levanta la azada. Nán sube, como la azada que se alza.'}
   - id: w.nv.female
     use: hear
     role: content
@@ -329,6 +361,7 @@ entries:
     source: {origin: inbox, batch: 010-2026-10-11-construir-numeros-y-movimiento, file: review-009-2026-10-10-situaciones-huecos-y-contrastes.md, date: '2026-10-11'}
     comments:
       - {by: agent, kind: linguistic, private: false, date: '2026-10-11', text: 'En las puertas de los baños: 女 «mujeres», 男 «hombres». 女朋友 «novia»; 女儿 «hija».'}
+      - {by: agent, date: '2026-12-01', kind: mnemonic, aim: shape, private: false, text: 'Nǚ se hunde y vuelve a subir, como la figura que se arrodilla y se levanta: mujer.'}
   - id: w.tongxue
     use: say
     role: content
@@ -338,7 +371,9 @@ entries:
     meaning: {es: compañero de clase, en: classmate}
     source: {origin: inbox, batch: 010-2026-10-11-construir-numeros-y-movimiento, file: review-009-2026-10-10-situaciones-huecos-y-contrastes.md, date: '2026-10-11'}
     comments:
-      - {by: agent, kind: linguistic, private: false, date: '2026-10-11', text: 'Palabra a palabra: 同 «mismo» + 学 «estudiar»: el que estudia contigo. Con 同 «mismo» también se forman 同事 tóngshì «compañero de trabajo» [HSK 2] y 同时 «al mismo tiempo» [HSK 2].'}
+      - {by: agent, kind: linguistic, private: false, date: '2026-10-11', text: 'Palabra a palabra: 同 «mismo» + 学 «estudiar»: el que estudia contigo.'}
+      - {by: agent, kind: linguistic, private: false, date: '2026-10-11', text: 'Con 同 también se forman 同事 tóngshì «compañero de trabajo» [HSK 2] y 同时 «al mismo tiempo» [HSK 2].'}
+      - {by: agent, date: '2026-12-01', kind: mnemonic, aim: meaning, private: false, text: 'Los que estudian 学 en el mismo 同 sitio. Tóng y xué suben los dos, como dos manos que se levantan a la vez en clase.'}
   - id: g.nan-nv
     kind: group
     basis: set
@@ -371,7 +406,9 @@ entries:
     level: 2
     level_reason: '年轻 es HSK 2 y 人, HSK 1.'
     source: {origin: class, batch: 011-2026-10-16-clase-primero-edad-y-opiniones, file: 'diapositivas 2026-10-13', date: '2026-10-13'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: mnemonic, aim: meaning, private: false, text: 'La persona 人 a la que los años 年 aún pesan poco 轻: el joven.'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 'Palabra a palabra: 年轻 «joven» + 人 «persona». Para decir que alguien es joven basta 年轻: 他很年轻.'}
   - id: w.renmen
     use: hear
     role: content
@@ -380,7 +417,9 @@ entries:
     pinyin: 'rénmen'
     meaning: {es: 'la gente', en: 'people'}
     source: {origin: class, batch: 011-2026-10-16-clase-primero-edad-y-opiniones, file: 'diapositivas 2026-10-13', date: '2026-10-13'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: mnemonic, aim: meaning, private: false, text: 'Una persona 人 y el 们 de los grupos: mucha gente cruzando la puerta, la gente en general.'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '人们 es «la gente» en general, en frases que hablan de todo el mundo. Al grupo que tienes delante se le dice 大家.'}
   - id: w.ziji
     use: hear
     role: content
@@ -391,6 +430,7 @@ entries:
     source: {origin: class, batch: 011-2026-10-16-clase-primero-edad-y-opiniones, file: 'deberes 2026-10-13', date: '2026-10-13'}
     comments:
       - {by: yago, kind: linguistic, private: false, date: '2026-10-26', text: '我自己来 «ya lo hago yo»: con 自己, «yo mismo, sin ayuda».', original: 'Por ejemplo: 我自己来。Wǒ zìjǐ lái. → «Lo hago yo».'}
+      - {by: agent, date: '2026-12-01', kind: mnemonic, aim: meaning, private: false, text: 'Zì cae y jǐ se hunde: el dedo que se clava en tu propio pecho, «yo mismo, aquí».'}
   - id: w.nvsheng
     use: hear
     role: content
@@ -399,7 +439,9 @@ entries:
     pinyin: 'nǚshēng'
     meaning: {es: 'chica (sobre todo estudiante)', en: 'girl (student)'}
     source: {origin: class, batch: 011-2026-10-16-clase-primero-edad-y-opiniones, file: 'deberes 2026-09-22', date: '2026-09-22'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: mnemonic, aim: meaning, private: false, text: 'La mujer 女 que aún es estudiante 生, como en 学生: una chica joven.'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '女生 es una chica joven, sobre todo estudiante. Para una mujer adulta, 女人, o al hablar de alguien, 女的.'}
   - id: w.shenti
     use: hear
     role: content
@@ -410,6 +452,7 @@ entries:
     source: {origin: class, batch: 011-2026-10-16-clase-primero-edad-y-opiniones, file: 'diapositivas 2026-10-13', date: '2026-10-13'}
     comments:
       - {by: agent, kind: linguistic, private: false, date: '2026-10-13', text: 'Se usa mucho por «salud»: 你身体好吗？ «¿qué tal estás de salud?».'}
+      - {by: agent, date: '2026-12-01', kind: mnemonic, aim: meaning, private: false, text: 'Dos palabras de cuerpo juntas: 身 el tronco y 体 lo que es la persona. Cuidar el cuerpo es cuidar la salud: por eso 身体 es también «salud».'}
   - id: w.yanjing
     use: hear
     role: content
@@ -420,7 +463,9 @@ entries:
     accept_pinyin_mismatch: tono neutro en la segunda sílaba en el habla estándar; los diccionarios dan el tono de cita
     meaning: {es: 'ojo, ojos', en: 'eye(s)'}
     source: {origin: class, batch: 011-2026-10-16-clase-primero-edad-y-opiniones, file: 'deberes 2026-10-13', date: '2026-10-13'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: mnemonic, aim: shape, private: false, text: 'Un ojo 目 en cada carácter: 眼睛, los ojos. El segundo, jing, se dice flojo, como un ojo que parpadea.'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 'Para decir «ojo» se dice 眼睛. 目 «ojo» solo sale dentro de otros caracteres, como en 看 y en el propio 睛.'}
   - id: w.toufa
     use: hear
     role: content
@@ -430,7 +475,9 @@ entries:
     accept_pinyin_mismatch: tono neutro en la segunda sílaba en el habla estándar; los diccionarios dan el tono de cita
     meaning: {es: 'pelo (de la cabeza)', en: 'hair'}
     source: {origin: class, batch: 011-2026-10-16-clase-primero-edad-y-opiniones, file: 'deberes 2026-10-13', date: '2026-10-13'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: mnemonic, aim: meaning, private: false, text: 'Lo que sale 发 de la cabeza 头: el pelo. Tóu sube como la cabeza que se levanta; fa, flojo, como el pelo que cae.'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '头 «cabeza» + 发 «pelo»: el pelo de la cabeza. El mismo 发, con primer tono (fā), es «enviar».'}
   - id: w.lian
     use: hear
     role: content
@@ -441,6 +488,7 @@ entries:
     source: {origin: attic, batch: 011-2026-10-16-clase-primero-edad-y-opiniones, file: 'review-008-2026-10-08-pedir-ayuda-lugares-y-finales.md', date: '2026-10-09'}
     comments:
       - {by: agent, aim: shape, kind: mnemonic, private: false, date: '2026-10-09', text: '月 a la izquierda es «carne»: parte del cuerpo. A la derecha, 人 arriba es el pelo, los dos puntos los ojos y la raya de abajo la boca.'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '脸 es la cara: 洗脸 «lavarse la cara». La cabeza entera es 头.'}
   - id: w.jiao.foot
     use: hear
     role: content
@@ -451,6 +499,7 @@ entries:
     source: {origin: attic, batch: 011-2026-10-16-clase-primero-edad-y-opiniones, file: 'review-008-2026-10-08-pedir-ayuda-lugares-y-finales.md', date: '2026-10-09'}
     comments:
       - {by: yago, aim: shape, kind: mnemonic, private: false, date: '2026-10-19', text_en: "月 is \"flesh\" (a part of the body). On the right, 去 \"to leave\" and 卩, a kneeling person: to walk away and to get up after kneeling you need your foot.", text: '月 es «carne» (una parte del cuerpo). A la derecha, 去 «irse» y 卩, una persona arrodillada: para irte andando y para levantarte después de arrodillarte necesitas el pie.', original: 'Mnemotecnia: 脚 (jiǎo) = pie. El componente 月 representa la carne (肉), aunque no lo parezca, y nos indica que es una parte del cuerpo. A la derecha tenemos 去, que significa «irse», y 卩, que representa a una persona arrodillada. La mnemotecnia es que, tanto para andar e irte como para levantarte después de estar arrodillado, necesitas utilizar el pie (脚).'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 'Para el pie se dice 脚. 足 «pie» casi solo sale dentro de otros caracteres, como en 跟.'}
   - id: g.jiao-jiao
     kind: group
     basis: soundalike
@@ -471,6 +520,7 @@ entries:
     source: {origin: review, batch: 012-2026-10-19-querer-poder-y-matices, file: review-011-2026-10-16-clase-primero-edad-y-opiniones.md, date: '2026-10-19'}
     comments:
       - {by: agent, kind: linguistic, private: false, date: '2026-10-19', text: 'Palabra a palabra: 生 «producir, tener» + 病 «enfermedad»: «coger una enfermedad». Con 了, ya ha pasado: 我生病了 «me he puesto enfermo».'}
+      - {by: agent, date: '2026-12-01', kind: mnemonic, aim: meaning, private: false, text: 'Te nace 生 una enfermedad 病 y acabas en la cama 疒: te pones enfermo.'}
   - id: w.guanxi
     use: hear
     role: content
@@ -481,7 +531,10 @@ entries:
     accept_pinyin_mismatch: '系 va en tono neutro: guānxi'
     source: {origin: review, batch: 012-2026-10-19-querer-poder-y-matices, file: review-011-2026-10-16-clase-primero-edad-y-opiniones.md, date: '2026-10-19'}
     comments:
-      - {by: agent, kind: linguistic, private: false, date: '2026-10-19', text: 'Es el 关系 de 没关系 «no pasa nada», literalmente «no tiene relación». 我们关系很好 «nos llevamos muy bien»; 跟你没关系 «no tiene nada que ver contigo». No confundir con 关心 guānxīn «preocuparse por alguien» [HSK 2].'}
+      - {by: agent, kind: linguistic, private: false, date: '2026-10-19', text: 'Es el 关系 de 没关系 «no pasa nada», literalmente «no tiene relación».'}
+      - {by: agent, kind: linguistic, private: false, date: '2026-10-19', text: '我们关系很好 «nos llevamos muy bien»; 跟你没关系 «no tiene nada que ver contigo».'}
+      - {by: agent, kind: linguistic, private: false, date: '2026-10-19', text: 'Se parece a 关心 guānxīn «preocuparse por alguien» [HSK 2], que es otra palabra.'}
+      - {by: agent, date: '2026-12-01', kind: mnemonic, aim: meaning, private: false, text: 'Cerrar 关 y atar 系: dos cosas atadas entre sí tienen relación. En 没关系 no hay nada atado: no pasa nada.'}
   - id: w.bieren
     use: say
     role: content
@@ -493,6 +546,7 @@ entries:
     source: {origin: gaps, batch: 012-2026-10-19-querer-poder-y-matices, file: 'propuesta del agente: HSK 1 por frecuencia', date: '2026-10-19'}
     comments:
       - {by: agent, kind: linguistic, private: false, date: '2026-10-19', text: 'Palabra a palabra: 别 «otro» + 人 «persona». 别人都来了 «los demás ya han venido». No es el 别 de «no hagas».'}
+      - {by: agent, date: '2026-12-01', kind: mnemonic, aim: meaning, private: false, text: 'Otra 别 persona 人: los demás. Bié sube, como la mano que señala a los otros.'}
   - id: g.pengyou-pingguo
     kind: group
     basis: soundalike
@@ -517,6 +571,7 @@ entries:
     comments:
       - {by: agent, date: '2026-10-31', kind: linguistic, private: false, text: 'Delante del verbo: 我一个人住 «vivo solo». 自己 es otra cosa: «yo mismo, sin que nadie lo haga por mí».'}
       - {by: agent, date: '2026-10-31', kind: linguistic, private: false, text: 'Palabra a palabra: 一 «una» + 个 (clasificador) + 人 «persona»: «una sola persona», solo.'}
+      - {by: agent, date: '2026-12-01', kind: mnemonic, aim: meaning, private: false, text: 'Una 一 sola persona 人, con su 个 en medio: tú solo, sin nadie más.'}
   - id: w.nanren
     use: say
     role: content
@@ -527,6 +582,7 @@ entries:
     source: {origin: gaps, batch: 016-2026-11-06-improvisar-y-la-clase-del-6, file: 'propuesta del agente: HSK 1 por frecuencia', date: '2026-11-06'}
     comments:
       - {by: agent, date: '2026-11-06', kind: usage, private: false, text: 'Al hablar de alguien sin conocerlo se oye más 男的 y 女的: 是男的还是女的？ 男人 y 女人 son «hombre» y «mujer» adultos.'}
+      - {by: agent, date: '2026-12-01', kind: mnemonic, aim: meaning, private: false, text: 'El hombre 男 adulto, persona 人 hecha y derecha; un chico joven es 男生.'}
   - id: w.nvren
     use: say
     role: content
@@ -535,7 +591,9 @@ entries:
     pinyin: nǚrén
     meaning: {es: mujer, en: woman}
     source: {origin: gaps, batch: 016-2026-11-06-improvisar-y-la-clase-del-6, file: 'propuesta del agente: HSK 1 por frecuencia', date: '2026-11-06'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: mnemonic, aim: meaning, private: false, text: 'La mujer 女 adulta, persona 人 hecha y derecha; una chica joven es 女生.'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '女人 es la mujer adulta. Al hablar de alguien que no conoces se oye más 女的: 是男的还是女的？.'}
   - id: w.tamen.she
     use: say
     role: content
@@ -546,6 +604,7 @@ entries:
     source: {origin: gaps, batch: 016-2026-11-06-improvisar-y-la-clase-del-6, file: 'propuesta del agente: HSK 1 por frecuencia', date: '2026-11-06'}
     comments:
       - {by: agent, date: '2026-11-06', kind: linguistic, private: false, text: 'Suena igual que 他们: solo cambia la escritura (女 «mujer»). Si el grupo es mixto, 他们.'}
+      - {by: agent, date: '2026-12-01', kind: mnemonic, aim: shape, private: false, text: 'Ella 她 y sus amigas cruzan juntas la puerta 门 de 们: ellas. Si va algún hombre, se escribe 他们.'}
   - id: w.shiyou
     use: say
     role: content
@@ -559,6 +618,7 @@ entries:
     source: {origin: class, batch: 016-2026-11-06-improvisar-y-la-clase-del-6, file: hoja de clase 2026-11-06, date: '2026-11-06'}
     comments:
       - {by: agent, date: '2026-11-06', kind: linguistic, private: false, text: '室 «cuarto» + 友 «amigo», el mismo de 朋友: el amigo con quien compartes casa.'}
+      - {by: agent, date: '2026-12-01', kind: mnemonic, aim: meaning, private: false, text: 'El amigo 友 de la habitación 室: con quien compartes piso. Shì cae como la mochila que dejas en el cuarto; yǒu se hunde en el sofá.'}
   - id: w.bingren
     use: hear
     role: content
@@ -567,7 +627,9 @@ entries:
     pinyin: bìngrén
     meaning: {es: 'enfermo, paciente', en: patient}
     source: {origin: gaps, batch: 016-2026-11-06-improvisar-y-la-clase-del-6, file: 'propuesta del agente: HSK 1 por frecuencia', date: '2026-11-06'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: mnemonic, aim: meaning, private: false, text: 'La persona 人 con enfermedad 病: el enfermo, el paciente.'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 'Palabra a palabra: 病 «enfermedad» + 人 «persona». En el hospital es «el paciente». Ponerse enfermo es 生病.'}
   - id: w.shenshang
     use: say
     role: content
@@ -577,7 +639,9 @@ entries:
     meaning: {es: 'encima (de uno), en el cuerpo', en: 'on one''s body, on oneself'}
     accept_pinyin_mismatch: la segunda sílaba es átona en el habla
     source: {origin: gaps, batch: 016-2026-11-06-improvisar-y-la-clase-del-6, file: 'propuesta del agente: HSK 1 por frecuencia', date: '2026-11-06'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: mnemonic, aim: meaning, private: false, text: 'Encima 上 del cuerpo 身: lo que llevas encima, en los bolsillos o puesto.'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 'Palabra a palabra: 身 «cuerpo» + 上 «encima». 我身上没有钱 «no llevo dinero encima».'}
   - id: w.laoren
     use: say
     role: content
@@ -588,6 +652,7 @@ entries:
     source: {origin: gaps, batch: 017-2026-11-11-pedir-en-el-restaurante, file: 'propuesta del agente: HSK 1 por frecuencia (review 016)', date: '2026-11-11'}
     comments:
       - {by: agent, date: '2026-11-11', kind: linguistic, private: false, text: '老 «viejo» + 人 «persona». Para hablar de alguien mayor con respeto, 老人家 lǎorénjia.'}
+      - {by: agent, date: '2026-12-01', kind: mnemonic, aim: meaning, private: false, text: 'La persona 人 que ya es vieja 老, de pelo blanco: la persona mayor.'}
   - id: w.nansheng
     use: hear
     role: content
@@ -599,6 +664,7 @@ entries:
     source: {origin: class, batch: 018-2026-11-23-paneles-y-contrastes, file: 'chat 2026-11-23: apuntes de clase', date: '2026-11-23'}
     comments:
       - {by: agent, date: '2026-11-23', kind: usage, private: false, text: 'Pareja de 女生 nǚshēng: chico y chica jóvenes, sobre todo estudiantes. Para un hombre adulto, 男人 nánrén.'}
+      - {by: agent, date: '2026-12-01', kind: mnemonic, aim: meaning, private: false, text: 'El hombre 男 que aún es estudiante 生, como en 学生: un chico joven.'}
   - id: w.nvpengyou
     use: say
     role: content
@@ -611,6 +677,7 @@ entries:
     source: {origin: class, batch: 018-2026-11-23-paneles-y-contrastes, file: 'chat 2026-11-23: apuntes de clase', date: '2026-11-23'}
     comments:
       - {by: agent, date: '2026-11-23', kind: usage, private: false, text: '女 «mujer» + 朋友 «amigo»: la novia. Una amiga a secas es 朋友, no 女朋友.'}
+      - {by: agent, date: '2026-12-01', kind: mnemonic, aim: meaning, private: false, text: 'La amiga 朋友 que es mujer 女 y algo más: la novia.'}
   - id: w.nanpengyou
     use: say
     role: content
@@ -623,6 +690,7 @@ entries:
     source: {origin: class, batch: 018-2026-11-23-paneles-y-contrastes, file: 'chat 2026-11-23: apuntes de clase', date: '2026-11-23'}
     comments:
       - {by: agent, date: '2026-11-23', kind: usage, private: false, text: '男 «hombre» + 朋友 «amigo»: el novio. Igual que 女朋友, no es un amigo cualquiera.'}
+      - {by: agent, date: '2026-12-01', kind: mnemonic, aim: meaning, private: false, text: 'El amigo 朋友 que es hombre 男 y algo más: el novio.'}
   - id: w.shufu
     use: say
     role: content
@@ -634,3 +702,4 @@ entries:
     source: {origin: inbox, batch: 018-2026-11-23-paneles-y-contrastes, file: 'chat 2026-11-23', date: '2026-11-23'}
     comments:
       - {by: agent, date: '2026-11-23', kind: usage, private: false, text: '这个床很舒服 «esta cama es muy cómoda». Y lo más útil: 我不舒服 «no me encuentro bien», para decir que estás malo sin dar detalles.'}
+      - {by: agent, date: '2026-12-01', kind: mnemonic, aim: meaning, private: false, text: 'Shū, alto y plano, como alguien estirado en el sofá; fu, flojo, como el suspiro: «qué a gusto».'}

@@ -133,7 +133,8 @@ exercises:
     prompt: {text: 'Dilo en chino, en voz alta: «¿Bebes agua?»'}
     answer: {meaning: '¿Bebes agua?'}
     lang: es
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 'Con 吗 al final pregunta, sin cambiar el orden. Así se ofrece agua a una visita.'}
   - id: x.dictation.he.drink
     added: 2026-09-27
     lang: es
@@ -179,57 +180,13 @@ exercises:
     prompt: {text: Escucha y escribe el pinyin., audio: true}
     answer: {typed: niu2 rou4, hanzi: 牛肉, pinyin: niúròu, meaning: carne de ternera}
     comments: []
-  - id: x.produce.wo-xihuan-he-kafei
-    added: 2026-09-29
-    lang: es
-    type: produce
-    sentence: s.wo-xihuan-he-kafei
-    targets: [s.wo-xihuan-he-kafei]
-    context: [w.wo, w.xihuan, w.he.drink, w.kafei]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Me gusta tomar café.»'}
-    answer: {meaning: Me gusta tomar café.}
-    comments: []
-  - id: x.produce.wo-yao-shui
-    added: 2026-09-29
-    lang: es
-    type: produce
-    sentence: s.wo-yao-shui
-    targets: [s.wo-yao-shui]
-    context: [w.wo, w.yao, w.shui]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Quiero agua.»'}
-    answer: {meaning: Quiero agua.}
-    comments: []
-  - id: x.listen.wo-xuyao-shui
-    added: 2026-09-29
-    lang: es
-    type: listen
-    sentence: s.wo-xuyao-shui
-    targets: [s.wo-xuyao-shui]
-    context: [w.wo, w.xuyao, w.shui]
-    skills: [listening, comprehension]
-    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
-    answer: {meaning: Necesito agua.}
-    comments: []
-  - id: x.produce.wo-yao-niurou
-    added: 2026-09-29
-    lang: es
-    type: produce
-    sentence: s.wo-yao-niurou
-    targets: [s.wo-yao-niurou]
-    context: [w.wo, w.yao, w.niurou]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Quiero ternera (pidiendo).»'}
-    answer: {meaning: Quiero ternera (pidiendo).}
-    comments: []
   - id: x.nuance.loan-calque
     added: 2026-09-29
     type: nuance
     targets: [w.kafei, w.ruanjian]
     skills: [comprehension, discrimination]
     prompt: {text: '咖啡 y 软件: ¿cuál imita el sonido y cuál traduce las piezas?'}
-    answer: {meaning: '咖啡 kāfēi imita «coffee»: préstamo fonético. 软件 ruǎnjiàn traduce las piezas, «blando» + «pieza»: calco.'}
+    answer: {short: '咖啡 imita el sonido; 软件 traduce las piezas.', meaning: '咖啡 kāfēi imita «coffee»: préstamo fonético. 软件 ruǎnjiàn traduce las piezas, «blando» + «pieza»: calco.'}
     lang: es
     comments: []
   - id: x.dictation.chi
@@ -341,40 +298,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «¿Qué vas a comer?»'}
     answer: {meaning: '¿Qué vas a comer?'}
-    comments: []
-  - id: x.produce.wo-xihuan-kafei-he-qiaokeli
-    added: 2026-10-01
-    lang: es
-    type: produce
-    sentence: s.wo-xihuan-kafei-he-qiaokeli
-    targets: [s.wo-xihuan-kafei-he-qiaokeli]
-    context: [w.wo, w.xihuan, w.kafei, w.he.and, w.qiaokeli]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Me gustan el café y el chocolate.»'}
-    answer: {meaning: Me gustan el café y el chocolate.}
-    comments: []
-  - id: x.listen.zhe-shi-yijia-fandian
-    added: 2026-10-01
-    lang: es
-    type: listen
-    sentence: s.zhe-shi-yijia-fandian
-    targets: [s.zhe-shi-yijia-fandian]
-    context: [w.zhe, w.shi, w.num.yi, w.jia, w.fandian]
-    skills: [listening, comprehension]
-    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
-    answer: {meaning: Esto es un restaurante.}
-    comments: []
-  - id: x.listen.wo-keyi-he-shenme
-    added: 2026-10-01
-    lang: es
-    type: listen
-    sentence: s.wo-keyi-he-shenme
-    targets: [s.wo-keyi-he-shenme]
-    context: [w.wo, w.keyi, w.he.drink, w.shenme]
-    skills: [listening, comprehension]
-    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
-    answer: {meaning: '¿Qué puedo beber?'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '什么 va donde iría la respuesta: 你吃什么？ y 我吃饺子.'}
   - id: x.contrast.he.drink
     added: 2026-10-01
     lang: es
@@ -476,7 +401,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «Ya he comido.»'}
     answer: {meaning: Ya he comido.}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 'Contesta a 吃了吗？ con 了, que dice que ya está hecho: «ya he comido».'}
   - id: x.produce.wo-mei-chifan
     added: 2026-10-01
     lang: es
@@ -487,29 +413,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Te preguntan esto y no has comido: «No he comido». En voz alta.', said: 你吃饭了吗？, said_es: '¿Has comido?'}
     answer: {meaning: No he comido.}
-    comments: []
-  - id: x.produce.wo-zui-xihuan-zhongguo-cai
-    added: 2026-10-01
-    lang: es
-    type: produce
-    sentence: s.wo-zui-xihuan-zhongguo-cai
-    targets: [s.wo-zui-xihuan-zhongguo-cai]
-    context: [w.wo, w.zui, w.xihuan, w.zhongguo, w.cai]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Lo que más me gusta es la comida china.»'}
-    answer: {meaning: Lo que más me gusta es la comida china.}
-    comments: []
-  - id: x.listen.wo-ai-chi-haochi-de-dongxi
-    added: 2026-10-01
-    lang: es
-    type: listen
-    sentence: s.wo-ai-chi-haochi-de-dongxi
-    targets: [s.wo-ai-chi-haochi-de-dongxi]
-    context: [w.wo, w.ai.love, w.chi, w.haochi, w.de, w.dongxi]
-    skills: [listening, comprehension]
-    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
-    answer: {meaning: Me encanta comer cosas ricas.}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 'Para negar lo que pasó, 没, y el 了 desaparece.'}
   - id: x.comprehension.quiere-agua
     added: 2026-10-02
     lang: es
@@ -772,39 +677,6 @@ exercises:
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: Esto es un huevo.}
     comments: []
-  - id: x.produce.zhe-shi-yi-ge-jidan
-    added: 2026-10-08
-    lang: es
-    type: produce
-    sentence: s.zhe-shi-yi-ge-jidan
-    targets: [s.zhe-shi-yi-ge-jidan]
-    context: [w.zhe, w.shi, w.num.yi, w.ge, w.jidan]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Esto es un huevo.»'}
-    answer: {meaning: Esto es un huevo.}
-    comments: []
-  - id: x.produce.wo-xihuan-chi-yu
-    added: 2026-10-08
-    lang: es
-    type: produce
-    sentence: s.wo-xihuan-chi-yu
-    targets: [s.wo-xihuan-chi-yu]
-    context: [w.wo, w.xihuan, w.chi, w.yu.fish]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Me gusta el pescado.»'}
-    answer: {meaning: Me gusta el pescado.}
-    comments: []
-  - id: x.produce.wo-yao-yi-bei-kele
-    added: 2026-10-08
-    lang: es
-    type: produce
-    sentence: s.wo-yao-yi-bei-kele
-    targets: [s.wo-yao-yi-bei-kele]
-    context: [w.wo, w.yao, w.num.yi, w.bei.cl, w.kele]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Quiero una cola.»'}
-    answer: {meaning: Quiero una cola.}
-    comments: []
   - id: x.charsound.huo
     added: 2026-10-08
     lang: es
@@ -821,7 +693,7 @@ exercises:
     targets: [w.fan, w.chifan, w.shiwu]
     skills: [comprehension, discrimination]
     prompt: {text: '饭, 吃饭 y 食物: ¿cuál es «comer» y cuál la comida que hay en la nevera?'}
-    answer: {meaning: '吃饭 es comer; 饭, el arroz y cada comida del día. 食物 son «alimentos» y suena escrito: en la nevera hay 吃的.'}
+    answer: {short: '吃饭 es comer; lo de la nevera, 吃的.', meaning: '吃饭 es comer; 饭, el arroz y cada comida del día. 食物 son «alimentos» y suena escrito: en la nevera hay 吃的.'}
     comments: []
   - id: x.situation.qingke
     added: '2026-10-10'
@@ -832,7 +704,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Situación. En el restaurante, quieres pagar tú la cuenta de todos.'}
     answer: {meaning: ¡invito yo!}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '请客 es pagar tú por todos: 我请客！ «¡invito yo!».'}
   - id: x.dictation.qingke
     added: 2026-10-10
     lang: es
@@ -870,29 +743,8 @@ exercises:
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: Todavía no he comido.}
-    comments: []
-  - id: x.produce.wo-bu-yao-shui
-    added: 2026-10-10
-    lang: es
-    type: produce
-    sentence: s.wo-bu-yao-shui
-    targets: [s.wo-bu-yao-shui]
-    context: [w.wo, w.bu, w.yao, w.shui]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «No quiero agua.»'}
-    answer: {meaning: No quiero agua.}
-    comments: []
-  - id: x.produce.wo-meiyou-shui
-    added: 2026-10-10
-    lang: es
-    type: produce
-    sentence: s.wo-meiyou-shui
-    targets: [s.wo-meiyou-shui]
-    context: [w.wo, w.meiyou, w.shui]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «No tengo agua.»'}
-    answer: {meaning: No tengo agua.}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '还没 «todavía no» + verbo, sin 了.'}
   - id: x.produce.wo-yao-yi-bei-shui
     added: 2026-10-10
     lang: es
@@ -903,7 +755,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «Un vaso de agua, por favor.»'}
     answer: {meaning: 'Un vaso de agua, por favor.'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 'Entre el número y el nombre va el clasificador: 一杯水 «un vaso de agua».'}
   - id: x.produce.wo-qingke
     added: 2026-10-10
     lang: es
@@ -914,7 +767,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «¡Invito yo!»'}
     answer: {meaning: ¡Invito yo!}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '请客 es pagar tú por todos: 我请客！ «¡invito yo!».'}
   - id: x.listen.dlg-zenmele
     added: 2026-10-10
     lang: es
@@ -925,51 +779,8 @@ exercises:
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: '—¿Qué te pasa? —Todavía no he comido. —Venga, ¡vamos a comer!'}
-    comments: []
-  - id: x.produce.wo-bu-he-cha
-    added: 2026-10-10
-    lang: es
-    type: produce
-    sentence: s.wo-bu-he-cha
-    targets: [s.wo-bu-he-cha]
-    context: [w.wo, w.bu, w.he.drink, w.cha]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «No tomo té.»'}
-    answer: {meaning: No tomo té.}
-    comments: []
-  - id: x.produce.wo-xiang-he-cha
-    added: 2026-10-10
-    lang: es
-    type: produce
-    sentence: s.wo-xiang-he-cha
-    targets: [s.wo-xiang-he-cha]
-    context: [w.wo, w.xiang, w.he.drink, w.cha]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Me apetece un té.»'}
-    answer: {meaning: Me apetece un té.}
-    comments: []
-  - id: x.listen.wo-xihuan-cha-xiang-he-yi-bei
-    added: 2026-10-10
-    lang: es
-    type: listen
-    sentence: s.wo-xihuan-cha-xiang-he-yi-bei
-    targets: [s.wo-xihuan-cha-xiang-he-yi-bei]
-    context: [w.wo, w.xihuan, w.cha, w.xiang, w.he.drink, w.num.yi, w.bei.cl]
-    skills: [listening, comprehension]
-    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
-    answer: {meaning: 'Me gusta el té: me apetece una taza.'}
-    comments: []
-  - id: x.produce.wo-xihuan-he-cha
-    added: 2026-10-10
-    lang: es
-    type: produce
-    sentence: s.wo-xihuan-he-cha
-    targets: [s.wo-xihuan-he-cha]
-    context: [w.wo, w.xihuan, w.he.drink, w.cha]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Me gusta el té.»'}
-    answer: {meaning: Me gusta el té.}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '你怎么了？ «¿qué te pasa?». 走吧 «vamos»: 吧 propone.'}
   - id: x.dictation.ke.thirsty
     added: 2026-10-11
     lang: es
@@ -1034,18 +845,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «Tengo sed.»'}
     answer: {meaning: Tengo sed.}
-    comments: []
-  - id: x.listen.wo-tai-ke-le
-    added: 2026-10-11
-    lang: es
-    type: listen
-    sentence: s.wo-tai-ke-le
-    targets: [s.wo-tai-ke-le]
-    context: [w.wo, w.tai, w.ke.thirsty, w.le]
-    skills: [listening, comprehension]
-    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
-    answer: {meaning: ¡Me muero de sed!}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '了 marca el cambio: «me ha entrado sed». 渴 va sin 是, como un adjetivo.'}
   - id: x.produce.wo-e-le
     added: 2026-10-11
     lang: es
@@ -1056,7 +857,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «Tengo hambre.»'}
     answer: {meaning: Tengo hambre.}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '了 marca el cambio: «me ha entrado hambre». 饿 va sin 是, como un adjetivo.'}
   - id: x.produce.wo-bu-chi-le
     added: 2026-10-11
     lang: es
@@ -1067,7 +869,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «Ya no como más.»'}
     answer: {meaning: Ya no como más.}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '不…了 es «ya no»: dejas de comer, al acabar o al rechazar más.'}
   - id: x.listen.wo-ye-xiang-chi-nage
     added: 2026-10-11
     lang: es
@@ -1078,7 +881,8 @@ exercises:
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: Yo también quiero comer eso.}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '也 va delante del verbo: 我也想吃 «yo también quiero». 那个 «eso», señalando.'}
   - id: x.listen.dlg-shui
     added: 2026-10-11
     lang: es
@@ -1089,7 +893,8 @@ exercises:
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: '—¿Quieres agua? —No, gracias. —Sin problema, ¡porque yo tampoco tengo agua!'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '不要，谢谢 rechaza con educación. 因为 «porque» abre su parte de la frase.'}
   - id: x.contrast.ke.thirsty
     added: 2026-10-11
     lang: es
@@ -1180,39 +985,6 @@ exercises:
     skills: [reading, pinyin, tones]
     prompt: {text: '¿Cómo suena este hanzi? Escribe la sílaba con su tono.', hanzi: 汉}
     answer: {typed: han4, hanzi: 汉, pinyin: hàn, meaning: 'Sale en 汉堡 hànbǎo «hamburguesa», 汉字 hànzì «carácter chino».'}
-    comments: []
-  - id: x.produce.wo-xihuan-chi-hanbao
-    added: 2026-10-19
-    lang: es
-    type: produce
-    sentence: s.wo-xihuan-chi-hanbao
-    targets: [s.wo-xihuan-chi-hanbao]
-    context: [w.wo, w.xihuan, w.chi, w.hanbao]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Me gustan las hamburguesas.»'}
-    answer: {meaning: Me gustan las hamburguesas.}
-    comments: []
-  - id: x.produce.wo-xiang-chi-hanbao
-    added: 2026-10-19
-    lang: es
-    type: produce
-    sentence: s.wo-xiang-chi-hanbao
-    targets: [s.wo-xiang-chi-hanbao]
-    context: [w.wo, w.xiang, w.chi, w.hanbao]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Me apetece una hamburguesa.»'}
-    answer: {meaning: Me apetece una hamburguesa.}
-    comments: []
-  - id: x.produce.wo-yao-yi-ge-hanbao
-    added: 2026-10-19
-    lang: es
-    type: produce
-    sentence: s.wo-yao-yi-ge-hanbao
-    targets: [s.wo-yao-yi-ge-hanbao]
-    context: [w.wo, w.yao, w.num.yi, w.ge, w.hanbao]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Quiero una hamburguesa.»'}
-    answer: {meaning: Quiero una hamburguesa.}
     comments: []
   - id: x.compose.comida-rapida
     added: '2026-10-19'
@@ -1312,7 +1084,8 @@ exercises:
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: 'Camarero, quiero este.'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '服务员 es como se llama al camarero. 这个 «este», señalando la carta.'}
   - id: x.produce.fuwuyuan-wo-yao-zhege
     added: 2026-10-06
     lang: es
@@ -1323,7 +1096,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «Camarero, quiero este.»'}
     answer: {meaning: 'Camarero, quiero este.'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '服务员 es como se llama al camarero. 这个 «este», señalando la carta.'}
   - id: x.produce.ji-ge-ren
     added: 2026-10-01
     lang: es
@@ -1334,7 +1108,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «¿Cuántas personas? (en un restaurante)»'}
     answer: {meaning: '¿Cuántas personas? (en un restaurante)'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '几 pregunta un número pequeño, con su clasificador: 几个人？ Es lo primero que te preguntan al entrar.'}
   - id: x.contrast.pingguo
     added: 2026-10-23
     lang: es
@@ -1355,29 +1130,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «Dame un poco de agua.»'}
     answer: {meaning: Dame un poco de agua.}
-    comments: []
-  - id: x.produce.wo-xiang-chi-yidian
-    added: 2026-10-23
-    lang: es
-    type: produce
-    sentence: s.wo-xiang-chi-yidian
-    targets: [s.wo-xiang-chi-yidian]
-    context: [w.wo, w.xiang, w.chi, w.yidian]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Quiero comer un poco.»'}
-    answer: {meaning: Quiero comer un poco.}
-    comments: []
-  - id: x.produce.fandian-you-yu-ma
-    added: 2026-10-23
-    lang: es
-    type: produce
-    sentence: s.fandian-you-yu-ma
-    targets: [s.fandian-you-yu-ma]
-    context: [w.fandian, w.you.have, w.yu.fish, w.ma]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «¿Hay pescado en el restaurante?»'}
-    answer: {meaning: '¿Hay pescado en el restaurante?'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '给我 + cosa: «dame…». 一点 «un poco» va delante del nombre.'}
   - id: x.contrast.fan
     added: 2026-10-26
     lang: es
@@ -1425,29 +1179,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «Como de todo.»'}
     answer: {meaning: Como de todo.}
-    comments: []
-  - id: x.produce.ta-zuo-de-fan-hen-haochi
-    added: 2026-10-26
-    lang: es
-    type: produce
-    sentence: s.ta-zuo-de-fan-hen-haochi
-    targets: [s.ta-zuo-de-fan-hen-haochi]
-    context: [w.ta.he, w.zuo.do, w.de, w.fan, w.hen, w.haochi]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «La comida que hace está muy rica.»'}
-    answer: {meaning: La comida que hace está muy rica.}
-    comments: []
-  - id: x.produce.wo-yao-yi-bei-guozhi
-    added: 2026-10-26
-    lang: es
-    type: produce
-    sentence: s.wo-yao-yi-bei-guozhi
-    targets: [s.wo-yao-yi-bei-guozhi]
-    context: [w.wo, w.yao, w.num.yi, w.bei.cl, w.guozhi]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Quiero un zumo.»'}
-    answer: {meaning: Quiero un zumo.}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '什么都 + verbo: «de todo». 什么 va delante del verbo, con 都.'}
   - id: x.dictation.rou
     added: 2026-10-31
     lang: es
@@ -1507,18 +1240,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «¡Come un poco más!»'}
     answer: {meaning: ¡Come un poco más!}
-    comments: []
-  - id: x.produce.wo-yijing-ziji-zuo-hao-fan-le
-    added: 2026-10-31
-    lang: es
-    type: produce
-    sentence: s.wo-yijing-ziji-zuo-hao-fan-le
-    targets: [s.wo-yijing-ziji-zuo-hao-fan-le]
-    context: [w.wo, w.yijing, w.ziji, w.zuo.do, w.hao, w.fan, w.le, w.women, w.yiqi, w.chi, w.ba.particle]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Ya he hecho la comida yo solo: comamos juntos.»'}
-    answer: {meaning: 'Ya he hecho la comida yo solo: comamos juntos.'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '多 + verbo + 一点: «come un poco más». 吧 suaviza la invitación.'}
   - id: x.contrast.shui
     added: 2026-10-31
     lang: es
@@ -1540,17 +1263,6 @@ exercises:
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: No tomo café.}
     comments: []
-  - id: x.produce.wo-bu-he-kafei
-    added: 2026-11-06
-    lang: es
-    type: produce
-    sentence: s.wo-bu-he-kafei
-    targets: [s.wo-bu-he-kafei]
-    context: [w.wo, w.bu, w.he.drink, w.kafei]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «No tomo café.»'}
-    answer: {meaning: No tomo café.}
-    comments: []
   - id: x.listen.ni-xihuan-chi-shenme
     added: 2026-11-06
     lang: es
@@ -1561,7 +1273,8 @@ exercises:
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: '¿Qué te gusta comer?'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '喜欢 + verbo: 喜欢吃 «gustar comer». 什么 va donde iría la respuesta.'}
   - id: x.produce.ni-xihuan-chi-shenme
     added: 2026-11-06
     lang: es
@@ -1572,7 +1285,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «¿Qué te gusta comer?»'}
     answer: {meaning: '¿Qué te gusta comer?'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '喜欢 + verbo: 喜欢吃 «gustar comer». 什么 va donde iría la respuesta.'}
   - id: x.contrast.cha
     added: 2026-11-06
     lang: es
@@ -1937,28 +1651,6 @@ exercises:
     prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 小吃}
     answer: {hanzi: 小吃, pinyin: xiǎochī, meaning: 'tapas, comida callejera'}
     comments: []
-  - id: x.listen.wo-xihuan-chi-huoguo
-    added: 2026-11-11
-    lang: es
-    type: listen
-    sentence: s.wo-xihuan-chi-huoguo
-    targets: [s.wo-xihuan-chi-huoguo]
-    context: [w.wo, w.xihuan, w.chi, w.huoguo]
-    skills: [listening, comprehension]
-    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
-    answer: {meaning: Me gusta el hot pot.}
-    comments: []
-  - id: x.listen.wo-xihuan-chi-shanghai-xiaochi
-    added: 2026-11-11
-    lang: es
-    type: listen
-    sentence: s.wo-xihuan-chi-shanghai-xiaochi
-    targets: [s.wo-xihuan-chi-shanghai-xiaochi]
-    context: [w.wo, w.xihuan, w.chi, w.shanghai, w.xiaochi]
-    skills: [listening, comprehension]
-    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
-    answer: {meaning: Me gusta la comida callejera de Shanghái.}
-    comments: []
   - id: x.charsound.shou
     added: 2026-11-11
     lang: es
@@ -1987,7 +1679,7 @@ exercises:
     reveal: [s.women-yao-san-ge-cai-hai-yao-mifan]
     skills: [comprehension, discrimination]
     prompt: {text: '饭 y 菜 en la mesa: ¿qué es cada uno?'}
-    answer: {meaning: '饭: el arroz, y la comida en general (吃饭). 菜: cada plato que acompaña al arroz (点菜).'}
+    answer: {short: '饭, el arroz; 菜, cada plato.', meaning: '饭: el arroz, y la comida en general (吃饭). 菜: cada plato que acompaña al arroz (点菜).'}
     comments: []
   - id: x.contrast.mi
     added: 2026-11-23
@@ -2088,7 +1780,7 @@ exercises:
     targets: [w.haochi, w.haohe]
     skills: [comprehension, discrimination]
     prompt: {text: '好吃 y 好喝: ¿cuál es «rico» de comer y cuál de beber?'}
-    answer: {meaning: '好吃 es rico de comer: 这个菜很好吃. 好喝 es rico de beber: 这个茶很好喝. 好 «bien» + 吃 / 喝.'}
+    answer: {short: '好吃, de comer; 好喝, de beber.', meaning: '好吃 es rico de comer: 这个菜很好吃. 好喝 es rico de beber: 这个茶很好喝. 好 «bien» + 吃 / 喝.'}
     comments: []
   - id: x.dictation.haohe
     added: 2026-11-24
@@ -2144,17 +1836,6 @@ exercises:
     prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 酒}
     answer: {hanzi: 酒, pinyin: jiǔ, meaning: 'alcohol, bebida alcohólica'}
     comments: []
-  - id: x.produce.wo-zui-xihuan-chi-huoguo
-    added: 2026-11-24
-    lang: es
-    type: produce
-    sentence: s.wo-zui-xihuan-chi-huoguo
-    targets: [s.wo-zui-xihuan-chi-huoguo]
-    context: [w.wo, w.zui, w.xihuan, w.chi, w.huoguo]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Lo que más me gusta es comer hot pot.»'}
-    answer: {meaning: Lo que más me gusta es comer hot pot.}
-    comments: []
   - id: x.listen.zhe-ge-cha-hen-haohe
     added: 2026-11-24
     lang: es
@@ -2165,7 +1846,8 @@ exercises:
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: Este té está muy rico.}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '好喝 es «rico» de beber; de comer, 好吃. Con 很 y sin 是.'}
   - id: x.produce.zhe-ge-cha-hen-haohe
     added: 2026-11-24
     lang: es
@@ -2176,7 +1858,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «Este té está muy rico.»'}
     answer: {meaning: Este té está muy rico.}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '好喝 es «rico» de beber; de comer, 好吃. Con 很 y sin 是.'}
   - id: x.listen.wo-bu-he-jiu
     added: 2026-11-24
     lang: es
@@ -2187,7 +1870,8 @@ exercises:
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: No bebo alcohol.}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '不 + verbo es una costumbre: «no bebo». 酒 es cualquier bebida con alcohol.'}
   - id: x.produce.wo-bu-he-jiu
     added: 2026-11-24
     lang: es
@@ -2198,7 +1882,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «No bebo alcohol.»'}
     answer: {meaning: No bebo alcohol.}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '不 + verbo es una costumbre: «no bebo». 酒 es cualquier bebida con alcohol.'}
   - id: x.dictation.baozi
     added: 2026-12-01
     lang: es
@@ -2235,15 +1920,4 @@ exercises:
     refs: [p.neutral-tone]
     prompt: {text: 'Escribe el tono de cada sílaba (1–4, 5 = neutro).', hanzi: 包子, pinyin: bao zi}
     answer: {typed: '15', hanzi: 包子, pinyin: bāozi, meaning: bollo relleno al vapor}
-    comments: []
-  - id: x.produce.wo-yao-yi-ge-baozi
-    added: 2026-12-01
-    lang: es
-    type: produce
-    sentence: s.wo-yao-yi-ge-baozi
-    targets: [s.wo-yao-yi-ge-baozi]
-    context: [w.wo, w.yao, w.num.yi, w.ge, w.baozi]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Quiero un bollo relleno.»'}
-    answer: {meaning: Quiero un bollo relleno.}
     comments: []

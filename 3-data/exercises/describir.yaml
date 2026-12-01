@@ -161,28 +161,6 @@ exercises:
     answer: {typed: '15', hanzi: 聪明, pinyin: cōngming, meaning: 'listo, inteligente'}
     lang: es
     comments: []
-  - id: x.listen.ta-hen-piaoliang
-    added: 2026-09-25
-    type: listen
-    sentence: s.ta-hen-piaoliang
-    targets: [s.ta-hen-piaoliang]
-    context: [w.ta.she, w.hen, w.piaoliang]
-    skills: [listening, comprehension]
-    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
-    answer: {meaning: Ella es guapa.}
-    lang: es
-    comments: []
-  - id: x.listen.ta-hen-keai
-    added: 2026-09-25
-    type: listen
-    sentence: s.ta-hen-keai
-    targets: [s.ta-hen-keai]
-    context: [w.ta.it, w.hen, w.keai]
-    skills: [listening, comprehension]
-    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
-    answer: {meaning: Es muy mono (un animal).}
-    lang: es
-    comments: []
   - id: x.cloze.hen
     added: 2026-09-26
     type: cloze
@@ -211,17 +189,6 @@ exercises:
     skills: [production, pinyin]
     prompt: {text: '¿Cómo se dice «mono, adorable»? Escribe el pinyin.'}
     answer: {typed: ke3 ai4, hanzi: 可爱, pinyin: kě'ài, meaning: 'mono, adorable'}
-    lang: es
-    comments: []
-  - id: x.produce.ta-hen-gao
-    added: 2026-09-26
-    type: produce
-    sentence: s.ta-hen-gao
-    targets: [s.ta-hen-gao]
-    context: [w.ta.he, w.hen, w.gao]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Él es alto.»'}
-    answer: {meaning: Él es alto.}
     lang: es
     comments: []
   - id: x.dictation.hao
@@ -513,17 +480,6 @@ exercises:
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: No es guapa.}
     comments: []
-  - id: x.produce.ta-bu-piaoliang
-    added: 2026-09-29
-    lang: es
-    type: produce
-    sentence: s.ta-bu-piaoliang
-    targets: [s.ta-bu-piaoliang]
-    context: [w.ta.she, w.bu, w.piaoliang]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «No es guapa.»'}
-    answer: {meaning: No es guapa.}
-    comments: []
   - id: x.listen.ta-piaoliang-ma
     added: 2026-09-29
     lang: es
@@ -533,17 +489,6 @@ exercises:
     context: [w.ta.she, w.piaoliang, w.ma]
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
-    answer: {meaning: '¿Es guapa?'}
-    comments: []
-  - id: x.produce.ta-piaoliang-ma
-    added: 2026-09-29
-    lang: es
-    type: produce
-    sentence: s.ta-piaoliang-ma
-    targets: [s.ta-piaoliang-ma]
-    context: [w.ta.she, w.piaoliang, w.ma]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «¿Es guapa?»'}
     answer: {meaning: '¿Es guapa?'}
     comments: []
   - id: x.listen.ta-piaoliang-bu-piaoliang
@@ -557,17 +502,6 @@ exercises:
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: '¿Es guapa o no?'}
     comments: []
-  - id: x.produce.ta-piaoliang-bu-piaoliang
-    added: 2026-09-29
-    lang: es
-    type: produce
-    sentence: s.ta-piaoliang-bu-piaoliang
-    targets: [s.ta-piaoliang-bu-piaoliang]
-    context: [w.ta.she, w.piaoliang, w.bu]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «¿Es guapa o no?»'}
-    answer: {meaning: '¿Es guapa o no?'}
-    comments: []
   - id: x.listen.ta-bu-gao
     added: 2026-09-29
     lang: es
@@ -577,17 +511,6 @@ exercises:
     context: [w.ta.he, w.bu, w.gao]
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
-    answer: {meaning: No es alto.}
-    comments: []
-  - id: x.produce.ta-bu-gao
-    added: 2026-09-29
-    lang: es
-    type: produce
-    sentence: s.ta-bu-gao
-    targets: [s.ta-bu-gao]
-    context: [w.ta.he, w.bu, w.gao]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «No es alto.»'}
     answer: {meaning: No es alto.}
     comments: []
   - id: x.listen.laoshi-hen-shuai
@@ -601,35 +524,13 @@ exercises:
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: El profesor es guapo.}
     comments: []
-  - id: x.listen.beijing-hen-da
-    added: 2026-09-29
-    lang: es
-    type: listen
-    sentence: s.beijing-hen-da
-    targets: [s.beijing-hen-da]
-    context: [w.beijing, w.hen, w.da]
-    skills: [listening, comprehension]
-    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
-    answer: {meaning: Pekín es grande.}
-    comments: []
-  - id: x.listen.wode-shouji-shi-bai-de
-    added: 2026-09-29
-    lang: es
-    type: listen
-    sentence: s.wode-shouji-shi-bai-de
-    targets: [s.wode-shouji-shi-bai-de]
-    context: [w.wo, w.de, w.shouji, w.shi, w.bai]
-    skills: [listening, comprehension]
-    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
-    answer: {meaning: Mi móvil es blanco.}
-    comments: []
   - id: x.nuance.adjective-predicate
     added: 2026-09-29
     type: nuance
     targets: [w.hen, w.shi]
     skills: [comprehension, discrimination]
     prompt: {text: '¿Cuál está bien: 她是漂亮 o 她很漂亮?'}
-    answer: {hanzi: 她很漂亮。, meaning: 'Con adjetivos no va 是. Se afirma con 很 (她很漂亮), se niega con 不
+    answer: {short: '她很漂亮: con adjetivos no va 是.', hanzi: 她很漂亮。, meaning: 'Con adjetivos no va 是. Se afirma con 很 (她很漂亮), se niega con 不
         (她不漂亮) y se pregunta con 吗 (她漂亮吗？) o repitiendo el adjetivo (她漂亮不漂亮？).'}
     lang: es
     comments: []
@@ -639,7 +540,7 @@ exercises:
     targets: [w.ai, w.duan]
     skills: [comprehension, discrimination]
     prompt: {text: '矮 o 短: ¿cuál dirías de una persona baja?'}
-    answer: {meaning: '矮 ǎi: bajo de estatura (personas, edificios). 短 duǎn: corto de longitud o de tiempo.'}
+    answer: {short: '矮: bajo de estatura.', meaning: '矮 ǎi: bajo de estatura (personas, edificios). 短 duǎn: corto de longitud o de tiempo.'}
     lang: es
     comments: []
   - id: x.contrast.ai
@@ -779,39 +680,6 @@ exercises:
     prompt: {text: 'Léelo en voz alta; luego, pinyin y significado de 又.', hanzi: 又高又帅}
     answer: {hanzi: 又, pinyin: yòu, meaning: 'a la vez: 又高又帅 «alto y guapo»'}
     comments: []
-  - id: x.produce.ta-bi-wo-gao
-    added: 2026-10-01
-    lang: es
-    type: produce
-    sentence: s.ta-bi-wo-gao
-    targets: [s.ta-bi-wo-gao]
-    context: [w.ta.he, w.bi, w.wo, w.gao]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Es más alto que yo.»'}
-    answer: {meaning: Es más alto que yo.}
-    comments: []
-  - id: x.produce.ta-you-gao-you-piaoliang
-    added: 2026-10-01
-    lang: es
-    type: produce
-    sentence: s.ta-you-gao-you-piaoliang
-    targets: [s.ta-you-gao-you-piaoliang]
-    context: [w.ta.she, w.you.again, w.gao, w.piaoliang]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Es alta y guapa.»'}
-    answer: {meaning: Es alta y guapa.}
-    comments: []
-  - id: x.listen.ni-de-tui-hao-chang-a
-    added: 2026-10-01
-    lang: es
-    type: listen
-    sentence: s.ni-de-tui-hao-chang-a
-    targets: [s.ni-de-tui-hao-chang-a]
-    context: [w.ni, w.de, w.tui, w.hao, w.chang, w.a.particle]
-    skills: [listening, comprehension]
-    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
-    answer: {meaning: ¡Qué piernas tan largas tienes!}
-    comments: []
   - id: x.dictation.chang
     added: 2026-10-01
     lang: es
@@ -886,17 +754,6 @@ exercises:
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: 'Él es alto, y yo también.'}
     comments: []
-  - id: x.produce.ta-hen-gao-wo-ye-hen-gao
-    added: 2026-10-02
-    lang: es
-    type: produce
-    sentence: s.ta-hen-gao-wo-ye-hen-gao
-    targets: [s.ta-hen-gao-wo-ye-hen-gao]
-    context: [w.ta.he, w.hen, w.gao, w.wo, w.ye]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Él es alto, y yo también.»'}
-    answer: {meaning: 'Él es alto, y yo también.'}
-    comments: []
   - id: x.listen.tamen-dou-hen-congming
     added: 2026-10-02
     lang: es
@@ -908,17 +765,6 @@ exercises:
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: Todos ellos son muy listos.}
     comments: []
-  - id: x.produce.tamen-dou-hen-congming
-    added: 2026-10-02
-    lang: es
-    type: produce
-    sentence: s.tamen-dou-hen-congming
-    targets: [s.tamen-dou-hen-congming]
-    context: [w.tamen, w.dou, w.hen, w.congming]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Todos ellos son muy listos.»'}
-    answer: {meaning: Todos ellos son muy listos.}
-    comments: []
   - id: x.listen.ta-hen-piaoliang-ye-hen-shou
     added: 2026-10-02
     lang: es
@@ -928,17 +774,6 @@ exercises:
     context: [w.ta.she, w.hen, w.piaoliang, w.ye, w.shou]
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
-    answer: {meaning: Es guapa y también delgada.}
-    comments: []
-  - id: x.produce.ta-hen-piaoliang-ye-hen-shou
-    added: 2026-10-02
-    lang: es
-    type: produce
-    sentence: s.ta-hen-piaoliang-ye-hen-shou
-    targets: [s.ta-hen-piaoliang-ye-hen-shou]
-    context: [w.ta.she, w.hen, w.piaoliang, w.ye, w.shou]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Es guapa y también delgada.»'}
     answer: {meaning: Es guapa y también delgada.}
     comments: []
   - id: x.contrast.ben
@@ -962,17 +797,6 @@ exercises:
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: 'Es muy gracioso: a todo el mundo le cae bien.'}
     comments: []
-  - id: x.produce.ta-hen-youmo-dajia-dou-xihuan
-    added: 2026-10-02
-    lang: es
-    type: produce
-    sentence: s.ta-hen-youmo-dajia-dou-xihuan
-    targets: [s.ta-hen-youmo-dajia-dou-xihuan]
-    context: [w.ta.he, w.hen, w.youmo, w.dajia, w.dou, w.xihuan]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Es muy gracioso: a todo el mundo le cae bien.»'}
-    answer: {meaning: 'Es muy gracioso: a todo el mundo le cae bien.'}
-    comments: []
   - id: x.listen.wo-bu-gao-ye-bu-ai
     added: 2026-10-02
     lang: es
@@ -984,17 +808,6 @@ exercises:
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: No soy ni alto ni bajo.}
     comments: []
-  - id: x.produce.wo-bu-gao-ye-bu-ai
-    added: 2026-10-02
-    lang: es
-    type: produce
-    sentence: s.wo-bu-gao-ye-bu-ai
-    targets: [s.wo-bu-gao-ye-bu-ai]
-    context: [w.wo, w.bu, w.gao, w.ye, w.ai]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «No soy ni alto ni bajo.»'}
-    answer: {meaning: No soy ni alto ni bajo.}
-    comments: []
   - id: x.listen.ta-bu-pang-ta-hen-shou
     added: 2026-10-02
     lang: es
@@ -1004,17 +817,6 @@ exercises:
     context: [w.ta.he, w.bu, w.pang, w.hen, w.shou]
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
-    answer: {meaning: 'No está gordo: es muy delgado.'}
-    comments: []
-  - id: x.produce.ta-bu-pang-ta-hen-shou
-    added: 2026-10-02
-    lang: es
-    type: produce
-    sentence: s.ta-bu-pang-ta-hen-shou
-    targets: [s.ta-bu-pang-ta-hen-shou]
-    context: [w.ta.he, w.bu, w.pang, w.hen, w.shou]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «No está gordo: es muy delgado.»'}
     answer: {meaning: 'No está gordo: es muy delgado.'}
     comments: []
   - id: x.charsound.ming-2
@@ -1034,7 +836,7 @@ exercises:
     targets: [w.zhen, w.hen]
     skills: [comprehension, discrimination]
     prompt: {text: '这个苹果真大 y 这个苹果很大: ¿qué cambia?'}
-    answer: {meaning: '很大 describe: es grande. 真大 exclama: ¡qué grande! Con 真 hablas de lo que te sorprende.'}
+    answer: {short: '很大 describe; 真大 exclama.', meaning: '很大 describe: es grande. 真大 exclama: ¡qué grande! Con 真 hablas de lo que te sorprende.'}
     comments: []
   - id: x.contrast.bai
     added: 2026-10-06
@@ -1094,17 +896,6 @@ exercises:
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: ¡Qué grande es esta manzana!}
     comments: []
-  - id: x.produce.zhege-pingguo-zhen-da
-    added: 2026-10-06
-    lang: es
-    type: produce
-    sentence: s.zhege-pingguo-zhen-da
-    targets: [s.zhege-pingguo-zhen-da]
-    context: [w.zhe, w.ge, w.pingguo, w.zhen, w.da]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «¡Qué grande es esta manzana!»'}
-    answer: {meaning: ¡Qué grande es esta manzana!}
-    comments: []
   - id: x.listen.ayi-nin-hen-nianqing
     added: 2026-10-06
     lang: es
@@ -1114,17 +905,6 @@ exercises:
     context: [w.ayi, w.nin, w.hen, w.nianqing]
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
-    answer: {meaning: '¡Señora, qué joven es usted!'}
-    comments: []
-  - id: x.produce.ayi-nin-hen-nianqing
-    added: 2026-10-06
-    lang: es
-    type: produce
-    sentence: s.ayi-nin-hen-nianqing
-    targets: [s.ayi-nin-hen-nianqing]
-    context: [w.ayi, w.nin, w.hen, w.nianqing]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «¡Señora, qué joven es usted!»'}
     answer: {meaning: '¡Señora, qué joven es usted!'}
     comments: []
   - id: x.contrast.shou
@@ -1322,17 +1102,6 @@ exercises:
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: ¡Qué guapa es!}
     comments: []
-  - id: x.produce.ta-zhen-piaoliang
-    added: 2026-10-08
-    lang: es
-    type: produce
-    sentence: s.ta-zhen-piaoliang
-    targets: [s.ta-zhen-piaoliang]
-    context: [w.ta.she, w.zhen, w.piaoliang]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «¡Qué guapa es!»'}
-    answer: {meaning: ¡Qué guapa es!}
-    comments: []
   - id: x.listen.zhe-jian-yifu-bu-haokan
     added: 2026-10-08
     lang: es
@@ -1342,17 +1111,6 @@ exercises:
     context: [w.zhe, w.jian.cl, w.yifu, w.bu, w.haokan]
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
-    answer: {meaning: Esta ropa no es bonita.}
-    comments: []
-  - id: x.produce.zhe-jian-yifu-bu-haokan
-    added: 2026-10-08
-    lang: es
-    type: produce
-    sentence: s.zhe-jian-yifu-bu-haokan
-    targets: [s.zhe-jian-yifu-bu-haokan]
-    context: [w.zhe, w.jian.cl, w.yifu, w.bu, w.haokan]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Esta ropa no es bonita.»'}
     answer: {meaning: Esta ropa no es bonita.}
     comments: []
   - id: x.listen.na-ben-shu-zhen-youqu
@@ -1366,28 +1124,6 @@ exercises:
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: ¡Qué interesante es ese libro!}
     comments: []
-  - id: x.produce.na-ben-shu-zhen-youqu
-    added: 2026-10-08
-    lang: es
-    type: produce
-    sentence: s.na-ben-shu-zhen-youqu
-    targets: [s.na-ben-shu-zhen-youqu]
-    context: [w.na.that, w.ben.book, w.shu, w.zhen, w.youqu]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «¡Qué interesante es ese libro!»'}
-    answer: {meaning: ¡Qué interesante es ese libro!}
-    comments: []
-  - id: x.produce.jintian-tebie-leng
-    added: 2026-10-08
-    lang: es
-    type: produce
-    sentence: s.jintian-tebie-leng
-    targets: [s.jintian-tebie-leng]
-    context: [w.jintian, w.tebie, w.leng]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Hoy hace muchísimo frío.»'}
-    answer: {meaning: Hoy hace muchísimo frío.}
-    comments: []
   - id: x.produce.zhongwen-hen-youyisi
     added: 2026-10-08
     lang: es
@@ -1398,7 +1134,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «El chino es muy interesante.»'}
     answer: {meaning: El chino es muy interesante.}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '有意思 «interesante» va con 很 y sin 是, como un adjetivo.'}
   - id: x.charsound.liang
     added: 2026-10-08
     lang: es
@@ -1481,28 +1218,6 @@ exercises:
     prompt: {text: 'Escribe el tono de cada sílaba (1–4, 5 = neutro).', hanzi: 真的, pinyin: zhen de}
     answer: {typed: '15', hanzi: 真的, pinyin: zhēnde, meaning: 'de verdad, en serio'}
     comments: []
-  - id: x.listen.jintian-ren-hen-duo
-    added: 2026-10-10
-    lang: es
-    type: listen
-    sentence: s.jintian-ren-hen-duo
-    targets: [s.jintian-ren-hen-duo]
-    context: [w.jintian, w.ren, w.hen, w.duo]
-    skills: [listening, comprehension]
-    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
-    answer: {meaning: Hoy hay mucha gente.}
-    comments: []
-  - id: x.produce.ni-zhende-zhidao-ma
-    added: 2026-10-10
-    lang: es
-    type: produce
-    sentence: s.ni-zhende-zhidao-ma
-    targets: [s.ni-zhende-zhidao-ma]
-    context: [w.ni, w.zhende, w.zhidao, w.ma]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «¿De verdad lo sabes?»'}
-    answer: {meaning: '¿De verdad lo sabes?'}
-    comments: []
   - id: x.choice.intensity
     added: '2026-10-11'
     lang: es
@@ -1542,7 +1257,7 @@ exercises:
     reveal: [s.wo-zhende-hen-xihuan]
     skills: [comprehension, discrimination]
     prompt: {text: '我很喜欢, 我真喜欢 y 我真的喜欢: ¿qué añade cada uno?'}
-    answer: {meaning: '很: cuánto, «me gusta mucho». 真: emoción, «¡qué…!». 真的: sinceridad, «de verdad, no lo digo por decir».'}
+    answer: {short: '很, cuánto; 真, emoción; 真的, sinceridad.', meaning: '很: cuánto, «me gusta mucho». 真: emoción, «¡qué…!». 真的: sinceridad, «de verdad, no lo digo por decir».'}
     comments: []
   - id: x.contrast.gao
     added: 2026-10-11
@@ -1656,72 +1371,6 @@ exercises:
     prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 亮}
     answer: {hanzi: 亮, pinyin: liàng, meaning: 'brillante, con luz'}
     comments: []
-  - id: x.produce.ni-lai-de-hen-zao
-    added: 2026-10-11
-    lang: es
-    type: produce
-    sentence: s.ni-lai-de-hen-zao
-    targets: [s.ni-lai-de-hen-zao]
-    context: [w.ni, w.lai, w.de.complement, w.hen, w.zao]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Has llegado temprano.»'}
-    answer: {meaning: Has llegado temprano.}
-    comments: []
-  - id: x.produce.ni-lai-de-zhen-zao
-    added: 2026-10-11
-    lang: es
-    type: produce
-    sentence: s.ni-lai-de-zhen-zao
-    targets: [s.ni-lai-de-zhen-zao]
-    context: [w.ni, w.lai, w.de.complement, w.zhen, w.zao]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «¡Qué pronto has llegado!»'}
-    answer: {meaning: ¡Qué pronto has llegado!}
-    comments: []
-  - id: x.listen.ta-pao-de-hen-kuai
-    added: 2026-10-11
-    lang: es
-    type: listen
-    sentence: s.ta-pao-de-hen-kuai
-    targets: [s.ta-pao-de-hen-kuai]
-    context: [w.ta.he, w.pao, w.de.complement, w.hen, w.kuai.fast]
-    skills: [listening, comprehension]
-    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
-    answer: {meaning: Corre muy rápido.}
-    comments: []
-  - id: x.listen.ni-xie-de-hen-hao
-    added: 2026-10-11
-    lang: es
-    type: listen
-    sentence: s.ni-xie-de-hen-hao
-    targets: [s.ni-xie-de-hen-hao]
-    context: [w.ni, w.xie, w.de.complement, w.hen, w.hao]
-    skills: [listening, comprehension]
-    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
-    answer: {meaning: Escribes muy bien.}
-    comments: []
-  - id: x.produce.zhe-shi-yi-zhi-piaoliang-de-mao
-    added: 2026-10-11
-    lang: es
-    type: produce
-    sentence: s.zhe-shi-yi-zhi-piaoliang-de-mao
-    targets: [s.zhe-shi-yi-zhi-piaoliang-de-mao]
-    context: [w.zhe, w.shi, w.num.yi, w.zhi.cl, w.piaoliang, w.de, w.mao]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Es un gato precioso.»'}
-    answer: {meaning: Es un gato precioso.}
-    comments: []
-  - id: x.produce.wo-bu-gaoxing
-    added: 2026-10-11
-    lang: es
-    type: produce
-    sentence: s.wo-bu-gaoxing
-    targets: [s.wo-bu-gaoxing]
-    context: [w.wo, w.bu, w.gaoxing]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «No estoy contento.»'}
-    answer: {meaning: No estoy contento.}
-    comments: []
   - id: x.produce.wo-tai-lei-le
     added: 2026-10-11
     lang: es
@@ -1732,7 +1381,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «¡Estoy agotado!»'}
     answer: {meaning: ¡Estoy agotado!}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '太…了 exclama: «¡estoy agotado!». Ese 了 no es pasado.'}
   - id: x.listen.tai-wan-le
     added: 2026-10-11
     lang: es
@@ -1743,7 +1393,8 @@ exercises:
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: ¡Qué tarde es!}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '太…了 exclama: «¡qué tarde!». Sin sujeto: vale para la hora que es.'}
   - id: x.listen.tai-nan-le
     added: 2026-10-11
     lang: es
@@ -1754,51 +1405,8 @@ exercises:
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: ¡Es dificilísimo!}
-    comments: []
-  - id: x.listen.zhe-zhi-mao-tai-keai-le
-    added: 2026-10-11
-    lang: es
-    type: listen
-    sentence: s.zhe-zhi-mao-tai-keai-le
-    targets: [s.zhe-zhi-mao-tai-keai-le]
-    context: [w.zhe, w.zhi.cl, w.mao, w.tai, w.keai, w.le]
-    skills: [listening, comprehension]
-    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
-    answer: {meaning: ¡Qué gato tan mono!}
-    comments: []
-  - id: x.produce.wo-tai-gaoxing-le
-    added: 2026-10-11
-    lang: es
-    type: produce
-    sentence: s.wo-tai-gaoxing-le
-    targets: [s.wo-tai-gaoxing-le]
-    context: [w.wo, w.tai, w.gaoxing, w.le]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «¡Estoy contentísimo!»'}
-    answer: {meaning: ¡Estoy contentísimo!}
-    comments: []
-  - id: x.listen.wo-zhen-gaoxing
-    added: 2026-10-11
-    lang: es
-    type: listen
-    sentence: s.wo-zhen-gaoxing
-    targets: [s.wo-zhen-gaoxing]
-    context: [w.wo, w.zhen, w.gaoxing]
-    skills: [listening, comprehension]
-    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
-    answer: {meaning: ¡Qué contento estoy!}
-    comments: []
-  - id: x.listen.wo-zhende-hen-xihuan
-    added: 2026-10-11
-    lang: es
-    type: listen
-    sentence: s.wo-zhende-hen-xihuan
-    targets: [s.wo-zhende-hen-xihuan]
-    context: [w.wo, w.zhende, w.hen, w.xihuan]
-    skills: [listening, comprehension]
-    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
-    answer: {meaning: De verdad que me gusta mucho.}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '太…了 exclama: «¡qué difícil!». Ese 了 no es pasado.'}
   - id: x.contrast.kuai.fast
     added: 2026-10-11
     lang: es
@@ -1893,17 +1501,6 @@ exercises:
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: Parece muy joven.}
     comments: []
-  - id: x.produce.ta-kanqilai-hen-nianqing
-    added: 2026-10-16
-    lang: es
-    type: produce
-    sentence: s.ta-kanqilai-hen-nianqing
-    targets: [s.ta-kanqilai-hen-nianqing]
-    context: [w.ta.she, w.kanqilai, w.hen, w.nianqing]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Parece muy joven.»'}
-    answer: {meaning: Parece muy joven.}
-    comments: []
   - id: x.listen.ta-hen-piaoliang-ni-juede-ne
     added: 2026-10-16
     lang: es
@@ -1913,17 +1510,6 @@ exercises:
     context: [w.ta.she, w.hen, w.piaoliang, w.ni, w.juede, w.ne]
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
-    answer: {meaning: 'Es muy guapa, ¿no te parece?'}
-    comments: []
-  - id: x.produce.ta-hen-piaoliang-ni-juede-ne
-    added: 2026-10-16
-    lang: es
-    type: produce
-    sentence: s.ta-hen-piaoliang-ni-juede-ne
-    targets: [s.ta-hen-piaoliang-ni-juede-ne]
-    context: [w.ta.she, w.hen, w.piaoliang, w.ni, w.juede, w.ne]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Es muy guapa, ¿no te parece?»'}
     answer: {meaning: 'Es muy guapa, ¿no te parece?'}
     comments: []
   - id: x.listen.dlg-yifu-zhen-haokan
@@ -1936,7 +1522,8 @@ exercises:
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: —¡Qué bonita es esta prenda! —Tienes razón.}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '件 es el clasificador de la ropa. 你说得对 «tienes razón»: verbo + 得 + valoración.'}
   - id: x.listen.wo-juede-zhe-ben-shu-zhen-youqu
     added: 2026-10-16
     lang: es
@@ -1946,17 +1533,6 @@ exercises:
     context: [w.wo, w.juede, w.zhe, w.ben.book, w.shu, w.zhen, w.youqu]
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
-    answer: {meaning: Este libro me parece muy interesante.}
-    comments: []
-  - id: x.produce.wo-juede-zhe-ben-shu-zhen-youqu
-    added: 2026-10-16
-    lang: es
-    type: produce
-    sentence: s.wo-juede-zhe-ben-shu-zhen-youqu
-    targets: [s.wo-juede-zhe-ben-shu-zhen-youqu]
-    context: [w.wo, w.juede, w.zhe, w.ben.book, w.shu, w.zhen, w.youqu]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Este libro me parece muy interesante.»'}
     answer: {meaning: Este libro me parece muy interesante.}
     comments: []
   - id: x.listen.ta-hen-piaoliang-dajia-dou-xihuan-ta
@@ -2104,7 +1680,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «¡Qué bonito!»'}
     answer: {meaning: ¡Qué bonito!}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '太…了 exclama: «¡qué bonito!». Sin sujeto: vale para lo que tienes delante.'}
   - id: x.listen.wo-de-zhongwen-mamahuhu
     added: 2026-10-19
     lang: es
@@ -2115,7 +1692,8 @@ exercises:
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: Mi chino es regular.}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '马马虎虎 va sin 是 ni 很, como un adjetivo. Es la respuesta modesta cuando te elogian el chino.'}
   - id: x.nuance.dou-dui-le-yiqie
     added: '2026-10-19'
     lang: es
@@ -2124,7 +1702,7 @@ exercises:
     context: [w.dou]
     skills: [comprehension, discrimination]
     prompt: {text: '都对了 y 一切都很好, los dos con «todo»: ¿cuándo cada uno?'}
-    answer: {meaning: '都对了: todas las de algo concreto están bien (las respuestas de un ejercicio). 一切都很好: todo en general, cómo va la vida.'}
+    answer: {short: '都对了, algo concreto; 一切, todo en general.', meaning: '都对了: todas las de algo concreto están bien (las respuestas de un ejercicio). 一切都很好: todo en general, cómo va la vida.'}
     comments: []
   - id: x.contrast.zhende
     added: 2026-10-19
@@ -2200,17 +1778,6 @@ exercises:
     prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 重要}
     answer: {hanzi: 重要, pinyin: zhòngyào, meaning: importante}
     comments: []
-  - id: x.produce.women-yiyang-da
-    added: 2026-10-19
-    lang: es
-    type: produce
-    sentence: s.women-yiyang-da
-    targets: [s.women-yiyang-da]
-    context: [w.women, w.yiyang, w.da]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Tenemos la misma edad.»'}
-    answer: {meaning: Tenemos la misma edad.}
-    comments: []
   - id: x.produce.zhege-hen-zhongyao
     added: 2026-10-19
     lang: es
@@ -2221,7 +1788,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «Esto es muy importante.»'}
     answer: {meaning: Esto es muy importante.}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '重要 es un adjetivo: 很重要, sin 是.'}
   - id: x.nuance.youqu-youyisi
     added: '2026-10-23'
     lang: es
@@ -2229,7 +1797,7 @@ exercises:
     targets: [w.youqu, w.youyisi]
     skills: [comprehension, discrimination]
     prompt: {text: '有趣 y 有意思: ¿cuál se oye más hablando?'}
-    answer: {meaning: '有意思: más coloquial y para todo (这个人很有意思 «tiene gracia»). 有趣 destaca lo entretenido o curioso.'}
+    answer: {short: '有意思.', meaning: '有意思: más coloquial y para todo (这个人很有意思 «tiene gracia»). 有趣 destaca lo entretenido o curioso.'}
     comments: []
   - id: x.compose.fotos-de-un-viaje
     added: '2026-10-23'
@@ -2248,7 +1816,7 @@ exercises:
     targets: [w.de.complement]
     skills: [comprehension, discrimination]
     prompt: {text: '你说得不好 y 你说得不对: ¿qué cambia?'}
-    answer: {meaning: '说得不好: hablas mal (pronunciación, soltura). 说得不对: lo que dices es incorrecto. Si no entiendes a alguien, 我不明白.'}
+    answer: {short: '不好: hablas mal. 不对: no es correcto.', meaning: '说得不好: hablas mal (pronunciación, soltura). 说得不对: lo que dices es incorrecto. Si no entiendes a alguien, 我不明白.'}
     comments: []
   - id: x.nuance.zhege-budui-shuode-budui
     added: '2026-10-23'
@@ -2257,7 +1825,7 @@ exercises:
     targets: [w.de.complement, w.dui]
     skills: [comprehension, discrimination]
     prompt: {text: '这个不对 y 你说得不对: ¿por qué solo uno lleva 得?'}
-    answer: {meaning: '这个不对 juzga una cosa: «esto está mal». 你说得不对 juzga cómo sale una acción: verbo + 得 + valoración.'}
+    answer: {short: '得 solo va detrás de un verbo (说).', meaning: '这个不对 juzga una cosa: «esto está mal». 你说得不对 juzga cómo sale una acción: verbo + 得 + valoración.'}
     comments: []
   - id: x.contrast.duo
     added: 2026-10-23
@@ -2598,7 +2166,8 @@ exercises:
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: ¡Qué joven estás!}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '真 + adjetivo exclama: «¡qué joven!». Un cumplido corriente.'}
   - id: x.produce.ni-zhen-nianqing
     added: 2026-10-23
     lang: es
@@ -2609,7 +2178,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «¡Qué joven estás!»'}
     answer: {meaning: ¡Qué joven estás!}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '真 + adjetivo exclama: «¡qué joven!». Un cumplido corriente.'}
   - id: x.produce.wo-juede-bucuo
     added: 2026-10-23
     lang: es
@@ -2620,7 +2190,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «Me parece bien.»'}
     answer: {meaning: Me parece bien.}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '我觉得 + opinión, sin 是. 不错 «nada mal» es un elogio de verdad.'}
   - id: x.produce.wo-juede-keyi
     added: 2026-10-23
     lang: es
@@ -2631,7 +2202,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «Me parece bien, vale.»'}
     answer: {meaning: 'Me parece bien, vale.'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '可以 aquí es «está bien, vale»: da el visto bueno.'}
   - id: x.produce.wo-juede-bu-tai-hao
     added: 2026-10-23
     lang: es
@@ -2642,7 +2214,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «No me parece muy bien.»'}
     answer: {meaning: No me parece muy bien.}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '不太 «no muy» suaviza la crítica: más amable que 不好.'}
   - id: x.produce.wo-juede-yiban
     added: 2026-10-23
     lang: es
@@ -2653,7 +2226,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «Me parece normalito.»'}
     answer: {meaning: Me parece normalito.}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '一般 «normal, corriente» es una crítica suave: «nada especial».'}
   - id: x.produce.wo-bu-tai-xihuan
     added: 2026-10-23
     lang: es
@@ -2664,7 +2238,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «No me gusta mucho.»'}
     answer: {meaning: No me gusta mucho.}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '不太 + verbo suaviza: «no me gusta mucho». Más amable que 我不喜欢.'}
   - id: x.produce.jintian-youdian-leng
     added: 2026-10-23
     lang: es
@@ -2675,40 +2250,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «Hoy hace un poco de frío.»'}
     answer: {meaning: Hoy hace un poco de frío.}
-    comments: []
-  - id: x.produce.dajia-dou-mang
-    added: 2026-10-23
-    lang: es
-    type: produce
-    sentence: s.dajia-dou-mang
-    targets: [s.dajia-dou-mang]
-    context: [w.dajia, w.dou, w.mang]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Todo el mundo está ocupado.»'}
-    answer: {meaning: Todo el mundo está ocupado.}
-    comments: []
-  - id: x.produce.zhege-bu-gui
-    added: 2026-10-23
-    lang: es
-    type: produce
-    sentence: s.zhege-bu-gui
-    targets: [s.zhege-bu-gui]
-    context: [w.zhe, w.ge, w.bu, w.gui]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Esto no es caro.»'}
-    answer: {meaning: Esto no es caro.}
-    comments: []
-  - id: x.produce.ta-bu-shi-laoshi
-    added: 2026-10-23
-    lang: es
-    type: produce
-    sentence: s.ta-bu-shi-laoshi
-    targets: [s.ta-bu-shi-laoshi]
-    context: [w.ta.she, w.bu, w.shi, w.laoshi]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «No es profesora.»'}
-    answer: {meaning: No es profesora.}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '有点 + adjetivo, casi siempre para quejarse. 今天 va delante: primero el cuándo.'}
   - id: x.listen.wo-yiding-lai
     added: 2026-10-23
     lang: es
@@ -2719,7 +2262,8 @@ exercises:
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: Vengo seguro.}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '一定 va delante del verbo: «vengo seguro». Es la respuesta a una invitación.'}
   - id: x.produce.wo-yiding-lai
     added: 2026-10-23
     lang: es
@@ -2730,51 +2274,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «Vengo seguro.»'}
     answer: {meaning: Vengo seguro.}
-    comments: []
-  - id: x.produce.zhe-shi-wo-de-xin-diannao
-    added: 2026-10-23
-    lang: es
-    type: produce
-    sentence: s.zhe-shi-wo-de-xin-diannao
-    targets: [s.zhe-shi-wo-de-xin-diannao]
-    context: [w.zhe, w.shi, w.wo, w.de, w.xin.new, w.diannao]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Es mi ordenador nuevo.»'}
-    answer: {meaning: Es mi ordenador nuevo.}
-    comments: []
-  - id: x.produce.zhege-beizi-tai-xiao-le
-    added: 2026-10-23
-    lang: es
-    type: produce
-    sentence: s.zhege-beizi-tai-xiao-le
-    targets: [s.zhege-beizi-tai-xiao-le]
-    context: [w.zhe, w.ge, w.beizi, w.tai, w.xiao.small, w.le]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Este vaso es demasiado pequeño.»'}
-    answer: {meaning: Este vaso es demasiado pequeño.}
-    comments: []
-  - id: x.produce.zhege-diannao-hen-lao-le
-    added: 2026-10-23
-    lang: es
-    type: produce
-    sentence: s.zhege-diannao-hen-lao-le
-    targets: [s.zhege-diannao-hen-lao-le]
-    context: [w.zhe, w.ge, w.diannao, w.hen, w.lao.old, w.le]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Este ordenador ya es muy viejo.»'}
-    answer: {meaning: Este ordenador ya es muy viejo.}
-    comments: []
-  - id: x.produce.ni-jia-yuan-ma
-    added: 2026-10-23
-    lang: es
-    type: produce
-    sentence: s.ni-jia-yuan-ma
-    targets: [s.ni-jia-yuan-ma]
-    context: [w.ni, w.jia, w.yuan.far, w.ma]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «¿Tu casa está lejos?»'}
-    answer: {meaning: '¿Tu casa está lejos?'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '一定 va delante del verbo: «vengo seguro». Es la respuesta a una invitación.'}
   - id: x.produce.wo-de-shouji-huai-le
     added: 2026-10-23
     lang: es
@@ -2785,7 +2286,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «Se me ha roto el móvil.»'}
     answer: {meaning: Se me ha roto el móvil.}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '坏 + 了: algo se ha estropeado. El 了 marca el cambio.'}
   - id: x.listen.dlg-ni-juede-zhege-zenmeyang
     added: 2026-10-23
     lang: es
@@ -2796,18 +2298,8 @@ exercises:
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: '—¿Qué te parece este? —Me parece bien. —A mí también, ¡nos lo llevamos!'}
-    comments: []
-  - id: x.produce.jintian-wo-bu-lei
-    added: 2026-10-23
-    lang: es
-    type: produce
-    sentence: s.jintian-wo-bu-lei
-    targets: [s.jintian-wo-bu-lei]
-    context: [w.jintian, w.wo, w.bu, w.lei]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Hoy no estoy cansado.»'}
-    answer: {meaning: Hoy no estoy cansado.}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '怎么样 pide una opinión. 吧 al final propone: 我们买吧 «nos lo llevamos».'}
   - id: x.cloze.geng
     added: '2026-10-26'
     lang: es
@@ -2848,7 +2340,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «Soy una persona muy ocupada.»'}
     answer: {meaning: Soy una persona muy ocupada.}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '很忙的人 «una persona muy ocupada»: lo que describe va delante del nombre, con 的.'}
   - id: x.listen.ta-shi-yi-ge-keyi-bang-ni-de-ren
     added: 2026-10-26
     lang: es
@@ -2859,7 +2352,8 @@ exercises:
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: Es alguien que puede ayudarte.}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 'Lo que describe va delante, con 的: 可以帮你的人 «alguien que puede ayudarte».'}
   - id: x.produce.ta-duo-gao
     added: 2026-10-26
     lang: es
@@ -2870,7 +2364,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «¿Cuánto mide?»'}
     answer: {meaning: '¿Cuánto mide?'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '多 + adjetivo pregunta cuánto: 多高 «qué altura», 多大 «qué edad».'}
   - id: x.produce.ni-tai-mang-le
     added: 2026-10-26
     lang: es
@@ -2893,7 +2388,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «No necesariamente.»'}
     answer: {meaning: No necesariamente.}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '不一定 «no necesariamente, depende»: la respuesta prudente.'}
   - id: x.nuance.gengduo-duo-yidian
     added: '2026-10-31'
     lang: es
@@ -2901,7 +2397,7 @@ exercises:
     targets: [w.geng, st.duo-v-yidian]
     skills: [comprehension, discrimination]
     prompt: {text: '我想学更多中文 y 我想多学一点中文: ¿qué cambia?'}
-    answer: {meaning: '更多: más cantidad (más chino). 多 + verbo + 一点: un poco más que ahora.'}
+    answer: {short: '更多: más cantidad. 多学一点: estudiar un poco más.', meaning: '更多: más cantidad (más chino). 多 + verbo + 一点: un poco más que ahora.'}
     comments:
     - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 'También se oye 学多一点: el verbo y luego 多一点. 多学一点 es la forma de siempre.'}
     - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 'Las dos frases se traducen casi igual: «quiero estudiar más chino».'}
@@ -2912,7 +2408,7 @@ exercises:
     targets: [w.hen, w.tai]
     skills: [comprehension, discrimination]
     prompt: {text: '我很忙 y 我太忙了: ¿qué cambia?'}
-    answer: {meaning: '很忙: muy ocupado, sin más. 太忙了: demasiado, te quejas; 太 casi siempre lleva 了 al final.'}
+    answer: {short: '很: muy, neutro. 太…了: demasiado, queja.', meaning: '很忙: muy ocupado, sin más. 太忙了: demasiado, te quejas; 太 casi siempre lleva 了 al final.'}
     comments: []
   - id: x.contrast.yiyang
     added: 2026-10-31
@@ -2981,50 +2477,6 @@ exercises:
     prompt: {text: 'Escribe el tono de cada sílaba (1–4, 5 = neutro).', hanzi: 有的, pinyin: you de}
     answer: {typed: '35', hanzi: 有的, pinyin: yǒude, meaning: 'algunos, unos (… otros)'}
     comments: []
-  - id: x.produce.youde-ren-xihuan-cha
-    added: 2026-10-31
-    lang: es
-    type: produce
-    sentence: s.youde-ren-xihuan-cha
-    targets: [s.youde-ren-xihuan-cha]
-    context: [w.youde, w.ren, w.xihuan, w.cha, w.kafei]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «A unos les gusta el té, y a otros el café.»'}
-    answer: {meaning: 'A unos les gusta el té, y a otros el café.'}
-    comments: []
-  - id: x.produce.zhege-gen-nage-yiyang
-    added: 2026-10-31
-    lang: es
-    type: produce
-    sentence: s.zhege-gen-nage-yiyang
-    targets: [s.zhege-gen-nage-yiyang]
-    context: [w.zhe, w.ge, w.gen, w.na.that, w.yiyang]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Este es igual que aquel.»'}
-    answer: {meaning: Este es igual que aquel.}
-    comments: []
-  - id: x.produce.wo-gen-ni-yiyang-gao
-    added: 2026-10-31
-    lang: es
-    type: produce
-    sentence: s.wo-gen-ni-yiyang-gao
-    targets: [s.wo-gen-ni-yiyang-gao]
-    context: [w.wo, w.gen, w.ni, w.yiyang, w.gao]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Soy igual de alto que tú.»'}
-    answer: {meaning: Soy igual de alto que tú.}
-    comments: []
-  - id: x.produce.women-bu-yiyang
-    added: 2026-10-31
-    lang: es
-    type: produce
-    sentence: s.women-bu-yiyang
-    targets: [s.women-bu-yiyang]
-    context: [w.women, w.bu, w.yiyang]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Somos distintos.»'}
-    answer: {meaning: Somos distintos.}
-    comments: []
   - id: x.produce.wo-ye-yiyang
     added: 2026-10-31
     lang: es
@@ -3035,18 +2487,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «Yo igual.»'}
     answer: {meaning: Yo igual.}
-    comments: []
-  - id: x.listen.zhe-liang-ge-yiyang-ma
-    added: 2026-10-31
-    lang: es
-    type: listen
-    sentence: s.zhe-liang-ge-yiyang-ma
-    targets: [s.zhe-liang-ge-yiyang-ma]
-    context: [w.zhe, w.liang, w.ge, w.yiyang, w.ma]
-    skills: [listening, comprehension]
-    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
-    answer: {meaning: '¿Estos dos son iguales?'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '也 va delante de 一样: «yo también, igual». Sirve de respuesta a casi todo.'}
   - id: x.produce.wo-yiding-gen-ni-yiqi-qu
     added: 2026-10-31
     lang: es
@@ -3057,7 +2499,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «Seguro que voy contigo.»'}
     answer: {meaning: Seguro que voy contigo.}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '一定 «seguro» + 跟你一起 «contigo» + 去: todo lo que matiza va delante del verbo.'}
   - id: x.produce.ni-shi-zuihao-de
     added: 2026-10-31
     lang: es
@@ -3068,18 +2511,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «¡Eres el mejor!»'}
     answer: {meaning: ¡Eres el mejor!}
-    comments: []
-  - id: x.produce.ta-bing-le
-    added: 2026-10-31
-    lang: es
-    type: produce
-    sentence: s.ta-bing-le
-    targets: [s.ta-bing-le]
-    context: [w.ta.he, w.bing, w.le]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Se ha puesto enfermo.»'}
-    answer: {meaning: Se ha puesto enfermo.}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '最好的 «el mejor»: con 的 es un nombre, y por eso aquí sí va 是.'}
   - id: x.cloze.yi.xia-ding-dian.b
     added: '2026-11-06'
     lang: es
@@ -3129,7 +2562,8 @@ exercises:
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: '¿Vienes conmigo?'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '跟我一起 «conmigo» va delante del verbo 去.'}
   - id: x.produce.ni-gen-wo-yiqi-qu-ma
     added: 2026-11-06
     lang: es
@@ -3140,7 +2574,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «¿Vienes conmigo?»'}
     answer: {meaning: '¿Vienes conmigo?'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '跟我一起 «conmigo» va delante del verbo 去.'}
   - id: x.listen.na-ni-tai-can-le
     added: 2026-11-06
     lang: es
@@ -3151,7 +2586,8 @@ exercises:
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: ¡Pues pobre de ti!}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '那 al principio es «pues, entonces». 太惨了 «¡qué mala suerte!».'}
   - id: x.produce.na-ni-tai-can-le
     added: 2026-11-06
     lang: es
@@ -3162,7 +2598,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «¡Pues pobre de ti!»'}
     answer: {meaning: ¡Pues pobre de ti!}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '那 al principio es «pues, entonces». 太惨了 «¡qué mala suerte!».'}
   - id: x.listen.women-yiqi-zou-ba
     added: 2026-11-06
     lang: es
@@ -3173,7 +2610,8 @@ exercises:
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: Vámonos juntos.}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '吧 al final propone: «vámonos». 一起 va delante del verbo.'}
   - id: x.produce.women-yiqi-zou-ba
     added: 2026-11-06
     lang: es
@@ -3184,84 +2622,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «Vámonos juntos.»'}
     answer: {meaning: Vámonos juntos.}
-    comments: []
-  - id: x.produce.wo-changchang-shuo-zhongwen-ganjue-hen-hao
-    added: 2026-11-06
-    lang: es
-    type: produce
-    sentence: s.wo-changchang-shuo-zhongwen-ganjue-hen-hao
-    targets: [s.wo-changchang-shuo-zhongwen-ganjue-hen-hao]
-    context: [w.wo, w.changchang, w.shuo, w.zhongwen, w.ganjue, w.hen, w.hao]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Hablo chino a menudo y me siento bien.»'}
-    answer: {meaning: Hablo chino a menudo y me siento bien.}
-    comments: []
-  - id: x.produce.ni-xihuan-shenme-yanse
-    added: 2026-11-06
-    lang: es
-    type: produce
-    sentence: s.ni-xihuan-shenme-yanse
-    targets: [s.ni-xihuan-shenme-yanse]
-    context: [w.ni, w.xihuan, w.shenme, w.yanse]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «¿Qué color te gusta?»'}
-    answer: {meaning: '¿Qué color te gusta?'}
-    comments: []
-  - id: x.listen.wo-de-shouji-shi-heise-de
-    added: 2026-11-06
-    lang: es
-    type: listen
-    sentence: s.wo-de-shouji-shi-heise-de
-    targets: [s.wo-de-shouji-shi-heise-de]
-    context: [w.wo, w.de, w.shouji, w.shi, w.heise]
-    skills: [listening, comprehension]
-    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
-    answer: {meaning: Mi móvil es negro.}
-    comments: []
-  - id: x.listen.zhongguoren-xihuan-hongse
-    added: 2026-11-06
-    lang: es
-    type: listen
-    sentence: s.zhongguoren-xihuan-hongse
-    targets: [s.zhongguoren-xihuan-hongse]
-    context: [w.zhongguo, w.ren, w.xihuan, w.hongse]
-    skills: [listening, comprehension]
-    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
-    answer: {meaning: A los chinos les gusta el rojo.}
-    comments: []
-  - id: x.listen.ta-gaoxing-de-zou-le
-    added: 2026-11-06
-    lang: es
-    type: listen
-    sentence: s.ta-gaoxing-de-zou-le
-    targets: [s.ta-gaoxing-de-zou-le]
-    context: [w.ta.he, w.gaoxing, w.de.adv, w.zou, w.le]
-    skills: [listening, comprehension]
-    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
-    answer: {meaning: Se fue contento.}
-    comments: []
-  - id: x.produce.zhege-bao-hen-zhong
-    added: 2026-11-06
-    lang: es
-    type: produce
-    sentence: s.zhege-bao-hen-zhong
-    targets: [s.zhege-bao-hen-zhong]
-    context: [w.zhe, w.ge, w.bao, w.hen, w.zhong.heavy]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Esta bolsa pesa mucho.»'}
-    answer: {meaning: Esta bolsa pesa mucho.}
-    comments: []
-  - id: x.listen.yiyuan-li-you-hen-duo-bingren
-    added: 2026-11-06
-    lang: es
-    type: listen
-    sentence: s.yiyuan-li-you-hen-duo-bingren
-    targets: [s.yiyuan-li-you-hen-duo-bingren]
-    context: [w.yiyuan, w.li.inside, w.you.have, w.hen, w.duo, w.bingren]
-    skills: [listening, comprehension]
-    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
-    answer: {meaning: En el hospital hay muchos enfermos.}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '吧 al final propone: «vámonos». 一起 va delante del verbo.'}
   - id: x.contrast.zhong.heavy
     added: 2026-11-06
     lang: es
@@ -3282,7 +2644,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «¡Ven rápido!»'}
     answer: {meaning: ¡Ven rápido!}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '快 + verbo apremia: «¡ven rápido!». Sin sujeto, como una orden.'}
   - id: x.cloze.yiyang-da
     added: '2026-11-23'
     lang: es
@@ -3302,7 +2665,7 @@ exercises:
     targets: [w.geng, w.duo]
     skills: [comprehension, discrimination]
     prompt: {text: '更多 y 多: ¿cuál cuantifica el objeto y cuál la acción?'}
-    answer: {meaning: '更多 + sustantivo cuantifica la cosa: 我想学更多中文 «más chino». 多 + verbo cuantifica la acción: 我想多学一点 «aprender un poco más».'}
+    answer: {short: '更多, la cosa; 多 + verbo, la acción.', meaning: '更多 + sustantivo cuantifica la cosa: 我想学更多中文 «más chino». 多 + verbo cuantifica la acción: 我想多学一点 «aprender un poco más».'}
     comments: []
   - id: x.nuance.youdian-yidian
     added: '2026-11-24'
@@ -3311,7 +2674,7 @@ exercises:
     targets: [w.youdian, w.yidian]
     skills: [comprehension, discrimination]
     prompt: {text: '有点 y 一点: ¿cuál va delante del adjetivo y suena a queja?'}
-    answer: {meaning: '有点 + adjetivo, «un poco» y suele quejarse: 有点贵. Adjetivo + 一点, «un poco más»: 便宜一点. 一点 + sustantivo, poca cantidad: 喝一点水.'}
+    answer: {short: '有点 + adjetivo, la queja.', meaning: '有点 + adjetivo, «un poco» y suele quejarse: 有点贵. Adjetivo + 一点, «un poco más»: 便宜一点. 一点 + sustantivo, poca cantidad: 喝一点水.'}
     comments: []
   - id: x.nuance.tebie-zui
     added: '2026-12-01'
@@ -3321,7 +2684,7 @@ exercises:
     reveal: [s.wo-xihuan-chi-rou-tebie-shi-niurou]
     skills: [comprehension, discrimination]
     prompt: {text: '我喜欢吃肉，特别是牛肉，但是我最喜欢吃鸡肉: ¿qué carne me gusta más?'}
-    answer: {meaning: 'El pollo: 最 es «lo que más». 特别是 solo destaca la ternera.'}
+    answer: {short: 'El pollo (最).', meaning: 'El pollo: 最 es «lo que más». 特别是 solo destaca la ternera.'}
     comments:
     - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 特别是 «sobre todo» destaca uno dentro de un grupo.}
     - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '最 marca el máximo: 我最喜欢 «lo que más me gusta».'}
@@ -3362,17 +2725,6 @@ exercises:
     prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 有用}
     answer: {hanzi: 有用, pinyin: yǒuyòng, meaning: útil; servir (de algo)}
     comments: []
-  - id: x.listen.wo-xihuan-chi-rou-tebie-shi-niurou
-    added: 2026-12-01
-    lang: es
-    type: listen
-    sentence: s.wo-xihuan-chi-rou-tebie-shi-niurou
-    targets: [s.wo-xihuan-chi-rou-tebie-shi-niurou]
-    context: [w.wo, w.xihuan, w.chi, w.rou, w.tebie, w.shi, w.niurou, w.danshi, w.zui, w.jirou]
-    skills: [listening, comprehension]
-    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
-    answer: {meaning: 'Me gusta la carne, sobre todo la ternera, pero la que más me gusta es el pollo.'}
-    comments: []
   - id: x.produce.zhege-hen-youyong
     added: 2026-12-01
     lang: es
@@ -3383,7 +2735,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «Esto es muy útil.»'}
     answer: {meaning: Esto es muy útil.}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '有用 «útil» va con 很 y sin 是, como un adjetivo.'}
   - id: x.produce.meiyou-yong
     added: 2026-12-01
     lang: es
@@ -3394,7 +2747,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «No sirve de nada.»'}
     answer: {meaning: No sirve de nada.}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '没有 niega a 有: 没有用 «no tiene uso». Se dice de un consejo o de algo que no funciona.'}
   - id: x.produce.bie-jinzhang
     added: 2026-12-01
     lang: es
@@ -3405,15 +2759,5 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «Tranquilo, no te pongas nervioso.»'}
     answer: {meaning: 'Tranquilo, no te pongas nervioso.'}
-    comments: []
-  - id: x.listen.zhege-fandian-hen-yiban
-    added: 2026-12-01
-    lang: es
-    type: listen
-    sentence: s.zhege-fandian-hen-yiban
-    targets: [s.zhege-fandian-hen-yiban]
-    context: [w.zhe, w.ge, w.fandian, w.hen, w.yiban.ordinary]
-    skills: [listening, comprehension]
-    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
-    answer: {meaning: Este restaurante es normalito.}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '别 + verbo o adjetivo pide que no: 别紧张 «no te pongas nervioso».'}

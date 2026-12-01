@@ -126,17 +126,6 @@ exercises:
     answer: {meaning: Por la tarde voy a la tienda.}
     lang: es
     comments: []
-  - id: x.produce.xiawu-qu-shangdian
-    added: 2026-09-26
-    type: produce
-    sentence: s.xiawu-qu-shangdian
-    targets: [s.xiawu-qu-shangdian]
-    context: [w.xiawu, w.qu, w.shangdian]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Por la tarde voy a la tienda.»'}
-    answer: {meaning: Por la tarde voy a la tienda.}
-    lang: es
-    comments: []
   - id: x.dictation.shangwu
     added: 2026-09-27
     lang: es
@@ -201,17 +190,6 @@ exercises:
     prompt: {text: '¿Cuál es jiàn, «ver; verse»?'}
     answer: {hanzi: 见, pinyin: jiàn, meaning: ver; verse}
     comments: []
-  - id: x.listen.shangwu-gongzuo-wanshang-kan-shu
-    added: 2026-09-29
-    lang: es
-    type: listen
-    sentence: s.shangwu-gongzuo-wanshang-kan-shu
-    targets: [s.shangwu-gongzuo-wanshang-kan-shu]
-    context: [w.wo, w.shangwu, w.gongzuo, w.wanshang, w.kan, w.shu]
-    skills: [listening, comprehension]
-    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
-    answer: {meaning: Por la mañana trabajo y por la noche leo.}
-    comments: []
   - id: x.listen.zhongwu-ni-qu-nar
     added: 2026-09-29
     lang: es
@@ -222,7 +200,8 @@ exercises:
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: '¿Adónde vas a mediodía?'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '中午 va delante del verbo, y 哪里 se queda donde iría el sitio: 你去哪里？ «¿adónde vas?».'}
   - id: x.dictation.wan
     added: 2026-10-01
     lang: es
@@ -357,17 +336,6 @@ exercises:
     skills: [reading, pinyin]
     prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 正在}
     answer: {hanzi: 正在, pinyin: zhèngzài, meaning: estar (justo ahora) haciendo}
-    comments: []
-  - id: x.produce.wo-zuotian-zai-jia-kan-shu
-    added: 2026-10-01
-    lang: es
-    type: produce
-    sentence: s.wo-zuotian-zai-jia-kan-shu
-    targets: [s.wo-zuotian-zai-jia-kan-shu]
-    context: [w.wo, w.zuotian, w.zai.at, w.jia, w.kan, w.shu]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Ayer leí en casa.»'}
-    answer: {meaning: Ayer leí en casa.}
     comments: []
   - id: x.produce.wo-huijia-shuijiao
     added: 2026-10-01
@@ -544,17 +512,6 @@ exercises:
     prompt: {text: 'Escucha y escribe el tono de cada sílaba (1–4, 5 = neutro).', audio: true}
     answer: {typed: '22', hanzi: 明年, pinyin: míngnián, meaning: el año que viene}
     comments: []
-  - id: x.produce.jinnian-shi-ma-nian
-    added: 2026-10-06
-    lang: es
-    type: produce
-    sentence: s.jinnian-shi-ma-nian
-    targets: [s.jinnian-shi-ma-nian]
-    context: [w.jinnian, w.shi, w.ma.horse, w.nian]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Este año es el del caballo.»'}
-    answer: {meaning: Este año es el del caballo.}
-    comments: []
   - id: x.listen.jintian-hen-leng
     added: 2026-10-06
     lang: es
@@ -588,17 +545,6 @@ exercises:
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: El año que viene voy a China.}
     comments: []
-  - id: x.produce.mingnian-wo-qu-zhongguo
-    added: 2026-10-06
-    lang: es
-    type: produce
-    sentence: s.mingnian-wo-qu-zhongguo
-    targets: [s.mingnian-wo-qu-zhongguo]
-    context: [w.mingnian, w.wo, w.qu, w.zhongguo]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «El año que viene voy a China.»'}
-    answer: {meaning: El año que viene voy a China.}
-    comments: []
   - id: x.charsound.jin-2
     added: 2026-10-06
     lang: es
@@ -616,7 +562,7 @@ exercises:
     context: [w.nian, w.xingqi]
     skills: [comprehension, discrimination]
     prompt: {text: '¿En qué orden se dice una fecha completa en chino?'}
-    answer: {meaning: 'De lo grande a lo pequeño: año, mes, día y día de la semana. 二零二六年十月八号，星期四 «jueves, 8 de octubre de 2026». El año se lee cifra a cifra.'}
+    answer: {short: 'Año, mes, día y día de la semana.', meaning: 'De lo grande a lo pequeño: año, mes, día y día de la semana. 二零二六年十月八号，星期四 «jueves, 8 de octubre de 2026». El año se lee cifra a cifra.'}
     comments: []
   - id: x.dictation.yue.month
     added: 2026-10-07
@@ -792,17 +738,6 @@ exercises:
     prompt: {text: 'Dilo en chino, en voz alta: «¿Qué día es hoy?»'}
     answer: {meaning: '¿Qué día es hoy?'}
     comments: []
-  - id: x.produce.jintian-shiyue-bahao
-    added: 2026-10-07
-    lang: es
-    type: produce
-    sentence: s.jintian-shiyue-bahao
-    targets: [s.jintian-shiyue-bahao]
-    context: [w.jintian, w.num.shi, w.yue.month, w.ba, w.hao.date]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Hoy es 8 de octubre.»'}
-    answer: {meaning: Hoy es 8 de octubre.}
-    comments: []
   - id: x.produce.jintian-xingqi-ji
     added: 2026-10-07
     lang: es
@@ -813,40 +748,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «¿Qué día de la semana es hoy?»'}
     answer: {meaning: '¿Qué día de la semana es hoy?'}
-    comments: []
-  - id: x.produce.jintian-xingqisi
-    added: 2026-10-07
-    lang: es
-    type: produce
-    sentence: s.jintian-xingqisi
-    targets: [s.jintian-xingqisi]
-    context: [w.jintian, w.xingqi, w.num.si]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Hoy es jueves.»'}
-    answer: {meaning: Hoy es jueves.}
-    comments: []
-  - id: x.produce.mingtian-xingqitian
-    added: 2026-10-07
-    lang: es
-    type: produce
-    sentence: s.mingtian-xingqitian
-    targets: [s.mingtian-xingqitian]
-    context: [w.mingtian, w.xingqitian]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Mañana es domingo.»'}
-    answer: {meaning: Mañana es domingo.}
-    comments: []
-  - id: x.produce.jinnian-shi-2026-nian
-    added: 2026-10-07
-    lang: es
-    type: produce
-    sentence: s.jinnian-shi-2026-nian
-    targets: [s.jinnian-shi-2026-nian]
-    context: [w.jinnian, w.shi, w.num.er, w.ling, w.num.liu, w.nian]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Este año es 2026.»'}
-    answer: {meaning: Este año es 2026.}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 'Sin 是: el día va directo detrás de 今天. 几 ocupa el sitio del número: 星期几, 星期四.'}
   - id: x.charsound.xing
     added: 2026-10-07
     lang: es
@@ -949,7 +852,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «Cuando tengas tiempo, llámame.»'}
     answer: {meaning: 'Cuando tengas tiempo, llámame.'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '…的时候 «cuando…» va detrás de lo que pasa: 你有时间的时候. 给我 «a mí» va delante de 打电话.'}
   - id: x.charsound.shi
     added: 2026-10-08
     lang: es
@@ -968,7 +872,8 @@ exercises:
     skills: [reading, pinyin, tones]
     prompt: {text: '¿Cómo suena este hanzi? Escribe la sílaba con su tono.', hanzi: 间}
     answer: {typed: jian1, hanzi: 间, pinyin: jiān, meaning: 'Sale en 时间 shíjiān «tiempo (de reloj)», 房间 fángjiān «habitación».'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '间 jiān no es 见 jiàn «ver». Es el hueco entre dos cosas: entre momentos, 时间; entre paredes, 房间.'}
   - id: x.situation.shenme-shihou
     added: '2026-10-10'
     lang: es
@@ -978,7 +883,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: Situación. Un amigo dice que vendrá a verte. Pregúntale cuándo.}
     answer: {meaning: '¿cuándo vienes?'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '什么时候 va donde iría la respuesta, delante del verbo: 你什么时候来？ «¿cuándo vienes?», 我明天来 «vengo mañana».'}
   - id: x.nuance.day-parts-chars
     added: '2026-10-10'
     lang: es
@@ -987,7 +893,7 @@ exercises:
     context: [w.zaoshang, w.wanshang]
     skills: [reading]
     prompt: {text: '早上, 上午, 中午, 下午 y 晚上: ¿cuáles acaban en 上 y cuáles en 午?'}
-    answer: {meaning: 'En 上: 早上 y 晚上. En 午, el mediodía: 上午, 中午 y 下午, antes, en y después del mediodía.'}
+    answer: {short: 'En 上: 早上 y 晚上. En 午: 上午, 中午 y 下午.', meaning: '午 es el mediodía: 上午, 中午 y 下午 son antes, en y después de él. 早上 y 晚上 no lo llevan.'}
     comments: []
   - id: x.dictation.shenmeshihou
     added: 2026-10-10
@@ -1043,7 +949,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «¿Cuándo vienes?»'}
     answer: {meaning: '¿Cuándo vienes?'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '什么时候 va donde iría la respuesta, delante del verbo: 你什么时候来？ «¿cuándo vienes?», 我明天来 «vengo mañana».'}
   - id: x.listen.dlg-shenmeshihou
     added: 2026-10-10
     lang: es
@@ -1054,7 +961,8 @@ exercises:
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: '—¿Cuándo vas a China? —El año que viene. Quiero ir en avión.'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '坐飞机去: cómo vas, delante del verbo, con 坐 «sentarse» para cualquier transporte.'}
   - id: x.charsound.hou
     added: 2026-10-10
     lang: es
@@ -1478,17 +1386,6 @@ exercises:
     prompt: {text: 'Dilo en chino, en voz alta: «¿Qué hora es?»'}
     answer: {meaning: '¿Qué hora es?'}
     comments: []
-  - id: x.produce.xianzai-san-dian
-    added: 2026-10-11
-    lang: es
-    type: produce
-    sentence: s.xianzai-san-dian
-    targets: [s.xianzai-san-dian]
-    context: [w.xianzai, w.num.san, w.dian.oclock]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Son las tres.»'}
-    answer: {meaning: Son las tres.}
-    comments: []
   - id: x.listen.xianzai-ba-dian-shi-fen
     added: 2026-10-11
     lang: es
@@ -1499,62 +1396,8 @@ exercises:
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: Son las ocho y diez.}
-    comments: []
-  - id: x.listen.wo-zaoshang-qi-dian-qu-gongzuo
-    added: 2026-10-11
-    lang: es
-    type: listen
-    sentence: s.wo-zaoshang-qi-dian-qu-gongzuo
-    targets: [s.wo-zaoshang-qi-dian-qu-gongzuo]
-    context: [w.wo, w.zaoshang, w.num.qi, w.dian.oclock, w.qu, w.gongzuo]
-    skills: [listening, comprehension]
-    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
-    answer: {meaning: Voy a trabajar a las siete de la mañana.}
-    comments: []
-  - id: x.listen.women-shangwu-shiyi-dian-jian
-    added: 2026-10-11
-    lang: es
-    type: listen
-    sentence: s.women-shangwu-shiyi-dian-jian
-    targets: [s.women-shangwu-shiyi-dian-jian]
-    context: [w.women, w.shangwu, w.num.shi, w.num.yi, w.dian.oclock, w.jian]
-    skills: [listening, comprehension]
-    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
-    answer: {meaning: Nos vemos a las once de la mañana.}
-    comments: []
-  - id: x.produce.wo-xiawu-wu-dian-ban-huijia
-    added: 2026-10-11
-    lang: es
-    type: produce
-    sentence: s.wo-xiawu-wu-dian-ban-huijia
-    targets: [s.wo-xiawu-wu-dian-ban-huijia]
-    context: [w.wo, w.xiawu, w.num.wu, w.dian.oclock, w.ban, w.hui.return, w.jia]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Vuelvo a casa a las cinco y media de la tarde.»'}
-    answer: {meaning: Vuelvo a casa a las cinco y media de la tarde.}
-    comments: []
-  - id: x.produce.wo-deng-le-yi-ge-xiaoshi
-    added: 2026-10-11
-    lang: es
-    type: produce
-    sentence: s.wo-deng-le-yi-ge-xiaoshi
-    targets: [s.wo-deng-le-yi-ge-xiaoshi]
-    context: [w.wo, w.deng, w.le, w.num.yi, w.ge, w.xiaoshi]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «He esperado una hora.»'}
-    answer: {meaning: He esperado una hora.}
-    comments: []
-  - id: x.listen.wo-deng-le-shi-fenzhong
-    added: 2026-10-11
-    lang: es
-    type: listen
-    sentence: s.wo-deng-le-shi-fenzhong
-    targets: [s.wo-deng-le-shi-fenzhong]
-    context: [w.wo, w.deng, w.le, w.num.shi, w.fenzhong]
-    skills: [listening, comprehension]
-    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
-    answer: {meaning: He esperado diez minutos.}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '十分 son los minutos de la hora: 八点十分 «las ocho y diez». Lo que dura algo se dice con 分钟.'}
   - id: x.produce.ni-deng-le-duojiu
     added: 2026-10-11
     lang: es
@@ -1565,106 +1408,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «¿Cuánto tiempo has esperado?»'}
     answer: {meaning: '¿Cuánto tiempo has esperado?'}
-    comments: []
-  - id: x.listen.shangci-wo-mei-qu
-    added: 2026-10-11
-    lang: es
-    type: listen
-    sentence: s.shangci-wo-mei-qu
-    targets: [s.shangci-wo-mei-qu]
-    context: [w.shangci, w.wo, w.mei, w.qu]
-    skills: [listening, comprehension]
-    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
-    answer: {meaning: La última vez no fui.}
-    comments: []
-  - id: x.listen.zheci-wo-qu
-    added: 2026-10-11
-    lang: es
-    type: listen
-    sentence: s.zheci-wo-qu
-    targets: [s.zheci-wo-qu]
-    context: [w.zheci, w.wo, w.qu]
-    skills: [listening, comprehension]
-    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
-    answer: {meaning: Esta vez voy yo.}
-    comments: []
-  - id: x.produce.wo-liang-tian-qian-qu-le-shangdian
-    added: 2026-10-11
-    lang: es
-    type: produce
-    sentence: s.wo-liang-tian-qian-qu-le-shangdian
-    targets: [s.wo-liang-tian-qian-qu-le-shangdian]
-    context: [w.wo, w.liang, w.tian, w.qian.before, w.qu, w.le, w.shangdian]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Hace dos días fui a la tienda.»'}
-    answer: {meaning: Hace dos días fui a la tienda.}
-    comments: []
-  - id: x.produce.wo-youshihou-hen-lei
-    added: 2026-10-11
-    lang: es
-    type: produce
-    sentence: s.wo-youshihou-hen-lei
-    targets: [s.wo-youshihou-hen-lei]
-    context: [w.wo, w.youshihou, w.hen, w.lei]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «A veces estoy muy cansado.»'}
-    answer: {meaning: A veces estoy muy cansado.}
-    comments: []
-  - id: x.listen.ta-youshihou-bu-mingbai
-    added: 2026-10-11
-    lang: es
-    type: listen
-    sentence: s.ta-youshihou-bu-mingbai
-    targets: [s.ta-youshihou-bu-mingbai]
-    context: [w.ta.he, w.youshihou, w.bu, w.mingbai]
-    skills: [listening, comprehension]
-    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
-    answer: {meaning: A veces no entiende.}
-    comments: []
-  - id: x.listen.kuai-ba-dian-le
-    added: 2026-10-11
-    lang: es
-    type: listen
-    sentence: s.kuai-ba-dian-le
-    targets: [s.kuai-ba-dian-le]
-    context: [w.kuai.fast, w.ba, w.dian.oclock, w.le]
-    skills: [listening, comprehension]
-    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
-    answer: {meaning: Son casi las ocho.}
-    comments: []
-  - id: x.listen.xingqiri-wo-bu-gongzuo
-    added: 2026-10-11
-    lang: es
-    type: listen
-    sentence: s.xingqiri-wo-bu-gongzuo
-    targets: [s.xingqiri-wo-bu-gongzuo]
-    context: [w.xingqiri, w.wo, w.bu, w.gongzuo]
-    skills: [listening, comprehension]
-    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
-    answer: {meaning: Los domingos no trabajo.}
-    comments: []
-  - id: x.produce.date-2026-10-08
-    added: 2026-10-11
-    lang: es
-    type: produce
-    sentence: s.date-2026-10-08
-    targets: [s.date-2026-10-08]
-    context: [w.num.er, w.ling, w.num.liu, w.nian, w.num.shi, w.yue.month, w.ba, w.hao.date, w.xingqi, w.num.si]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Jueves, 8 de octubre de 2026.»'}
-    answer: {meaning: 'Jueves, 8 de octubre de 2026.'}
-    comments: []
-  - id: x.listen.date-2025-03-02
-    added: 2026-10-11
-    lang: es
-    type: listen
-    sentence: s.date-2025-03-02
-    targets: [s.date-2025-03-02]
-    context: [w.num.er, w.ling, w.num.wu, w.nian, w.num.san, w.yue.month, w.hao.date, w.xingqitian]
-    skills: [listening, comprehension]
-    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
-    answer: {meaning: 'Domingo, 2 de marzo de 2025.'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '了 detrás de 等: ya has esperado. Lo que dura, 多久, va detrás del verbo.'}
   - id: x.listen.dlg-ji-dian
     added: 2026-10-11
     lang: es
@@ -1675,7 +1420,8 @@ exercises:
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: '—¿Qué hora es? —Las ocho y media. —Es tardísimo, ¡vámonos!'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 'El 了 de 太晚了 no es pasado: da énfasis. 吧 convierte 我们走 en una propuesta.'}
   - id: x.contrast.dian.oclock
     added: 2026-10-11
     lang: es
@@ -1770,17 +1516,6 @@ exercises:
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: El año pasado tenía veinticinco años.}
     comments: []
-  - id: x.produce.qunian-wo-ershiwu-sui
-    added: 2026-10-16
-    lang: es
-    type: produce
-    sentence: s.qunian-wo-ershiwu-sui
-    targets: [s.qunian-wo-ershiwu-sui]
-    context: [w.qunian, w.wo, w.num.er, w.num.shi, w.num.wu, w.sui]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «El año pasado tenía veinticinco años.»'}
-    answer: {meaning: El año pasado tenía veinticinco años.}
-    comments: []
   - id: x.listen.shi-dian-zuoyou
     added: 2026-10-16
     lang: es
@@ -1813,7 +1548,8 @@ exercises:
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: 'Las diez menos cinco, las diez y cinco, las cinco y ocho de la tarde.'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 'Los minutos de una cifra llevan 零 delante: 十点零五分 «las diez y cinco».'}
   - id: x.dictation.yijing
     added: 2026-10-19
     lang: es
@@ -1941,18 +1677,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «Me voy a dormir.»'}
     answer: {meaning: Me voy a dormir.}
-    comments: []
-  - id: x.produce.wo-juede-kuaiyao-xiayu-le
-    added: 2026-10-19
-    lang: es
-    type: produce
-    sentence: s.wo-juede-kuaiyao-xiayu-le
-    targets: [s.wo-juede-kuaiyao-xiayu-le]
-    context: [w.wo, w.juede, w.kuaiyao, w.xiayu, w.le]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Me parece que va a llover enseguida.»'}
-    answer: {meaning: Me parece que va a llover enseguida.}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '要…了: algo va a pasar ya. Sin el 了, 我要睡觉 suena más a «quiero dormir».'}
   - id: x.produce.wo-yijing-mai-le
     added: 2026-10-19
     lang: es
@@ -1975,28 +1701,6 @@ exercises:
     prompt: {text: 'Dilo en chino, en voz alta: «Todavía no lo he comprado.»'}
     answer: {meaning: Todavía no lo he comprado.}
     comments: []
-  - id: x.produce.wo-changchang-he-cha
-    added: 2026-10-19
-    lang: es
-    type: produce
-    sentence: s.wo-changchang-he-cha
-    targets: [s.wo-changchang-he-cha]
-    context: [w.wo, w.changchang, w.he.drink, w.cha]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Tomo té a menudo.»'}
-    answer: {meaning: Tomo té a menudo.}
-    comments: []
-  - id: x.produce.wo-zhengzai-xuexi
-    added: 2026-10-19
-    lang: es
-    type: produce
-    sentence: s.wo-zhengzai-xuexi
-    targets: [s.wo-zhengzai-xuexi]
-    context: [w.wo, w.zhengzai, w.xuexi]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Estoy estudiando justo ahora.»'}
-    answer: {meaning: Estoy estudiando justo ahora.}
-    comments: []
   - id: x.produce.wo-gang-dao
     added: 2026-10-19
     lang: es
@@ -2007,7 +1711,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «Acabo de llegar.»'}
     answer: {meaning: Acabo de llegar.}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '刚 ya dice «hace un momento»: no lleva 了.'}
   - id: x.produce.wo-mashang-lai
     added: 2026-10-19
     lang: es
@@ -2018,18 +1723,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «Voy enseguida.»'}
     answer: {meaning: Voy enseguida.}
-    comments: []
-  - id: x.produce.wo-mei-tian-dou-xuexi-zhongwen
-    added: 2026-10-19
-    lang: es
-    type: produce
-    sentence: s.wo-mei-tian-dou-xuexi-zhongwen
-    targets: [s.wo-mei-tian-dou-xuexi-zhongwen]
-    context: [w.wo, w.mei.each, w.tian, w.dou, w.xuexi, w.zhongwen]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Estudio chino todos los días.»'}
-    answer: {meaning: Estudio chino todos los días.}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '来 es ir hacia quien te escucha: en chino, «vengo» enseguida. 马上 va delante del verbo.'}
   - id: x.nuance.shenmeshihou-jiyuejihao-jidian
     added: '2026-10-19'
     lang: es
@@ -2038,7 +1733,7 @@ exercises:
     context: [w.ji, w.dian.oclock]
     skills: [comprehension, discrimination]
     prompt: {text: '什么时候, 几月几号 y 几点: ¿qué pregunta cada uno?'}
-    answer: {meaning: '什么时候: cuándo, en general (你什么时候来？). 几月几号: qué día (你的生日是几月几号？). 几点: a qué hora (现在几点？).'}
+    answer: {short: '什么时候: cuándo. 几月几号: qué día. 几点: qué hora.', meaning: '什么时候: cuándo, en general (你什么时候来？). 几月几号: qué día (你的生日是几月几号？). 几点: a qué hora (现在几点？).'}
     comments: []
   - id: x.contrast.zhengzai
     added: 2026-10-19
@@ -2117,17 +1812,6 @@ exercises:
     prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 完}
     answer: {hanzi: 完, pinyin: wán, meaning: 'terminar (detrás del verbo: 吃完)'}
     comments: []
-  - id: x.produce.wo-dasuan-mingnian-qu-zhongguo
-    added: 2026-10-19
-    lang: es
-    type: produce
-    sentence: s.wo-dasuan-mingnian-qu-zhongguo
-    targets: [s.wo-dasuan-mingnian-qu-zhongguo]
-    context: [w.wo, w.dasuan, w.mingnian, w.qu, w.zhongguo]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Pienso ir a China el año que viene.»'}
-    answer: {meaning: Pienso ir a China el año que viene.}
-    comments: []
   - id: x.produce.wo-chi-wan-le
     added: 2026-10-19
     lang: es
@@ -2203,7 +1887,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «Soy el último.»'}
     answer: {meaning: Soy el último.}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '最后一个 «el último»: 个 detrás de 一, como al contar personas.'}
   - id: x.charsound.hou-2
     added: 2026-10-19
     lang: es
@@ -2224,40 +1909,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «Quedamos mañana.»'}
     answer: {meaning: Quedamos mañana.}
-    comments: []
-  - id: x.produce.wo-chang-qu-zheli
-    added: 2026-10-23
-    lang: es
-    type: produce
-    sentence: s.wo-chang-qu-zheli
-    targets: [s.wo-chang-qu-zheli]
-    context: [w.wo, w.chang.often, w.qu, w.zheli]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Vengo aquí a menudo.»'}
-    answer: {meaning: Vengo aquí a menudo.}
-    comments: []
-  - id: x.produce.wo-bu-chang-he-kafei
-    added: 2026-10-23
-    lang: es
-    type: produce
-    sentence: s.wo-bu-chang-he-kafei
-    targets: [s.wo-bu-chang-he-kafei]
-    context: [w.wo, w.bu, w.chang.often, w.he.drink, w.kafei]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «No suelo tomar café.»'}
-    answer: {meaning: No suelo tomar café.}
-    comments: []
-  - id: x.produce.wo-changchang-wangji
-    added: 2026-10-23
-    lang: es
-    type: produce
-    sentence: s.wo-changchang-wangji
-    targets: [s.wo-changchang-wangji]
-    context: [w.wo, w.changchang, w.wangji]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Se me olvidan las cosas a menudo.»'}
-    answer: {meaning: Se me olvidan las cosas a menudo.}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '吧 al final la convierte en una propuesta: «¿quedamos mañana?».'}
   - id: x.produce.ni-xian-shuo-ba
     added: 2026-10-23
     lang: es
@@ -2290,7 +1943,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «Primero voy a preguntar.»'}
     answer: {meaning: Primero voy a preguntar.}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '先 va delante del verbo. 一下 suaviza: «pregunto un momento».'}
   - id: x.produce.wo-xian-hui-jia
     added: 2026-10-23
     lang: es
@@ -2301,7 +1955,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «Primero me voy a casa.»'}
     answer: {meaning: Primero me voy a casa.}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '先 delante del verbo: me voy antes que los demás. Se dice al despedirse.'}
   - id: x.produce.ni-xian-zou-ba
     added: 2026-10-23
     lang: es
@@ -2312,7 +1967,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «Ve tú primero.»'}
     answer: {meaning: Ve tú primero.}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '走 aquí es «irse»; su otro sentido es «andar». 吧 lo deja en sugerencia.'}
   - id: x.produce.wo-mingtian-lai
     added: 2026-10-23
     lang: es
@@ -2331,7 +1987,7 @@ exercises:
     targets: [w.xianzai, w.jintian]
     skills: [comprehension, discrimination]
     prompt: {text: '今天 y 现在: ¿qué aporta 今 y qué 现?'}
-    answer: {meaning: '今 marca el periodo en que estás: 今天 «hoy», 今年 «este año». 现 es este mismo momento: 现在 «ahora».'}
+    answer: {short: '今: el periodo en que estás. 现: este mismo momento.', meaning: '今 marca el periodo en que estás: 今天 «hoy», 今年 «este año». 现 es este mismo momento: 现在 «ahora».'}
     comments: []
   - id: x.compose.quedar
     added: '2026-10-26'
@@ -2364,17 +2020,6 @@ exercises:
     question: {es: '¿Por qué pide llamar por teléfono?'}
     answer: {meaning: 'Porque se ha quedado sin batería en el móvil.'}
     comments: []
-  - id: x.produce.wo-cong-jiu-dian-gongzuo-dao-wu-dian
-    added: 2026-10-26
-    lang: es
-    type: produce
-    sentence: s.wo-cong-jiu-dian-gongzuo-dao-wu-dian
-    targets: [s.wo-cong-jiu-dian-gongzuo-dao-wu-dian]
-    context: [w.wo, w.cong, w.num.jiu, w.dian.oclock, w.gongzuo, w.dao.reach, w.num.wu]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Trabajo de nueve a cinco.»'}
-    answer: {meaning: Trabajo de nueve a cinco.}
-    comments: []
   - id: x.produce.ni-you-shijian-ma
     added: 2026-10-26
     lang: es
@@ -2385,51 +2030,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «¿Tienes tiempo?»'}
     answer: {meaning: '¿Tienes tiempo?'}
-    comments: []
-  - id: x.produce.yiqian-ni-bang-wo-yihou-wo-bang-ni
-    added: 2026-10-26
-    lang: es
-    type: produce
-    sentence: s.yiqian-ni-bang-wo-yihou-wo-bang-ni
-    targets: [s.yiqian-ni-bang-wo-yihou-wo-bang-ni]
-    context: [w.yiqian, w.ni, w.bang, w.wo, w.yihou]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Antes tú me ayudabas; ahora te ayudaré yo.»'}
-    answer: {meaning: Antes tú me ayudabas; ahora te ayudaré yo.}
-    comments: []
-  - id: x.produce.ta-zongshi-hen-mang
-    added: 2026-10-26
-    lang: es
-    type: produce
-    sentence: s.ta-zongshi-hen-mang
-    targets: [s.ta-zongshi-hen-mang]
-    context: [w.ta.he, w.zongshi, w.hen, w.mang]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Siempre está muy ocupado.»'}
-    answer: {meaning: Siempre está muy ocupado.}
-    comments: []
-  - id: x.produce.wo-jinnian-hen-mang
-    added: 2026-10-26
-    lang: es
-    type: produce
-    sentence: s.wo-jinnian-hen-mang
-    targets: [s.wo-jinnian-hen-mang]
-    context: [w.wo, w.jinnian, w.hen, w.mang]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Este año estoy muy ocupado.»'}
-    answer: {meaning: Este año estoy muy ocupado.}
-    comments: []
-  - id: x.produce.ta-jinnian-hai-shi-xuesheng
-    added: 2026-10-26
-    lang: es
-    type: produce
-    sentence: s.ta-jinnian-hai-shi-xuesheng
-    targets: [s.ta-jinnian-hai-shi-xuesheng]
-    context: [w.ta.he, w.jinnian, w.hai.still, w.shi, w.xuesheng]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Este año todavía es estudiante.»'}
-    answer: {meaning: Este año todavía es estudiante.}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '吗 al final hace la pregunta de sí o no, sin cambiar el orden: 你有时间吗？ «¿tienes tiempo?».'}
   - id: x.produce.women-zai-nali-jianmian
     added: 2026-10-26
     lang: es
@@ -2441,17 +2043,6 @@ exercises:
     prompt: {text: 'Dilo en chino, en voz alta: «¿Dónde quedamos?»'}
     answer: {meaning: '¿Dónde quedamos?'}
     comments: []
-  - id: x.produce.ni-na-tian-keyi-lai
-    added: 2026-10-26
-    lang: es
-    type: produce
-    sentence: s.ni-na-tian-keyi-lai
-    targets: [s.ni-na-tian-keyi-lai]
-    context: [w.ni, w.na.which, w.tian, w.keyi, w.lai]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «¿Qué día puedes venir?»'}
-    answer: {meaning: '¿Qué día puedes venir?'}
-    comments: []
   - id: x.listen.dlg-na-tian-jianmian
     added: 2026-10-26
     lang: es
@@ -2462,7 +2053,8 @@ exercises:
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: '—¿Qué día quedamos? —¿Qué tal mañana? —Vale, ¡hasta mañana!'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '哪天 va sin 个: 天 ya es una unidad. 明天见 «hasta mañana».'}
   - id: x.charsound.jing
     added: 2026-10-26
     lang: es
@@ -2482,7 +2074,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «¿Qué día vienes?»'}
     answer: {meaning: '¿Qué día vienes?'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '哪天 «¿qué día?» va sin 个, delante del verbo.'}
   - id: x.pair.xian-xian
     added: '2026-10-26'
     lang: es
@@ -2664,7 +2257,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «Estoy de camino a casa.»'}
     answer: {meaning: Estoy de camino a casa.}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '在…的路上 «de camino a…»: adónde vas va delante, con 的: 回家的路上.'}
   - id: x.produce.wo-kuai-dao-jia-le
     added: 2026-10-31
     lang: es
@@ -2676,17 +2270,6 @@ exercises:
     prompt: {text: 'Dilo en chino, en voz alta: «Ya casi estoy en casa.»'}
     answer: {meaning: Ya casi estoy en casa.}
     comments: []
-  - id: x.produce.wo-hai-mei-dao-jia
-    added: 2026-10-31
-    lang: es
-    type: produce
-    sentence: s.wo-hai-mei-dao-jia
-    targets: [s.wo-hai-mei-dao-jia]
-    context: [w.wo, w.hai.still, w.mei, w.dao.reach, w.jia]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Todavía no he llegado a casa.»'}
-    answer: {meaning: Todavía no he llegado a casa.}
-    comments: []
   - id: x.produce.wo-gang-dao-jia
     added: 2026-10-31
     lang: es
@@ -2697,18 +2280,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «Acabo de llegar a casa.»'}
     answer: {meaning: Acabo de llegar a casa.}
-    comments: []
-  - id: x.produce.wo-yijing-dao-jia-le
-    added: 2026-10-31
-    lang: es
-    type: produce
-    sentence: s.wo-yijing-dao-jia-le
-    targets: [s.wo-yijing-dao-jia-le]
-    context: [w.wo, w.yijing, w.dao.reach, w.jia, w.le]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Ya he llegado a casa.»'}
-    answer: {meaning: Ya he llegado a casa.}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '刚 ya dice «hace un momento»: sin 了. 到家 «llegar a casa», sin preposición.'}
   - id: x.produce.wo-hai-zai-jia
     added: 2026-10-31
     lang: es
@@ -2720,39 +2293,6 @@ exercises:
     prompt: {text: 'Dilo en chino, en voz alta: «Sigo en casa.»'}
     answer: {meaning: Sigo en casa.}
     comments: []
-  - id: x.produce.wo-gang-hui-dao-jia
-    added: 2026-10-31
-    lang: es
-    type: produce
-    sentence: s.wo-gang-hui-dao-jia
-    targets: [s.wo-gang-hui-dao-jia]
-    context: [w.wo, w.gang, w.huidao, w.jia]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Acabo de volver a casa.»'}
-    answer: {meaning: Acabo de volver a casa.}
-    comments: []
-  - id: x.produce.san-tian-hou-wo-qu-zhongguo
-    added: 2026-10-31
-    lang: es
-    type: produce
-    sentence: s.san-tian-hou-wo-qu-zhongguo
-    targets: [s.san-tian-hou-wo-qu-zhongguo]
-    context: [w.num.san, w.tian, w.hou.after, w.wo, w.qu, w.zhongguo]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Dentro de tres días voy a China.»'}
-    answer: {meaning: Dentro de tres días voy a China.}
-    comments: []
-  - id: x.produce.wo-zaoshang-qi-dian-qilai
-    added: 2026-10-31
-    lang: es
-    type: produce
-    sentence: s.wo-zaoshang-qi-dian-qilai
-    targets: [s.wo-zaoshang-qi-dian-qilai]
-    context: [w.wo, w.zaoshang, w.num.qi, w.dian.oclock, w.qilai]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Me levanto a las siete de la mañana.»'}
-    answer: {meaning: Me levanto a las siete de la mañana.}
-    comments: []
   - id: x.produce.wo-xiang-shui-yixia
     added: 2026-10-31
     lang: es
@@ -2763,18 +2303,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «Quiero dormir un rato.»'}
     answer: {meaning: Quiero dormir un rato.}
-    comments: []
-  - id: x.produce.wo-mingtian-gen-ta-jianmian
-    added: 2026-10-31
-    lang: es
-    type: produce
-    sentence: s.wo-mingtian-gen-ta-jianmian
-    targets: [s.wo-mingtian-gen-ta-jianmian]
-    context: [w.wo, w.mingtian, w.gen, w.ta.he, w.jianmian]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Mañana quedo con él.»'}
-    answer: {meaning: Mañana quedo con él.}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '睡 sin 觉, porque detrás va 一下 «un rato».'}
   - id: x.produce.wo-xuyao-geng-duo-shijian
     added: 2026-10-31
     lang: es
@@ -2786,28 +2316,6 @@ exercises:
     prompt: {text: 'Dilo en chino, en voz alta: «Necesito más tiempo.»'}
     answer: {meaning: Necesito más tiempo.}
     comments: []
-  - id: x.listen.xianzai-tai-wan-le
-    added: 2026-10-31
-    lang: es
-    type: listen
-    sentence: s.xianzai-tai-wan-le
-    targets: [s.xianzai-tai-wan-le]
-    context: [w.xianzai, w.tai, w.wan, w.le, w.wo, w.mingtian, w.zai.again, w.qu, w.kan, w.ni]
-    skills: [listening, comprehension]
-    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
-    answer: {meaning: 'Ya es demasiado tarde: iré a verte mañana.'}
-    comments: []
-  - id: x.produce.ni-zuihao-jintian-qu
-    added: 2026-10-31
-    lang: es
-    type: produce
-    sentence: s.ni-zuihao-jintian-qu
-    targets: [s.ni-zuihao-jintian-qu]
-    context: [w.ni, w.zuihao, w.jintian, w.qu]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Mejor ve hoy.»'}
-    answer: {meaning: Mejor ve hoy.}
-    comments: []
   - id: x.listen.dlg-dao-jia-le-ma
     added: 2026-10-31
     lang: es
@@ -2818,7 +2326,8 @@ exercises:
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: '—¿Ya has llegado a casa? —Todavía no, ya casi estoy. —Vale, ¡ten cuidado por el camino!'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '路上小心 «ten cuidado por el camino»: se dice al despedir a alguien.'}
   - id: x.charsound.mian
     added: 2026-10-31
     lang: es
@@ -2876,42 +2385,33 @@ exercises:
     type: listen
     sentence: s.ni-meitian-ji-dian-qichuang
     targets: [s.ni-meitian-ji-dian-qichuang]
-    context: [w.ni, w.mei.each, w.tian, w.ji, w.dian.oclock, w.qichuang]
+    context: [w.ni, w.meitian, w.ji, w.dian.oclock, w.qichuang]
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: '¿A qué hora te levantas cada día?'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '每天 y 几点 van delante del verbo: primero cuándo, luego qué.'}
   - id: x.produce.ni-meitian-ji-dian-qichuang
     added: 2026-11-06
     lang: es
     type: produce
     sentence: s.ni-meitian-ji-dian-qichuang
     targets: [s.ni-meitian-ji-dian-qichuang]
-    context: [w.ni, w.mei.each, w.tian, w.ji, w.dian.oclock, w.qichuang]
+    context: [w.ni, w.meitian, w.ji, w.dian.oclock, w.qichuang]
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «¿A qué hora te levantas cada día?»'}
     answer: {meaning: '¿A qué hora te levantas cada día?'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '每天 y 几点 van delante del verbo: primero cuándo, luego qué.'}
   - id: x.listen.wo-meitian-qi-dian-qichuang
     added: 2026-11-06
     lang: es
     type: listen
     sentence: s.wo-meitian-qi-dian-qichuang
     targets: [s.wo-meitian-qi-dian-qichuang]
-    context: [w.wo, w.mei.each, w.tian, w.num.qi, w.dian.oclock, w.qichuang]
+    context: [w.wo, w.meitian, w.num.qi, w.dian.oclock, w.qichuang]
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
-    answer: {meaning: Me levanto a las siete todos los días.}
-    comments: []
-  - id: x.produce.wo-meitian-qi-dian-qichuang
-    added: 2026-11-06
-    lang: es
-    type: produce
-    sentence: s.wo-meitian-qi-dian-qichuang
-    targets: [s.wo-meitian-qi-dian-qichuang]
-    context: [w.wo, w.mei.each, w.tian, w.num.qi, w.dian.oclock, w.qichuang]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Me levanto a las siete todos los días.»'}
     answer: {meaning: Me levanto a las siete todos los días.}
     comments: []
   - id: x.listen.ni-xue-zhongwen-duojiu-le
@@ -2924,7 +2424,8 @@ exercises:
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: '¿Cuánto tiempo llevas estudiando chino?'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '多久 va al final, detrás de lo que haces; el 了 dice que aún sigue.'}
   - id: x.produce.ni-xue-zhongwen-duojiu-le
     added: 2026-11-06
     lang: es
@@ -2935,29 +2436,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «¿Cuánto tiempo llevas estudiando chino?»'}
     answer: {meaning: '¿Cuánto tiempo llevas estudiando chino?'}
-    comments: []
-  - id: x.produce.zhoumo-ren-hen-duo
-    added: 2026-11-06
-    lang: es
-    type: produce
-    sentence: s.zhoumo-ren-hen-duo
-    targets: [s.zhoumo-ren-hen-duo]
-    context: [w.zhoumo, w.ren, w.hen, w.duo]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «El fin de semana hay mucha gente.»'}
-    answer: {meaning: El fin de semana hay mucha gente.}
-    comments: []
-  - id: x.produce.ni-jingchang-qu-ma
-    added: 2026-11-06
-    lang: es
-    type: produce
-    sentence: s.ni-jingchang-qu-ma
-    targets: [s.ni-jingchang-qu-ma]
-    context: [w.ni, w.jingchang, w.qu, w.ma]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «¿Vas a menudo?»'}
-    answer: {meaning: '¿Vas a menudo?'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '多久 va al final, detrás de lo que haces; el 了 dice que aún sigue.'}
   - id: x.listen.dlg-zhoumo-zuo-shenme
     added: 2026-11-06
     lang: es
@@ -2968,18 +2448,8 @@ exercises:
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: '—¿Qué hiciste el fin de semana? —Nada especial: descansar en casa.'}
-    comments: []
-  - id: x.produce.cha-wu-fen-ba-dian
-    added: 2026-11-06
-    lang: es
-    type: produce
-    sentence: s.cha-wu-fen-ba-dian
-    targets: [s.cha-wu-fen-ba-dian]
-    context: [w.cha.short, w.num.wu, w.fen.minute, w.ba, w.dian.oclock]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Son las ocho menos cinco.»'}
-    answer: {meaning: Son las ocho menos cinco.}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '没做什么 «nada especial»: 没 niega lo que pasó. 在家 va delante de 休息.'}
   - id: x.nuance.shuijiao-juede
     added: '2026-11-11'
     lang: es
@@ -2988,7 +2458,7 @@ exercises:
     context: [w.juede]
     skills: [comprehension, discrimination]
     prompt: {text: '睡觉 y 觉得 llevan el mismo 觉: ¿cómo suena en cada uno?'}
-    answer: {meaning: 'En 睡觉, jiào: «dormir, el sueño». En 觉得, jué: «sentir, parecer», como en 感觉. Un mismo carácter, dos lecturas: lo decide la palabra.'}
+    answer: {short: '睡觉: jiào. 觉得: jué.', meaning: 'En 睡觉, jiào: «dormir, el sueño». En 觉得, jué: «sentir, parecer», como en 感觉. Un mismo carácter, dos lecturas: lo decide la palabra.'}
     comments: []
   - id: x.produce.ni-jintian-yao-zuo-shenme
     added: 2026-11-11
@@ -3000,18 +2470,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «¿Qué vas a hacer hoy?»'}
     answer: {meaning: '¿Qué vas a hacer hoy?'}
-    comments: []
-  - id: x.produce.youshi-he-cha-youshi-he-kafei
-    added: 2026-11-11
-    lang: es
-    type: produce
-    sentence: s.youshi-he-cha-youshi-he-kafei
-    targets: [s.youshi-he-cha-youshi-he-kafei]
-    context: [w.wo, w.youshi, w.he.drink, w.cha, w.kafei]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Unas veces tomo té, otras café.»'}
-    answer: {meaning: 'Unas veces tomo té, otras café.'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '要 aquí es «ir a», un plan. 什么 se queda donde iría la respuesta.'}
   - id: x.contrast.fen.minute
     added: 2026-11-11
     lang: es
@@ -3029,7 +2489,7 @@ exercises:
     targets: [w.xianzai, w.jintian]
     skills: [comprehension, discrimination]
     prompt: {text: '现在 y 今天: ¿cuál es «ahora» y cuál «hoy»?'}
-    answer: {meaning: '现在 xiànzài, ahora mismo: 现在十点. 今天 jīntiān, el día de hoy: 今天八号.'}
+    answer: {short: '现在: ahora. 今天: hoy.', meaning: '现在 xiànzài, ahora mismo: 现在十点. 今天 jīntiān, el día de hoy: 今天八号.'}
     comments: []
   - id: x.dictation.kong.free
     added: 2026-11-24
@@ -3068,18 +2528,8 @@ exercises:
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: Voy al gimnasio todos los días.}
-    comments: []
-  - id: x.produce.wo-meitian-qu-jianshenfang
-    added: 2026-11-24
-    lang: es
-    type: produce
-    sentence: s.wo-meitian-qu-jianshenfang
-    targets: [s.wo-meitian-qu-jianshenfang]
-    context: [w.wo, w.meitian, w.qu, w.jianshenfang]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Voy al gimnasio todos los días.»'}
-    answer: {meaning: Voy al gimnasio todos los días.}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '每天 va delante del verbo, nunca al final como en español.'}
   - id: x.listen.wo-pingshi-zai-jia-gongzuo
     added: 2026-11-24
     lang: es
@@ -3090,18 +2540,8 @@ exercises:
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: Normalmente trabajo en casa.}
-    comments: []
-  - id: x.produce.wo-pingshi-zai-jia-gongzuo
-    added: 2026-11-24
-    lang: es
-    type: produce
-    sentence: s.wo-pingshi-zai-jia-gongzuo
-    targets: [s.wo-pingshi-zai-jia-gongzuo]
-    context: [w.wo, w.pingshi, w.zai.at, w.jia, w.gongzuo]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Normalmente trabajo en casa.»'}
-    answer: {meaning: Normalmente trabajo en casa.}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 'Primero cuándo (平时), luego dónde (在家) y al final qué (工作).'}
   - id: x.listen.ni-you-kong-ma
     added: 2026-11-24
     lang: es
@@ -3112,7 +2552,8 @@ exercises:
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: '¿Tienes un rato?'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '空 aquí se lee kòng, «un hueco libre»: 有空 es «estar libre».'}
   - id: x.produce.ni-you-kong-ma
     added: 2026-11-24
     lang: es
@@ -3123,7 +2564,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «¿Tienes un rato?»'}
     answer: {meaning: '¿Tienes un rato?'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '空 aquí se lee kòng, «un hueco libre»: 有空 es «estar libre».'}
   - id: x.nuance.xian-diyige
     added: '2026-12-01'
     lang: es
@@ -3132,7 +2574,7 @@ exercises:
     reveal: [s.wo-xiang-xian-shuo, s.wo-xiang-di-yi-ge-shuo]
     skills: [comprehension, discrimination]
     prompt: {text: '我想先说 y 我想第一个说: ¿qué cambia?'}
-    answer: {meaning: '先: hablar antes de hacer otra cosa. 第一个: ser yo el primero de todos.'}
+    answer: {short: '先: antes que otra cosa. 第一个: el primero de todos.', meaning: '先: hablar antes de hacer otra cosa. 第一个: ser yo el primero de todos.'}
     comments:
     - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '先 ordena acciones: primero esto, luego lo demás.'}
     - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '第一个 ordena personas: el número uno de la fila.'}
@@ -3147,7 +2589,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «Quiero que nos veamos.»'}
     answer: {meaning: Quiero que nos veamos.}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '跟你 «contigo» va delante del verbo: 跟你见面.'}
   - id: x.produce.women-shenme-shihou-jianmian
     added: 2026-12-01
     lang: es
@@ -3158,7 +2601,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «¿Cuándo nos vemos?»'}
     answer: {meaning: '¿Cuándo nos vemos?'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '什么时候 va delante del verbo, donde iría la respuesta. 见面 no lleva objeto detrás.'}
   - id: x.produce.shei-xian-lai
     added: 2026-12-01
     lang: es
@@ -3180,7 +2624,8 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «¿Ya es tan tarde?»'}
     answer: {meaning: '¿Ya es tan tarde?'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '这么 «tan»: 这么晚 «tan tarde». El 了 dice que ya se ha hecho tarde.'}
   - id: x.produce.ni-pingshi-ji-dian-shangban
     added: 2026-12-01
     lang: es
@@ -3191,15 +2636,5 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «¿A qué hora entras a trabajar normalmente?»'}
     answer: {meaning: '¿A qué hora entras a trabajar normalmente?'}
-    comments: []
-  - id: x.listen.jintian-yiding-yao-zao-yidian-shui
-    added: 2026-12-01
-    lang: es
-    type: listen
-    sentence: s.jintian-yiding-yao-zao-yidian-shui
-    targets: [s.jintian-yiding-yao-zao-yidian-shui]
-    context: [w.jintian, w.yiding, w.yao, w.zao.early, w.yidian, w.shui.sleep]
-    skills: [listening, comprehension]
-    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
-    answer: {meaning: 'Hoy tengo que dormirme antes, sin falta.'}
-    comments: []
+    comments:
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '平时 y 几点 van delante del verbo. 上班 es entrar a trabajar; salir, 下班.'}

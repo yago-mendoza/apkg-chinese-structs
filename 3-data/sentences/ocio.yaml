@@ -35,6 +35,8 @@ sentences:
   - id: s.ni-mingtian-you-shijian-ma-qu-youyong
     use: say
     kind: example
+    useful: true
+    useful_reason: 'Invitación que se dice tal cual: preguntar si tiene tiempo y proponer el plan.'
     segments:
       - {pinyin: nǐ, ref: w.ni, text: 你}
       - {pinyin: míngtiān, ref: w.mingtian, text: 明天}
@@ -53,6 +55,8 @@ sentences:
   - id: s.wo-qu-jianshen
     use: say
     kind: example
+    useful: true
+    useful_reason: 'Se dice tal cual al salir o al contar el plan del día.'
     segments:
       - {pinyin: wǒ, ref: w.wo, text: 我}
       - {pinyin: qù, ref: w.qu, text: 去}
@@ -119,7 +123,9 @@ sentences:
     source: {origin: inbox, batch: 020-2026-12-01-quedar-servir-y-matices, file: wa-2026-11-30-1316.md, date: '2026-11-30'}
   - id: s.women-qu-da-lanqiu-ba
     use: say
-    kind: formula
+    kind: example
+    useful: true
+    useful_reason: 'Propuesta de plan que se dice tal cual; el deporte cambia, la forma no.'
     segments:
     - {text: 我们, ref: w.women, pinyin: wǒmen}
     - {text: 去, ref: w.qu, pinyin: qù}

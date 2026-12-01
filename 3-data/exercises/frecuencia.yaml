@@ -181,7 +181,7 @@ exercises:
     targets: [w.chang.often, w.changchang]
     skills: [comprehension, discrimination]
     prompt: {text: '我常去 y 我常常去: ¿qué cambia?'}
-    answer: {meaning: 'Casi nada: los dos son «voy a menudo»; 常常 insiste un poco más. Para negar, 不常.'}
+    answer: {short: 'Casi nada: los dos, «a menudo».', meaning: 'Casi nada: los dos son «voy a menudo»; 常常 insiste un poco más. Para negar, 不常.'}
     comments: []
   - id: x.dictation.chang.often
     added: 2026-10-23
@@ -305,7 +305,7 @@ exercises:
     targets: [w.pingshi, w.yiban.ordinary, w.changchang]
     skills: [comprehension, discrimination]
     prompt: {text: '平时, 一般 y 常常: ¿cuál mira a lo habitual, cuál a lo general y cuál a la frecuencia?'}
-    answer: {meaning: '平时: tu día a día (hoy, quizá no). 一般: lo normal, por norma. 常常: a menudo, cuántas veces.'}
+    answer: {short: '平时: lo habitual. 一般: lo general. 常常: cuántas veces.', meaning: '平时: tu día a día, frente a hoy o a una ocasión. 一般: lo normal, por norma. 常常: a menudo, cuántas veces.'}
     reveal: [s.wo-pingshi-bu-kan-dianshi, s.wo-yiban-zaoshang-he-cha, s.wo-changchang-he-cha]
     comments:
     - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '平时 se opone a hoy o a una ocasión: 我平时不看电视 (hoy, quizá sí).'}
@@ -373,7 +373,7 @@ exercises:
     reveal: [s.wo-pingshi-bu-kan-dianshi, s.wo-yiban-bu-kan-dianshi]
     skills: [comprehension, discrimination]
     prompt: {text: '我平时不看电视 y 我一般不看电视: ¿qué cambia?'}
-    answer: {meaning: 'Casi nada. 平时: en tu día a día (hoy, quizá sí). 一般: por norma.'}
+    answer: {short: 'Casi nada: los dos, «normalmente».', meaning: 'Casi nada. 平时: en tu día a día (hoy, quizá sí). 一般: por norma.'}
     comments:
     - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '平时 son «los días normales»: se opone a hoy o a una ocasión.'}
     - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '一般 es la regla general; de adjetivo, «normalito»: 这个饭店很一般.'}
