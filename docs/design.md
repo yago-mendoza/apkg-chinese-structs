@@ -378,6 +378,8 @@ Una conversación entera, para oírla seguida en la web: un archivo por conversa
 - `check` da error si una frase no tiene persona conocida, `hanzi`, `pinyin` o `es`, si una persona no tiene voz, o si falta un audio.
 - `export` las lleva a `dictionary.json` (`conversations`, cada frase con la ruta de su audio); infraphysics las abre en una ventana sobre 学中文 (`#dialogo=<id>`).
 - Las caras y la portada de una conversación viven en infraphysics (`media/site/side-quests/chinese/`), no aquí. Si se generan con IA, con `genera.mjs` de GGUF.OS (`--para chino:<id>`), que apunta cada imagen y su coste; nunca con una llamada suelta a la API.
+- **Toda conversación lleva su portada y una cara para cada persona** (interruptor `conversation-art`; YAGO, 2026-12-01: «tienes que ponerle fondo, fíjate que todas llevan imagen»): una conversación nueva no se da por terminada hasta que su portada (la escena, en el mismo estilo que las demás) y la cara de cada persona que habla (abierta y cerrada) están en la web; nunca una inicial en lugar de cara. Una cara ya dibujada se reutiliza si es la misma persona.
+- **La voz va con la persona**: la `voice` de Azure tiene que casar con quien habla (Xiaoxiao es voz de mujer; Yunyang y Yunxi, de hombre), y el nombre de la persona, su cara y su voz cuentan lo mismo.
 - Una limpieza de audios sin usar tiene que contar también este manifiesto, o borraría el audio de las conversaciones.
 
 ## Lecciones

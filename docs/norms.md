@@ -102,6 +102,7 @@ Pasos del flujo: los de `docs/design.md`, «Flujo de un lote»: 1 entrada · 2 c
 | `lesson-practice` | Cada lección, practicada | sí | Toda lección tiene al menos una tarjeta especial (calco, matiz, construir, comprensión) que la practica; las nuevas se escriben contra una lección, y las que no tienen ninguna van primero. | 7, 8b | design «Lecciones»; design «Flujo», paso 8b | `check` avisa (`validate_lessons`); criterio al escribirlas |
 | `lessons-balance` | Lecciones anidadas y equilibradas | sí | Unidad › apartado › lección, unidades por tipo de idea y cada lección en un apartado; ninguna unidad del doble de la típica sin partir, ningún apartado de una sola lección, cada nivel repartido en varias unidades. El lote reparte cuando `check` avisa y lo apunta en la ficha de control. | 8b, 9 | design «Lecciones»; design «Flujo», paso 8b | `lessons_balance` (avisos en `check`); el reparto, criterio |
 | `lesson-panel` | Panel «Lección» en el reverso | sí | Una tarjeta que comparte algo con una lección (estructura, grupo, entrada clave, frase) lleva su título, su idea y el enlace «Ver la lección» a la web; una sola lección, la más concreta. | 7 | design «Tarjetas» (reverso por importancia); design «Lecciones» | `card_lesson`, `lesson_panel`, `card_fields` (`LESSON_URL`) |
+| `conversation-art` | Cada conversación, con su imagen | sí | Una conversación nueva lleva su portada y una cara para cada persona (nunca una inicial); la voz casa con la persona. | 9 | design «Conversaciones» | criterio del agente |
 
 ## Audio
 

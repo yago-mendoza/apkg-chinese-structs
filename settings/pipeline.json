@@ -1467,6 +1467,24 @@
    "rule": "design «Tarjetas» (reverso por importancia); design «Lecciones»"
   },
   {
+   "id": "conversation-art",
+   "group": "lessons",
+   "title": "Cada conversación, con su imagen",
+   "explain": "Una conversación nueva lleva su portada y una cara para cada persona que habla, en el estilo de las demás; nunca una inicial.",
+   "type": "toggle",
+   "default": true,
+   "value": true,
+   "promptFragment": {
+    "true": "Toda conversación nueva lleva portada (la escena) y la cara de cada persona (abierta y cerrada), hechas con `genera.mjs --para chino:<id>` y puestas en la web; una cara ya dibujada se reutiliza si es la misma persona. La voz de Azure casa con la persona.",
+    "false": "Las conversaciones pueden ir sin portada ni caras."
+   },
+   "enforcedBy": "criterio del agente (la web dibuja una inicial si falta la cara)",
+   "deterministic": false,
+   "step": "9",
+   "rule": "design «Conversaciones»",
+   "answer": "YAGO en el chat, 2026-12-01"
+  },
+  {
    "id": "tts-doubt",
    "group": "audio",
    "title": "Si no se puede comprobar cómo lee la voz",

@@ -600,3 +600,9 @@ Revisión general de todas las tarjetas con las normas nuevas, pedida por YAGO e
 - **Nada suyo en las frases** (`no-personal-content`). Su nombre chino y su apellido salen del mazo (los ejemplos usan 王明, 王, 大卫); sus datos reales (año y día de nacimiento, edades de la familia) pasan a valores neutros con su audio nuevo, y los audios con su nombre se borran. Los IDs que llevan su nombre se quedan: el ID es el progreso.
 
 Vive en: `docs/design.md` («Frases»), `anki.py` (`required_cards`).
+
+### 2026-12-01 · Cada conversación con su portada y sus caras, y la voz que casa con la persona
+
+YAGO, al ver la conversación del taxi sin imagen: «tienes que ponerle fondo, fíjate que todas llevan imagen, eso apúntatelo como norma estética». Decidido: una conversación nueva no se da por terminada sin su portada y la cara de cada persona que habla (interruptor `conversation-art`), y su voz de Azure casa con la persona (preguntó si en el taxi hablaba una chica: las dos voces, Yunyang y Yunxi, son de hombre). La del taxi recibe portada y cara del taxista.
+
+Vive en: `docs/design.md` («Conversaciones»), `settings/pipeline.json`.
