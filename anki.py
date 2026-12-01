@@ -15,6 +15,7 @@ Uso:
     python anki.py export                  5-output/dictionary.json: diccionario público versionado
     python anki.py materials               materiales de clase aún sin procesar (solo con el registro local)
     python anki.py close-batch <lote> [--dry-run]  archiva review leído y apuntes; cuaderno; commit y etiqueta
+    python anki.py ship --phone-synced [--no-sync] [--dry-run]  arreglo fuera de lote: check, cuaderno, export, push
     python anki.py audio [--dry-run]
     python anki.py build [--allow-missing-audio]
     python anki.py push --phone-synced [--allow-missing-audio] [--no-sync] [--prune] [--reset]
@@ -532,6 +533,11 @@ def _color_text_node(text):
 def strip_tone_spans(html_text):
     """El HTML sin los colores de tono (para comparar contenido)."""
     return re.sub(r'<span class="t[1-5]">([^<]*)</span>', lambda m: m.group(1), html_text or "")
+
+
+def strip_notebook_links(html_text):
+    """El HTML sin los enlaces implícitos al cuaderno (`a.nb`; para comparar contenido)."""
+    return re.sub(r'<a class="nb" href="[^"]*">(.*?)</a>', lambda m: m.group(1), html_text or "", flags=re.S)
 
 
 def tone_color(html_text):
@@ -1273,6 +1279,11 @@ LESSON_CARD_TYPES = ("pattern", "nuance", "compose", "comprehension")   # las ta
 LESSON_LANGS = ("es", "en")
 LESSON_URL = "https://infraphysics.net/side-quests/chinese/notebook#leccion="
 MUSEUM_URL = "https://infraphysics.net/side-quests/chinese/notebook#museo="
+# Enlaces implícitos al cuaderno (interruptor `card-links-notebook`): en el reverso, cada palabra, carácter o pieza del
+# mazo lleva a su ficha (#e=<entrada>, #e=c:<carácter>, #e=p:<pieza>) y la traducción de una frase, a la suya
+# (#e=f:<frase>). Las rutas son las del cuaderno web (su `openEntry`).
+NOTEBOOK_URL = "https://infraphysics.net/side-quests/chinese/notebook#e="
+NOTEBOOK_LINKS = True
 # Cuánto comparte una tarjeta con una lección, de lo más concreto a lo menos: la lección la nombra (`cards`), practica
 # una de sus estructuras, uno de sus grupos, una de sus entradas clave, una de sus frases, una de sus demás entradas.
 LESSON_MATCH = {"named": 6, "structure": 5, "group": 4, "key": 3, "example": 2, "entry": 1}
@@ -1435,6 +1446,117 @@ def museum_note(title, body_html, hz, by=None):
     url = esc(museum_link(hz))
     return (f'<h4><a href="{url}">{esc(title)}</a>{by_mark(by)}</h4>{body_html}'
             f'<p class="note-more"><a href="{url}">Ver en el museo</a></p>')
+
+
+# ---------------------------------------------------------------- enlaces al cuaderno
+
+def notebook_link(key, kind=None):
+    """La dirección de una ficha del cuaderno web: una entrada (`kind` None), un carácter (c), una pieza (p) o una
+    frase (f)."""
+    return NOTEBOOK_URL + urllib.parse.quote(f"{kind}:{key}" if kind else key, safe=".-_:")
+
+
+_NB_KIND_RANK = {"word": 0, "expression": 1, "character": 2, "component": 3}
+_NB_CACHE = {}
+
+
+def notebook_index(eby):
+    """Lo que el cuaderno tiene ficha, como lo exporta `export_dictionary`: hanzi → ids de entrada (la principal
+    primero: palabra, expresión, carácter, componente; a igualdad, la que va antes en los datos), los caracteres del
+    mazo, las piezas de esos caracteres que no son carácter del mazo, y el largo máximo de una entrada."""
+    key = (id(eby), len(eby))
+    if key in _NB_CACHE:
+        return _NB_CACHE[key][1]
+    entries = [e for e in eby.values() if e.get("use") != "drop" and e.get("hanzi")
+               and e.get("kind") not in ("group", "structure", "pronunciation")]
+    words = {}
+    for n, e in sorted(enumerate(entries), key=lambda x: (_NB_KIND_RANK.get(x[1].get("kind"), 9), x[0])):
+        words.setdefault(e["hanzi"], []).append(e["id"])
+    chars = {c for e in entries for c in e["hanzi"] if "一" <= c <= "鿿"}     # las claves de `deck_chars`
+    db, pieces = hanzi_db(), set()
+    for ch in chars:
+        d = db.get(ch) or {}
+        et = d.get("etymology") or {}
+        pieces.update(pieces_of(d.get("decomposition")))
+        pieces.update(x for x in (et.get("semantic"), et.get("phonetic")) if x)
+    out = (words, chars, pieces - chars, max((len(h) for h in words), default=1))
+    _NB_CACHE.clear()
+    _NB_CACHE[key] = (eby, out)          # con el diccionario: su id no se reutiliza mientras esté aquí
+    return out
+
+
+def notebook_hints(ex, eby, sby, sids=()):
+    """hanzi → id de entrada con el sentido de esta tarjeta: sus objetivos y su contexto, y lo que señalan los trozos de
+    sus frases (`ref`). Así 会 lleva a «saber hacer» o a «reunión» según la tarjeta."""
+    hints = {}
+    for t in list(ex.get("targets", [])) + list(ex.get("context", [])):
+        if (e := eby.get(t)) and e.get("hanzi"):
+            hints.setdefault(e["hanzi"], t)
+    ids = [ex.get("sentence")] + list(ex.get("targets", [])) + list(ex.get("reveal", [])) + list(ex.get("also", [])) + list(sids)
+    for sid in ids:
+        for g in (sby.get(sid) or {}).get("segments", []):
+            if g.get("ref") in eby and g.get("text"):
+                hints.setdefault(g["text"], g["ref"])
+    return hints
+
+
+_NB_UNIT = re.compile(r'(<span class="t[1-5]">[㐀-鿿]</span>)|(<[^>]+>)|(&#?\w+;)|([㐀-鿿])|([^<&㐀-鿿]+|&)')
+_NB_HZ = re.compile(r"[㐀-鿿]")
+
+
+def notebook_links(html_text, eby, hints=None):
+    """El HTML de un reverso con cada palabra, carácter o pieza del mazo enlazada a su ficha del cuaderno, con el
+    aspecto del texto (`a.nb`). Va al final, sobre el HTML ya coloreado: un hanzi en su color sigue en su color. Las
+    palabras se reconocen de izquierda a derecha, la más larga primero; lo que ya es un enlace, un guion o un estilo
+    se deja como está."""
+    if not NOTEBOOK_LINKS or not html_text:
+        return html_text
+    words, chars, pieces, longest = notebook_index(eby)
+    hints = {h: i for h, i in (hints or {}).items() if h in words and i in words[h]}
+    out, run, skip = [], [], 0
+
+    def target(i):
+        for n in range(min(longest, len(run) - i), 0, -1):
+            w = "".join(ch for _, ch in run[i:i + n])
+            if w in words:
+                return n, notebook_link(hints.get(w) or words[w][0])
+        ch = run[i][1]
+        return 1, (notebook_link(ch, "c") if ch in chars else notebook_link(ch, "p") if ch in pieces else None)
+
+    def flush():
+        i = 0
+        while i < len(run):
+            n, url = target(i)
+            frag = "".join(f for f, _ in run[i:i + n])
+            out.append(f'<a class="nb" href="{esc(url)}">{frag}</a>' if url else frag)
+            i += n
+        run.clear()
+
+    for m in _NB_UNIT.finditer(html_text):
+        span, tag, ent, hz, text = m.groups()
+        if (span or hz) and not skip:
+            run.append((m.group(0), _NB_HZ.search(m.group(0)).group(0)))
+            continue
+        flush()
+        if tag:
+            low = tag.lower()
+            if re.match(r"<(a|script|style)[\s>]", low):
+                skip += 1
+            elif re.match(r"</(a|script|style)\s*>", low):
+                skip = max(0, skip - 1)
+        out.append(m.group(0))
+    flush()
+    return "".join(out)
+
+
+def sentence_tr(s, lang, text=None, cls=""):
+    """La traducción de una frase bajo ella (o `text`, lo que la tarjeta dice de ella), enlazada a la frase en el
+    cuaderno (`card-links-notebook`)."""
+    text = esc((s.get("translation") or {}).get(lang) if text is None else text)
+    div = f'<div class="{cls}">' if cls else "<div>"
+    if NOTEBOOK_LINKS and text and s.get("use") != "drop":
+        return f'{div}<a class="nb" href="{esc(notebook_link(s["id"], "f"))}">{text}</a></div>'
+    return f"{div}{text}</div>"
 
 
 def lesson_book(data, entries, sentences, exercises):
@@ -3916,7 +4038,47 @@ details.question { max-width: 26em; margin: 18px auto 0; padding: 10px 12px; bor
 details.question summary { font: 700 12px/1.4 Menlo, Consolas, monospace; letter-spacing: .1em;
                            text-transform: uppercase; color: var(--muted); cursor: pointer; }
 details.question .hz-line { font-size: 24px; margin-top: 8px; }
+/* Enlaces al cuaderno (`card-links-notebook`): se leen como el texto; solo al pasar o al pulsar se nota el enlace. */
+a.nb { color: inherit; text-decoration: none; -webkit-tap-highlight-color: rgba(127,127,127,.2); }
+a.nb:hover { text-decoration: underline dotted; text-decoration-color: var(--muted); text-underline-offset: 3px; }
+a.nb:active { text-decoration: underline; background: rgba(127,127,127,.14); border-radius: 3px; }
 """
+
+# La marca de las mnemotecnias (docs/assets/mnemonic-mark.svg, el dibujo del dueño pasado a vector): de
+# marca de agua en cada panel de mnemotecnia, grande, abajo a la derecha, cortada por el borde, girada y casi
+# transparente, en el color del panel. Va dentro del CSS como data URI: funciona sin conexión y sin archivo de medios
+# en todos los Anki (un `background-image` no hereda `currentColor`, así que va una por color).
+MNEMONIC_MARK = ROOT / "docs" / "assets" / "mnemonic-mark.svg"
+MNEMONIC_MARK_LOOK = {   # selector → (color, opacidad)
+    ".note.note--mnemonic.note--mnemonic": ("#2f8a4e", .07),
+    ".note.note--mnemonic.note--mine.note--mine": ("#8a6514", .07),
+    ".nightMode .note.note--mnemonic.note--mnemonic, .night_mode .note.note--mnemonic.note--mnemonic": ("#5cc27a", .09),
+    ".nightMode .note.note--mnemonic.note--mine.note--mine, .night_mode .note.note--mnemonic.note--mine.note--mine":
+        ("#dcb662", .09),
+}
+
+
+def mnemonic_mark_css():
+    """Las reglas de la marca de agua de las mnemotecnias; nada si falta el dibujo."""
+    if not MNEMONIC_MARK.exists():
+        return ""
+    svg = " ".join(MNEMONIC_MARK.read_text(encoding="utf-8").split())
+    x, y, w, h = (float(v) for v in re.search(r'viewBox="([^"]*)"', svg).group(1).split())
+    pad = .1 * max(w, h)                         # sitio para el giro: que no se corten las esquinas del dibujo
+    svg = re.sub(r'viewBox="[^"]*"', f'viewBox="{x - pad:g} {y - pad:g} {w + 2 * pad:g} {h + 2 * pad:g}"', svg, count=1)
+    svg = re.sub(r"(<svg[^>]*>)", rf'\1<g transform="rotate(-12 {x + w / 2:g} {y + h / 2:g})">', svg,
+                 count=1).replace("</svg>", "</g></svg>")
+
+    def uri(color, alpha):
+        one = svg.replace("currentColor", color).replace("<svg ", f'<svg opacity="{alpha}" ', 1)
+        return "url('data:image/svg+xml," + urllib.parse.quote(one, safe=" =:/\"-.,") + "')"
+    first = next(iter(MNEMONIC_MARK_LOOK))
+    out = (f"{first} {{ background-repeat: no-repeat; background-size: 88px auto; "
+           "background-position: right -6px bottom -22px; }\n")
+    return out + "".join(f"{sel} {{ background-image: {uri(c, a)}; }}\n" for sel, (c, a) in MNEMONIC_MARK_LOOK.items())
+
+
+CSS += mnemonic_mark_css()
 # Color de texto = tono de la sílaba (`tone_color`); el subrayado gris solo alinea segmentos hanzi↔pinyin.
 
 FIELDS = ["ExerciseID", "Task", "Front", "PromptAudio", "Answer", "Back", "AnswerAudio", "Notes"]
@@ -4315,13 +4477,13 @@ def card_fields(ex, eby, sby, manifest, media_files):
         right = sby.get(con.get("right"))
         back = ""
         if right:
-            back += (f'<div class="example">✓ {render_sentence(right)}<div>{esc(right["translation"].get(lang))}</div>'
+            back += (f'<div class="example">✓ {render_sentence(right)}{sentence_tr(right, lang)}'
                      f'{sound(sentence_text(right), manifest, media_files)}</div>')
         if con.get("wrong"):
             back += (f'<div class="wrong">✗ <span class="hz">{esc(con["wrong"])}</span> '
                      f'{esc((con.get("why") or {}).get(lang, ""))}</div>')
         back += render_pattern(st, eby) + f'<div class="legend">{esc((st.get("meaning") or {}).get(lang, ""))}</div>'
-        back += "".join(f'<div class="example">{render_sentence(sby[sid])}<div>{esc(sby[sid]["translation"].get(lang))}</div>'
+        back += "".join(f'<div class="example">{render_sentence(sby[sid])}{sentence_tr(sby[sid], lang)}'
                         f'{sound(sentence_text(sby[sid]), manifest, media_files)}</div>'
                         for sid in ex.get("reveal", []) if sid in sby)
         meaning = None
@@ -4329,13 +4491,13 @@ def card_fields(ex, eby, sby, manifest, media_files):
         # La respuesta y, debajo, la pregunta (si era en chino) y el texto con pinyin, traducción y audio, frase a frase.
         q = sby.get((ex.get("question") or {}).get("sentence"))
         back = f'<div class="meaning">{esc(ans.get("meaning", ""))}</div>' + "".join(
-            f'<div class="example">{render_sentence(s)}<div>{esc(s["translation"].get(lang))}</div>'
+            f'<div class="example">{render_sentence(s)}{sentence_tr(s, lang)}'
             f'{sound(sentence_text(s), manifest, media_files)}</div>'
             for s in ([q] if q else []) + [sby[t] for t in ex.get("targets", []) if t in sby])
         meaning = None
     elif ex["type"] == "compose":
         # Varias formas de resolver la escena, cada una con su audio: lo que se compara con lo que uno dijo.
-        back = "".join(f'<div class="example">{render_sentence(sby[t])}<div>{esc(sby[t]["translation"].get(lang))}</div>'
+        back = "".join(f'<div class="example">{render_sentence(sby[t])}{sentence_tr(sby[t], lang)}'
                        f'{sound(sentence_text(sby[t]), manifest, media_files)}</div>' for t in ex.get("targets", []) if t in sby)
         meaning = ans.get("meaning")
     elif ex.get("pair"):
@@ -4345,7 +4507,8 @@ def card_fields(ex, eby, sby, manifest, media_files):
         meaning = ans.get("meaning")
     elif turns:
         back = "".join(f'<div class="turn-line"><span class="who">🗣️ {esc(w)}</span>{render_sentence(sent, segments=segs)}'
-                       f'<div>{esc(tr)}</div>{sound(text, manifest, media_files)}</div>' for w, segs, text, tr in turns)
+                       + sentence_tr(sent, lang, tr)
+                       + f'{sound(text, manifest, media_files)}</div>' for w, segs, text, tr in turns)
         meaning = None if all(t[3] for t in turns) else ans.get("meaning")
     elif sent:
         back = render_sentence(sent)
@@ -4372,7 +4535,8 @@ def card_fields(ex, eby, sby, manifest, media_files):
                 back += f'<div class="meaning">{answer_lines_html(meaning)}</div>'
                 meaning = None
     if meaning:
-        back += f'<div class="meaning">{esc(meaning)}</div>'
+        # La respuesta de una tarjeta de frase lleva a la frase en el cuaderno (`card-links-notebook`).
+        back += sentence_tr(sent, lang, meaning, "meaning") if sent else f'<div class="meaning">{esc(meaning)}</div>'
     if said:                                     # qué te habían dicho (review 012: «¿no debería traducírmelo?»)
         back += f'<div class="said-tr">💬 {esc(said)} «{esc(said_translation(prompt, eby, sby, lang))}»</div>'
     if prompt.get("options") and ans.get("choice") in CHOICE_LETTERS:
@@ -4389,7 +4553,7 @@ def card_fields(ex, eby, sby, manifest, media_files):
     add = lambda rank, html_note, kind=None: notes.append((rank, len(notes), html_note, kind))
     if alts:
         add(8.5, "<h4>Otras formas de decirlo</h4>" + "".join(
-            f'<div class="example">{render_sentence(sby[sid])}<div>{esc(sby[sid]["translation"].get(lang))}</div>'
+            f'<div class="example">{render_sentence(sby[sid])}{sentence_tr(sby[sid], lang)}'
             f'{sound(sentence_text(sby[sid]), manifest, media_files)}</div>' for sid in alts), "alts")
     if ex.get("explanation"):
         add(0, f"<h4>Explicación</h4>{esc(ex['explanation'])}")
@@ -4421,7 +4585,7 @@ def card_fields(ex, eby, sby, manifest, media_files):
     partner_html = ""
     if partner:
         p, sid = partner
-        partner_html = (f"<div class=\"example vs-ex\">{render_sentence(sby[sid])}<div>{esc(sby[sid]['translation'].get(lang))}</div>"
+        partner_html = (f"<div class=\"example vs-ex\">{render_sentence(sby[sid])}{sentence_tr(sby[sid], lang)}"
                         f"{sound(sentence_text(sby[sid]), manifest, media_files)}</div>")
     partner_ref = partner[0].get("id") if partner else None
     # En su propia tarjeta de contraste, cada opción con su frase (no una sola pareja).
@@ -4430,7 +4594,7 @@ def card_fields(ex, eby, sby, manifest, media_files):
         partner_ref = None
 
     def example_html(sid):
-        return (f"<div class=\"example vs-ex\">{render_sentence(sby[sid])}<div>{esc(sby[sid]['translation'].get(lang))}</div>"
+        return (f"<div class=\"example vs-ex\">{render_sentence(sby[sid])}{sentence_tr(sby[sid], lang)}"
                 f"{sound(sentence_text(sby[sid]), manifest, media_files)}</div>")
 
     def status_tag(e):
@@ -4500,7 +4664,7 @@ def card_fields(ex, eby, sby, manifest, media_files):
         # Cada palabra con una frase suya (review 014: «le falta un ejemplo para ilustrar el 洗澡, o lo del baño»).
         def one_example(w):
             sid = next(iter(examples_for({"id": ex["id"] + w, "targets": [w]}, sby, eby)), None)
-            return (f'<div class="vs-ex">{render_sentence(sby[sid])}<div>{esc(sby[sid]["translation"].get(lang))}</div>'
+            return (f'<div class="vs-ex">{render_sentence(sby[sid])}{sentence_tr(sby[sid], lang)}'
                     f'{sound(sentence_text(sby[sid]), manifest, media_files)}</div>') if sid else ""
         add(1, "<h4>Dónde sale</h4>" + "".join(
             f"<div class=\"example\"><span class=\"hz\">{esc(eby[w]['hanzi'])}</span> {esc(eby[w].get('pinyin'))} · "
@@ -4509,7 +4673,7 @@ def card_fields(ex, eby, sby, manifest, media_files):
     examples = [] if ex["type"] in ("pattern", "charsound", "compose") else examples_for(ex, sby, eby)
     if examples:
         add(2, f"<h4>{'Ejemplo' if len(examples) == 1 else 'Ejemplos'}</h4>" + "".join(
-            f"<div class=\"example\">{render_sentence(sby[sid])}<div>{esc(sby[sid]['translation'].get(lang))}</div>"
+            f"<div class=\"example\">{render_sentence(sby[sid])}{sentence_tr(sby[sid], lang)}"
             f"{sound(sentence_text(sby[sid]), manifest, media_files)}</div>" for sid in examples))
     # «Lección» (interruptor `lesson-panel`): la lección del libro a la que pertenece la tarjeta, una sola, con el
     # enlace a la lección entera en la web. Arriba de la ayuda: antes que «Para entender», que tiene el mismo rango y
@@ -4613,9 +4777,12 @@ def card_fields(ex, eby, sby, manifest, media_files):
                   + (f'<span id="acs-exp-alt" style="display:none">{esc(alt)}</span>' if alt else ""))
     else:
         hidden = ""
+    # Todo el reverso lleva al cuaderno (`card-links-notebook`): cada palabra, carácter o pieza del mazo, con el
+    # sentido de esta tarjeta. El anverso no: adelantaría la respuesta.
+    hints = notebook_hints(ex, eby, sby, examples + alts + list(per_member.values()) + ([partner[1]] if partner else []))
     return {"typed": typed, "task": esc(task), "front": tone_color(front), "prompt_audio": prompt_audio,
-            "back": hidden + tone_color(back), "answer_audio": answer_audio,
-            "notes": tone_color(f'<div class="box">{notes_html(notes)}</div>') if notes else ""}
+            "back": hidden + notebook_links(tone_color(back), eby, hints), "answer_audio": answer_audio,
+            "notes": notebook_links(tone_color(f'<div class="box">{notes_html(notes)}</div>'), eby, hints) if notes else ""}
 
 
 HELP_RANK = 2.9   # desde aquí, la ayuda (Para entender, En clase, mnemotecnias, notas…); antes, la respuesta y su contraste
@@ -5577,9 +5744,42 @@ def cmd_export(batch=None):
     return 0
 
 
+# ---------------------------------------------------------------- arreglo fuera de lote
+
+def cmd_ship(phone_synced=False, sync=True, dry_run=False):
+    """Arreglo fuera de lote (docs/design.md, «Arreglo fuera de lote»): `check`, el cuaderno, la exportación y `push`
+    con su red de seguridad del progreso; después, los pasos de git, que se dan a mano. No abre ni cierra lote: no
+    numera, no etiqueta, no toca 1-inbox/ ni publica release."""
+    if not phone_synced and not dry_run:
+        print("Antes de subir, YAGO tiene que sincronizar el móvil y confirmarlo. Con su «ya», repetir con "
+              "--phone-synced (o --dry-run para ver qué haría la importación).")
+        return 1
+    if cmd_check(require_audio=True):
+        print("\n`check` tiene errores: no se exporta ni se sube.")
+        return 1
+    if cmd_notebook() or cmd_export():
+        return 1
+    rc = cmd_push(False, sync, phone_synced=phone_synced, dry_run=dry_run)
+    if rc:
+        print("\n`push` se paró: ni commit ni subida hasta resolverlo.")
+        return rc
+    lines = _git("status", "--porcelain").splitlines()
+    changed = [ln[3:] for ln in lines if not ln.startswith("??")]
+    new = [ln[3:] for ln in lines if ln.startswith("??") and not ln[3:].startswith("1-inbox/")]
+    print("\nSimulación hecha: Anki no se ha tocado; con --phone-synced se sube de verdad." if dry_run else
+          "\nArreglo listo en Anki. Falta git (sin número de lote ni etiqueta; 1-inbox/ no se toca):")
+    for f in changed:
+        print(f"  git add {f}")
+    for f in new:
+        print(f"  git add {f}      # nuevo: comprobar que es del arreglo")
+    print('  git commit -m "<qué se arregló, en una frase>"\n  git push origin main\n'
+          "La web lee main sola minutos después; la copia de respaldo del mazo en el sitio se refresca aparte.")
+    return 0
+
+
 # ---------------------------------------------------------------- cierre de lote
 
-BATCH_RE = re.compile(r"^(\d{3})-\d{4}-\d{2}-\d{2}-[a-z0-9]+(?:-[a-z0-9]+)*$")
+BATCH_RE =re.compile(r"^(\d{3})-\d{4}-\d{2}-\d{2}-[a-z0-9]+(?:-[a-z0-9]+)*$")
 NOTE_PREFIX_RE = re.compile(r"^(\d{4}-\d{2}-\d{2}|mixto|sin-fecha)_")
 
 
@@ -7240,6 +7440,10 @@ def main():
     cb.add_argument("batch", metavar="LOTE", help="NNN-AAAA-MM-DD-tema")
     cb.add_argument("--dry-run", action="store_true", help="mostrar lo que haría sin mover nada")
     sub.add_parser("export")
+    sh = sub.add_parser("ship", help="arreglo fuera de lote: check, cuaderno, exportación y push; git a mano")
+    sh.add_argument("--phone-synced", action="store_true", help="YAGO confirmó que el móvil está sincronizado")
+    sh.add_argument("--no-sync", action="store_true")
+    sh.add_argument("--dry-run", action="store_true", help="compila y dice qué haría la importación; no toca Anki")
     sc = sub.add_parser("scaffold")
     sc.add_argument("--write", action="store_true", help="escribir las tarjetas (sin esto, solo se listan)")
     args = p.parse_args()
@@ -7292,6 +7496,8 @@ def run(args):
         return cmd_scaffold(args.write)
     if args.cmd == "export":
         return cmd_export()
+    if args.cmd == "ship":
+        return cmd_ship(args.phone_synced, not args.no_sync, args.dry_run)
     if args.cmd == "close-batch":
         return cmd_close_batch(args.batch, args.dry_run)
     if args.cmd == "materials":

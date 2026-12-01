@@ -83,6 +83,7 @@ Pasos del flujo: los de `docs/design.md`, «Flujo de un lote»: 1 entrada · 2 c
 | `no-pronunciation-theory` | Sin teoría de pronunciación | sí | Ninguna tarjeta ni reverso explica una regla de pronunciación; se practica de oído. | 7 | goal «El pinyin por delante» | `card_fields`, `required_cards` |
 | `tone-colors` | Colores por tono | sí | Cada sílaba y su hanzi, del color de su tono, solo donde se ve su pinyin. | 10 | design «Tarjetas» (colores por tono) | `tone_color` |
 | `provenance-mark` | Quién lo escribió, a la vista | sí | Lo que sale de tus apuntes lleva «tuya» en pequeño en el título del panel, y tu mnemotecnia va en un panel dorado; lo del agente va sin marca. Todo comentario guarda quién lo escribió. | 5, 7 | design «Comentarios» (quién lo escribió) | comment_provenance_problems (error en check), by_mark, mnemonic_kind, public_notes |
+| `card-links-notebook` | Todo el reverso lleva al cuaderno | sí | Cada palabra, carácter o pieza del mazo que sale en el reverso abre su ficha en el cuaderno web, con el sentido de la tarjeta; la traducción de una frase abre la frase. Se lee como texto: solo al pasar o al pulsar se nota el enlace. El anverso no enlaza nada. | 7 | design «Tarjetas» (todo el reverso lleva al cuaderno) | `notebook_links`, `notebook_hints`, `sentence_tr` (`NOTEBOOK_URL`) |
 
 ## Mnemotecnias
 

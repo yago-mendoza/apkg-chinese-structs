@@ -17,8 +17,9 @@ import anki  # noqa: E402
 
 
 def plain(fields):
-    """Los campos de una tarjeta sin los colores de tono: las pruebas de contenido no dependen de ellos."""
-    return {k: anki.strip_tone_spans(v) if isinstance(v, str) else v for k, v in fields.items()}
+    """Los campos de una tarjeta sin los colores de tono ni los enlaces al cuaderno: las pruebas de contenido no
+    dependen de ellos."""
+    return {k: anki.strip_notebook_links(anki.strip_tone_spans(v)) if isinstance(v, str) else v for k, v in fields.items()}
 
 
 class Pinyin(unittest.TestCase):
@@ -1501,7 +1502,7 @@ class Lot014(unittest.TestCase):
         self.assertNotIn("女 da el sentido", notes)                       # con mnemotecnia, no el porqué del carácter
         lex = dict(self.eby, **{"w.ma": dict(self.eby["w.ma"], comments=[
             {"kind": "linguistic", "private": False, "text": "Se usa al llamarla."}])})
-        notes = anki.card_fields(ex, lex, self.sby, {}, set())["notes"]
+        notes = anki.strip_notebook_links(anki.card_fields(ex, lex, self.sby, {}, set())["notes"])
         self.assertIn("note--linguistic", notes)
         self.assertIn("Uso y significado · 妈", notes)
         say = {"id": "x.produce.s", "type": "produce", "sentence": "s.a", "targets": ["s.a"], "also": ["s.a"],
@@ -2023,3 +2024,39 @@ class OrdenIdeal(unittest.TestCase):
         self.assertEqual([r["palabra"] for r in nexts], ["不要", "还", "高"])
         # Huecos gratis: legibles ya y no mostrados entre próximas. 高 no es legible; el resto va en próximas.
         self.assertEqual(free, [])
+
+
+class NotebookLinks(unittest.TestCase):
+    """card-links-notebook: el reverso enlaza cada palabra, carácter o pieza a su ficha del cuaderno."""
+    EBY = {"w.hao": {"id": "w.hao", "kind": "word", "hanzi": "好"},
+           "w.nihao": {"id": "w.nihao", "kind": "expression", "hanzi": "你好"},
+           "w.hui": {"id": "w.hui", "kind": "word", "hanzi": "会"},
+           "w.hui.meeting": {"id": "w.hui.meeting", "kind": "word", "hanzi": "会"},
+           "w.off": {"id": "w.off", "kind": "word", "hanzi": "关", "use": "drop"}}
+
+    def test_runs_and_senses(self):
+        url = anki.NOTEBOOK_URL
+        # Un tramo coloreado por tono se enlaza entero, sin perder sus colores; la palabra más larga primero.
+        got = anki.notebook_links('<b><span class="t3">你</span><span class="t3">好</span></b>', self.EBY)
+        self.assertEqual(got, f'<b><a class="nb" href="{url}w.nihao"><span class="t3">你</span><span class="t3">好</span></a></b>')
+        # El sentido de la tarjeta manda; sin pista, el primero de los datos.
+        self.assertIn(f'href="{url}w.hui.meeting"', anki.notebook_links("会", self.EBY, {"会": "w.hui.meeting"}))
+        self.assertIn(f'href="{url}w.hui"', anki.notebook_links("会", self.EBY))
+        # Lo que ya es un enlace, un descartado o el texto sin hanzi se quedan como están.
+        a = '<a href="x">好</a>'
+        self.assertEqual(anki.notebook_links(a, self.EBY), a)
+        self.assertEqual(anki.notebook_links("关 &amp; ok", self.EBY), "关 &amp; ok")
+        self.assertEqual(anki.notebook_link("s.ni-hao", "f"), url + "f:s.ni-hao")
+
+    def test_card_back_only(self):
+        entries, sentences, exercises = anki.load()
+        eby, sby = {e["id"]: e for e in entries}, {s["id"]: s for s in sentences}
+        ex = next(x for x in exercises if x["type"] == "produce" and x.get("sentence"))
+        f = anki.card_fields(ex, eby, sby, {}, set())
+        self.assertNotIn('class="nb"', f["front"])
+        self.assertIn('class="nb"', f["back"])
+        self.assertIn(anki.notebook_link(ex["sentence"], "f"), f["back"])      # la traducción, a la frase
+        self.assertEqual(f["back"].count("<a "), f["back"].count("</a>"))
+        self.assertIn("a.nb", anki.CSS)
+        self.assertIn("data:image/svg+xml", anki.CSS)                           # la marca de las mnemotecnias
+

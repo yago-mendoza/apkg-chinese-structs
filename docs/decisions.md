@@ -606,3 +606,13 @@ Vive en: `docs/design.md` («Frases»), `anki.py` (`required_cards`).
 YAGO, al ver la conversación del taxi sin imagen: «tienes que ponerle fondo, fíjate que todas llevan imagen, eso apúntatelo como norma estética». Decidido: una conversación nueva no se da por terminada sin su portada y la cara de cada persona que habla (interruptor `conversation-art`), y su voz de Azure casa con la persona (preguntó si en el taxi hablaba una chica: las dos voces, Yunyang y Yunxi, son de hombre). La del taxi recibe portada y cara del taxista.
 
 Vive en: `docs/design.md` («Conversaciones»), `settings/pipeline.json`.
+
+### 2026-12-01 · Todo el reverso lleva al cuaderno, dos maneras de subir cambios y la marca de las mnemotecnias
+
+YAGO, al repasar las tarjetas del lote: «me gustaría que todo en la Anki card fuera clickable… ¿puede estar interesado en saber más de este componente, de la palabra en general…? que esas cosas sean clickables, sin que necesariamente haya un link explícito, y lleven a la página: no a mnemotecnia necesariamente, al notebook».
+
+- **Enlaces implícitos al cuaderno** (`card-links-notebook`). En el reverso, cada palabra, carácter o pieza con ficha en el cuaderno web enlaza a ella, con el sentido de la tarjeta, y la traducción de cada frase enlaza a la frase. Sin texto ni aspecto de enlace: se sigue leyendo como la tarjeta. Las palabras de un ejemplo llevan a la palabra y su traducción a la frase: así se llega a las dos cosas sin enlaces anidados. El anverso no enlaza (adelantaría la respuesta). Lo hace el código sobre el HTML ya coloreado, así que no cambia ningún dato, GUID ni ID.
+- **Arreglo fuera de lote.** YAGO: «el repo de chino debe tener eso: forma de hacer un commit de cartas y recargarlas con AnkiConnect, por así decir, sin afectar ni añadir lote, y otro que sea lote». Existía solo de hecho (las sesiones de trabajo); queda escrito como camino propio y con su orden, `anki.py ship`: `check`, cuaderno, exportación y `push` con su red de seguridad, y los pasos de git impresos para darlos a mano. Nunca numera, etiqueta ni toca el inbox. Descartado que `ship` haga el commit solo: el commit de un arreglo lo revisa quien lo hizo, archivo a archivo.
+- **La marca de las mnemotecnias.** A petición suya, cada panel de mnemotecnia lleva de marca de agua su dibujo pasado a vector (`docs/assets/mnemonic-mark.svg`, el mismo archivo para la web), dentro del CSS para que funcione sin conexión.
+
+Vive en: `docs/design.md` («Tarjetas», «Comentarios», «Arreglo fuera de lote»), `anki.py` (`notebook_links`, `cmd_ship`, `mnemonic_mark_css`), `settings/pipeline.json`.

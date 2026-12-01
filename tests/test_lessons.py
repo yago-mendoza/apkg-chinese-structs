@@ -170,7 +170,7 @@ class Panels(LessonsCase):
     def fields(self, xid):
         eby, sby = {e["id"]: e for e in ENTRIES}, {s["id"]: s for s in SENTENCES}
         ex = next(x for x in EXERCISES if x["id"] == xid)
-        return anki.strip_tone_spans(anki.card_fields(ex, eby, sby, {}, set())["notes"])
+        return anki.strip_notebook_links(anki.strip_tone_spans(anki.card_fields(ex, eby, sby, {}, set())["notes"]))
 
     def test_card_with_a_lesson_gets_one_panel_with_its_link(self):
         notes = self.fields("x.read.hen")

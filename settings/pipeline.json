@@ -1270,6 +1270,23 @@
    "rule": "design «Comentarios» (quién lo escribió)"
   },
   {
+   "id": "card-links-notebook",
+   "group": "back",
+   "title": "Todo el reverso lleva al cuaderno",
+   "explain": "Cada palabra, carácter o pieza del mazo que sale en el reverso se pulsa y abre su ficha en el cuaderno web; la traducción de una frase abre la frase. Se lee como texto normal: solo al pasar o al pulsar se nota el enlace.",
+   "type": "toggle",
+   "default": true,
+   "value": true,
+   "promptFragment": {
+    "true": "El reverso enlaza solo, sin texto de enlace: cada palabra, carácter o pieza del mazo a su ficha del cuaderno, con el sentido de la tarjeta, y la traducción de cada frase a la frase. No se escriben enlaces a mano; el anverso no lleva ninguno.",
+    "false": "El reverso solo enlaza la lección y el museo de mnemotecnias."
+   },
+   "enforcedBy": "notebook_links, notebook_hints, sentence_tr, card_fields (NOTEBOOK_URL, NOTEBOOK_LINKS)",
+   "deterministic": true,
+   "step": "7",
+   "rule": "design «Tarjetas» (todo el reverso lleva al cuaderno)"
+  },
+  {
    "id": "mnemonic-every-item",
    "group": "mnemonics",
    "title": "Mnemotecnia para todo",
