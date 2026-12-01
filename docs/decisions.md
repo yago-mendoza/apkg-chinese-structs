@@ -591,3 +591,12 @@ Sesión de trabajo sobre el código tras el lote 020, antes de la revisión gene
 - **Avisos que se dan por vistos.** Dos palabras que suenan igual y ya se miraron sin pedir contraste llevan `alike_seen` en una de ellas, y `check` deja de repetir el aviso. El aviso de redundancia cuenta el grupo: dos contrastes de una palabra en grupos distintos no son la misma tarjeta.
 
 Vive en: `docs/design.md` («Frases», «Respuesta corta», «Quién lo escribió»), `docs/norms.md`, `settings/pipeline.json`, `3-data/README.md`, `anki.py` (`plain_example`, `required_cards`, `surplus_exercises`, `cmd_surplus`, `nuance_split`, `by_mark`, `mnemonic_kind`, `public_notes`, `standard_rules`).
+
+### 2026-12-01 · Revisión general: los dictados de clase se quedan, y nada suyo en las frases
+
+Revisión general de todas las tarjetas con las normas nuevas, pedida por YAGO el 1 de diciembre («cuando termines hagas esa revisión global de las cards de anki, siguiendo las nuevas normas… y quitar esas 774… cards de ejemplos»).
+
+- **Los dictados de clase se quedan** (`class-dictations`). Con `cards-for-formulas-only`, unas 180 frases de clase sin estudiar se quedaban sin su tarjeta de oír, y `docs/goal.md` dice que las frases de clase sirven de dictado. Decidido por el agente con ese criterio, sin preguntar: un ejemplo de clase que mezcla vocabulario (`listen_challenge`) conserva su tarjeta de oír; la de decir sobra. Una frase lo pierde a mano con `listen: false`.
+- **Nada suyo en las frases** (`no-personal-content`). Su nombre chino y su apellido salen del mazo (los ejemplos usan 王明, 王, 大卫); sus datos reales (año y día de nacimiento, edades de la familia) pasan a valores neutros con su audio nuevo, y los audios con su nombre se borran. Los IDs que llevan su nombre se quedan: el ID es el progreso.
+
+Vive en: `docs/design.md` («Frases»), `anki.py` (`required_cards`).

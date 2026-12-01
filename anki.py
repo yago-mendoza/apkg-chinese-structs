@@ -900,8 +900,12 @@ def required_cards(item, groups_of, tone_picks=frozenset(), eby=None):
         # Solo las fórmulas tienen tarjetas por sí mismas (`cards-for-formulas-only`): un ejemplo va de ejemplo en el
         # reverso de sus palabras, en el cuaderno y en la escucha de fondo. Gana las de su `use` si se marca
         # `useful: true` (sirve por sí solo en la vida real, con `useful_reason`); oírlo, si se decidió a mano
-        # (`listen: true`).
+        # (`listen: true`). Una frase de clase que sirve de dictado (mezcla vocabulario) conserva su tarjeta de oír
+        # aunque sea un ejemplo (`class-dictations`, docs/goal.md): la de decir sí sobra.
         if item.get("listen") is True:
+            req.add("listen")
+        elif ("listen" not in item and "hear" in mods and listen_challenge(item, eby or {})
+              and (item.get("source") or {}).get("origin") in CLASS_ORIGINS):
             req.add("listen")
         return req
     if is_sentence(item):                               # frase (su `kind` es fórmula o ejemplo, no un tipo de entrada)

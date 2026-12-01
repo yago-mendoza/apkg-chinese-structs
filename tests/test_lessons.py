@@ -211,7 +211,11 @@ class Panels(LessonsCase):
         self.assertIn('class="note note--mnemonic note--mine"', meaning)   # la suya, en su panel dorado
 
     def test_no_museum_link_without_mnemonic(self):
-        self.assertNotIn("Ver en el museo", self.fields("x.read.mao"))
+        # Desde la revisión general (2026-12-01) todo carácter tiene su imagen: se le quita a 猫 para la prueba.
+        chars, parts = anki.load_hanzi_notes()
+        bare = dict(chars, 猫={k: v for k, v in chars["猫"].items() if k not in ("memory", "memory_by", "memory_aim")})
+        with mock.patch.object(anki, "load_hanzi_notes", return_value=(bare, parts)):
+            self.assertNotIn("Ver en el museo", self.fields("x.read.mao"))
 
 
 if __name__ == "__main__":
