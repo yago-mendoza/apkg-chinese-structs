@@ -4047,9 +4047,12 @@ a.nb:active { text-decoration: underline; background: rgba(127,127,127,.14); bor
 # La marca de las mnemotecnias (docs/assets/mnemonic-mark.svg, el dibujo del dueño pasado a vector): de
 # marca de agua en cada panel de mnemotecnia, grande, abajo a la derecha, cortada por el borde, girada y casi
 # transparente, en el color del panel. Va dentro del CSS como data URI: funciona sin conexión y sin archivo de medios
-# en todos los Anki (un `background-image` no hereda `currentColor`, así que va una por color).
+# en todos los Anki. Una sola copia del dibujo, de máscara (`mask-image`, con su `-webkit-` para AnkiMobile y
+# AnkiDroid) sobre un `::after` del panel, y el color y la opacidad por tema y tipo: cada tarjeta lleva el CSS de su
+# nota, así que cuatro copias pesaban cuatro veces en cada una (y la variable evita una segunda para `-webkit-`).
 MNEMONIC_MARK = ROOT / "docs" / "assets" / "mnemonic-mark.svg"
-MNEMONIC_MARK_LOOK = {   # selector → (color, opacidad)
+MNEMONIC_MARK_WIDTH = 88                      # px; abajo a la derecha, cortada: right -6px, bottom -22px
+MNEMONIC_MARK_LOOK = {   # selector del panel → (color, opacidad)
     ".note.note--mnemonic.note--mnemonic": ("#2f8a4e", .07),
     ".note.note--mnemonic.note--mine.note--mine": ("#8a6514", .07),
     ".nightMode .note.note--mnemonic.note--mnemonic, .night_mode .note.note--mnemonic.note--mnemonic": ("#5cc27a", .09),
@@ -4065,17 +4068,21 @@ def mnemonic_mark_css():
     svg = " ".join(MNEMONIC_MARK.read_text(encoding="utf-8").split())
     x, y, w, h = (float(v) for v in re.search(r'viewBox="([^"]*)"', svg).group(1).split())
     pad = .1 * max(w, h)                         # sitio para el giro: que no se corten las esquinas del dibujo
-    svg = re.sub(r'viewBox="[^"]*"', f'viewBox="{x - pad:g} {y - pad:g} {w + 2 * pad:g} {h + 2 * pad:g}"', svg, count=1)
+    vw, vh = w + 2 * pad, h + 2 * pad
+    svg = re.sub(r'viewBox="[^"]*"', f'viewBox="{x - pad:g} {y - pad:g} {vw:g} {vh:g}"', svg, count=1)
     svg = re.sub(r"(<svg[^>]*>)", rf'\1<g transform="rotate(-12 {x + w / 2:g} {y + h / 2:g})">', svg,
-                 count=1).replace("</svg>", "</g></svg>")
-
-    def uri(color, alpha):
-        one = svg.replace("currentColor", color).replace("<svg ", f'<svg opacity="{alpha}" ', 1)
-        return "url('data:image/svg+xml," + urllib.parse.quote(one, safe=" =:/\"-.,") + "')"
+                 count=1).replace("</svg>", "</g></svg>").replace("currentColor", "#000")
+    uri = "url('data:image/svg+xml," + urllib.parse.quote(svg, safe=" =:/\"-.,") + "')"
+    width = MNEMONIC_MARK_WIDTH
     first = next(iter(MNEMONIC_MARK_LOOK))
-    out = (f"{first} {{ background-repeat: no-repeat; background-size: 88px auto; "
-           "background-position: right -6px bottom -22px; }\n")
-    return out + "".join(f"{sel} {{ background-image: {uri(c, a)}; }}\n" for sel, (c, a) in MNEMONIC_MARK_LOOK.items())
+    pseudo = lambda sel: ", ".join(f"{one.strip()}::after" for one in sel.split(","))
+    out = (f"{first} {{ position: relative; isolation: isolate; overflow: hidden; }}\n"
+           f'{pseudo(first)} {{ content: ""; position: absolute; z-index: -1; pointer-events: none; '
+           f"right: -6px; bottom: -22px; width: {width}px; height: {width * vh / vw:.1f}px; "
+           f"--mnemonic-mark: {uri}; -webkit-mask-image: var(--mnemonic-mark); mask-image: var(--mnemonic-mark); "
+           "-webkit-mask-repeat: no-repeat; mask-repeat: no-repeat; -webkit-mask-size: 100% 100%; mask-size: 100% 100%; }\n")
+    return out + "".join(f"{pseudo(sel)} {{ background-color: {c}; opacity: {a}; }}\n"
+                         for sel, (c, a) in MNEMONIC_MARK_LOOK.items())
 
 
 CSS += mnemonic_mark_css()
@@ -5664,6 +5671,9 @@ def export_dictionary(entries, sentences, exercises, history_cache=None, batch=N
         # [sound:archivo] de Anki pasa a un botón que la web conecta con el audio; lo oculto para el corrector, fuera.
         html = re.sub(r'<span id="acs-exp-(py|hz|alt)" style="display:none">.*?</span>', "", html)
         html = html.replace('<span class="acs-typable" style="display:none"></span>', "")
+        # Los enlaces al cuaderno (`card-links-notebook`) se quedan en Anki: la web enseña la tarjeta dentro del
+        # cuaderno, y en cada tarjeta pesaban un tercio de la exportación. Queda su texto, con sus colores de tono.
+        html = strip_notebook_links(html)
         return re.sub(r"\[sound:([^\]]+)\]", lambda m: f'<button class="zh-sound" type="button" '
                       f'data-audio="{(MEDIA / m.group(1)).relative_to(ROOT).as_posix()}" aria-label="Play"></button>',
                       html)

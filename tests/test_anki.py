@@ -226,6 +226,7 @@ class Repository(unittest.TestCase):
         for c in data["cards"]:
             html = c["front"] + c["back"] + c["notes"]
             self.assertNotIn("[sound:", html)
+            self.assertNotIn('class="nb"', html)                          # los enlaces al cuaderno, solo en Anki
             for path in re.findall(r'data-audio="([^"]+)"', html):
                 self.assertTrue((anki.ROOT / path).exists(), path)
         # Lo que la web ya no deriva: tipo de entrada, lista del HSK, conexiones y qué entrena y enseña cada tarjeta.
@@ -2058,5 +2059,7 @@ class NotebookLinks(unittest.TestCase):
         self.assertIn(anki.notebook_link(ex["sentence"], "f"), f["back"])      # la traducción, a la frase
         self.assertEqual(f["back"].count("<a "), f["back"].count("</a>"))
         self.assertIn("a.nb", anki.CSS)
-        self.assertIn("data:image/svg+xml", anki.CSS)                           # la marca de las mnemotecnias
+        # La marca de las mnemotecnias: un solo dibujo, de máscara, con su `-webkit-` para los Anki del móvil.
+        self.assertEqual(anki.CSS.count("data:image/svg+xml"), 1)
+        self.assertIn("-webkit-mask-image: var(--mnemonic-mark)", anki.CSS)
 
