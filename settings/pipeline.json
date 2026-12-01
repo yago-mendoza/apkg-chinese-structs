@@ -694,6 +694,24 @@
    "rule": "design «Datos» (frases)"
   },
   {
+   "id": "class-dictations",
+   "group": "sentences",
+   "title": "Los ejemplos de clase, de dictado",
+   "explain": "Un ejemplo de clase que mezcla vocabulario conserva su tarjeta de oír aunque no sea útil por sí solo; solo sobra la de decirlo.",
+   "type": "toggle",
+   "default": true,
+   "value": true,
+   "promptFragment": {
+    "true": "Una frase de clase de `kind: example` que mezcla vocabulario conserva su tarjeta de oír como dictado aunque no lleve `useful`; solo sobra la de decir. `listen: false` la quita a mano.",
+    "false": "Un ejemplo de clase sin `useful` sigue la regla general: sin tarjetas propias."
+   },
+   "enforcedBy": "`required_cards` (frases de clase, `listen`)",
+   "deterministic": true,
+   "step": "3, 7",
+   "rule": "design «Datos» (frases)",
+   "answer": "Decidido el 2026-12-01 al retirar los ejemplos sobrantes (docs/decisions.md)"
+  },
+  {
    "id": "pasted-lists",
    "group": "sentences",
    "title": "Listas de frases pegadas de un asistente",
