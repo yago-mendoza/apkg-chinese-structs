@@ -4,22 +4,22 @@
 
 ## Vocabulario
 
-- ✅🃏 菜单 càidān [tsʰaɪ˥˩ tan˥] · carta, menú · _sustantivo_ · 菜 «plato, comida» + 单 «lista»: la lista de platos. El mismo 单 de 买单 «la cuenta». · En clase: 这是菜单。你吃什么？, lo primero que dice el camarero después de sentarte.
-- ✅🃏 买单 mǎidān [maɪ˧˩˧ tan˥] · pagar la cuenta; ¡la cuenta! · _verbo_ · Para pedir la cuenta basta con decirlo: 买单！ o, más amable, 不好意思，买单！. Para pagar tú: 我买单 «pago yo». · 买 «comprar» + 单 «la cuenta (la lista)». Ojo: 买 mǎi «comprar», tercer tono; 卖 mài «vender», cuarto.
-- ✅🃏 位 wèi [weɪ˥˩] · clasificador cortés de personas (en un restaurante: ¿cuántos sois?) · _clasificador_ · Al entrar en un restaurante te preguntan 几位？ «¿cuántos sois?» y contestas 两位 «dos». Es el 个 cortés: 一位老师 «un profesor». · En clase, la primera frase del camarero: 你好，几位？. · 💡 人 es «persona», un sustantivo; 位 es el clasificador cortés de personas, como un 个 educado. Ninguno marca plural: 一位老师, 三位老师. Por eso se pregunta 几位？ o 几个人？, y no 几人, que suena a escrito.
-- ✅🃏 打包 dǎbāo [ta˧˩˧ pɑʊ˥] · envolver para llevar (sobre todo lo que sobra) · _verbo_ · Al acabar, 可以打包吗？ «¿me lo pone para llevar?»: en China es normal llevarse lo que sobra. Al pedir también se oye (在这里吃还是打包？), aunque ahí lo más natural es 带走: 在这里吃还是带走？. · 打 «hacer (algo con las manos)» + 包 «paquete, bolsa»: hacer un paquete.
-- ✅🃏 带走 dàizǒu [taɪ˥˩ tsoʊ˧˩˧] · llevarse; para llevar (al pedir comida) · _verbo_ · Al pedir, lo más natural: 在这里吃还是带走？ «¿para tomar aquí o para llevar?». Al acabar, para llevarte lo que sobra, 打包: 可以打包吗？. · 带 «llevar consigo» + 走 «irse»: llevárselo. · 带 «llevar contigo» + una dirección: 带来 «traer» (hacia aquí), 带走 «llevarse» (de aquí), 带回去 «llevárselo de vuelta» (a donde estaba). Lo que cambia es la dirección; 带 sigue siendo llevarlo encima.
-- ✅🃏 一共 yígòng [i˧˥ kʊŋ˥˩] · en total · _adverbio_ · 一共多少钱？ «¿cuánto es en total?», al pagar varias cosas.
-- ✅🃏 还 hái [xaɪ˧˥] · además, también (para añadir algo más) · _adverbio_ · Anotado en clase: 还要 = «también, y además». 我要饺子，还要汤 «quiero jiaozi, y también sopa». · El mismo 还 de «todavía» (我还没吃饭), aquí para sumar: 还要别的吗？ «¿algo más?».
-- ✅ 来 lái [laɪ˧˥] · (al pedir) póngame, tráigame · _verbo_ · Anotado en clase: 来 para pedir, 来一个… «uno de…». · Al pedir, 来 + cantidad + cosa: 来一杯可乐 «una cola», 再来一杯水 «otro vaso de agua». Es muy de diario; 我要… también vale.
-- ✅ 点 diǎn [tjɛn˧˩˧] · pedir (comida, en un restaurante) · _clasificador_ · El mismo 点 de las horas (三点), aquí «señalar en la carta»: 点菜 «pedir los platos». 你们点什么？ «¿qué van a pedir?».
-- ✅🃏 份 fèn [fən˥˩] · una ración, un plato (clasificador) · _clasificador_ · Para pedir platos: 一份饺子 «una de jiaozi», 两份米饭 «dos de arroz».
-- ✅🃏 刷卡 shuākǎ [ʂwa˥ kʰa˧˩˧] · pagar con tarjeta · _verbo_ · 刷 «pasar (como un cepillo)» + 卡 «tarjeta»: pasar la tarjeta. En China casi todo se paga con el móvil: 扫码.
-- ✅🃏 美女 měinǚ [meɪ˧˩˧ ny˧˩˧] · (para llamar a una camarera o dependienta joven) ¡oye!, ¡perdona! · _sustantivo_ · Anotado en clase con 帅哥: para llamar al que te atiende. · Literalmente «chica guapa», pero al llamar a una camarera o dependienta joven es solo un «¡perdona!» amable: 美女，买单！. 服务员！ también vale.
-- ✅🃏 帅哥 shuàigē [ʂwaɪ˥˩ kɤ˥] · (para llamar a un camarero joven) ¡oye!, ¡perdona! · _nombre propio_ · Anotado en clase con 美女: para llamar al camarero. · 帅 «guapo» + 哥 «hermano mayor», el de 哥哥: «guapo». Al llamar a un camarero joven es un «¡perdona!» amable.
-- ✅🃏 满意 mǎnyì [man˧˩˧ i˥˩] · satisfecho, contento (con algo) · _verbo_ · 满 «lleno» + 意 «intención, idea»: lo que querías, colmado. 还满意吗？ «¿todo bien?», te pregunta el camarero.
-- ✅🃏 外卖 wàimài [waɪ˥˩ maɪ˥˩] · comida a domicilio (o para llevar), pedida por el móvil · _sustantivo_ · 外 «fuera» + 卖 «vender»: lo que se vende para comer fuera del local. 点外卖 «pedir comida a domicilio». · Tres cosas distintas: 外卖, que te lo traen; 带走, pedir algo para llevar; 打包, que te lo envuelvan (sobre todo lo que sobra).
-- ✅🃏 找钱 zhǎoqián [ʈʂɑʊ˧˩˧ tɕʰjɛn˧˥] · dar el cambio · _verbo_ · 💡 找 sola es «buscar»: 我找钱 «busco dinero». Junto, 找钱 es «dar el cambio»: 找你五块 «te devuelvo cinco yuanes».
+- ✅🃏 菜单 càidān [tsʰaɪ˥˩ tan˥] · carta, menú · _sustantivo_ · 菜 «plato, comida» + 单 «lista»: la lista de platos. El mismo 单 de 买单 «la cuenta». · En clase: 这是菜单。你吃什么？, lo primero que dice el camarero después de sentarte. · La lista 单 de platos 菜: la carta. Cài cae, como el dedo que señala un plato; dān se queda arriba.
+- ✅🃏 买单 mǎidān [maɪ˧˩˧ tan˥] · pagar la cuenta; ¡la cuenta! · _verbo_ · Para pedir la cuenta basta con decirlo: 买单！ o, más amable, 不好意思，买单！. Para pagar tú: 我买单 «pago yo». · 买 «comprar» + 单 «la cuenta (la lista)». Ojo: 买 mǎi «comprar», tercer tono; 卖 mài «vender», cuarto. · Comprar 买 la lista 单: pagas todo lo apuntado. Mǎi se hunde, como la mano que baja a sacar la cartera.
+- ✅🃏 位 wèi [weɪ˥˩] · clasificador cortés de personas (en un restaurante: ¿cuántos sois?) · _clasificador_ · Al entrar en un restaurante te preguntan 几位？ «¿cuántos sois?» y contestas 两位 «dos». Es el 个 cortés: 一位老师 «un profesor». · En clase, la primera frase del camarero: 你好，几位？. · 💡 位 es un 个 educado para contar personas: 一位老师. Por eso se pregunta 几位？ o 几个人？; 几人 suena a escrito. · Cada persona 亻 de pie 立 en su sitio: el camarero cuenta sitios. Wèi cae, como la mano que señala cada silla.
+- ✅🃏 打包 dǎbāo [ta˧˩˧ pɑʊ˥] · envolver para llevar (sobre todo lo que sobra) · _verbo_ · Al acabar, 可以打包吗？ «¿me lo pone para llevar?»: en China es normal llevarse lo que sobra. Al pedir, lo más natural es 带走. · 打 «hacer (algo con las manos)» + 包 «paquete, bolsa»: hacer un paquete. · Hacer 打 un paquete 包 con lo que sobra: dǎ se hunde, como las manos que bajan a la caja; bāo se queda arriba, ya cerrado.
+- ✅🃏 带走 dàizǒu [taɪ˥˩ tsoʊ˧˩˧] · llevarse; para llevar (al pedir comida) · _verbo_ · Al pedir, lo más natural: 在这里吃还是带走？ «¿para tomar aquí o para llevar?». Al acabar, para llevarte lo que sobra, 打包: 可以打包吗？. · 带 «llevar consigo» + 走 «irse»: llevárselo. · 带 «llevar contigo» + una dirección: 带来 «traer», 带走 «llevarse», 带回去 «llevárselo de vuelta». · Lo llevas 带 encima y te vas andando 走: para llevar.
+- ✅🃏 一共 yígòng [i˧˥ kʊŋ˥˩] · en total · _adverbio_ · 一共多少钱？ «¿cuánto es en total?», al pagar varias cosas. · Todo junto en una sola raya 一, en común 共: el total de la cuenta.
+- ✅🃏 还 hái [xaɪ˧˥] · además, también (para añadir algo más) · _adverbio_ · Anotado en clase: 还要 = «también, y además». 我要饺子，还要汤 «quiero jiaozi, y también sopa». · El mismo 还 de «todavía» (我还没吃饭), aquí para sumar: 还要别的吗？ «¿algo más?». · Hái sube, como la mano que se levanta otra vez en la mesa: «y además…».
+- ✅ 来 lái [laɪ˧˥] · (al pedir) póngame, tráigame · _verbo_ · Anotado en clase: 来 para pedir, 来一个… «uno de…». · Al pedir, 来 + cantidad + cosa: 来一杯可乐 «una cola», 再来一杯水 «otro vaso de agua». Es muy de diario; 我要… también vale. · «¡Que venga 来!»: al pedir, llamas al plato para que venga a la mesa. Lái sube, como la mano que lo llama.
+- ✅ 点 diǎn [tjɛn˧˩˧] · pedir (comida, en un restaurante) · _clasificador_ · El mismo 点 de las horas (三点), aquí «señalar en la carta»: 点菜 «pedir los platos». 你们点什么？ «¿qué van a pedir?». · Pones el dedo en un punto 点 de la carta: lo pides.
+- ✅🃏 份 fèn [fən˥˩] · una ración, un plato (clasificador) · _clasificador_ · Para pedir platos: 一份饺子 «una de jiaozi», 两份米饭 «dos de arroz». · Cada persona 亻 recibe su parte 分: su ración. Fèn cae, como el cucharón que la sirve.
+- ✅🃏 刷卡 shuākǎ [ʂwa˥ kʰa˧˩˧] · pagar con tarjeta · _verbo_ · 刷 «pasar (como un cepillo)» + 卡 «tarjeta»: pasar la tarjeta. En China casi todo se paga con el móvil: 扫码. · Pasar 刷 la tarjeta 卡 de un golpe, como un cepillo. Shuā, alto y plano, como el ruido de deslizarla.
+- ✅🃏 美女 měinǚ [meɪ˧˩˧ ny˧˩˧] · (para llamar a una camarera o dependienta joven) ¡oye!, ¡perdona! · _sustantivo_ · Anotado en clase con 帅哥: para llamar al que te atiende. · Literalmente «chica guapa», pero al llamar a una camarera o dependienta joven es solo un «¡perdona!» amable: 美女，买单！. 服务员！ también vale. · Bella 美 mujer 女: un piropo que en el restaurante solo quiere decir «¡perdona!».
+- ✅🃏 帅哥 shuàigē [ʂwaɪ˥˩ kɤ˥] · (para llamar a un camarero joven) ¡oye!, ¡perdona! · _nombre propio_ · Anotado en clase con 美女: para llamar al camarero. · 帅 «guapo» + 哥 «hermano mayor», el de 哥哥: «guapo». Al llamar a un camarero joven es un «¡perdona!» amable. · Hermano mayor 哥 guapo 帅: así se llama a un camarero joven, como un «¡jefe!» amable.
+- ✅🃏 满意 mǎnyì [man˧˩˧ i˥˩] · satisfecho, contento (con algo) · _verbo_ · 满 «lleno» + 意 «intención, idea»: lo que querías, colmado. 还满意吗？ «¿todo bien?», te pregunta el camarero. · La idea 意 llena 满 hasta el borde: lo que querías, colmado. Satisfecho.
+- ✅🃏 外卖 wàimài [waɪ˥˩ maɪ˥˩] · comida a domicilio (o para llevar), pedida por el móvil · _sustantivo_ · 外 «fuera» + 卖 «vender»: lo que se vende para comer fuera del local. 点外卖 «pedir comida a domicilio». · Tres cosas distintas: 外卖, que te lo traen; 带走, pedir algo para llevar; 打包, que te lo envuelvan (sobre todo lo que sobra). · Lo que se vende 卖 para fuera 外: te lo traen a casa. Wài y mài caen los dos, como dos paquetes que llegan a la puerta.
+- ✅🃏 找钱 zhǎoqián [ʈʂɑʊ˧˩˧ tɕʰjɛn˧˥] · dar el cambio · _verbo_ · 💡 找 sola es «buscar»: 我找钱 «busco dinero». Junto, 找钱 es «dar el cambio»: 找你五块 «te devuelvo cinco yuanes». · El cajero busca 找 el dinero 钱 en la caja para devolvértelo: el cambio.
 - ✅🃏 瓶 píng [pʰiŋ˧˥] · botella (clasificador: 一瓶) · _clasificador_ · 一瓶啤酒 «una botella de cerveza», 两瓶水 «dos botellas de agua». 瓶 es el envase; 杯 es el vaso o la taza. · 并, dos que van juntos, al lado de 瓦, el barro cocido: la botella de barro que se comparte.
 - ✅🃏 碗 wǎn [wan˧˩˧] · cuenco, bol (clasificador: 一碗) · _clasificador_ · 一碗面条 «un cuenco de fideos», 一碗米饭 «un bol de arroz». 碗 es el recipiente de la comida; para platos servidos, 份. · 石 «piedra» a un lado y, al otro, una curva bajo techo: un cuenco hondo y curvo.
 - ✅🃏 盘 pán [pʰan˧˥] · plato de (clasificador: 一盘饺子) · _clasificador_ · Abajo, 皿, un recipiente; encima, 舟, una barca: un plato llano y ancho como una barca. · 杯, 碗 y 盘 cuentan lo que cabe dentro: 一盘饺子 «un plato de jiaozi». 个 cuenta piezas: 一个饺子.
@@ -73,16 +73,16 @@ Suenan igual, dào: 到 «llegar» lleva 至 a la izquierda; 倒 «echar», una 
 - ✅🃏 在这里吃还是打包？ · zài zhèlǐ chī háishi dǎbāo · ¿Para tomar aquí o para llevar?
 - ✅🃏 在这里吃还是带走？ · zài zhèlǐ chī háishi dàizǒu · ¿Para tomar aquí o para llevar? (lo más natural al pedir)
 - ✅🃏 不打包，谢谢，我们在这里吃。 · bù dǎbāo xièxie wǒmen zài zhèlǐ chī · Para llevar no, gracias: comemos aquí.
-- ✅🃏 你好，几位？两位。在这里吃还是打包？不打包，我们在这里吃。这是菜单。我要饺子，还要汤。多少钱？一共五十块。好，我买单。 · nǐ hǎo jǐ wèi liǎng wèi zài zhèlǐ chī háishi dǎbāo bù dǎbāo wǒmen zài zhèlǐ chī zhè shì càidān wǒ yào jiǎozi hái yào tāng duōshao qián yígòng wǔ shí kuài hǎo wǒ mǎidān · —Hola, ¿cuántos son? —Dos. —¿Para tomar aquí o para llevar? —Para llevar no: comemos aquí. —Aquí tiene la carta. —Quiero jiaozi, y también sopa. ¿Cuánto es? —Cincuenta en total. —Vale, pago yo.
+- ✅ 你好，几位？两位。在这里吃还是打包？不打包，我们在这里吃。这是菜单。我要饺子，还要汤。多少钱？一共五十块。好，我买单。 · nǐ hǎo jǐ wèi liǎng wèi zài zhèlǐ chī háishi dǎbāo bù dǎbāo wǒmen zài zhèlǐ chī zhè shì càidān wǒ yào jiǎozi hái yào tāng duōshao qián yígòng wǔ shí kuài hǎo wǒ mǎidān · —Hola, ¿cuántos son? —Dos. —¿Para tomar aquí o para llevar? —Para llevar no: comemos aquí. —Aquí tiene la carta. —Quiero jiaozi, y también sopa. ¿Cuánto es? —Cincuenta en total. —Vale, pago yo.
 - ✅🃏 不好意思，可以给我菜单吗？ · bù hǎoyìsi kěyǐ gěi wǒ càidān ma · Perdone, ¿me da la carta?
-- ✅🃏 菜单在这里，你们看一下。 · càidān zài zhèlǐ nǐmen kàn yíxià · La carta está aquí; mírenla con calma.
+- ✅ 菜单在这里，你们看一下。 · càidān zài zhèlǐ nǐmen kàn yíxià · La carta está aquí; mírenla con calma.
 - ✅🃏 你们想好了吗？ · nǐmen xiǎng hǎo le ma · ¿Ya saben qué van a pedir?
 - ✅🃏 我还没决定。 · wǒ hái méi juédìng · Todavía no he decidido.
 - ✅🃏 你们这里有什么好吃的？ · nǐmen zhèlǐ yǒu shénme hǎochī de · ¿Qué tienen de bueno aquí?
 - ✅🃏 我要一份饺子。 · wǒ yào yì fèn jiǎozi · Una de jiaozi.
 - ✅🃏 不要辣。 · bú yào là · Sin picante.
 - ✅🃏 这个辣吗？ · zhè ge là ma · ¿Esto pica?
-- ✅🃏 不辣，放心吧。 · bù là fàngxīn ba · No pica, tranquilo.
+- ✅ 不辣，放心吧。 · bù là fàngxīn ba · No pica, tranquilo.
 - ✅🃏 还要别的吗？ · hái yào biéde ma · ¿Algo más?
 - ✅🃏 对了，再来一杯水。 · duì le zài lái yì bēi shuǐ · Ah, y otro vaso de agua.
 - ✅🃏 你决定吧！ · nǐ juédìng ba · ¡Decide tú!
@@ -95,25 +95,25 @@ Suenan igual, dào: 到 «llegar» lleva 至 a la izquierda; 倒 «echar», una 
 - ✅🃏 不好意思，买单！ · bù hǎoyìsi mǎidān · Perdone, ¡la cuenta!
 - ✅🃏 好的，马上来。 · hǎo de mǎshàng lái · Enseguida.
 - ✅🃏 一共多少钱？ · yígòng duōshao qián · ¿Cuánto es en total?
-- ✅🃏 一共一百块。 · yígòng yì bǎi kuài · Cien en total.
-- ✅🃏 我请客！开玩笑的！ · wǒ qǐngkè kāi wánxiào de · ¡Invito yo! ¡Es broma!
+- ✅ 一共一百块。 · yígòng yì bǎi kuài · Cien en total.
+- ✅ 我请客！开玩笑的！ · wǒ qǐngkè kāi wánxiào de · ¡Invito yo! ¡Es broma!
 - ✅🃏 可以刷卡吗？ · kěyǐ shuākǎ ma · ¿Puedo pagar con tarjeta?
-- ✅🃏 不好意思，我们不能刷卡。 · bù hǎoyìsi wǒmen bù néng shuākǎ · Lo siento, no aceptamos tarjeta.
+- ✅ 不好意思，我们不能刷卡。 · bù hǎoyìsi wǒmen bù néng shuākǎ · Lo siento, no aceptamos tarjeta.
 - ✅🃏 慢走！ · màn zǒu · ¡Que vaya bien! (al despedir a quien se va)
-- ✅🃏 这个饭店怎么样？ · zhè ge fàndiàn zěnmeyàng · ¿Qué tal este restaurante?
+- ✅ 这个饭店怎么样？ · zhè ge fàndiàn zěnmeyàng · ¿Qué tal este restaurante?
 - ✅🃏 我们一起吃吧！ · wǒmen yìqǐ chī ba · ¡Comamos juntos!
-- ✅🃏 饭店在二楼。 · fàndiàn zài èr lóu · El restaurante está en el segundo piso.
+- ✅ 饭店在二楼。 · fàndiàn zài èr lóu · El restaurante está en el segundo piso.
 - ✅🃏 吃饱了吗？不够还有。 · chī bǎo le ma bú gòu háiyǒu · ¿Ya estás lleno? Si no es bastante, hay más.
 - ✅🃏 我想点外卖。 · wǒ xiǎng diǎn wàimài · Quiero pedir comida a domicilio.
-- ✅🃏 我要一份炒饭。 · wǒ yào yí fèn chǎofàn · Quiero una de arroz frito.
-- ✅🃏 这个炒面太好吃了！ · zhè ge chǎomiàn tài hǎochī le · ¡Estos fideos salteados están buenísimos!
+- ✅ 我要一份炒饭。 · wǒ yào yí fèn chǎofàn · Quiero una de arroz frito.
+- ✅ 这个炒面太好吃了！ · zhè ge chǎomiàn tài hǎochī le · ¡Estos fideos salteados están buenísimos!
 - ✅🃏 那就这个吧。 · nà jiù zhè ge ba · Pues este, entonces.
-- ✅🃏 我们要三个菜，还要米饭。 · wǒmen yào sān ge cài hái yào mǐfàn · Queremos tres platos, y también arroz.
-- ✅🃏 我要两个饺子。 · wǒ yào liǎng ge jiǎozi · Quiero dos jiaozi (dos unidades).
-- ✅🃏 我要两份饺子。 · wǒ yào liǎng fèn jiǎozi · Quiero dos raciones de jiaozi.
+- ✅ 我们要三个菜，还要米饭。 · wǒmen yào sān ge cài hái yào mǐfàn · Queremos tres platos, y también arroz.
+- ✅ 我要两个饺子。 · wǒ yào liǎng ge jiǎozi · Quiero dos jiaozi (dos unidades).
+- ✅ 我要两份饺子。 · wǒ yào liǎng fèn jiǎozi · Quiero dos raciones de jiaozi.
 - ✅🃏 再来一点水。 · zài lái yìdiǎn shuǐ · Un poco más de agua, por favor.
-- ✅🃏 我还要一杯。 · wǒ hái yào yì bēi · Quiero otro vaso (uno más).
-- ✅🃏 我也要一杯。 · wǒ yě yào yì bēi · Yo también quiero uno.
+- ✅ 我还要一杯。 · wǒ hái yào yì bēi · Quiero otro vaso (uno más).
+- ✅ 我也要一杯。 · wǒ yě yào yì bēi · Yo también quiero uno.
 - ✅🃏 还要一点吗？ · hái yào yìdiǎn ma · ¿Quieres un poco más?
 - ✅🃏 我要一瓶啤酒。 · wǒ yào yì píng píjiǔ · Quiero una botella de cerveza.
 - ✅🃏 我要一碗面条。 · wǒ yào yì wǎn miàntiáo · Quiero un cuenco de fideos.

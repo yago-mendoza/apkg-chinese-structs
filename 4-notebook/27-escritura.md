@@ -5,7 +5,7 @@
 ## Vocabulario
 
 - 🟡🃏 午 wǔ · mediodía
-- 🟡🃏 牛 niú [njoʊ˧˥] · vaca, buey · _sustantivo_
+- 🟡🃏 牛 niú [njoʊ˧˥] · vaca, buey · _sustantivo_ · Una cabeza de buey vista de frente, con un cuerno que sobresale arriba. niú sube, como el «muuu» del final.
 - 🟡🃏 生 shēng · vida; nacer · Una planta que brota de la tierra.
 - 🟡🃏 入 rù · entrar
 - 🟡🃏 女 nǚ · mujer (como componente)
@@ -22,16 +22,16 @@
 - ✅🃏 讠 yán · palabra, hablar (forma de 言 a la izquierda) · Casi siempre trae la idea de hablar: 认识, 请, 谢谢, 说 shuō «decir». No confundir con 文 wén «escritura» de 中文.
 - ✅ 疒 nè · enfermedad (como componente) · Una cama con una persona tumbada: lo que lo lleva tiene que ver con la enfermedad, como 疼 «doler» y 瘦 «delgado».
 - 🟡🃏 青 qīng · verde azulado, el color de la hierba y del cielo · Como pieza, da el sonido qing: 请 qǐng «por favor», 清 qīng «claro», 晴 qíng «despejado» y 情 qíng «sentimiento». La otra pieza da el sentido: 讠 hablar, 氵 agua, 日 sol, 忄 corazón.
-- ✅🃏 字 zì [tsɯ˥˩] · carácter (hanzi) · _sustantivo_ · 名字 «nombre» lleva este 字.
-- ✅🃏 词 cí [tsʰɯ˧˥] · palabra · _sustantivo_
-- ✅🃏 汉字 hànzì [xan˥˩ tsɯ˥˩] · carácter chino · _nombre propio_ · 汉 «Han», la etnia y la lengua china + 字 «carácter».
-- ✅🃏 拼音 pīnyīn [pʰin˥ in˥] · pinyin · _sustantivo_ · 拼 «juntar» + 音 «sonido»: sonidos juntados, la escritura con letras.
-- ✅🃏 写 xiě [ɕjɛ˧˩˧] · escribir · _verbo_
-- ✅🃏 练习 liànxí [ljɛn˥˩ ɕi˧˥] · practicar; ejercicio · _verbo_
-- ✅🃏 句子 jùzi [tɕy˥˩ tsɯ] · frase · _sustantivo_
-- ✅🃏 复习 fùxí [fu˥˩ ɕi˧˥] · repasar · _verbo_ · 复习 es repasar lo que ya se vio; 学习, estudiar algo nuevo. Comparten 习.
-- ✅🃏 笔记 bǐjì [pi˧˩˧ tɕi˥˩] · apuntes, notas · _sustantivo_ · Palabra a palabra: 笔 «bolígrafo» + 记 «anotar».
-- ✅🃏 毛笔 máobǐ [mɑʊ˧˥ pi˧˩˧] · pincel (de caligrafía) · _sustantivo_ · Palabra a palabra: 毛 «pelo» + 笔 «instrumento para escribir»: el pincel de pelo.
+- ✅🃏 字 zì [tsɯ˥˩] · carácter (hanzi) · _sustantivo_ · 名字 «nombre» lleva este 字. · Un niño 子 bajo el techo 宀 aprende sus caracteres; 子 zǐ le presta el sonido. zì cae, como el pincel sobre el papel.
+- ✅🃏 词 cí [tsʰɯ˧˥] · palabra · _sustantivo_ · Lo que se habla 讠 junto a 司 sī, que le da el sonido: la palabra. cí sube, como la voz al pronunciarla.
+- ✅🃏 汉字 hànzì [xan˥˩ tsɯ˥˩] · carácter chino · _nombre propio_ · 汉 «Han», la etnia y la lengua china + 字 «carácter». · 汉 «chino» + 字 «carácter». Los dos caen, hàn zì, como dos golpes de pincel.
+- ✅🃏 拼音 pīnyīn [pʰin˥ in˥] · pinyin · _sustantivo_ · 拼 «juntar» + 音 «sonido»: sonidos juntados, la escritura con letras. · 拼 «juntar» + 音 «sonido»: sonidos juntados con letras. pīn y yīn, altos y planos, como una línea escrita.
+- ✅🃏 写 xiě [ɕjɛ˧˩˧] · escribir · _verbo_ · Una tapa 冖 y debajo la mano que va trazando: escribir. xiě baja y sube, como la mano al doblar un trazo. · 写 + lo que se escribe: 写汉字, 写名字. «Escribir» a secas es 写字.
+- ✅🃏 练习 liànxí [ljɛn˥˩ ɕi˧˥] · practicar; ejercicio · _verbo_ · 练 «refinar» + 习 «batir las alas»: repetir hasta que sale. liàn cae y xí sube, como quien vuelve a intentarlo. · Es verbo y nombre: 练习拼音 «practicar pinyin», 做练习 «hacer ejercicios».
+- ✅🃏 句子 jùzi [tɕy˥˩ tsɯ] · frase · _sustantivo_ · 句 «frase» + 子: jù cae al cerrar la frase y zi, flojo, es el punto final. · 句子 es la frase como unidad: 这个句子. 句 solo hace de clasificador: 一句话 «una frase».
+- ✅🃏 复习 fùxí [fu˥˩ ɕi˧˥] · repasar · _verbo_ · 复习 es repasar lo que ya se vio; 学习, estudiar algo nuevo. Comparten 习. · 复 «volver» + 习 «practicar»: volver sobre lo practicado. fù cae hacia atrás y xí vuelve a subir.
+- ✅🃏 笔记 bǐjì [pi˧˩˧ tɕi˥˩] · apuntes, notas · _sustantivo_ · Palabra a palabra: 笔 «bolígrafo» + 记 «anotar». · Lo que el pincel 笔 anota 记: los apuntes. bǐ se hunde en el papel y jì cae al terminar.
+- ✅🃏 毛笔 máobǐ [mɑʊ˧˥ pi˧˩˧] · pincel (de caligrafía) · _sustantivo_ · Palabra a palabra: 毛 «pelo» + 笔 «instrumento para escribir»: el pincel de pelo. · 毛 «pelo» + 笔 «pincel»: el pincel de pelo. máo sube y bǐ se hunde en la tinta.
 - ✅🃏 辶 chuò · caminar, avanzar (como componente) · Rodea el carácter por abajo y por la izquierda, como un camino. No confundir con 讠 «hablar», que va solo a la izquierda: 请 pide hablando; 进 entra caminando.
 - 🟡🃏 欢 huān · alegría
 - 🟡🃏 定 dìng · fijo, establecido · Un techo 宀 y, debajo, 正 «recto» con los trazos de abajo abiertos como un pie: bajo mi techo, todo está fijo en su sitio.
@@ -257,6 +257,6 @@ Los dos llevan a la izquierda 王, que aquí es 玉 «jade». Los separa lo de l
 
 ## Frases
 
-- ✅🃏 我写汉字。 · wǒ xiě hànzì · Escribo caracteres chinos.
-- ✅🃏 我练习拼音。 · wǒ liànxí pīnyīn · Practico pinyin.
-- ✅🃏 我得先复习一下笔记。 · wǒ děi xiān fùxí yíxià bǐjì · Antes tengo que repasar los apuntes.
+- ✅ 我写汉字。 · wǒ xiě hànzì · Escribo caracteres chinos.
+- ✅ 我练习拼音。 · wǒ liànxí pīnyīn · Practico pinyin.
+- ✅ 我得先复习一下笔记。 · wǒ děi xiān fùxí yíxià bǐjì · Antes tengo que repasar los apuntes.

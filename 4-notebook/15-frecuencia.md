@@ -4,16 +4,16 @@
 
 ## Vocabulario
 
-- ✅🃏 有时候 yǒushíhou [joʊ˧˩˧ ʂɨ˧˥ xoʊ] · a veces · _adverbio_ · Palabra a palabra: 有 «hay» + 时候 «momentos»: «hay veces que». Va delante del verbo o al principio: 我有时候很累 «a veces estoy muy cansado». Más corto, 有时.
-- ✅🃏 常常 chángcháng [ʈʂʰɑŋ˧˥ ʈʂʰɑŋ˧˥] · a menudo · _adverbio_ · Va delante del verbo: 我常常喝茶 «tomo té a menudo». Más que 有时候 «a veces». · No confundir con 尝尝 chángchang «probar un poco» [HSK 5], que repite el verbo 尝 «probar». · 常 solo también vale: 我常去这里. Para negar, 不常, mejor que 不常常: 我不常喝咖啡. · No confundir con 尝尝 chángchang [HSK 5] «probar (comida)»: suena casi igual. 常常 es «a menudo»: 我常常说中文.
-- ✅🃏 每 měi [meɪ˧˩˧] · cada · _pronombre_ · Va delante de lo que se repite, y casi siempre con 都 detrás: 我每天都学习 «estudio todos los días».
+- ✅🃏 有时候 yǒushíhou [joʊ˧˩˧ ʂɨ˧˥ xoʊ] · a veces · _adverbio_ · Palabra a palabra: 有 «hay» + 时候 «momentos»: «hay veces que». Va delante del verbo o al principio: 我有时候很累 «a veces estoy muy cansado». Más corto, 有时. · 有时候 es «hay momentos»: unas veces sí, otras no. 有 baja y vuelve a subir, como algo que va y viene.
+- ✅🃏 常常 chángcháng [ʈʂʰɑŋ˧˥ ʈʂʰɑŋ˧˥] · a menudo · _adverbio_ · Va delante del verbo: 我常常喝茶 «tomo té a menudo». Más que 有时候 «a veces». · No confundir con 尝尝 chángchang «probar un poco» [HSK 5], que repite el verbo 尝 «probar». · 常 solo también vale: 我常去这里. Para negar, 不常, mejor que 不常常: 我不常喝咖啡. · 常 dos veces: lo que se repite a menudo. Los dos suben, una y otra vez.
+- ✅🃏 每 měi [meɪ˧˩˧] · cada · _pronombre_ · Va delante de lo que se repite, y casi siempre con 都 detrás: 我每天都学习 «estudio todos los días». · 每 se hunde y vuelve a subir, como un columpio que pasa por el mismo punto cada vez: «cada».
 - ✅🃏 常 cháng [ʈʂʰɑŋ˧˥] · a menudo, soler · _adverbio_ · Lo mismo que 常常: 我常去这里 «suelo venir aquí». Para negar, 不常, mejor que 不常常: 我不常喝咖啡. · Dos señores mayores con rulos, sentados siempre en el mismo sitio: los viejos son animales de costumbres.
-- ✅🃏 总是 zǒngshì [tsʊŋ˧˩˧ ʂɨ˥˩] · siempre · _adverbio_ · 我总是喝茶 «siempre tomo té»: más que 常常 «a menudo». Va delante del verbo o del adjetivo: 他总是很忙.
-- ✅🃏 经常 jīngcháng [tɕiŋ˥ ʈʂʰɑŋ˧˥] · a menudo · _adverbio_ · Como 常常 «a menudo»; 经常 se oye un poco más en preguntas: 你经常去吗？.
-- ✅🃏 有时 yǒushí [joʊ˧˩˧ ʂɨ˧˥] · a veces · _adverbio_ · Igual que 有时候, más corto. Repetido para alternar: 有时…，有时… «unas veces…, otras…».
+- ✅🃏 总是 zǒngshì [tsʊŋ˧˩˧ ʂɨ˥˩] · siempre · _adverbio_ · 我总是喝茶 «siempre tomo té»: más que 常常 «a menudo». Va delante del verbo o del adjetivo: 他总是很忙. · 总 «todo, en total» + 是 «es»: en total, siempre es así. 是 cae firme, sin excepción.
+- ✅🃏 经常 jīngcháng [tɕiŋ˥ ʈʂʰɑŋ˧˥] · a menudo · _adverbio_ · Como 常常 «a menudo»; 经常 se oye un poco más en preguntas: 你经常去吗？. · 经 «pasar por» + 常 «a menudo»: algo por lo que pasas a menudo. El mismo 经 de 已经.
+- ✅🃏 有时 yǒushí [joʊ˧˩˧ ʂɨ˧˥] · a veces · _adverbio_ · Igual que 有时候, más corto. Repetido para alternar: 有时…，有时… «unas veces…, otras…». · 有时候 sin su cola 候: 有 «hay» + 时 «tiempo», hay veces.
 - ✅🃏 每天 měitiān [meɪ˧˩˧ tʰjɛn˥] · todos los días, cada día · _sustantivo_ · 每 «cada» + 天 «día»: todos los días. Va delante del verbo: 我每天学中文 «estudio chino todos los días». · 每 «cada» + 天 «día»: cada día. 每 lleva 母 «madre», la que está ahí cada día.
 - ✅🃏 平时 píngshí [pʰiŋ˧˥ ʂɨ˧˥] · normalmente, de ordinario · _sustantivo_ · 平时 mira a lo habitual, a las circunstancias normales: 我平时在家工作 «normalmente trabajo en casa». · 平 «llano» + 时 «tiempo»: el tiempo llano, sin sobresaltos: lo de diario.
-- ✅🃏 一般 yìbān [i˥˩ pan˥] · normal, regular · _adjetivo_ · Para dar una opinión tibia: 我觉得一般 «me parece normalito». Más suave que 不太好 «no muy bien».
+- ✅🃏 一般 yìbān [i˥˩ pan˥] · normal, regular · _adjetivo_ · Para dar una opinión tibia: 我觉得一般 «me parece normalito». Más suave que 不太好 «no muy bien». · 一般 es «de un mismo tipo»: lo normal. Baja y se queda plano, como una opinión sin entusiasmo: 我觉得一般.
 
 ## Cuántas veces: 有时候, 常常 y 总是
 

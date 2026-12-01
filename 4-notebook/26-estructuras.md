@@ -4,8 +4,8 @@
 
 ## Vocabulario
 
-- ✅🃏 地 de · partícula: cómo se hace algo (delante del verbo) · _partícula_ · Une un adjetivo con el verbo que describe: 他高兴地走了 «se fue contento». Suena igual que 的 y que el 得 de 说得很好: los tres son de, átonos.
-- ✅🃏 着 zhe [ʈʂɤ] · partícula: algo que dura, sigue así · _partícula_ · Detrás del verbo, un estado que sigue: 门开着 «la puerta está abierta», 你坐着吧 «quédate sentado». Con otro tono es otra palabra: 着急 zháojí [HSK 4].
+- ✅🃏 地 de · partícula: cómo se hace algo (delante del verbo) · _partícula_ · Une un adjetivo con el verbo que describe: 他高兴地走了 «se fue contento». Suena igual que 的 y que el 得 de 说得很好: los tres son de, átonos. · 地 es la tierra que se pisa: dice cómo pisa la acción, de qué manera. Aquí suena de, flojo, como 的 y 得.
+- ✅🃏 着 zhe [ʈʂɤ] · partícula: algo que dura, sigue así · _partícula_ · Detrás del verbo, un estado que sigue: 门开着 «la puerta está abierta», 你坐着吧 «quédate sentado». Con otro tono es otra palabra: 着急 zháojí [HSK 4]. · 着 lleva un ojo 目 abajo: mira la escena, que sigue tal cual. Aquí suena zhe, flojo, sin tono.
 
 ## 的, 地 y 得: tres de
 
@@ -27,8 +27,8 @@ Los tres son de, átonos, y unen piezas distintas: 的 lo que describe con lo de
 - ✅🃏 `{S} + 不 + 是 + {N}` · Negar lo que es algo: 不是. · 我不是学生，我是老师。
 - ✅🃏 `{S} + 是 + {Lugar} + 人` · Decir la nacionalidad: país + 人. · 我是西班牙人。
 - ✅🃏 `{S} + 的 + {N}` · Posesión: el poseedor, 的 y la cosa (我的手机, mi móvil). · 这是我的手机。
-- ✅🃏 `{S} + 叫 + {Nombre}` · Decir cómo se llama alguien. · 我叫孟逸辰。
-- ✅🃏 `{S} + 姓 + {Nombre}` · Decir el apellido. · 我姓孟。
+- ✅🃏 `{S} + 叫 + {Nombre}` · Decir cómo se llama alguien. · 我叫大卫。 / 我叫王明。
+- ✅🃏 `{S} + 姓 + {Nombre}` · Decir el apellido. · 我姓王。
 - ✅🃏 `{S} + 来自 + {Lugar}` · Decir de dónde eres. · 我来自西班牙。
 - ✅🃏 `{S} + 呢？` · Devolver la pregunta: ¿y tú? · 我很好，你呢？
 - ✅🃏 `{S} + 都 + {V}` · Todos: 都 va detrás del sujeto y delante del verbo. · 我们都是学生。 / 大家都来了。 / 我们都喜欢打篮球。

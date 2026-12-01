@@ -4,48 +4,48 @@
 
 ## Vocabulario
 
-- ✅🃏 想 xiǎng [ɕjɑŋ˧˩˧] · querer o tener pensado (hacer algo); pensar · _verbo_ · Dos sentidos: «pensar» y «querer, tener ganas de». · 我想想 «déjame pensar»: el verbo repetido es «un momento, un poco», como 看看 «echar un vistazo». · 💡 想, tres usos: con un verbo, ganas (我想去); solo, pensar (我在想); con una persona, echarla de menos (我想你). Si ya está decidido, 打算: 我打算明年去中国.
-- ✅🃏 去 qù [tɕʰy˥˩] · ir · _verbo_
-- ✅🃏 买 mǎi [maɪ˧˩˧] · comprar · _verbo_
+- ✅🃏 想 xiǎng [ɕjɑŋ˧˩˧] · querer o tener pensado (hacer algo); pensar · _verbo_ · Dos sentidos: «pensar» y «querer, tener ganas de». · 我想想 «déjame pensar»: el verbo repetido es «un momento, un poco», como 看看 «echar un vistazo». · 💡 想, tres usos: con un verbo, ganas (我想去); solo, pensar (我在想); con una persona, echarla de menos (我想你). Si ya está decidido, 打算: 我打算明年去中国. · 想: un árbol 木 y un ojo 目 sobre el corazón 心: miras el árbol y el corazón se va lejos; piensas y deseas. Xiǎng se hunde y sube, como un suspiro soñador.
+- ✅🃏 去 qù [tɕʰy˥˩] · ir · _verbo_ · Un pie 厶 que se despega del suelo 土: se va. Qù cae seco, como el portazo al salir.
+- ✅🃏 买 mǎi [maɪ˧˩˧] · comprar · _verbo_ · 买 es 卖 «vender» sin el 十 de arriba: quien compra aún no tiene. Mǎi se hunde y sube, como quien duda antes de comprar.
 - ✅🃏 商店 shāngdiàn [ʂɑŋ˥ tjɛn˥˩] · tienda · _sustantivo_ · 商: dos personas dentro de una casa, negociando: el comercio.
-- ✅🃏 在 zài [tsaɪ˥˩] · estar en (un lugar) · _verbo_ · 💡 Para «estar (en un sitio)», 在: 他们不在这里 «no están aquí». 还 hái es «todavía»: 他们还在这里 «siguen aquí». · 💡 La idea de 在: estar dentro de algo. De un sitio: 我在家. De una acción, como si fuera un sitio: 我在吃饭 «estoy comiendo». Y 再 zài, que suena igual, es otra palabra: «otra vez, después» (再说一遍).
+- ✅🃏 在 zài [tsaɪ˥˩] · estar en (un lugar) · _verbo_ · 💡 Para «estar (en un sitio)», 在: 他们不在这里 «no están aquí». 还 hái es «todavía»: 他们还在这里 «siguen aquí». · 💡 La idea de 在: estar dentro de algo. De un sitio: 我在家. De una acción: 我在吃饭 «estoy comiendo». 再 zài, que suena igual, es «otra vez»: 再说一遍. · Tierra 土 bajo los pies: estar en un sitio, bien plantado. Zài cae, como quien se planta: aquí estoy.
 - ❌ 哪儿 nǎr [naɻ˧˩˧] · dónde · _interrogativo_
 - ✅🃏 喜欢 xǐhuan [ɕi˧˩˧ xwan] · gustar · _verbo_ · 喜: un tambor sobre una boca que canta: alegría. · 欢 es ligada: aparece en 喜欢 y en 欢迎 huānyíng «bienvenido». 喜 también en 恭喜 gōngxǐ «¡enhorabuena!» [HSK 7], muy frecuente al hablar.
-- ✅🃏 爱 ài [aɪ˥˩] · amar, querer (a alguien) · _verbo_ · Una mano 爫 que cubre 冖 al amigo 友: amar.
-- ✅🃏 爱好 àihào [aɪ˥˩ xɑʊ˥˩] · afición, hobby · _sustantivo_ · 爱 «amar» + 好 hào «que gusta»: lo que te gusta hacer. Aquí 好 se lee hào, no hǎo.
-- ✅🃏 要 yào [jɑʊ˥˩] · querer (algo); hacer falta · _verbo_ · Unas manos que sujetan a una mujer por la cintura: desear. · El carácter antiguo dibujaba una figura con las manos en la cintura: 要 era «cintura», que después pasó a escribirse 腰 yāo [HSK 4]. · Además de «querer», 要 es «tener que» (我要工作 «tengo que trabajar») y «estar a punto de» (要下雨了 «va a llover»). · Se niega distinto que 有: 不要 «no quiero», 没有 «no tengo». · En 重要 zhòngyào «importante», 要 aporta «esencial»; suelto no tiene ese sentido. Con un nombre también es «necesitar, llevar»: 这要时间 «esto lleva tiempo» (más formal, 这需要时间). · 💡 La idea de 要: algo que empuja hacia su realización. Lo quieres: 我要咖啡. Lo necesitas o debes: 你要小心. Lo vas a hacer: 明天我要去北京. Está a punto: 要下雨了 «va a llover». Frente a 想, que es tenerlo en la cabeza (me apetece), 要 es decidido.
+- ✅🃏 爱 ài [aɪ˥˩] · amar, querer (a alguien) · _verbo_ · Una mano 爫 que cubre 冖 al amigo 友: amar. · 爱 es fuerte: para la pareja o la familia. Para cosas y aficiones, 喜欢: 我喜欢咖啡.
+- ✅🃏 爱好 àihào [aɪ˥˩ xɑʊ˥˩] · afición, hobby · _sustantivo_ · 爱 «amar» + 好 hào «que gusta»: lo que te gusta hacer. Aquí 好 se lee hào, no hǎo. · 爱 «amar» + 好 hào «gustar»: lo que te encanta hacer. Las dos sílabas caen, ài-hào, como dos golpes de entusiasmo.
+- ✅🃏 要 yào [jɑʊ˥˩] · querer (algo); hacer falta · _verbo_ · Unas manos que sujetan a una mujer por la cintura: desear. · El carácter antiguo dibujaba una figura con las manos en la cintura: 要 era «cintura», que después pasó a escribirse 腰 yāo [HSK 4]. · Además de «querer», 要 es «tener que» (我要工作 «tengo que trabajar») y «estar a punto de» (要下雨了 «va a llover»). · Se niega distinto que 有: 不要 «no quiero», 没有 «no tengo». · En 重要 zhòngyào «importante», 要 aporta «esencial»; suelto no tiene ese sentido. · Con un nombre es «necesitar, llevar»: 这要时间 «esto lleva tiempo». · 💡 La idea de 要: algo decidido que empuja a hacerse. Lo quieres: 我要咖啡. Lo debes: 你要小心. Está a punto: 要下雨了. 想 es solo tener ganas.
 - ✅🃏 需要 xūyào [ɕy˥ jɑʊ˥˩] · necesitar · _verbo_ · 需要 es necesitar porque la situación lo impone; 要, querer o hacer falta. 我需要水 «necesito agua»; 我要水 «quiero agua». · 需: una persona bajo la lluvia 雨 que necesita resguardo.
-- ✅🃏 票 piào [pʰjɑʊ˥˩] · billete, entrada · _sustantivo_ · Familia: 车票 chēpiào «billete de tren o autobús», 机票 jīpiào «billete de avión», 门票 ménpiào «entrada» [HSK 1]; 发票 fāpiào «factura» [HSK 4]; 投票 tóupiào «votar» [HSK 6]. En 发票 va 发 fā «emitir» (la factura se emite); en 投票, 投 tóu «lanzar, meter» (el voto se mete en la urna). · Un papel ritual que se quemaba: de ahí «billete»; sus cenizas flotando dan 漂 piāo «flotar», que presta el sonido a 漂亮.
-- ✅🃏 机票 jīpiào [tɕi˥ pʰjɑʊ˥˩] · billete de avión · _sustantivo_ · Al hablar se dice 机票. 飞机票 fēijīpiào «billete de avión» también es correcto, pero suena largo. · 机 jī «máquina» es el mismo de 手机 «móvil» (máquina de mano) y 飞机 fēijī «avión» (máquina que vuela).
+- ✅🃏 票 piào [pʰjɑʊ˥˩] · billete, entrada · _sustantivo_ · Familia: 车票 chēpiào «billete de tren o autobús», 机票 jīpiào «de avión», 门票 ménpiào «entrada». · 发票 fāpiào [HSK 4] es la factura: 发 «emitir». · 投票 tóupiào [HSK 6] es votar: 投 «meter» el voto en la urna. · Un papel ritual que se quemaba: de ahí «billete»; sus cenizas flotando dan 漂 piāo «flotar», que presta el sonido a 漂亮.
+- ✅🃏 机票 jīpiào [tɕi˥ pʰjɑʊ˥˩] · billete de avión · _sustantivo_ · Al hablar se dice 机票. 飞机票 fēijīpiào «billete de avión» también es correcto, pero suena largo. · 机 jī «máquina» es el mismo de 手机 «móvil» (máquina de mano) y 飞机 fēijī «avión» (máquina que vuela). · 机, el de 飞机 «avión», + 票 «billete»: el billete de la máquina que vuela. Jī despega alto y plano; piào cae al aterrizar.
 - ✅🃏 东西 dōngxi [tʊŋ˥ ɕi] · cosa, cosas · _sustantivo_ · Literalmente «este y oeste». 买东西 mǎi dōngxi es «ir de compras». El 西 es el de 西班牙. · 东: el sol 日 saliendo tras un árbol 木, por el este. 西: los pájaros vuelven al nido cuando el sol se pone, por el oeste. · Todo lo que hay entre el este 东 y el oeste 西: las cosas.
-- ✅🃏 大小 dàxiǎo [ta˥˩ ɕjɑʊ˧˩˧] · tamaño · _sustantivo_ · Grande + pequeño = el tamaño. · 大小 es el tamaño de cualquier cosa; la talla de la ropa es otra palabra, 尺码 chǐmǎ, de tienda y fuera de la lista del HSK.
-- ✅🃏 书店 shūdiàn [ʂu˥ tjɛn˥˩] · librería · _sustantivo_
-- ✅🃏 店 diàn [tjɛn˥˩] · tienda, local · _sustantivo_ · 广 es un tejado con una pared, un edificio abierto, y 占 zhàn da el sonido. · Dentro del edificio 广, un espacio ocupado (占 también es «ocupar»): el local.
-- ✅🃏 钱 qián [tɕʰjɛn˧˥] · dinero · _sustantivo_ · 钅 «metal» a la izquierda: el dinero era de metal. · Va sin clasificador cuando es dinero en general (这是钱, 我没有钱); al contar, con 块: 十块钱.
-- ✅🃏 多少 duōshao [twɔ˥ ʂɑʊ] · cuánto, cuántos · _interrogativo_ · Palabra a palabra: 多 «mucho» + 少 «poco»: ¿cuánto?
-- ✅🃏 多少钱 duōshao qián [twɔ˥ ʂɑʊ tɕʰjɛn˧˥] · ¿cuánto cuesta? · _expresión_ · Palabra a palabra: 多少 «cuánto» + 钱 «dinero».
-- ✅🃏 块 kuài [kʰwaɪ˥˩] · yuan (al hablar) · _clasificador_ · 块 es como se dice 元 yuán [HSK 1] al hablar: 十块钱 «diez yuanes».
-- ✅🃏 想要 xiǎngyào [ɕjɑŋ˧˩˧ jɑʊ˥˩] · querer (tener algo), desear · _verbo_ · Entre 想 y 要: 我想要这个 «me gustaría este», más suave que 我要这个 «quiero este, dame este». · 想要 + cosa: quieres conseguirla (我想要这个). 想有, que es 想 + 有, quiere tenerla como parte de tu vida: 我想有一个家 «me gustaría tener una familia».
-- ✅🃏 元 yuán [ɥœn˧˥] · yuan (por escrito) · _clasificador_ · 元 es lo que pone en los precios y en los billetes; al hablar se dice 块: 五元 se lee 五块.
-- ✅🃏 鞋 xié [ɕjɛ˧˥] · zapato, calzado · _sustantivo_ · Lo mismo un zapato que el calzado en general: 我要买鞋 «quiero comprar zapatos». Suena igual que 谢 xiè salvo el tono.
-- ✅🃏 贵 guì [kweɪ˥˩] · caro · _adjetivo_
-- ✅🃏 便宜 piányi [pʰjɛn˧˥ i] · barato · _adjetivo_ · 可以便宜一点吗？ «¿me lo deja un poco más barato?»: así se regatea. Lo contrario es 贵 «caro».
-- ✅🃏 少 shǎo [ʂɑʊ˧˩˧] · poco; menos · _adjetivo_ · Para regatear: 能少一点吗？ «¿puede dejarlo en menos?». Es el 少 de 多少 «cuánto», literalmente «mucho-poco».
+- ✅🃏 大小 dàxiǎo [ta˥˩ ɕjɑʊ˧˩˧] · tamaño · _sustantivo_ · Grande + pequeño = el tamaño. · 大小 es el tamaño de cualquier cosa; la talla de la ropa es otra palabra, 尺码 chǐmǎ, de tienda y fuera de la lista del HSK. · 大 «grande» + 小 «pequeño»: de lo grande a lo pequeño, el tamaño. Dà cae y xiǎo se hunde y sube, como una cinta de medir.
+- ✅🃏 书店 shūdiàn [ʂu˥ tjɛn˥˩] · librería · _sustantivo_ · 书 «libro» + 店 «tienda»: la tienda de libros. Shū, alto y plano como una estantería; diàn cae, como la puerta al cerrarse.
+- ✅🃏 店 diàn [tjɛn˥˩] · tienda, local · _sustantivo_ · 广 es un tejado con una pared, un edificio abierto, y 占 zhàn da el sonido. · Dentro del edificio 广, un espacio ocupado (占 también es «ocupar»): el local. · 店 es el local, y casi siempre va detrás de lo que se vende: 饭店, 书店, 商店.
+- ✅🃏 钱 qián [tɕʰjɛn˧˥] · dinero · _sustantivo_ · 钅 «metal» a la izquierda: el dinero era de metal. · Va sin clasificador cuando es dinero en general (这是钱, 我没有钱); al contar, con 块: 十块钱. · Metal 钅 junto a dos lanzas 戋: monedas de metal que se apilan. Qián sube, como la cifra que crece.
+- ✅🃏 多少 duōshao [twɔ˥ ʂɑʊ] · cuánto, cuántos · _interrogativo_ · Palabra a palabra: 多 «mucho» + 少 «poco»: ¿cuánto? · 多 «mucho» + 少 «poco»: ¿mucho o poco?, ¿cuánto? Duō se queda alto y shao se apaga, átono.
+- ✅🃏 多少钱 duōshao qián [twɔ˥ ʂɑʊ tɕʰjɛn˧˥] · ¿cuánto cuesta? · _expresión_ · Palabra a palabra: 多少 «cuánto» + 钱 «dinero». · «¿Mucho-poco dinero?»: ¿cuánto cuesta? Qián sube al final, como la pregunta.
+- ✅🃏 块 kuài [kʰwaɪ˥˩] · yuan (al hablar) · _clasificador_ · 块 es como se dice 元 yuán [HSK 1] al hablar: 十块钱 «diez yuanes». · Tierra 土 y un pedazo 夬: un terrón, un trozo; luego, una moneda. Kuài cae, como la moneda en el mostrador.
+- ✅🃏 想要 xiǎngyào [ɕjɑŋ˧˩˧ jɑʊ˥˩] · querer (tener algo), desear · _verbo_ · Entre 想 y 要: 我想要这个 «me gustaría este», más suave que 我要这个 «quiero este, dame este». · 想要 + cosa: quieres conseguirla (我想要这个). 想有, que es 想 + 有, quiere tenerla como parte de tu vida: 我想有一个家 «me gustaría tener una familia». · 想 «tener ganas» + 要 «querer»: me apetece tenerlo. Xiǎng se hunde soñando y yào cae, ya decidido.
+- ✅🃏 元 yuán [ɥœn˧˥] · yuan (por escrito) · _clasificador_ · 元 es lo que pone en los precios y en los billetes; al hablar se dice 块: 五元 se lee 五块. · 元: dos rayas 二 sobre dos piernas 儿, como una moneda con patas que se escapa. Yuán sube, como el precio.
+- ✅🃏 鞋 xié [ɕjɛ˧˥] · zapato, calzado · _sustantivo_ · Lo mismo un zapato que el calzado en general: 我要买鞋 «quiero comprar zapatos». Suena igual que 谢 xiè salvo el tono. · Cuero 革 que pisa tierra 土 y más tierra 土: el zapato. Xié sube, como el pie que se levanta al andar.
+- ✅🃏 贵 guì [kweɪ˥˩] · caro · _adjetivo_ · Un cesto lleno sobre una concha 贝, el dinero antiguo: caro. Guì cae de golpe, como la cara al ver el precio. · 太贵了 «¡es carísimo!» y 有点贵 «es un poco caro» son lo que más se oye en una tienda.
+- ✅🃏 便宜 piányi [pʰjɛn˧˥ i] · barato · _adjetivo_ · 可以便宜一点吗？ «¿me lo deja un poco más barato?»: así se regatea. Lo contrario es 贵 «caro». · 便 «cómodo» + 宜 «conveniente»: lo que le viene bien al bolsillo, barato. Pián sube de alegría y yi se apaga, átono.
+- ✅🃏 少 shǎo [ʂɑʊ˧˩˧] · poco; menos · _adjetivo_ · Para regatear: 能少一点吗？ «¿puede dejarlo en menos?». Es el 少 de 多少 «cuánto», literalmente «mucho-poco». · 少 es 小 «pequeño» con un trazo que se escapa por abajo: aún menos. Shǎo se hunde, como lo que va quedando.
 - ✅🃏 卖 mài [maɪ˥˩] · vender · _verbo_ · 卖 es 买 con 十 encima: cuando tienes de más, lo vendes. · 买 mǎi «comprar», tercer tono; 卖 mài «vender», cuarto. 他卖水果 «vende fruta».
-- ✅🃏 一些 yìxiē [i˥˩ ɕjɛ˥] · algunos, un poco de · _número_ · Va delante del nombre: 买一些水果 «comprar algo de fruta».
-- ✅🃏 斤 jīn [tɕin˥] · medio kilo (unidad de peso) · _clasificador_ · 1 公斤 = 2 斤: en el mercado se pesa en 斤. 一斤苹果 es medio kilo de manzanas. · 斤 jīn da el sonido a 近 jìn «cerca»: mismo sonido, otro tono. · 💡 斤 ya es la medida: 一斤苹果, nunca 一个斤苹果. En el mercado, también al revés: 苹果多少钱一斤 «¿a cuánto el 斤 de manzanas?».
+- ✅🃏 一些 yìxiē [i˥˩ ɕjɛ˥] · algunos, un poco de · _número_ · Va delante del nombre: 买一些水果 «comprar algo de fruta». · 一 «uno» + 些 «unos cuantos»: un puñado, algo de. Yì cae y xiē se queda plano.
+- ✅🃏 斤 jīn [tɕin˥] · medio kilo (unidad de peso) · _clasificador_ · 1 公斤 = 2 斤: en el mercado se pesa en 斤. 一斤苹果 es medio kilo de manzanas. · 斤 jīn da el sonido a 近 jìn «cerca»: mismo sonido, otro tono. · 💡 斤 ya es la medida: 一斤苹果, nunca 一个斤苹果. En el mercado, también al revés: 苹果多少钱一斤 «¿a cuánto el 斤 de manzanas?». · Un hacha colgada en la pared del carnicero: con ella corta la carne al peso. Jīn se queda alta y plana, como el fiel de la balanza.
 - ✅🃏 公斤 gōngjīn [kʊŋ˥ tɕin˥] · kilo · _clasificador_ · Palabra a palabra: 公 «oficial» + 斤: el 斤 oficial, el del sistema métrico, que pesa el doble. Es el kilo al hablar; en las etiquetas pone 千克. · 公 gōng, primer tono, suena como un gong chino, y el hanzi tiene forma de gong. · El 公 de 公斤 no es el 恭 de 恭喜 ni el 工 de 工作: los tres son gōng.
-- ✅🃏 商场 shāngchǎng [ʂɑŋ˥ ʈʂʰɑŋ˧˩˧] · centro comercial · _sustantivo_ · Palabra a palabra: 商 «comercio» + 场 «recinto»: el sitio grande de las tiendas. 商店 es una tienda.
-- ✅🃏 全部 quánbù [tɕʰɥœn˧˥ pu˥˩] · todo, la totalidad (de un conjunto) · _número_ · Todos los de un conjunto que se tiene delante: 我全部都要 «me lo llevo todo». 都 refuerza que no falta ninguno.
+- ✅🃏 商场 shāngchǎng [ʂɑŋ˥ ʈʂʰɑŋ˧˩˧] · centro comercial · _sustantivo_ · Palabra a palabra: 商 «comercio» + 场 «recinto»: el sitio grande de las tiendas. 商店 es una tienda. · 商 «comercio» + 场 «recinto»: el recinto de las tiendas. Shāng, alto y plano como una fila de escaparates; chǎng se hunde en la gran plaza.
+- ✅🃏 全部 quánbù [tɕʰɥœn˧˥ pu˥˩] · todo, la totalidad (de un conjunto) · _número_ · Todos los de un conjunto que se tiene delante: 我全部都要 «me lo llevo todo». 都 refuerza que no falta ninguno. · 全: todo el reino 王 bajo un techo 人; 部: cada una de sus partes. Todas las partes, el total. Quán sube y bù cae: de arriba abajo, todo.
 - ✅🃏 克 kè [kʰɤ˥˩] · gramo · _clasificador_ · En recetas, etiquetas y la báscula: 一百克 «cien gramos». 一斤 son 500 克. · Un pesito con patas colgado de un cable: un gramito de algo.
-- ✅🃏 千克 qiānkè [tɕʰjɛn˥ kʰɤ˥˩] · kilo (en etiquetas y textos) · _clasificador_ · Palabra a palabra: 千 «mil» + 克 «gramo»: mil gramos. Se lee en etiquetas y básculas; al hablar se dice 公斤.
-- ✅🃏 两 liǎng [ljɑŋ˧˩˧] · 50 gramos (peso tradicional) · _clasificador_ · Diez 两 hacen un 斤. Ojo: 两斤 es «dos 斤» (un kilo), con 两 como número.
-- ✅🃏 门票 ménpiào [mən˧˥ pʰjɑʊ˥˩] · entrada (a un museo, un parque) · _sustantivo_ · Palabra a palabra: 门 «puerta» + 票 «billete»: el billete para pasar la puerta. Para el avión, 机票. · 门 mén es el mismo de 们 y 问; aquí con su tono y su sentido de «puerta».
-- ✅🃏 付钱 fùqián [fu˥˩ tɕʰjɛn˧˥] · pagar · _verbo_ · Palabra a palabra: 付 «entregar» + 钱 «dinero». 我先付钱 «primero pago». En China casi siempre se paga con el móvil: 扫码.
-- ✅🃏 扫码 sǎomǎ [sɑʊ˧˩˧ ma˧˩˧] · escanear el código (para pagar) · _verbo_ · 刷卡还是扫码？ «¿con tarjeta o con el código?». En China casi todo se paga escaneando un código QR con el móvil.
-- ✅🃏 包 bāo [pɑʊ˥] · bolso, mochila, bolsa · _verbo_
-- ✅🃏 毛 máo [mɑʊ˧˥] · diez céntimos (de yuan), al hablar · _clasificador_ · Al hablar del dinero: 块 «yuan» y 毛 «diez céntimos». 三块五毛 «tres con cincuenta». Escrito, 元 y 角.
-- ✅🃏 够 gòu [koʊ˥˩] · bastar, haber suficiente · _verbo_ · 钱不够 «no llega el dinero», 时间不够 «no da tiempo». 够了！ es «ya basta», y dicho con enfado suena a «¡basta ya!»; para «ya tengo suficiente» en la mesa, 我吃饱了.
+- ✅🃏 千克 qiānkè [tɕʰjɛn˥ kʰɤ˥˩] · kilo (en etiquetas y textos) · _clasificador_ · Palabra a palabra: 千 «mil» + 克 «gramo»: mil gramos. Se lee en etiquetas y básculas; al hablar se dice 公斤. · 千 «mil» + 克 «gramo»: mil gramos, el kilo de las etiquetas. Qiān se queda alto y kè cae, como el peso en la báscula.
+- ✅🃏 两 liǎng [ljɑŋ˧˩˧] · 50 gramos (peso tradicional) · _clasificador_ · Diez 两 hacen un 斤. Ojo: 两斤 es «dos 斤» (un kilo), con 两 como número. · Dos pesas 人 bajo un mismo yugo, en la balanza: cada una, 50 gramos. Liǎng se hunde, como el platillo que baja.
+- ✅🃏 门票 ménpiào [mən˧˥ pʰjɑʊ˥˩] · entrada (a un museo, un parque) · _sustantivo_ · Palabra a palabra: 门 «puerta» + 票 «billete»: el billete para pasar la puerta. Para el avión, 机票. · 门 mén es el mismo de 们 y 问; aquí con su tono y su sentido de «puerta». · 门 «puerta» + 票 «billete»: el billete para pasar la puerta. Mén sube al llegar y piào cae al entrar.
+- ✅🃏 付钱 fùqián [fu˥˩ tɕʰjɛn˧˥] · pagar · _verbo_ · Palabra a palabra: 付 «entregar» + 钱 «dinero». 我先付钱 «primero pago». En China casi siempre se paga con el móvil: 扫码. · 付: una persona 亻 tiende la mano 寸 con el dinero 钱 de metal. Fù cae al entregarlo y qián sube.
+- ✅🃏 扫码 sǎomǎ [sɑʊ˧˩˧ ma˧˩˧] · escanear el código (para pagar) · _verbo_ · 刷卡还是扫码？ «¿con tarjeta o con el código?». En China casi todo se paga escaneando un código QR con el móvil. · 扫: una mano 扌 que barre; 码: el código, con el caballo 马 que le da el sonido. Pasas el móvil por el código como una escoba. Sǎo y mǎ se hunden y suben, como el móvil que baja y se aparta.
+- ✅🃏 包 bāo [pɑʊ˥] · bolso, mochila, bolsa · _verbo_ · 包: algo 巳 envuelto en una tela 勹: un bolso, un paquete. Bāo se queda alto y plano, como el bolso colgado del hombro. · 包 vale para bolso, mochila o bolsa: 我的包在哪里 «¿dónde está mi bolso?».
+- ✅🃏 毛 máo [mɑʊ˧˥] · diez céntimos (de yuan), al hablar · _clasificador_ · Al hablar del dinero: 块 «yuan» y 毛 «diez céntimos». 三块五毛 «tres con cincuenta». Escrito, 元 y 角. · Una pluma 毛 que no pesa nada: la moneda más pequeña, diez céntimos. Máo sube, ligera como la pluma.
+- ✅🃏 够 gòu [koʊ˥˩] · bastar, haber suficiente · _verbo_ · 钱不够 «no llega el dinero», 时间不够 «no da tiempo». 够了！ es «¡ya basta!»; para «ya tengo suficiente» en la mesa, 我吃饱了. · 够: 多 «mucho» y, al lado, 句, que da el sonido: con «mucho» ya hay bastante. Gòu cae seco: ¡basta!
 
 ## Querer, necesitar, gustar, amar
 
@@ -84,10 +84,10 @@ Solo los separa el tono: 买 baja y sube (3.º); 卖 cae (4.º).
 
 1 两 = 50 克; 1 斤 = 10 两 = 500 克; 1 公斤 = 2 斤 = 1000 克 (en las etiquetas, 千克). En el mercado se pesa en 斤.
 
-- 克 kè · el más pequeño: 一百克
-- 两 liǎng · tradicional: 二两面
-- 斤 jīn · el del mercado: 一斤苹果
-- 公斤 gōngjīn · el del sistema métrico: 一公斤
+- 克 kè · 1 g, el más pequeño: 一百克
+- 两 liǎng · 50 g, tradicional: 二两面
+- 斤 jīn · 500 g, el del mercado: 一斤苹果
+- 公斤 gōngjīn · 1 kg, dos 斤: 一公斤
 
 ## 猫 māo y 毛 máo
 
@@ -119,15 +119,15 @@ La misma sílaba y la misma pieza 句 que da el sonido: solo los separa el tono.
 - ✅🃏 我要这个。 · wǒ yào zhè ge · Quiero este. (Me llevo este.)
 - ✅🃏 我想要这个。 · wǒ xiǎngyào zhè ge · Me gustaría este.
 - ✅🃏 你有多少钱？ · nǐ yǒu duōshao qián · ¿Cuánto dinero tienes?
-- ✅🃏 他买了咖啡。 · tā mǎi le kāfēi · Ha comprado café.
-- ✅🃏 他买咖啡了。 · tā mǎi kāfēi le · Ya ha comprado café.
-- ✅🃏 我要买鞋。 · wǒ yào mǎi xié · Quiero comprar zapatos.
+- ✅ 他买了咖啡。 · tā mǎi le kāfēi · Ha comprado café.
+- ✅ 他买咖啡了。 · tā mǎi kāfēi le · Ya ha comprado café.
+- ✅ 我要买鞋。 · wǒ yào mǎi xié · Quiero comprar zapatos.
 - ✅🃏 你要哪个？ · nǐ yào nǎ ge · ¿Cuál quieres?
 - ✅🃏 好贵！ · hǎo guì · ¡Qué caro!
-- ✅🃏 我想有一个家。 · wǒ xiǎng yǒu yí ge jiā · Me gustaría tener una familia.
+- ✅ 我想有一个家。 · wǒ xiǎng yǒu yí ge jiā · Me gustaría tener una familia.
 - ✅🃏 太贵了！ · tài guì le · ¡Es carísimo!
 - ✅🃏 可以便宜一点吗？ · kěyǐ piányi yìdiǎn ma · ¿Me lo deja un poco más barato?
-- ✅🃏 我得买鞋。 · wǒ děi mǎi xié · Tengo que comprar zapatos.
+- ✅ 我得买鞋。 · wǒ děi mǎi xié · Tengo que comprar zapatos.
 - ✅🃏 我要那个。 · wǒ yào nà ge · Quiero ese.
 - ✅🃏 能少一点吗？ · néng shǎo yìdiǎn ma · ¿Puede dejarlo en menos?
 - ✅🃏 太贵了，少一点吧！ · tài guì le shǎo yìdiǎn ba · Es demasiado caro, ¡déjelo en menos!
@@ -136,18 +136,18 @@ La misma sílaba y la misma pieza 句 que da el sonido: solo los separa el tono.
 - ✅🃏 你觉得这个怎么样？ · nǐ juéde zhè ge zěnmeyàng · ¿Qué te parece esto?
 - ✅🃏 这本书二十块左右。 · zhè běn shū èr shí kuài zuǒyòu · Este libro cuesta unos veinte yuanes.
 - ✅🃏 下午我去商店，我想买一些水果。 · xiàwǔ wǒ qù shāngdiàn wǒ xiǎng mǎi yìxiē shuǐguǒ · Esta tarde voy a la tienda: quiero comprar algo de fruta.
-- ✅🃏 他卖水果。 · tā mài shuǐguǒ · Vende fruta.
+- ✅ 他卖水果。 · tā mài shuǐguǒ · Vende fruta.
 - ✅🃏 我想你。 · wǒ xiǎng nǐ · Te echo de menos.
-- ✅🃏 我明天要去中国。 · wǒ míngtiān yào qù Zhōngguó · Mañana me voy a China.
+- ✅ 我明天要去中国。 · wǒ míngtiān yào qù Zhōngguó · Mañana me voy a China.
 - ✅🃏 我喜欢游泳。 · wǒ xǐhuan yóuyǒng · Me gusta nadar.
-- ✅🃏 我很想去中国，但是我觉得我得工作。 · wǒ hěn xiǎng qù Zhōngguó dànshì wǒ juéde wǒ děi gōngzuò · Tengo muchas ganas de ir a China, pero creo que tendré que trabajar.
-- ✅🃏 我以前想买，但是现在不想买了。 · wǒ yǐqián xiǎng mǎi dànshì xiànzài bù xiǎng mǎi le · Antes quería comprarlo, pero ahora ya no.
+- ✅ 我很想去中国，但是我觉得我得工作。 · wǒ hěn xiǎng qù Zhōngguó dànshì wǒ juéde wǒ děi gōngzuò · Tengo muchas ganas de ir a China, pero creo que tendré que trabajar.
+- ✅ 我以前想买，但是现在不想买了。 · wǒ yǐqián xiǎng mǎi dànshì xiànzài bù xiǎng mǎi le · Antes quería comprarlo, pero ahora ya no.
 - ✅🃏 我在想。 · wǒ zài xiǎng · Estoy pensando.
 - ✅🃏 我全部都要。 · wǒ quánbù dōu yào · Me lo llevo todo.
 - ✅🃏 一斤苹果多少钱？ · yì jīn píngguǒ duōshao qián · ¿Cuánto cuesta medio kilo de manzanas?
 - ✅🃏 我要两斤。 · wǒ yào liǎng jīn · Póngame un kilo (dos 斤).
-- ✅🃏 一公斤是两斤。 · yì gōngjīn shì liǎng jīn · Un kilo son dos 斤.
-- ✅🃏 一斤是五百克。 · yì jīn shì wǔ bǎi kè · Un 斤 son quinientos gramos.
+- ✅ 一公斤是两斤。 · yì gōngjīn shì liǎng jīn · Un kilo son dos 斤.
+- ✅ 一斤是五百克。 · yì jīn shì wǔ bǎi kè · Un 斤 son quinientos gramos.
 - ✅🃏 这个有两公斤左右。 · zhè ge yǒu liǎng gōngjīn zuǒyòu · Esto pesa unos dos kilos.
 - ✅🃏 我们去商场吧。 · wǒmen qù shāngchǎng ba · Vamos al centro comercial.
 - ✅🃏 门票多少钱？ · ménpiào duōshao qián · ¿Cuánto cuesta la entrada?
@@ -156,31 +156,31 @@ La misma sílaba y la misma pieza 句 que da el sonido: solo los separa el tono.
 - ✅🃏 我可以试一下吗？ · wǒ kěyǐ shì yíxià ma · ¿Puedo probármelo?
 - ✅🃏 我能试一下吗？ · wǒ néng shì yíxià ma · ¿Puedo probármelo?
 - ✅🃏 这个杯子多少钱？这个杯子三十五元。 · zhè ge bēizi duōshao qián zhè ge bēizi sān shí wǔ yuán · —¿Cuánto cuesta este vaso? —Treinta y cinco yuanes.
-- ✅🃏 这里有两斤左右的苹果。 · zhèlǐ yǒu liǎng jīn zuǒyòu de píngguǒ · Aquí hay unos dos 斤 de manzanas.
-- ✅🃏 我有两斤左右的苹果。 · wǒ yǒu liǎng jīn zuǒyòu de píngguǒ · Tengo unos dos 斤 de manzanas.
+- ✅ 这里有两斤左右的苹果。 · zhèlǐ yǒu liǎng jīn zuǒyòu de píngguǒ · Aquí hay unos dos 斤 de manzanas.
+- ✅ 我有两斤左右的苹果。 · wǒ yǒu liǎng jīn zuǒyòu de píngguǒ · Tengo unos dos 斤 de manzanas.
 - ✅🃏 这里有很多人。 · zhèlǐ yǒu hěn duō rén · Aquí hay mucha gente.
-- ✅🃏 我要三斤苹果。 · wǒ yào sān jīn píngguǒ · Quiero tres 斤 de manzanas (kilo y medio).
+- ✅ 我要三斤苹果。 · wǒ yào sān jīn píngguǒ · Quiero tres 斤 de manzanas (kilo y medio).
 - ✅🃏 我要一斤苹果。 · wǒ yào yì jīn píngguǒ · Quiero medio kilo de manzanas.
 - ✅🃏 苹果多少钱一斤？ · píngguǒ duōshao qián yì jīn · ¿A cuánto está el medio kilo de manzanas?
 - ✅🃏 我先付钱。 · wǒ xiān fùqián · Primero pago.
 - ✅🃏 可以扫码吗？ · kěyǐ sǎomǎ ma · ¿Puedo pagar con el código?
 - ✅🃏 有点贵。 · yǒudiǎn guì · Es un poco caro.
-- ✅🃏 这个贵一点。 · zhè ge guì yìdiǎn · Este es un poco más caro.
-- ✅🃏 我的钱很少。 · wǒ de qián hěn shǎo · Tengo poco dinero.
+- ✅ 这个贵一点。 · zhè ge guì yìdiǎn · Este es un poco más caro.
+- ✅ 我的钱很少。 · wǒ de qián hěn shǎo · Tengo poco dinero.
 - ✅🃏 我想看看别的。 · wǒ xiǎng kànkan biéde · Quiero ver otra cosa.
 - ✅🃏 这个多少钱？十五块。有点贵，可以便宜一点吗？好吧，十二块。 · zhè ge duōshao qián shí wǔ kuài yǒudiǎn guì kěyǐ piányi yìdiǎn ma hǎo ba shí èr kuài · —¿Cuánto cuesta esto? —Quince yuanes. —Es un poco caro, ¿me lo deja más barato? —Vale, doce.
 - ✅🃏 我先付钱。可以扫码吗？可以。 · wǒ xiān fùqián kěyǐ sǎomǎ ma kěyǐ · —Primero pago. ¿Puedo pagar con el código? —Sí.
-- ✅🃏 商店有水吗？ · shāngdiàn yǒu shuǐ ma · ¿Hay agua en la tienda?
+- ✅ 商店有水吗？ · shāngdiàn yǒu shuǐ ma · ¿Hay agua en la tienda?
 - ✅🃏 我来付钱。 · wǒ lái fùqián · Pago yo.
 - ✅🃏 我在哪里可以买机票？ · wǒ zài nǎlǐ kěyǐ mǎi jīpiào · ¿Dónde puedo comprar un billete de avión?
 - ✅🃏 这些多少钱？ · zhèxiē duōshao qián · ¿Cuánto cuestan estos?
 - ✅🃏 我要这个，不要那个。 · wǒ yào zhè ge bú yào nà ge · Quiero este, aquel no.
 - ✅🃏 你要哪个？我要这个，不要那个。这个太贵了，那个便宜一点。 · nǐ yào nǎge wǒ yào zhè ge bú yào nà ge zhè ge tài guì le nà ge piányi yìdiǎn · —¿Cuál quieres? —Este, aquel no. Este es demasiado caro; aquel es un poco más barato.
-- ✅🃏 我去超市买水果。 · wǒ qù chāoshì mǎi shuǐguǒ · Voy al súper a comprar fruta.
-- ✅🃏 这个苹果太贵了，我不想买。 · zhè ge píngguǒ tài guì le wǒ bù xiǎng mǎi · Esta manzana es demasiado cara: no la quiero.
+- ✅ 我去超市买水果。 · wǒ qù chāoshì mǎi shuǐguǒ · Voy al súper a comprar fruta.
+- ✅ 这个苹果太贵了，我不想买。 · zhè ge píngguǒ tài guì le wǒ bù xiǎng mǎi · Esta manzana es demasiado cara: no la quiero.
 - ✅🃏 我的包在哪里？ · wǒ de bāo zài nǎlǐ · ¿Dónde está mi bolso?
-- ✅🃏 恭喜你买到了两公斤你喜欢的苹果！ · gōngxǐ nǐ mǎi dào le liǎng gōngjīn nǐ xǐhuan de píngguǒ · ¡Enhorabuena, has comprado dos kilos de las manzanas que te gustan!
-- ✅🃏 我还没买机票。 · wǒ hái méi mǎi jīpiào · Todavía no he comprado el billete de avión.
+- ✅ 恭喜你买到了两公斤你喜欢的苹果！ · gōngxǐ nǐ mǎi dào le liǎng gōngjīn nǐ xǐhuan de píngguǒ · ¡Enhorabuena, has comprado dos kilos de las manzanas que te gustan!
+- ✅ 我还没买机票。 · wǒ hái méi mǎi jīpiào · Todavía no he comprado el billete de avión.
 - ✅🃏 哪个最便宜？ · nǎge zuì piányi · ¿Cuál es el más barato?
 - ✅🃏 这个是最便宜的吗？ · zhè ge shì zuì piányi de ma · ¿Este es el más barato?
 - ✅🃏 为什么这么贵？ · wèishénme zhème guì · ¿Por qué es tan caro?

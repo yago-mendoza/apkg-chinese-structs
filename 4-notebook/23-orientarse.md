@@ -4,14 +4,14 @@
 
 ## Vocabulario
 
-- ✅🃏 街 jiē [tɕjɛ˥] · calle · _sustantivo_ · Los nombres de calle suelen acabar en 路 (南京路); 街 es la calle en general y la de tiendas: 小吃街 «calle de puestos de comida».
-- ✅🃏 附近 fùjìn [fu˥˩ tɕin˥˩] · cerca, por aquí cerca · _sustantivo_ · Detrás del sitio: 家附近 «cerca de casa», 这里附近有超市吗？ «¿hay un súper por aquí cerca?». · El mismo 近 de 最近 «últimamente»: cerca, en el espacio o en el tiempo.
-- ✅🃏 东 dōng [tʊŋ˥] · este (punto cardinal) · _sustantivo_ · El 东 de 东西 «cosa»: lo de este a oeste, todo lo que hay. Para recordarlo, la forma tradicional 東 parece el sol 日 saliendo detrás de un árbol 木 (en su origen dibujaba un saco atado).
-- ✅🃏 南 nán [nan˧˥] · sur · _adjetivo_ · Suena igual que 男 «hombre» y 难 «difícil»: los tres nán, segundo tono.
-- ✅🃏 北 běi [peɪ˧˩˧] · norte · _sustantivo_ · El 北 de 北京, «la capital del norte»; 南京 es «la capital del sur».
-- ✅🃏 边 biān [pjɛn˥] · lado (detrás de una dirección) · _adverbio_ · Dirección + 边 «lado»: 东边 «al este», 北边 «al norte», 这边 «por aquí». A menudo átono: dōngbian.
-- ✅🃏 中间 zhōngjiān [ʈʂʊŋ˥ tɕjɛn˥] · en medio, entre · _sustantivo_ · A + 和 + B + 中间 «entre A y B»: 超市在银行 [HSK 2] 和医院中间.
-- ✅🃏 地点 dìdiǎn [ti˥˩ tjɛn˧˩˧] · lugar (de una cita, un evento) · _sustantivo_ · Para el sitio de algo que pasa (una reunión, un examen): 时间和地点 «la hora y el lugar». Para «sitio» en general, 地方.
+- ✅🃏 街 jiē [tɕjɛ˥] · calle · _sustantivo_ · Los nombres de calle suelen acabar en 路 (南京路); 街 es la calle en general y la de tiendas: 小吃街 «calle de puestos de comida». · Una calle 行 abierta a los dos lados y, en medio, dos montones de tierra 土: los adoquines. jiē, alto y recto como una calle larga.
+- ✅🃏 附近 fùjìn [fu˥˩ tɕin˥˩] · cerca, por aquí cerca · _sustantivo_ · Detrás del sitio: 家附近 «cerca de casa», 这里附近有超市吗？ «¿hay un súper por aquí cerca?». · El mismo 近 de 最近 «últimamente»: cerca, en el espacio o en el tiempo. · 附 «pegado a» + 近 «cerca»: pegadito, aquí al lado. Los dos tonos caen, fù jìn, como un dedo que señala el suelo de al lado.
+- ✅🃏 东 dōng [tʊŋ˥] · este (punto cardinal) · _sustantivo_ · El 东 de 东西 «cosa»: lo de este a oeste, todo lo que hay. · En la forma tradicional 東, el sol 日 asoma tras un árbol 木: por ahí sale, el este. dōng, alto y claro como el sol al salir.
+- ✅🃏 南 nán [nan˧˥] · sur · _adjetivo_ · Suena igual que 男 «hombre» y 难 «difícil»: los tres nán, segundo tono. · Una casa con una cruz 十 en el tejado y dentro una oveja sin cuernos: en el sur hace tanto calor que hasta los pierde. nán sube, como el calor.
+- ✅🃏 北 běi [peɪ˧˩˧] · norte · _sustantivo_ · El 北 de 北京, «la capital del norte»; 南京 es «la capital del sur». · Dos personas sentadas de espaldas: dan la espalda al frío del norte. běi baja y vuelve a subir, como quien se encoge y se gira.
+- ✅🃏 边 biān [pjɛn˥] · lado (detrás de una dirección) · _adverbio_ · Dirección + 边 «lado»: 东边 «al este», 北边 «al norte», 这边 «por aquí». A menudo átono: dōngbian. · Caminar 辶 con fuerza 力 siguiendo el borde: el lado. biān, alto y plano como la línea del borde.
+- ✅🃏 中间 zhōngjiān [ʈʂʊŋ˥ tɕjɛn˥] · en medio, entre · _sustantivo_ · A + 和 + B + 中间 «entre A y B»: 超市在银行 [HSK 2] 和医院中间. · 中, una flecha que atraviesa el centro, y 间, el hueco entre las hojas de una puerta: justo en medio. Los dos tonos, altos y planos, en equilibrio.
+- ✅🃏 地点 dìdiǎn [ti˥˩ tjɛn˧˩˧] · lugar (de una cita, un evento) · _sustantivo_ · Para el sitio de algo que pasa (una reunión, un examen): 时间和地点 «la hora y el lugar». Para «sitio» en general, 地方. · 地 «suelo» + 点 «punto»: el punto del mapa donde se queda. dì cae al suelo y diǎn se clava en él.
 - ✅🃏 离 lí [li˧˥] · estar a (tal distancia) de · _verbo_ · 离 + lugar + 远 o 近: 离这里远吗？ «¿está lejos de aquí?». · Piensa en una cuerda tendida entre dos sitios: 离 mide lo que hay de uno a otro.
 
 ## 东, 南, 西 y 北
@@ -46,13 +46,13 @@ Solo los separa el tono: se distinguen de oído por cómo sube o baja la voz.
 
 ## Frases
 
-- ✅🃏 我会在家附近喝咖啡。 · wǒ huì zài jiā fùjìn hē kāfēi · Tomaré un café cerca de casa.
-- ✅🃏 上海的街很漂亮。 · Shànghǎi de jiē hěn piàoliang · Las calles de Shanghái son muy bonitas.
-- ✅🃏 北京在中国的北边。 · Běijīng zài Zhōngguó de běi biān · Pekín está en el norte de China.
-- ✅🃏 上海在北京的南边。 · Shànghǎi zài Běijīng de nán biān · Shanghái está al sur de Pekín.
+- ✅ 我会在家附近喝咖啡。 · wǒ huì zài jiā fùjìn hē kāfēi · Tomaré un café cerca de casa.
+- ✅ 上海的街很漂亮。 · Shànghǎi de jiē hěn piàoliang · Las calles de Shanghái son muy bonitas.
+- ✅ 北京在中国的北边。 · Běijīng zài Zhōngguó de běi biān · Pekín está en el norte de China.
+- ✅ 上海在北京的南边。 · Shànghǎi zài Běijīng de nán biān · Shanghái está al sur de Pekín.
 - ✅🃏 超市在东边。 · chāoshì zài dōng biān · El súper está al este.
-- ✅🃏 西班牙在中国的西边。 · Xībānyá zài Zhōngguó de xī biān · España está al oeste de China.
+- ✅ 西班牙在中国的西边。 · Xībānyá zài Zhōngguó de xī biān · España está al oeste de China.
 - ✅🃏 我坐在中间。 · wǒ zuò zài zhōngjiān · Me siento en medio.
-- ✅🃏 我不知道时间和地点。 · wǒ bù zhīdao shíjiān hé dìdiǎn · No sé la hora ni el lugar.
+- ✅ 我不知道时间和地点。 · wǒ bù zhīdao shíjiān hé dìdiǎn · No sé la hora ni el lugar.
 - ✅🃏 离这里远吗？ · lí zhèlǐ yuǎn ma · ¿Está lejos de aquí?
 - ✅🃏 离这里有三公里。 · lí zhèlǐ yǒu sān gōnglǐ · Está a tres kilómetros de aquí.

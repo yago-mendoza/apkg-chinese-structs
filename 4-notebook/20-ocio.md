@@ -4,24 +4,24 @@
 
 ## Vocabulario
 
-- ✅🃏 足球 zúqiú [tsu˧˥ tɕʰjoʊ˧˥] · fútbol · _sustantivo_ · Calco: 足 «pie» + 球 «pelota».
-- ✅🃏 篮球 lánqiú [lan˧˥ tɕʰjoʊ˧˥] · baloncesto · _sustantivo_
-- ✅🃏 打 dǎ [ta˧˩˧] · jugar (a deportes de pelota); golpear · _verbo_ · 打 + deporte de pelota: 打篮球 «jugar al baloncesto». Lleva 扌 «mano». · 打 casi nunca es «pegar»: hace de verbo para muchas acciones de las manos. 打电话 «llamar por teléfono», 打车 «coger un taxi», 打包 «envolver para llevar», 打开 «abrir, encender», 打球 «jugar a la pelota», 打折 «hacer descuento».
-- ✅🃏 电影 diànyǐng [tjɛn˥˩ iŋ˧˩˧] · película · _sustantivo_ · 电 «electricidad» + 影 «sombra, imagen»: sombras eléctricas. El 电 de 电话 y 电脑.
-- ✅🃏 音乐 yīnyuè [in˥ ɥœ˥˩] · música · _sustantivo_
-- ✅🃏 爬山 páshān [pʰa˧˥ ʂan˥] · subir a la montaña, hacer senderismo · _verbo_ · Palabra a palabra: 爬 «trepar» + 山 «montaña». · 巴 bā da el sonido a 爬 pá, a 爸 bà, a 吧 ba y a 芭 bā; en 爬, 爪 «garra» da el sentido: trepar con las manos.
-- ✅🃏 跑步 pǎobù [pʰɑʊ˧˩˧ pu˥˩] · correr (hacer deporte) · _verbo_ · Palabra a palabra: 跑 «correr» + 步 «paso».
-- ✅🃏 跳舞 tiàowǔ [tʰjɑʊ˥˩ u˧˩˧] · bailar · _verbo_ · Palabra a palabra: 跳 «saltar» + 舞 «danza».
-- ✅🃏 吉他 jítā [tɕi˧˥ tʰa˥] · guitarra · _sustantivo_ · Préstamo por el sonido del inglés guitar, como 咖啡 de coffee.
-- ✅🃏 芭蕾 bālěi [pa˥ leɪ˧˩˧] · ballet · _sustantivo_ · Préstamo por el sonido del francés ballet.
-- ✅🃏 游泳 yóuyǒng [joʊ˧˥ jʊŋ˧˩˧] · nadar · _verbo_
-- ✅🃏 唱 chàng [ʈʂʰɑŋ˥˩] · cantar · _verbo_ · Cantar una canción es 唱歌 chànggē; el mismo 唱 que en tus deberes del 13 (chàng, con -ng).
-- ✅🃏 打球 dǎqiú [ta˧˩˧ tɕʰjoʊ˧˥] · jugar a la pelota · _verbo_ · Palabra a palabra: 打 «golpear» + 球 «pelota». Vale para el baloncesto o el tenis; el fútbol es 踢球 tīqiú [HSK 3], «patear la pelota».
-- ✅🃏 唱歌 chànggē [ʈʂʰɑŋ˥˩ kɤ˥] · cantar · _verbo_ · Palabra a palabra: 唱 «cantar» + 歌 «canción». Como 吃饭, lleva su objeto dentro: 唱一首歌 «cantar una canción».
-- ✅🃏 周末 zhōumò [ʈʂoʊ˥ mwɔ˥˩] · fin de semana · _sustantivo_ · 周 «semana» + 末 «final»: el final de la semana.
-- ✅🃏 健身 jiànshēn [tɕjɛn˥˩ ʂən˥] · hacer ejercicio, ir al gimnasio · _verbo_ · 我去健身 «voy al gimnasio». El gimnasio es 健身房 jiànshēnfáng. · 健 «sano, fuerte» + 身 «cuerpo»: poner el cuerpo fuerte.
-- ✅🃏 拍照 pāizhào [pʰaɪ˥ ʈʂɑʊ˥˩] · hacer fotos · _verbo_ · 拍 «dar un golpecito» + 照 «foto»: el clic de la cámara. 照相 zhàoxiàng dice lo mismo.
-- ✅🃏 玩 wán [wan˧˥] · jugar; divertirse, salir por ahí · _verbo_ · No solo jugar: 我们出去玩吧 «salgamos a divertirnos», 去北京玩 «ir a Pekín de viaje», 好玩 «divertido». Y 玩手机 «estar con el móvil». · 王 a la izquierda es 玉 «jade», no «rey»: alguien jugando con piezas de jade. 元 yuán a la derecha da un sonido que ya no se parece.
+- ✅🃏 足球 zúqiú [tsu˧˥ tɕʰjoʊ˧˥] · fútbol · _sustantivo_ · Calco: 足 «pie» + 球 «pelota». · 足 «pie» + 球 «pelota»: la pelota del pie. Los dos tonos suben, como el balón al despejarlo: zúqiú.
+- ✅🃏 篮球 lánqiú [lan˧˥ tɕʰjoʊ˧˥] · baloncesto · _sustantivo_ · 篮 «cesta» + 球 «pelota»: la pelota de la cesta. Los dos tonos suben, como el balón hacia el aro: lánqiú.
+- ✅🃏 打 dǎ [ta˧˩˧] · jugar (a deportes de pelota); golpear · _verbo_ · 打 + deporte de pelota: 打篮球 «jugar al baloncesto». Lleva 扌 «mano». · 打 casi nunca es «pegar»: es el verbo de muchas acciones con las manos. 打电话 «llamar», 打车 «coger un taxi», 打球 «jugar a la pelota». · Una mano 扌 que clava un clavo 丁: golpear. dǎ baja y rebota, como el martillo.
+- ✅🃏 电影 diànyǐng [tjɛn˥˩ iŋ˧˩˧] · película · _sustantivo_ · 电 «electricidad» + 影 «sombra, imagen»: sombras eléctricas. El 电 de 电话 y 电脑. · Sombras 影 hechas de electricidad 电 en la pantalla. diàn cae como un rayo; yǐng se hunde en la butaca.
+- ✅🃏 音乐 yīnyuè [in˥ ɥœ˥˩] · música · _sustantivo_ · 音 «sonido» + 乐 «alegría»: sonidos que alegran. yīn se sostiene como una nota larga; yuè cae, el golpe del tambor. · 乐 se lee yuè en 音乐 y lè en 快乐 «feliz»: la música y la alegría, con el mismo hanzi.
+- ✅🃏 爬山 páshān [pʰa˧˥ ʂan˥] · subir a la montaña, hacer senderismo · _verbo_ · Palabra a palabra: 爬 «trepar» + 山 «montaña». · 巴 bā da el sonido a 爬 pá, a 爸 bà, a 吧 ba y a 芭 bā; en 爬, 爪 «garra» da el sentido: trepar con las manos. · Una garra 爪 que trepa 爬 por la montaña 山. pá sube, como tú por la ladera; shān se queda arriba, en la cima.
+- ✅🃏 跑步 pǎobù [pʰɑʊ˧˩˧ pu˥˩] · correr (hacer deporte) · _verbo_ · Palabra a palabra: 跑 «correr» + 步 «paso». · Pies 足 que corren con la bolsa 包 al hombro, paso 步 a paso. pǎo coge impulso y bù pisa fuerte.
+- ✅🃏 跳舞 tiàowǔ [tʰjɑʊ˥˩ u˧˩˧] · bailar · _verbo_ · Palabra a palabra: 跳 «saltar» + 舞 «danza». · 跳 «saltar» + 舞 «danza»: saltar bailando. tiào cae del salto y wǔ se agacha y vuelve a subir.
+- ✅🃏 吉他 jítā [tɕi˧˥ tʰa˥] · guitarra · _sustantivo_ · Préstamo por el sonido del inglés guitar, como 咖啡 de coffee. · Suena a «guitar»: jí sube por el mástil y tā rasguea, alto y plano.
+- ✅🃏 芭蕾 bālěi [pa˥ leɪ˧˩˧] · ballet · _sustantivo_ · Préstamo por el sonido del francés ballet. · Suena a «ballet»: bā, de puntillas y en lo alto; lěi, la bailarina que se agacha y se levanta.
+- ✅🃏 游泳 yóuyǒng [joʊ˧˥ jʊŋ˧˩˧] · nadar · _verbo_ · Agua 氵 a la izquierda de los dos hanzi: nadar. yóu sube a la superficie y yǒng bucea y vuelve a salir. · Ya es un verbo: 去游泳 «ir a nadar», 我会游泳 «sé nadar».
+- ✅🃏 唱 chàng [ʈʂʰɑŋ˥˩] · cantar · _verbo_ · Cantar una canción es 唱歌 chànggē. Termina en -ng: chàng. · Una boca 口 junto a dos soles 昌 chāng, que le dan el sonido: cantar a pleno pulmón. chàng cae, como una nota fuerte.
+- ✅🃏 打球 dǎqiú [ta˧˩˧ tɕʰjoʊ˧˥] · jugar a la pelota · _verbo_ · Palabra a palabra: 打 «golpear» + 球 «pelota». Vale para el baloncesto o el tenis; el fútbol es 踢球 tīqiú [HSK 3], «patear la pelota». · 打 «golpear» + 球 «pelota». dǎ baja y rebota, qiú sube: el bote de la pelota.
+- ✅🃏 唱歌 chànggē [ʈʂʰɑŋ˥˩ kɤ˥] · cantar · _verbo_ · Palabra a palabra: 唱 «cantar» + 歌 «canción». Como 吃饭, lleva su objeto dentro: 唱一首歌 «cantar una canción». · 唱 «cantar» + 歌 «canción». chàng baja con fuerza y gē sostiene la nota, alta y larga.
+- ✅🃏 周末 zhōumò [ʈʂoʊ˥ mwɔ˥˩] · fin de semana · _sustantivo_ · 周 «semana» + 末 «final»: el final de la semana. · 周 «semana» + 末 «punta»: la punta de la semana. zhōu se alarga como la semana; mò cae, por fin descanso.
+- ✅🃏 健身 jiànshēn [tɕjɛn˥˩ ʂən˥] · hacer ejercicio, ir al gimnasio · _verbo_ · 我去健身 «voy al gimnasio». El gimnasio es 健身房 jiànshēnfáng. · 健 «sano, fuerte» + 身 «cuerpo»: poner el cuerpo fuerte. · 健 «fuerte» + 身 «cuerpo»: poner el cuerpo fuerte. jiàn, la pesa que baja de golpe; shēn, el cuerpo erguido.
+- ✅🃏 拍照 pāizhào [pʰaɪ˥ ʈʂɑʊ˥˩] · hacer fotos · _verbo_ · 拍 «dar un golpecito» + 照 «foto»: el clic de la cámara. 照相 zhàoxiàng dice lo mismo. · Una mano 扌 y un destello blanco 白: el clic. pāi se queda arriba, el dedo en el botón; zhào cae con el flash.
+- ✅🃏 玩 wán [wan˧˥] · jugar; divertirse, salir por ahí · _verbo_ · No solo jugar: 我们出去玩吧 «salgamos a divertirnos», 去北京玩 «ir a Pekín de viaje», 好玩 «divertido». Y 玩手机 «estar con el móvil». · 王 a la izquierda es 玉 «jade», no «rey»: alguien jugando con piezas de jade. 元 yuán a la derecha da un sonido que ya no se parece. · Alguien juega con una pieza de jade 王 entre los dedos; 元 yuán le da el sonido. wán sube, como el ánimo al salir a divertirse.
 - ✅🃏 踢 tī [tʰi˥] · dar una patada; jugar (al fútbol) · _verbo_ · Al fútbol se «da patadas»: 踢足球. Al baloncesto o al tenis se «golpea con la mano»: 打篮球, 打网球. El chino no tiene un «jugar» único para los deportes. · 足 «pie» a la izquierda: con el pie. Por eso 踢足球 y no 打足球.
 - ✅🃏 健身房 jiànshēnfáng [tɕjɛn˥˩ ʂən˥ fɑŋ˧˥] · gimnasio · _sustantivo_ · 健身 «hacer ejercicio» + 房 «sala, cuarto»: el gimnasio. 我去健身房 «voy al gimnasio». · 健 «sano» + 身 «cuerpo» + 房 «sala»: la sala para tener el cuerpo sano.
 
@@ -41,14 +41,14 @@ Las mismas sílabas con los tonos al revés: yǒuyòng «útil», yóuyǒng «na
 
 ## Frases
 
-- ✅🃏 他喜欢打球。 · tā xǐhuan dǎqiú · Le gusta jugar a la pelota.
-- ✅🃏 我喜欢唱歌。 · wǒ xǐhuan chànggē · Me gusta cantar.
-- ✅🃏 我想学游泳。 · wǒ xiǎng xué yóuyǒng · Quiero aprender a nadar.
+- ✅ 他喜欢打球。 · tā xǐhuan dǎqiú · Le gusta jugar a la pelota.
+- ✅ 我喜欢唱歌。 · wǒ xǐhuan chànggē · Me gusta cantar.
+- ✅ 我想学游泳。 · wǒ xiǎng xué yóuyǒng · Quiero aprender a nadar.
 - ✅🃏 你明天有时间吗？我们一起去游泳吧！ · nǐ míngtiān yǒu shíjiān ma wǒmen yìqǐ qù yóuyǒng ba · ¿Tienes tiempo mañana? ¡Vamos a nadar juntos!
 - ✅🃏 我去健身。 · wǒ qù jiànshēn · Voy al gimnasio.
 - ✅🃏 这里可以拍照吗？ · zhèlǐ kěyǐ pāizhào ma · ¿Se pueden hacer fotos aquí?
 - ✅🃏 我们出去玩吧。 · wǒmen chūqu wán ba · Salgamos a divertirnos.
 - ✅🃏 我喜欢踢足球。 · wǒ xǐhuan tī zúqiú · Me gusta jugar al fútbol.
 - ✅🃏 我常常去健身房。 · wǒ chángcháng qù jiànshēnfáng · Voy a menudo al gimnasio.
-- ✅🃏 我今天下午要去游泳。 · wǒ jīntiān xiàwǔ yào qù yóuyǒng · Esta tarde voy a ir a nadar.
+- ✅ 我今天下午要去游泳。 · wǒ jīntiān xiàwǔ yào qù yóuyǒng · Esta tarde voy a ir a nadar.
 - ✅🃏 我们去打篮球吧。 · wǒmen qù dǎ lánqiú ba · Vamos a jugar al baloncesto.
