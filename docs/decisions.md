@@ -616,3 +616,13 @@ YAGO, al repasar las tarjetas del lote: «me gustaría que todo en la Anki card 
 - **La marca de las mnemotecnias.** A petición suya, cada panel de mnemotecnia lleva de marca de agua su dibujo pasado a vector (`docs/assets/mnemonic-mark.svg`, el mismo archivo para la web), dentro del CSS para que funcione sin conexión.
 
 Vive en: `docs/design.md` («Tarjetas», «Comentarios», «Arreglo fuera de lote»), `anki.py` (`notebook_links`, `cmd_ship`, `mnemonic_mark_css`), `settings/pipeline.json`.
+
+### 2026-12-02 · Su mnemotecnia en verde, la marca más grande y las escenas en tres idiomas
+
+Arreglo fuera de lote, pedido por el dueño del mazo.
+
+- **Su mnemotecnia, en verde como en la web** (`provenance-mark`). En la web sus mnemotecnias salen en un panel verde más hondo y en la tarjeta salían en dorado; ahora la tarjeta hace lo mismo que la web (los colores `--mine-wash` y `--mine-line` del cuaderno, en los dos temas). Sustituye a «Lo suyo en dorado» del 2026-12-01; «tuya» y lo del agente sin marca siguen igual, y las demás mnemotecnias, con su verde a trazos.
+- **La marca de las mnemotecnias, más grande y saliéndose del panel** («aunque quede overflowing»). De 88 a 140 px, en la esquina de abajo a la derecha y sin que el panel la corte; `.box` aísla las capas para que quede debajo de todo texto, y a la derecha no sale más que el margen de la tarjeta, para que el móvil no se desplace de lado. Sigue siendo un solo dibujo en el CSS: la exportación lleva el CSS de las tarjetas y una copia de más ya pesó en el registro de estudio de la web.
+- **Los títulos de escena de las conversaciones, en inglés y en chino** (`scene_en`, `scene_zh`; en la exportación, `sceneEn` y `sceneZh`), para que la web los ponga en el idioma de su interfaz. `check` da error si falta alguno.
+
+Vive en: `docs/design.md` («Comentarios», «Conversaciones», «Garantías»), `docs/norms.md`, `settings/pipeline.json`, `anki.py` (`mnemonic_mark_css`, `validate_conversations`, `export_conversations`), `3-data/conversations/`.

@@ -237,6 +237,14 @@ def validate_conversations(convs, require_audio=True):
             if not (sp or {}).get("voice"):
                 errors.append(f"conversations/{name}: la persona «{k}» no tiene `voice`")
         for n, x in enumerate(c.get("lines", []), 1):
+            if x.get("scene"):
+                # El título de escena, en los tres idiomas de la web: `scene` (español), `scene_en` y `scene_zh`.
+                if not str(x.get("scene_en") or "").strip() or han_only(str(x.get("scene_en"))):
+                    errors.append(f"conversations/{name}, línea {n}: la escena «{x['scene']}» no tiene `scene_en` "
+                                  "(su título en inglés, sin hanzi)")
+                if not han_only(str(x.get("scene_zh") or "")):
+                    errors.append(f"conversations/{name}, línea {n}: la escena «{x['scene']}» no tiene `scene_zh` "
+                                  "(su título en chino)")
             if x.get("scene") or x.get("stage"):
                 continue
             if x.get("who") not in speakers:
@@ -258,7 +266,8 @@ def validate_conversations(convs, require_audio=True):
 
 
 def export_conversations(convs):
-    """Para la web: cada conversación con sus personas, y cada frase con su audio (ruta en el repo)."""
+    """Para la web: cada conversación con sus personas, y cada frase con su audio (ruta en el repo). Un título de
+    escena lleva `scene` (español) y, para la web en otro idioma, `sceneEn` y `sceneZh`."""
     manifest = load_conv_manifest()
     out = []
     for c in convs:
@@ -268,6 +277,10 @@ def export_conversations(convs):
             if x.get("who"):
                 item = manifest.get(conv_key(speakers[x["who"]]["voice"], x["hanzi"]))
                 x = x | {"audio": (MEDIA / item["file"]).relative_to(ROOT).as_posix() if item else None}
+            if x.get("scene"):
+                x = {k: v for k, v in x.items() if k not in ("scene_en", "scene_zh")} | (
+                    {"sceneEn": x["scene_en"]} if x.get("scene_en") else {}) | (
+                    {"sceneZh": x["scene_zh"]} if x.get("scene_zh") else {})
             lines.append(x)
         out.append({"id": c["id"], "title": c.get("title") or {}, "speakers": speakers, "lines": lines})
     return out
@@ -1409,7 +1422,8 @@ def by_mark(by):
 
 
 def mnemonic_kind(c):
-    """La clase del panel de una mnemotecnia: la suya, dorada (`note--mine`); la del agente, la de siempre."""
+    """La clase del panel de una mnemotecnia: la suya, en su panel verde hondo (`note--mine`); la del agente, la de
+    siempre."""
     return "mnemonic mine" if c.get("by") == "yago" else "mnemonic"
 
 
@@ -3905,18 +3919,19 @@ hr#answer { border: 0; border-top: 1px solid var(--line); max-width: 30em; margi
 .ch-memory { flex-basis: 100%; font-size: 14px; font-style: italic; color: var(--muted); }
 .ch-also { flex-basis: 100%; font-size: 13px; color: var(--muted); }
 .note--example { text-align: center; }
-/* Mnemotecnias en verde; las suyas (`by: yago`), en un panel dorado con «tuya» (2026-12-01, como en el cuaderno). */
+/* Mnemotecnias en verde; las suyas (`by: yago`), en un panel de un verde más hondo, de la misma familia, con «tuya»
+   (2026-12-02, como en la web: `--mine-wash` y `--mine-line` del cuaderno). */
 .note--mnemonic { border: 1px dashed rgba(47,138,78,.45); background: rgba(47,138,78,.075); }
 .note--mnemonic h4 { color: #2f8a4e; }
 .nightMode .note--mnemonic, .night_mode .note--mnemonic { border-color: rgba(92,194,122,.4); background: rgba(92,194,122,.075); }
 .nightMode .note--mnemonic h4, .night_mode .note--mnemonic h4 { color: #5cc27a; }
-.note--mnemonic.note--mine { border: 0; border-radius: 6px; padding: .45rem .6rem; background: #fbf1d8;
-        box-shadow: inset 0 0 0 1px rgba(176,134,40,.4); }
-.note--mine h4, .note--mine .by, .ch-memory--mine .by { color: #8a6514; opacity: 1; }
-.nightMode .note--mnemonic.note--mine, .night_mode .note--mnemonic.note--mine { background: rgba(220,182,98,.09);
-        box-shadow: inset 0 0 0 1px rgba(220,182,98,.34); }
+.note--mnemonic.note--mine { border: 0; border-radius: 6px; padding: .45rem .6rem; background: rgba(47,138,78,.13);
+        box-shadow: inset 0 0 0 1px rgba(47,138,78,.4); }
+.note--mine h4, .note--mine .by, .ch-memory--mine .by { color: #2f8a4e; opacity: 1; }
+.nightMode .note--mnemonic.note--mine, .night_mode .note--mnemonic.note--mine { background: rgba(92,194,122,.1);
+        box-shadow: inset 0 0 0 1px rgba(92,194,122,.34); }
 .nightMode .note--mine h4, .night_mode .note--mine h4, .nightMode .note--mine .by, .night_mode .note--mine .by,
-.nightMode .ch-memory--mine .by, .night_mode .ch-memory--mine .by { color: #dcb662; }
+.nightMode .ch-memory--mine .by, .night_mode .ch-memory--mine .by { color: #5cc27a; }
 .timeline { margin: 8px 0 2px; }
 .tl-row { position: relative; height: 42px; }
 .tl-bar { position: absolute; top: 2px; height: 18px; line-height: 18px; border-radius: 9px; font-size: 13px; text-align: center; background: rgba(127,127,127,.18); white-space: nowrap; overflow: hidden; }
@@ -4045,19 +4060,20 @@ a.nb:active { text-decoration: underline; background: rgba(127,127,127,.14); bor
 """
 
 # La marca de las mnemotecnias (docs/assets/mnemonic-mark.svg, el dibujo del dueño pasado a vector): de
-# marca de agua en cada panel de mnemotecnia, grande, abajo a la derecha, cortada por el borde, girada y casi
-# transparente, en el color del panel. Va dentro del CSS como data URI: funciona sin conexión y sin archivo de medios
-# en todos los Anki. Una sola copia del dibujo, de máscara (`mask-image`, con su `-webkit-` para AnkiMobile y
-# AnkiDroid) sobre un `::after` del panel, y el color y la opacidad por tema y tipo: cada tarjeta lleva el CSS de su
-# nota, así que cuatro copias pesaban cuatro veces en cada una (y la variable evita una segunda para `-webkit-`).
+# marca de agua en cada panel de mnemotecnia, grande, en la esquina de abajo a la derecha y saliéndose de ella (el
+# dueño, 2026-12-02: «más grande, aunque quede overflowing»), girada y casi transparente, en verde. Va dentro del CSS
+# como data URI: funciona sin conexión y sin archivo de medios en todos los Anki. Una sola copia del dibujo, de máscara
+# (`mask-image`, con su `-webkit-` para AnkiMobile y AnkiDroid) sobre un `::after` del panel, y el color y la opacidad
+# por tema: cada tarjeta lleva el CSS de su nota, así que cada copia pesaba en cada una (y la variable evita una
+# segunda para `-webkit-`). El panel no la corta: `.box` aísla las capas y la marca queda debajo de todo lo de dentro
+# (los fondos de los paneles son translúcidos, así que se ve a través, y ningún texto queda debajo de ella). A la
+# derecha sale menos que el margen de la tarjeta (`.card`, 8px), para que el móvil no gane desplazamiento lateral.
 MNEMONIC_MARK = ROOT / "docs" / "assets" / "mnemonic-mark.svg"
-MNEMONIC_MARK_WIDTH = 88                      # px; abajo a la derecha, cortada: right -6px, bottom -22px
-MNEMONIC_MARK_LOOK = {   # selector del panel → (color, opacidad)
-    ".note.note--mnemonic.note--mnemonic": ("#2f8a4e", .07),
-    ".note.note--mnemonic.note--mine.note--mine": ("#8a6514", .07),
-    ".nightMode .note.note--mnemonic.note--mnemonic, .night_mode .note.note--mnemonic.note--mnemonic": ("#5cc27a", .09),
-    ".nightMode .note.note--mnemonic.note--mine.note--mine, .night_mode .note.note--mnemonic.note--mine.note--mine":
-        ("#dcb662", .09),
+MNEMONIC_MARK_WIDTH = 140                     # px (antes 88, cortada); sale por abajo y un poco por la derecha
+MNEMONIC_MARK_OFFSET = (-6, -44)              # (right, bottom) en px: lo que se sale del panel
+MNEMONIC_MARK_LOOK = {   # selector del panel → (color, opacidad); la suya y las demás, el mismo verde
+    ".note.note--mnemonic.note--mnemonic": ("#2f8a4e", .08),
+    ".nightMode .note.note--mnemonic.note--mnemonic, .night_mode .note.note--mnemonic.note--mnemonic": ("#5cc27a", .1),
 }
 
 
@@ -4073,12 +4089,13 @@ def mnemonic_mark_css():
     svg = re.sub(r"(<svg[^>]*>)", rf'\1<g transform="rotate(-12 {x + w / 2:g} {y + h / 2:g})">', svg,
                  count=1).replace("</svg>", "</g></svg>").replace("currentColor", "#000")
     uri = "url('data:image/svg+xml," + urllib.parse.quote(svg, safe=" =:/\"-.,") + "')"
-    width = MNEMONIC_MARK_WIDTH
+    width, (right, bottom) = MNEMONIC_MARK_WIDTH, MNEMONIC_MARK_OFFSET
     first = next(iter(MNEMONIC_MARK_LOOK))
     pseudo = lambda sel: ", ".join(f"{one.strip()}::after" for one in sel.split(","))
-    out = (f"{first} {{ position: relative; isolation: isolate; overflow: hidden; }}\n"
+    out = (".box { isolation: isolate; }\n"
+           f"{first} {{ position: relative; }}\n"
            f'{pseudo(first)} {{ content: ""; position: absolute; z-index: -1; pointer-events: none; '
-           f"right: -6px; bottom: -22px; width: {width}px; height: {width * vh / vw:.1f}px; "
+           f"right: {right}px; bottom: {bottom}px; width: {width}px; height: {width * vh / vw:.1f}px; "
            f"--mnemonic-mark: {uri}; -webkit-mask-image: var(--mnemonic-mark); mask-image: var(--mnemonic-mark); "
            "-webkit-mask-repeat: no-repeat; mask-repeat: no-repeat; -webkit-mask-size: 100% 100%; mask-size: 100% 100%; }\n")
     return out + "".join(f"{pseudo(sel)} {{ background-color: {c}; opacity: {a}; }}\n"

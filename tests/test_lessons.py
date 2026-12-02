@@ -208,7 +208,7 @@ class Panels(LessonsCase):
         self.assertNotIn("by--agent", shape)
         self.assertIn("Para recordar el significado · 马", meaning)
         self.assertIn('<span class="by by--yago">tuya</span>', meaning)
-        self.assertIn('class="note note--mnemonic note--mine"', meaning)   # la suya, en su panel dorado
+        self.assertIn('class="note note--mnemonic note--mine"', meaning)   # la suya, en su panel verde hondo
 
     def test_no_museum_link_without_mnemonic(self):
         # Desde la revisión general (2026-12-01) todo carácter tiene su imagen: se le quita a 猫 para la prueba.

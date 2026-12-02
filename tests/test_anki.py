@@ -1271,12 +1271,19 @@ class SoundsAlikeSeen(unittest.TestCase):
             self.assertEqual(sum("suenan igual" in w for w in warnings), n)
 
 
-class MineInGold(unittest.TestCase):
+class MineInGreen(unittest.TestCase):
     def test_marks_and_export(self):
         self.assertEqual(anki.by_mark("agent"), "")
         self.assertIn("tuya", anki.by_mark("yago"))
         self.assertEqual(anki.mnemonic_kind({"by": "yago"}), "mnemonic mine")
         self.assertIn(".note--mnemonic.note--mine", anki.CSS)
+        # La suya, en verde como en la web (2026-12-02), en los dos temas; ya no en dorado.
+        mine = anki.CSS[anki.CSS.index(".note--mnemonic.note--mine {"):]
+        mine = mine[:mine.index(".timeline")]
+        self.assertIn("rgba(47,138,78", mine)
+        self.assertIn("rgba(92,194,122", mine)
+        self.assertNotIn("#8a6514", mine)
+        self.assertNotIn("220,182,98", mine)
         self.assertIn(".note--lesson {", anki.CSS)
         entries, _, _ = anki.load()
         mine = [c for e in entries for c in e.get("comments", [])
@@ -1938,7 +1945,7 @@ class Conversations(unittest.TestCase):
     def conv(self, **kw):
         c = {"_file": "cena.yaml", "id": "cena", "title": {"es": "Cena"},
              "speakers": {"me": {"voice": "zh-CN-YunyangNeural"}, "w": {"voice": "zh-CN-XiaoxiaoNeural"}},
-             "lines": [{"scene": "Pedir"},
+             "lines": [{"scene": "Pedir", "scene_en": "Ordering", "scene_zh": "点菜"},
                        {"who": "me", "hanzi": "好的！", "pinyin": "Hǎo de!", "es": "¡Vale!"},
                        {"who": "w", "hanzi": "好的！", "pinyin": "Hǎo de!", "es": "¡Vale!"},
                        {"stage": "pasa un rato"}]}
@@ -1959,6 +1966,12 @@ class Conversations(unittest.TestCase):
         self.assertIn("no tiene `voice`", errors)
         self.assertIn("«x» no está en `speakers`", errors)
 
+    def test_scene_needs_english_and_chinese(self):
+        c = self.conv(lines=[{"scene": "Pedir", "scene_en": "点菜"}] + self.conv()["lines"][1:])
+        errors = " | ".join(anki.validate_conversations([c], require_audio=False))
+        self.assertIn("no tiene `scene_en`", errors)                 # con hanzi no vale de inglés
+        self.assertIn("no tiene `scene_zh`", errors)
+
     def test_export_keeps_scenes_and_points_each_line_to_its_voice(self):
         manifest = {"zh-CN-XiaoxiaoNeural|好的！": {"file": "acs_w.mp3"}}
         with mock.patch.object(anki, "load_conv_manifest", return_value=manifest):
@@ -1967,6 +1980,8 @@ class Conversations(unittest.TestCase):
         self.assertIsNone(out["lines"][1]["audio"])
         self.assertTrue(out["lines"][2]["audio"].endswith("3-data/audio/acs_w.mp3"))
         self.assertNotIn("_file", out)
+        # El título de escena, en los tres idiomas, con las claves que lee la web.
+        self.assertEqual(out["lines"][0], {"scene": "Pedir", "sceneEn": "Ordering", "sceneZh": "点菜"})
 
 
 class NuanceLines(unittest.TestCase):
@@ -2062,4 +2077,12 @@ class NotebookLinks(unittest.TestCase):
         # La marca de las mnemotecnias: un solo dibujo, de máscara, con su `-webkit-` para los Anki del móvil.
         self.assertEqual(anki.CSS.count("data:image/svg+xml"), 1)
         self.assertIn("-webkit-mask-image: var(--mnemonic-mark)", anki.CSS)
+        # Grande y saliéndose de la esquina del panel (2026-12-02): el panel no la corta, `.box` aísla las capas para
+        # que quede detrás del texto, y a la derecha no sale más que el margen de la tarjeta (sin scroll lateral).
+        mark = anki.mnemonic_mark_css()
+        self.assertGreaterEqual(anki.MNEMONIC_MARK_WIDTH, 130)
+        self.assertNotIn("overflow: hidden", mark)
+        self.assertIn(".box { isolation: isolate; }", mark)
+        self.assertIn("z-index: -1", mark)
+        self.assertGreater(anki.MNEMONIC_MARK_OFFSET[0], -8)
 

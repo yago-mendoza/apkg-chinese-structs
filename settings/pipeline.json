@@ -1256,12 +1256,12 @@
    "id": "provenance-mark",
    "group": "back",
    "title": "Quién lo escribió, a la vista",
-   "explain": "Lo que sale de tus apuntes lleva «tuya» en pequeño en el título del panel, y tu mnemotecnia va en un panel dorado; lo del agente va sin marca. Todo comentario guarda quién lo escribió.",
+   "explain": "Lo que sale de tus apuntes lleva «tuya» en pequeño en el título del panel, y tu mnemotecnia va en un panel verde más hondo, como en la web; lo del agente va sin marca. Todo comentario guarda quién lo escribió.",
    "type": "toggle",
    "default": true,
    "value": true,
    "promptFragment": {
-    "true": "Todo comentario nuevo lleva `by: yago` si sale de los apuntes del que aprende (lo que lleva `original`, lo de clase, sus pistas de sonido, lo copiado tal cual) y `by: agent` si lo escribe el agente; toda `memory` de hanzi.yaml, `memory_by`. En la tarjeta, «tuya» en lo suyo y su mnemotecnia en dorado; lo del agente, sin marca. Su mnemotecnia lleva además `text_en`, su versión en inglés.",
+    "true": "Todo comentario nuevo lleva `by: yago` si sale de los apuntes del que aprende (lo que lleva `original`, lo de clase, sus pistas de sonido, lo copiado tal cual) y `by: agent` si lo escribe el agente; toda `memory` de hanzi.yaml, `memory_by`. En la tarjeta, «tuya» en lo suyo y su mnemotecnia en un panel verde más hondo (como en la web); lo del agente, sin marca. Su mnemotecnia lleva además `text_en`, su versión en inglés.",
     "false": "Los comentarios llevan `by`, pero las tarjetas no lo muestran."
    },
    "enforcedBy": "comment_provenance_problems (error en check), by_mark, mnemonic_kind, public_notes",
