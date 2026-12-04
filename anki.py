@@ -1394,16 +1394,22 @@ def lesson_book_order(data, lv):
 
 
 _LESSON_CACHE = {}
+# Unidades que no salen en el panel «Lección» del reverso (`lesson-panel`, 2026-12-04): la de los sonidos habla del
+# tono y de las sílabas en general, y casando por las sílabas de una palabra tapaba la lección que de verdad la explica.
+# Sigue en la web, en el libro.
+LESSON_PANEL_SKIP_UNITS = {"u.sounds"}
 
 
 def card_lesson(ex, eby, sby=None):
     """La lección de una tarjeta, una sola (la más concreta; a igualdad, la que el libro pone antes), o None. Para el
-    panel «Lección» del reverso. Se calcula una vez por diccionario de entradas."""
+    panel «Lección» del reverso; las unidades de LESSON_PANEL_SKIP_UNITS no cuentan. Se calcula una vez por
+    diccionario de entradas."""
     ctx = _LESSON_CACHE.get(id(eby))
     if not ctx or ctx[0] is not eby:
         data = load_lessons()
         lv = lesson_levels(data["lessons"], eby, sby or {}, hsk_levels())
-        ctx = (eby, [(les, lesson_sets(les, eby)) for les in data["lessons"]], lesson_book_order(data, lv))
+        ctx = (eby, [(les, lesson_sets(les, eby)) for les in data["lessons"]
+                     if les.get("unit") not in LESSON_PANEL_SKIP_UNITS], lesson_book_order(data, lv))
         _LESSON_CACHE.clear()
         _LESSON_CACHE[id(eby)] = ctx
     _, lessons, book = ctx

@@ -186,6 +186,19 @@ class Panels(LessonsCase):
         # El calco comparte estructura con la primera y nada con la segunda: la primera.
         self.assertIn("leccion=l.adjective-is-verb", self.fields("x.calque.hen-adj"))
 
+    def test_sounds_unit_never_takes_the_panel(self):
+        # 2026-12-04: la unidad de los sonidos no sale en el reverso; gana la siguiente lección que case.
+        self.data["units"].insert(0, {"id": "u.sounds", "title": bi("Sonidos", "Sounds"), "one_line": bi("Tonos.", "Tones."),
+                                      "intro": bi("El oído.", "The ear."),
+                                      "sections": [{"id": "u.sounds.syllable", "title": bi("La sílaba", "The syllable"),
+                                                    "one_line": bi("Su tono.", "Its tone.")}]})
+        self.data["lessons"].append({"id": "l.tone-of-hen", "unit": "u.sounds", "section": "u.sounds.syllable",
+                                     "order": 1, "title": bi("El tono de 很", "The tone of 很"),
+                                     "one_line": bi("Baja y sube.", "Dips and rises."), "body": bi(["很."], ["很."]),
+                                     "key": ["w.hen"], "cards": ["x.read.hen"], "examples": ["s.ta-hen-gao"]})
+        self.assertIn("leccion=l.adjective-is-verb", self.fields("x.read.hen"))
+        self.assertNotIn("l.tone-of-hen", self.fields("x.read.hen"))
+
     def test_panel_shows_only_the_lesson_title_and_idea(self):
         # Nada personal: el panel no lleva más que el título, la idea y el enlace (ni ids internos, ni el cuerpo).
         notes = self.fields("x.read.hen")

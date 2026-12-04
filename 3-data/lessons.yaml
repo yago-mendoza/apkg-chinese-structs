@@ -176,11 +176,11 @@ units:
     en: 'The verb never changes form: time words and a few aspect particles say when.'
   intro:
     es: 'Aquí está la idea que más cuesta: 了, 过 y 在 dicen cómo está la acción respecto a ahora, sin fijar si es ayer o mañana:
-      cumplida, vivida alguna vez, en marcha o a punto. Primero el aspecto; luego lo que no pasó; luego los adverbios que
-      miran atrás y adelante (再, 又, 还, 就, 才); y al final cómo ordenar dos acciones.'
+      cumplida, vivida alguna vez, en marcha o a punto. Primero lo que ya pasó; luego lo que está pasando; y al final lo que
+      no pasó.'
     en: 'Here is the hardest idea: 了, 过 and 在 show how an action stands relative to now, without fixing yesterday or tomorrow:
-      completed, experienced once, in progress or about to happen. First aspect; then what did not happen; then the adverbs
-      that look back and forward (再, 又, 还, 就, 才); and finally how to order two actions.'
+      completed, experienced once, in progress or about to happen. First what has happened; then what is happening; and
+      finally what did not happen.'
   sections:
   - id: u.time.done
     title:
@@ -203,13 +203,33 @@ units:
     one_line:
       es: 没 y 还没 frente a 了 y 已经.
       en: 没 and 还没 compared with 了 and 已经.
-  - id: u.time.adverbs
+- id: u.when
+  title:
+    es: Otra vez, todavía, enseguida, primero
+    en: Again, still, right away, first
+  one_line:
+    es: Unos pocos adverbios delante del verbo dicen si algo se repite, sigue, llega pronto o tarde, y qué va antes.
+    en: A few adverbs before the verb say whether something repeats, still holds, comes early or late, and what goes first.
+  intro:
+    es: 'Con el aspecto claro, faltan los adverbios que miran atrás y adelante: 再 y 又 para otra vez, 还 para lo que sigue,
+      就 y 才 para pronto o tarde, y 先…再 para ordenar dos acciones. Van siempre delante del verbo.'
+    en: 'With aspect in place, what is left are the adverbs that look back and forward: 再 and 又 for again, 还 for what still
+      holds, 就 and 才 for early or late, and 先…再 to order two actions. They always go before the verb.'
+  sections:
+  - id: u.when.again
     title:
-      es: Otra vez, todavía, enseguida, primero
-      en: Again, still, right away, first
+      es: Otra vez y todavía
+      en: Again and still
     one_line:
-      es: Adverbios que miran hacia atrás o hacia delante, y el orden de dos acciones.
-      en: Adverbs that look backward or forward, and the order of two actions.
+      es: 再 y 又 repiten, hacia delante o hacia atrás; 还 dice que algo sigue.
+      en: 再 and 又 repeat, forward or backward; 还 says something still holds.
+  - id: u.when.order
+    title:
+      es: Pronto, tarde y primero
+      en: Early, late and first
+    one_line:
+      es: 就 y 才 miden si llegó pronto o tarde; 先…再, qué va antes.
+      en: 就 and 才 measure whether it came early or late; 先…再, what goes first.
 - id: u.de
   title:
     es: '的, 得 y 地: unir piezas'
@@ -274,38 +294,30 @@ units:
     en: A second verb after the first says where the action is heading or whether it was achieved.
   intro:
     es: 'Donde otras lenguas usan prefijos o un verbo distinto (entrar, salir, oír, entender), el chino pega dos verbos: 进
-      + 来, 听 + 见, 听 + 懂. Esta unidad también recoge los verbos que ya traen su objeto y las formas de suavizar una acción.'
+      + 来, 听 + 见, 听 + 懂.'
     en: 'Where other languages use prefixes or a different verb (enter, leave, hear, understand), Chinese sticks two verbs
-      together: 进 + 来, 听 + 见, 听 + 懂. This unit also covers verbs that already carry their object and ways to soften an action.'
+      together: 进 + 来, 听 + 见, 听 + 懂.'
   sections:
   - id: u.motion.direction
     title:
-      es: Hacia dónde
-      en: Which way
+      es: Hacia dónde y si se consigue
+      en: Which way, and whether it works
     one_line:
-      es: 来 y 去 según quien habla, y los verbos de ir, volver y llegar.
-      en: 来 and 去 depending on the speaker, and the verbs for going, returning and arriving.
-  - id: u.motion.verb
-    title:
-      es: El verbo y lo que le sigue
-      en: The verb and what follows it
-    one_line:
-      es: Si se consigue, qué objeto lleva ya y cómo se suaviza.
-      en: Whether it succeeds, which object it already carries, and how to soften it.
+      es: 来 y 去 según quien habla, los verbos de ir, volver y llegar, y el segundo verbo que dice si se consiguió.
+      en: 来 and 去 depending on the speaker, the verbs for going, returning and arriving, and the second verb that says
+        whether it worked.
 - id: u.link
   title:
-    es: Enlazar ideas y hablar con tacto
-    en: Linking ideas and speaking tactfully
+    es: Enlazar ideas
+    en: Linking ideas
   one_line:
-    es: Para unir frases se dicen las dos piezas del enlace; al final, una partícula pone el tono.
-    en: To join sentences, both pieces of the link are said; at the end, a particle sets the tone.
+    es: 'Cada unión tiene su palabra: 和 solo une nombres, y para unir frases se dicen las dos piezas del enlace.'
+    en: 'Each link has its own word: 和 only joins nouns, and to join sentences both pieces of the link are said.'
   intro:
-    es: 'Primero cómo se unen las palabras y las frases: 和 solo une nombres, y los enlaces de causa o de contraste van en
-      dos piezas. Después, lo que no aparece en el diccionario y cambia cómo suena una frase: 吧, 啊, 请, las respuestas hechas
-      y cómo dirigirse a la gente.'
-    en: 'First how words and sentences are joined: 和 only joins nouns, and links of cause or contrast come in two pieces.
-      Then what a dictionary does not show and what changes how a sentence sounds: 吧, 啊, 请, ready-made replies and how to
-      address people.'
+    es: 'Cómo se unen las palabras y las frases: 和 solo une nombres, dos cosas a la vez llevan 又…又 o 一边…一边, los enlaces
+      de causa o de contraste van en dos piezas, y 那 al empezar recoge lo dicho.'
+    en: 'How words and sentences are joined: 和 only joins nouns, two things at once take 又…又 or 一边…一边, links of cause or
+      contrast come in two pieces, and 那 at the start picks up what was said.'
   sections:
   - id: u.link.join
     title:
@@ -314,13 +326,33 @@ units:
     one_line:
       es: Cada tipo de unión tiene su palabra.
       en: Each kind of link has its own word.
-  - id: u.link.tact
+- id: u.tact
+  title:
+    es: Hablar con tacto
+    en: Speaking tactfully
+  one_line:
+    es: Una partícula al final, un 一下 o una respuesta hecha cambian cómo suena una frase.
+    en: A particle at the end, a 一下 or a ready-made reply change how a sentence sounds.
+  intro:
+    es: 'Lo que no aparece en el diccionario y cambia cómo suena una frase: 吧 y 啊 al final, 一下 o el verbo repetido para
+      suavizar, 请 y 我来 para pedir y ofrecerse, las respuestas hechas y cómo dirigirse a la gente.'
+    en: 'What a dictionary does not show and what changes how a sentence sounds: 吧 and 啊 at the end, 一下 or the repeated verb
+      to soften, 请 and 我来 to ask and offer, ready-made replies and how to address people.'
+  sections:
+  - id: u.tact.soften
     title:
-      es: Hablar con tacto
-      en: Speaking tactfully
+      es: Suavizar, pedir y ofrecerse
+      en: Softening, asking and offering
     one_line:
-      es: Lo que cambia el tono de una frase.
-      en: What changes the tone of a sentence.
+      es: El tono de la frase, la acción más corta y la forma amable de pedir.
+      en: The tone of the sentence, the shorter action and the polite way to ask.
+  - id: u.tact.replies
+    title:
+      es: Respuestas y saludos
+      en: Replies and greetings
+    one_line:
+      es: Lo que se contesta hecho y cómo se llama a la gente.
+      en: Ready-made answers and how to address people.
 - id: u.words
   title:
     es: Palabras hechas de piezas
@@ -1460,7 +1492,7 @@ lessons:
     - It describes how something is more than what happens.
     - 你坐着吧 "stay seated".
   key: [w.zhe.dur]
-  examples: [s.men-kai-zhe]
+  examples: [s.men-kai-zhe, s.ta-zuo-zhe-chifan]
   entries: [w.zhe.dur]
   groups: [g.zhe-zhe]
   thin: true
@@ -1519,9 +1551,9 @@ lessons:
   groups: [g.aspect]
   source: estructura st.hai-mei-v; grupo g.aspect (已经 y 还没 en el diagrama)
 - id: l.zai-you
-  unit: u.time
-  section: u.time.adverbs
-  order: 11
+  unit: u.when
+  section: u.when.again
+  order: 1
   title:
     es: '再 y 又: otra vez, hacia delante y hacia atrás'
     en: '再 and 又: again, forward and backward'
@@ -1550,9 +1582,9 @@ lessons:
   source: matices x.nuance.zai-you, mingtian-lai-zai-lai; tips de 再 y 又; tema recurrente en sus notas
   structures: [st.xiaci-zai-v]
 - id: l.hai
-  unit: u.time
-  section: u.time.adverbs
-  order: 12
+  unit: u.when
+  section: u.when.again
+  order: 2
   title:
     es: '还 y 还是: sigue, y además'
     en: '还 and 还是: still, and also'
@@ -1578,9 +1610,9 @@ lessons:
   source: tip de 还; matices x.nuance.hai-still-also, hai-zai-ye, hai-haishi, haishi-hai-shi, haishi-still-or; tema recurrente
     (也, 一样 y 还)
 - id: l.jiu-cai
-  unit: u.time
-  section: u.time.adverbs
-  order: 13
+  unit: u.when
+  section: u.when.order
+  order: 3
   title:
     es: '就 y 才: pronto o tarde'
     en: '就 and 才: early or late'
@@ -1604,9 +1636,9 @@ lessons:
   source: tips de 就 y 才; uso de 那 («那就 sirve para decidir»)
   structures: [st.na-jiu]
 - id: l.xian-zai
-  unit: u.time
-  section: u.time.adverbs
-  order: 14
+  unit: u.when
+  section: u.when.order
+  order: 4
   title:
     es: '先…再: primero y luego'
     en: '先…再: first and then'
@@ -1734,7 +1766,7 @@ lessons:
     - 地 goes before the verb; 得, after it.
     - 'All three de (的, 得, 地) sound the same: writing keeps them apart.'
   key: [w.de.adv]
-  examples: [s.ta-gaoxing-de-zou-le]
+  examples: [s.ta-gaoxing-de-zou-le, s.ta-renzhen-de-xuexi-zhongwen]
   entries: [w.de.adv, w.de, w.de.complement]
   groups: [g.de-de-de]
   thin: true
@@ -1905,7 +1937,7 @@ lessons:
   source: estructura st.hui-lugar y su tip; matices x.nuance.qu-zou-hui, huijia-huilai; tip de 到
 - id: l.result
   unit: u.motion
-  section: u.motion.verb
+  section: u.motion.direction
   order: 3
   title:
     es: 'Conseguirlo o no: 听见, 听懂, 听不见'
@@ -1935,9 +1967,9 @@ lessons:
   entries: [w.ting, w.jian, w.dong, w.wan.finish, w.shoudao, w.mei]
   source: tip de 听; matices x.nuance.tingbujian-tingbudong, tingbujian-buting
 - id: l.verb-object
-  unit: u.motion
-  section: u.motion.verb
-  order: 4
+  unit: u.words
+  section: u.words.compounds
+  order: 2
   title:
     es: Verbos que ya llevan su objeto
     en: Verbs that already carry their object
@@ -1962,9 +1994,9 @@ lessons:
   groups: [g.bang, g.yue-jian, g.time-off]
   source: estructura st.gen-jianmian y su tip; grupo g.bang; matiz x.nuance.bang-bangmang
 - id: l.soften
-  unit: u.motion
-  section: u.motion.verb
-  order: 5
+  unit: u.tact
+  section: u.tact.soften
+  order: 2
   title:
     es: 'Un momento: 一下 y el verbo repetido'
     en: 'A moment: 一下 and the repeated verb'
@@ -2065,9 +2097,9 @@ lessons:
   structures: [st.suiran-danshi]
   source: estructura st.suiran-danshi; frases de conectores; comentario de 就 tras 如果
 - id: l.ba-a
-  unit: u.link
-  section: u.link.tact
-  order: 4
+  unit: u.tact
+  section: u.tact.soften
+  order: 1
   title:
     es: '吧 y 啊: el tono de la frase'
     en: '吧 and 啊: the tone of the sentence'
@@ -2094,9 +2126,9 @@ lessons:
   source: comentarios de 吧 (tres usos); matiz x.nuance.haoa-haode
   cards: [x.nuance.ba-tone]
 - id: l.ask-offer
-  unit: u.link
-  section: u.link.tact
-  order: 5
+  unit: u.tact
+  section: u.tact.soften
+  order: 3
   title:
     es: 'Pedir y ofrecerse: 请 y 我来'
     en: 'Asking and offering: 请 and 我来'
@@ -2120,9 +2152,9 @@ lessons:
   structures: [st.qing-v]
   source: estructura st.qing-v (calco 喝咖啡请); matiz x.nuance.wo-lai; tips de 来 y 麻烦
 - id: l.ready-replies
-  unit: u.link
-  section: u.link.tact
-  order: 6
+  unit: u.tact
+  section: u.tact.replies
+  order: 4
   title:
     es: Respuestas hechas y formas de decir sí
     en: Ready-made replies and ways to say yes
@@ -2146,9 +2178,9 @@ lessons:
   groups: [g.replies, g.yes-forms, g.excuse, g.agree]
   source: grupos g.replies, g.yes-forms, g.excuse; matiz x.nuance.replies; tips de 是的 y 麻烦
 - id: l.greet-address
-  unit: u.link
-  section: u.link.tact
-  order: 7
+  unit: u.tact
+  section: u.tact.replies
+  order: 5
   title:
     es: Saludar y llamar a la gente
     en: Greeting and addressing people
@@ -2203,7 +2235,7 @@ lessons:
 - id: l.up-down-time
   unit: u.words
   section: u.words.compounds
-  order: 2
+  order: 3
   title:
     es: Arriba es antes, abajo es después
     en: Up is before, down is after
@@ -2229,7 +2261,7 @@ lessons:
 - id: l.da
   unit: u.words
   section: u.words.compounds
-  order: 3
+  order: 4
   title:
     es: '打: un verbo para muchas cosas'
     en: '打: one verb for many things'
@@ -2254,7 +2286,9 @@ lessons:
 - id: l.loan-calque
   unit: u.words
   section: u.words.borrowed
-  order: 4
+  order: 5
+  level_override: 1
+  level_reason: 咖啡 se aprende en el primer lote y 软件 solo se ve; la idea cabe en el nivel 1
   title:
     es: 'Palabras de fuera: por sonido o por piezas'
     en: 'Foreign words: by sound or by pieces'
@@ -2280,7 +2314,7 @@ lessons:
 - id: l.char-pieces
   unit: u.words
   section: u.words.borrowed
-  order: 5
+  order: 6
   title:
     es: 'Un carácter: una pieza de sentido y otra de sonido'
     en: 'One character: a piece of meaning and a piece of sound'
@@ -2306,8 +2340,8 @@ lessons:
   source: theory t.phonosemantic, t.radical, t.pictogram; matices x.nuance.radical-forms, qing-three, pictograms
 - id: l.na-then
   unit: u.link
-  section: u.link.tact
-  order: 8
+  section: u.link.join
+  order: 4
   title:
     es: '那 al empezar: «pues, entonces»'
     en: '那 at the start: "well, then"'

@@ -1568,7 +1568,7 @@
     "true": "El reverso de cada tarjeta lleva el panel «Lección» de la lección más concreta con la que comparte algo.",
     "false": "Sin panel de lección."
    },
-   "enforcedBy": "`card_lesson`, `lesson_panel`, `card_fields` (`LESSON_URL`)",
+   "enforcedBy": "`card_lesson` (sin `LESSON_PANEL_SKIP_UNITS`), `lesson_panel`, `card_fields` (`LESSON_URL`); prueba `Panels.test_sounds_unit_never_takes_the_panel`",
    "deterministic": true,
    "step": "7",
    "rule": "design «Tarjetas» (reverso por importancia); design «Lecciones»"
