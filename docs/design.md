@@ -487,6 +487,7 @@ Todo lo que se puede decidir con datos se decide con atributos y lo comprueba `c
 | `stats` no toca nada | solo lectura y solo este mazo; prueba contra el AnkiConnect simulado |
 | Reordenar nuevas no pisa lo estudiado en otro dispositivo | código (`new_due_plan`): solo se mueven las nuevas fuera de su sitio, con huecos entre posiciones; pruebas en `tests/` (también contra el AnkiConnect simulado) |
 | Un texto con coma no se parte en el YAML | `check` (`split_values`): error si queda una clave sin valor (`{meaning: hē, beber.}`); prueba en `tests/` |
+| Un número por tarjeta | `check` (`number_run`, `number_run_rules`): error si una frase o una respuesta en chino lleva dos o más números sueltos seguidos (trozos entre pausas hechos solo de cifras y sus unidades de hora, fecha, edad o precio), salvo `accept_number_run` con motivo (un teléfono, contar del uno al diez); prueba en `tests/` |
 | Fórmula o ejemplo | `check`: error si `kind` no es `formula` o `example`; aviso de cada frase sin `kind` en cuanto alguna lo tiene; la exportación lo lleva; prueba en `tests/` |
 | Franja del día bien hecha | `check`: error si una hora no está entre 0 y 24, si `from` no es menor que `to` o si la referencia no existe; prueba en `tests/` |
 | Escala y eje de tiempo bien hechos (datos; no se dibujan en las tarjetas) | `check` (`diagram_rules`): error si una referencia no existe, si la escala tiene menos de dos elementos o los repite, o si un punto del eje sale de -3 a 3 o `from` pasa de `to`; prueba en `tests/` |

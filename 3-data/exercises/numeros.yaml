@@ -1522,47 +1522,47 @@ exercises:
     added: '2026-10-11'
     lang: es
     type: cloze
-    sentence: s.drill-decimal
+    sentence: s.num-3-5
     gap: w.dian.decimal
     targets: [w.dian.decimal]
-    context: [w.num.san, w.num.wu, w.ling, w.ba, w.num.shi, w.num.er]
+    context: [w.num.san, w.num.wu]
     skills: [production, pinyin]
-    prompt: {text: '¿天, 年 o 点? «3,5; 0,8; 12,3.»'}
+    prompt: {text: '¿天, 年 o 点? «3,5»'}
     answer: {typed: dian3, hanzi: 点, pinyin: diǎn, meaning: '点: la coma decimal.'}
     comments: []
   - id: x.drill.tens
     added: '2026-10-11'
     lang: es
     type: speak
-    sentence: s.drill-tens
-    targets: [s.drill-tens]
+    sentence: s.num-41
+    targets: [s.num-41]
     skills: [production, speaking, numbers]
-    prompt: {text: 'De corrido. Di rápido, en voz alta: 53 · 22 · 72 · 99 · 18 · 41'}
-    answer: {meaning: 'Decena, 十 y unidad: 五十三.'}
+    prompt: {text: 'Dilo en chino, en voz alta: «41»'}
+    answer: {meaning: 'Decena, 十 y unidad: 四十一.'}
     comments:
-      - {by: agent, kind: tip, private: false, date: '2026-12-01', text: 'Decena + 十 + unidad: 五十三. 十八 va sin 一 delante.'}
+      - {by: agent, kind: tip, private: false, date: '2026-12-04', text: 'Decena + 十 + unidad: 四十一.'}
   - id: x.drill.hundreds
     added: '2026-10-11'
     lang: es
     type: speak
-    sentence: s.drill-hundreds
-    targets: [s.drill-hundreds]
+    sentence: s.num-608
+    targets: [s.num-608]
     skills: [production, speaking, numbers]
-    prompt: {text: 'De corrido. Di rápido, en voz alta: 105 · 320 · 999 · 200 · 608'}
-    answer: {meaning: 'Un hueco en medio se dice 零: 一百零五. 200 es 两百.'}
+    prompt: {text: 'Dilo en chino, en voz alta: «608»'}
+    answer: {meaning: 'Un hueco en medio se dice 零: 六百零八.'}
     comments:
-      - {by: agent, kind: tip, private: false, date: '2026-12-01', text: 'Un hueco en medio se dice 零: 一百零五, 六百零八.'}
+      - {by: agent, kind: tip, private: false, date: '2026-12-04', text: 'Un hueco en medio se dice 零: 六百零八, 一百零五.'}
   - id: x.drill.big
     added: '2026-10-11'
     lang: es
     type: speak
-    sentence: s.drill-big
-    targets: [s.drill-big]
+    sentence: s.num-10005
+    targets: [s.num-10005]
     skills: [production, speaking, numbers]
-    prompt: {text: 'De corrido. Di rápido, en voz alta: 2026 · 10 005 · 3500 · 11 · mil millones'}
-    answer: {meaning: 十一 «once» y 十亿 «mil millones» solo se separan por el tono del final.}
+    prompt: {text: 'Dilo en chino, en voz alta: «10 005»'}
+    answer: {meaning: 'Un solo 零 por todo el hueco: 一万零五.'}
     comments:
-      - {by: agent, kind: tip, private: false, date: '2026-12-01', text: 'Aunque falten varias cifras seguidas, se dice un solo 零: 一万零五.'}
+      - {by: agent, kind: tip, private: false, date: '2026-12-04', text: 'Aunque falten varias cifras seguidas, se dice un solo 零: 一万零五.'}
   - id: x.drill.phone
     added: '2026-10-11'
     lang: es
@@ -1578,24 +1578,24 @@ exercises:
     added: '2026-10-11'
     lang: es
     type: speak
-    sentence: s.drill-decimal
-    targets: [s.drill-decimal]
+    sentence: s.num-3-5
+    targets: [s.num-3-5]
     skills: [production, speaking, numbers]
-    prompt: {text: 'De corrido. Di en voz alta: 3,5 · 0,8 · 12,3'}
-    answer: {meaning: La coma es 点.}
+    prompt: {text: 'Dilo en chino, en voz alta: «3,5»'}
+    answer: {meaning: 'La coma es 点: 三点五.'}
     comments:
-      - {by: agent, kind: tip, private: false, date: '2026-12-01', text: 'La coma decimal es 点: 三点五.'}
+      - {by: agent, kind: tip, private: false, date: '2026-12-04', text: 'La coma decimal es 点: 三点五. Si detrás va 分, es la hora.'}
   - id: x.drill.years
     added: '2026-10-11'
     lang: es
     type: speak
-    sentence: s.drill-years
-    targets: [s.drill-years]
+    sentence: s.year-2008
+    targets: [s.year-2008]
     skills: [production, speaking, numbers]
-    prompt: {text: 'De corrido. Di estos años: 1988 · 2026 · 2008'}
-    answer: {meaning: 'Los años, cifra a cifra, y 年 al final.'}
+    prompt: {text: 'Dilo en chino, en voz alta: «el año 2008»'}
+    answer: {meaning: 'Cifra a cifra, y 年 al final: 二零零八年.'}
     comments:
-      - {by: agent, kind: tip, private: false, date: '2026-12-01', text: 'Los años se dicen cifra a cifra, con 年 al final: 一九八八年.'}
+      - {by: agent, kind: tip, private: false, date: '2026-12-04', text: 'Los años se dicen cifra a cifra, con 年 al final: 二零零八年.'}
   - id: x.pair.shiyi-shiyi
     added: '2026-10-11'
     lang: es
@@ -1628,39 +1628,38 @@ exercises:
     added: 2026-10-11
     lang: es
     type: listen
-    sentence: s.drill-tens
-    targets: [s.drill-tens]
-    context: [w.num.wu, w.num.shi, w.num.san, w.num.er, w.num.qi, w.num.jiu, w.ba, w.num.si, w.num.yi]
+    sentence: s.num-41
+    targets: [s.num-41]
+    context: [w.num.si, w.num.shi, w.num.yi]
     skills: [listening, comprehension]
-    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
-    answer: {meaning: '53, 22, 72, 99, 18, 41.'}
+    prompt: {text: 'Escucha y escribe el número en cifras.', audio: true}
+    answer: {meaning: '41'}
     comments:
-      - {by: agent, kind: tip, private: false, date: '2026-12-01', text: 'Decena + 十 + unidad: 五十三. 十八 va sin 一 delante.'}
+      - {by: agent, kind: tip, private: false, date: '2026-12-04', text: 'Decena + 十 + unidad: 四十一.'}
   - id: x.listen.drill-hundreds
     added: 2026-10-11
     lang: es
     type: listen
-    sentence: s.drill-hundreds
-    targets: [s.drill-hundreds]
-    context: [w.num.yi, w.bai.hundred, w.ling, w.num.wu, w.num.san, w.num.er, w.num.shi, w.num.jiu, w.liang, w.num.liu, w.ba]
+    sentence: s.num-608
+    targets: [s.num-608]
+    context: [w.num.liu, w.bai.hundred, w.ling, w.ba]
     skills: [listening, comprehension]
-    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
-    answer: {meaning: '105, 320, 999, 200, 608.'}
+    prompt: {text: 'Escucha y escribe el número en cifras.', audio: true}
+    answer: {meaning: '608'}
     comments:
-      - {by: agent, kind: tip, private: false, date: '2026-12-01', text: 'Un hueco en medio se dice 零: 一百零五, 六百零八.'}
+      - {by: agent, kind: tip, private: false, date: '2026-12-04', text: 'Un hueco en medio se dice 零: 六百零八.'}
   - id: x.listen.drill-big
     added: 2026-10-11
     lang: es
     type: listen
-    sentence: s.drill-big
-    targets: [s.drill-big]
-    context: [w.liang, w.qian.thousand, w.ling, w.num.er, w.num.shi, w.num.liu, w.num.yi, w.wan.tenk, w.num.wu, w.num.san, w.bai.hundred,
-      w.yi.hundredmillion]
+    sentence: s.num-10005
+    targets: [s.num-10005]
+    context: [w.num.yi, w.wan.tenk, w.ling, w.num.wu]
     skills: [listening, comprehension]
-    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
-    answer: {meaning: '2026, 10.005, 3500, 11, mil millones.'}
+    prompt: {text: 'Escucha y escribe el número en cifras.', audio: true}
+    answer: {meaning: '10 005'}
     comments:
-      - {by: agent, kind: tip, private: false, date: '2026-12-01', text: 'Aunque falten varias cifras seguidas, se dice un solo 零: 一万零五.'}
+      - {by: agent, kind: tip, private: false, date: '2026-12-04', text: 'Aunque falten varias cifras seguidas, se dice un solo 零: 一万零五.'}
   - id: x.listen.drill-phone
     added: 2026-10-11
     lang: es
@@ -1677,26 +1676,26 @@ exercises:
     added: 2026-10-11
     lang: es
     type: listen
-    sentence: s.drill-decimal
-    targets: [s.drill-decimal]
-    context: [w.num.san, w.dian.decimal, w.num.wu, w.ling, w.ba, w.num.shi, w.num.er]
+    sentence: s.num-0-8
+    targets: [s.num-0-8]
+    context: [w.ling, w.dian.decimal, w.ba]
     skills: [listening, comprehension]
-    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
-    answer: {meaning: '3,5; 0,8; 12,3.'}
+    prompt: {text: 'Escucha y escribe el número en cifras.', audio: true}
+    answer: {meaning: '0,8'}
     comments:
-      - {by: agent, kind: tip, private: false, date: '2026-12-01', text: 'La coma decimal es 点: 三点五.'}
+      - {by: agent, kind: tip, private: false, date: '2026-12-04', text: 'La coma decimal es 点: 零点八.'}
   - id: x.listen.drill-years
     added: 2026-10-11
     lang: es
     type: listen
-    sentence: s.drill-years
-    targets: [s.drill-years]
-    context: [w.num.yi, w.num.jiu, w.ba, w.nian, w.num.er, w.ling, w.num.liu]
+    sentence: s.year-2008
+    targets: [s.year-2008]
+    context: [w.num.er, w.ling, w.ba, w.nian]
     skills: [listening, comprehension]
-    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
-    answer: {meaning: '1988, 2026, 2008.'}
+    prompt: {text: 'Escucha y escribe el año en cifras.', audio: true}
+    answer: {meaning: 'El año 2008.'}
     comments:
-      - {by: agent, kind: tip, private: false, date: '2026-12-01', text: 'Los años se dicen cifra a cifra, con 年 al final: 一九八八年.'}
+      - {by: agent, kind: tip, private: false, date: '2026-12-04', text: 'Los años se dicen cifra a cifra, con 年 al final: 二零零八年.'}
   - id: x.produce.ni-mingtian-neng-lai-ma
     added: 2026-10-11
     lang: es
@@ -2629,3 +2628,15 @@ exercises:
     prompt: {text: 'Léelo en voz alta; luego, pinyin y significado de 米.', hanzi: 一米八}
     answer: {hanzi: 米, pinyin: mǐ, meaning: metro (一米八 «uno ochenta»)}
     comments: []
+  - id: x.listen.num-2026
+    added: 2026-12-04
+    lang: es
+    type: listen
+    sentence: s.num-2026
+    targets: [s.num-2026]
+    context: [w.liang, w.qian.thousand, w.ling, w.num.er, w.num.shi, w.num.liu]
+    skills: [listening, comprehension]
+    prompt: {text: Escucha y escribe el número en cifras., audio: true}
+    answer: {meaning: '2026 (una cantidad; el año se dice cifra a cifra)'}
+    comments:
+      - {by: agent, kind: tip, private: false, date: '2026-12-04', text: 'Como cantidad, 两千零二十六; como año, cifra a cifra: 二零二六年.'}

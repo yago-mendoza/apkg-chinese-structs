@@ -2920,6 +2920,46 @@ def is_erhua(e):
     return len(hz) > 1 and hz.endswith("儿") and py.endswith("r") and not py.endswith("er")
 
 
+# Una cifra por tarjeta (`one-number-per-card`, YAGO 2026-12-04): una frase o una respuesta no encadena varios números
+# sueltos (五十三，二十二，七十二…). Un trozo entre comas o pausas es «un número» si solo lleva cifras y sus unidades
+# de hora, fecha, edad o precio (九点五十五分, 二零零八年, 十五块); dos o más seguidos son una ristra. Un teléfono o
+# una secuencia fija (contar del uno al diez) se oyen como una sola cosa: `accept_number_run` con su motivo.
+NUMBER_CHARS = set("零〇一二三四五六七八九十百千万亿两幺0123456789")
+NUMBER_UNITS = set("点分秒年月号日岁块毛角半刻钟上下中早晚午")
+NUMBER_PAUSES = re.compile(r"[，、；。,;:：！？!?·\s]+")
+
+
+def number_run(text):
+    """Los números sueltos que van seguidos en un texto chino (la ristra más larga), o [] si no hay dos seguidos."""
+    best, run = [], []
+    for piece in NUMBER_PAUSES.split(text or ""):
+        if not piece:
+            continue
+        if any(c in NUMBER_CHARS for c in piece) and all(c in NUMBER_CHARS or c in NUMBER_UNITS for c in piece):
+            run.append(piece)
+        else:
+            run = []
+        if len(run) > len(best):
+            best = list(run)
+    return best if len(best) >= 2 else []
+
+
+def number_run_rules(sentences, exercises, errors):
+    """`one-number-per-card`: error por cada frase o respuesta en chino con varios números seguidos, salvo una unidad
+    natural aceptada con motivo (`accept_number_run`)."""
+    for it in list(sentences) + list(exercises):
+        text = ("".join(seg.get("text", "") for seg in it.get("segments", [])) if is_sentence(it)
+                else (it.get("answer") or {}).get("hanzi") or "")
+        run = number_run(text)
+        reason = it.get("accept_number_run")
+        if reason is not None and not (isinstance(reason, str) and reason.strip()):
+            errors.append(f"{it['id']}: accept_number_run necesita su motivo (un teléfono, una secuencia fija)")
+        elif run and not reason:
+            errors.append(f"{it['id']}: {len(run)} números seguidos ({'，'.join(run)}): una tarjeta de oír o decir "
+                          "lleva un solo número o una unidad natural (una hora, una fecha, un teléfono). Partirla en "
+                          "una frase por número, o `accept_number_run` con motivo si se oye como una sola cosa")
+
+
 def standard_rules(entries, sentences, eby, errors, warnings):
     """Mandarín estándar y contrastes (docs/goal.md, 2026-10-01): nada de erhua ni regionalismos en el mazo,
     y aviso de palabras que suenan igual y aún no se contrastan."""
@@ -3144,6 +3184,7 @@ def quality_rules(entries, sentences, exercises, eby, sby, errors, warnings):
     """Reglas de calidad que no dependen del criterio de nadie (docs/design.md y docs/goal.md)."""
     grammar_rules(entries, sentences, eby, sby, errors, warnings)
     standard_rules(entries, sentences, eby, errors, warnings)
+    number_run_rules(sentences, exercises, errors)
     connection_rules(entries, sentences, eby, sby, errors, warnings)
     # Una pregunta, una respuesta (review 013): dos tarjetas que se ven igual al preguntar son la misma para el que
     # aprende; un contraste de oído con una opción que suena igual que la respuesta no se puede acertar.

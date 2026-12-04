@@ -2152,3 +2152,52 @@ class NotebookLinks(unittest.TestCase):
         self.assertIn("position: relative; isolation: isolate; overflow: hidden;", mark)
         self.assertIn("z-index: -1", mark)
 
+
+
+class OneNumberPerCard(unittest.TestCase):
+    """2026-12-04 (`one-number-per-card`): una tarjeta de oír o decir lleva un solo número o una unidad natural."""
+
+    def rules(self, sentences=(), exercises=()):
+        errors = []
+        anki.number_run_rules(list(sentences), list(exercises), errors)
+        return errors
+
+    @staticmethod
+    def sentence(sid, text, **extra):
+        return {"id": sid, "kind": "example", "segments": [{"text": c} for c in text], **extra}
+
+    def test_a_run_is_two_or_more_bare_numbers_in_a_row(self):
+        self.assertEqual(len(anki.number_run("五十三，二十二，七十二，九十九，十八，四十一。")), 6)
+        self.assertEqual(anki.number_run("九点五十五分，十点零五分，下午五点零八分。"),
+                         ["九点五十五分", "十点零五分", "下午五点零八分"])
+        self.assertEqual(len(anki.number_run("幺三八，零二幺五，六九四三。")), 3)
+        for one in ("四十一。", "二零零八年。", "下午五点零八分。", "一斤苹果八块五。", "二零二六年十月八号，星期四。",
+                    "我十八岁，你呢？", "这个多少钱？十五块。有点贵，可以便宜一点吗？好吧，十二块。", "", None):
+            self.assertEqual(anki.number_run(one), [], one)
+
+    def test_check_errors_on_a_run_unless_accepted_with_a_reason(self):
+        drill = self.sentence("s.t-drill", "一百零五，三百二十，九百九十九。")
+        self.assertTrue(any("3 números seguidos" in e for e in self.rules([drill])))
+        self.assertEqual(self.rules([dict(drill, accept_number_run="un teléfono")]), [])
+        self.assertTrue(any("necesita su motivo" in e for e in self.rules([dict(drill, accept_number_run=" ")])))
+        self.assertEqual(self.rules([self.sentence("s.t-one", "六百零八。")]), [])
+        answer = {"id": "x.t", "type": "speak", "answer": {"hanzi": "三点五，零点八"}}
+        self.assertTrue(any(e.startswith("x.t:") for e in self.rules(exercises=[answer])))
+        self.assertEqual(self.rules(exercises=[{"id": "x.u", "type": "speak", "answer": {"hanzi": "三点五"}}]), [])
+
+    def test_the_deck_has_no_run_and_the_old_drills_hold_one_number(self):
+        entries, sentences, exercises = anki.load()
+        self.assertEqual(self.rules(sentences, exercises), [])
+        errors, _ = anki.validate(entries, sentences, exercises, require_audio=False)
+        self.assertFalse(any("números seguidos" in e for e in errors))
+        sby = {s["id"]: s for s in sentences}
+        accepted = {s["id"] for s in sentences if s.get("accept_number_run")}
+        self.assertEqual(accepted, {"s.count-1-10", "s.drill-phone"})
+        # Los dictados de cifras conservan su ID (el progreso) y ahora llevan un solo número.
+        kept = [x for x in exercises if x["id"].startswith(("x.drill.", "x.listen.drill-")) or x["id"] == "x.cloze.dian.decimal"]
+        self.assertGreaterEqual(len(kept), 14)
+        for x in kept:
+            if x.get("sentence") in accepted or x["id"] == "x.drill.date":
+                continue
+            text = "".join(seg["text"] for seg in sby[x["sentence"]]["segments"])
+            self.assertNotRegex(text, "[，、]", x["id"])

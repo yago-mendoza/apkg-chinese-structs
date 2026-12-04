@@ -712,6 +712,24 @@
    "answer": "Decidido el 2026-12-01 al retirar los ejemplos sobrantes (docs/decisions.md)"
   },
   {
+   "id": "one-number-per-card",
+   "group": "sentences",
+   "title": "Un número por tarjeta",
+   "explain": "Una tarjeta de oír o decir lleva un solo número o una unidad natural (una hora, una fecha, un teléfono); una ristra de números sueltos se parte en una frase por número.",
+   "type": "toggle",
+   "default": true,
+   "value": true,
+   "promptFragment": {
+    "true": "Una frase o tarjeta de oír o decir lleva un solo número, o una unidad natural que se oye como una sola cosa (una hora, una fecha, un año, un precio, un teléfono); una ristra de números sueltos se parte en una frase por número, y solo tienen tarjeta las que enseñan algo distinto. Un teléfono o una secuencia fija lleva `accept_number_run` con motivo.",
+    "false": "Una frase puede encadenar varios números sueltos, como dictado de cifras."
+   },
+   "enforcedBy": "`number_run_rules` en `check` (error; `accept_number_run` con motivo)",
+   "deterministic": true,
+   "step": "3, 7",
+   "rule": "goal «Cómo se practican las frases» (un número por tarjeta)",
+   "answer": "YAGO, 2026-12-04, al oír una ristra de números en una de oír (docs/decisions.md)"
+  },
+  {
    "id": "pasted-lists",
    "group": "sentences",
    "title": "Listas de frases pegadas de un asistente",

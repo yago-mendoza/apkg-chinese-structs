@@ -1542,14 +1542,14 @@ exercises:
     added: 2026-10-16
     lang: es
     type: listen
-    sentence: s.drill-times-zuoyou
-    targets: [s.drill-times-zuoyou]
-    context: [w.num.jiu, w.dian.oclock, w.num.wu, w.num.shi, w.fen.minute, w.ling, w.xiawu, w.ba]
+    sentence: s.time-9-55
+    targets: [s.time-9-55]
+    context: [w.num.jiu, w.dian.oclock, w.num.wu, w.num.shi, w.fen.minute]
     skills: [listening, comprehension]
-    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
-    answer: {meaning: 'Las diez menos cinco, las diez y cinco, las cinco y ocho de la tarde.'}
+    prompt: {text: 'Escucha. ¿Qué hora es?', audio: true}
+    answer: {meaning: 'Las diez menos cinco (9:55).'}
     comments:
-      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 'Los minutos de una cifra llevan 零 delante: 十点零五分 «las diez y cinco».'}
+      - {by: agent, kind: linguistic, private: false, date: '2026-12-04', text: '九点五十五分 es «nueve y cincuenta y cinco»: la hora se dice tal cual, sin «menos».'}
   - id: x.dictation.yijing
     added: 2026-10-19
     lang: es
@@ -2638,3 +2638,27 @@ exercises:
     answer: {meaning: '¿A qué hora entras a trabajar normalmente?'}
     comments:
       - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '平时 y 几点 van delante del verbo. 上班 es entrar a trabajar; salir, 下班.'}
+  - id: x.listen.time-10-05
+    added: 2026-12-04
+    lang: es
+    type: listen
+    sentence: s.time-10-05
+    targets: [s.time-10-05]
+    context: [w.num.shi, w.dian.oclock, w.ling, w.num.wu, w.fen.minute]
+    skills: [listening, comprehension]
+    prompt: {text: 'Escucha. ¿Qué hora es?', audio: true}
+    answer: {meaning: 'Las diez y cinco (10:05).'}
+    comments:
+      - {by: agent, kind: linguistic, private: false, date: '2026-12-01', text: 'Los minutos de una cifra llevan 零 delante: 十点零五分 «las diez y cinco».'}
+  - id: x.listen.time-5-08-pm
+    added: 2026-12-04
+    lang: es
+    type: listen
+    sentence: s.time-5-08-pm
+    targets: [s.time-5-08-pm]
+    context: [w.xiawu, w.num.wu, w.dian.oclock, w.ling, w.ba, w.fen.minute]
+    skills: [listening, comprehension]
+    prompt: {text: 'Escucha. ¿Qué hora es?', audio: true}
+    answer: {meaning: 'Las cinco y ocho de la tarde (17:08).'}
+    comments:
+      - {by: agent, kind: tip, private: false, date: '2026-12-04', text: 'La parte del día va delante de la hora: 下午五点. Y los minutos de una cifra, con 零: 零八分.'}
