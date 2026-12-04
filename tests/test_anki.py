@@ -735,14 +735,14 @@ class Batch005(unittest.TestCase):
         self.assertFalse(any(any(seg.get("ref") == "w.shi" for seg in self.sby[s]["segments"]) and
                              not any(seg.get("ref") == "w.num.shi" for seg in self.sby[s]["segments"]) for s in examples),
                          "una frase de la pareja se colaba como ejemplo")
-        partner = anki.partner_example(ex, self.sby, self.eby)
-        self.assertIsNotNone(partner)
-        self.assertIn(partner[0]["id"], {"w.shi", "w.shi.matter", "w.shi.try"})   # 是, 事 o 试 (lote 013: el grupo crece)
+        # Desde el 2026-12-04, 是 / 事 / 试 van en «No confundir», con una pista y sin frase: la frase de la pareja
+        # queda para las series (`partner_example`, solo `set`).
+        self.assertIsNone(anki.partner_example(ex, self.sby, self.eby))
         notes = self.fields("x.read.num.shi")["notes"]
-        self.assertNotIn("Para no confundirlo", notes)            # la frase va en la fila de su pareja, no aparte
-        row = notes.split(f'class="vs-hz">{partner[0]["hanzi"]}</b>')[1].split('<div class="vs-row')[0]
-        self.assertIn("vs-ex", row)
-        self.assertEqual(notes.count("vs-ex"), 1)
+        self.assertNotIn("Para no confundirlo", notes)
+        box = notes.split("No confundir")[1]
+        self.assertTrue(any(f'class="vs-hz">{hz}</b>' in box for hz in "是事试"))
+        self.assertNotIn("vs-ex", box)
 
     def test_a_card_contrasts_each_pair_once(self):
         notes = self.fields("x.read.num.shi")["notes"]           # 十: 是 / 十 cabe dentro de 是 / 试 / 十
