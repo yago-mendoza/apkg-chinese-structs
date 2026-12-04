@@ -1541,7 +1541,7 @@
    "id": "class-first-order",
    "group": "new-order",
    "title": "Lo de clase primero, por dos colas",
-   "explain": "Lo de clase sale antes que todo, por dos colas: 7 de cada 10 de la clase más reciente hacia atrás, 3 de la más antigua hacia delante.",
+   "explain": "Lo de clase sale antes que todo (con lo ya visto a su lado, si está encendido), por dos colas: 7 de cada 10 de la clase más reciente hacia atrás, 3 de la más antigua hacia delante.",
    "type": "toggle",
    "default": true,
    "value": true,
@@ -1553,6 +1553,24 @@
    "deterministic": true,
    "step": "10",
    "rule": "goal «Qué entra y qué sale primero»; design «Niveles»"
+  },
+  {
+   "id": "met-first-order",
+   "group": "new-order",
+   "title": "Lo ya visto, junto a lo de clase",
+   "explain": "Lo que ya te salió en tarjetas que estudiaste (de objetivo, de contexto, de ejemplo o como palabra de una frase), sin haber estudiado aún una tarjeta suya, sale delante junto a lo de clase: 3 de cada 10 nuevas, nivel a nivel.",
+   "type": "toggle",
+   "default": true,
+   "value": true,
+   "promptFragment": {
+    "true": "Lo que ya salió en tarjetas estudiadas sin tener aún una tarjeta estudiada propia sale en la parte delantera junto a lo de clase (3 de cada 10 nuevas), nivel a nivel; lo calcula push con lo estudiado en Anki.",
+    "false": "Lo ya visto en tarjetas estudiadas no tiene prioridad: sale por su nivel."
+   },
+   "enforcedBy": "`studied_in`, `met_items`, `new_card_order`, `MET_FIRST_ORDER`, `MET_SHARE`",
+   "deterministic": true,
+   "answer": "el dueño, 2026-12-04, al ver que iba muy por delante del mazo",
+   "step": "10",
+   "rule": "goal «Qué entra y qué sale primero»; design «Niveles», «Anki»"
   },
   {
    "id": "source-order",
@@ -1656,7 +1674,7 @@
    "explain": "Los pasos de una misma palabra (leer, oír, tonos, decir), y dos contrastes de un mismo grupo, separados por este número de nuevas.",
    "type": "number",
    "default": 30,
-   "value": 30,
+   "value": 40,
    "unit": "nuevas",
    "min": 0,
    "promptFragment": {

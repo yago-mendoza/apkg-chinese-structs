@@ -1116,6 +1116,74 @@ class Batch011(unittest.TestCase):
         self.assertGreaterEqual(share, anki.SKILL_TARGETS["oír"][0])
 
 
+class MetFirst(unittest.TestCase):
+    """Lo ya visto, junto a lo de clase (2026-12-04, `met-first-order`): lo que ya le salió en tarjetas estudiadas, sin
+    tener aún una estudiada propia, sale en la parte delantera, sin sacar a lo de clase de ella."""
+
+    def setUp(self):
+        word = lambda i, hz, lv, **kw: {"id": i, "kind": "word", "hanzi": hz, "level": lv, "use": "say", **kw}
+        self.entries = [word("w.a", "甲甲", 1), word("w.seen", "乙乙", 2), word("w.ctx", "丙丙", 2),
+                        word("w.plain", "丁丁", 1), word("w.other", "戊戊", 1),
+                        word("w.class", "己己", 5, source={"origin": "class", "date": "2026-12-01"})]
+        self.sentences = [{"id": "s.one", "use": "hear", "segments": [{"text": "甲甲", "ref": "w.a"},
+                                                                      {"text": "乙乙", "ref": "w.seen"}]},
+                          {"id": "s.far", "use": "hear", "segments": [{"text": "戊戊", "ref": "w.other"}]}]
+        card = lambda i, t, ts, **kw: {"id": i, "type": t, "targets": ts, **kw}
+        self.exercises = [card("x.read.a", "read", ["w.a"], context=["w.ctx"], reveal=["s.one"]),
+                          card("x.listen.a", "listen", ["w.a"]), card("x.read.seen", "read", ["w.seen"]),
+                          card("x.read.ctx", "read", ["w.ctx"]), card("x.read.plain", "read", ["w.plain"]),
+                          card("x.read.class", "read", ["w.class"]), card("x.listen.one", "listen", ["s.one"]),
+                          card("x.read.other", "read", ["w.other"])]
+        self.pending = {x["id"] for x in self.exercises} - {"x.read.a"}
+
+    def test_met_is_what_studied_cards_showed(self):
+        met = anki.met_items(self.entries, self.sentences, self.exercises, {"x.read.a"})
+        # Su contexto, la frase del reverso y las palabras de esa frase; no lo que ya tiene estudiado (w.a), ni una
+        # frase que no ha visto aunque esté en el mazo (s.far y sus palabras).
+        self.assertEqual(met, {"w.ctx", "s.one", "w.seen"})
+        self.assertEqual(anki.met_items(self.entries, self.sentences, self.exercises, set()), set())
+
+    def test_studied_means_answered_and_not_new_now(self):
+        snap = {"cards": {"1": {"ex": "x.read.a", "type": 2, "hist": {"answers": 3}},
+                          "2": {"ex": "x.read.reset", "type": 0, "hist": {"answers": 2}},     # perdió su programación
+                          "3": {"ex": "x.read.never", "type": 0, "hist": {"answers": 0}},
+                          "4": {"ex": "x.read.learning", "type": 1, "hist": {"answers": 1}}}}
+        self.assertEqual(anki.studied_in(snap), {"x.read.a", "x.read.learning"})
+        self.assertEqual(anki.studied_in(None), set())
+
+    def order(self, met=None):
+        return anki.new_card_order(self.entries, self.sentences, self.exercises, self.pending, met=met)
+
+    def test_met_cards_come_out_with_class_and_before_the_rest(self):
+        before = self.order()
+        self.assertLess(before["x.read.plain"], before["x.read.seen"])      # sin lo visto: HSK 1 antes que HSK 2
+        met = anki.met_items(self.entries, self.sentences, self.exercises, {"x.read.a"})
+        after = self.order(met)
+        self.assertEqual(after["x.read.class"], 0)                          # lo de clase sigue abriendo la cola
+        for x in ("x.read.seen", "x.read.ctx", "x.listen.one"):
+            self.assertLess(after[x], after["x.read.plain"], x)
+            self.assertLess(after[x], after["x.listen.a"], x)               # lo que ya tiene estudiado no se adelanta
+        # Sin el interruptor, como antes.
+        with mock.patch.object(anki, "MET_FIRST_ORDER", False):
+            self.assertEqual(self.order(met), before)
+
+    def test_met_share_leaves_class_in_front(self):
+        # Muchas de clase y muchas ya vistas: en la parte delantera, de cada 10, unas 3 de lo ya visto.
+        entries = [dict(e) for e in self.entries]
+        exercises = []
+        for n in range(20):
+            entries.append({"id": f"w.c{n}", "kind": "word", "hanzi": f"庚{n}", "level": 3, "use": "say",
+                            "source": {"origin": "class", "date": "2026-12-01"}})
+            entries.append({"id": f"w.m{n}", "kind": "word", "hanzi": f"辛{n}", "level": 1, "use": "say"})
+            exercises += [{"id": f"x.read.c{n}", "type": "read", "targets": [f"w.c{n}"]},
+                          {"id": f"x.read.m{n}", "type": "read", "targets": [f"w.m{n}"]}]
+        met = {f"w.m{n}" for n in range(20)}
+        order = anki.new_card_order(entries, self.sentences, exercises, met=met)
+        first = sorted(order, key=order.get)[:20]
+        share = sum(x.startswith("x.read.m") for x in first) / len(first)
+        self.assertAlmostEqual(share, anki.MET_SHARE, delta=0.1)
+
+
 class ToneColors(unittest.TestCase):
     """Colores por tono (YAGO, 2026-10-16): cada sílaba y su hanzi con el color de su tono, sin adelantar nunca un
     tono que la tarjeta pregunta."""

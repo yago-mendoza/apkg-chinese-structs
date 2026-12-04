@@ -141,7 +141,7 @@ The agent pushes the deck itself, but only after you confirm your phone has sync
 - Study the whole deck: new cards from your classes come out first, then the rest level by level, lowest first. Levels and themes are subdecks, and level, theme, month and purpose are also tags for filtered sessions.
 - Typed answers accept pinyin with tone marks or digits (`ni3 hao3`) or hanzi from a Chinese keyboard; spaces, case and punctuation are ignored. For sentences you say aloud, typing is optional.
 - The back of each card shows the answer with pinyin and audio, example sentences with audio, your notes and mnemonics and, when there is one, the word's family, with the tested word highlighted.
-- `push` sets the daily limits (`NEW_PER_DAY`, `REVIEWS_PER_DAY` in `anki.py`; this deck's values are in `docs/owner.md`). Reviews settle at roughly 5 to 8 times the new cards: 30 new cards a day means about 150 to 240 reviews, around 30 to 45 minutes.
+- `push` sets the daily limits (`NEW_PER_DAY`, `REVIEWS_PER_DAY` in `anki.py`; this deck's values are in `docs/owner.md`). Reviews settle at roughly 5 to 8 times the new cards: 40 new cards a day means about 200 to 320 reviews, around 40 to 60 minutes.
 
 ## Using it with your own notes
 

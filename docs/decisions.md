@@ -300,7 +300,7 @@ Dentro del bloque de clase, las de oír seguían siendo un tercio de las nuevas.
 
 ### 2026-10-19 · 30 nuevas al día
 
-En el review 011 se propuso pasar de 20 a 30 nuevas al día: tiene tiempo y hacer tarjetas le ayuda. YAGO lo eligió al empezar el lote 012. El límite de Anki ya era 30; los días de cola se calculan ahora a 30. Se vuelve a 20 si los repasos pasan de una hora al día o el «Otra vez» pasa del 30 %. Vive en: `docs/owner.md` («Decisiones»), `anki.py` (`STUDY_PACE`).
+En el review 011 se propuso pasar de 20 a 30 nuevas al día: tiene tiempo y hacer tarjetas le ayuda. YAGO lo eligió al empezar el lote 012. El límite de Anki ya era 30; los días de cola se calculan ahora a 30. Se vuelve a 20 si los repasos pasan de una hora al día o el «Otra vez» pasa del 30 %. Vive en: `docs/owner.md` («Decisiones»), `anki.py` (`STUDY_PACE`). (revocada: 2026-12-04, el ritmo pasa a 40)
 
 ### 2026-10-19 · `push` no sube sin el «ya» del móvil
 
@@ -626,3 +626,13 @@ Arreglo fuera de lote, pedido por el dueño del mazo.
 - **Los títulos de escena de las conversaciones, en inglés y en chino** (`scene_en`, `scene_zh`; en la exportación, `sceneEn` y `sceneZh`), para que la web los ponga en el idioma de su interfaz. `check` da error si falta alguno.
 
 Vive en: `docs/design.md` («Comentarios», «Conversaciones», «Garantías»), `docs/norms.md`, `settings/pipeline.json`, `anki.py` (`mnemonic_mark_css`, `validate_conversations`, `export_conversations`), `3-data/conversations/`.
+
+### 2026-12-04 · 40 nuevas al día y lo ya visto, junto a lo de clase
+
+Arreglo fuera de lote. El dueño se nota muy por delante del mazo: de 866 palabras, 722 tenían todas sus tarjetas aún nuevas y 251 de ellas ya le habían salido en tarjetas que estudió (de objetivo o de contexto, o como palabra de una frase que vio). Y promete más ritmo: «te juro que a partir de hoy me pongo a hacer 40 al día».
+
+- **40 nuevas al día** (`NEW_PER_DAY`, y `STUDY_PACE` para los días de cola). `STAGE_GAP` sigue al ritmo, como se decidió el 2026-10-19: de 30 a 40, un día de estudio entre los pasos de una palabra. Los repasos siguen con un máximo de 300: a 40 nuevas son unos 200 a 320 al día, y lo que pase del límite espera al día siguiente; se sube si llega a menudo. Se vuelve a 30 si los repasos pasan de una hora o el «Otra vez», del 30 %. Sustituye al ritmo de 30 del 2026-10-19.
+- **Lo ya visto, junto a lo de clase** (interruptor `met-first-order`, nuevo). Una nueva cuyos objetivos ya salieron en tarjetas estudiadas, sin tener aún una estudiada propia, sale en la parte delantera: de cada 10, 3 de lo ya visto (`MET_SHARE`) y 7 de lo de clase, y entre lo ya visto, nivel a nivel. Lo calcula `push` con la foto que ya hace antes de importar (`studied_in`, `met_items`), sin llamadas de más a Anki; el complemento de orden no cambia. Descartado ponerlo detrás de todo lo de clase: con unas 1.300 nuevas de clase, lo ya visto habría esperado más de un mes; y delante de lo de clase, que rompería «lo de clase, antes que nada». Hipótesis en prueba.
+- **GGUF.OS, a la vez.** El dueño: «si alguna vez cambia algo relevante de cómo se estructura Anki, debería cambiarse también el settings de eso en GGUF, tipo ajustes por tipo de panel también y esa clase de cosas, pormenorizadas». Queda como regla de trabajo, con la lista de lo que hay que cambiar.
+
+Vive en: `docs/owner.md` («Decisiones», «Lo que lo refleja en GGUF.OS»), `docs/goal.md` («Qué entra y qué sale primero»), `docs/design.md` («Niveles», «Anki», «Garantías»), `docs/norms.md`, `settings/pipeline.json`, `docs/hypotheses.md`, `AGENTS.md`, `anki.py` (`NEW_PER_DAY`, `STUDY_PACE`, `STAGE_GAP`, `MET_FIRST_ORDER`, `MET_SHARE`, `studied_in`, `met_items`, `new_card_order`, `cmd_push`, `push_dry_run`).

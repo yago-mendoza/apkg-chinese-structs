@@ -83,7 +83,7 @@ AUDIO_PREFIX = "acs_"
 MODEL_TYPED_NAME = "Chino práctico (tecleada)"
 MODEL_SELF_NAME = "Chino práctico (autoevaluación)"
 DECK_PRESET = "🐉 Chino práctico"          # preset propio: nunca tocar el de otros mazos
-NEW_PER_DAY, REVIEWS_PER_DAY = 30, 300
+NEW_PER_DAY, REVIEWS_PER_DAY = 40, 300
 TESTING_PHASE = False      # fase de pruebas cerrada (docs/owner.md): `push --reset` se niega salvo --force
 LEARN_STEPS = [1.0, 10.0]  # minutos: una nueva vuelve en la misma sesión antes de pasar a días
 RELEARN_STEPS = [10.0]     # minutos: una tarjeta fallada vuelve en la misma sesión, no al día siguiente
@@ -6056,12 +6056,14 @@ STAGE_LAG = 1
 STAGE = {"read": 0, "contrast": 1, "components": 1, "nuance": 1, "listen": 2, "tones": 3,
          "produce": 4, "derive": 4, "cloze": 4, "speak": 5, "pattern": 5, "comprehension": 5, "charsound": 3,
          "compose": 5}
-STAGE_GAP = 30     # posiciones (las nuevas de un día, STUDY_PACE) entre un paso de una entrada y el siguiente
+STAGE_GAP = 40     # posiciones (las nuevas de un día, STUDY_PACE) entre un paso de una entrada y el siguiente
 
 
-def new_card_order(entries, sentences, exercises, pending=None):
+def new_card_order(entries, sentences, exercises, pending=None, met=None):
     """Posición de cada ejercicio entre las nuevas. Primero lo de clase, sea del nivel que sea (`class_date`), por
-    dos colas a la vez (`class_queues`); después, por nivel del HSK (lo básico antes). Dentro de cada bloque,
+    dos colas a la vez (`class_queues`), y a su lado lo ya visto (`met`, de `met_items`: con `MET_FIRST_ORDER`, de
+    cada 10 nuevas del principio, `MET_SHARE` de las tarjetas cuyos objetivos ya vio en tarjetas estudiadas, nivel a
+    nivel); después, el resto por nivel del HSK (lo básico antes). Dentro de cada bloque,
     siempre mezclado por tipo (YAGO, 2026-10-10: «el mazo siempre debe estar mezclado»): las tarjetas forman cuatro
     colas (oír, decir, leer, otros; `skill_of`) y se van tomando de la que va más retrasada en proporción a su tamaño,
     así que cualquier tramo trae de todas. Cada cola va en su orden: primero lo que se va a decir, luego lo que se va a
@@ -6097,13 +6099,26 @@ def new_card_order(entries, sentences, exercises, pending=None):
     needs = {ex["id"]: shown_context(ex, pw) for ex in exercises}
     block = {d: interleave_streams([ex for ex in exercises if dates[ex["id"]] == d], key, needs=needs) for d in days}
     merged = class_queues([block[d] for d in reversed(days)], [block[d] for d in days])
+    # Lo ya visto, junto a lo de clase (YAGO, 2026-12-04): una tarjeta cuyos objetivos ya salieron en tarjetas que
+    # estudió (de objetivo, de contexto o de ejemplo, o como palabra de una frase que vio) sale en la parte delantera,
+    # `MET_SHARE` de cada 10 y nivel a nivel; lo de clase se queda con el resto y sigue en su orden.
+    met_ids = {ex["id"] for ex in exercises if MET_FIRST_ORDER and met and not dates[ex["id"]]
+            and ex.get("targets") and all(t in met for t in ex["targets"])}
+    if met_ids:
+        early = {}
+        for ex in exercises:
+            if ex["id"] in met_ids:
+                early.setdefault(exercise_level(ex, eby, sby, levels), []).append(ex)
+        met_order = [x for lv in sorted(early, key=lambda v: (v is None, v or 0))
+                     for x in interleave_streams(early[lv], key, needs=needs)]
+        merged = class_queues([merged], [met_order], share=1 - MET_SHARE)
     # Y otra pasada de mezcla por tipo sobre el bloque entero, respetando dentro de cada tipo el orden de las colas:
     # al juntar dos principios de clase no se amontonan las de oír.
     at, xby = {x: n for n, x in enumerate(merged)}, {ex["id"]: ex for ex in exercises}
     order = interleave_streams([xby[x] for x in merged], lambda ex: at[ex["id"]], needs=needs)
     by_level = {}
     for ex in exercises:
-        if not dates[ex["id"]]:
+        if not dates[ex["id"]] and ex["id"] not in met_ids:
             by_level.setdefault(exercise_level(ex, eby, sby, levels), []).append(ex)
     for lv in sorted(by_level, key=lambda v: (v is None, v or 0)):
         order += interleave_streams(by_level[lv], key, needs=needs)
@@ -6230,6 +6245,41 @@ def class_date(ex, eby, sby):
     found += [str(it["source"]["with_class"]) for t in ex.get("targets", []) if (it := eby.get(t) or sby.get(t))
               and (it.get("source") or {}).get("with_class")]
     return min(found) if found else None
+
+
+# Lo ya visto, antes (interruptor `met-first-order`; YAGO, 2026-12-04, al ver que iba muy por delante del mazo): una
+# palabra o frase que ya le salió en tarjetas que estudió, sin haber estudiado aún una suya, sale junto a lo de clase.
+MET_FIRST_ORDER = True
+MET_SHARE = 0.3            # de cada 10 nuevas de la parte delantera, 3 de lo ya visto y 7 de lo de clase
+
+
+def studied_in(snap):
+    """Ejercicios estudiados según una foto de `progress_snapshot`: alguna tarjeta con respuestas de verdad en el
+    historial que hoy no es nueva (una nueva con repasos viejos perdió su programación: no cuenta como estudiada)."""
+    return {s["ex"] for s in (snap or {}).get("cards", {}).values()
+            if s.get("ex") and s.get("type") not in (None, 0) and ((s.get("hist") or {}).get("answers") or 0) > 0}
+
+
+def met_items(entries, sentences, exercises, studied):
+    """Entradas y frases que ya vio en tarjetas estudiadas (`studied`, ids de ejercicio) y que aún no tienen una
+    estudiada propia: los objetivos y el `context` de esas tarjetas, las frases que enseñan (la suya, `sentence`, y
+    los ejemplos del reverso, `examples_for`) y las palabras (`ref` de sus segmentos) de cada frase de esas. Menos todo
+    lo que es objetivo de alguna tarjeta estudiada."""
+    eby, sby = {e["id"]: e for e in entries}, {x["id"]: x for x in sentences}
+    xby = {x["id"]: x for x in exercises}
+    seen, own = set(), set()
+    for xid in studied:
+        ex = xby.get(xid)
+        if not ex:
+            continue
+        own.update(ex.get("targets", []))
+        shown = list(ex.get("targets", [])) + list(ex.get("context", [])) + examples_for(ex, sby, eby)
+        if ex.get("sentence"):
+            shown.append(ex["sentence"])
+        for it in shown:
+            seen.add(it)
+            seen.update(g["ref"] for g in (sby.get(it) or {}).get("segments", []) if g.get("ref"))
+    return {i for i in seen - own if i in eby or i in sby}
 
 
 CHAIN = {"read", "listen", "tones", "produce", "derive", "cloze", "speak"}   # los pasos de una entrada, en orden STAGE
@@ -6828,6 +6878,10 @@ def push_dry_run():
         print(f"En Anki: {len(before['cards'])} tarjetas, {studied} con progreso (foto en {path}).")
         print(f"La importación añadiría {sum(1 for ex in notes if ex not in have)} nota(s) y actualizaría el texto de "
               f"las demás; no cambia la programación de ninguna tarjeta que ya exista.")
+        if MET_FIRST_ORDER:
+            met = met_items(*load(), studied_in(before))
+            print(f"Orden de nuevas: {len(met)} palabra(s) y frase(s) ya vistas en tarjetas estudiadas saldrían junto "
+                  "a lo de clase.")
         lost = unlogged_resets(before)
         if lost:
             print(f"Aviso: {len(lost)} tarjeta(s) nuevas con repasos en el registro (perdieron su programación antes; "
@@ -6990,9 +7044,14 @@ def cmd_push(allow_missing_audio, sync, prune=False, reset=False, force=False, p
     sync_templates()
     if reset:
         print(f"Progreso reiniciado: {reset_progress()} tarjeta(s) vuelven a nuevas.")
+    # Lo ya visto en tarjetas estudiadas (`met-first-order`), según la foto de antes de importar: importar no cambia
+    # qué está estudiado, y un reinicio lo deja todo nuevo.
+    met = met_items(entries, sentences, exercises, set() if reset else studied_in(before)) if MET_FIRST_ORDER else set()
     try:
-        moved = reorder_new(lambda pending: new_card_order(entries, sentences, exercises, pending))
-        print(f"Orden de nuevas: {moved} tarjeta(s) recolocada(s).")
+        moved = reorder_new(lambda pending: new_card_order(entries, sentences, exercises, pending, met=met))
+        print(f"Orden de nuevas: {moved} tarjeta(s) recolocada(s)"
+              + (f"; {len(met)} palabra(s) y frase(s) ya vistas en tarjetas estudiadas salen junto a lo de clase."
+                 if met else "."))
     except RuntimeError as e:
         print(f"Orden de nuevas: sin aplicar ({e}).")
     orphans(exercises, prune, force)
@@ -7096,7 +7155,7 @@ CARDS_CAP_SINCE = "2026-10-09"  # la regla frena lo que entra desde entonces; lo
 # Oír, menos y más difícil (YAGO, review 010): ahora toca aprender palabras y sus hanzi; las de oír, retos.
 SKILL_TARGETS = {"oír": (1 / 4, None), "decir": (1 / 4, None), "leer": (None, 1 / 3), "otros": (None, 1 / 4)}
 UPCOMING_NEW = 400              # nuevas próximas sobre las que se mide la mezcla: lo que va a estudiar, no el mazo
-STUDY_PACE = 30                 # nuevas que abre al día de verdad (docs/owner.md); el límite de Anki es NEW_PER_DAY
+STUDY_PACE = 40                 # nuevas que abre al día de verdad (docs/owner.md); el límite de Anki es NEW_PER_DAY
 QUEUE_DAYS_MAX = 21             # días de nuevas de su nivel en cola: por encima, aviso
 BALANCE_DAYS = 14               # periodo de la carga diaria
 

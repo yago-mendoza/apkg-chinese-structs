@@ -228,7 +228,7 @@ class Preflight(unittest.TestCase):
 class PushGuard(unittest.TestCase):
     """`push` entero contra la colección falsa, sin compilar ni escribir copias."""
 
-    def run_push(self, fake, **kw):
+    def run_push(self, fake, extra=(), **kw):
         patches = [mock.patch.object(anki, "anki_request", fake), mock.patch.object(anki, "cmd_build", lambda *a: 0),
                    mock.patch.object(anki, "anki_ready", lambda: True),
                    mock.patch.object(anki, "anki_running", lambda: True),
@@ -242,7 +242,7 @@ class PushGuard(unittest.TestCase):
                    mock.patch.object(anki, "orphans", lambda *a: None),
                    mock.patch.object(anki, "place_by_theme", lambda e: (0, [])),
                    mock.patch.object(anki, "ensure_limits", lambda: "ok"),
-                   mock.patch.object(anki, "send_study_log", lambda: None)]
+                   mock.patch.object(anki, "send_study_log", lambda: None)] + list(extra)
         for p in patches:
             p.start()
         try:
@@ -256,6 +256,23 @@ class PushGuard(unittest.TestCase):
     def studied(self):
         return [card(1, "x.review", 2, due=TODAY + 7, ivl=20, factor=2500, reps=4, revlog=[answer(380, 20)]),
                 card(2, "x.new")]
+
+    def test_new_cards_are_ordered_with_what_studied_cards_showed(self):
+        # `met-first-order`: push saca lo ya visto de su propia foto (x.review está estudiada y enseña w.seen en su
+        # contexto), y con --reset nada está estudiado.
+        data = ([{"id": "w.a", "kind": "word", "hanzi": "甲甲", "level": 1, "use": "say"},
+                 {"id": "w.seen", "kind": "word", "hanzi": "乙乙", "level": 2, "use": "say"}], [],
+                [{"id": "x.review", "type": "read", "targets": ["w.a"], "context": ["w.seen"]},
+                 {"id": "x.new", "type": "read", "targets": ["w.seen"]}])
+        for reset, want in ((False, {"w.seen"}), (True, set())):
+            got = []
+            extra = [mock.patch.object(anki, "load", lambda: data),
+                     mock.patch.object(anki, "reset_progress", lambda: 0),
+                     mock.patch.object(anki, "reorder_new", lambda f: len(f({"x.new"}))),
+                     mock.patch.object(anki, "new_card_order", lambda *a, met=None: got.append(met) or {"x.new": 0})]
+            rc, out = self.run_push(FakeCollection(self.studied()), extra, reset=reset, force=True)
+            self.assertEqual(got, [want], out)
+            self.assertIn("Orden de nuevas: 1 tarjeta(s) recolocada(s)", out)
 
     def test_clean_import_syncs(self):
         fake = FakeCollection(self.studied())

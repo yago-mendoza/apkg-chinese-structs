@@ -60,6 +60,12 @@ Lo que creemos que ayuda a aprender a quien estudia con este mazo, cómo se comp
 - **Cómo se mide**: el «Otra vez» de las entradas con «Para entender» (再说一遍, 左右, 斤, 哪, 还是…) antes y después, en `stats`, y lo que diga del recuadro 💡.
 - **Regla**: `docs/design.md`, «Comentarios» y «Tarjetas» (reverso).
 
+### 🧪 Lo ya visto, delante, pone el mazo a su altura
+
+- **Desde**: 2026-12-04, fuera de lote. **De dónde**: el dueño se nota muy por delante del mazo; de 866 palabras, 722 tenían todas sus tarjetas nuevas y 251 de ellas ya le habían salido en tarjetas estudiadas. «Te juro que a partir de hoy me pongo a hacer 40 al día».
+- **Cómo se mide**: en `stats`, el «Otra vez» de las primeras tarjetas de lo ya visto frente al de las demás nuevas (debería ser más bajo), y si dice que el mazo ya no va por detrás de lo que sabe.
+- **Regla**: `docs/goal.md`, «Qué entra y qué sale primero».
+
 ## Confirmadas
 
 ### ✅ Ver el tono en color le ayuda a recordarlo
