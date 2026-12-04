@@ -2267,3 +2267,25 @@ class PinyinInPanels(unittest.TestCase):
         self.assertEqual(anki.oversized_sets([dict(g, accept_long="la lista entera, para el cuaderno")]), [])
         self.assertEqual(anki.oversized_sets([dict(g, members=g["members"][:4])]), [])
         self.assertEqual(anki.oversized_sets(self.entries), [])
+
+
+class NoLineDiagrams(unittest.TestCase):
+    """`no-line-diagrams` (2026-11-30, aplicado el 2026-12-04): ningún reverso dibuja la franja del día, la escala ni el
+    eje de tiempo de un grupo; los datos se quedan en los grupos."""
+
+    def test_no_card_draws_a_line_diagram(self):
+        entries, sentences, exercises = anki.load()
+        eby, sby = {e["id"]: e for e in entries}, {s["id"]: s for s in sentences}
+        refs = set().union(*(anki.diagram_refs(g) | {m["ref"] for m in g.get("members", [])}
+                             for g in entries if g.get("kind") == "group" and anki.diagram_refs(g)))
+        self.assertTrue(refs)                                   # los datos siguen ahí
+        manifest, seen = anki.load_manifest(), 0
+        for ex in exercises:
+            if refs & set(ex.get("targets") or []):
+                seen += 1
+                f = anki.card_fields(ex, eby, sby, manifest, set())
+                for html in f.values():
+                    if isinstance(html, str):
+                        for cls in ('class="timeline"', 'class="scale"', 'class="aspect"', "tl-row", "sc-pt", "as-row"):
+                            self.assertNotIn(cls, html, ex["id"])
+        self.assertGreater(seen, 20)

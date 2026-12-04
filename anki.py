@@ -4758,16 +4758,12 @@ def card_fields(ex, eby, sby, manifest, media_files):
                 rows += example_html(per_member[m["ref"]])
             rows += "</div>"
         # Orden y aspecto por lo que es el grupo (review 013): el de la propia tarjeta de contraste es la pregunta y
-        # va arriba; las familias (series de significado, patrones, la misma pieza de sonido), con su diagrama, abajo;
-        # lo que solo se parece a la vista o al oído, lo último (su tarjeta de contraste ya lo separa).
+        # va arriba; las familias (series de significado, patrones, la misma pieza de sonido), abajo; lo que solo se
+        # parece a la vista o al oído, lo último (su tarjeta de contraste ya lo separa). Sin diagramas de línea
+        # (`no-line-diagrams`): la franja, la escala y el eje se quedan en los datos; el tramo o el valor, en la pista.
         rank, kind = ((1.5, "group") if g is group else (9, "confusable") if g.get("basis") in CONFUSABLE_BASES
                       else (8.6, "family"))
-        add(rank, f"<h4>{esc(g.get('title'))}</h4>{px(g.get('explanation'), in_rows)}{rows}{diagrams_html(g, eby, targets)}", kind)
-    # Una franja (review 011: «mini diagramas que ayuden a entender», con 早上 y 上午): también en las tarjetas de
-    # una palabra de la franja cuyo grupo no sale en la tarjeta.
-    for g in eby.values():
-        if g not in shown_groups and targets & diagram_refs(g) and ex["type"] != "contrast":
-            add(8.6, f"<h4>{esc(g.get('title'))}</h4>{diagrams_html(g, eby, targets)}", "family")
+        add(rank, f"<h4>{esc(g.get('title'))}</h4>{px(g.get('explanation'), in_rows)}{rows}", kind)
     for tid in note_targets:
         t = eby.get(tid, {})
         st = char_status(t)

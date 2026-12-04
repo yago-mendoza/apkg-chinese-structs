@@ -677,3 +677,9 @@ De los apuntes del lote 021 (del 2 al 4 de diciembre); el código, en una sesió
 - **GGUF.OS.** Ninguna de sus pantallas lista las normas de contenido ni pinta paneles, así que no cambia nada allí.
 
 Vive en: `docs/goal.md` («Cómo se practican las frases»: tarjetas para las fórmulas, el reverso), `docs/design.md` («Datos», «Tarjetas», «Garantías»), `docs/norms.md`, `settings/pipeline.json`, `anki.py` (`annotate_pinyin`, `run_pinyin`, `_pinyin_follows`, `useful_hear_only`, `oversized_sets`, `card_fields`), `3-data/sentences/`, `3-data/lexicon/` (`accept_long`), `tests/test_anki.py` (`PinyinInPanels`).
+
+### 2026-12-04 · Revisión del mazo: sin diagramas, tonos realizados, duplicados fuera y lecciones repartidas
+
+Arreglo fuera de lote, a partir de una revisión de solo lectura del mazo ya compilado; cada punto se comprobó contra los datos y lo que no se sostenía se descartó.
+
+- **Sin diagramas de línea, aplicado** (`no-line-diagrams`, decidido el 2026-11-30). `card_fields` ya no dibuja `diagrams_html`: en el mazo compilado salían en 24 notas la franja del día y en 55 la escala. Los datos (`timeline`, `scale`, `aspect`) se quedan y `check` los sigue validando; el tramo o el valor ya estaba en la pista de cada miembro (上午 «de 8 a 12», 斤 «500 g») y el de 早上, en su nota. Prueba: `NoLineDiagrams`.

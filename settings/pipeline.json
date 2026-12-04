@@ -1267,8 +1267,8 @@
     "true": "Ninguna tarjeta dibuja diagramas de línea (franja del día, escala, eje de tiempo); lo que aclaran va en las pistas y en un «Para entender».",
     "false": "Las tarjetas pueden dibujar los diagramas de un grupo."
    },
-   "enforcedBy": "sin aplicar: `card_fields` dibuja `diagrams_html` (rango 8.6)",
-   "deterministic": false,
+   "enforcedBy": "`card_fields` (no dibuja `diagrams_html`); prueba `NoLineDiagrams`",
+   "deterministic": true,
    "step": "7",
    "rule": "design «Tarjetas» (sin diagramas de línea); goal «Cómo se practican las frases»"
   },
