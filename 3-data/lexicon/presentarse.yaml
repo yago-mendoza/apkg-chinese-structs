@@ -41,6 +41,27 @@ entries:
       - {by: agent, aim: shape, kind: mnemonic, private: false, date: '2026-09-27', text: '美: 大 «persona» con 羊 «carnero» encima, como adorno de cuernos: bello.'}
       - {by: agent, kind: linguistic, private: false, date: '2026-09-27', text: '美国 es en parte transcripción: 美 měi imita el sonido de «América» y de paso significa «bello».'}
       - {by: agent, date: '2026-12-04', kind: tip, private: false, text: 'Lo que más fallas al leer (8 de 22): no lo confundas con 英国 Yīngguó «Reino Unido». 美 lleva los cuernos del carnero 羊 arriba; 英 lleva la hierba 艹. Měi baja y sube, como al decir «Mé-rica».'}
+  - id: c.mei.beautiful
+    use: context
+    use_reason: 'Solo para separarlo de 每 y 没 dentro de 美国; se aprende con la palabra.'
+    kind: character
+    hanzi: 美
+    pinyin: měi
+    meaning: {es: 'bonito; (en 美国) América', en: 'beautiful; (in 美国) America'}
+    standalone: rare
+    source: {origin: review, batch: 021-2026-12-04-quedar-series-y-paneles, file: 'revisión del mazo, 2026-12-04: 美国 es la palabra que más falla al leer', date: '2026-12-04'}
+    comments: []
+  - id: g.mei-mei-mei
+    kind: group
+    basis: soundalike
+    title: '美, 每 y 没: mei'
+    explanation: '美 y 每 suenan igual; 没 sube. Por la forma, cada uno es otra cosa.'
+    members:
+      - {ref: c.mei.beautiful, cue: '羊 sin cola arriba y 大 abajo (美国)'}
+      - {ref: w.mei.each, cue: '母 abajo (每天)'}
+      - {ref: w.mei, cue: '氵 a la izquierda; sube (2.º)'}
+    source: {origin: review, batch: 021-2026-12-04-quedar-series-y-paneles, file: 2026-12-04_wa-2026-12-04-0046.md, date: '2026-12-04'}
+    comments: []
   - id: w.zhongwen
     use: say
     role: content
@@ -402,11 +423,21 @@ entries:
     hanzi: 英国
     pinyin: Yīngguó
     meaning: {es: 'Reino Unido, Inglaterra', en: 'United Kingdom, England'}
-    level: 2
+    level: 1
     level_reason: país muy frecuente, al nivel de 美国; 国 y 人 ya son HSK 1
     source: {origin: class, batch: 004-2026-10-02-ser-nombres-y-describir, file: diapositivas 2026-09-29, date: '2026-09-29'}
     comments:
       - {by: agent, aim: meaning, kind: mnemonic, private: false, date: '2026-12-01', text: '英 yīng suena a «Eng-», de England. Lleva hierba 艹 arriba: los prados ingleses.'}
+  - id: g.meiguo-yingguo
+    kind: group
+    basis: visual
+    title: '美国 Měiguó y 英国 Yīngguó'
+    explanation: 'Los dos acaban en 国; los separa el primer carácter.'
+    members:
+      - {ref: w.meiguo, cue: '美: 羊 con cuernos arriba, 大 abajo'}
+      - {ref: w.yingguo, cue: '英: hierba 艹 arriba, 央 abajo'}
+    source: {origin: review, batch: 021-2026-12-04-quedar-series-y-paneles, file: 'revisión del mazo, 2026-12-04: 美国 falla al leer 8 de 22 veces', date: '2026-12-04'}
+    comments: []
   - id: e.xinghui
     use: hear
     role: content

@@ -1068,8 +1068,10 @@ class Batch011(unittest.TestCase):
     def test_class_comes_first_whatever_the_level(self):
         order = anki.new_card_order(self.entries, self.sentences, self.exercises)
         cai = min(order[x["id"]] for x in self.exercises if x.get("targets", [None])[0] == "w.cai.guess")   # HSK 5, de clase
-        gei = min(order[x["id"]] for x in self.exercises if x.get("targets", [None])[0] == "w.gei.to")      # HSK 1, no
-        self.assertLess(cai, gei)
+        # 做, HSK 1 y no de clase (antes 给, que desde el 2026-12-04 sale en el anverso de 约 / 给, de clase, y por eso
+        # se adelanta: lo que una tarjeta de clase enseña escrito va antes).
+        zuo = min(order[x["id"]] for x in self.exercises if x.get("targets", [None])[0] == "w.zuo.do")
+        self.assertLess(cai, zuo)
         dates = [anki.class_date(x, self.eby, self.sby) for x in sorted(self.exercises, key=lambda x: order[x["id"]])]
         seen = [d for d in dates if d]
         # El bloque de clase va delante, entero; dentro solo se cuela lo que una tarjeta de clase enseña escrito y
@@ -1513,7 +1515,7 @@ class Lot014(unittest.TestCase):
             "c.ren": {"id": "c.ren", "kind": "component", "hanzi": "亻"},
         }
         self.eby["g.ma"] = {"id": "g.ma", "kind": "group", "basis": "visual", "title": "妈 y 吗",
-                            "members": [{"ref": "w.ma"}, {"ref": "w.ma.q"}]}
+                            "members": [{"ref": "w.ma", "cue": "女 a la izquierda"}, {"ref": "w.ma.q", "cue": "口 a la izquierda"}]}
         self.eby["g.peso"] = {"id": "g.peso", "kind": "group", "basis": "set", "title": "Pesos",
                               "members": [{"ref": "w.ke"}, {"ref": "w.jin"}],
                               "scale": [{"ref": "w.ke", "label": "1 g"}, {"ref": "w.jin", "label": "500 g"}]}
@@ -2317,3 +2319,77 @@ class SandhiSpelling(unittest.TestCase):
                                  for g in s["segments"]]) for s in sentences if s["id"] == "s.zhege-bu-dui"]
         anki.sandhi_rules([], bad, [], errors)
         self.assertEqual(len(errors), 1)
+
+
+class NoConfundir(unittest.TestCase):
+    """2026-12-04 (`no-confundir-panel`): un solo recuadro «No confundir» al final del reverso, con hasta cuatro filas
+    (marca, hanzi, pinyin, pista y código), de los grupos de la palabra, de sus caracteres y de sus matices; nada por
+    encima del nivel de la tarjeta; ninguno en las tarjetas de contraste ni de matiz."""
+
+    @classmethod
+    def setUpClass(cls):
+        cls.entries, cls.sentences, cls.exercises = anki.load()
+        cls.eby = {e["id"]: e for e in cls.entries}
+        cls.sby = {s["id"]: s for s in cls.sentences}
+        cls.xby = {x["id"]: x for x in cls.exercises}
+
+    def notes(self, xid):
+        with mock.patch.object(anki, "load_lapses", return_value={"entries": {}, "exercises": {}}):
+            return anki.card_fields(self.xby[xid], self.eby, self.sby, {}, set())["notes"]
+
+    def rows(self, xid, lapses=None):
+        x = self.xby[xid]
+        lv = max([v for v in (anki.level_of(t, self.eby, self.sby, anki.hsk_levels()) for t in x["targets"]) if v]
+                 or [0]) or None
+        return anki.no_confundir_rows(x, self.eby, self.sby, self.exercises, card_lv=lv,
+                                      lapses=lapses or {"entries": {}, "exercises": {}})
+
+    def test_one_box_with_tagged_rows(self):
+        notes = anki.strip_notebook_links(anki.strip_tone_spans(self.notes("x.dictation.mang")))   # 忙: 忘, por 亡
+        self.assertEqual(notes.count('class="note note--confusable"'), 1)
+        box = notes.split('class="note note--confusable"')[1]
+        self.assertIn("No confundir", box)
+        self.assertIn('class="vs-hz">忘</b>', box)
+        self.assertIn("🧩", box)
+        self.assertNotIn("vs-ex", box)                                     # una pista, sin frase
+
+    def test_the_characters_of_a_word_bring_their_look_alikes(self):
+        self.assertIn("c.wu.noon", [r["ref"] for r in self.rows("x.read.niurou")])   # 牛肉: 牛 / 午
+
+    def test_never_above_the_card_level(self):
+        self.assertNotIn("w.dajia", [r["ref"] for r in self.rows("x.read.dou")])     # 大家 es HSK 2; 都, 1
+        self.assertIn("w.dou", [r["ref"] for r in self.rows("x.read.dajia")])
+
+    def test_rows_are_few_and_each_says_what_separates(self):
+        sample = [x for x in self.exercises if x["type"] in ("read", "listen", "produce")][::7]
+        for x in sample:
+            rows = self.rows(x["id"])
+            self.assertLessEqual(len(rows), anki.NC_ROWS_MAX, x["id"])
+            self.assertTrue(all(r["cue"] for r in rows), x["id"])
+
+    def test_contrast_and_nuance_cards_have_no_box(self):
+        for t in ("contrast", "nuance"):
+            x = next(x for x in self.exercises if x["type"] == t)
+            self.assertNotIn("No confundir", self.notes(x["id"]))
+
+    def test_what_fails_most_goes_first(self):
+        refs = [r["ref"] for r in self.rows("x.read.dou")]
+        self.assertGreater(len(refs), 1)
+        last = refs[-1]
+        first = [r["ref"] for r in self.rows("x.read.dou", {"entries": {last: 9}, "exercises": {}})][0]
+        self.assertEqual(first, last)
+
+    def test_series_partners_are_not_repeated(self):
+        notes = self.notes("x.dictation.num.shi")                          # 十: 是 / 事 / 试, una vez
+        self.assertEqual(anki.strip_notebook_links(anki.strip_tone_spans(notes)).count('class="vs-hz">是</b>'), 1)
+
+    def test_candidates_skip_grouped_and_dismissed_pairs(self):
+        mang = {"id": "w.t.mang", "kind": "word", "hanzi": "忙", "pinyin": "máng", "use": "say", "meaning": {"es": "ocupado"}}
+        wang = {"id": "w.t.wang", "kind": "word", "hanzi": "忘", "pinyin": "wàng", "use": "say", "meaning": {"es": "olvidar"}}
+        with mock.patch.dict(anki.LOADED, {"exercises": []}):
+            got = anki.confusion_candidates([mang, wang], lapses={"entries": {}})
+            self.assertEqual([(a["id"], b["id"]) for _, a, b, _ in got], [("w.t.mang", "w.t.wang")])
+            self.assertEqual(anki.confusion_candidates([dict(mang, alike_seen=["w.t.wang"]), wang], lapses={}), [])
+            grp = {"id": "g.t", "kind": "group", "basis": "phonetic",
+                   "members": [{"ref": "w.t.mang", "cue": "a"}, {"ref": "w.t.wang", "cue": "b"}]}
+            self.assertEqual(anki.confusion_candidates([mang, wang, grp], lapses={}), [])

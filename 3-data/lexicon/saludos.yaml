@@ -162,6 +162,16 @@ entries:
       - {by: agent, kind: linguistic, private: false, date: '2026-10-07', text: 'Palabra a palabra: 晚 «noche» + 安 «paz»: «noche tranquila».'}
       - {by: agent, kind: linguistic, private: false, date: '2026-10-01', text: 'Solo para despedirse antes de dormir. Al llegar por la noche se dice 晚上好 wǎnshang hǎo.'}
       - {by: agent, aim: shape, date: '2026-12-01', kind: mnemonic, private: false, text: '安 es una mujer 女 bajo un techo 宀: en casa y tranquila. 晚 «noche» + 安 «paz»: noche en paz, a dormir.'}
+  - id: g.wanshanghao-wanan
+    kind: group
+    basis: meaning
+    title: '晚上好 y 晚安: «buenas noches»'
+    explanation: 'Uno saluda y el otro despide.'
+    members:
+      - {ref: e.wanshanghao, cue: 'al llegar o al encontrarse'}
+      - {ref: e.wanan, cue: 'al irse a dormir, lo último del día'}
+    source: {origin: review, batch: 021-2026-12-04-quedar-series-y-paneles, file: 2026-12-04_wa-2026-12-04-0046.md, date: '2026-12-04'}
+    comments: []
   - id: e.mingtianjian
     use: say
     role: content
@@ -291,6 +301,16 @@ entries:
     comments:
       - {by: agent, aim: shape, date: '2026-12-01', kind: mnemonic, private: false, text: '忙 es el corazón 忄 junto a 亡 «perderse»: tan liado que pierdes el corazón. Máng sube, como el estrés.'}
       - {by: agent, date: '2026-12-01', kind: usage, private: false, text: 'Es adjetivo: va con 很 y sin 是. 我很忙 «estoy liado»; 你忙吗？ «¿estás ocupado?».'}
+  - id: g.mang-wang
+    kind: group
+    basis: phonetic
+    title: '忙 máng y 忘 wàng'
+    explanation: 'Comparten 亡, que les da el sonido; el corazón cambia de sitio.'
+    members:
+      - {ref: w.mang, cue: '忄 a la izquierda; sube (2.º)'}
+      - {ref: w.wang.forget, cue: '心 debajo; cae (4.º)'}
+    source: {origin: inbox, batch: 010-2026-10-11-construir-numeros-y-movimiento, file: review-009-2026-10-10-situaciones-huecos-y-contrastes.md, date: '2026-10-11'}
+    comments: []
   - id: w.hai.still
     use: say
     role: function
@@ -623,6 +643,16 @@ entries:
     - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, text: 'Un hilo 纟 que ata a dos para verse: quedar es atarse a una cita. Suena como 月 «luna», pero alto y plano.', aim: shape}
     - {by: yago, date: '2026-12-04', kind: note, private: false, text: '改天再约吧 «ya quedaremos otro día»: 改天 hace de complemento de tiempo, 约 es el verbo y 再 es «más adelante», no «otra vez». El molde vale con otros cuándos: 改天再聊吧, 回头再聊吧, 有空再聊吧, 等一下再聊吧.', original: '改天再约吧 «Ya quedaremos otro día». 改天 funciona como adverbio de tiempo; 约 es el verbo principal; 再 significa aquí «más adelante», no «otra vez». Estructura: circunstancia temporal + 再 + verbo + 吧 (改天再聊吧, 回头再聊吧, 有空再聊吧, 等一下再聊吧). (Y0C7X)'}
     - {by: yago, date: '2026-12-04', kind: usage, private: false, text: '约你见面 no es redundante: 约 es tomar la iniciativa de la cita y 见面, el encuentro. 约你 + plan: 约你吃饭, 约你喝咖啡, 约你看电影.', original: 'No, 约你见面 (yuē nǐ jiànmiàn) no es redundante, aunque pueda parecerlo. 我想约你吃饭 / 喝咖啡 / 看电影 / 聊天 / 见面. (Y07CX)'}
+  - id: g.gei-yue
+    kind: group
+    basis: visual
+    title: '给 gěi y 约 yuē'
+    explanation: 'Los dos llevan 纟 a la izquierda; los separa la derecha.'
+    members:
+      - {ref: w.gei.to, cue: '合 a la derecha'}
+      - {ref: w.yue, cue: '勺 a la derecha: un gancho con un punto'}
+    source: {origin: review, batch: 021-2026-12-04-quedar-series-y-paneles, file: 2026-12-04_wa-2026-12-04-0046.md, date: '2026-12-04'}
+    comments: []
   - id: e.nine
     use: say
     role: content

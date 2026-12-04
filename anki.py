@@ -144,7 +144,19 @@ def load():
                     out[key].append(item)
     CLASSIFIERS.clear()
     CLASSIFIERS.update(e["id"] for e in out["entries"] if pos_of(e) == "clasificador")
+    LOADED.clear()
+    LOADED.update(entries={id(e) for e in out["entries"]}, exercises=out["exercises"])
     return out["entries"], out["sentences"], out["exercises"]
+
+
+LOADED = {}   # lo último que cargó `load`: las tarjetas del mazo, para los paneles que citan otras tarjetas
+
+
+def loaded_exercises(eby):
+    """Las tarjetas del mazo si `eby` es el que cargó `load` (sus entradas son las mismas), o []: los datos hechos a
+    mano de una prueba no ven las tarjetas del mazo."""
+    ids = LOADED.get("entries") or set()
+    return LOADED.get("exercises", []) if eby and id(next(iter(eby.values()))) in ids else []
 
 
 def baseline_exercises():
@@ -3322,6 +3334,7 @@ def quality_rules(entries, sentences, exercises, eby, sby, errors, warnings):
     standard_rules(entries, sentences, eby, errors, warnings)
     number_run_rules(sentences, exercises, errors)
     sandhi_rules(entries, sentences, exercises, errors)
+    no_confundir_rules(entries, sentences, exercises, errors)
     # Series pequeñas, para que salgan en los paneles (`series-panels`, YAGO 2026-12-04: «u should do panels with this
     # kind of comparisons»): una serie más larga que un recuadro no sale en ninguna tarjeta.
     for g in oversized_sets(entries):
@@ -3588,12 +3601,12 @@ def validate(entries, sentences, exercises, require_audio=True):
             warnings.append(f"{e['id']}: no se usa solo y no hay ninguna palabra registrada que lo contenga")
         if e.get("kind") == "group":
             members = e.get("members") or []
-            if e.get("basis") not in ("visual", "homophone", "soundalike", "pattern", "set", "phonetic"):
-                errors.append(f"{e['id']}: basis debe ser visual, homophone, soundalike, pattern, set o phonetic")
+            if e.get("basis") not in ("visual", "homophone", "soundalike", "pattern", "set", "phonetic", "meaning"):
+                errors.append(f"{e['id']}: basis debe ser visual, homophone, soundalike, pattern, set, phonetic o meaning")
             if len(members) < 2:
                 errors.append(f"{e['id']}: un grupo necesita al menos 2 miembros")
-            if e.get("basis") in ("visual", "homophone", "soundalike") and len(members) > 4:
-                errors.append(f"{e['id']}: máximo 4 miembros en un grupo de contraste")
+            if e.get("basis") in NC_BASES and len(members) > NC_ROWS_MAX:
+                errors.append(f"{e['id']}: máximo {NC_ROWS_MAX} miembros en un grupo de contraste o de sentido cercano")
             for m in members:
                 ref(e["id"], m.get("ref"))
                 if not m.get("cue"):
@@ -4167,7 +4180,9 @@ hr.split { border: 0; border-top: 2px solid var(--line); margin: 16px 0 6px; }
 .note--family .vs-row + .vs-row, .note--confusable .vs-row + .vs-row { border-top: 1px solid var(--line); }
 .note--family .is-target.vs-row, .note--confusable .is-target.vs-row { background: rgba(179,48,29,.13); }
 .note--confusable { opacity: .92; border-style: dashed; }
-.note--confusable h4::before { content: "👀 "; }
+.note--confusable h4::before { content: "⚠️ "; }
+.nc-tag { font-size: 12px; color: var(--muted); white-space: nowrap; }
+.nc-code { font-size: 12px; color: var(--muted); margin-left: auto; }
 .example + .example { margin-top: 14px; }
 .option { margin: 10px 0; }
 .option .hanzi.small, .hanzi.small { font-size: 32px; }
@@ -4512,16 +4527,17 @@ def covered_groups_dropped(groups):
 
 
 def partner_example(ex, sby, eby):
-    """Lo que se confunde aparece junto, pero dicho: si el objetivo tiene pareja en un grupo de contraste o de serie
-    (十 / 是, 要 / 喜欢), una frase de la pareja en su propio apartado, «Para no confundirlo con 是 shì». Antes iba
-    mezclada con los ejemplos y parecía un ejemplo equivocado. (entrada de la pareja, id de la frase) o None."""
+    """Lo que va en serie aparece junto, pero dicho: si el objetivo tiene pareja en una serie (要 / 喜欢), una frase de
+    la pareja en su fila del recuadro. Antes iba mezclada con los ejemplos y parecía un ejemplo equivocado. Lo que solo
+    se confunde (十 / 是) va en «No confundir», sin frase: una pista por fila (2026-12-04). (entrada de la pareja, id
+    de la frase) o None."""
     if ex.get("reveal") or ex.get("type") in ("cloze", "nuance", "pattern", "comprehension", "charsound", "compose"):
         return None
     targets = [t for t in ex.get("targets", []) if t not in sby]
     if not targets:
         return None
     partners = sorted({m["ref"] for g in eby.values() if g.get("kind") == "group"
-                       and g.get("basis") in ("visual", "homophone", "soundalike", "set")
+                       and g.get("basis") == "set"
                        and any(m["ref"] in targets for m in g.get("members", []))
                        for m in g["members"]} - set(targets))
     if not partners:
@@ -4579,8 +4595,178 @@ def member_examples(ex, sby, eby):
     return out
 
 
-def card_fields(ex, eby, sby, manifest, media_files):
-    """Lo que muestra una tarjeta, campo a campo, en HTML: lo usan Anki (build_note) y la exportación pública."""
+# «No confundir» (`no-confundir-panel`, YAGO 2026-12-04: «ESTA SABIDURIA DEBERIA QUEDAR PLASMADA EN TODA CARD QUE
+# LLEVE JIANMIAN O YUE O JIAN… paneles que guien entre estas»; 2026-11-23: «No dejar que se confunda todo esto»). Un
+# solo recuadro al final del reverso con lo que se confunde con el objetivo, venga de donde venga: sus grupos de
+# contraste y de significado cercano, los grupos de sus caracteres (午 / 牛 en 上午) y las parejas de sus matices. Una
+# fila por pareja: marca, hanzi, pinyin, la pista que los separa y el código de la tarjeta que lo practica.
+NC_TAGS = {"visual": ("👀", "se parece"), "homophone": ("🔊", "suena igual"), "soundalike": ("🔊", "suena parecido"),
+           "meaning": ("💭", "significa algo cercano"), "phonetic": ("🧩", "misma familia"),
+           "nuance": ("💭", "significa algo cercano")}
+NC_BASES = ("visual", "homophone", "soundalike", "meaning", "phonetic")   # grupos que van al recuadro, no a los suyos
+NC_CHAR_BASES = ("visual", "phonetic", "homophone", "soundalike")   # de un carácter de la palabra: no el sentido
+NC_ROWS_MAX = 4
+LAPSES_FILE = OUTPUT / "lapses.json"        # fallos por entrada y por tarjeta, de Anki (`stats`, `confusions`); local
+_LAPSES = {}
+
+
+def load_lapses():
+    """{"entries": {id: fallos}, "exercises": {id: fallos}} de la última lectura de Anki (LAPSES_FILE), o vacío. Ordena
+    las filas de «No confundir»: primero lo que más falla."""
+    try:
+        key = LAPSES_FILE.stat().st_mtime
+    except OSError:
+        return {"entries": {}, "exercises": {}}
+    if _LAPSES.get("key") != key:
+        try:
+            data = json.loads(LAPSES_FILE.read_text(encoding="utf-8"))
+        except (OSError, ValueError):
+            data = {}
+        _LAPSES.update(key=key, data={"entries": data.get("entries") or {}, "exercises": data.get("exercises") or {}})
+    return _LAPSES["data"]
+
+
+def save_lapses(infos, exercises):
+    """Guarda en LAPSES_FILE los fallos (lapses) de cada tarjeta del mazo y de cada entrada que evalúan. `infos`: lo
+    que devuelve cardsInfo. Solo lee de Anki; escribe en 5-output/, que no va a git."""
+    xby = {x["id"]: x for x in exercises}
+    by_x, by_e = {}, {}
+    for c in infos:
+        xid = c.get("fields", {}).get("ExerciseID", {}).get("value")
+        if xid in xby and c.get("lapses"):
+            by_x[xid] = by_x.get(xid, 0) + c["lapses"]
+            for tid in xby[xid].get("targets") or []:
+                by_e[tid] = by_e.get(tid, 0) + c["lapses"]
+    OUTPUT.mkdir(exist_ok=True)
+    LAPSES_FILE.write_text(json.dumps({"entries": by_e, "exercises": by_x}, ensure_ascii=False, sort_keys=True),
+                           encoding="utf-8")
+    _LAPSES.clear()
+
+
+def nuance_cue(ex, partner, target=None):
+    """La pista de un matiz para una de sus palabras: el trozo de su respuesta corta que habla de ella (高兴: por algo
+    concreto. 快乐: feliz en general → «快乐: feliz en general»): el que empieza por ella, o el que la nombra sin
+    nombrar la palabra de la tarjeta (`target`). Si no hay trozo propio, lo que significa (en un 💭 la diferencia es
+    el sentido)."""
+    short, _ = nuance_split(ex.get("answer") or {})
+    hz = partner.get("hanzi") or ""
+    pieces = [p.strip() for p in re.split(r"(?<=[.;。；])\s+", short or "") if p.strip()]
+    mine = (target or {}).get("hanzi")
+    own = [p for p in pieces if hz and p.lstrip("«“\"'").startswith(hz)]
+    own = own or [p for p in pieces if hz and hz in p and not (mine and mine in p)]
+    if own:
+        return own[0].rstrip(".;。；")
+    return (partner.get("meaning") or {}).get("es") or ""
+
+
+def no_confundir_rows(ex, eby, sby, exercises, skip=(), card_lv=None, lapses=None):
+    """Las filas de «No confundir» de una tarjeta: [{ref, basis, cue, code, why}], como mucho NC_ROWS_MAX, sin nada de
+    un nivel superior al de la tarjeta (`card_lv`), sin lo que ya sale en otro recuadro (`skip`), sin el propio grupo
+    de una tarjeta de contraste, y cada una con su pista. Primero lo que más falla en Anki (`lapses`), luego lo más
+    cercano: el grupo de la palabra, el de sus caracteres, sus matices. Una tarjeta de matiz o de contraste ya es la
+    comparación: no lleva recuadro."""
+    if ex.get("type") in ("nuance", "contrast", "charsound", "compose", "comprehension"):
+        return []
+    targets = [t for t in ex.get("targets", []) if eby.get(t, {}).get("kind") in ("word", "expression", "character")]
+    if not targets:
+        return []
+    lapses = lapses if lapses is not None else load_lapses()
+    levels = hsk_levels()
+    groups = [g for g in eby.values() if g.get("kind") == "group" and g.get("basis") in NC_BASES]
+    contrast = {}                                            # (grupo, entrada) → su tarjeta de contraste
+    nuances = []
+    for x in exercises:
+        if x.get("type") == "contrast" and x.get("group"):
+            for tid in x.get("targets") or []:
+                contrast.setdefault((x["group"], tid), x["id"])
+        elif x.get("type") == "nuance":
+            nuances.append(x)
+    own_hz = "".join(eby[t].get("hanzi") or "" for t in targets)
+    found = {}
+
+    def offer(ref, basis, cue, code, why, prio):
+        e = eby.get(ref)
+        if not e or ref in targets or ref in skip or not cue or not e.get("hanzi") or e.get("use") == "drop":
+            return
+        if e["hanzi"] in own_hz or (card_lv and (level_of(ref, eby, sby, levels) or 0) > card_lv):
+            return
+        if ref not in found or prio < found[ref]["prio"]:
+            found[ref] = {"ref": ref, "basis": basis, "cue": cue, "code": code, "why": why, "prio": prio}
+
+    for t in targets:
+        for g in groups:
+            refs = [m.get("ref") for m in g.get("members", [])]
+            if t not in refs or g["id"] == ex.get("group"):
+                continue
+            for m in g["members"]:
+                code = contrast.get((g["id"], t)) or contrast.get((g["id"], m["ref"]))
+                offer(m["ref"], g["basis"], m.get("cue"), code, g["id"], 0)
+        hz = eby[t].get("hanzi") or ""
+        if len(hz) > 1:                                      # 上午: los grupos de 午
+            for ch in dict.fromkeys(hz):
+                for c in eby.values():
+                    if c.get("hanzi") != ch or c.get("kind") not in ("word", "character") or c["id"] in targets:
+                        continue
+                    for g in groups:
+                        if g.get("basis") not in NC_CHAR_BASES:
+                            continue
+                        mine = next((m for m in g["members"] if m.get("ref") == c["id"]), None)
+                        if not mine:
+                            continue
+                        for m in g["members"]:
+                            other = eby.get(m.get("ref"), {})
+                            if m is mine or not m.get("cue") or not mine.get("cue"):
+                                continue
+                            said = lambda hz, c: c if hz and c[:1] in hz else f"{hz}: {c}"   # «国: …» ya lo nombra
+                            cue = f"{said(ch, mine['cue'])} · {said(other.get('hanzi'), m['cue'])}"
+                            offer(m["ref"], g["basis"], cue, contrast.get((g["id"], m["ref"])), g["id"], 1)
+        for x in nuances:
+            if t in (x.get("targets") or []):
+                for p in x["targets"]:
+                    if p != t and eby.get(p, {}).get("kind") in ("word", "expression"):
+                        offer(p, "nuance", nuance_cue(x, eby[p], eby[t]), x["id"], x["id"], 2)
+    score = lambda r: (lapses.get("entries", {}).get(r["ref"], 0) + lapses.get("exercises", {}).get(r["code"] or "", 0))
+    rows = sorted(found.values(), key=lambda r: (-score(r), r["prio"], eby[r["ref"]].get("hanzi")))
+    return rows[:NC_ROWS_MAX]
+
+
+def no_confundir_rules(entries, sentences, exercises, errors):
+    """`no-confundir-panel`: todo miembro de un grupo que va a «No confundir» lleva su pista (sin ella la fila no dice
+    qué los separa), y ningún recuadro pasa de NC_ROWS_MAX filas, deja una fila sin pista ni sube de nivel."""
+    eby, sby = {e["id"]: e for e in entries}, {s["id"]: s for s in sentences}
+    for g in entries:
+        if g.get("kind") == "group" and g.get("basis") == "meaning":
+            for m in g.get("members") or []:
+                if not m.get("cue"):
+                    errors.append(f"{g['id']}: {m.get('ref')} sin pista (cue): en «No confundir» cada fila dice qué "
+                                  "la separa")
+    levels = hsk_levels()
+    for x in exercises:
+        lv = max([v for v in (level_of(t, eby, sby, levels) for t in x.get("targets", [])) if v] or [0]) or None
+        rows = no_confundir_rows(x, eby, sby, exercises, card_lv=lv, lapses={})
+        high = [r["ref"] for r in rows if lv and (level_of(r["ref"], eby, sby, levels) or 0) > lv]
+        if len(rows) > NC_ROWS_MAX or any(not r["cue"] for r in rows) or high:
+            errors.append(f"{x['id']}: «No confundir» con {len(rows)} filas, sin pista o por encima de su nivel "
+                          f"({', '.join(high)})")
+
+
+def no_confundir_html(rows, eby, lang, px):
+    """El recuadro «No confundir»: una fila por pareja, con su marca, el hanzi y su pinyin (colores de tono), la pista
+    y el código de la tarjeta que lo practica."""
+    out = ""
+    for r in rows:
+        e = eby[r["ref"]]
+        icon, label = NC_TAGS[r["basis"]]
+        code = f'<span class="nc-code">#{card_code(r["code"])}</span>' if r.get("code") else ""
+        out += (f'<div class="vs-row nc-row"><span class="nc-tag" title="{esc(label)}">{icon} {esc(label)}</span>'
+                f'<b class="vs-hz">{esc(e.get("hanzi"))}</b><span class="vs-py">{esc(e.get("pinyin"))}</span>{code}'
+                f'<span class="vs-cue">{px(r["cue"], e.get("hanzi") or "")}</span></div>')
+    return f"<h4>No confundir</h4>{out}" if out else ""
+
+
+def card_fields(ex, eby, sby, manifest, media_files, exercises=None):
+    """Lo que muestra una tarjeta, campo a campo, en HTML: lo usan Anki (build_note) y la exportación pública.
+    `exercises`: las tarjetas del mazo (para los códigos de «No confundir»); por omisión, las que cargó `load`."""
     prompt, ans, lang = ex.get("prompt") or {}, ex.get("answer") or {}, ex.get("lang", "es")
     sent = sby.get(ex.get("sentence"))
     spoken = answer_hanzi(ex, sby) if wants_audio(ex, eby) else None
@@ -4767,7 +4953,10 @@ def card_fields(ex, eby, sby, manifest, media_files):
         # Fuera de su propia tarjeta, un grupo largo es una lista, no un contraste (谁 con las nueve palabras de
         # pregunta): no se muestra; su sitio son sus tarjetas de contraste, de matiz y de hueco.
         shown_groups += [g for g in member_of if g not in shown_groups and len(g.get("members", [])) <= GROUP_ROWS_MAX]
-    shown_groups = covered_groups_dropped(shown_groups)
+    # Lo que solo se confunde (a la vista, al oído, por el sentido, por la pieza de sonido) no va en su propio
+    # recuadro: va en «No confundir», al final (`no-confundir-panel`). Salvo el grupo de la propia tarjeta de
+    # contraste, que es la pregunta.
+    shown_groups = covered_groups_dropped([g for g in shown_groups if g is group or g.get("basis") not in NC_BASES])
     card_lv = max([lv for lv in (level_of(t, eby, sby, hsk_levels()) for t in ex.get("targets", [])) if lv] or [0]) or None
     targets = set(ex.get("targets", []))
     # La pareja con la que se confunde lleva su frase dentro de su fila, no en un apartado aparte que la repita.
@@ -4790,6 +4979,7 @@ def card_fields(ex, eby, sby, manifest, media_files):
     def status_tag(e):
         st = char_status(e)
         return f" <i>({st})</i>" if st in ("ligada", "componente") else ""
+    boxed = set()                                # lo que ya sale en un recuadro: «No confundir» no lo repite
     for g in shown_groups:
         # Cada miembro en su fila, por columnas: hanzi, pinyin, significado y la pista que los separa; el que se
         # pregunta, resaltado (CSS .vs-row). La pareja lleva su frase en su fila, en el primer recuadro en que sale.
@@ -4820,6 +5010,11 @@ def card_fields(ex, eby, sby, manifest, media_files):
         rank, kind = ((1.5, "group") if g is group else (9, "confusable") if g.get("basis") in CONFUSABLE_BASES
                       else (8.6, "family"))
         add(rank, f"<h4>{esc(g.get('title'))}</h4>{px(g.get('explanation'), in_rows)}{rows}", kind)
+        boxed |= {m["ref"] for m in members}
+    nc_rows = no_confundir_rows(ex, eby, sby, loaded_exercises(eby) if exercises is None else exercises,
+                                skip=boxed, card_lv=card_lv)
+    if nc_rows:
+        add(9, no_confundir_html(nc_rows, eby, lang, px), "confusable")
     for tid in note_targets:
         t = eby.get(tid, {})
         st = char_status(t)
@@ -7475,6 +7670,98 @@ def send_study_log():
     return f"Web: falló el envío del registro de estudio ({why[:200]})."
 
 
+CONFUSIONS_TOP = 30
+MEANING_STOP = {"a", "de", "el", "la", "los", "las", "un", "una", "en", "y", "o", "que", "se", "con", "por", "para",
+                "algo", "alguien", "lo", "al", "del", "su", "sus", "no", "muy", "más"}
+
+
+def meaning_senses(e):
+    """Los sentidos en español de una entrada, sin lo que va entre paréntesis: «niño, niña; hijo, hija» → {niño, niña,
+    hijo, hija}. Dos entradas que comparten uno significan algo cercano."""
+    text = re.sub(r"\([^)]*\)", "", ((e.get("meaning") or {}).get("es") or "").lower())
+    return {s.strip(" .¡!¿?«»'\"") for s in re.split(r"[,;/]", text)} - MEANING_STOP - {""}
+
+
+def non_radical_parts(ch):
+    """Las piezas de primer nivel de un carácter sin su radical (忙 ⿰忄亡 → {亡}; 忘 ⿱亡心 → {亡}), de sources/hanzi."""
+    d = hanzi_db().get(ch) or {}
+    parts = {c for c in d.get("decomposition") or "" if "一" <= c <= "鿿" or "⺀" <= c <= "⿕"}
+    return parts - {d.get("radical"), ch}
+
+
+def confusion_candidates(entries, lapses=None, top=CONFUSIONS_TOP):
+    """Parejas que podrían confundirse y aún no están en ningún grupo, matiz ni `alike_seen` (las ya miradas callan):
+    misma sílaba sin tonos, la misma pieza que no es el radical (忙 / 忘: 亡) o un sentido en español en común (都 / 大家:
+    todos).
+    Puntúa por los fallos de las dos en Anki y por cuántas señales coinciden. [(puntos, a, b, [señales])]. Solo
+    propone: nunca escribe en 3-data/."""
+    lapses = lapses if lapses is not None else load_lapses()
+    fails = lapses.get("entries", {})
+    pool = [e for e in entries if e.get("kind") in ("word", "expression", "character") and e.get("hanzi")
+            and use_modalities(e) & {"hear", "say", "read"}]
+    eby = {e["id"]: e for e in entries}
+    quiet = set()
+    for g in entries:
+        if g.get("kind") == "group":
+            refs = [m.get("ref") for m in g.get("members", [])]
+            quiet |= {(a, b) for a in refs for b in refs}
+    for e in entries:
+        for other in e.get("alike_seen") or []:
+            quiet |= {(e["id"], other), (other, e["id"])}
+    for x in LOADED.get("exercises", []):
+        if x.get("type") == "nuance":
+            refs = x.get("targets") or []
+            quiet |= {(a, b) for a in refs for b in refs}
+    found = {}
+
+    def note(a, b, why):
+        if a["hanzi"] in b["hanzi"] or b["hanzi"] in a["hanzi"] or (a["id"], b["id"]) in quiet:
+            return                                         # 真 y 真的: una lleva a la otra, no se confunden
+        key = tuple(sorted((a["id"], b["id"])))
+        found.setdefault(key, set()).add(why)
+    by_sound, by_piece, by_sense = {}, {}, {}
+    for e in pool:
+        by_sound.setdefault(compact(strip_tones(e.get("pinyin") or "")), []).append(e)
+        if len(e["hanzi"]) == 1:
+            for part in non_radical_parts(e["hanzi"]):
+                by_piece.setdefault(part, []).append(e)
+        for s in meaning_senses(e):
+            by_sense.setdefault(s, []).append(e)
+    for label, buckets in (("suena igual sin tonos", by_sound), ("misma pieza", by_piece),
+                           ("sentido en común", by_sense)):
+        for key, same in buckets.items():
+            if key and 1 < len(same) <= 6:                 # un sentido que comparten muchas no separa nada
+                for i, a in enumerate(same):
+                    for b in same[i + 1:]:
+                        note(a, b, f"{label}: {key}")
+    out = [(fails.get(a, 0) + fails.get(b, 0) + len(why) - 1, eby[a], eby[b], sorted(why))
+           for (a, b), why in found.items()]
+    out.sort(key=lambda r: (-r[0], r[1]["id"], r[2]["id"]))
+    return out[:top]
+
+
+def cmd_confusions(top=CONFUSIONS_TOP):
+    """Qué más podría confundirse (`no-confundir-panel`): lee de Anki los fallos (solo lectura, sin sincronizar), los
+    guarda en LAPSES_FILE para ordenar los recuadros, y lista parejas candidatas que aún no están en ningún grupo.
+    No escribe nada en 3-data/: un grupo nuevo se crea a mano, o la pareja va a `alike_seen` para que calle."""
+    entries, _, exercises = load()
+    if anki_ready():
+        cards = anki_request("findCards", query=f'"deck:{DECK_NAME}"')
+        infos = []
+        for i in range(0, len(cards), 500):
+            infos += anki_request("cardsInfo", cards=cards[i:i + 500])
+        save_lapses(infos, exercises)
+        print(f"Fallos leídos de Anki: {len(infos)} tarjetas → {LAPSES_FILE.relative_to(ROOT)}")
+    else:
+        print("AnkiConnect no responde: se ordena con los últimos fallos guardados.")
+    rows = confusion_candidates(entries, top=top)
+    print(f"\n{len(rows)} pareja(s) candidatas (sin grupo, matiz ni alike_seen):")
+    for score, a, b, why in rows:
+        print(f"  {score:3}  {a['hanzi']} {a.get('pinyin', '')} ({a['id']})  ·  {b['hanzi']} {b.get('pinyin', '')} "
+              f"({b['id']})  —  {'; '.join(why)}")
+    return 0
+
+
 def cmd_stats(days=STATS_DAYS, sync=True):
     """Qué se queda y qué no: lee de Anki el registro de repasos de este mazo. Solo lectura (salvo sincronizar, para
     que lleguen los repasos del móvil); nunca abre Anki ni toca otros mazos."""
@@ -7497,6 +7784,7 @@ def cmd_stats(days=STATS_DAYS, sync=True):
         infos += anki_request("cardsInfo", cards=chunk)
         revs.update(anki_request("getReviewsOfCards", cards=chunk))
     entries, sentences, exercises = load()
+    save_lapses(infos, exercises)                # los fallos ordenan «No confundir» (`no-confundir-panel`)
     now = int(time.time() * 1000)
     print("\n".join(stats_report(infos, revs, exercises, {i["id"]: i for i in entries + sentences}, days, now)))
     lines, warns = balance_report(infos, revs, exercises, {e["id"]: e for e in entries},
@@ -7652,6 +7940,8 @@ def main():
     st = sub.add_parser("stats")
     st.add_argument("--days", type=int, default=STATS_DAYS, help="periodo en días")
     st.add_argument("--no-sync", action="store_true", help="no sincronizar antes (faltarán los repasos del móvil)")
+    cf = sub.add_parser("confusions", help="parejas que podrían confundirse y fallos de Anki para ordenarlas (solo lee)")
+    cf.add_argument("--top", type=int, default=CONFUSIONS_TOP, help="cuántas parejas listar")
     rt = sub.add_parser("retro")
     rt.add_argument("--batches", type=int, default=MAINTENANCE_EVERY, help="cuántos lotes mirar")
     c = sub.add_parser("check")
@@ -7711,6 +8001,8 @@ def run(args):
         return cmd_stats(args.days, not args.no_sync)
     if args.cmd == "retro":
         return cmd_retro(args.batches)
+    if args.cmd == "confusions":
+        return cmd_confusions(args.top)
     if args.cmd == "audit":
         return cmd_audit()
     if args.cmd == "hanzi":

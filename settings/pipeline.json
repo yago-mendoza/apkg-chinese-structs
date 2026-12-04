@@ -1343,6 +1343,24 @@
    "answer": "YAGO, 2026-12-04, en los apuntes del lote 021 (docs/decisions.md)"
   },
   {
+   "id": "no-confundir-panel",
+   "group": "back",
+   "title": "Recuadro «No confundir»",
+   "explain": "Lo que se confunde con la palabra, en un solo recuadro al final del reverso: hasta 4 filas con su marca (👀 se parece, 🔊 suena igual, 💭 significa algo cercano, 🧩 misma familia), el hanzi y su pinyin, la pista que los separa y el código de la tarjeta que lo practica.",
+   "type": "toggle",
+   "default": true,
+   "value": true,
+   "promptFragment": {
+    "true": "El reverso junta en «No confundir» lo que se confunde con la palabra: de sus grupos de contraste, de sentido cercano (`meaning`) y de pieza (`phonetic`), de los grupos de sus caracteres y de sus matices. Hasta 4 filas, primero lo que más falla en Anki, nada de un nivel superior, una pista en cada una. El agente cura parejas (con `confusions` como ayuda) y nunca las inserta a ciegas; las ya miradas van a `alike_seen`.",
+    "false": "Cada grupo de contraste en su propio recuadro, al final del reverso."
+   },
+   "enforcedBy": "`no_confundir_rows`, `no_confundir_html`, `no_confundir_rules` en `check`; `confusion_candidates` (`confusions`, solo lee); prueba `NoConfundir`",
+   "deterministic": false,
+   "step": "5, 7",
+   "rule": "design «Tarjetas» (No confundir); design «Datos» (grupos)",
+   "answer": "YAGO, 2026-12-04, en los apuntes del lote 021 (docs/decisions.md)"
+  },
+  {
    "id": "provenance-mark",
    "group": "back",
    "title": "Quién lo escribió, a la vista",
