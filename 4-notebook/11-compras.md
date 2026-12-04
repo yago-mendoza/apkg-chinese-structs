@@ -4,7 +4,7 @@
 
 ## Vocabulario
 
-- ✅🃏 想 xiǎng [ɕjɑŋ˧˩˧] · querer o tener pensado (hacer algo); pensar · _verbo_ · Dos sentidos: «pensar» y «querer, tener ganas de». · 我想想 «déjame pensar»: el verbo repetido es «un momento, un poco», como 看看 «echar un vistazo». · 💡 想, tres usos: con un verbo, ganas (我想去); solo, pensar (我在想); con una persona, echarla de menos (我想你). Si ya está decidido, 打算: 我打算明年去中国. · 想: un árbol 木 y un ojo 目 sobre el corazón 心: miras el árbol y el corazón se va lejos; piensas y deseas. Xiǎng se hunde y sube, como un suspiro soñador.
+- ✅🃏 想 xiǎng [ɕjɑŋ˧˩˧] · querer o tener pensado (hacer algo); pensar · _verbo_ · Dos sentidos: «pensar» y «querer, tener ganas de». · 我想想 «déjame pensar»: el verbo repetido es «un momento, un poco», como 看看 «echar un vistazo». · 💡 想, tres usos: con un verbo, ganas (我想去); solo, pensar (我在想); con una persona, echarla de menos (我想你). Si ya está decidido, 打算: 我打算明年去中国. · 想: un árbol 木 y un ojo 目 sobre el corazón 心: miras el árbol y el corazón se va lejos; piensas y deseas. Xiǎng se hunde y sube, como un suspiro soñador. · En clase: 想 + persona es «echar de menos»: 我很想你们. 想 + verbo, «tener ganas»: 我想学中文.
 - ✅🃏 去 qù [tɕʰy˥˩] · ir · _verbo_ · Un pie 厶 que se despega del suelo 土: se va. Qù cae seco, como el portazo al salir.
 - ✅🃏 买 mǎi [maɪ˧˩˧] · comprar · _verbo_ · 买 es 卖 «vender» sin el 十 de arriba: quien compra aún no tiene. Mǎi se hunde y sube, como quien duda antes de comprar.
 - ✅🃏 商店 shāngdiàn [ʂɑŋ˥ tjɛn˥˩] · tienda · _sustantivo_ · 商: dos personas dentro de una casa, negociando: el comercio.
@@ -46,6 +46,7 @@
 - ✅🃏 包 bāo [pɑʊ˥] · bolso, mochila, bolsa · _verbo_ · 包: algo 巳 envuelto en una tela 勹: un bolso, un paquete. Bāo se queda alto y plano, como el bolso colgado del hombro. · 包 vale para bolso, mochila o bolsa: 我的包在哪里 «¿dónde está mi bolso?».
 - ✅🃏 毛 máo [mɑʊ˧˥] · diez céntimos (de yuan), al hablar · _clasificador_ · Al hablar del dinero: 块 «yuan» y 毛 «diez céntimos». 三块五毛 «tres con cincuenta». Escrito, 元 y 角. · Una pluma 毛 que no pesa nada: la moneda más pequeña, diez céntimos. Máo sube, ligera como la pluma.
 - ✅🃏 够 gòu [koʊ˥˩] · bastar, haber suficiente · _verbo_ · 钱不够 «no llega el dinero», 时间不够 «no da tiempo». 够了！ es «¡ya basta!»; para «ya tengo suficiente» en la mesa, 我吃饱了. · 够: 多 «mucho» y, al lado, 句, que da el sonido: con «mucho» ya hay bastante. Gòu cae seco: ¡basta!
+- ✅🃏 方便 fāngbiàn [fɑŋ˥ pjɛn˥˩] · cómodo, práctico · _verbo_ · Para cosas y para planes: 很方便 «es muy práctico»; 你方便吗？ «¿te va bien (ahora)?». · Un camino cuadrado 方 que lo hace fácil 便: práctico. Fāng plano, biàn cae: «¡listo!».
 
 ## Querer, necesitar, gustar, amar
 
@@ -103,6 +104,15 @@ La misma sílaba y la misma pieza 句 que da el sonido: solo los separa el tono.
 - 狗 gǒu · baja y sube: 一只狗
 - 够 gòu · cae: 钱不够
 
+## 想, 要, 想要 y 需要
+
+De menos a más fuerza: apetecer, querer, querer tener, necesitar.
+
+- 想 xiǎng · + verbo, ganas: 我想去
+- 要 yào · lo pido o lo decido: 我要这个
+- 想要 xiǎngyào · + cosa, desearla: 我想要一个
+- 需要 xūyào · me hace falta: 我需要帮助
+
 ## Frases
 
 - ✅🃏 我想去商店。 · wǒ xiǎng qù shāngdiàn · Quiero ir a la tienda.
@@ -155,7 +165,8 @@ La misma sílaba y la misma pieza 句 que da el sonido: solo los separa el tono.
 - ✅🃏 这个怎么样？ · zhè ge zěnmeyàng · ¿Qué tal este?
 - ✅🃏 我可以试一下吗？ · wǒ kěyǐ shì yíxià ma · ¿Puedo probármelo?
 - ✅🃏 我能试一下吗？ · wǒ néng shì yíxià ma · ¿Puedo probármelo?
-- ✅🃏 这个杯子多少钱？这个杯子三十五元。 · zhè ge bēizi duōshao qián zhè ge bēizi sān shí wǔ yuán · —¿Cuánto cuesta este vaso? —Treinta y cinco yuanes.
+- ✅🃏 这个杯子多少钱？ · zhè ge bēizi duōshao qián · ¿Cuánto cuesta este vaso?
+- ✅🃏 这个杯子三十五元。 · zhè ge bēizi sān shí wǔ yuán · Este vaso cuesta treinta y cinco yuanes.
 - ✅ 这里有两斤左右的苹果。 · zhèlǐ yǒu liǎng jīn zuǒyòu de píngguǒ · Aquí hay unos dos 斤 de manzanas.
 - ✅ 我有两斤左右的苹果。 · wǒ yǒu liǎng jīn zuǒyòu de píngguǒ · Tengo unos dos 斤 de manzanas.
 - ✅🃏 这里有很多人。 · zhèlǐ yǒu hěn duō rén · Aquí hay mucha gente.
@@ -168,14 +179,16 @@ La misma sílaba y la misma pieza 句 que da el sonido: solo los separa el tono.
 - ✅ 这个贵一点。 · zhè ge guì yìdiǎn · Este es un poco más caro.
 - ✅ 我的钱很少。 · wǒ de qián hěn shǎo · Tengo poco dinero.
 - ✅🃏 我想看看别的。 · wǒ xiǎng kànkan biéde · Quiero ver otra cosa.
-- ✅🃏 这个多少钱？十五块。有点贵，可以便宜一点吗？好吧，十二块。 · zhè ge duōshao qián shí wǔ kuài yǒudiǎn guì kěyǐ piányi yìdiǎn ma hǎo ba shí èr kuài · —¿Cuánto cuesta esto? —Quince yuanes. —Es un poco caro, ¿me lo deja más barato? —Vale, doce.
-- ✅🃏 我先付钱。可以扫码吗？可以。 · wǒ xiān fùqián kěyǐ sǎomǎ ma kěyǐ · —Primero pago. ¿Puedo pagar con el código? —Sí.
+- ✅ 十五块。 · shí wǔ kuài · Quince yuanes.
+- ✅🃏 有点贵，可以便宜一点吗？ · yǒudiǎn guì kěyǐ piányi yìdiǎn ma · Es un poco caro, ¿me lo deja más barato?
+- ✅ 好吧，十二块。 · hǎo ba shí èr kuài · Vale, doce yuanes.
+- ✅🃏 我先付钱。可以扫码吗？ · wǒ xiān fùqián kěyǐ sǎomǎ ma · Primero pago. ¿Puedo pagar con el código?
 - ✅ 商店有水吗？ · shāngdiàn yǒu shuǐ ma · ¿Hay agua en la tienda?
 - ✅🃏 我来付钱。 · wǒ lái fùqián · Pago yo.
 - ✅🃏 我在哪里可以买机票？ · wǒ zài nǎlǐ kěyǐ mǎi jīpiào · ¿Dónde puedo comprar un billete de avión?
 - ✅🃏 这些多少钱？ · zhèxiē duōshao qián · ¿Cuánto cuestan estos?
 - ✅🃏 我要这个，不要那个。 · wǒ yào zhè ge bú yào nà ge · Quiero este, aquel no.
-- ✅🃏 你要哪个？我要这个，不要那个。这个太贵了，那个便宜一点。 · nǐ yào nǎge wǒ yào zhè ge bú yào nà ge zhè ge tài guì le nà ge piányi yìdiǎn · —¿Cuál quieres? —Este, aquel no. Este es demasiado caro; aquel es un poco más barato.
+- ✅🃏 我要这个，不要那个。这个太贵了，那个便宜一点。 · wǒ yào zhè ge bú yào nà ge zhè ge tài guì le nà ge piányi yìdiǎn · Este, aquel no. Este es demasiado caro; aquel es un poco más barato.
 - ✅ 我去超市买水果。 · wǒ qù chāoshì mǎi shuǐguǒ · Voy al súper a comprar fruta.
 - ✅ 这个苹果太贵了，我不想买。 · zhè ge píngguǒ tài guì le wǒ bù xiǎng mǎi · Esta manzana es demasiado cara: no la quiero.
 - ✅🃏 我的包在哪里？ · wǒ de bāo zài nǎlǐ · ¿Dónde está mi bolso?
@@ -196,3 +209,5 @@ La misma sílaba y la misma pieza 句 que da el sonido: solo los separa el tono.
 - ✅🃏 老板，你还没找钱呢。 · lǎobǎn nǐ hái méi zhǎoqián ne · Jefe, todavía no me ha dado el cambio.
 - ✅🃏 我想买这两本书。 · wǒ xiǎng mǎi zhè liǎng běn shū · Quiero comprar estos dos libros.
 - ✅🃏 那些书多少钱？ · nàxiē shū duōshao qián · ¿Cuánto cuestan esos libros?
+- ✅🃏 这件衣服很合适。 · zhè jiàn yīfu hěn héshì · Esta ropa va bien.
+- ✅🃏 这件衣服很适合你。 · zhè jiàn yīfu hěn shìhé nǐ · Esta ropa te queda muy bien.

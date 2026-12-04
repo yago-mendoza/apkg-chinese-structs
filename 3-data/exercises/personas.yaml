@@ -1505,6 +1505,7 @@ exercises:
     comments:
     - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '一起 va justo delante del verbo: 我们一起去.'}
     - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '吧 al final lo vuelve propuesta: «¡vamos!».'}
+    - {by: agent, date: '2026-12-04', kind: tip, private: false, text: 'Tres piezas fijas: 我们 «nosotros» + 一起 «juntos» + verbo, y 吧 al final para proponerlo.'}
   - id: x.produce.wo-yi-ge-ren-qu
     added: 2026-10-26
     lang: es
@@ -2160,4 +2161,322 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «¿Vives solo?»'}
     answer: {meaning: '¿Vives solo?'}
+    comments: []
+  - id: x.dictation.liuxuesheng
+    added: 2026-12-04
+    lang: es
+    type: listen
+    targets: [w.liuxuesheng]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: liu2 xue2 sheng1, hanzi: 留学生, pinyin: liúxuéshēng, meaning: estudiante extranjero (de intercambio)}
+    comments: []
+  - id: x.produce.liuxuesheng
+    added: 2026-12-04
+    lang: es
+    type: produce
+    targets: [w.liuxuesheng]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «estudiante extranjero (de intercambio)»? Escribe el pinyin.'}
+    answer: {typed: liu2 xue2 sheng1, hanzi: 留学生, pinyin: liúxuéshēng, meaning: estudiante extranjero (de intercambio)}
+    comments: []
+  - id: x.read.liuxuesheng
+    added: 2026-12-04
+    lang: es
+    type: read
+    targets: [w.liuxuesheng]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 留学生}
+    answer: {hanzi: 留学生, pinyin: liúxuéshēng, meaning: estudiante extranjero (de intercambio)}
+    comments: []
+  - id: x.contrast.jiaoshi.teacher
+    added: 2026-12-04
+    lang: es
+    type: contrast
+    group: g.jiaoshi-jiaoshi
+    targets: [w.jiaoshi.teacher]
+    skills: [listening, tones, discrimination]
+    prompt: {text: 'Escucha: ¿cuál de estas es?', audio: true}
+    answer: {hanzi: 教师, pinyin: jiàoshī, meaning: 'profesor, docente (formal)'}
+    comments: []
+  - id: x.dictation.jiaoshi.teacher
+    added: 2026-12-04
+    lang: es
+    type: listen
+    targets: [w.jiaoshi.teacher]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: jiao4 shi1, hanzi: 教师, pinyin: jiàoshī, meaning: 'profesor, docente (formal)'}
+    comments: []
+  - id: x.read.jiaoshi.teacher
+    added: 2026-12-04
+    lang: es
+    type: read
+    targets: [w.jiaoshi.teacher]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 教师}
+    answer: {hanzi: 教师, pinyin: jiàoshī, meaning: 'profesor, docente (formal)'}
+    comments: []
+  - id: x.dictation.nvshi
+    added: 2026-12-04
+    lang: es
+    type: listen
+    targets: [w.nvshi]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: nü3 shi4, hanzi: 女士, pinyin: nǚshì, meaning: señora (formal)}
+    comments: []
+  - id: x.produce.nvshi
+    added: 2026-12-04
+    lang: es
+    type: produce
+    targets: [w.nvshi]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «señora (formal)»? Escribe el pinyin.'}
+    answer: {typed: nü3 shi4, hanzi: 女士, pinyin: nǚshì, meaning: señora (formal)}
+    comments: []
+  - id: x.read.nvshi
+    added: 2026-12-04
+    lang: es
+    type: read
+    targets: [w.nvshi]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 女士}
+    answer: {hanzi: 女士, pinyin: nǚshì, meaning: señora (formal)}
+    comments: []
+  - id: x.dictation.nanshi
+    added: 2026-12-04
+    lang: es
+    type: listen
+    targets: [w.nanshi]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: nan2 shi4, hanzi: 男士, pinyin: nánshì, meaning: caballero (formal)}
+    comments: []
+  - id: x.read.nanshi
+    added: 2026-12-04
+    lang: es
+    type: read
+    targets: [w.nanshi]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 男士}
+    answer: {hanzi: 男士, pinyin: nánshì, meaning: caballero (formal)}
+    comments: []
+  - id: x.dictation.kanyisheng
+    added: 2026-12-04
+    lang: es
+    type: listen
+    targets: [e.kanyisheng]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: kan4 yi1 sheng1, hanzi: 看医生, pinyin: kàn yīshēng, meaning: ir al médico}
+    comments: []
+  - id: x.produce.kanyisheng
+    added: 2026-12-04
+    lang: es
+    type: produce
+    targets: [e.kanyisheng]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «ir al médico»? Escribe el pinyin.'}
+    answer: {typed: kan4 yi1 sheng1, hanzi: 看医生, pinyin: kàn yīshēng, meaning: ir al médico}
+    comments: []
+  - id: x.read.kanyisheng
+    added: 2026-12-04
+    lang: es
+    type: read
+    targets: [e.kanyisheng]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 看医生}
+    answer: {hanzi: 看医生, pinyin: kàn yīshēng, meaning: ir al médico}
+    comments: []
+  - id: x.dictation.haopengyou
+    added: 2026-12-04
+    lang: es
+    type: listen
+    targets: [e.haopengyou]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: hao3 peng2 you5, hanzi: 好朋友, pinyin: hǎo péngyou, meaning: 'buen amigo, amigo íntimo'}
+    comments: []
+  - id: x.produce.haopengyou
+    added: 2026-12-04
+    lang: es
+    type: produce
+    targets: [e.haopengyou]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «buen amigo, amigo íntimo»? Escribe el pinyin.'}
+    answer: {typed: hao3 peng2 you5, hanzi: 好朋友, pinyin: hǎo péngyou, meaning: 'buen amigo, amigo íntimo'}
+    comments: []
+  - id: x.read.haopengyou
+    added: 2026-12-04
+    lang: es
+    type: read
+    targets: [e.haopengyou]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 好朋友}
+    answer: {hanzi: 好朋友, pinyin: hǎo péngyou, meaning: 'buen amigo, amigo íntimo'}
+    comments: []
+  - id: x.tones.haopengyou
+    added: 2026-12-04
+    lang: es
+    type: tones
+    targets: [e.haopengyou]
+    skills: [tones, pinyin]
+    refs: [p.neutral-tone]
+    prompt: {text: 'Escribe el tono de cada sílaba (1–4, 5 = neutro).', hanzi: 好朋友, pinyin: hao peng you}
+    answer: {typed: '325', hanzi: 好朋友, pinyin: hǎo péngyou, meaning: 'buen amigo, amigo íntimo'}
+    comments: []
+  - id: x.listen.zhe-shi-wo-de-hao-pengyou
+    added: 2026-12-04
+    lang: es
+    type: listen
+    sentence: s.zhe-shi-wo-de-hao-pengyou
+    targets: [s.zhe-shi-wo-de-hao-pengyou]
+    context: [w.zhe, w.shi, w.wo, w.de, e.haopengyou]
+    skills: [listening, comprehension]
+    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
+    answer: {meaning: Este es mi buen amigo.}
+    comments: []
+  - id: x.produce.zhe-shi-wo-de-hao-pengyou
+    added: 2026-12-04
+    lang: es
+    type: produce
+    sentence: s.zhe-shi-wo-de-hao-pengyou
+    targets: [s.zhe-shi-wo-de-hao-pengyou]
+    context: [w.zhe, w.shi, w.wo, w.de, e.haopengyou]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Este es mi buen amigo.»'}
+    answer: {meaning: Este es mi buen amigo.}
+    comments: []
+  - id: x.listen.ta-shi-wo-zui-hao-de-pengyou
+    added: 2026-12-04
+    lang: es
+    type: listen
+    sentence: s.ta-shi-wo-zui-hao-de-pengyou
+    targets: [s.ta-shi-wo-zui-hao-de-pengyou]
+    context: [w.ta.he, w.shi, w.wo, w.zuihao, w.de, w.pengyou]
+    skills: [listening, comprehension]
+    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
+    answer: {meaning: Es mi mejor amigo.}
+    comments: []
+  - id: x.produce.ta-shi-wo-zui-hao-de-pengyou
+    added: 2026-12-04
+    lang: es
+    type: produce
+    sentence: s.ta-shi-wo-zui-hao-de-pengyou
+    targets: [s.ta-shi-wo-zui-hao-de-pengyou]
+    context: [w.ta.he, w.shi, w.wo, w.zuihao, w.de, w.pengyou]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Es mi mejor amigo.»'}
+    answer: {meaning: Es mi mejor amigo.}
+    comments: []
+  - id: x.listen.ta-shi-zhongguo-liuxuesheng
+    added: 2026-12-04
+    lang: es
+    type: listen
+    sentence: s.ta-shi-zhongguo-liuxuesheng
+    targets: [s.ta-shi-zhongguo-liuxuesheng]
+    context: [w.ta.she, w.shi, w.zhongguo, w.liuxuesheng]
+    skills: [listening, comprehension]
+    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
+    answer: {meaning: Es una estudiante china de intercambio.}
+    comments: []
+  - id: x.listen.wo-dei-qu-yiyuan
+    added: 2026-12-04
+    lang: es
+    type: listen
+    sentence: s.wo-dei-qu-yiyuan
+    targets: [s.wo-dei-qu-yiyuan]
+    context: [w.wo, w.dei, w.qu, w.yiyuan]
+    skills: [listening, comprehension]
+    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
+    answer: {meaning: Tengo que ir al hospital.}
+    comments: []
+  - id: x.produce.wo-dei-qu-yiyuan
+    added: 2026-12-04
+    lang: es
+    type: produce
+    sentence: s.wo-dei-qu-yiyuan
+    targets: [s.wo-dei-qu-yiyuan]
+    context: [w.wo, w.dei, w.qu, w.yiyuan]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Tengo que ir al hospital.»'}
+    answer: {meaning: Tengo que ir al hospital.}
+    comments: []
+  - id: x.listen.wo-dei-qu-kan-yisheng
+    added: 2026-12-04
+    lang: es
+    type: listen
+    sentence: s.wo-dei-qu-kan-yisheng
+    targets: [s.wo-dei-qu-kan-yisheng]
+    context: [w.wo, w.dei, w.qu, e.kanyisheng]
+    skills: [listening, comprehension]
+    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
+    answer: {meaning: Tengo que ir al médico.}
+    comments: []
+  - id: x.produce.wo-dei-qu-kan-yisheng
+    added: 2026-12-04
+    lang: es
+    type: produce
+    sentence: s.wo-dei-qu-kan-yisheng
+    targets: [s.wo-dei-qu-kan-yisheng]
+    context: [w.wo, w.dei, w.qu, e.kanyisheng]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Tengo que ir al médico.»'}
+    answer: {meaning: Tengo que ir al médico.}
+    comments: []
+  - id: x.listen.wo-hen-xiang-nimen
+    added: 2026-12-04
+    lang: es
+    type: listen
+    sentence: s.wo-hen-xiang-nimen
+    targets: [s.wo-hen-xiang-nimen]
+    context: [w.wo, w.hen, w.xiang, w.nimen]
+    skills: [listening, comprehension]
+    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
+    answer: {meaning: Os echo mucho de menos.}
+    comments:
+    - {by: agent, date: '2026-12-04', kind: tip, private: false, text: '想 + persona es «echar de menos»: 我很想你们. 想 + verbo, «tener ganas»: 我想学中文.'}
+  - id: x.produce.wo-hen-xiang-nimen
+    added: 2026-12-04
+    lang: es
+    type: produce
+    sentence: s.wo-hen-xiang-nimen
+    targets: [s.wo-hen-xiang-nimen]
+    context: [w.wo, w.hen, w.xiang, w.nimen]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Os echo mucho de menos.»'}
+    answer: {meaning: Os echo mucho de menos.}
+    comments:
+    - {by: agent, date: '2026-12-04', kind: tip, private: false, text: '想 + persona es «echar de menos»: 我很想你们. 想 + verbo, «tener ganas»: 我想学中文.'}
+  - id: x.produce.hai-you-wo
+    added: 2026-12-04
+    lang: es
+    type: produce
+    sentence: s.hai-you-wo
+    targets: [s.hai-you-wo]
+    context: [w.haiyou, w.wo]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «¡Y yo también!»'}
+    answer: {meaning: ¡Y yo también!}
+    comments: []
+  - id: x.charsound.shi-5
+    added: 2026-12-04
+    lang: es
+    type: charsound
+    targets: [w.nvshi, w.nanshi]
+    skills: [reading, pinyin, tones]
+    prompt: {text: '¿Cómo suena este hanzi? Escribe la sílaba con su tono.', hanzi: 士}
+    answer: {typed: shi4, hanzi: 士, pinyin: shì, meaning: 'Sale en 女士 nǚshì «señora (formal)», 男士 nánshì «caballero (formal)».'}
+    comments: []
+  - id: x.listen.zhe-wei-nvshi-shi-wo-de-laoshi
+    added: 2026-12-04
+    lang: es
+    type: listen
+    sentence: s.zhe-wei-nvshi-shi-wo-de-laoshi
+    targets: [s.zhe-wei-nvshi-shi-wo-de-laoshi]
+    context: [w.zhe, w.wei.cl, w.nvshi, w.shi, w.wo, w.de, w.laoshi]
+    skills: [listening, comprehension]
+    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
+    answer: {meaning: Esta señora es mi profesora.}
     comments: []

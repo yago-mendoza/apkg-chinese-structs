@@ -14,6 +14,7 @@ entries:
       - {by: yago, kind: linguistic, private: false, date: '2026-10-26', text: '我想想 «déjame pensar»: el verbo repetido es «un momento, un poco», como 看看 «echar un vistazo».', original: 'Wo xiang xiang me encanta como dejame pensar jajajaja auqnue seria mas algo ssi como @pienso..  pensando..." no?'}
       - {by: agent, date: '2026-10-31', kind: tip, private: false, text: '想, tres usos: con un verbo, ganas (我想去); solo, pensar (我在想); con una persona, echarla de menos (我想你). Si ya está decidido, 打算: 我打算明年去中国.'}
       - {by: agent, aim: shape, date: '2026-12-01', kind: mnemonic, private: false, text: '想: un árbol 木 y un ojo 目 sobre el corazón 心: miras el árbol y el corazón se va lejos; piensas y deseas. Xiǎng se hunde y sube, como un suspiro soñador.'}
+      - {by: agent, date: '2026-12-04', kind: teacher, private: false, text: 'En clase: 想 + persona es «echar de menos»: 我很想你们. 想 + verbo, «tener ganas»: 我想学中文.'}
   - id: w.qu
     use: say
     role: content
@@ -597,3 +598,26 @@ entries:
       - {ref: w.gou.enough, cue: 'cae: 钱不够'}
     source: {origin: inbox, batch: 018-2026-11-23-paneles-y-contrastes, file: 'chat 2026-11-23', date: '2026-11-23'}
     comments: []
+  - id: g.want-need
+    kind: group
+    basis: set
+    title: '想, 要, 想要 y 需要'
+    explanation: 'De menos a más fuerza: apetecer, querer, querer tener, necesitar.'
+    members:
+      - {ref: w.xiang, cue: '+ verbo, ganas: 我想去'}
+      - {ref: w.yao, cue: 'lo pido o lo decido: 我要这个'}
+      - {ref: w.xiangyao, cue: '+ cosa, desearla: 我想要一个'}
+      - {ref: w.xuyao, cue: 'me hace falta: 我需要帮助'}
+    source: {origin: inbox, batch: 021-2026-12-04-quedar-series-y-paneles, file: wa-2026-12-04-0046.md, date: '2026-12-04'}
+    comments: []
+  - id: w.fangbian
+    use: say
+    role: content
+    kind: word
+    hanzi: 方便
+    pinyin: fāngbiàn
+    meaning: {es: 'cómodo, práctico', en: 'convenient'}
+    source: {origin: class, batch: 021-2026-12-04-quedar-series-y-paneles, file: wa-2026-12-03-1520.md (curso transcrito), date: '2026-12-03'}
+    comments:
+    - {by: agent, date: '2026-12-04', kind: linguistic, private: false, text: 'Para cosas y para planes: 很方便 «es muy práctico»; 你方便吗？ «¿te va bien (ahora)?».'}
+    - {by: agent, date: '2026-12-04', kind: mnemonic, private: false, text: 'Un camino cuadrado 方 que lo hace fácil 便: práctico. Fāng plano, biàn cae: «¡listo!».', aim: meaning}

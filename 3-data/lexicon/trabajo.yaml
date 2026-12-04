@@ -23,6 +23,7 @@ entries:
     comments:
       - {by: agent, kind: linguistic, private: false, date: '2026-09-27', text: 工 gōng es el de 工程师. 恭 gōng «respetuoso» suena igual y es otro carácter.}
       - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, aim: meaning, text: 'La herramienta 工 y el que se pone a hacer 作: trabajo. Gōng plano y constante, zuò cae como el martillo.'}
+      - {by: yago, date: '2026-12-04', kind: sound, private: false, text: '工作 suena como «gong-zu-o»: la o de zuò se oye al final.', original: 'GONGZUO suena cmo gong-zu-o'}
   - id: w.ruanjian
     use: hear
     role: content
@@ -486,3 +487,48 @@ entries:
     comments:
       - {by: agent, date: '2026-11-23', kind: usage, private: false, text: '继续 + verbo: 继续聊天 «seguir charlando», 继续说 «sigue (hablando)». Salió en clase, en el texto de dos estudiantes que se conocen.'}
       - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, aim: shape, text: 'Dos hilos 纟: uno se acaba y se ata al siguiente para seguir. Jì-xù, dos caídas seguidas, sin pararse.'}
+  - id: e.xueyi
+    use: say
+    role: content
+    kind: expression
+    level: 4
+    level_reason: '医 sale en HSK 1 (医生, 医院); 学医 no está en la lista y es de charla sobre estudios'
+    hanzi: 学医
+    pinyin: xué yī
+    meaning: {es: 'estudiar medicina', en: 'to study medicine'}
+    source: {origin: class, batch: 021-2026-12-04-quedar-series-y-paneles, file: wa-2026-12-04-0046.md (clase del 4 de diciembre), date: '2026-12-04'}
+    comments:
+    - {by: agent, date: '2026-12-04', kind: linguistic, private: false, text: 'Palabra a palabra: 学 «estudiar» + 医 «medicina» (el de 医生 y 医院). 医 es yī, primer tono, alto y plano.'}
+    - {by: agent, date: '2026-12-04', kind: mnemonic, private: false, text: 'El 医 de 医生 y 医院: estudiar lo que hacen ellos.', aim: meaning}
+  - id: w.fangjia
+    use: say
+    role: content
+    kind: word
+    hanzi: 放假
+    pinyin: fàngjià
+    meaning: {es: 'tener vacaciones, tener fiesta (todos a la vez)', en: 'to have a holiday'}
+    source: {origin: inbox, batch: 021-2026-12-04-quedar-series-y-paneles, file: wa-2026-12-02-1308.md, date: '2026-12-02'}
+    comments:
+    - {by: agent, date: '2026-12-04', kind: linguistic, private: false, text: '放假 es la fiesta que te dan (el colegio, la empresa, el país); 请假 es el permiso que pides tú; 休息 es descansar.'}
+    - {by: agent, date: '2026-12-04', kind: mnemonic, private: false, text: '放 «soltar» + 假 «vacaciones»: te sueltan de vacaciones.', aim: meaning}
+  - id: w.jiaban
+    use: say
+    role: content
+    kind: word
+    hanzi: 加班
+    pinyin: jiābān
+    meaning: {es: 'hacer horas extra', en: 'to work overtime'}
+    source: {origin: inbox, batch: 021-2026-12-04-quedar-series-y-paneles, file: wa-2026-12-02-1308.md, date: '2026-12-02'}
+    comments:
+    - {by: agent, date: '2026-12-04', kind: mnemonic, private: false, text: '加 «añadir» + 班 «turno»: le añades un turno al trabajo. Como 上班 y 下班, con el mismo 班.', aim: meaning}
+  - id: g.time-off
+    kind: group
+    basis: set
+    title: '休息, 请假 y 放假'
+    explanation: 'Descansar, pedir permiso y tener fiesta: quién decide que no trabajas.'
+    members:
+      - {ref: w.xiuxi, cue: 'tú paras un rato'}
+      - {ref: w.qingjia, cue: 'lo pides tú: 我想请假'}
+      - {ref: w.fangjia, cue: 'te lo dan a todos: 明天放假'}
+    source: {origin: inbox, batch: 021-2026-12-04-quedar-series-y-paneles, file: wa-2026-12-02-1308.md, date: '2026-12-02'}
+    comments: []

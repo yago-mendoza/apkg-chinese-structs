@@ -516,3 +516,109 @@ sentences:
       - {text: 。}
     translation: {en: 'They keep chatting.', es: 'Siguen charlando.'}
     source: {origin: class, batch: 018-2026-11-23-paneles-y-contrastes, file: 'chat 2026-11-23: apuntes de clase', date: '2026-11-23'}
+  - id: s.ta-zai-waiguo-daxue-jiao-zhongwen
+    use: say
+    kind: example
+    useful: true
+    useful_reason: 'decir dónde trabaja alguien, con el sitio antes del verbo'
+    segments:
+      - {text: 她, ref: w.ta.she, pinyin: tā}
+      - {text: 在, ref: w.zai.at, pinyin: zài}
+      - {text: 外国, ref: w.waiguo, pinyin: wàiguó}
+      - {text: 大学, ref: w.daxue, pinyin: dàxué}
+      - {text: 教, ref: w.jiao.teach, pinyin: jiāo}
+      - {text: 中文, ref: w.zhongwen, pinyin: Zhōngwén}
+      - {text: 。}
+    translation: {es: 'Enseña chino en una universidad extranjera.', en: 'She teaches Chinese at a foreign university.'}
+    source: {origin: class, batch: 021-2026-12-04-quedar-series-y-paneles, file: wa-2026-12-04-0046.md (clase del 4 de diciembre), date: '2026-12-04'}
+  - id: s.ta-zai-beijing-gongzuo
+    use: say
+    kind: example
+    useful: true
+    useful_reason: 'decir dónde trabaja alguien'
+    segments:
+      - {text: 她, ref: w.ta.she, pinyin: tā}
+      - {text: 在, ref: w.zai.at, pinyin: zài}
+      - {text: 北京, ref: w.beijing, pinyin: Běijīng}
+      - {text: 工作, ref: w.gongzuo, pinyin: gōngzuò}
+      - {text: 。}
+    translation: {es: 'Trabaja en Pekín.', en: 'She works in Beijing.'}
+    source: {origin: class, batch: 021-2026-12-04-quedar-series-y-paneles, file: wa-2026-12-04-0046.md (clase del 4 de diciembre), date: '2026-12-04'}
+  - id: s.ni-de-gongzuo-shi-shenme
+    use: say
+    kind: formula
+    segments:
+      - {text: 你, ref: w.ni, pinyin: nǐ}
+      - {text: 的, ref: w.de, pinyin: de}
+      - {text: 工作, ref: w.gongzuo, pinyin: gōngzuò}
+      - {text: 是, ref: w.shi, pinyin: shì}
+      - {text: 什么, ref: w.shenme, pinyin: shénme}
+      - {text: ？}
+    translation: {es: '¿Cuál es tu trabajo?', en: 'What is your job?'}
+    source: {origin: class, batch: 021-2026-12-04-quedar-series-y-paneles, file: wa-2026-12-04-0046.md (clase del 4 de diciembre), date: '2026-12-04'}
+  - id: s.wo-gongzuo-bu-tai-mang
+    use: say
+    kind: example
+    useful: true
+    useful_reason: 'respuesta tal cual a «¿estás muy liado?»'
+    segments:
+      - {text: 我, ref: w.wo, pinyin: wǒ}
+      - {text: 工作, ref: w.gongzuo, pinyin: gōngzuò}
+      - {text: 不, ref: w.bu, pinyin: bú, sandhi: true}
+      - {text: 太, ref: w.tai, pinyin: tài}
+      - {text: 忙, ref: w.mang, pinyin: máng}
+      - {text: 。}
+    translation: {es: 'Mi trabajo no es muy ajetreado.', en: 'My job isn''t too busy.'}
+    source: {origin: class, batch: 021-2026-12-04-quedar-series-y-paneles, file: wa-2026-12-04-0046.md (clase del 4 de diciembre), date: '2026-12-04'}
+  - id: s.wo-zai-jiali-gongzuo
+    use: say
+    kind: example
+    useful: true
+    useful_reason: 'se dice tal cual al hablar del trabajo'
+    segments:
+      - {text: 我, ref: w.wo, pinyin: wǒ}
+      - {text: 在, ref: w.zai.at, pinyin: zài}
+      - {text: 家里, ref: w.jiali, pinyin: jiāli}
+      - {text: 工作, ref: w.gongzuo, pinyin: gōngzuò}
+      - {text: 。}
+    translation: {es: 'Trabajo en casa.', en: 'I work from home.'}
+    source: {origin: class, batch: 021-2026-12-04-quedar-series-y-paneles, file: wa-2026-12-04-0046.md (clase del 4 de diciembre), date: '2026-12-04'}
+  - id: s.mingtian-wo-you-yao-shangban-le
+    use: say
+    kind: example
+    useful: true
+    useful_reason: 'se dice tal cual el domingo por la noche'
+    segments:
+      - {text: 明天, ref: w.mingtian, pinyin: míngtiān}
+      - {text: 我, ref: w.wo, pinyin: wǒ}
+      - {text: 又, ref: w.you.repeat, pinyin: yòu}
+      - {text: 要, ref: w.yao, pinyin: yào}
+      - {text: 上班, ref: w.shangban, pinyin: shàngbān}
+      - {text: 了, ref: w.le, pinyin: le}
+      - {text: 。}
+    translation: {es: 'Mañana otra vez a trabajar.', en: 'Tomorrow I have to work again.'}
+    source: {origin: inbox, batch: 021-2026-12-04-quedar-series-y-paneles, file: wa-2026-12-02-1308.md, date: '2026-12-02'}
+  - id: s.mingtian-fangjia
+    use: say
+    kind: example
+    useful: true
+    useful_reason: 'se dice tal cual'
+    segments:
+      - {text: 明天, ref: w.mingtian, pinyin: míngtiān}
+      - {text: 放假, ref: w.fangjia, pinyin: fàngjià}
+      - {text: 。}
+    translation: {es: 'Mañana es fiesta.', en: 'Tomorrow is a holiday.'}
+    source: {origin: inbox, batch: 021-2026-12-04-quedar-series-y-paneles, file: wa-2026-12-02-1308.md, date: '2026-12-02'}
+  - id: s.wo-jintian-yao-jiaban
+    use: say
+    kind: example
+    useful: true
+    useful_reason: 'excusa tal cual'
+    segments:
+      - {text: 我, ref: w.wo, pinyin: wǒ}
+      - {text: 今天, ref: w.jintian, pinyin: jīntiān}
+      - {text: 要, ref: w.yao, pinyin: yào}
+      - {text: 加班, ref: w.jiaban, pinyin: jiābān}
+      - {text: 。}
+    translation: {es: 'Hoy tengo que hacer horas extra.', en: 'I have to work overtime today.'}
+    source: {origin: inbox, batch: 021-2026-12-04-quedar-series-y-paneles, file: wa-2026-12-02-1308.md, date: '2026-12-02'}

@@ -1113,3 +1113,63 @@ sentences:
     - {text: 。}
     translation: {es: 'Sé cómo se nada, pero no sé nadar.', en: 'I know how swimming works, but I can''t swim.'}
     source: {origin: inbox, batch: 020-2026-12-01-quedar-servir-y-matices, file: wa-2026-11-25-0013.md, date: '2026-11-25'}
+  - id: s.wei-ni-hao
+    use: say
+    kind: formula
+    segments:
+      - {text: 喂, ref: w.wei.hello, pinyin: wèi}
+      - {text: ，}
+      - {text: 你好, ref: e.nihao, pinyin: nǐ hǎo}
+      - {text: ！}
+    translation: {es: '¿Diga? Hola.', en: 'Hello? Hi.'}
+    source: {origin: class, batch: 021-2026-12-04-quedar-series-y-paneles, file: wa-2026-12-04-0046.md (clase del 4 de diciembre), date: '2026-12-04'}
+  - id: s.hao-de-shoudao-le-wo-kan-yixia
+    use: say
+    kind: formula
+    segments:
+      - {text: 好的, ref: e.haode, pinyin: hǎo de}
+      - {text: ，}
+      - {text: 收到, ref: w.shoudao, pinyin: shōudào}
+      - {text: 了, ref: w.le, pinyin: le}
+      - {text: ，}
+      - {text: 我, ref: w.wo, pinyin: wǒ}
+      - {text: 看, ref: w.kan, pinyin: kàn}
+      - {text: 一下, ref: w.yixia, pinyin: yīxià}
+      - {text: 。}
+    translation: {es: 'Vale, recibido; lo miro.', en: 'OK, got it; I''ll take a look.'}
+    source: {origin: class, batch: 021-2026-12-04-quedar-series-y-paneles, file: wa-2026-12-04-0046.md (clase del 4 de diciembre), date: '2026-12-04'}
+  - id: s.wo-xuyao-bangzhu
+    use: say
+    kind: formula
+    segments:
+      - {text: 我, ref: w.wo, pinyin: wǒ}
+      - {text: 需要, ref: w.xuyao, pinyin: xūyào}
+      - {text: 帮助, ref: w.bangzhu, pinyin: bāngzhù}
+      - {text: 。}
+    translation: {es: 'Necesito ayuda.', en: 'I need help.'}
+    source: {origin: inbox, batch: 021-2026-12-04-quedar-series-y-paneles, file: wa-2026-12-04-0046.md, date: '2026-12-04'}
+  - id: s.ni-zuofan-tai-you-shuiping-le
+    use: say
+    use_reason: 'una de las tres frases comodín de clase; el elogio va al final'
+    kind: formula
+    segments:
+      - {text: 你, ref: w.ni, pinyin: nǐ}
+      - {text: 做饭, ref: w.zuofan, pinyin: zuò fàn}
+      - {text: 太, ref: w.tai, pinyin: tài}
+      - {text: 有, ref: w.you.have, pinyin: yǒu}
+      - {text: 水平, ref: w.shuiping, pinyin: shuǐpíng}
+      - {text: 了, ref: w.le, pinyin: le}
+      - {text: ！}
+    translation: {es: '¡Qué nivel cocinando!', en: 'Your cooking is seriously impressive!'}
+    source: {origin: class, batch: 021-2026-12-04-quedar-series-y-paneles, file: wa-2026-12-03-1520.md (curso transcrito), date: '2026-12-03'}
+  - id: s.hao-ba-zou-ba
+    use: say
+    kind: formula
+    segments:
+      - {text: 好吧, ref: e.haoba, pinyin: hǎo ba}
+      - {text: ，}
+      - {text: 走, ref: w.zou, pinyin: zǒu}
+      - {text: 吧, ref: w.ba.particle, pinyin: ba}
+      - {text: ！}
+    translation: {es: 'Vale, vamos.', en: 'Okay, let''s go.'}
+    source: {origin: class, batch: 021-2026-12-04-quedar-series-y-paneles, file: wa-2026-12-03-1520.md (curso transcrito), date: '2026-12-03'}

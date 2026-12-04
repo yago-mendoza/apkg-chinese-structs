@@ -63,13 +63,15 @@ entries:
   - id: g.frequency
     kind: group
     basis: set
-    title: 'Cuántas veces: 有时候, 常常 y 总是'
+    title: 'Cuántas veces: 很少, 有时候, 常常 y 总是'
     explanation: 'Van delante del verbo, de menos a más. Para «no a menudo», 不常.'
     members:
+      - {ref: e.henshao, cue: '很 + 少 «poco»: casi nunca'}
       - {ref: w.youshihou, cue: '有 «hay» + 时候: hay veces'}
       - {ref: w.changchang, cue: '常 repetido; 常 solo dice lo mismo'}
       - {ref: w.zongshi, cue: 'el máximo, sin excepción'}
     scale:
+      - {ref: e.henshao, label: 'casi nunca'}
       - {ref: w.youshihou, label: 'a veces'}
       - {ref: w.changchang, label: 'a menudo'}
       - {ref: w.zongshi, label: 'siempre'}
@@ -140,10 +142,24 @@ entries:
   - id: g.yiban-yiban
     kind: group
     basis: soundalike
-    title: 一般 yìbān y 一半 yíbàn
-    explanation: 'Las mismas sílabas con los tonos al revés: 一般 «normal» baja y queda plano; 一半 «la mitad» sube y cae.'
+    title: '一般 yìbān, 一半 yíbàn y 一边 yìbiān'
+    explanation: 'Casi las mismas sílabas: 一般 «normal» baja y queda plano; 一半 «la mitad» sube y cae; 一边 «a la vez», como 一般 pero con biān. Al oído se confunde también 一万 yíwàn «diez mil».'
     members:
       - {ref: w.yiban.ordinary, cue: 'baja y luego plano'}
       - {ref: w.yiban, cue: 'sube y luego cae'}
+      - {ref: w.yibian, cue: 'baja y plano, con -ian: biān'}
     source: {origin: review, batch: 013-2026-10-23-pagar-opinar-y-contrastes, file: review-012-2026-10-19-querer-poder-y-matices.md, date: '2026-10-23'}
     comments: []
+  - id: e.henshao
+    use: say
+    role: content
+    kind: expression
+    level: 1
+    level_reason: 'fuera de la lista; 很 y 少 son HSK 1'
+    hanzi: 很少
+    pinyin: hěn shǎo
+    meaning: {es: 'pocas veces, casi nunca', en: 'rarely, seldom'}
+    source: {origin: inbox, batch: 021-2026-12-04-quedar-series-y-paneles, file: wa-2026-12-02-1308.md, date: '2026-12-02'}
+    comments:
+    - {by: agent, date: '2026-12-04', kind: linguistic, private: false, text: 'Palabra a palabra: 很 + 少 «poco». Delante del verbo dice cuántas veces: 我很少喝酒 «casi nunca bebo». Delante de un nombre es «poco»: 很少人.'}
+    - {by: agent, date: '2026-12-04', kind: mnemonic, private: false, text: 'Dos terceros tonos seguidos: el primero sube (hén shǎo), como quien casi lo hace pero no.', aim: meaning}

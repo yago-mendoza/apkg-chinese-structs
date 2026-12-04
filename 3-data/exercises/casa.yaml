@@ -1334,3 +1334,164 @@ exercises:
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: En mi móvil hay muchas fotos.}
     comments: []
+  - id: x.nuance.chuangshang-shangchuang
+    added: '2026-12-04'
+    lang: es
+    type: nuance
+    targets: [w.shangchuang, e.chuangshang]
+    skills: [comprehension, discrimination]
+    prompt: {text: '猫在床上 y 我要上床睡觉了: ¿qué hace 上 en cada una?'}
+    answer: {short: '床上: el sitio, en la cama. 上床: el movimiento, meterse en la cama.', meaning: '上 detrás del nombre (床上, 车上) dice dónde está algo. Delante (上床, 上车) es moverse hacia él.'}
+    comments:
+      - {by: agent, date: '2026-12-04', kind: tip, private: false, text: 'Mismo orden en 车上 «en el coche» / 上车 «subir al coche» y en 山上 «en la montaña» / 上山 «subir a la montaña».'}
+  - id: x.dictation.chufang
+    added: 2026-12-04
+    lang: es
+    type: listen
+    targets: [w.chufang]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: chu2 fang2, hanzi: 厨房, pinyin: chúfáng, meaning: cocina (la habitación)}
+    comments: []
+  - id: x.produce.chufang
+    added: 2026-12-04
+    lang: es
+    type: produce
+    targets: [w.chufang]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «cocina (la habitación)»? Escribe el pinyin.'}
+    answer: {typed: chu2 fang2, hanzi: 厨房, pinyin: chúfáng, meaning: cocina (la habitación)}
+    comments: []
+  - id: x.read.chufang
+    added: 2026-12-04
+    lang: es
+    type: read
+    targets: [w.chufang]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 厨房}
+    answer: {hanzi: 厨房, pinyin: chúfáng, meaning: cocina (la habitación)}
+    comments: []
+  - id: x.dictation.keting
+    added: 2026-12-04
+    lang: es
+    type: listen
+    targets: [w.keting]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: ke4 ting1, hanzi: 客厅, pinyin: kètīng, meaning: salón (de una casa)}
+    comments: []
+  - id: x.produce.keting
+    added: 2026-12-04
+    lang: es
+    type: produce
+    targets: [w.keting]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «salón (de una casa)»? Escribe el pinyin.'}
+    answer: {typed: ke4 ting1, hanzi: 客厅, pinyin: kètīng, meaning: salón (de una casa)}
+    comments: []
+  - id: x.read.keting
+    added: 2026-12-04
+    lang: es
+    type: read
+    targets: [w.keting]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 客厅}
+    answer: {hanzi: 客厅, pinyin: kètīng, meaning: salón (de una casa)}
+    comments: []
+  - id: x.dictation.shangchuang
+    added: 2026-12-04
+    lang: es
+    type: listen
+    targets: [w.shangchuang]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: shang4 chuang2, hanzi: 上床, pinyin: shàngchuáng, meaning: 'meterse en la cama, irse a la cama'}
+    comments: []
+  - id: x.produce.shangchuang
+    added: 2026-12-04
+    lang: es
+    type: produce
+    targets: [w.shangchuang]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «meterse en la cama, irse a la cama»? Escribe el pinyin.'}
+    answer: {typed: shang4 chuang2, hanzi: 上床, pinyin: shàngchuáng, meaning: 'meterse en la cama, irse a la cama'}
+    comments: []
+  - id: x.read.shangchuang
+    added: 2026-12-04
+    lang: es
+    type: read
+    targets: [w.shangchuang]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 上床}
+    answer: {hanzi: 上床, pinyin: shàngchuáng, meaning: 'meterse en la cama, irse a la cama'}
+    comments: []
+  - id: x.dictation.chuangshang
+    added: 2026-12-04
+    lang: es
+    type: listen
+    targets: [e.chuangshang]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: chuang2 shang5, hanzi: 床上, pinyin: chuángshang, meaning: en la cama (encima)}
+    comments: []
+  - id: x.produce.chuangshang
+    added: 2026-12-04
+    lang: es
+    type: produce
+    targets: [e.chuangshang]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «en la cama (encima)»? Escribe el pinyin.'}
+    answer: {typed: chuang2 shang5, hanzi: 床上, pinyin: chuángshang, meaning: en la cama (encima)}
+    comments: []
+  - id: x.read.chuangshang
+    added: 2026-12-04
+    lang: es
+    type: read
+    targets: [e.chuangshang]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 床上}
+    answer: {hanzi: 床上, pinyin: chuángshang, meaning: en la cama (encima)}
+    comments: []
+  - id: x.tones.chuangshang
+    added: 2026-12-04
+    lang: es
+    type: tones
+    targets: [e.chuangshang]
+    skills: [tones, pinyin]
+    refs: [p.neutral-tone]
+    prompt: {text: 'Escribe el tono de cada sílaba (1–4, 5 = neutro).', hanzi: 床上, pinyin: chuang shang}
+    answer: {typed: '25', hanzi: 床上, pinyin: chuángshang, meaning: en la cama (encima)}
+    comments: []
+  - id: x.listen.ta-hai-mei-hui-jia
+    added: 2026-12-04
+    lang: es
+    type: listen
+    sentence: s.ta-hai-mei-hui-jia
+    targets: [s.ta-hai-mei-hui-jia]
+    context: [w.ta.he, w.hai.still, w.mei, w.huijia]
+    skills: [listening, comprehension]
+    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
+    answer: {meaning: Todavía no ha vuelto a casa.}
+    comments: []
+  - id: x.produce.ta-hai-mei-hui-jia
+    added: 2026-12-04
+    lang: es
+    type: produce
+    sentence: s.ta-hai-mei-hui-jia
+    targets: [s.ta-hai-mei-hui-jia]
+    context: [w.ta.he, w.hai.still, w.mei, w.huijia]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Todavía no ha vuelto a casa.»'}
+    answer: {meaning: Todavía no ha vuelto a casa.}
+    comments: []
+  - id: x.produce.wo-yao-shangchuang-shuijiao-le
+    added: 2026-12-04
+    lang: es
+    type: produce
+    sentence: s.wo-yao-shangchuang-shuijiao-le
+    targets: [s.wo-yao-shangchuang-shuijiao-le]
+    context: [w.wo, w.yao, w.shangchuang, w.shuijiao, w.le]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Me voy a la cama a dormir.»'}
+    answer: {meaning: Me voy a la cama a dormir.}
+    comments: []

@@ -464,8 +464,9 @@ exercises:
     context: [w.zai.progressive]
     skills: [comprehension, discrimination]
     prompt: {text: '再 y 又, los dos «otra vez»: ¿cuándo cada uno?'}
-    answer: {short: '再: lo que aún no ha pasado; 又: lo que ya pasó.', meaning: '再: lo que aún no ha pasado (我明天再来). 又: lo que ya se ha repetido (他又来了). El otro zài, 在, es «estar».'}
-    comments: []
+    answer: {short: '再: volver a hacerlo, aún no hecho; 又: se repite (ya pasó, o vuelve sin remedio).', meaning: '再: lo que aún no ha pasado (我明天再来). 又: lo que ya se ha repetido (他又来了). El otro zài, 在, es «estar».'}
+    comments:
+    - {by: yago, date: '2026-12-02', kind: note, private: false, text: '又 también sale hacia delante cuando lo de siempre vuelve sin remedio: 明天我又要上班了, 星期五我又不能来上课了. 再 es volver a hacerlo porque quieres: 明天我想再去健身房.', original: '又 vs 再 en el futuro: 明天我又要上班了 / 明天我想再去健身房 / 星期五我又不能来上课了. 又 «otra vez ocurre», 再 «volver a hacerlo».'}
   - id: x.dictation.haishi
     added: 2026-10-19
     lang: es
@@ -1264,3 +1265,70 @@ exercises:
     comments:
     - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '吧 al final suaviza: propone en vez de mandar.'}
     - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 'En una pregunta, pide que te lo confirmen: 你是西班牙人吧？ «eres español, ¿no?».'}
+  - id: x.contrast.yibian
+    added: 2026-12-04
+    lang: es
+    type: contrast
+    group: g.yiban-yiban
+    targets: [w.yibian]
+    skills: [listening, tones, discrimination]
+    prompt: {text: 'Escucha: ¿cuál de estas es?', audio: true}
+    answer: {hanzi: 一边, pinyin: yībiān, meaning: mientras (一边…一边…)}
+    comments: []
+  - id: x.nuance.haishi-hai-xiang-qu
+    added: '2026-12-04'
+    lang: es
+    type: nuance
+    targets: [w.haishi, w.hai.still]
+    skills: [comprehension, discrimination]
+    prompt: {text: '我还是想去 y 我还想去: ¿qué cambia?'}
+    answer: {short: '还是想去: aun así quiero ir. 还想去: todavía quiero ir, o también quiero ir.', meaning: '还是 pesa lo que había en contra y decide igual: 下雨了，我还是想去. 还 sigue o suma: 我还想去 «aún tengo ganas» o «quiero ir también allí».'}
+    comments: []
+  - id: x.dictation.haiyoune
+    added: 2026-12-04
+    lang: es
+    type: listen
+    targets: [e.haiyoune]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: hai2 you3 ne5, hanzi: 还有呢, pinyin: hái yǒu ne, meaning: '¿y qué más?'}
+    comments: []
+  - id: x.produce.haiyoune
+    added: 2026-12-04
+    lang: es
+    type: produce
+    targets: [e.haiyoune]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «¿y qué más?»? Escribe el pinyin.'}
+    answer: {typed: hai2 you3 ne5, hanzi: 还有呢, pinyin: hái yǒu ne, meaning: '¿y qué más?'}
+    comments: []
+  - id: x.read.haiyoune
+    added: 2026-12-04
+    lang: es
+    type: read
+    targets: [e.haiyoune]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 还有呢}
+    answer: {hanzi: 还有呢, pinyin: hái yǒu ne, meaning: '¿y qué más?'}
+    comments: []
+  - id: x.tones.haiyoune
+    added: 2026-12-04
+    lang: es
+    type: tones
+    targets: [e.haiyoune]
+    skills: [tones, pinyin]
+    refs: [p.neutral-tone]
+    prompt: {text: 'Escribe el tono de cada sílaba (1–4, 5 = neutro).', hanzi: 还有呢, pinyin: hai you ne}
+    answer: {typed: '235', hanzi: 还有呢, pinyin: hái yǒu ne, meaning: '¿y qué más?'}
+    comments: []
+  - id: x.produce.haiyou-ne
+    added: 2026-12-04
+    lang: es
+    type: produce
+    sentence: s.haiyou-ne
+    targets: [s.haiyou-ne]
+    context: [e.haiyoune]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «¿Y qué más?»'}
+    answer: {meaning: '¿Y qué más?'}
+    comments: []

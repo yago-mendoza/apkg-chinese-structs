@@ -14,18 +14,28 @@
 - ✅🃏 每天 měitiān [meɪ˧˩˧ tʰjɛn˥] · todos los días, cada día · _sustantivo_ · 每 «cada» + 天 «día»: todos los días. Va delante del verbo: 我每天学中文 «estudio chino todos los días». · 每 «cada» + 天 «día»: cada día. 每 lleva 母 «madre», la que está ahí cada día.
 - ✅🃏 平时 píngshí [pʰiŋ˧˥ ʂɨ˧˥] · normalmente, de ordinario · _sustantivo_ · 平时 mira a lo habitual, a las circunstancias normales: 我平时在家工作 «normalmente trabajo en casa». · 平 «llano» + 时 «tiempo»: el tiempo llano, sin sobresaltos: lo de diario.
 - ✅🃏 一般 yìbān [i˥˩ pan˥] · normal, regular · _adjetivo_ · Para dar una opinión tibia: 我觉得一般 «me parece normalito». Más suave que 不太好 «no muy bien». · 一般 es «de un mismo tipo»: lo normal. Baja y se queda plano, como una opinión sin entusiasmo: 我觉得一般.
+- ✅🃏 很少 hěn shǎo [xən˧˩˧ ʂɑʊ˧˩˧] · pocas veces, casi nunca · _expresión_ · Palabra a palabra: 很 + 少 «poco». Delante del verbo dice cuántas veces: 我很少喝酒 «casi nunca bebo». Delante de un nombre es «poco»: 很少人. · Dos terceros tonos seguidos: el primero sube (hén shǎo), como quien casi lo hace pero no.
 
-## Cuántas veces: 有时候, 常常 y 总是
+## Cuántas veces: 很少, 有时候, 常常 y 总是
 
 Van delante del verbo, de menos a más. Para «no a menudo», 不常.
 
+- 很少 hěn shǎo · 很 + 少 «poco»: casi nunca
 - 有时候 yǒushíhou · 有 «hay» + 时候: hay veces
 - 常常 chángcháng · 常 repetido; 常 solo dice lo mismo
 - 总是 zǒngshì · el máximo, sin excepción
 
-## 一般 yìbān y 一半 yíbàn
+## 一般 yìbān, 一半 yíbàn y 一边 yìbiān
 
-Las mismas sílabas con los tonos al revés: 一般 «normal» baja y queda plano; 一半 «la mitad» sube y cae.
+Casi las mismas sílabas: 一般 «normal» baja y queda plano; 一半 «la mitad» sube y cae; 一边 «a la vez», como 一般 pero con biān. Al oído se confunde también 一万 yíwàn «diez mil».
 
 - 一般 yìbān · baja y luego plano
 - 一半 yíbàn · sube y luego cae
+- 一边 yībiān · baja y plano, con -ian: biān
+
+## Frases
+
+- ✅🃏 我很少喝酒。 · wǒ hěn shǎo hē jiǔ · Casi nunca bebo alcohol.
+- ✅🃏 喝酒的时候，我(一般)喝啤酒。 · hē jiǔ de shíhou wǒ yìbān hē píjiǔ · Cuando bebo, (normalmente) bebo cerveza.
+- ✅🃏 平时我喝水。 · píngshí wǒ hē shuǐ · Normalmente bebo agua.
+- ✅🃏 我经常做饭。 · wǒ jīngcháng zuò fàn · Cocino a menudo.

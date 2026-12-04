@@ -1130,3 +1130,60 @@ exercises:
     prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 幸福}
     answer: {hanzi: 幸福, pinyin: xìngfú, meaning: 'feliz, dichoso (con la vida que tienes)'}
     comments: []
+  - id: x.dictation.tangjie
+    added: 2026-12-04
+    lang: es
+    type: listen
+    targets: [w.tangjie]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: tang2 jie3, hanzi: 堂姐, pinyin: tángjiě, meaning: prima mayor (hija de un hermano del padre)}
+    comments: []
+  - id: x.read.tangjie
+    added: 2026-12-04
+    lang: es
+    type: read
+    targets: [w.tangjie]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 堂姐}
+    answer: {hanzi: 堂姐, pinyin: tángjiě, meaning: prima mayor (hija de un hermano del padre)}
+    comments: []
+  - id: x.dictation.biaojie
+    added: 2026-12-04
+    lang: es
+    type: listen
+    targets: [w.biaojie]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: biao3 jie3, hanzi: 表姐, pinyin: biǎojiě, meaning: 'prima mayor (por parte de madre, o de una tía paterna)'}
+    comments: []
+  - id: x.read.biaojie
+    added: 2026-12-04
+    lang: es
+    type: read
+    targets: [w.biaojie]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 表姐}
+    answer: {hanzi: 表姐, pinyin: biǎojiě, meaning: 'prima mayor (por parte de madre, o de una tía paterna)'}
+    comments: []
+  - id: x.tones.biaojie
+    added: 2026-12-04
+    lang: es
+    type: tones
+    targets: [w.biaojie]
+    skills: [tones, pinyin]
+    refs: [p.third-tone-sandhi]
+    prompt: {text: 'Escribe el tono de cada sílaba (1–4, 5 = neutro).', hanzi: 表姐, pinyin: biao jie}
+    answer: {typed: '33', hanzi: 表姐, pinyin: biǎojiě, meaning: 'prima mayor (por parte de madre, o de una tía paterna)'}
+    comments: []
+  - id: x.listen.ta-zai-jiali-gei-mama-da-shipin
+    added: 2026-12-04
+    lang: es
+    type: listen
+    sentence: s.ta-zai-jiali-gei-mama-da-shipin
+    targets: [s.ta-zai-jiali-gei-mama-da-shipin]
+    context: [w.ta.she, w.zai.at, w.jiali, w.gei.to, w.mama, w.da.play, w.shipin]
+    skills: [listening, comprehension]
+    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
+    answer: {meaning: 'Desde casa, hace una videollamada a su madre.'}
+    comments: []

@@ -2378,6 +2378,7 @@ exercises:
     answer: {meaning: Estás demasiado ocupado.}
     comments:
     - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '太 + adjetivo + 了 es una exclamación: «¡estás ocupadísimo!». Ese 了 no es pasado.'}
+    - {by: agent, date: '2026-12-04', kind: tip, private: false, text: '太 delante y 了 al final, siempre juntos: 太忙了, 太好了, 太贵了.'}
   - id: x.produce.bu-yiding
     added: 2026-10-26
     lang: es
@@ -2761,3 +2762,178 @@ exercises:
     answer: {meaning: 'Tranquilo, no te pongas nervioso.'}
     comments:
       - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '别 + verbo o adjetivo pide que no: 别紧张 «no te pongas nervioso».'}
+  - id: x.nuance.shihe-heshi
+    added: '2026-12-04'
+    lang: es
+    type: nuance
+    targets: [w.shihe, w.heshi]
+    skills: [comprehension, discrimination]
+    prompt: {text: '这件衣服很合适 y 这件衣服很适合你: ¿por qué cambia el orden de 适 y 合?'}
+    answer: {short: '合适: adjetivo, sin nadie detrás. 适合: verbo, con a quién le va.', meaning: '合适 describe la cosa: 很合适, 不合适. 适合 lleva a quién o a qué le va: 适合你, 适合孩子.'}
+    comments: []
+  - id: x.nuance.zhende-hen-mang
+    added: '2026-12-04'
+    lang: es
+    type: nuance
+    targets: [w.zhende, w.hen]
+    context: [w.zhen]
+    skills: [comprehension, discrimination]
+    prompt: {text: '我很忙, 你真忙！ y 我真的很忙: ¿qué cambia?'}
+    answer: {short: '很忙: estoy ocupado. 真忙: ¡qué ocupado! 真的很忙: de verdad, insistiendo.', meaning: '很 casi no pesa: es el apoyo que pide el adjetivo. 真 + adjetivo es una exclamación. 真的 delante de 很 insiste en que es verdad: «de verdad que estoy muy ocupado».'}
+    comments:
+      - {by: agent, date: '2026-12-04', kind: teacher, private: false, text: 'En clase la profesora dijo 我最近真的很忙: 真的 y 很 juntos son normales, no se pisan. 真很忙, sin 的, no se dice.'}
+  - id: x.dictation.shili
+    added: 2026-12-04
+    lang: es
+    type: listen
+    targets: [w.shili]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: shi4 li4, hanzi: 视力, pinyin: shìlì, meaning: vista (la capacidad de ver)}
+    comments: []
+  - id: x.read.shili
+    added: 2026-12-04
+    lang: es
+    type: read
+    targets: [w.shili]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 视力}
+    answer: {hanzi: 视力, pinyin: shìlì, meaning: vista (la capacidad de ver)}
+    comments: []
+  - id: x.dictation.shihe
+    added: 2026-12-04
+    lang: es
+    type: listen
+    targets: [w.shihe]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: shi4 he2, hanzi: 适合, pinyin: shìhé, meaning: 'sentar bien, ir bien a (algo o alguien)'}
+    comments: []
+  - id: x.produce.shihe
+    added: 2026-12-04
+    lang: es
+    type: produce
+    targets: [w.shihe]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «sentar bien, ir bien a (algo o alguien)»? Escribe el pinyin.'}
+    answer: {typed: shi4 he2, hanzi: 适合, pinyin: shìhé, meaning: 'sentar bien, ir bien a (algo o alguien)'}
+    comments: []
+  - id: x.read.shihe
+    added: 2026-12-04
+    lang: es
+    type: read
+    targets: [w.shihe]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 适合}
+    answer: {hanzi: 适合, pinyin: shìhé, meaning: 'sentar bien, ir bien a (algo o alguien)'}
+    comments: []
+  - id: x.dictation.heshi
+    added: 2026-12-04
+    lang: es
+    type: listen
+    targets: [w.heshi]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: he2 shi4, hanzi: 合适, pinyin: héshì, meaning: 'adecuado, que va bien'}
+    comments: []
+  - id: x.produce.heshi
+    added: 2026-12-04
+    lang: es
+    type: produce
+    targets: [w.heshi]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «adecuado, que va bien»? Escribe el pinyin.'}
+    answer: {typed: he2 shi4, hanzi: 合适, pinyin: héshì, meaning: 'adecuado, que va bien'}
+    comments: []
+  - id: x.read.heshi
+    added: 2026-12-04
+    lang: es
+    type: read
+    targets: [w.heshi]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 合适}
+    answer: {hanzi: 合适, pinyin: héshì, meaning: 'adecuado, que va bien'}
+    comments: []
+  - id: x.listen.wo-zuijin-zhende-hen-mang
+    added: 2026-12-04
+    lang: es
+    type: listen
+    sentence: s.wo-zuijin-zhende-hen-mang
+    targets: [s.wo-zuijin-zhende-hen-mang]
+    context: [w.wo, w.zuijin, w.zhende, w.hen, w.mang]
+    skills: [listening, comprehension]
+    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
+    answer: {meaning: 'Últimamente estoy muy ocupado, de verdad.'}
+    comments: []
+  - id: x.produce.wo-zuijin-zhende-hen-mang
+    added: 2026-12-04
+    lang: es
+    type: produce
+    sentence: s.wo-zuijin-zhende-hen-mang
+    targets: [s.wo-zuijin-zhende-hen-mang]
+    context: [w.wo, w.zuijin, w.zhende, w.hen, w.mang]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Últimamente estoy muy ocupado, de verdad.»'}
+    answer: {meaning: 'Últimamente estoy muy ocupado, de verdad.'}
+    comments: []
+  - id: x.listen.ni-zhen-mang
+    added: 2026-12-04
+    lang: es
+    type: listen
+    sentence: s.ni-zhen-mang
+    targets: [s.ni-zhen-mang]
+    context: [w.ni, w.zhen, w.mang]
+    skills: [listening, comprehension]
+    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
+    answer: {meaning: ¡Qué ocupado estás!}
+    comments: []
+  - id: x.charsound.li-3
+    added: 2026-12-04
+    lang: es
+    type: charsound
+    targets: [w.shili, w.qiaokeli]
+    skills: [reading, pinyin, tones]
+    prompt: {text: '¿Cómo suena este hanzi? Escribe la sílaba con su tono.', hanzi: 力}
+    answer: {typed: li4, hanzi: 力, pinyin: lì, meaning: 'Sale en 视力 shìlì «vista (la capacidad de ver)», 巧克力 qiǎokèlì «chocolate».'}
+    comments: []
+  - id: x.charsound.he
+    added: 2026-12-04
+    lang: es
+    type: charsound
+    targets: [w.shihe, w.heshi]
+    skills: [reading, pinyin, tones]
+    prompt: {text: '¿Cómo suena este hanzi? Escribe la sílaba con su tono.', hanzi: 合}
+    answer: {typed: he2, hanzi: 合, pinyin: hé, meaning: 'Sale en 适合 shìhé «sentar bien, ir bien a (algo o alguien)», 合适 héshì
+        «adecuado, que va bien».'}
+    comments: []
+  - id: x.charsound.shi-6
+    added: 2026-12-04
+    lang: es
+    type: charsound
+    targets: [w.shili, w.shipin, w.dianshi]
+    skills: [reading, pinyin, tones]
+    prompt: {text: '¿Cómo suena este hanzi? Escribe la sílaba con su tono.', hanzi: 视}
+    answer: {typed: shi4, hanzi: 视, pinyin: shì, meaning: 'Sale en 视力 shìlì «vista (la capacidad de ver)», 视频 shìpín «vídeo;
+        videollamada», 电视 diànshì «televisión, la tele».'}
+    comments: []
+  - id: x.charsound.shi-7
+    added: 2026-12-04
+    lang: es
+    type: charsound
+    targets: [w.shihe, w.heshi]
+    skills: [reading, pinyin, tones]
+    prompt: {text: '¿Cómo suena este hanzi? Escribe la sílaba con su tono.', hanzi: 适}
+    answer: {typed: shi4, hanzi: 适, pinyin: shì, meaning: 'Sale en 适合 shìhé «sentar bien, ir bien a (algo o alguien)», 合适 héshì
+        «adecuado, que va bien».'}
+    comments: []
+  - id: x.listen.gen-dajia-yiyang
+    added: 2026-12-04
+    lang: es
+    type: listen
+    sentence: s.gen-dajia-yiyang
+    targets: [s.gen-dajia-yiyang]
+    context: [w.gen, w.dajia, w.yiyang]
+    skills: [listening, comprehension]
+    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
+    answer: {meaning: Como todo el mundo.}
+    comments: []

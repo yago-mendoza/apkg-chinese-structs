@@ -27,6 +27,8 @@
 - ✅🃏 家人 jiārén [tɕja˥ ʐən˧˥] · familia (las personas) · _sustantivo_ · 家 «casa, familia» + 人 «persona»: los de casa. 你的家人都好吗？ es una pregunta muy de cortesía. · La gente 人 de casa 家: tu familia, las personas. Jiā plano y rén sube, como al abrir la puerta y saludar.
 - ✅🃏 妹妹 mèimei [meɪ˥˩ meɪ] · hermana pequeña · _sustantivo_ · Una mujer 女 que aún no 未 es mayor, dos veces: la hermana pequeña. Mèi cae, como bajar la vista hacia ella. · La hermana pequeña; la mayor es 姐姐. Hablando de ella, 我妹妹, sin 的.
 - ✅🃏 幸福 xìngfú [ɕiŋ˥˩ fu˧˥] · feliz, dichoso (con la vida que tienes) · _adjetivo_ · Suerte 幸 + dicha 福: la felicidad de una vida que va bien. Xìng cae y fú sube, como un suspiro satisfecho. · Más hondo que 高兴: 高兴 es estar contento ahora; 幸福, ser feliz con la vida que tienes.
+- ✅🃏 堂姐 tángjiě [tʰɑŋ˧˥ tɕjɛ˧˩˧] · prima mayor (hija de un hermano del padre) · _sustantivo_ · 堂 es la sala de la casa del padre: los primos 堂 llevan el mismo apellido que tú.
+- ✅🃏 表姐 biǎojiě [pjɑʊ˧˩˧ tɕjɛ˧˩˧] · prima mayor (por parte de madre, o de una tía paterna) · _sustantivo_ · 表 es «de fuera»: los primos 表 son los de otro apellido, los de la familia de tu madre.
 
 ## 好, 女儿 y 儿子
 
@@ -47,6 +49,13 @@ Se llama a la gente por lo que es para ti, no por su nombre.
 - 先生 xiānsheng · tras el apellido: 王先生
 - 服务员 fúwùyuán · se dice en voz alta para llamarle
 - 小朋友 xiǎopéngyǒu · a uno que no conoces
+
+## 堂姐 y 表姐: la prima según el lado
+
+El español dice «prima» a las dos; el chino separa el lado de la familia.
+
+- 堂姐 tángjiě · 堂: misma familia y apellido que el padre
+- 表姐 biǎojiě · 表: la familia de la madre
 
 ## Frases
 
@@ -77,3 +86,4 @@ Se llama a la gente por lo que es para ti, no por su nombre.
 - ✅ 我爱我的家人。 · wǒ ài wǒ de jiārén · Quiero a mi familia.
 - ✅ 我有一个妹妹。 · wǒ yǒu yí ge mèimei · Tengo una hermana pequeña.
 - ✅ 他们很幸福。 · tāmen hěn xìngfú · Son muy felices (con su vida).
+- ✅🃏 她在家里给妈妈打视频。 · tā zài jiāli gěi māma dǎ shìpín · Desde casa, hace una videollamada a su madre.

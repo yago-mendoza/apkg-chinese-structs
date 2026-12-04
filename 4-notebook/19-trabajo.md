@@ -5,7 +5,7 @@
 ## Vocabulario
 
 - ✅🃏 词典 cídiǎn [tsʰɯ˧˥ tjɛn˧˩˧] · diccionario · _sustantivo_ · Palabras 词 en una obra de referencia 典: el diccionario. Cí sube al buscar y diǎn se hunde al abrir el tomo. · Se cuenta con 本, como los libros: 一本词典.
-- ✅🃏 工作 gōngzuò [kʊŋ˥ tswɔ˥˩] · trabajo; trabajar · _verbo_ · 工 gōng es el de 工程师. 恭 gōng «respetuoso» suena igual y es otro carácter. · La herramienta 工 y el que se pone a hacer 作: trabajo. Gōng plano y constante, zuò cae como el martillo.
+- ✅🃏 工作 gōngzuò [kʊŋ˥ tswɔ˥˩] · trabajo; trabajar · _verbo_ · 工 gōng es el de 工程师. 恭 gōng «respetuoso» suena igual y es otro carácter. · La herramienta 工 y el que se pone a hacer 作: trabajo. Gōng plano y constante, zuò cae como el martillo. · 工作 suena como «gong-zu-o»: la o de zuò se oye al final.
 - ✅🃏 软件 ruǎnjiàn [ʐwan˧˩˧ tɕjɛn˥˩] · software · _sustantivo_ · Calco: 软 «blando» + 件 «pieza», frente a 硬件 yìngjiàn «hardware», las piezas duras. · Piezas 件 blandas 软: lo que no se puede tocar en un ordenador, el software.
 - ✅🃏 机会 jīhuì [tɕi˥ xweɪ˥˩] · oportunidad · _sustantivo_ · El mismo 机 de 手机 y 飞机. · Una máquina 机 que arranca justo en la reunión 会: la ocasión que no vuelve. Huì cae como un «¡ya!».
 - ✅🃏 公司 gōngsī [kʊŋ˥ sɯ˥] · empresa · _sustantivo_ · Al hablar, 公司 es también «la oficina»: 我明天去公司 «mañana voy a la oficina». · Lo público 公 y el encargado 司 que lo lleva: una empresa. Gōng-sī, dos tonos altos y planos, como un rótulo en la fachada.
@@ -45,6 +45,9 @@
 - ✅🃏 教室 jiàoshì [tɕjɑʊ˥˩ ʂɨ˥˩] · aula (el sitio) · _sustantivo_ · 教 jiào «enseñar» + 室 «sala»: la sala donde se enseña. Ojo: 教室 jiàoshì es el aula, no 老师 lǎoshī «profesor». · La sala 室 donde se enseña 教: el aula. Jiào y shì caen, como dos pupitres en fila.
 - ✅🃏 校园 xiàoyuán [ɕjɑʊ˥˩ ɥœn˧˥] · campus (de una escuela o universidad) · _sustantivo_ · 校 «escuela» (el de 学校) + 园 «recinto, jardín» (el de 公园): el recinto de la escuela. · El jardín 园 de la escuela 校: el campus, con árboles y gente que se cruza.
 - ✅🃏 继续 jìxù [tɕi˥˩ ɕy˥˩] · seguir, continuar · _verbo_ · 继续 + verbo: 继续聊天 «seguir charlando», 继续说 «sigue (hablando)». Salió en clase, en el texto de dos estudiantes que se conocen. · Dos hilos 纟: uno se acaba y se ata al siguiente para seguir. Jì-xù, dos caídas seguidas, sin pararse.
+- ✅🃏 学医 xué yī [ɕɥœ˧˥ i˥] · estudiar medicina · _expresión_ · Palabra a palabra: 学 «estudiar» + 医 «medicina» (el de 医生 y 医院). 医 es yī, primer tono, alto y plano. · El 医 de 医生 y 医院: estudiar lo que hacen ellos.
+- ✅🃏 放假 fàngjià [fɑŋ˥˩ tɕja˥˩] · tener vacaciones, tener fiesta (todos a la vez) · _verbo_ · 放假 es la fiesta que te dan (el colegio, la empresa, el país); 请假 es el permiso que pides tú; 休息 es descansar. · 放 «soltar» + 假 «vacaciones»: te sueltan de vacaciones.
+- ✅🃏 加班 jiābān [tɕja˥ pan˥] · hacer horas extra · _verbo_ · 加 «añadir» + 班 «turno»: le añades un turno al trabajo. Como 上班 y 下班, con el mismo 班.
 
 ## 学 y 雪
 
@@ -59,6 +62,14 @@ Solo los separa el tono: se distinguen de oído por cómo sube o baja la voz.
 
 - 也 yě · baja y sube: 我也是
 - 页 yè · cae: 第十页
+
+## 休息, 请假 y 放假
+
+Descansar, pedir permiso y tener fiesta: quién decide que no trabajas.
+
+- 休息 xiūxi · tú paras un rato
+- 请假 qǐngjià · lo pides tú: 我想请假
+- 放假 fàngjià · te lo dan a todos: 明天放假
 
 ## Frases
 
@@ -103,3 +114,11 @@ Solo los separa el tono: se distinguen de oído por cómo sube o baja la voz.
 - ✅🃏 下课以后，他在教室里看手机。 · xiàkè yǐhòu tā zài jiàoshì lǐ kàn shǒujī · Después de clase, se queda en el aula mirando el móvil.
 - ✅🃏 你读一下。 · nǐ dú yīxià · Léelo (en voz alta), por favor.
 - ✅🃏 他们继续聊天。 · tāmen jìxù liáotiān · Siguen charlando.
+- ✅🃏 她在外国大学教中文。 · tā zài wàiguó dàxué jiāo Zhōngwén · Enseña chino en una universidad extranjera.
+- ✅🃏 她在北京工作。 · tā zài Běijīng gōngzuò · Trabaja en Pekín.
+- ✅🃏 你的工作是什么？ · nǐ de gōngzuò shì shénme · ¿Cuál es tu trabajo?
+- ✅🃏 我工作不太忙。 · wǒ gōngzuò bú tài máng · Mi trabajo no es muy ajetreado.
+- ✅🃏 我在家里工作。 · wǒ zài jiāli gōngzuò · Trabajo en casa.
+- ✅🃏 明天我又要上班了。 · míngtiān wǒ yòu yào shàngbān le · Mañana otra vez a trabajar.
+- ✅🃏 明天放假。 · míngtiān fàngjià · Mañana es fiesta.
+- ✅🃏 我今天要加班。 · wǒ jīntiān yào jiābān · Hoy tengo que hacer horas extra.

@@ -102,8 +102,8 @@ items:
 
   # ---------------------------------------------------------------- lugares, direcciones, países
   - id: a.zhuanjia
-    snooze: 006-2026-10-06-edad-numeros-y-familia
-    snooze_reason: 'HSK 3; 医生 basta por ahora'
+    snooze: 021-2026-12-04-quedar-series-y-paneles
+    snooze_reason: 'despierta con 看医生, pero es otro tema: un experto, no ir al médico'
     hanzi: 专家
     pinyin: zhuānjiā
     meaning: {es: experto}
@@ -514,6 +514,8 @@ items:
     snooze_reason: 'despierta con 干净, pero es HSK 4 y sin frase; espera a salir en clase con su sentido'
     source: {batch: 011-2026-10-16-clase-primero-edad-y-opiniones, file: 'diapositivas 2026-10-15', date: '2026-10-15'}
   - id: a.caochang
+    snooze: 021-2026-12-04-quedar-series-y-paneles
+    snooze_reason: 'despierta con 运动, pero un patio de colegio es otro tema; sigue esperando a la clase'
     hanzi: 操场
     pinyin: cāochǎng
     meaning: {es: 'patio de deportes (de un colegio)'}
@@ -723,6 +725,8 @@ items:
     notes: []
     source: {batch: 013-2026-10-23-pagar-opinar-y-contrastes, file: 'diapositivas 2026-10-23', date: '2026-10-23'}
   - id: a.shoushu
+    snooze: 021-2026-12-04-quedar-series-y-paneles
+    snooze_reason: 'despierta con 看医生; una operación no es ir al médico de todos los días: entrará con el hospital'
     hanzi: 手术
     pinyin: shǒushù
     meaning: {es: 'operación (quirúrgica)'}
@@ -752,16 +756,6 @@ items:
     notes: []
     source: {batch: 013-2026-10-23-pagar-opinar-y-contrastes, file: 'diapositivas 2026-10-23', date: '2026-10-23'}
   # ---------------------------------------------------------------- lote 014: de «Tus notas» del review 013
-  - id: a.nvshi
-    hanzi: 女士
-    pinyin: nǚshì
-    meaning: {es: 'señora (formal)'}
-    theme: personas
-    links: [先生们, 女士们]
-    reason: 'HSK 4, de una consulta tuya sobre cómo llamar a la gente. Para hablar con una mujer basta 阿姨 o 请问; entrará cuando salga en clase o en avisos.'
-    notes:
-      - {text: 'Tratamiento formal que no dice la edad: 女士，请坐 «señora, siéntese». Se oye en avisos: 女士们，先生们 «señoras y señores».'}
-    source: {batch: 014-2026-10-26-duplicados-diagramas-y-recuadros, file: review-013-2026-10-23-pagar-opinar-y-contrastes.md, date: '2026-10-26'}
   - id: a.gugu
     hanzi: 姑姑
     pinyin: gūgu
@@ -823,16 +817,6 @@ items:
     reason: 'HSK 3: de momento, con 个 basta para contar aparatos.'
     notes:
       - {text: '我要十台电脑 «quiero diez ordenadores»: 台 cuenta máquinas, como 一台电脑. Sube, tái; 太 tài cae.', original: '台 · tái 我要十台电脑。 Wǒ yào shí tái diànnǎo. Quiero diez ordenadores. […] Tái / hái ↗: la voz sube. Tài / hài ↘: la voz baja con fuerza.'}
-    source: {batch: 014-2026-10-26-duplicados-diagramas-y-recuadros, file: review-013-2026-10-23-pagar-opinar-y-contrastes.md, date: '2026-10-26'}
-  - id: a.jiaban
-    hanzi: 加班
-    pinyin: jiābān
-    meaning: {es: 'hacer horas extra'}
-    theme: trabajo
-    links: [加]
-    reason: 'HSK 4, de la lista de palabras del trabajo que pegaste: entrará con la oficina.'
-    notes:
-      - {text: '加 «añadir» + 班 «turno», el de 上班 y 下班: añadir turno.'}
     source: {batch: 014-2026-10-26-duplicados-diagramas-y-recuadros, file: review-013-2026-10-23-pagar-opinar-y-contrastes.md, date: '2026-10-26'}
   - id: a.gongzi
     hanzi: 工资
@@ -1192,3 +1176,69 @@ items:
     notes:
     - {text: '请你大声重复一遍，好让我学会怎么说 «repítelo en voz alta, para que aprenda a decirlo».'}
     source: {origin: inbox, batch: 020-2026-12-01-quedar-servir-y-matices, file: wa-2026-11-24-1955.md, date: '2026-11-24'}
+  - id: a.bangongshi
+    hanzi: 办公室
+    pinyin: bàngōngshì
+    meaning: {es: 'oficina'}
+    theme: trabajo
+    links: [上班, 同事, 公司]
+    reason: 'HSK 2 y cotidiano, de la lista de estancias que pegaste; la cola de nuevas va a 80 días: entrará con una frase de la oficina.'
+    source: {batch: 021-2026-12-04-quedar-series-y-paneles, file: wa-2026-12-02-1308.md, date: '2026-12-02'}
+  - id: a.jiudian
+    snooze: 021-2026-12-04-quedar-series-y-paneles
+    snooze_reason: 'despierta con 旅游, pero aún no hay frase de hotel; entrará con ella'
+    hanzi: 酒店
+    pinyin: jiǔdiàn
+    meaning: {es: 'hotel'}
+    theme: lugares
+    links: [旅游, 房间, 单人间]
+    reason: 'HSK 2, de la lista de estancias; entrará con el viaje (旅游) y las habitaciones de hotel.'
+    source: {batch: 021-2026-12-04-quedar-series-y-paneles, file: wa-2026-12-02-1308.md, date: '2026-12-02'}
+  - id: a.fanguan
+    hanzi: 饭馆
+    pinyin: fànguǎn
+    meaning: {es: 'restaurante (informal)'}
+    theme: restaurante
+    links: [餐厅, 饭店]
+    reason: 'HSK 2; el mazo ya tiene 饭店 para «restaurante». Entrará en un contraste 饭店 / 饭馆 / 餐厅 cuando salga en clase.'
+    source: {batch: 021-2026-12-04-quedar-series-y-paneles, file: wa-2026-12-02-1308.md, date: '2026-12-02'}
+  - id: a.woshi
+    hanzi: 卧室
+    pinyin: wòshì
+    meaning: {es: 'dormitorio'}
+    theme: casa
+    links: [房间, 床]
+    reason: 'HSK 5; para hablar de tu casa basta 房间. Entrará si sale en clase.'
+    source: {batch: 021-2026-12-04-quedar-series-y-paneles, file: wa-2026-12-02-1308.md, date: '2026-12-02'}
+  - id: a.tongchang
+    hanzi: 通常
+    pinyin: tōngcháng
+    meaning: {es: 'normalmente, por lo general'}
+    theme: frecuencia
+    links: [一般, 平时]
+    reason: 'HSK 3, de tu lista de adverbios de frecuencia; 一般 y 平时 ya lo cubren. Entrará en su serie si sale en clase.'
+    source: {batch: 021-2026-12-04-quedar-series-y-paneles, file: wa-2026-12-02-1308.md, date: '2026-12-02'}
+  - id: a.ouer
+    hanzi: 偶尔
+    pinyin: ǒu’ěr
+    meaning: {es: 'de vez en cuando'}
+    theme: frecuencia
+    links: [不常, 从不, 从来]
+    reason: 'HSK 5, de tu lista de adverbios de frecuencia; 有时候 ya lo dice. Entrará en la serie de frecuencia si vuelve.'
+    source: {batch: 021-2026-12-04-quedar-series-y-paneles, file: wa-2026-12-02-1308.md, date: '2026-12-02'}
+  - id: a.dang
+    hanzi: 当
+    pinyin: dāng
+    meaning: {es: 'cuando (当…的时候)'}
+    theme: tiempo
+    links: [的时候, 时候]
+    reason: 'HSK 3, de las notas a mano de la clase (pág. 14), sin frase; …的时候 ya dice «cuando». Entrará con una frase de clase.'
+    source: {batch: 021-2026-12-04-quedar-series-y-paneles, file: 'wa-2026-12-03-1520.md (curso transcrito)', date: '2026-12-03'}
+  - id: a.huafei
+    hanzi: 花费
+    pinyin: huāfèi
+    meaning: {es: 'gastar; gasto'}
+    theme: compras
+    links: [花, 花钱, 花时间]
+    reason: 'HSK 5 y de registro escrito; para hablar, 花 (花时间, 花钱) basta.'
+    source: {batch: 021-2026-12-04-quedar-series-y-paneles, file: 'wa-2026-12-03-1520.md (curso transcrito)', date: '2026-12-03'}

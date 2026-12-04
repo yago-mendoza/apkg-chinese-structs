@@ -3203,6 +3203,7 @@ exercises:
     answer: {meaning: '¿Cómo de grande es China?'}
     comments:
     - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '多 + adjetivo pregunta cuánto: 多大 «cómo de grande», 多高, 多远.'}
+    - {by: agent, date: '2026-12-04', kind: tip, private: false, text: '有多 + adjetivo: «cómo de…», como en 中国有多大？ y 你有多高？.'}
   - id: x.pair.wen-wen
     added: '2026-10-26'
     lang: es
@@ -3739,4 +3740,36 @@ exercises:
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «Ya hemos llegado todos.»'}
     answer: {meaning: Ya hemos llegado todos.}
+    comments: []
+  - id: x.listen.ni-jieshao-yixia-ta
+    added: 2026-12-04
+    lang: es
+    type: listen
+    sentence: s.ni-jieshao-yixia-ta
+    targets: [s.ni-jieshao-yixia-ta]
+    context: [w.ni, w.jieshao, w.yixia, w.ta.she]
+    skills: [listening, comprehension]
+    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
+    answer: {meaning: Preséntala (un momento).}
+    comments: []
+  - id: x.listen.ni-zai-jieshao-yici
+    added: 2026-12-04
+    lang: es
+    type: listen
+    sentence: s.ni-zai-jieshao-yici
+    targets: [s.ni-zai-jieshao-yici]
+    context: [w.ni, w.zai.again, w.jieshao, w.num.yi, w.ci]
+    skills: [listening, comprehension]
+    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
+    answer: {meaning: Preséntala otra vez.}
+    comments:
+    - {by: agent, date: '2026-12-04', kind: tip, private: false, text: '再 delante del verbo y 一次 detrás: «otra vez, una vez más». 下次 es «la próxima vez» y 上次, «la última vez»: 次 cuenta veces en los tres.'}
+  - id: x.charsound.jia-2
+    added: 2026-12-04
+    lang: es
+    type: charsound
+    targets: [w.jianada, w.jiaban]
+    skills: [reading, pinyin, tones]
+    prompt: {text: '¿Cómo suena este hanzi? Escribe la sílaba con su tono.', hanzi: 加}
+    answer: {typed: jia1, hanzi: 加, pinyin: jiā, meaning: 'Sale en 加拿大 Jiānádà «Canadá», 加班 jiābān «hacer horas extra».'}
     comments: []

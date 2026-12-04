@@ -1,0 +1,57 @@
+sentences:
+  - id: s.wo-henshao-hejiu
+    use: say
+    kind: example
+    useful: true
+    useful_reason: 'respuesta tal cual al ofrecerte alcohol'
+    segments:
+      - {text: 我, ref: w.wo, pinyin: wǒ}
+      - {text: 很少, ref: e.henshao, pinyin: hěn shǎo}
+      - {text: 喝, ref: w.he.drink, pinyin: hē}
+      - {text: 酒, ref: w.jiu.alcohol, pinyin: jiǔ}
+      - {text: 。}
+    translation: {es: 'Casi nunca bebo alcohol.', en: 'I rarely drink.'}
+    source: {origin: inbox, batch: 021-2026-12-04-quedar-series-y-paneles, file: wa-2026-12-02-1308.md, date: '2026-12-02'}
+  - id: s.hejiu-de-shihou-wo-yiban-he-pijiu
+    use: say
+    kind: example
+    useful: true
+    useful_reason: 'se dice tal cual al pedir o al hablar de costumbres'
+    segments:
+      - {text: 喝, ref: w.he.drink, pinyin: hē}
+      - {text: 酒, ref: w.jiu.alcohol, pinyin: jiǔ}
+      - {text: 的, ref: w.de, pinyin: de}
+      - {text: 时候, ref: w.shihou, pinyin: shíhou}
+      - {text: ，}
+      - {text: 我, ref: w.wo, pinyin: wǒ}
+      - {text: 一般, ref: w.yiban.ordinary, pinyin: yìbān, optional: true}
+      - {text: 喝, ref: w.he.drink, pinyin: hē}
+      - {text: 啤酒, ref: w.pijiu, pinyin: píjiǔ}
+      - {text: 。}
+    translation: {es: 'Cuando bebo, (normalmente) bebo cerveza.', en: 'When I drink, I (usually) drink beer.'}
+    source: {origin: inbox, batch: 021-2026-12-04-quedar-series-y-paneles, file: wa-2026-12-02-1308.md, date: '2026-12-02'}
+  - id: s.pingshi-wo-he-shui
+    use: say
+    kind: example
+    useful: true
+    useful_reason: 'se dice tal cual al pedir de beber'
+    segments:
+      - {text: 平时, ref: w.pingshi, pinyin: píngshí}
+      - {text: 我, ref: w.wo, pinyin: wǒ}
+      - {text: 喝, ref: w.he.drink, pinyin: hē}
+      - {text: 水, ref: w.shui, pinyin: shuǐ}
+      - {text: 。}
+    translation: {es: 'Normalmente bebo agua.', en: 'I usually drink water.'}
+    source: {origin: inbox, batch: 021-2026-12-04-quedar-series-y-paneles, file: wa-2026-12-02-1308.md, date: '2026-12-02'}
+  - id: s.wo-jingchang-zuofan
+    use: say
+    kind: example
+    useful: true
+    useful_reason: 'modelo de clase: 我经常…'
+    segments:
+      - {text: 我, ref: w.wo, pinyin: wǒ}
+      - {text: 经常, ref: w.jingchang, pinyin: jīngcháng}
+      - {text: 做饭, ref: w.zuofan, pinyin: zuò fàn}
+      - {text: 。}
+    translation: {es: 'Cocino a menudo.', en: 'I often cook.'}
+    source: {origin: class, batch: 021-2026-12-04-quedar-series-y-paneles, file: wa-2026-12-03-1520.md (curso transcrito), date: '2026-12-03'}

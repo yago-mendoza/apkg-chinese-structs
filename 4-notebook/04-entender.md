@@ -30,6 +30,9 @@
 - ✅ 点 diǎn [tjɛn˧˩˧] · un poco (一点 sin el 一: 来点水) · _adverbio_ · Hablando rápido, 一点 pierde el 一: 来点水 es lo mismo que 来一点水. · Un punto 点 de algo, una gota: un poco.
 - ✅🃏 聊 liáo [ljɑʊ˧˥] · charlar (de algo) · _verbo_ · 聊 lleva el tema detrás: 你想聊什么？ «¿de qué quieres hablar?». 聊天 es la actividad, sin tema. · La oreja 耳 a un lado: charlar es, sobre todo, escuchar al otro.
 - ✅🃏 大声 dàshēng [ta˥˩ ʂɤŋ˥] · en voz alta, alto · _adverbio_ · 大 «grande» + 声 «voz»: hablar con la voz grande. 请大声一点 «más alto, por favor». · 大声 va delante del verbo: 大声说 «decirlo en voz alta». Detrás de 请, con 一点: 请大声一点 «más alto, por favor».
+- ✅🃏 水平 shuǐpíng [ʂweɪ˧˩˧ pʰiŋ˧˥] · nivel · _sustantivo_ · El nivel del agua 水 cuando está plana 平: el nivel de algo o de alguien. 你的中文水平很高 «tu chino es de nivel».
+- ✅🃏 认为 rènwéi [ʐən˥˩ weɪ˧˥] · opinar, considerar · _verbo_ · 我认为 es «considero, opino»: más formal que 我觉得, que es lo que se dice en la charla. · Reconocer 认 algo como 为 tal: «lo considero así». Rèn cae firme, wéi sube.
+- ✅🃏 英语 Yīngyǔ [iŋ˥ y˧˩˧] · inglés (el idioma) · _nombre propio_ · 英语 y 英文 son los dos «inglés»; 英语 es la lengua que se habla, 英文 sobre todo la escrita, pero en la charla se cruzan. · El 英 de 英国 «Inglaterra» y 语 «lengua» (讠, la palabra): la lengua de Inglaterra.
 
 ## 话 huà y 花 huā
 
@@ -64,7 +67,8 @@ Solo los separa el tono.
 - ✅🃏 我想问你一个问题。 · wǒ xiǎng wèn nǐ yí ge wèntí · Quería hacerte una pregunta.
 - ✅🃏 我想问一下，洗手间在哪里？ · wǒ xiǎng wèn yíxià xǐshǒujiān zài nǎlǐ · Una pregunta: ¿dónde está el baño?
 - ✅🃏 那个……我想问一下。 · nèi ge wǒ xiǎng wèn yíxià · Esto… quería preguntar una cosa.
-- ✅ 这个是什么意思？我也不知道。没关系，我们问一下老师吧！ · zhè ge shì shénme yìsi wǒ yě bù zhīdao méi guānxi wǒmen wèn yíxià lǎoshī ba · —¿Qué significa esto? —Yo tampoco lo sé. —No pasa nada, ¡preguntemos a la profesora!
+- ✅ 我也不知道。 · wǒ yě bù zhīdao · Yo tampoco lo sé.
+- ✅ 没关系，我们问一下老师吧！ · méi guānxi wǒmen wèn yíxià lǎoshī ba · No pasa nada, ¡preguntemos a la profesora!
 - ✅🃏 我没听明白。 · wǒ méi tīng míngbai · No lo he entendido (al oírlo).
 - ✅ 请再说两遍。 · qǐng zài shuō liǎng biàn · Dilo otras dos veces, por favor.
 - ✅🃏 我要睡觉了，但是我还想跟你聊天。 · wǒ yào shuìjiào le dànshì wǒ hái xiǎng gēn nǐ liáotiān · Me voy a dormir, pero aún me apetece seguir charlando contigo.
@@ -118,3 +122,13 @@ Solo los separa el tono.
 - ✅ 你想聊什么？ · nǐ xiǎng liáo shénme · ¿De qué quieres hablar?
 - ✅ 你想告诉我什么？ · nǐ xiǎng gàosu wǒ shénme · ¿Qué quieres contarme?
 - ✅🃏 请大声一点。 · qǐng dàshēng yìdiǎn · Más alto, por favor.
+- ✅🃏 这个怎么读？ · zhè ge zěnme dú · ¿Cómo se lee esto?
+- ✅🃏 老师，这样怎么样？ · lǎoshī zhèyàng zěnmeyàng · Profe, ¿qué tal así?
+- ✅🃏 老师，这样对吗？ · lǎoshī zhèyàng duì ma · Profe, ¿así está bien?
+- ✅🃏 我没听懂。 · wǒ méi tīng dǒng · No lo he entendido.
+- ✅ 我得问问他们我能不能去。 · wǒ děi wèn wen tāmen wǒ néng bu néng qù · Tengo que preguntarles si puedo ir.
+- ✅🃏 你想让我说什么？ · nǐ xiǎng ràng wǒ shuō shénme · ¿Qué quieres que diga?
+- ✅🃏 我看看，让我想想。 · wǒ kànkan ràng wǒ xiǎng xiang · A ver, déjame pensar.
+- ✅🃏 我真的不知道。 · wǒ zhēnde bù zhīdao · De verdad que no lo sé.
+- ✅🃏 你会说英语吗？ · nǐ huì shuō Yīngyǔ ma · ¿Hablas inglés?
+- ✅🃏 我用英语说吧。 · wǒ yòng Yīngyǔ shuō ba · Te lo digo en inglés.

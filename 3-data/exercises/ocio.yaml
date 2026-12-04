@@ -687,3 +687,267 @@ exercises:
     answer: {meaning: Vamos a jugar al baloncesto.}
     comments:
       - {by: agent, date: '2026-12-01', kind: tip, private: false, text: 'Al baloncesto se «golpea»: 打篮球. 吧 al final lo vuelve propuesta.'}
+  - id: x.produce.wo-kan-wan-zhe-ben-shu-le
+    added: 2026-12-04
+    lang: es
+    type: produce
+    sentence: s.wo-kan-wan-zhe-ben-shu-le
+    targets: [s.wo-kan-wan-zhe-ben-shu-le]
+    context: [w.wo, w.kan, w.wan.finish, w.zhe, w.ben.book, w.shu, w.le]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Ya he terminado este libro.»'}
+    answer: {meaning: Ya he terminado este libro.}
+    comments: []
+  - id: x.dictation.shipin
+    added: 2026-12-04
+    lang: es
+    type: listen
+    targets: [w.shipin]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: shi4 pin2, hanzi: 视频, pinyin: shìpín, meaning: vídeo; videollamada}
+    comments: []
+  - id: x.produce.shipin
+    added: 2026-12-04
+    lang: es
+    type: produce
+    targets: [w.shipin]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «vídeo; videollamada»? Escribe el pinyin.'}
+    answer: {typed: shi4 pin2, hanzi: 视频, pinyin: shìpín, meaning: vídeo; videollamada}
+    comments: []
+  - id: x.read.shipin
+    added: 2026-12-04
+    lang: es
+    type: read
+    targets: [w.shipin]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 视频}
+    answer: {hanzi: 视频, pinyin: shìpín, meaning: vídeo; videollamada}
+    comments: []
+  - id: x.dictation.yundong
+    added: 2026-12-04
+    lang: es
+    type: listen
+    targets: [w.yundong]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: yun4 dong4, hanzi: 运动, pinyin: yùndòng, meaning: deporte; hacer ejercicio}
+    comments: []
+  - id: x.produce.yundong
+    added: 2026-12-04
+    lang: es
+    type: produce
+    targets: [w.yundong]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «deporte; hacer ejercicio»? Escribe el pinyin.'}
+    answer: {typed: yun4 dong4, hanzi: 运动, pinyin: yùndòng, meaning: deporte; hacer ejercicio}
+    comments: []
+  - id: x.read.yundong
+    added: 2026-12-04
+    lang: es
+    type: read
+    targets: [w.yundong]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 运动}
+    answer: {hanzi: 运动, pinyin: yùndòng, meaning: deporte; hacer ejercicio}
+    comments: []
+  - id: x.dictation.qi.ride
+    added: 2026-12-04
+    lang: es
+    type: listen
+    targets: [w.qi.ride]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: qi2, hanzi: 骑, pinyin: qí, meaning: 'montar (a caballo, en bici)'}
+    comments: []
+  - id: x.produce.qi.ride
+    added: 2026-12-04
+    lang: es
+    type: produce
+    targets: [w.qi.ride]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «montar (a caballo, en bici)»? Escribe el pinyin.'}
+    answer: {typed: qi2, hanzi: 骑, pinyin: qí, meaning: 'montar (a caballo, en bici)'}
+    comments: []
+  - id: x.read.qi.ride
+    added: 2026-12-04
+    lang: es
+    type: read
+    targets: [w.qi.ride]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 骑}
+    answer: {hanzi: 骑, pinyin: qí, meaning: 'montar (a caballo, en bici)'}
+    comments: []
+  - id: x.dictation.lvyou
+    added: 2026-12-04
+    lang: es
+    type: listen
+    targets: [w.lvyou]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: lü3 you2, hanzi: 旅游, pinyin: lǚyóu, meaning: 'hacer turismo, viajar'}
+    comments: []
+  - id: x.produce.lvyou
+    added: 2026-12-04
+    lang: es
+    type: produce
+    targets: [w.lvyou]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «hacer turismo, viajar»? Escribe el pinyin.'}
+    answer: {typed: lü3 you2, hanzi: 旅游, pinyin: lǚyóu, meaning: 'hacer turismo, viajar'}
+    comments: []
+  - id: x.read.lvyou
+    added: 2026-12-04
+    lang: es
+    type: read
+    targets: [w.lvyou]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 旅游}
+    answer: {hanzi: 旅游, pinyin: lǚyóu, meaning: 'hacer turismo, viajar'}
+    comments: []
+  - id: x.dictation.haowan
+    added: 2026-12-04
+    lang: es
+    type: listen
+    targets: [w.haowan]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: hao3 wan2, hanzi: 好玩, pinyin: hǎowán, meaning: divertido}
+    comments: []
+  - id: x.produce.haowan
+    added: 2026-12-04
+    lang: es
+    type: produce
+    targets: [w.haowan]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «divertido»? Escribe el pinyin.'}
+    answer: {typed: hao3 wan2, hanzi: 好玩, pinyin: hǎowán, meaning: divertido}
+    comments: []
+  - id: x.read.haowan
+    added: 2026-12-04
+    lang: es
+    type: read
+    targets: [w.haowan]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 好玩}
+    answer: {hanzi: 好玩, pinyin: hǎowán, meaning: divertido}
+    comments: []
+  - id: x.tones.haowan
+    added: 2026-12-04
+    lang: es
+    type: tones
+    targets: [w.haowan]
+    skills: [tones, pinyin]
+    refs: []
+    prompt: {text: 'Escucha y escribe el tono de cada sílaba (1–4, 5 = neutro).', audio: true}
+    answer: {typed: '32', hanzi: 好玩, pinyin: hǎowán, meaning: divertido}
+    comments: []
+  - id: x.listen.ni-xihuan-zhege-yundong-ma
+    added: 2026-12-04
+    lang: es
+    type: listen
+    sentence: s.ni-xihuan-zhege-yundong-ma
+    targets: [s.ni-xihuan-zhege-yundong-ma]
+    context: [w.ni, w.xihuan, w.zhe, w.ge, w.yundong, w.ma]
+    skills: [listening, comprehension]
+    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
+    answer: {meaning: '¿Te gusta este deporte?'}
+    comments: []
+  - id: x.listen.wo-yiqian-xihuan-qi-ma
+    added: 2026-12-04
+    lang: es
+    type: listen
+    sentence: s.wo-yiqian-xihuan-qi-ma
+    targets: [s.wo-yiqian-xihuan-qi-ma]
+    context: [w.wo, w.yiqian, w.xihuan, w.qi.ride, w.ma.horse]
+    skills: [listening, comprehension]
+    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
+    answer: {meaning: Antes me gustaba montar a caballo.}
+    comments: []
+  - id: x.produce.wo-yiqian-xihuan-qi-ma
+    added: 2026-12-04
+    lang: es
+    type: produce
+    sentence: s.wo-yiqian-xihuan-qi-ma
+    targets: [s.wo-yiqian-xihuan-qi-ma]
+    context: [w.wo, w.yiqian, w.xihuan, w.qi.ride, w.ma.horse]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Antes me gustaba montar a caballo.»'}
+    answer: {meaning: Antes me gustaba montar a caballo.}
+    comments: []
+  - id: x.listen.wo-renwei-lvyou-hen-youyisi
+    added: 2026-12-04
+    lang: es
+    type: listen
+    sentence: s.wo-renwei-lvyou-hen-youyisi
+    targets: [s.wo-renwei-lvyou-hen-youyisi]
+    context: [w.wo, w.renwei, w.lvyou, w.hen, w.youyisi]
+    skills: [listening, comprehension]
+    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
+    answer: {meaning: Considero que viajar es muy interesante.}
+    comments: []
+  - id: x.listen.ni-xihuan-lvyou-ma
+    added: 2026-12-04
+    lang: es
+    type: listen
+    sentence: s.ni-xihuan-lvyou-ma
+    targets: [s.ni-xihuan-lvyou-ma]
+    context: [w.ni, w.xihuan, w.lvyou, w.ma]
+    skills: [listening, comprehension]
+    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
+    answer: {meaning: '¿Te gusta viajar?'}
+    comments: []
+  - id: x.listen.hao-wan-ma
+    added: 2026-12-04
+    lang: es
+    type: listen
+    sentence: s.hao-wan-ma
+    targets: [s.hao-wan-ma]
+    context: [w.haowan, w.ma]
+    skills: [listening, comprehension]
+    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
+    answer: {meaning: '¿Fue divertido?'}
+    comments: []
+  - id: x.produce.hao-wan-ma
+    added: 2026-12-04
+    lang: es
+    type: produce
+    sentence: s.hao-wan-ma
+    targets: [s.hao-wan-ma]
+    context: [w.haowan, w.ma]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «¿Fue divertido?»'}
+    answer: {meaning: '¿Fue divertido?'}
+    comments: []
+  - id: x.listen.wo-keneng-qu-youyong
+    added: 2026-12-04
+    lang: es
+    type: listen
+    sentence: s.wo-keneng-qu-youyong
+    targets: [s.wo-keneng-qu-youyong]
+    context: [w.wo, w.keneng, w.qu, w.youyong]
+    skills: [listening, comprehension]
+    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
+    answer: {meaning: Puede que vaya a nadar.}
+    comments: []
+  - id: x.produce.wo-keneng-qu-youyong
+    added: 2026-12-04
+    lang: es
+    type: produce
+    sentence: s.wo-keneng-qu-youyong
+    targets: [s.wo-keneng-qu-youyong]
+    context: [w.wo, w.keneng, w.qu, w.youyong]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Puede que vaya a nadar.»'}
+    answer: {meaning: Puede que vaya a nadar.}
+    comments: []
+  - id: x.charsound.you-2
+    added: 2026-12-04
+    lang: es
+    type: charsound
+    targets: [w.youyong, w.lvyou]
+    skills: [reading, pinyin, tones]
+    prompt: {text: '¿Cómo suena este hanzi? Escribe la sílaba con su tono.', hanzi: 游}
+    answer: {typed: you2, hanzi: 游, pinyin: yóu, meaning: 'Sale en 游泳 yóuyǒng «nadar», 旅游 lǚyóu «hacer turismo, viajar».'}
+    comments: []

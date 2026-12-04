@@ -871,8 +871,9 @@ exercises:
     context: [w.mai, w.kafei]
     skills: [comprehension, discrimination]
     prompt: {text: '他买了咖啡 y 他买咖啡了: ¿qué cambia?'}
-    answer: {short: 'Casi nada: las dos, «ha comprado café».', meaning: 'Las dos: «ha comprado café». 了 tras el verbo mira la acción hecha (他买了一杯咖啡); al final, cuenta una novedad.'}
-    comments: []
+    answer: {short: '买了咖啡: la compra, hecha. 买咖啡了: la noticia, ya está.', meaning: 'Las dos dicen «ha comprado café». 了 tras el verbo presenta la acción hecha, y suele seguir algo (他买了咖啡就走了). 了 al final da la noticia de que algo ha cambiado: ya está.'}
+    comments:
+    - {by: agent, date: '2026-12-04', kind: tip, private: false, text: 'Hay dos 了 que se escriben y suenan igual: tras el verbo, la acción hecha (我买了机票); al final, el cambio (我买机票了 «ya tengo el billete»). Con un resultado, 了 va detrás de los dos verbos: 我找到了他.'}
   - id: x.nuance.bu-mei-bie
     added: 2026-10-01
     lang: es
@@ -3127,3 +3128,15 @@ exercises:
     prompt: {text: 'Dilo en chino, en voz alta: «¿Qué quieres decir?»'}
     answer: {meaning: '¿Qué quieres decir?'}
     comments: []
+  - id: x.produce.men-kai-zhe
+    added: 2026-12-04
+    lang: es
+    type: produce
+    sentence: s.men-kai-zhe
+    targets: [s.men-kai-zhe]
+    context: [w.men, w.kai, w.zhe.dur]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «La puerta está abierta.»'}
+    answer: {meaning: La puerta está abierta.}
+    comments:
+    - {by: agent, date: '2026-12-04', kind: tip, private: false, text: '着 detrás del verbo dice que el estado sigue: la puerta se abrió y sigue abierta. 门开了 dice que se acaba de abrir.'}

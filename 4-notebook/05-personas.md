@@ -26,7 +26,7 @@
 - ✅🃏 服务员 fúwùyuán [fu˧˥ u˥˩ ɥœn˧˥] · camarero, camarera · _sustantivo_ · Para llamarle se dice 服务员！ 小姐 «señorita» ya no se usa para eso: puede sonar mal. · En clase, para llamar al que te atiende: 美女 (a una camarera joven) o 帅哥 (a un camarero joven). · La persona 员 que hace el servicio 服务: el que te sirve. Fú sube para llamarle, wù cae al pedir y yuán vuelve a subir.
 - ✅🃏 小姐 xiǎojiě [ɕjɑʊ˧˩˧ tɕjɛ˧˩˧] · señorita (tras el apellido) · _sustantivo_ · La hermana mayor 姐, pero pequeña 小: la señorita, joven y formal. · Va detrás del apellido: 王小姐 «la señorita Wang». Para llamar a una camarera ya no se usa: puede sonar mal.
 - ✅🃏 小朋友 xiǎopéngyǒu [ɕjɑʊ˧˩˧ pʰɤŋ˧˥ joʊ˧˩˧] · niño, niña (al hablarle) · _sustantivo_ · Así se llama a un niño que no conoces: 小朋友，你几岁？. · El amigo 朋友 pequeño 小: así se llama a cualquier niño, como un «amiguito».
-- ✅🃏 跟 gēn [kən˥] · con (alguien) · _preposición_ · 跟 + persona + verbo: 你想跟我一起吃饭吗？ «¿quieres comer conmigo?». Suele ir con 一起. · 跟我来 «sígueme»: 跟 también es «seguir». 跟 dice con quién y 一起, que juntos; se juntan a menudo: 我跟你(一起)去 «voy contigo». · Gēn, alto y plano, como una sombra que va siempre a tu misma altura: con alguien, pegado a él.
+- ✅🃏 跟 gēn [kən˥] · con (alguien) · _preposición_ · 跟 + persona + verbo: 你想跟我一起吃饭吗？ «¿quieres comer conmigo?». Suele ir con 一起. · 跟我来 «sígueme»: 跟 también es «seguir». 跟 dice con quién y 一起, que juntos; se juntan a menudo: 我跟你(一起)去 «voy contigo». · Gēn, alto y plano, como una sombra que va siempre a tu misma altura: con alguien, pegado a él. · 跟他说 y 对他说 son los dos «decirle»: 跟 suena a charla entre los dos; 对, a dirigirse a él (对他说：“谢谢”).
 - ✅🃏 一起 yīqǐ [i˥ tɕʰi˧˩˧] · juntos · _sustantivo_ · Va delante del verbo: 一起吃饭 «comer juntos». · 一起: varias personas que se levantan 起 a la vez, como una sola 一: juntos. · 💡 一起 va delante del verbo: 我们一起去吧 «vamos juntos». Con alguien: 跟 + persona + 一起 + verbo, 我跟你一起去.
 - ✅🃏 给 gěi [keɪ˧˩˧] · a, para (alguien) · _preposición_ · 给 + persona va delante del verbo: 给我打电话 «llámame». Suelto, el verbo 给 es «dar». · Gěi baja y sube, como la mano que baja a coger algo y sube para dártelo: para ti.
 - ✅🃏 男 nán [nan˧˥] · hombre, masculino (en carteles: 男) · _adjetivo_ · En las puertas de los baños: 男 «hombres», 女 «mujeres». 男朋友 «novio». · El campo 田 y la fuerza 力: el hombre que levanta la azada. Nán sube, como la azada que se alza.
@@ -56,6 +56,12 @@
 - ✅🃏 女朋友 nǚpéngyou [ny˧˩˧ pʰɤŋ˧˥ joʊ] · novia · _sustantivo_ · 女 «mujer» + 朋友 «amigo»: la novia. Una amiga a secas es 朋友, no 女朋友. · La amiga 朋友 que es mujer 女 y algo más: la novia.
 - ✅🃏 男朋友 nánpéngyou [nan˧˥ pʰɤŋ˧˥ joʊ] · novio · _sustantivo_ · 男 «hombre» + 朋友 «amigo»: el novio. Igual que 女朋友, no es un amigo cualquiera. · El amigo 朋友 que es hombre 男 y algo más: el novio.
 - ✅🃏 舒服 shūfu [ʂu˥ fu] · cómodo, a gusto; (con 不) encontrarse mal · _adjetivo_ · 这个床很舒服 «esta cama es muy cómoda». Y lo más útil: 我不舒服 «no me encuentro bien», para decir que estás malo sin dar detalles. · Shū, alto y plano, como alguien estirado en el sofá; fu, flojo, como el suspiro: «qué a gusto».
+- ✅🃏 留学生 liúxuéshēng [ljoʊ˧˥ ɕɥœ˧˥ ʂɤŋ˥] · estudiante extranjero (de intercambio) · _sustantivo_ · 留 «quedarse» + 学生 «estudiante»: el estudiante que se queda a estudiar fuera. 她是中国留学生 «es una estudiante china de intercambio» (en otro país). · Un estudiante 学生 que se queda 留 en otro país: 留 lleva un campo 田 abajo, la tierra donde se queda.
+- ✅🃏 教师 jiàoshī [tɕjɑʊ˥˩ ʂɨ˥] · profesor, docente (formal) · _sustantivo_ · En clase: 教师 es más formal que 老师; a la profesora se le dice 老师. · 教 «enseñar» + 师 «maestro»: el que enseña de oficio. Suena casi como 教室 jiàoshì «aula»: el maestro, plano al final; el aula, cayendo.
+- ✅🃏 女士 nǚshì [ny˧˩˧ ʂɨ˥˩] · señora (formal) · _sustantivo_ · En clase: 女士 es «señora» formal, con respeto. 一位女士 «una señora», con 位, el clasificador cortés de personas. En un cartel o un discurso: 女士们，先生们 «señoras y señores». Hablando de una profesora basta 老师: 女老师 solo si importa decir que es mujer. · Una mujer 女 con la dignidad de un 士 «letrado»: la señora a la que se trata con respeto. Nǚ baja y sube; shì cae, firme.
+- ✅🃏 男士 nánshì [nan˧˥ ʂɨ˥˩] · caballero (formal) · _sustantivo_ · Pareja de 女士: un hombre 男 con trato de 士. En los aseos: 男士 y 女士.
+- ✅🃏 看医生 kàn yīshēng [kʰan˥˩ i˥ ʂɤŋ˥] · ir al médico · _expresión_ · Palabra a palabra: 看 «ver» + 医生 «médico». 我得去看医生 «tengo que ir al médico»; 我得去医院 dice el sitio, el hospital. · Vas a que el médico te vea, y lo dices al revés: tú «ves» al médico.
+- ✅🃏 好朋友 hǎo péngyou [xɑʊ˧˩˧ pʰɤŋ˧˥ joʊ] · buen amigo, amigo íntimo · _expresión_ · Palabra a palabra: 好 «bueno» + 朋友 «amigo», sin 的. 最好的朋友 «el mejor amigo» sí lo lleva: 最好 ya es una descripción entera. · En clase, 最好的朋友 con ilusión en el 最: zuì sube la voz, como el que presume de su mejor amigo.
 
 ## 他, 她 y 它: los tres son tā
 
@@ -115,6 +121,13 @@ Empiezan casi igual y se confunden al oído y al decirlos.
 - 朋友 péngyou · péng con e; la segunda sílaba, átona
 - 苹果 píngguǒ · píng con i; la segunda, guǒ, con su tercer tono
 
+## 教师 jiàoshī y 教室 jiàoshì
+
+El mismo 教 delante y casi el mismo sonido: solo el tono del final los separa.
+
+- 教师 jiàoshī · shī alto y plano: la persona
+- 教室 jiàoshì · shì cae: el sitio
+
 ## Frases
 
 - ✅🃏 她是我的老师。 · tā shì wǒ de lǎoshī · Ella es mi profesora.
@@ -140,7 +153,8 @@ Empiezan casi igual y se confunden al oído y al decirlos.
 - ✅🃏 我们一起去吧。 · wǒmen yìqǐ qù ba · Vamos juntos.
 - ✅🃏 我一个人去。 · wǒ yí ge rén qù · Voy solo.
 - ✅🃏 我跟你(一起)去。 · wǒ gēn nǐ yìqǐ qù · Voy contigo.
-- ✅🃏 你一个人去，还是跟朋友一起去？我跟朋友一起去。 · nǐ yí ge rén qù háishi gēn péngyou yìqǐ qù wǒ gēn péngyou yìqǐ qù · —¿Vas solo o con amigos? —Voy con unos amigos.
+- ✅🃏 你一个人去，还是跟朋友一起去？ · nǐ yí ge rén qù háishi gēn péngyou yìqǐ qù · ¿Vas solo o con amigos?
+- ✅ 我跟朋友一起去。 · wǒ gēn péngyou yìqǐ qù · Voy con unos amigos.
 - ✅🃏 我一个人住。 · wǒ yí ge rén zhù · Vivo solo.
 - ✅🃏 你一个人住吗？ · nǐ yí ge rén zhù ma · ¿Vives solo?
 - ✅ 我自己去。 · wǒ zìjǐ qù · Voy yo mismo.
@@ -157,3 +171,12 @@ Empiezan casi igual y se confunden al oído y al decirlos.
 - ✅🃏 你有女朋友吗？ · nǐ yǒu nǚpéngyou ma · ¿Tienes novia?
 - ✅🃏 她有男朋友。 · tā yǒu nánpéngyou · Tiene novio.
 - ✅🃏 我不舒服。 · wǒ bù shūfu · No me encuentro bien.
+- ✅🃏 这是我的好朋友。 · zhè shì wǒ de hǎo péngyou · Este es mi buen amigo.
+- ✅🃏 他是我最好的朋友。 · tā shì wǒ zuìhǎo de péngyou · Es mi mejor amigo.
+- ✅🃏 她是中国留学生。 · tā shì Zhōngguó liúxuéshēng · Es una estudiante china de intercambio.
+- ✅🃏 我得去医院。 · wǒ děi qù yīyuàn · Tengo que ir al hospital.
+- ✅🃏 我得去看医生。 · wǒ děi qù kàn yīshēng · Tengo que ir al médico.
+- ✅🃏 我很想你们。 · wǒ hěn xiǎng nǐmen · Os echo mucho de menos.
+- ✅ 除了他，大家都来了。 · chúle tā dàjiā dōu lái le · Han venido todos menos él.
+- ✅🃏 还有我！ · háiyǒu wǒ · ¡Y yo también!
+- ✅🃏 这位女士是我的老师。 · zhè wèi nǚshì shì wǒ de lǎoshī · Esta señora es mi profesora.

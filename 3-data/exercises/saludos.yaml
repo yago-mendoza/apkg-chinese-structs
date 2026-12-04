@@ -2357,6 +2357,7 @@ exercises:
     answer: {meaning: Ya quedamos otra vez.}
     comments:
       - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '再 delante del verbo: «otra vez, más adelante». 下次再约 deja la cita para otra ocasión.'}
+      - {by: yago, date: '2026-12-02', kind: note, private: false, text: 'Sin 再 el sentido es casi el mismo, pero con 再 suena más natural y deja mejor la cita para otra ocasión.', original: 'Sin 再 (zài), el significado es prácticamente el mismo, pero con 再 suena más natural y transmite mejor la idea de dejar el encuentro para otra ocasión. (((2YDF2)))'}
   - id: x.produce.women-xiaci-zai-yue
     added: 2026-11-24
     lang: es
@@ -2369,6 +2370,7 @@ exercises:
     answer: {meaning: Ya quedamos otra vez.}
     comments:
       - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '再 delante del verbo: «otra vez, más adelante». 下次再约 deja la cita para otra ocasión.'}
+      - {by: yago, date: '2026-12-02', kind: note, private: false, text: 'Sin 再 el sentido es casi el mismo, pero con 再 suena más natural y deja mejor la cita para otra ocasión.', original: 'Sin 再 (zài), el significado es prácticamente el mismo, pero con 再 suena más natural y transmite mejor la idea de dejar el encuentro para otra ocasión. (((2YDF2)))'}
   - id: x.nuance.yue-jian-jianmian
     added: '2026-12-01'
     lang: es
@@ -2468,3 +2470,122 @@ exercises:
     answer: {meaning: Ya quedaremos otro día.}
     comments:
       - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '改天 «otro día» + 再 + 吧, que lo propone: aplazar sin poner fecha.'}
+  - id: x.dictation.yuehui
+    added: 2026-12-04
+    lang: es
+    type: listen
+    targets: [w.yuehui]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: yue1 hui4, hanzi: 约会, pinyin: yuēhuì, meaning: cita (de pareja); tener una cita}
+    comments: []
+  - id: x.produce.yuehui
+    added: 2026-12-04
+    lang: es
+    type: produce
+    targets: [w.yuehui]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «cita (de pareja); tener una cita»? Escribe el pinyin.'}
+    answer: {typed: yue1 hui4, hanzi: 约会, pinyin: yuēhuì, meaning: cita (de pareja); tener una cita}
+    comments: []
+  - id: x.read.yuehui
+    added: 2026-12-04
+    lang: es
+    type: read
+    targets: [w.yuehui]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 约会}
+    answer: {hanzi: 约会, pinyin: yuēhuì, meaning: cita (de pareja); tener una cita}
+    comments: []
+  - id: x.listen.wo-hao-le
+    added: 2026-12-04
+    lang: es
+    type: listen
+    sentence: s.wo-hao-le
+    targets: [s.wo-hao-le]
+    context: [w.wo, w.hao, w.le]
+    skills: [listening, comprehension]
+    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
+    answer: {meaning: Ya estoy bien (ya me he recuperado).}
+    comments:
+    - {by: agent, date: '2026-12-04', kind: tip, private: false, text: '了 al final dice que algo ha cambiado: antes estaba mal y ahora estoy bien. El 了 de 太好了 no es un cambio: es la exclamación, «¡genial!».'}
+  - id: x.produce.wo-hao-le
+    added: 2026-12-04
+    lang: es
+    type: produce
+    sentence: s.wo-hao-le
+    targets: [s.wo-hao-le]
+    context: [w.wo, w.hao, w.le]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Ya estoy bien (ya me he recuperado).»'}
+    answer: {meaning: Ya estoy bien (ya me he recuperado).}
+    comments:
+    - {by: agent, date: '2026-12-04', kind: tip, private: false, text: '了 al final dice que algo ha cambiado: antes estaba mal y ahora estoy bien. El 了 de 太好了 no es un cambio: es la exclamación, «¡genial!».'}
+  - id: x.produce.women-mingtian-zai-jianshenfang-jian
+    added: 2026-12-04
+    lang: es
+    type: produce
+    sentence: s.women-mingtian-zai-jianshenfang-jian
+    targets: [s.women-mingtian-zai-jianshenfang-jian]
+    context: [w.women, w.mingtian, w.zai.at, w.jianshenfang, w.jian]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Nos vemos mañana en el gimnasio.»'}
+    answer: {meaning: Nos vemos mañana en el gimnasio.}
+    comments:
+    - {by: agent, date: '2026-12-04', kind: tip, private: false, text: '健 jiàn y 见 jiàn suenan igual, también el tono: en esta frase van los dos.'}
+  - id: x.produce.gaitian-zai-liao-ba
+    added: 2026-12-04
+    lang: es
+    type: produce
+    sentence: s.gaitian-zai-liao-ba
+    targets: [s.gaitian-zai-liao-ba]
+    context: [w.gaitian, w.zai.again, w.liao, w.ba.particle]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Ya hablaremos otro día, sin fijar cuál.»'}
+    answer: {meaning: 'Ya hablaremos otro día, sin fijar cuál.'}
+    comments: []
+  - id: x.produce.youkong-zai-liao-ba
+    added: 2026-12-04
+    lang: es
+    type: produce
+    sentence: s.youkong-zai-liao-ba
+    targets: [s.youkong-zai-liao-ba]
+    context: [e.youkong, w.zai.again, w.liao, w.ba.particle]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Hablamos cuando tengas un rato.»'}
+    answer: {meaning: Hablamos cuando tengas un rato.}
+    comments: []
+  - id: x.produce.wo-xiang-yue-ni-chifan
+    added: 2026-12-04
+    lang: es
+    type: produce
+    sentence: s.wo-xiang-yue-ni-chifan
+    targets: [s.wo-xiang-yue-ni-chifan]
+    context: [w.wo, w.xiang, w.yue, w.ni, w.chifan]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Me gustaría quedar contigo para comer.»'}
+    answer: {meaning: Me gustaría quedar contigo para comer.}
+    comments:
+    - {by: agent, date: '2026-12-04', kind: tip, private: false, text: '约你 + lo que haréis: 约你吃饭, 约你喝咖啡, 约你看电影. En español sobra «quedar contigo para…»; en chino, 约 lleva a la persona y luego el plan.'}
+  - id: x.produce.women-yue-ge-shijian-ba
+    added: 2026-12-04
+    lang: es
+    type: produce
+    sentence: s.women-yue-ge-shijian-ba
+    targets: [s.women-yue-ge-shijian-ba]
+    context: [w.women, w.yue, w.ge, w.shijian, w.ba.particle]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Quedemos a una hora.»'}
+    answer: {meaning: Quedemos a una hora.}
+    comments: []
+  - id: x.produce.wo-yue-le-pengyou
+    added: 2026-12-04
+    lang: es
+    type: produce
+    sentence: s.wo-yue-le-pengyou
+    targets: [s.wo-yue-le-pengyou]
+    context: [w.wo, w.yue, w.le, w.pengyou]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «He quedado con un amigo.»'}
+    answer: {meaning: He quedado con un amigo.}
+    comments: []

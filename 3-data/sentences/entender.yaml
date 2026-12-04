@@ -859,3 +859,129 @@ sentences:
     - {text: 。}
     translation: {es: 'Más alto, por favor.', en: 'Louder, please.'}
     source: {origin: inbox, batch: 020-2026-12-01-quedar-servir-y-matices, file: wa-2026-11-24-1955.md, date: '2026-11-24'}
+  - id: s.zhege-zenme-du
+    use: say
+    kind: formula
+    segments:
+      - {text: 这, ref: w.zhe, pinyin: zhè}
+      - {text: 个, ref: w.ge, pinyin: ge}
+      - {text: 怎么, ref: w.zenme, pinyin: zěnme}
+      - {text: 读, ref: w.du, pinyin: dú}
+      - {text: ？}
+    translation: {es: '¿Cómo se lee esto?', en: 'How do you read this?'}
+    source: {origin: class, batch: 021-2026-12-04-quedar-series-y-paneles, file: wa-2026-12-04-0046.md (clase del 4 de diciembre), date: '2026-12-04'}
+  - id: s.laoshi-zheyang-zenmeyang
+    use: say
+    kind: formula
+    segments:
+      - {text: 老师, ref: w.laoshi, pinyin: lǎoshī}
+      - {text: ，}
+      - {text: 这样, ref: w.zheyang, pinyin: zhèyàng}
+      - {text: 怎么样, ref: w.zenmeyang, pinyin: zěnmeyàng}
+      - {text: ？}
+    translation: {es: 'Profe, ¿qué tal así?', en: 'Teacher, how about this?'}
+    source: {origin: inbox, batch: 021-2026-12-04-quedar-series-y-paneles, file: wa-2026-12-02-1308.md, date: '2026-12-02'}
+  - id: s.laoshi-zheyang-dui-ma
+    use: say
+    kind: formula
+    segments:
+      - {text: 老师, ref: w.laoshi, pinyin: lǎoshī}
+      - {text: ，}
+      - {text: 这样, ref: w.zheyang, pinyin: zhèyàng}
+      - {text: 对, ref: w.dui, pinyin: duì}
+      - {text: 吗, ref: w.ma, pinyin: ma}
+      - {text: ？}
+    translation: {es: 'Profe, ¿así está bien?', en: 'Teacher, is this right?'}
+    source: {origin: inbox, batch: 021-2026-12-04-quedar-series-y-paneles, file: wa-2026-12-02-1308.md, date: '2026-12-02'}
+  - id: s.wo-mei-ting-dong
+    use: say
+    kind: formula
+    segments:
+      - {text: 我, ref: w.wo, pinyin: wǒ}
+      - {text: 没, ref: w.mei, pinyin: méi}
+      - {text: 听, ref: w.ting, pinyin: tīng}
+      - {text: 懂, ref: w.dong, pinyin: dǒng}
+      - {text: 。}
+    translation: {es: 'No lo he entendido.', en: 'I didn''t understand.'}
+    source: {origin: inbox, batch: 021-2026-12-04-quedar-series-y-paneles, file: wa-2026-12-04-0046.md, date: '2026-12-04'}
+  - id: s.wo-dei-wenwen-tamen-wo-neng-bu-neng-qu
+    use: say
+    kind: example
+    segments:
+      - {text: 我, ref: w.wo, pinyin: wǒ}
+      - {text: 得, ref: w.dei, pinyin: děi}
+      - {text: 问, ref: w.wen, pinyin: wèn}
+      - {text: 问, ref: w.wen, pinyin: wen, sandhi: true}
+      - {text: 他们, ref: w.tamen, pinyin: tāmen}
+      - {text: 我, ref: w.wo, pinyin: wǒ}
+      - {text: 能, ref: w.neng, pinyin: néng}
+      - {text: 不, ref: w.bu, pinyin: bu, sandhi: true}
+      - {text: 能, ref: w.neng, pinyin: néng}
+      - {text: 去, ref: w.qu, pinyin: qù}
+      - {text: 。}
+    translation: {es: 'Tengo que preguntarles si puedo ir.', en: 'I have to ask them whether I can go.'}
+    source: {origin: inbox, batch: 021-2026-12-04-quedar-series-y-paneles, file: wa-2026-12-04-0046.md, date: '2026-12-04'}
+  - id: s.ni-xiang-rang-wo-shuo-shenme
+    use: say
+    kind: example
+    useful: true
+    useful_reason: 'se dice tal cual cuando te presionan'
+    segments:
+      - {text: 你, ref: w.ni, pinyin: nǐ}
+      - {text: 想, ref: w.xiang, pinyin: xiǎng}
+      - {text: 让, ref: w.rang, pinyin: ràng}
+      - {text: 我, ref: w.wo, pinyin: wǒ}
+      - {text: 说, ref: w.shuo, pinyin: shuō}
+      - {text: 什么, ref: w.shenme, pinyin: shénme}
+      - {text: ？}
+    translation: {es: '¿Qué quieres que diga?', en: 'What do you want me to say?'}
+    source: {origin: inbox, batch: 021-2026-12-04-quedar-series-y-paneles, file: wa-2026-12-04-0046.md, date: '2026-12-04'}
+  - id: s.wo-kankan-rang-wo-xiangxiang
+    use: say
+    kind: formula
+    segments:
+      - {text: 我, ref: w.wo, pinyin: wǒ}
+      - {text: 看看, ref: w.kankan, pinyin: kànkan}
+      - {text: ，}
+      - {text: 让, ref: w.rang, pinyin: ràng}
+      - {text: 我, ref: w.wo, pinyin: wǒ}
+      - {text: 想, ref: w.xiang, pinyin: xiǎng}
+      - {text: 想, ref: w.xiang, pinyin: xiang, sandhi: true}
+      - {text: 。}
+    translation: {es: 'A ver, déjame pensar.', en: 'Let me see, let me think.'}
+    source: {origin: inbox, batch: 021-2026-12-04-quedar-series-y-paneles, file: wa-2026-12-04-0046.md, date: '2026-12-04'}
+  - id: s.wo-zhende-bu-zhidao
+    use: say
+    kind: formula
+    segments:
+      - {text: 我, ref: w.wo, pinyin: wǒ}
+      - {text: 真的, ref: w.zhende, pinyin: zhēnde}
+      - {text: 不, ref: w.bu, pinyin: bù}
+      - {text: 知道, ref: w.zhidao, pinyin: zhīdao}
+      - {text: 。}
+    translation: {es: 'De verdad que no lo sé.', en: 'I really don''t know.'}
+    source: {origin: inbox, batch: 021-2026-12-04-quedar-series-y-paneles, file: wa-2026-12-04-0046.md, date: '2026-12-04'}
+  - id: s.ni-hui-shuo-yingyu-ma
+    use: say
+    kind: formula
+    segments:
+      - {text: 你, ref: w.ni, pinyin: nǐ}
+      - {text: 会, ref: w.hui.can, pinyin: huì}
+      - {text: 说, ref: w.shuo, pinyin: shuō}
+      - {text: 英语, ref: w.yingyu, pinyin: Yīngyǔ}
+      - {text: 吗, ref: w.ma, pinyin: ma}
+      - {text: ？}
+    translation: {es: '¿Hablas inglés?', en: 'Do you speak English?'}
+    source: {origin: inbox, batch: 021-2026-12-04-quedar-series-y-paneles, file: wa-2026-12-04-0046.md, date: '2026-12-04'}
+  - id: s.wo-yong-yingyu-shuo-ba
+    use: say
+    kind: formula
+    segments:
+      - {text: 我, ref: w.wo, pinyin: wǒ}
+      - {text: 用, ref: w.yong, pinyin: yòng}
+      - {text: 英语, ref: w.yingyu, pinyin: Yīngyǔ}
+      - {text: 说, ref: w.shuo, pinyin: shuō}
+      - {text: 吧, ref: w.ba.particle, pinyin: ba}
+      - {text: 。}
+    translation: {es: 'Te lo digo en inglés.', en: 'Let me say it in English.'}
+    source: {origin: inbox, batch: 021-2026-12-04-quedar-series-y-paneles, file: wa-2026-12-04-0046.md, date: '2026-12-04'}

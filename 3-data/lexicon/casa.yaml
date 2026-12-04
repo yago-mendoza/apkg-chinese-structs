@@ -465,3 +465,76 @@ entries:
     comments:
       - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, aim: meaning, text: 'Encima 上 del suelo 地: en el suelo. Dì cae, como lo que se te cae al suelo.'}
       - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '上 aquí es «sobre»: 地上 «en el suelo», como 桌子上 «en la mesa».'}
+  - id: w.chufang
+    use: say
+    role: content
+    kind: word
+    hanzi: 厨房
+    pinyin: chúfáng
+    meaning: {es: 'cocina (la habitación)', en: 'kitchen'}
+    source: {origin: inbox, batch: 021-2026-12-04-quedar-series-y-paneles, file: wa-2026-12-02-1308.md, date: '2026-12-02'}
+    comments:
+    - {by: agent, date: '2026-12-04', kind: mnemonic, private: false, text: '厨 «cocinar» + 房 «estancia»: la estancia donde se cocina. Como 健身房 «gimnasio»: 房 nombra el cuarto por lo que se hace en él.', aim: meaning}
+  - id: w.keting
+    use: say
+    role: content
+    kind: word
+    hanzi: 客厅
+    pinyin: kètīng
+    meaning: {es: 'salón (de una casa)', en: 'living room'}
+    source: {origin: inbox, batch: 021-2026-12-04-quedar-series-y-paneles, file: wa-2026-12-02-1308.md, date: '2026-12-02'}
+    comments:
+    - {by: agent, date: '2026-12-04', kind: mnemonic, private: false, text: '客 «invitado» + 厅 «sala»: la sala donde recibes a los invitados. 餐厅, con 餐 «comida», es el restaurante.', aim: meaning}
+  - id: w.shangchuang
+    use: say
+    role: content
+    kind: word
+    pos: verbo
+    pos_reason: 'la lista del HSK no la trae'
+    level: 2
+    level_reason: 'fuera de la lista; 上 y 床 son HSK 1 y 2, de todos los días'
+    hanzi: 上床
+    pinyin: shàngchuáng
+    meaning: {es: 'meterse en la cama, irse a la cama', en: 'to get into bed'}
+    source: {origin: inbox, batch: 021-2026-12-04-quedar-series-y-paneles, file: wa-2026-12-04-0046.md, date: '2026-12-04'}
+    comments:
+    - {by: agent, date: '2026-12-04', kind: linguistic, private: false, text: '上 delante del nombre es moverse hacia él: 上床 «subir a la cama», 上车 «subir al coche». Detrás, es el sitio: 床上 «en la cama».'}
+    - {by: agent, date: '2026-12-04', kind: mnemonic, private: false, text: 'Primero el movimiento 上, luego la cama: el orden de lo que haces.', aim: meaning}
+  - id: e.chuangshang
+    use: say
+    role: content
+    kind: expression
+    level: 2
+    level_reason: 'fuera de la lista; 床 es HSK 2 y 上 HSK 1'
+    hanzi: 床上
+    pinyin: chuángshang
+    accept_pinyin_mismatch: '上 detrás de un nombre va en tono neutro (床上 chuángshang, 车上)'
+    meaning: {es: 'en la cama (encima)', en: 'on the bed'}
+    source: {origin: inbox, batch: 021-2026-12-04-quedar-series-y-paneles, file: wa-2026-12-04-0046.md, date: '2026-12-04'}
+    comments:
+    - {by: agent, date: '2026-12-04', kind: linguistic, private: false, text: 'Palabra a palabra: 床 «cama» + 上 «encima», sin tono: el sitio, como 车上 «en el coche» y 桌子上 «en la mesa». Va con 在: 猫在床上.'}
+    - {by: agent, date: '2026-12-04', kind: mnemonic, private: false, text: 'Primero la cama, luego 上 encima de ella: un sitio, no un movimiento.', aim: meaning}
+  - id: g.rooms
+    kind: group
+    basis: set
+    title: 'Las estancias: 房, 间 y 厅'
+    explanation: '房 es la estancia para vivir o hacer algo; 间, un espacio cerrado; 厅, una sala grande.'
+    members:
+      - {ref: w.fangjian, cue: '房 + 间, para dormir'}
+      - {ref: w.xishoujian, cue: '洗手 «lavarse las manos» + 间'}
+      - {ref: w.chufang, cue: '厨 «guisar» + 房'}
+      - {ref: w.keting, cue: '客 «invitado» + 厅'}
+    source: {origin: inbox, batch: 021-2026-12-04-quedar-series-y-paneles, file: wa-2026-12-02-1308.md, date: '2026-12-02'}
+    comments: []
+  - id: g.shang-before-after
+    kind: group
+    basis: set
+    title: '上 delante o detrás'
+    explanation: 'Delante del nombre, 上 es moverse hacia él; detrás, sin tono, es el sitio encima.'
+    members:
+      - {ref: w.shangchuang, cue: '上 delante: meterse'}
+      - {ref: e.chuangshang, cue: '上 detrás: estar encima'}
+      - {ref: w.shangche, cue: '上 delante: subirse'}
+      - {ref: w.cheshang, cue: '上 detrás: estar dentro'}
+    source: {origin: inbox, batch: 021-2026-12-04-quedar-series-y-paneles, file: wa-2026-12-04-0046.md, date: '2026-12-04'}
+    comments: []

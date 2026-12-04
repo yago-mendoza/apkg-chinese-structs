@@ -109,3 +109,86 @@ exercises:
     prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 紧张}
     answer: {hanzi: 紧张, pinyin: jǐnzhāng, meaning: 'nervioso, tenso'}
     comments: []
+  - id: x.produce.fangxin-wo-meishi
+    added: 2026-12-04
+    lang: es
+    type: produce
+    sentence: s.fangxin-wo-meishi
+    targets: [s.fangxin-wo-meishi]
+    context: [w.fangxin, w.wo, w.mei, w.shi.matter]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Tranquilo, estoy bien.»'}
+    answer: {meaning: 'Tranquilo, estoy bien.'}
+    comments: []
+  - id: x.produce.ni-yinggai-duo-he-shui
+    added: 2026-12-04
+    lang: es
+    type: produce
+    sentence: s.ni-yinggai-duo-he-shui
+    targets: [s.ni-yinggai-duo-he-shui]
+    context: [w.ni, w.yinggai, w.duo, w.he.drink, w.shui]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Deberías beber más agua.»'}
+    answer: {meaning: Deberías beber más agua.}
+    comments: []
+  - id: x.produce.wo-you-dian-lei
+    added: 2026-12-04
+    lang: es
+    type: produce
+    sentence: s.wo-you-dian-lei
+    targets: [s.wo-you-dian-lei]
+    context: [w.wo, w.youdian, w.lei]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Estoy un poco cansado.»'}
+    answer: {meaning: Estoy un poco cansado.}
+    comments: []
+  - id: x.produce.ta-zenme-le
+    added: 2026-12-04
+    lang: es
+    type: produce
+    sentence: s.ta-zenme-le
+    targets: [s.ta-zenme-le]
+    context: [w.ta.he, e.zenmele]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «¿Qué le pasa?»'}
+    answer: {meaning: '¿Qué le pasa?'}
+    comments: []
+  - id: x.produce.hao-lei-a
+    added: 2026-12-04
+    lang: es
+    type: produce
+    sentence: s.hao-lei-a
+    targets: [s.hao-lei-a]
+    context: [w.hao, w.lei, w.a.particle]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «¡Qué cansado estoy!»'}
+    answer: {meaning: ¡Qué cansado estoy!}
+    comments:
+    - {by: agent, date: '2026-12-04', kind: tip, private: false, text: '好 + adjetivo + 啊: «¡qué…!». Aquí 好 no es «bueno», es el grado, como 真 o 太.'}
+  - id: x.dictation.jiankang
+    added: 2026-12-04
+    lang: es
+    type: listen
+    targets: [w.jiankang]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: jian4 kang1, hanzi: 健康, pinyin: jiànkāng, meaning: salud; sano}
+    comments: []
+  - id: x.produce.jiankang
+    added: 2026-12-04
+    lang: es
+    type: produce
+    targets: [w.jiankang]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «salud; sano»? Escribe el pinyin.'}
+    answer: {typed: jian4 kang1, hanzi: 健康, pinyin: jiànkāng, meaning: salud; sano}
+    comments: []
+  - id: x.read.jiankang
+    added: 2026-12-04
+    lang: es
+    type: read
+    targets: [w.jiankang]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 健康}
+    answer: {hanzi: 健康, pinyin: jiànkāng, meaning: salud; sano}
+    comments: []

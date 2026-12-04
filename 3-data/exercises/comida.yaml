@@ -1943,3 +1943,75 @@ exercises:
     prompt: {text: 'Dilo en chino, en voz alta: «Yo también quiero comer eso.»'}
     answer: {meaning: Yo también quiero comer eso.}
     comments: []
+  - id: x.produce.zhe-shi-wo-ziji-zuo-de
+    added: 2026-12-04
+    lang: es
+    type: produce
+    sentence: s.zhe-shi-wo-ziji-zuo-de
+    targets: [s.zhe-shi-wo-ziji-zuo-de]
+    context: [w.zhe, w.shi, w.wo, w.ziji, w.zuo.do, w.de]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Lo he hecho yo mismo.»'}
+    answer: {meaning: Lo he hecho yo mismo.}
+    comments:
+    - {by: agent, date: '2026-12-04', kind: tip, private: false, text: '是…的 subraya quién, cuándo o cómo pasó algo que ya pasó: aquí, que lo hiciste tú.'}
+  - id: x.dictation.yangrou
+    added: 2026-12-04
+    lang: es
+    type: listen
+    targets: [w.yangrou]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: yang2 rou4, hanzi: 羊肉, pinyin: yángròu, meaning: cordero (carne)}
+    comments: []
+  - id: x.produce.yangrou
+    added: 2026-12-04
+    lang: es
+    type: produce
+    targets: [w.yangrou]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «cordero (carne)»? Escribe el pinyin.'}
+    answer: {typed: yang2 rou4, hanzi: 羊肉, pinyin: yángròu, meaning: cordero (carne)}
+    comments: []
+  - id: x.read.yangrou
+    added: 2026-12-04
+    lang: es
+    type: read
+    targets: [w.yangrou]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 羊肉}
+    answer: {hanzi: 羊肉, pinyin: yángròu, meaning: cordero (carne)}
+    comments: []
+  - id: x.listen.wo-geng-xihuan-yangrou
+    added: 2026-12-04
+    lang: es
+    type: listen
+    sentence: s.wo-geng-xihuan-yangrou
+    targets: [s.wo-geng-xihuan-yangrou]
+    context: [w.wo, w.geng, w.xihuan, w.yangrou]
+    skills: [listening, comprehension]
+    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
+    answer: {meaning: Prefiero el cordero.}
+    comments: []
+  - id: x.produce.wo-geng-xihuan-yangrou
+    added: 2026-12-04
+    lang: es
+    type: produce
+    sentence: s.wo-geng-xihuan-yangrou
+    targets: [s.wo-geng-xihuan-yangrou]
+    context: [w.wo, w.geng, w.xihuan, w.yangrou]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Prefiero el cordero.»'}
+    answer: {meaning: Prefiero el cordero.}
+    comments: []
+  - id: x.listen.wo-xihuan-miantiao-yinwei-hen-fangbian
+    added: 2026-12-04
+    lang: es
+    type: listen
+    sentence: s.wo-xihuan-miantiao-yinwei-hen-fangbian
+    targets: [s.wo-xihuan-miantiao-yinwei-hen-fangbian]
+    context: [w.wo, w.xihuan, w.miantiao, w.yinwei, w.hen, w.fangbian]
+    skills: [listening, comprehension]
+    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
+    answer: {meaning: Me gustan los fideos porque son prácticos.}
+    comments: []

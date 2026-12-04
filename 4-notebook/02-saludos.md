@@ -43,9 +43,10 @@
 - ✅🃏 嗨 hāi [xaɪ˥] · ¡hola! (informal) · _interjección_ · Préstamo del inglés hi, como 哈喽 de hello: entre amigos. Entre amigos también se saluda solo con el nombre. · 口 «boca» + 海 hǎi «mar», que da el sonido: un saludo que suena a «hi». · El «hi» del inglés: hāi, alto y plano, con la mano levantada.
 - ✅🃏 周末愉快 zhōumò yúkuài [ʈʂoʊ˥ mwɔ˥˩ y˧˥ kʰwaɪ˥˩] · ¡buen fin de semana! · _expresión_ · Para despedirse el viernes, hasta la semana siguiente. · Palabra a palabra: 周末 «fin de semana» + 愉快 yúkuài [HSK 6] «alegre, agradable». Igual se dice 生日快乐 para el cumpleaños.
 - ✅🃏 开心 kāixīn [kʰaɪ˥ ɕin˥] · contento, alegre · _adjetivo_ · Lo más de diario para «estoy contento»: 我很开心. Casi como 高兴; 快乐 es más «feliz» en general y el de las felicitaciones. · 开 «abrir» + 心 «corazón»: el corazón abierto. · Abres 开 el corazón 心 como una ventana y entra el sol: contento. Al revés que 小心, el corazón encogido.
-- ✅🃏 约 yuē [ɥœ˥] · quedar, citarse (con alguien) · _adverbio_ · 约 es quedar para verse: 下次再约 «ya quedamos otro día», 约朋友吃饭 «quedar con un amigo para comer». · Un hilo 纟 que ata a dos para verse: quedar es atarse a una cita. Suena como 月 «luna», pero alto y plano.
+- ✅🃏 约 yuē [ɥœ˥] · quedar, citarse (con alguien) · _verbo_ · 约 es quedar para verse: 下次再约 «ya quedamos otro día», 约朋友吃饭 «quedar con un amigo para comer». · Un hilo 纟 que ata a dos para verse: quedar es atarse a una cita. Suena como 月 «luna», pero alto y plano. · 改天再约吧 «ya quedaremos otro día»: 改天 hace de complemento de tiempo, 约 es el verbo y 再 es «más adelante», no «otra vez». El molde vale con otros cuándos: 改天再聊吧, 回头再聊吧, 有空再聊吧, 等一下再聊吧. · 约你见面 no es redundante: 约 es tomar la iniciativa de la cita y 见面, el encuentro. 约你 + plan: 约你吃饭, 约你喝咖啡, 约你看电影.
 - ✅🃏 你呢 nǐ ne [ni˧˩˧ nɤ] · ¿y tú? · _expresión_ · Palabra a palabra: 你 «tú» + 呢 (partícula que devuelve la pregunta). 我很好，你呢？ «estoy bien, ¿y tú?». · 呢 devuelve la pelota: lo que te han preguntado, ahora para el otro (我很好，你呢).
 - ✅🃏 改天 gǎitiān [kaɪ˧˩˧ tʰjɛn˥] · otro día (sin fijar cuál) · _adverbio_ · 改 «cambiar» + 天 «día»: cambiar de día. Lo dejas para otro, sin decir cuál. · 改天 deja el día sin fijar; 下次 es «la próxima vez» que toque.
+- ✅🃏 约会 yuēhuì [ɥœ˥ xweɪ˥˩] · cita (de pareja); tener una cita · _verbo_ · 约 «quedar» + 会 «encuentro». Para quedar con amigos se dice 约 o 见面; 约会 suena a cita romántica. · Una cita 约 que acaba en encuentro 会: la cita de pareja.
 
 ## Saludos con 好
 
@@ -110,6 +111,14 @@ La misma sílaba: solo los separa el tono.
 - 还 hái · sube (2.º tono): 你还好吗
 - 嗨 hāi · alto y plano (1.º): 嗨，你好！
 
+## 约, 见 y 见面: quedar y verse
+
+约 es tomar la iniciativa de la cita; 见 y 见面, el encuentro. 见面 ya lleva su objeto: con persona, 跟…见面.
+
+- 约 yuē · 约你: proponer la cita
+- 见 jiàn · 见你: el encuentro, con persona detrás
+- 见面 jiànmiàn · 跟你见面: sin nada detrás
+
 ## Frases
 
 - ✅🃏 你好吗？ · nǐ hǎo ma · ¿Qué tal estás?
@@ -134,7 +143,7 @@ La misma sílaba: solo los separa el tono.
 - ✅🃏 我们明天去，怎么样？ · wǒmen míngtiān qù zěnmeyàng · ¿Qué tal si vamos mañana?
 - ✅🃏 欢迎回来！ · huānyíng huílai · ¡Bienvenido de nuevo!
 - ✅🃏 你还在吗？ · nǐ hái zài ma · ¿Sigues ahí?
-- ✅🃏 你回来了！我回来了。今天好冷！ · nǐ huílai le wǒ huílai le jīntiān hǎo lěng · —¡Ya has vuelto! —Ya estoy aquí. ¡Qué frío hace hoy!
+- ✅🃏 我回来了。今天好冷！ · wǒ huílai le jīntiān hǎo lěng · Ya estoy aquí. ¡Qué frío hace hoy!
 - ✅🃏 你现在忙吗？ · nǐ xiànzài máng ma · ¿Estás ocupado ahora?
 - ✅🃏 下次见！ · xiàcì jiàn · ¡Hasta la próxima!
 - ✅🃏 你在忙什么？ · nǐ zài máng shénme · ¿En qué andas liado?
@@ -159,9 +168,17 @@ La misma sílaba: solo los separa el tono.
 - ✅ 跟你在一起很快乐。 · gēn nǐ zài yìqǐ hěn kuàilè · Soy feliz estando contigo.
 - ✅🃏 我很开心。 · wǒ hěn kāixīn · Estoy contento.
 - ✅🃏 一切都好。 · yíqiè dōu hǎo · Todo bien.
-- ✅🃏 我们下次再约。 · wǒmen xiàcì zài yuē · Ya quedamos otra vez.
+- ✅🃏 我们下次(再)约。 · wǒmen xiàcì zài yuē · Ya quedamos otra vez.
 - ✅ 我想约你。 · wǒ xiǎng yuē nǐ · Quiero quedar contigo.
 - ✅🃏 我想约你见面，认识一下。 · wǒ xiǎng yuē nǐ jiànmiàn rènshi yíxià · Me gustaría quedar contigo, para conocernos.
 - ✅🃏 我们下次再聊。 · wǒmen xiàcì zài liáo · Ya hablaremos otro día.
 - ✅🃏 下次再说吧。 · xiàcì zài shuō ba · Ya lo hablaremos la próxima vez.
 - ✅🃏 我们改天再约吧。 · wǒmen gǎitiān zài yuē ba · Ya quedaremos otro día.
+- ✅🃏 我好了。 · wǒ hǎo le · Ya estoy bien (ya me he recuperado).
+- ✅🃏 我们明天在健身房见。 · wǒmen míngtiān zài jiànshēnfáng jiàn · Nos vemos mañana en el gimnasio.
+- ✅🃏 改天再聊吧。 · gǎitiān zài liáo ba · Ya hablaremos otro día, sin fijar cuál.
+- ✅🃏 有空再聊吧。 · yǒu kòng zài liáo ba · Hablamos cuando tengas un rato.
+- ✅🃏 我想约你吃饭。 · wǒ xiǎng yuē nǐ chīfàn · Me gustaría quedar contigo para comer.
+- ✅🃏 我们约个时间吧。 · wǒmen yuē ge shíjiān ba · Quedemos a una hora.
+- ✅🃏 我约了朋友。 · wǒ yuē le péngyou · He quedado con un amigo.
+- ✅ 他今天晚上有约会。 · tā jīntiān wǎnshang yǒu yuēhuì · Esta noche tiene una cita.

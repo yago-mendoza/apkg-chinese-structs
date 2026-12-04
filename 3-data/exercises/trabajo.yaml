@@ -1429,3 +1429,242 @@ exercises:
     answer: {typed: xiao4, hanzi: 校, pinyin: xiào, meaning: 'Sale en 校园 xiàoyuán «campus (de una escuela o universidad)», 学校
         xuéxiào «escuela, colegio».'}
     comments: []
+  - id: x.contrast.jiaoshi.room
+    added: 2026-12-04
+    lang: es
+    type: contrast
+    group: g.jiaoshi-jiaoshi
+    targets: [w.jiaoshi.room]
+    skills: [listening, tones, discrimination]
+    prompt: {text: 'Escucha: ¿cuál de estas es?', audio: true}
+    answer: {hanzi: 教室, pinyin: jiàoshì, meaning: aula (el sitio)}
+    comments: []
+  - id: x.dictation.xueyi
+    added: 2026-12-04
+    lang: es
+    type: listen
+    targets: [e.xueyi]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: xue2 yi1, hanzi: 学医, pinyin: xué yī, meaning: estudiar medicina}
+    comments: []
+  - id: x.produce.xueyi
+    added: 2026-12-04
+    lang: es
+    type: produce
+    targets: [e.xueyi]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «estudiar medicina»? Escribe el pinyin.'}
+    answer: {typed: xue2 yi1, hanzi: 学医, pinyin: xué yī, meaning: estudiar medicina}
+    comments: []
+  - id: x.read.xueyi
+    added: 2026-12-04
+    lang: es
+    type: read
+    targets: [e.xueyi]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 学医}
+    answer: {hanzi: 学医, pinyin: xué yī, meaning: estudiar medicina}
+    comments: []
+  - id: x.dictation.fangjia
+    added: 2026-12-04
+    lang: es
+    type: listen
+    targets: [w.fangjia]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: fang4 jia4, hanzi: 放假, pinyin: fàngjià, meaning: 'tener vacaciones, tener fiesta (todos a la vez)'}
+    comments: []
+  - id: x.produce.fangjia
+    added: 2026-12-04
+    lang: es
+    type: produce
+    targets: [w.fangjia]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «tener vacaciones, tener fiesta (todos a la vez)»? Escribe el pinyin.'}
+    answer: {typed: fang4 jia4, hanzi: 放假, pinyin: fàngjià, meaning: 'tener vacaciones, tener fiesta (todos a la vez)'}
+    comments: []
+  - id: x.read.fangjia
+    added: 2026-12-04
+    lang: es
+    type: read
+    targets: [w.fangjia]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 放假}
+    answer: {hanzi: 放假, pinyin: fàngjià, meaning: 'tener vacaciones, tener fiesta (todos a la vez)'}
+    comments: []
+  - id: x.dictation.jiaban
+    added: 2026-12-04
+    lang: es
+    type: listen
+    targets: [w.jiaban]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: jia1 ban1, hanzi: 加班, pinyin: jiābān, meaning: hacer horas extra}
+    comments: []
+  - id: x.produce.jiaban
+    added: 2026-12-04
+    lang: es
+    type: produce
+    targets: [w.jiaban]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «hacer horas extra»? Escribe el pinyin.'}
+    answer: {typed: jia1 ban1, hanzi: 加班, pinyin: jiābān, meaning: hacer horas extra}
+    comments: []
+  - id: x.read.jiaban
+    added: 2026-12-04
+    lang: es
+    type: read
+    targets: [w.jiaban]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 加班}
+    answer: {hanzi: 加班, pinyin: jiābān, meaning: hacer horas extra}
+    comments: []
+  - id: x.listen.ta-zai-waiguo-daxue-jiao-zhongwen
+    added: 2026-12-04
+    lang: es
+    type: listen
+    sentence: s.ta-zai-waiguo-daxue-jiao-zhongwen
+    targets: [s.ta-zai-waiguo-daxue-jiao-zhongwen]
+    context: [w.ta.she, w.zai.at, w.waiguo, w.daxue, w.jiao.teach, w.zhongwen]
+    skills: [listening, comprehension]
+    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
+    answer: {meaning: Enseña chino en una universidad extranjera.}
+    comments:
+    - {by: agent, date: '2026-12-04', kind: teacher, private: false, text: 'El sitio va antes del verbo: 在外国大学 + 教中文. En clase salió al revés, 她教中文在外国大学, que es el orden del español y en chino está mal.'}
+  - id: x.produce.ta-zai-waiguo-daxue-jiao-zhongwen
+    added: 2026-12-04
+    lang: es
+    type: produce
+    sentence: s.ta-zai-waiguo-daxue-jiao-zhongwen
+    targets: [s.ta-zai-waiguo-daxue-jiao-zhongwen]
+    context: [w.ta.she, w.zai.at, w.waiguo, w.daxue, w.jiao.teach, w.zhongwen]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Enseña chino en una universidad extranjera.»'}
+    answer: {meaning: Enseña chino en una universidad extranjera.}
+    comments:
+    - {by: agent, date: '2026-12-04', kind: teacher, private: false, text: 'El sitio va antes del verbo: 在外国大学 + 教中文. En clase salió al revés, 她教中文在外国大学, que es el orden del español y en chino está mal.'}
+  - id: x.listen.ta-zai-beijing-gongzuo
+    added: 2026-12-04
+    lang: es
+    type: listen
+    sentence: s.ta-zai-beijing-gongzuo
+    targets: [s.ta-zai-beijing-gongzuo]
+    context: [w.ta.she, w.zai.at, w.beijing, w.gongzuo]
+    skills: [listening, comprehension]
+    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
+    answer: {meaning: Trabaja en Pekín.}
+    comments: []
+  - id: x.produce.ta-zai-beijing-gongzuo
+    added: 2026-12-04
+    lang: es
+    type: produce
+    sentence: s.ta-zai-beijing-gongzuo
+    targets: [s.ta-zai-beijing-gongzuo]
+    context: [w.ta.she, w.zai.at, w.beijing, w.gongzuo]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Trabaja en Pekín.»'}
+    answer: {meaning: Trabaja en Pekín.}
+    comments: []
+  - id: x.listen.ni-de-gongzuo-shi-shenme
+    added: 2026-12-04
+    lang: es
+    type: listen
+    sentence: s.ni-de-gongzuo-shi-shenme
+    targets: [s.ni-de-gongzuo-shi-shenme]
+    context: [w.ni, w.de, w.gongzuo, w.shi, w.shenme]
+    skills: [listening, comprehension]
+    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
+    answer: {meaning: '¿Cuál es tu trabajo?'}
+    comments:
+    - {by: agent, date: '2026-12-04', kind: usage, private: false, text: 'Más corriente aún: 你做什么工作？ «¿a qué te dedicas?».'}
+  - id: x.produce.ni-de-gongzuo-shi-shenme
+    added: 2026-12-04
+    lang: es
+    type: produce
+    sentence: s.ni-de-gongzuo-shi-shenme
+    targets: [s.ni-de-gongzuo-shi-shenme]
+    context: [w.ni, w.de, w.gongzuo, w.shi, w.shenme]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «¿Cuál es tu trabajo?»'}
+    answer: {meaning: '¿Cuál es tu trabajo?'}
+    comments:
+    - {by: agent, date: '2026-12-04', kind: usage, private: false, text: 'Más corriente aún: 你做什么工作？ «¿a qué te dedicas?».'}
+  - id: x.listen.wo-gongzuo-bu-tai-mang
+    added: 2026-12-04
+    lang: es
+    type: listen
+    sentence: s.wo-gongzuo-bu-tai-mang
+    targets: [s.wo-gongzuo-bu-tai-mang]
+    context: [w.wo, w.gongzuo, w.bu, w.tai, w.mang]
+    skills: [listening, comprehension]
+    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
+    answer: {meaning: Mi trabajo no es muy ajetreado.}
+    comments: []
+  - id: x.produce.wo-gongzuo-bu-tai-mang
+    added: 2026-12-04
+    lang: es
+    type: produce
+    sentence: s.wo-gongzuo-bu-tai-mang
+    targets: [s.wo-gongzuo-bu-tai-mang]
+    context: [w.wo, w.gongzuo, w.bu, w.tai, w.mang]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Mi trabajo no es muy ajetreado.»'}
+    answer: {meaning: Mi trabajo no es muy ajetreado.}
+    comments: []
+  - id: x.listen.wo-zai-jiali-gongzuo
+    added: 2026-12-04
+    lang: es
+    type: listen
+    sentence: s.wo-zai-jiali-gongzuo
+    targets: [s.wo-zai-jiali-gongzuo]
+    context: [w.wo, w.zai.at, w.jiali, w.gongzuo]
+    skills: [listening, comprehension]
+    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
+    answer: {meaning: Trabajo en casa.}
+    comments: []
+  - id: x.produce.wo-zai-jiali-gongzuo
+    added: 2026-12-04
+    lang: es
+    type: produce
+    sentence: s.wo-zai-jiali-gongzuo
+    targets: [s.wo-zai-jiali-gongzuo]
+    context: [w.wo, w.zai.at, w.jiali, w.gongzuo]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Trabajo en casa.»'}
+    answer: {meaning: Trabajo en casa.}
+    comments: []
+  - id: x.produce.mingtian-wo-you-yao-shangban-le
+    added: 2026-12-04
+    lang: es
+    type: produce
+    sentence: s.mingtian-wo-you-yao-shangban-le
+    targets: [s.mingtian-wo-you-yao-shangban-le]
+    context: [w.mingtian, w.wo, w.you.repeat, w.yao, w.shangban, w.le]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Mañana otra vez a trabajar.»'}
+    answer: {meaning: Mañana otra vez a trabajar.}
+    comments:
+    - {by: agent, date: '2026-12-04', kind: tip, private: false, text: '又 también vale para el futuro si es algo que se repite sin remedio (lo de siempre vuelve). 再 es volver a hacerlo porque quieres: 明天我想再去健身房.'}
+  - id: x.produce.mingtian-fangjia
+    added: 2026-12-04
+    lang: es
+    type: produce
+    sentence: s.mingtian-fangjia
+    targets: [s.mingtian-fangjia]
+    context: [w.mingtian, w.fangjia]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Mañana es fiesta.»'}
+    answer: {meaning: Mañana es fiesta.}
+    comments: []
+  - id: x.produce.wo-jintian-yao-jiaban
+    added: 2026-12-04
+    lang: es
+    type: produce
+    sentence: s.wo-jintian-yao-jiaban
+    targets: [s.wo-jintian-yao-jiaban]
+    context: [w.wo, w.jintian, w.yao, w.jiaban]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Hoy tengo que hacer horas extra.»'}
+    answer: {meaning: Hoy tengo que hacer horas extra.}
+    comments: []

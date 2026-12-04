@@ -612,6 +612,8 @@ entries:
     use: say
     role: content
     kind: word
+    pos: verbo
+    pos_reason: 'la lista del HSK lo da como adverbio («aproximadamente»); aquí es «quedar», un verbo'
     hanzi: 约
     pinyin: yuē
     meaning: {es: 'quedar, citarse (con alguien)', en: to arrange to meet}
@@ -619,6 +621,8 @@ entries:
     comments:
     - {by: agent, date: '2026-11-24', kind: usage, private: false, text: '约 es quedar para verse: 下次再约 «ya quedamos otro día», 约朋友吃饭 «quedar con un amigo para comer».'}
     - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, text: 'Un hilo 纟 que ata a dos para verse: quedar es atarse a una cita. Suena como 月 «luna», pero alto y plano.', aim: shape}
+    - {by: yago, date: '2026-12-04', kind: note, private: false, text: '改天再约吧 «ya quedaremos otro día»: 改天 hace de complemento de tiempo, 约 es el verbo y 再 es «más adelante», no «otra vez». El molde vale con otros cuándos: 改天再聊吧, 回头再聊吧, 有空再聊吧, 等一下再聊吧.', original: '改天再约吧 «Ya quedaremos otro día». 改天 funciona como adverbio de tiempo; 约 es el verbo principal; 再 significa aquí «más adelante», no «otra vez». Estructura: circunstancia temporal + 再 + verbo + 吧 (改天再聊吧, 回头再聊吧, 有空再聊吧, 等一下再聊吧). (Y0C7X)'}
+    - {by: yago, date: '2026-12-04', kind: usage, private: false, text: '约你见面 no es redundante: 约 es tomar la iniciativa de la cita y 见面, el encuentro. 约你 + plan: 约你吃饭, 约你喝咖啡, 约你看电影.', original: 'No, 约你见面 (yuē nǐ jiànmiàn) no es redundante, aunque pueda parecerlo. 我想约你吃饭 / 喝咖啡 / 看电影 / 聊天 / 见面. (Y07CX)'}
   - id: e.nine
     use: say
     role: content
@@ -647,3 +651,25 @@ entries:
     comments:
     - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, text: '改 «cambiar» + 天 «día»: cambiar de día. Lo dejas para otro, sin decir cuál.', aim: meaning}
     - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 改天 deja el día sin fijar; 下次 es «la próxima vez» que toque.}
+  - id: w.yuehui
+    use: say
+    role: content
+    kind: word
+    hanzi: 约会
+    pinyin: yuēhuì
+    meaning: {es: 'cita (de pareja); tener una cita', en: 'a date; to go on a date'}
+    source: {origin: inbox, batch: 021-2026-12-04-quedar-series-y-paneles, file: wa-2026-12-04-0046.md, date: '2026-12-04'}
+    comments:
+    - {by: agent, date: '2026-12-04', kind: linguistic, private: false, text: '约 «quedar» + 会 «encuentro». Para quedar con amigos se dice 约 o 见面; 约会 suena a cita romántica.'}
+    - {by: agent, date: '2026-12-04', kind: mnemonic, private: false, text: 'Una cita 约 que acaba en encuentro 会: la cita de pareja.', aim: meaning}
+  - id: g.yue-jian
+    kind: group
+    basis: set
+    title: '约, 见 y 见面: quedar y verse'
+    explanation: '约 es tomar la iniciativa de la cita; 见 y 见面, el encuentro. 见面 ya lleva su objeto: con persona, 跟…见面.'
+    members:
+      - {ref: w.yue, cue: '约你: proponer la cita'}
+      - {ref: w.jian, cue: '见你: el encuentro, con persona detrás'}
+      - {ref: w.jianmian, cue: '跟你见面: sin nada detrás'}
+    source: {origin: inbox, batch: 021-2026-12-04-quedar-series-y-paneles, file: wa-2026-12-04-0046.md, date: '2026-12-04'}
+    comments: []

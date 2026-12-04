@@ -424,12 +424,14 @@ entries:
     comments:
       - {by: agent, kind: linguistic, private: false, date: '2026-10-09', text: 'Delante de una medida pregunta cuánto: 多大 «qué edad, qué tamaño», 多少 «cuánto».'}
       - {by: agent, date: '2026-12-01', kind: mnemonic, aim: shape, private: false, text: 'Dos lunas 夕 apiladas: muchas noches. Duō, alto y plano, como una lista que no se acaba.'}
+      - {by: agent, date: '2026-12-04', kind: teacher, private: false, text: 'Detrás de un número, 多 es «y pico»: 二十多岁 «veintitantos años», 三十多岁.'}
   - id: w.zhende
     use: say
     role: content
     kind: word
     hanzi: 真的
     pinyin: zhēnde
+    accept_cards: 'el matiz 真的很忙 / 真忙 / 很忙 lo pidió en clase (lote 021)'
     meaning: {es: 'de verdad, en serio', en: 'really, truly'}
     source: {origin: inbox, batch: 009-2026-10-10-situaciones-huecos-y-contrastes, file: review-008-2026-10-08-pedir-ayuda-lugares-y-finales.md, date: '2026-10-09'}
     comments:
@@ -845,3 +847,47 @@ entries:
     comments:
     - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, text: '有 «tener» + 用 «uso»: que tiene uso. Suena casi como 游泳 «nadar», con los tonos al revés.', aim: meaning}
     - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 'Negado, 没有用 «no sirve de nada»: 是没有用的 «es inútil».'}
+  - id: w.shili
+    use: hear
+    role: content
+    kind: word
+    use_reason: 'salió en clase al hablar del médico; se oye en el oculista, rara vez se dice'
+    hanzi: 视力
+    pinyin: shìlì
+    meaning: {es: 'vista (la capacidad de ver)', en: 'eyesight'}
+    source: {origin: class, batch: 021-2026-12-04-quedar-series-y-paneles, file: wa-2026-12-04-0046.md (clase del 4 de diciembre), date: '2026-12-04'}
+    comments:
+    - {by: agent, date: '2026-12-04', kind: mnemonic, private: false, text: '视 «mirar» + 力 «fuerza»: la fuerza de los ojos.', aim: meaning}
+  - id: w.shihe
+    use: say
+    role: content
+    kind: word
+    hanzi: 适合
+    pinyin: shìhé
+    meaning: {es: 'sentar bien, ir bien a (algo o alguien)', en: 'to suit'}
+    source: {origin: inbox, batch: 021-2026-12-04-quedar-series-y-paneles, file: wa-2026-12-04-0046.md, date: '2026-12-04'}
+    comments:
+    - {by: agent, date: '2026-12-04', kind: linguistic, private: false, text: '适合 es un verbo y lleva a quién le va: 这件衣服适合你 «esta ropa te queda bien». Con el orden al revés, 合适, es un adjetivo y no lleva objeto: 这件衣服很合适.'}
+    - {by: agent, date: '2026-12-04', kind: mnemonic, private: false, text: '适合 empieza por 适, como el verbo empieza la acción: va delante de lo que le sienta bien (适合你).', aim: meaning}
+  - id: w.heshi
+    use: say
+    role: content
+    kind: word
+    hanzi: 合适
+    pinyin: héshì
+    meaning: {es: 'adecuado, que va bien', en: 'suitable'}
+    source: {origin: inbox, batch: 021-2026-12-04-quedar-series-y-paneles, file: wa-2026-12-04-0046.md, date: '2026-12-04'}
+    comments:
+    - {by: agent, date: '2026-12-04', kind: linguistic, private: false, text: '合适 es un adjetivo: va con 很 y termina la frase (很合适, 不合适). Para decir a quién le va, el verbo 适合: 适合你.'}
+    - {by: agent, date: '2026-12-04', kind: mnemonic, private: false, text: '合 encaja la tapa en la caja: lo que encaja es adecuado. Héshì sube y cae, como la tapa que encaja.', aim: shape}
+  - id: g.good-better-best
+    kind: group
+    basis: set
+    title: '好, 更好 y 最好'
+    explanation: 'El grado sube con una palabra delante del adjetivo, sin cambiarlo.'
+    members:
+      - {ref: w.hao, cue: 'el grado de base: 很好'}
+      - {ref: w.geng, cue: '更 delante: 更好, frente a otro'}
+      - {ref: w.zui, cue: '最 delante: 最好, frente a todos'}
+    source: {origin: inbox, batch: 021-2026-12-04-quedar-series-y-paneles, file: wa-2026-12-04-0046.md, date: '2026-12-04'}
+    comments: []

@@ -2407,3 +2407,61 @@ exercises:
     prompt: {text: 'Dilo en chino, en voz alta: «Jefe, todavía no me ha dado el cambio.»'}
     answer: {meaning: 'Jefe, todavía no me ha dado el cambio.'}
     comments: []
+  - id: x.produce.zhe-jian-yifu-hen-heshi
+    added: 2026-12-04
+    lang: es
+    type: produce
+    sentence: s.zhe-jian-yifu-hen-heshi
+    targets: [s.zhe-jian-yifu-hen-heshi]
+    context: [w.zhe, w.jian.cl, w.yifu, w.hen, w.heshi]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Esta ropa va bien.»'}
+    answer: {meaning: Esta ropa va bien.}
+    comments: []
+  - id: x.produce.zhe-jian-yifu-shihe-ni
+    added: 2026-12-04
+    lang: es
+    type: produce
+    sentence: s.zhe-jian-yifu-shihe-ni
+    targets: [s.zhe-jian-yifu-shihe-ni]
+    context: [w.zhe, w.jian.cl, w.yifu, w.hen, w.shihe, w.ni]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Esta ropa te queda muy bien.»'}
+    answer: {meaning: Esta ropa te queda muy bien.}
+    comments: []
+  - id: x.dictation.fangbian
+    added: 2026-12-04
+    lang: es
+    type: listen
+    targets: [w.fangbian]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: fang1 bian4, hanzi: 方便, pinyin: fāngbiàn, meaning: 'cómodo, práctico'}
+    comments: []
+  - id: x.produce.fangbian
+    added: 2026-12-04
+    lang: es
+    type: produce
+    targets: [w.fangbian]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «cómodo, práctico»? Escribe el pinyin.'}
+    answer: {typed: fang1 bian4, hanzi: 方便, pinyin: fāngbiàn, meaning: 'cómodo, práctico'}
+    comments: []
+  - id: x.read.fangbian
+    added: 2026-12-04
+    lang: es
+    type: read
+    targets: [w.fangbian]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 方便}
+    answer: {hanzi: 方便, pinyin: fāngbiàn, meaning: 'cómodo, práctico'}
+    comments: []
+  - id: x.charsound.pian
+    added: 2026-12-04
+    lang: es
+    type: charsound
+    targets: [w.pianyi, w.fangbian]
+    skills: [reading, pinyin, tones]
+    prompt: {text: '¿Cómo suena este hanzi? Tiene más de una lectura: dilas.', hanzi: 便}
+    answer: {hanzi: 便, pinyin: pián / biàn, meaning: 'Sale en 便宜 piányi «barato», 方便 fāngbiàn «cómodo, práctico».'}
+    comments: []

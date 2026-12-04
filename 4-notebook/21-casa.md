@@ -41,6 +41,10 @@
 - ✅🃏 做饭 zuò fàn [tswɔ˥˩ fan˥˩] · cocinar, hacer la comida · _verbo_ · 我在做饭 «estoy cocinando». 他做的饭很好吃 «la comida que hace está muy buena». · Hacer 做 la comida 饭: cocinar. Zuò y fàn caen, como el cuchillo sobre la tabla.
 - ✅🃏 干净 gānjìng [kan˥ tɕiŋ˥˩] · limpio · _adjetivo_ · El 干 gān de «seco», no el gàn de «hacer»: seco y limpio. · Seco 干 y limpio 净: como un plato recién fregado y secado. Gān plano y jìng cae: reluciente.
 - ✅🃏 地上 dìshang [ti˥˩ ʂɑŋ] · en el suelo · _sustantivo_ · Encima 上 del suelo 地: en el suelo. Dì cae, como lo que se te cae al suelo. · 上 aquí es «sobre»: 地上 «en el suelo», como 桌子上 «en la mesa».
+- ✅🃏 厨房 chúfáng [ʈʂʰu˧˥ fɑŋ˧˥] · cocina (la habitación) · _sustantivo_ · 厨 «cocinar» + 房 «estancia»: la estancia donde se cocina. Como 健身房 «gimnasio»: 房 nombra el cuarto por lo que se hace en él.
+- ✅🃏 客厅 kètīng [kʰɤ˥˩ tʰiŋ˥] · salón (de una casa) · _sustantivo_ · 客 «invitado» + 厅 «sala»: la sala donde recibes a los invitados. 餐厅, con 餐 «comida», es el restaurante.
+- ✅🃏 上床 shàngchuáng [ʂɑŋ˥˩ ʈʂʰwɑŋ˧˥] · meterse en la cama, irse a la cama · _verbo_ · 上 delante del nombre es moverse hacia él: 上床 «subir a la cama», 上车 «subir al coche». Detrás, es el sitio: 床上 «en la cama». · Primero el movimiento 上, luego la cama: el orden de lo que haces.
+- ✅🃏 床上 chuángshang [ʈʂʰwɑŋ˧˥ ʂɑŋ] · en la cama (encima) · _expresión_ · Palabra a palabra: 床 «cama» + 上 «encima», sin tono: el sitio, como 车上 «en el coche» y 桌子上 «en la mesa». Va con 在: 猫在床上. · Primero la cama, luego 上 encima de ella: un sitio, no un movimiento.
 
 ## 住 y 猪
 
@@ -64,6 +68,24 @@ La misma sílaba: solo los separa el tono.
 - 点 diǎn · 灬 fuego debajo: 三点
 - 电 diàn · un sol con un cable que sale por abajo: 电脑
 
+## Las estancias: 房, 间 y 厅
+
+房 es la estancia para vivir o hacer algo; 间, un espacio cerrado; 厅, una sala grande.
+
+- 房间 fángjiān · 房 + 间, para dormir
+- 洗手间 xǐshǒujiān · 洗手 «lavarse las manos» + 间
+- 厨房 chúfáng · 厨 «guisar» + 房
+- 客厅 kètīng · 客 «invitado» + 厅
+
+## 上 delante o detrás
+
+Delante del nombre, 上 es moverse hacia él; detrás, sin tono, es el sitio encima.
+
+- 上床 shàngchuáng · 上 delante: meterse
+- 床上 chuángshang · 上 detrás: estar encima
+- 上车 shàngchē · 上 delante: subirse
+- 车上 chēshang · 上 detrás: estar dentro
+
 ## Frases
 
 - ✅🃏 冰箱里有鸡蛋吗？ · bīngxiāng lǐ yǒu jīdàn ma · ¿Hay huevos en la nevera?
@@ -76,7 +98,9 @@ La misma sílaba: solo los separa el tono.
 - ✅🃏 我可以打电话吗？ · wǒ kěyǐ dǎ diànhuà ma · ¿Puedo llamar por teléfono?
 - ✅🃏 我的手机没电了。 · wǒ de shǒujī méi diàn le · Me he quedado sin batería en el móvil.
 - ✅ 你要看电视吗？ · nǐ yào kàn diànshì ma · ¿Quieres ver la tele?
-- ✅🃏 我的手机在哪里？在这里！这个是你的吗？不是，那个是我的。 · wǒ de shǒujī zài nǎlǐ zài zhèlǐ zhè ge shì nǐ de ma bú shì nà ge shì wǒ de · —¿Dónde está mi móvil? —¡Aquí! ¿Este es tuyo? —No, el mío es aquel.
+- ✅ 我的手机在哪里？ · wǒ de shǒujī zài nǎlǐ · ¿Dónde está mi móvil?
+- ✅🃏 在这里！这个是你的吗？ · zài zhèlǐ zhè ge shì nǐ de ma · ¡Aquí! ¿Este es tuyo?
+- ✅ 不是，那个是我的。 · bú shì nà ge shì wǒ de · No, el mío es aquel.
 - ✅🃏 我住在三楼。 · wǒ zhù zài sān lóu · Vivo en el tercer piso (contando la planta baja: nuestro segundo).
 - ✅ 先洗手，再吃饭。 · xiān xǐ shǒu zài chīfàn · Primero lávate las manos, y luego a comer.
 - ✅🃏 我的房间跟你的一样大。 · wǒ de fángjiān gēn nǐ de yíyàng dà · Mi habitación es igual de grande que la tuya.
@@ -93,3 +117,8 @@ La misma sílaba: solo los separa el tono.
 - ✅ 房间很干净。 · fángjiān hěn gānjìng · La habitación está muy limpia.
 - ✅ 地上有水。 · dìshang yǒu shuǐ · Hay agua en el suelo.
 - ✅🃏 我的手机里有很多照片。 · wǒ de shǒujī lǐ yǒu hěn duō zhàopiàn · En mi móvil hay muchas fotos.
+- ✅🃏 他还没回家。 · tā hái méi huíjiā · Todavía no ha vuelto a casa.
+- ✅ 猫在床上。 · māo zài chuángshang · El gato está en la cama.
+- ✅🃏 我要上床睡觉了。 · wǒ yào shàngchuáng shuìjiào le · Me voy a la cama a dormir.
+- ✅ 妈妈在厨房。 · māma zài chúfáng · Mamá está en la cocina.
+- ✅ 我们在客厅看电视。 · wǒmen zài kètīng kàn diànshì · Vemos la tele en el salón.

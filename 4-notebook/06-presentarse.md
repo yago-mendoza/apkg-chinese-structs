@@ -6,7 +6,7 @@
 
 - ✅🃏 中国 Zhōngguó [ʈʂʊŋ˥ kwɔ˧˥] · China · _nombre propio_ · 国: un territorio cerrado 口 que guarda el sello de jade 玉 del rey: el país.
 - ✅🃏 西班牙 Xībānyá [ɕi˥ pan˥ ja˧˥] · España · _nombre propio_ · Xī-bān-yá suena a «Hispania»: dos sílabas altas y planas, como la meseta, y al final 牙 «diente» sube. · Transcripción fonética: los caracteres imitan el sonido, no el significado. · 西 xī «oeste» es el mismo de 东西 dōngxi «cosas».
-- ✅🃏 美国 Měiguó [meɪ˧˩˧ kwɔ˧˥] · Estados Unidos · _nombre propio_ · 美: 大 «persona» con 羊 «carnero» encima, como adorno de cuernos: bello. · 美国 es en parte transcripción: 美 měi imita el sonido de «América» y de paso significa «bello».
+- ✅🃏 美国 Měiguó [meɪ˧˩˧ kwɔ˧˥] · Estados Unidos · _nombre propio_ · 美: 大 «persona» con 羊 «carnero» encima, como adorno de cuernos: bello. · 美国 es en parte transcripción: 美 měi imita el sonido de «América» y de paso significa «bello». · 💡 Lo que más fallas al leer (8 de 22): no lo confundas con 英国 Yīngguó «Reino Unido». 美 lleva los cuernos del carnero 羊 arriba; 英 lleva la hierba 艹. Měi baja y sube, como al decir «Mé-rica».
 - ✅🃏 中文 Zhōngwén [ʈʂʊŋ˥ wən˧˥] · chino (la lengua) · _nombre propio_ · 中: una flecha 丨 clavada en el centro de la diana 口. 文: un pecho con un tatuaje, la escritura. La escritura del país del centro. · Modificador + núcleo: 中 «China» especifica 文 «lengua, escritura».
 - ✅🃏 是 shì [ʂɨ˥˩] · ser · _verbo_ · 是: el sol 日 sobre un pie 疋 que camina recto: lo que está a plena luz, lo que es. Shì cae seco, como un sello. · 是 une dos nombres: 我是学生. Con un adjetivo va 很: 我很高, nunca 我是高.
 - ✅🃏 不 bù [pu˥˩] · no · _adverbio_ · 不: un pájaro que vuela hacia el cielo 一 y choca con él: no pasa. Bù cae en seco, como un portazo.
@@ -25,7 +25,7 @@
 - ✅🃏 姓名 xìngmíng [ɕiŋ˥˩ miŋ˧˥] · nombre completo · _sustantivo_ · 姓 «apellido» + 名 «nombre», en el orden chino: primero el apellido. Es la casilla de los formularios: 姓名.
 - ✅🃏 来 lái [laɪ˧˥] · venir · _verbo_ · Su origen es el dibujo de una planta de trigo, tomado prestado por su sonido para «venir». · 来 es como una marca bonita en el mapa: el sitio donde estás tú. Por eso solo se puede venir hacia aquí. · 我来 + verbo es «déjame a mí, ya me encargo»: 我来付钱 «pago yo», 我来介绍一下 «dejad que os presente». Solo, 我来！ «¡ya voy yo!». · 💡 我来 + verbo no es «vengo a…»: es «déjame a mí, yo me encargo»: 我来介绍一下 «os presento», 我来付钱 «pago yo». No es formal: se oye en cualquier casa.
 - ✅🃏 来自 láizì [laɪ˧˥ tsɯ˥˩] · venir de, ser de · _verbo_ · Algo formal. Hablando, también: 我从西班牙来 wǒ cóng Xībānyá lái. · 自 es «uno mismo»: 来自 es venir de uno mismo, proceder. No es el zi átono de 儿子: es zì, con cuarto tono.
-- ✅🃏 问 wèn [wən˥˩] · preguntar · _verbo_ · Una boca 口 en la puerta 门, preguntando. · 门 mén le da el sonido: wèn. · Preguntar es wèn, con -n al final; no confundir con wèi, el 为 de 为什么.
+- ✅🃏 问 wèn [wən˥˩] · preguntar · _verbo_ · Una boca 口 en la puerta 门, preguntando. · 门 mén le da el sonido: wèn. · Preguntar es wèn, con -n al final; no confundir con wèi, el 为 de 为什么. · 💡 Una pregunta dentro de otra se hace igual, con las dos opciones y sin 吗: 我得问问他们我能不能去 «tengo que preguntarles si puedo ir». 问问 repetido suaviza: «preguntar un momento».
 - ✅🃏 北京 Běijīng [peɪ˧˩˧ tɕiŋ˥] · Pekín · _nombre propio_ · Literalmente «capital del norte»: 北 běi «norte» + 京 jīng «capital». · 京 es un edificio alto sobre una colina, la parte de arriba de 高.
 - ✅ 大卫 Dàwèi [ta˥˩ weɪ˥˩] · David (nombre de ejemplo) · _nombre propio_
 - ✅🃏 先生 xiānsheng [ɕjɛn˥ ʂɤŋ] · señor (tras el apellido) · _sustantivo_ · El que nació 生 antes 先 que tú merece «señor». Xiān va alto y plano, como un sombrero de copa. · Detrás del apellido: 白先生 «el señor Bai». Es como se llama a alguien en un trato formal; no por el nombre completo. · 先 «antes» + 生 «nacer»: el que nació antes.
@@ -149,19 +149,21 @@ Misma sílaba, distinto tono.
 - ✅🃏 我的生日是五月三号。 · wǒ de shēngrì shì wǔ yuè sān hào · Mi cumpleaños es el 3 de mayo.
 - ✅🃏 我不忙。 · wǒ bù máng · No estoy ocupado.
 - ✅🃏 我和他是朋友。 · wǒ hé tā shì péngyou · Él y yo somos amigos.
-- ✅🃏 我会说中文。真的吗？真的！我在学习中文。 · wǒ huì shuō Zhōngwén zhēn de ma zhēnde wǒ zài xuéxí Zhōngwén · —Hablo chino. —¿En serio? —¡De verdad! Lo estoy estudiando.
+- ✅ 真的吗？ · zhēn de ma · ¿En serio?
+- ✅🃏 真的！我在学习中文。 · zhēnde wǒ zài xuéxí Zhōngwén · ¡De verdad! Estoy estudiando chino.
 - ✅ 他是一个很好的老师。 · tā shì yí ge hěn hǎo de lǎoshī · Es un profesor muy bueno.
 - ✅🃏 你猜一猜他是谁？ · nǐ cāi yi cāi tā shì shéi · Adivina quién es.
 - ✅🃏 你猜她多大？ · nǐ cāi tā duō dà · ¿Cuántos años crees que tiene?
 - ✅🃏 哪个人是你的朋友？ · nǎge rén shì nǐ de péngyou · ¿Cuál es tu amigo?
 - ✅🃏 你来自哪个国家？ · nǐ láizì nǎge guójiā · ¿De qué país eres?
-- ✅🃏 你是中国学生吗？不是，我是美国学生。 · nǐ shì Zhōngguó xuéshēng ma bú shì wǒ shì Měiguó xuéshēng · —¿Eres estudiante chino? —No, soy estudiante estadounidense.
-- ✅🃏 你是学生吗？不是，我是老师。 · nǐ shì xuéshēng ma bú shì wǒ shì lǎoshī · —¿Eres estudiante? —No, soy profesora.
+- ✅🃏 你是中国学生吗？ · nǐ shì Zhōngguó xuéshēng ma · ¿Eres estudiante chino?
+- ✅🃏 不是，我是美国学生。 · bú shì wǒ shì Měiguó xuéshēng · No, soy estudiante estadounidense.
+- ✅🃏 你是学生吗？ · nǐ shì xuéshēng ma · ¿Eres estudiante?
+- ✅🃏 不是，我是老师。 · bú shì wǒ shì lǎoshī · No, soy profesora.
 - ✅🃏 大卫是美国人，他是学生。 · Dàwèi shì Měiguó rén tā shì xuéshēng · David es estadounidense y es estudiante.
 - ✅🃏 她是哪国人？ · tā shì nǎ guó rén · ¿De dónde es ella?
 - ✅🃏 他不是西班牙人，他是中国人。 · tā bú shì Xībānyá rén tā shì Zhōngguó rén · No es español, es chino.
 - ✅🃏 我认识她，她是我的老师。 · wǒ rènshi tā tā shì wǒ de lǎoshī · La conozco: es mi profesora.
-- ✅🃏 你叫什么名字？我叫大卫。 · nǐ jiào shénme míngzi wǒ jiào Dàwèi · —¿Cómo te llamas? —Me llamo David.
 - ✅🃏 您叫什么名字？ · nín jiào shénme míngzi · ¿Cómo se llama usted?
 - ✅🃏 我是外国人。 · wǒ shì wàiguó rén · Soy extranjero.
 - ✅ 我觉得明天会下雨。 · wǒ juéde míngtiān huì xiàyǔ · Creo que mañana lloverá.
@@ -188,8 +190,10 @@ Misma sílaba, distinto tono.
 - ✅🃏 他多大年纪了？ · tā duō dà niánjì le · ¿Cuántos años tiene? (de alguien mayor)
 - ✅🃏 你的属相是什么？ · nǐ de shǔxiang shì shénme · ¿Cuál es tu signo del zodiaco chino?
 - ✅🃏 您属什么？ · nín shǔ shénme · ¿De qué signo es usted?
-- ✅🃏 你猜他多大了？我猜他(今年)二十岁左右。 · nǐ cāi tā duō dà le wǒ cāi tā jīnnián èr shí suì zuǒyòu · —¿Cuántos años crees que tiene? —Creo que tiene unos veinte.
-- ✅🃏 你的朋友是哪年出生的？他(是)一九九五年出生(的)，他属猪。 · nǐ de péngyou shì nǎ nián chūshēng de tā shì yī jiǔ jiǔ wǔ nián chūshēng de tā shǔ zhū · —¿En qué año nació tu amigo? —En 1995; es cerdo.
+- ✅🃏 你猜他多大了？ · nǐ cāi tā duō dà le · ¿Cuántos años crees que tiene?
+- ✅🃏 我猜他(今年)二十岁左右。 · wǒ cāi tā jīnnián èr shí suì zuǒyòu · Creo que tiene unos veinte años.
+- ✅🃏 你的朋友是哪年出生的？ · nǐ de péngyou shì nǎ nián chūshēng de · ¿En qué año nació tu amigo?
+- ✅🃏 他(是)一九九五年出生(的)，他属猪。 · tā shì yī jiǔ jiǔ wǔ nián chūshēng de tā shǔ zhū · Nació en 1995; es cerdo.
 - ✅🃏 爸，妈，我来介绍一下，这是我的同学。 · bà mā wǒ lái jièshào yīxià zhè shì wǒ de tóngxué · Papá, mamá, os presento: es mi compañero de clase.
 - ✅🃏 哦，你属什么？ · ò nǐ shǔ shénme · Ah, ¿y de qué signo eres?
 - ✅🃏 我属龙，(今年)二十四岁。 · wǒ shǔ lóng jīnnián èr shí sì suì · Soy dragón; tengo veinticuatro años.
@@ -202,7 +206,8 @@ Misma sílaba, distinto tono.
 - ✅🃏 我姓王。 · wǒ xìng Wáng · Me apellido Wáng.
 - ✅🃏 我叫王明。 · wǒ jiào Wáng Míng · Me llamo Wáng Míng.
 - ✅ 我从西班牙来。 · wǒ cóng Xībānyá lái · Vengo de España (soy de España).
-- ✅🃏 你属什么？我属龙。哦，我也属龙！ · nǐ shǔ shénme wǒ shǔ lóng ò wǒ yě shǔ lóng · —¿De qué signo eres? —Dragón. —¡Anda, yo también!
+- ✅ 我属龙。 · wǒ shǔ lóng · Soy dragón.
+- ✅🃏 哦，我也属龙！ · ò wǒ yě shǔ lóng · ¡Anda, yo también soy dragón!
 - ✅🃏 我叫王明，我从西班牙来，我是工程师。我在学习中文，我觉得中文很有意思。 · wǒ jiào Wáng Míng wǒ cóng Xībānyá lái wǒ shì gōngchéngshī wǒ zài xuéxí Zhōngwén wǒ juéde Zhōngwén hěn yǒuyìsi · Me llamo Wáng Míng, soy de España y soy ingeniero. Estoy aprendiendo chino y me parece muy interesante.
 - ✅🃏 中国是一个很大的国家。 · Zhōngguó shì yí ge hěn dà de guójiā · China es un país muy grande.
 - ✅🃏 中国有多大？ · Zhōngguó yǒu duō dà · ¿Cómo de grande es China?
@@ -224,3 +229,5 @@ Misma sílaba, distinto tono.
 - ✅🃏 我和他一样大。 · wǒ hé tā yíyàng dà · Tengo la misma edad que él.
 - ✅🃏 你哪年出生？ · nǐ nǎ nián chūshēng · ¿En qué año naciste?
 - ✅ 我可以开车，但是我不会开车。 · wǒ kěyǐ kāichē dànshì wǒ bú huì kāichē · Me dejan conducir, pero no sé conducir.
+- ✅🃏 你介绍一下她。 · nǐ jièshào yīxià tā · Preséntala (un momento).
+- ✅🃏 你再介绍一次。 · nǐ zài jièshào yí cì · Preséntala otra vez.

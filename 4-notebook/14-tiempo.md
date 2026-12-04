@@ -34,7 +34,7 @@
 - ✅🃏 半 bàn [pan˥˩] · y media; mitad · _número_ · 三点半 «las tres y media». También «medio»: 半个小时 «media hora». · Da el sonido a 胖 pàng «gordo». · 半 cae seco, como un cuchillo que parte algo por la mitad: 三点半 «las tres y media».
 - ✅🃏 分 fēn [fən˥] · minuto (en la hora: las ocho y diez) · _clasificador_ · En la hora: 八点十分 «las ocho y diez». Para lo que dura algo se dice 分钟: 十分钟 «diez minutos». · El reloj partido 分 en trocitos; cada trocito, un minuto. Alto y plano, como el tic del segundero: 八点十分.
 - ✅🃏 分钟 fēnzhōng [fən˥ ʈʂʊŋ˥] · minuto (de duración) · _clasificador_ · Palabra a palabra: 分 «parte» + 钟 «reloj». Para lo que dura: 等十分钟 «esperar diez minutos». En la hora basta 分: 八点十分. · 分 «parte» + 钟 «reloj»: un trocito de reloj. Dos tonos altos y planos, tic, tac: los minutos que pasan.
-- ✅🃏 小时 xiǎoshí [ɕjɑʊ˧˩˧ ʂɨ˧˥] · hora (de duración) · _sustantivo_ · Palabra a palabra: 小 «pequeño» + 时 «tiempo». Lo que dura: 一个小时 «una hora», con 个. Para decir qué hora es, 点: 三点. · 小 «pequeño» + 时 «tiempo»: el trozo pequeño de tiempo con que se reparte el día, la hora.
+- ✅🃏 小时 xiǎoshí [ɕjɑʊ˧˩˧ ʂɨ˧˥] · hora (de duración) · _sustantivo_ · Palabra a palabra: 小 «pequeño» + 时 «tiempo». Lo que dura: 一个小时 «una hora», con 个. Para decir qué hora es, 点: 三点. · 小 «pequeño» + 时 «tiempo»: el trozo pequeño de tiempo con que se reparte el día, la hora. · 💡 La hora del reloj es 点 (几点？ 三点); 小时 es cuánto dura algo (两个小时). Por eso «¿a qué hora naciste?» lleva 点: 你是几点出生的.
 - ✅🃏 现在 xiànzài [ɕjɛn˥˩ tsaɪ˥˩] · ahora · _sustantivo_ · 现在几点？ «¿qué hora es?». Va delante del verbo o al principio: 你现在忙吗？ «¿estás ocupado ahora?». · 现 es lo que está a la vista: algo aparece y se hace presente. Es el «ahora» de verdad, este momento; 今 es el periodo en que estás (今天, 今年). · 现 xiàn no es 先 xiān «primero»: suenan parecido, pero cambian el tono y el carácter. 现在 no lleva ningún «primero».
 - ✅🃏 上次 shàngcì [ʂɑŋ˥˩ tsʰɯ˥˩] · la última vez, la vez anterior · _sustantivo_ · Palabra a palabra: 上 «arriba, anterior» + 次 «vez». Como 上午 y 下午: en una lista de arriba abajo, 上 es lo de antes y 下, lo de después. · En la lista de veces, la de arriba 上: la última vez. Como 上午, lo de antes.
 - ✅🃏 下次 xiàcì [ɕja˥˩ tsʰɯ˥˩] · la próxima vez · _sustantivo_ · Palabra a palabra: 下 «abajo, siguiente» + 次 «vez». 下次见！ «¡hasta la próxima!». «Cada vez» es 每次 měi cì [HSK 3]. · En la lista de veces, la de abajo 下: la que viene. Los dos tonos caen, como bajando por la lista.
@@ -58,6 +58,9 @@
 - ✅🃏 睡 shuì [ʂweɪ˥˩] · dormir · _verbo_ · Suelto, sobre todo con algo detrás: 睡一下 «echar una cabezada». Irse a dormir es 睡觉. · 睡 cae, como la cabeza que se duerme sobre el hombro. 睡一下 «echar una cabezada».
 - ✅🃏 路上 lùshang [lu˥˩ ʂɑŋ] · por el camino, de camino · _sustantivo_ · 在回家的路上 «de camino a casa». Al despedir a alguien: 路上小心 «ten cuidado por el camino». · 路 «camino» + 上 «encima»: estar encima del camino, de camino. 我在路上了 «ya voy de camino».
 - ✅🃏 空 kòng [kʰʊŋ˥˩] · tiempo libre, un hueco (en la agenda) · _sustantivo_ · 💡 空 tiene dos lecturas: kòng es «tiempo libre» —你有空吗？ «¿tienes un rato?»— y kōng es «vacío» —这个房间是空的 «esta habitación está vacía»—. Para quedar, 有空 (kòng). · Una cueva 穴 arriba y, debajo, 工 «trabajo»: el rato libre es el que pasas en tu cueva, con lo tuyo.
+- ✅🃏 有空 yǒu kòng [joʊ˧˩˧ kʰʊŋ˥˩] · tener tiempo libre · _expresión_ · Palabra a palabra: 有 «tener» + 空 «hueco» (kòng, cuarto tono). 你明天有空吗？ «¿mañana tienes tiempo?». Delante de 再 + verbo: 有空再聊 «hablamos cuando tengas un rato». · Tener un hueco 空 en la agenda. Kòng cae, como algo que se vacía.
+- ✅🃏 计划 jìhuà [tɕi˥˩ xwa˥˩] · plan; planear · _sustantivo_ · 有什么计划？ «¿qué planes tienes?». En la charla también se oye 安排, o se pregunta sin más qué haces el fin de semana. · 计 «contar, calcular» con palabras 讠 + 划 «trazar» con un cuchillo 刂: calcular y trazar, hacer un plan. · 计 es contar con palabras 讠 hasta diez 十; el mismo 十 está en 汁 (zhī) de 果汁, allí por el sonido.
+- ✅🃏 安排 ānpái [an˥ pʰaɪ˧˥] · plan, lo que tienes organizado; organizar · _verbo_ · Poner en paz 安 las cosas en fila 排: organizarlas. Ān plano y pái sube.
 
 ## 上 / 中 / 下 + 午
 
@@ -147,6 +150,22 @@ Solo los separa el tono.
 - 后 hòu · 4.º tono, baja fuerte: 三天后
 - 猴 hóu · 2.º tono, sube: 猴年
 
+## 昨天, 今天 y 明天
+
+Los tres llevan 天 «día»; cambia la primera pieza.
+
+- 昨天 zuótiān · 昨: el de antes
+- 今天 jīntiān · 今: el de ahora
+- 明天 míngtiān · 明: el de la luz que viene
+
+## 点, 小时 y 分钟
+
+La hora del reloj frente a cuánto dura algo.
+
+- 点 diǎn · la hora: 三点, 几点
+- 小时 xiǎoshí · cuánto dura: 两个小时
+- 分钟 fēnzhōng · minutos que dura: 十分钟
+
 ## Frases
 
 - ✅🃏 下午去商店。 · xiàwǔ qù shāngdiàn · Por la tarde voy a la tienda.
@@ -166,7 +185,8 @@ Solo los separa el tono.
 - ✅ 今年是二零二六年。 · jīnnián shì èr líng èr liù nián · Este año es 2026.
 - ✅🃏 你有时间的时候，给我打电话。 · nǐ yǒu shíjiān de shíhou gěi wǒ dǎ diànhuà · Cuando tengas tiempo, llámame.
 - ✅🃏 你什么时候来？ · nǐ shénme shíhou lái · ¿Cuándo vienes?
-- ✅🃏 你什么时候去中国？明年。我想坐飞机去。 · nǐ shénme shíhou qù Zhōngguó míngnián wǒ xiǎng zuò fēijī qù · —¿Cuándo vas a China? —El año que viene. Quiero ir en avión.
+- ✅ 你什么时候去中国？ · nǐ shénme shíhou qù Zhōngguó · ¿Cuándo vas a China?
+- ✅🃏 明年。我想坐飞机去。 · míngnián wǒ xiǎng zuò fēijī qù · El año que viene. Quiero ir en avión.
 - ✅🃏 现在几点？ · xiànzài jǐ diǎn · ¿Qué hora es?
 - ✅ 现在三点。 · xiànzài sān diǎn · Son las tres.
 - ✅🃏 现在八点十分。 · xiànzài bā diǎn shí fēn · Son las ocho y diez.
@@ -185,10 +205,13 @@ Solo los separa el tono.
 - ✅ 星期日我不工作。 · xīngqīrì wǒ bù gōngzuò · Los domingos no trabajo.
 - ✅🃏 二零二六年十月八号，星期四。 · èr líng èr liù nián shí yuè bā hào xīngqī sì · Jueves, 8 de octubre de 2026.
 - ✅ 二零二五年三月二号，星期天。 · èr líng èr wǔ nián sān yuè èr hào xīngqītiān · Domingo, 2 de marzo de 2025.
-- ✅🃏 现在几点？八点半。太晚了，我们走吧！ · xiànzài jǐ diǎn bā diǎn bàn tài wǎn le wǒmen zǒu ba · —¿Qué hora es? —Las ocho y media. —Es tardísimo, ¡vámonos!
+- ✅ 八点半。 · bā diǎn bàn · Las ocho y media.
+- ✅🃏 太晚了，我们走吧！ · tài wǎn le wǒmen zǒu ba · Es tardísimo, ¡vámonos!
 - ✅🃏 去年我二十五岁。 · qùnián wǒ èr shí wǔ suì · El año pasado tenía veinticinco años.
 - ✅🃏 十点左右。 · shí diǎn zuǒyòu · Sobre las diez.
-- ✅🃏 九点五十五分，十点零五分，下午五点零八分。 · jiǔ diǎn wǔ shí wǔ fēn shí diǎn líng wǔ fēn xiàwǔ wǔ diǎn líng bā fēn · Las diez menos cinco, las diez y cinco, las cinco y ocho de la tarde.
+- ✅🃏 九点五十五分。 · jiǔ diǎn wǔ shí wǔ fēn · Las diez menos cinco (9:55).
+- ✅🃏 十点零五分。 · shí diǎn líng wǔ fēn · Las diez y cinco (10:05).
+- ✅🃏 下午五点零八分。 · xiàwǔ wǔ diǎn líng bā fēn · Las cinco y ocho de la tarde (17:08).
 - ✅🃏 我要睡觉了。 · wǒ yào shuìjiào le · Me voy a dormir.
 - ✅ 我觉得快要下雨了。 · wǒ juéde kuàiyào xiàyǔ le · Me parece que va a llover enseguida.
 - ✅🃏 我已经买了。 · wǒ yǐjīng mǎi le · Ya lo he comprado.
@@ -219,7 +242,9 @@ Solo los separa el tono.
 - ✅ 他今年还是学生。 · tā jīnnián hái shì xuéshēng · Este año todavía es estudiante.
 - ✅🃏 我们在哪里见面？ · wǒmen zài nǎlǐ jiànmiàn · ¿Dónde quedamos?
 - ✅🃏 你哪天可以来？ · nǐ nǎ tiān kěyǐ lái · ¿Qué día puedes venir?
-- ✅🃏 我们哪天见面？明天怎么样？好，明天见！ · wǒmen nǎ tiān jiànmiàn míngtiān zěnmeyàng hǎo míngtiān jiàn · —¿Qué día quedamos? —¿Qué tal mañana? —Vale, ¡hasta mañana!
+- ✅🃏 我们哪天见面？ · wǒmen nǎ tiān jiànmiàn · ¿Qué día quedamos?
+- ✅ 明天怎么样？ · míngtiān zěnmeyàng · ¿Qué tal mañana?
+- ✅ 好，明天见！ · hǎo míngtiān jiàn · Vale, ¡hasta mañana!
 - ✅🃏 你哪天来？ · nǐ nǎ tiān lái · ¿Qué día vienes?
 - ✅🃏 我要回家了。 · wǒ yào huíjiā le · Me voy ya a casa.
 - ✅🃏 我在回家的路上。 · wǒ zài huíjiā de lùshang · Estoy de camino a casa.
@@ -236,13 +261,16 @@ Solo los separa el tono.
 - ✅🃏 我需要更多时间。 · wǒ xūyào gèng duō shíjiān · Necesito más tiempo.
 - ✅ 现在太晚了，我明天再去看你。 · xiànzài tài wǎn le wǒ míngtiān zài qù kàn nǐ · Ya es demasiado tarde: iré a verte mañana.
 - ✅ 你最好今天去。 · nǐ zuìhǎo jīntiān qù · Mejor ve hoy.
-- ✅🃏 你到家了吗？还没，我快到了。好，路上小心！ · nǐ dào jiā le ma hái méi wǒ kuài dào le hǎo lùshang xiǎoxīn · —¿Ya has llegado a casa? —Todavía no, ya casi estoy. —Vale, ¡ten cuidado por el camino!
+- ✅ 你到家了吗？ · nǐ dào jiā le ma · ¿Ya has llegado a casa?
+- ✅🃏 还没，我快到了。 · hái méi wǒ kuài dào le · Todavía no, ya casi estoy.
+- ✅ 好，路上小心！ · hǎo lùshang xiǎoxīn · Vale, ¡ten cuidado por el camino!
 - ✅🃏 你每天几点起床？ · nǐ měitiān jǐ diǎn qǐchuáng · ¿A qué hora te levantas cada día?
 - ✅🃏 我每天七点起床。 · wǒ měitiān qī diǎn qǐchuáng · Me levanto a las siete todos los días.
 - ✅🃏 你学中文多久了？ · nǐ xué Zhōngwén duōjiǔ le · ¿Cuánto tiempo llevas estudiando chino?
 - ✅ 周末人很多。 · zhōumò rén hěn duō · El fin de semana hay mucha gente.
 - ✅ 你经常去吗？ · nǐ jīngcháng qù ma · ¿Vas a menudo?
-- ✅🃏 你周末做什么了？没做什么，在家休息。 · nǐ zhōumò zuò shénme le méi zuò shénme zài jiā xiūxi · —¿Qué hiciste el fin de semana? —Nada especial: descansar en casa.
+- ✅ 你周末做什么了？ · nǐ zhōumò zuò shénme le · ¿Qué hiciste el fin de semana?
+- ✅🃏 没做什么，在家休息。 · méi zuò shénme zài jiā xiūxi · Nada especial: descansar en casa.
 - ✅ 差五分八点。 · chà wǔ fēn bā diǎn · Son las ocho menos cinco.
 - ✅🃏 你今天要做什么？ · nǐ jīntiān yào zuò shénme · ¿Qué vas a hacer hoy?
 - ✅ 我有时喝茶，有时喝咖啡。 · wǒ yǒushí hē chá yǒushí hē kāfēi · Unas veces tomo té, otras café.
@@ -259,3 +287,9 @@ Solo los separa el tono.
 - ✅ 我平时不看电视。 · wǒ píngshí bú kàn diànshì · En el día a día no veo la tele.
 - ✅🃏 你平时几点上班？ · nǐ píngshí jǐ diǎn shàngbān · ¿A qué hora entras a trabajar normalmente?
 - ✅ 今天一定要早一点睡。 · jīntiān yídìng yào zǎo yìdiǎn shuì · Hoy tengo que dormirme antes, sin falta.
+- ✅🃏 明天我想再去健身房。 · míngtiān wǒ xiǎng zài qù jiànshēnfáng · Mañana quiero volver al gimnasio.
+- ✅🃏 星期五我又不能来上课了。 · xīngqī wǔ wǒ yòu bù néng lái shàngkè le · El viernes tampoco podré venir a clase.
+- ✅ 你是几点出生的？ · nǐ shì jǐ diǎn chūshēng de · ¿A qué hora naciste?
+- ✅🃏 我在等你。 · wǒ zài děng nǐ · Te estoy esperando.
+- ✅🃏 这个周末有什么计划？ · zhè ge zhōumò yǒu shénme jìhuà · ¿Qué planes tienes este fin de semana?
+- ✅🃏 这个周末有安排吗？ · zhè ge zhōumò yǒu ānpái ma · ¿Tienes algo este fin de semana?

@@ -315,6 +315,7 @@ entries:
       - {by: agent, kind: linguistic, private: false, date: '2026-10-08', text: '跟 + persona + verbo: 你想跟我一起吃饭吗？ «¿quieres comer conmigo?». Suele ir con 一起.'}
       - {by: yago, kind: linguistic, private: false, date: '2026-10-26', text: '跟我来 «sígueme»: 跟 también es «seguir». 跟 dice con quién y 一起, que juntos; se juntan a menudo: 我跟你(一起)去 «voy contigo».', original: '跟 (gēn) significa «seguir» o «ir con alguien». 跟我来。 Sígueme / Ven conmigo. […] Gēn (跟) indica con quién; yìqǐ (一起) indica que hacéis algo juntos.'}
       - {by: agent, date: '2026-12-01', kind: mnemonic, aim: meaning, private: false, text: 'Gēn, alto y plano, como una sombra que va siempre a tu misma altura: con alguien, pegado a él.'}
+      - {by: agent, date: '2026-12-04', kind: usage, private: false, text: '跟他说 y 对他说 son los dos «decirle»: 跟 suena a charla entre los dos; 对, a dirigirse a él (对他说：“谢谢”).'}
   - id: w.yiqi
     use: say
     role: content
@@ -703,3 +704,85 @@ entries:
     comments:
       - {by: agent, date: '2026-11-23', kind: usage, private: false, text: '这个床很舒服 «esta cama es muy cómoda». Y lo más útil: 我不舒服 «no me encuentro bien», para decir que estás malo sin dar detalles.'}
       - {by: agent, date: '2026-12-01', kind: mnemonic, aim: meaning, private: false, text: 'Shū, alto y plano, como alguien estirado en el sofá; fu, flojo, como el suspiro: «qué a gusto».'}
+  - id: w.liuxuesheng
+    use: say
+    role: content
+    kind: word
+    hanzi: 留学生
+    pinyin: liúxuéshēng
+    meaning: {es: 'estudiante extranjero (de intercambio)', en: 'international student'}
+    source: {origin: class, batch: 021-2026-12-04-quedar-series-y-paneles, file: wa-2026-12-04-0046.md (clase del 4 de diciembre), date: '2026-12-04'}
+    comments:
+    - {by: agent, date: '2026-12-04', kind: linguistic, private: false, text: '留 «quedarse» + 学生 «estudiante»: el estudiante que se queda a estudiar fuera. 她是中国留学生 «es una estudiante china de intercambio» (en otro país).'}
+    - {by: agent, date: '2026-12-04', kind: mnemonic, private: false, text: 'Un estudiante 学生 que se queda 留 en otro país: 留 lleva un campo 田 abajo, la tierra donde se queda.', aim: meaning}
+  - id: w.jiaoshi.teacher
+    use: hear
+    role: content
+    kind: word
+    use_reason: 'en clase: más formal que 老师; se lee en impresos y noticias más que se dice'
+    hanzi: 教师
+    pinyin: jiàoshī
+    meaning: {es: 'profesor, docente (formal)', en: 'teacher (formal)'}
+    source: {origin: class, batch: 021-2026-12-04-quedar-series-y-paneles, file: wa-2026-12-04-0046.md (clase del 4 de diciembre), date: '2026-12-04'}
+    comments:
+    - {by: agent, date: '2026-12-04', kind: teacher, private: false, text: 'En clase: 教师 es más formal que 老师; a la profesora se le dice 老师.'}
+    - {by: agent, date: '2026-12-04', kind: mnemonic, private: false, text: '教 «enseñar» + 师 «maestro»: el que enseña de oficio. Suena casi como 教室 jiàoshì «aula»: el maestro, plano al final; el aula, cayendo.', aim: meaning}
+  - id: w.nvshi
+    use: say
+    role: content
+    kind: word
+    hanzi: 女士
+    pinyin: nǚshì
+    meaning: {es: 'señora (formal)', en: 'lady, madam (formal)'}
+    source: {origin: class, batch: 021-2026-12-04-quedar-series-y-paneles, file: wa-2026-12-04-0046.md (clase del 4 de diciembre), date: '2026-12-04'}
+    comments:
+    - {by: agent, date: '2026-12-04', kind: teacher, private: false, text: 'En clase: 女士 es «señora» formal, con respeto. 一位女士 «una señora», con 位, el clasificador cortés de personas. En un cartel o un discurso: 女士们，先生们 «señoras y señores». Hablando de una profesora basta 老师: 女老师 solo si importa decir que es mujer.'}
+    - {by: agent, date: '2026-12-04', kind: mnemonic, private: false, text: 'Una mujer 女 con la dignidad de un 士 «letrado»: la señora a la que se trata con respeto. Nǚ baja y sube; shì cae, firme.', aim: meaning}
+  - id: w.nanshi
+    use: hear
+    role: content
+    kind: word
+    use_reason: 'en clase, como pareja de 女士; se lee en carteles (los aseos) más que se dice'
+    hanzi: 男士
+    pinyin: nánshì
+    meaning: {es: 'caballero (formal)', en: 'gentleman (formal)'}
+    source: {origin: class, batch: 021-2026-12-04-quedar-series-y-paneles, file: wa-2026-12-04-0046.md (clase del 4 de diciembre), date: '2026-12-04'}
+    comments:
+    - {by: agent, date: '2026-12-04', kind: mnemonic, private: false, text: 'Pareja de 女士: un hombre 男 con trato de 士. En los aseos: 男士 y 女士.', aim: meaning}
+  - id: e.kanyisheng
+    use: say
+    role: content
+    kind: expression
+    level: 1
+    level_reason: 'fuera de la lista; 看 y 医生 son HSK 1'
+    hanzi: 看医生
+    pinyin: kàn yīshēng
+    meaning: {es: 'ir al médico', en: 'to see a doctor'}
+    source: {origin: class, batch: 021-2026-12-04-quedar-series-y-paneles, file: wa-2026-12-04-0046.md (clase del 4 de diciembre), date: '2026-12-04'}
+    comments:
+    - {by: agent, date: '2026-12-04', kind: linguistic, private: false, text: 'Palabra a palabra: 看 «ver» + 医生 «médico». 我得去看医生 «tengo que ir al médico»; 我得去医院 dice el sitio, el hospital.'}
+    - {by: agent, date: '2026-12-04', kind: mnemonic, private: false, text: 'Vas a que el médico te vea, y lo dices al revés: tú «ves» al médico.', aim: meaning}
+  - id: e.haopengyou
+    use: say
+    role: content
+    kind: expression
+    level: 1
+    level_reason: 'fuera de la lista; 好 y 朋友 son HSK 1'
+    hanzi: 好朋友
+    pinyin: hǎo péngyou
+    accept_pinyin_mismatch: '友 va en tono neutro, como en 朋友 péngyou'
+    meaning: {es: 'buen amigo, amigo íntimo', en: 'good friend, close friend'}
+    source: {origin: class, batch: 021-2026-12-04-quedar-series-y-paneles, file: wa-2026-12-04-0046.md (clase del 4 de diciembre), date: '2026-12-04'}
+    comments:
+    - {by: agent, date: '2026-12-04', kind: linguistic, private: false, text: 'Palabra a palabra: 好 «bueno» + 朋友 «amigo», sin 的. 最好的朋友 «el mejor amigo» sí lo lleva: 最好 ya es una descripción entera.'}
+    - {by: agent, date: '2026-12-04', kind: mnemonic, private: false, text: 'En clase, 最好的朋友 con ilusión en el 最: zuì sube la voz, como el que presume de su mejor amigo.', aim: meaning}
+  - id: g.jiaoshi-jiaoshi
+    kind: group
+    basis: soundalike
+    title: '教师 jiàoshī y 教室 jiàoshì'
+    explanation: 'El mismo 教 delante y casi el mismo sonido: solo el tono del final los separa.'
+    members:
+      - {ref: w.jiaoshi.teacher, cue: 'shī alto y plano: la persona'}
+      - {ref: w.jiaoshi.room, cue: 'shì cae: el sitio'}
+    source: {origin: class, batch: 021-2026-12-04-quedar-series-y-paneles, file: wa-2026-12-04-0046.md (clase del 4 de diciembre), date: '2026-12-04'}
+    comments: []

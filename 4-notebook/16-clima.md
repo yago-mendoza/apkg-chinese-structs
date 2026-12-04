@@ -15,7 +15,7 @@
 - ✅🃏 下雪 xiàxuě [ɕja˥˩ ɕɥœ˧˩˧] · nevar · _verbo_ · Palabra a palabra: 下 «caer, bajar» + 雪 «nieve». Como 下雨: 北京下雪了 «está nevando en Pekín». · Como 下雨, pero con nieve: 下 «bajar» + 雪 «nieve». Los dos tonos caen, como los copos.
 - ✅🃏 山 shān [ʂan˥] · montaña · _sustantivo_ · 爬山 «subir a la montaña» es una afición muy común en China. · Tres picos, el del medio más alto: una montaña. shān se oye alto y sostenido, como un grito desde la cima.
 - ✅🃏 岛 dǎo [tɑʊ˧˩˧] · isla · _sustantivo_ · Una montaña 山 en el mar con un pájaro 鸟 encima: una isla. · Suena casi como 到 dào «llegar»: 我们到岛上了 «hemos llegado a la isla» junta los dos.
-- ✅🃏 花 huā [xwa˥] · flor · _verbo_ · Como verbo es «gastar»: 花钱 «gastar dinero». · Una planta 艹 que se transforma 化: el capullo se abre en flor. huā, alto y abierto, como el «¡ah!» al verla.
+- ✅🃏 花 huā [xwa˥] · flor · _verbo_ · Como verbo es «gastar»: 花钱 «gastar dinero». · Una planta 艹 que se transforma 化: el capullo se abre en flor. huā, alto y abierto, como el «¡ah!» al verla. · En clase: 我花时间… «dedico tiempo a…»; 花 es gastar tiempo o dinero (花钱).
 - ✅🃏 雨 yǔ [y˧˩˧] · lluvia · _sustantivo_ · Llover es 下雨 «cae la lluvia»: 下雨了 «está lloviendo». · El cielo arriba, la nube y cuatro gotas: lluvia. yǔ baja y rebota, como la gota en el charco.
 - ✅🃏 风 fēng [fɤŋ˥] · viento · _sustantivo_ · Con 大: 今天风很大 «hoy hace mucho viento». Termina en -ng. · Una vela 几 hinchada y, dentro, un aspa 乂 que gira: el viento. fēng sopla alto y sin parar.
 - ✅🃏 星 xīng [ɕiŋ˥] · estrella (también en una valoración: 五星) · _sustantivo_ · Para valorar algo: 五星 «cinco estrellas». 请给我五星！ «¡ponme cinco estrellas!». · El mismo 星 de 星期 «semana» y 星星 «estrellas». · Un sol 日 pequeño que nace 生 shēng por la noche: una estrella. 生 le presta el sonido: xīng, alto como el cielo.
@@ -43,7 +43,8 @@ Casi iguales al oído y con el mismo tono: solo cambia la vocal. En 热, la e os
 - ✅🃏 好冷！ · hǎo lěng · ¡Qué frío!
 - ✅ 今天的月亮很亮。 · jīntiān de yuèliang hěn liàng · Hoy la luna brilla mucho.
 - ✅🃏 你觉得今天热吗？ · nǐ juéde jīntiān rè ma · ¿Te parece que hoy hace calor?
-- ✅🃏 你觉得今天的天气怎么样？我觉得今天的天气很好，不冷不热。 · nǐ juéde jīntiān de tiānqì zěnmeyàng wǒ juéde jīntiān de tiānqì hěn hǎo bù lěng bù rè · —¿Qué te parece el tiempo hoy? —Muy bueno: ni frío ni calor.
+- ✅🃏 你觉得今天的天气怎么样？ · nǐ juéde jīntiān de tiānqì zěnmeyàng · ¿Qué te parece el tiempo hoy?
+- ✅🃏 我觉得今天的天气很好，不冷不热。 · wǒ juéde jīntiān de tiānqì hěn hǎo bù lěng bù rè · Me parece que hoy hace muy buen tiempo: ni frío ni calor.
 - ✅🃏 今天风很大。 · jīntiān fēng hěn dà · Hoy hace mucho viento.
 - ✅ 我们到岛上了！ · wǒmen dào dǎo shàng le · ¡Hemos llegado a la isla!
 - ✅🃏 好热！ · hǎo rè · ¡Qué calor!

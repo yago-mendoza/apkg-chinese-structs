@@ -140,7 +140,9 @@ Tres formas de decir «baño», de más fina a más directa.
 - ✅🃏 快上车！ · kuài shàngchē · ¡Sube, rápido!
 - ✅ 我在家吃饭。 · wǒ zài jiā chīfàn · Como en casa.
 - ✅🃏 你在这里等我。 · nǐ zài zhèlǐ děng wǒ · Espérame aquí.
-- ✅🃏 我们去哪里吃饭？去那里吧。那里太远了，我们在这里吃吧。 · wǒmen qù nǎlǐ chīfàn qù nàlǐ ba nàlǐ tài yuǎn le wǒmen zài zhèlǐ chī ba · —¿Dónde vamos a comer? —Vamos allí. —Allí está demasiado lejos; comamos aquí.
+- ✅ 我们去哪里吃饭？ · wǒmen qù nǎlǐ chīfàn · ¿Dónde vamos a comer?
+- ✅ 去那里吧。 · qù nàlǐ ba · Vamos allí.
+- ✅🃏 那里太远了，我们在这里吃吧。 · nàlǐ tài yuǎn le wǒmen zài zhèlǐ chī ba · Allí está demasiado lejos; comamos aquí.
 - ✅🃏 我在楼下。 · wǒ zài lóu xià · Estoy abajo.
 - ✅🃏 地铁站在哪里？ · dìtiě zhàn zài nǎlǐ · ¿Dónde está la estación de metro?
 - ✅ 我没有汽车。 · wǒ méiyǒu qìchē · No tengo coche.
@@ -163,3 +165,7 @@ Tres formas de decir «baño», de más fina a más directa.
 - ✅🃏 我去一下洗手间。 · wǒ qù yíxià xǐshǒujiān · Voy un momento al baño.
 - ✅ 厕所在哪里？ · cèsuǒ zài nǎlǐ · ¿Dónde está el retrete?
 - ✅ 卫生间在二楼。 · wèishēngjiān zài èr lóu · El baño está en la segunda planta.
+- ✅ 我买了机票。 · wǒ mǎi le jīpiào · He comprado el billete de avión.
+- ✅🃏 我买机票了。 · wǒ mǎi jīpiào le · Ya he comprado el billete de avión.
+- ✅🃏 我想去别的地方。 · wǒ xiǎng qù biéde dìfang · Quiero ir a otro sitio.
+- ✅🃏 你去过哪些国家？ · nǐ qù guo nǎxiē guójiā · ¿Qué países has visitado?

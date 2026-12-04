@@ -790,3 +790,63 @@ entries:
     - {ref: w.bang.great, cue: 'cae: 太棒了'}
     source: {origin: inbox, batch: 020-2026-12-01-quedar-servir-y-matices, file: wa-2026-11-29-0238.md, date: '2026-11-29'}
     comments: []
+  - id: w.wei.hello
+    alike_seen: [w.wei.cl]
+    use: say
+    role: content
+    kind: word
+    hanzi: 喂
+    pinyin: wèi
+    meaning: {es: '¿diga?, ¡oye! (al teléfono, o para llamar a alguien)', en: 'hello? (on the phone); hey!'}
+    source: {origin: class, batch: 021-2026-12-04-quedar-series-y-paneles, file: wa-2026-12-04-0046.md (clase del 4 de diciembre), date: '2026-12-04'}
+    comments:
+    - {by: agent, date: '2026-12-04', kind: sound, private: false, text: 'Al teléfono casi todos dicen wéi, subiendo, como una pregunta: 喂，你好！ Para llamar a alguien, wèi, cortante.'}
+    - {by: agent, date: '2026-12-04', kind: mnemonic, private: false, text: 'Una boca 口 que da de comer 畏: al teléfono, lo primero que sale de la boca. 喂 también es «dar de comer».', aim: shape}
+  - id: e.aiya
+    use: hear
+    role: content
+    kind: expression
+    use_reason: 'interjección: se reconoce al oírla; decirla sale sola'
+    hanzi: 哎呀
+    pinyin: āiyā
+    meaning: {es: '¡ay!, ¡vaya! (sorpresa o fastidio)', en: 'oh no!, oops!'}
+    connection: {kind: sound, with: [牙], text: '牙 (yá) da el sonido a 呀 ya: la boca 口 al lado dice que es una exclamación.'}
+    source: {origin: inbox, batch: 021-2026-12-04-quedar-series-y-paneles, file: wa-2026-12-02-1308.md, date: '2026-12-02'}
+    comments:
+    - {by: agent, date: '2026-12-04', kind: mnemonic, private: false, text: 'Dos bocas 口 que se quejan: āi alto, yā alto. ¡Ay, ay!', aim: shape}
+    - {by: agent, date: '2026-12-04', kind: linguistic, private: false, text: 'Palabra a palabra: 哎 «¡ay!» + 呀, la misma exclamación alargada; 呀 lleva 牙 (yá), que le da el sonido.'}
+  - id: g.agree
+    kind: group
+    basis: set
+    title: 'Decir que sí a una propuesta: 好的, 行, 可以 y 没问题'
+    explanation: 'Los cuatro aceptan; cambia el tono. Para preguntar, cada uno con 吗: 好吗, 行吗, 可以吗.'
+    members:
+      - {ref: e.haode, cue: 'el más neutro: 好的，收到了'}
+      - {ref: w.xing.ok, cue: 'oral y rápido: 行，就这样'}
+      - {ref: w.keyi, cue: 'da permiso: 可以，你去吧'}
+      - {ref: e.meiwenti, cue: 'te ofreces con ganas: 没问题，我来'}
+    source: {origin: inbox, batch: 021-2026-12-04-quedar-series-y-paneles, file: wa-2026-12-04-0046.md, date: '2026-12-04'}
+    comments: []
+  - id: g.must
+    kind: group
+    basis: set
+    title: '应该, 得 y 必须: deber y tener que'
+    explanation: 'De más suave a más fuerte: lo que conviene, lo que toca y lo que no tiene excusa.'
+    members:
+      - {ref: w.yinggai, cue: 'lo que conviene: 你应该多喝水'}
+      - {ref: w.dei, cue: 'oral, toca hacerlo: 我得走了'}
+      - {ref: w.bixu, cue: 'sin excusa: 你必须来'}
+    source: {origin: inbox, batch: 021-2026-12-04-quedar-series-y-paneles, file: wa-2026-12-03-1520.md, date: '2026-12-03'}
+    comments: []
+  - id: w.shoudao
+    use: say
+    role: content
+    kind: word
+    hanzi: 收到
+    pinyin: shōudào
+    meaning: {es: 'recibir (que algo te llegue)', en: 'to receive'}
+    source: {origin: class, batch: 021-2026-12-04-quedar-series-y-paneles, file: wa-2026-12-04-0046.md (clase del 4 de diciembre), date: '2026-12-04'}
+    comments:
+    - {by: agent, date: '2026-12-04', kind: linguistic, private: false, text: '收 «recoger» + 到 «llegar»: lo recoges y te llega. 到 detrás dice que se consiguió, como en 找到 «encontrar» y 看到 «ver».'}
+    - {by: agent, date: '2026-12-04', kind: mnemonic, private: false, text: '收到！ es el «recibido» de los mensajes: alto y plano, luego cae, como un visto.', aim: meaning}
+

@@ -328,7 +328,7 @@ Los dos llevan una cruz: en 这, la X de 文 sobre el camino 辶; en 在, la cru
 - ✅🃏 请关门。 · qǐng guān mén · Cierra la puerta, por favor.
 - ✅🃏 我看一下。 · wǒ kàn yíxià · Déjame ver.
 - ✅🃏 我们等一下吧。 · wǒmen děng yíxià ba · Esperemos un momento.
-- ✅🃏 你怎么了？我饿了。我也饿了，我们去吃饭吧！ · nǐ zěnme le wǒ è le wǒ yě è le wǒmen qù chīfàn ba · —¿Qué te pasa? —Tengo hambre. —Yo también, ¡vamos a comer!
+- ✅🃏 我也饿了，我们去吃饭吧！ · wǒ yě è le wǒmen qù chīfàn ba · Yo también tengo hambre, ¡vamos a comer!
 - ✅ 我今天不能游泳。 · wǒ jīntiān bù néng yóuyǒng · Hoy no puedo nadar.
 - ✅🃏 我明天得工作。 · wǒ míngtiān děi gōngzuò · Mañana tengo que trabajar.
 - ✅🃏 我明天得学习，但是我不想学习。 · wǒ míngtiān děi xuéxí dànshì wǒ bù xiǎng xuéxí · Mañana tengo que estudiar, pero no me apetece.
@@ -360,12 +360,13 @@ Los dos llevan una cruz: en 这, la X de 文 sobre el camino 辶; en 在, la cru
 - ✅🃏 你试一下。 · nǐ shì yíxià · Pruébalo.
 - ✅🃏 我想先洗澡。 · wǒ xiǎng xiān xǐzǎo · Quiero ducharme primero.
 - ✅ 这都是你的错。 · zhè dōu shì nǐ de cuò · Todo esto es culpa tuya.
-- ✅ 门开着。 · mén kāi zhe · La puerta está abierta.
+- ✅🃏 门开着。 · mén kāi zhe · La puerta está abierta.
 - ✅🃏 我身上没有钱。 · wǒ shēnshang méiyǒu qián · No llevo dinero encima.
 - ✅🃏 你在干什么？ · nǐ zài gàn shénme · ¿Qué haces?
 - ✅🃏 别动！ · bié dòng · ¡No te muevas!
 - ✅🃏 我决定了。 · wǒ juédìng le · Ya lo he decidido.
 - ✅ 这个动作很难。 · zhè ge dòngzuò hěn nán · Este movimiento es muy difícil.
-- ✅ 你想说什么？ · nǐ xiǎng shuō shénme · ¿Qué quieres decir?
+- ✅🃏 你想说什么？ · nǐ xiǎng shuō shénme · ¿Qué quieres decir?
 - ✅ 你怎么吃得这么快？ · nǐ zěnme chī de zhème kuài · ¿Cómo es que comes tan rápido?
 - ✅ 我会开车，但是今天不能开车。 · wǒ huì kāichē dànshì jīntiān bù néng kāichē · Sé conducir, pero hoy no puedo conducir.
+- ✅ 我还想去。 · wǒ hái xiǎng qù · Todavía quiero ir (o: también quiero ir).

@@ -154,6 +154,7 @@ entries:
     comments:
       - {by: agent, kind: linguistic, private: false, date: '2026-10-11', text: 'Palabra a palabra: 好 «bien» + 吧 «venga». Aceptas, a veces sin muchas ganas: «bueno, vale». 好的 es un «vale» sin más.'}
       - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, aim: meaning, text: 'Bien 好, venga 吧: «bueno, vale», con un encogimiento de hombros. El 吧 se apaga, sin muchas ganas.'}
+      - {by: agent, date: '2026-12-04', kind: teacher, private: false, text: 'En clase, 好吧 va al principio de la respuesta: «vale, bueno», aceptando a medias: a 我们去吃火锅？ se contesta 好吧，走吧.'}
   - id: g.zai-zhen
     kind: group
     basis: visual
@@ -353,6 +354,7 @@ entries:
     comments:
     - {by: agent, date: '2026-11-24', kind: tip, private: false, text: '除了 cambia de sentido según lo que sigue: con 都 excluye —除了咖啡，我什么都喝 «bebo de todo menos café»—; con 还 añade —除了中文，我还学英语 «además de chino, estudio inglés».'}
     - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, text: '除 «quitar» + 了: quitando esto. 除了咖啡，我什么都喝 «quitando el café, bebo de todo».', aim: meaning}
+    - {by: agent, date: '2026-12-04', kind: tip, private: false, text: '除了 con 还 o 也 suma, «además de»: 除了咖啡，我还喝茶. Con 都 resta, «todos menos»: 除了他，大家都来了.'}
   - id: w.zhi.only
     use: [say]
     use_reason: la lectura y el sonido de 只 ya los cubre 只 zhī (clasificador); este sentido, adverbio, se practica en hueco
@@ -379,3 +381,16 @@ entries:
     comments:
     - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '不过 es un «pero» más suave y de charla que 但是: 不过没事 «pero no pasa nada».'}
     - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, text: '不 «no» + 过 «pasar»: lo dicho vale, pero hasta ahí. Un «pero» que no levanta la voz.', aim: meaning}
+  - id: e.haiyoune
+    use: say
+    role: content
+    kind: expression
+    level: 1
+    level_reason: 'fuera de la lista; 还有 y 呢 son HSK 1'
+    hanzi: 还有呢
+    pinyin: hái yǒu ne
+    meaning: {es: '¿y qué más?', en: 'what else?'}
+    source: {origin: class, batch: 021-2026-12-04-quedar-series-y-paneles, file: wa-2026-12-03-1520.md (curso transcrito), date: '2026-12-03'}
+    comments:
+    - {by: agent, date: '2026-12-04', kind: linguistic, private: false, text: 'Palabra a palabra: 还有 «además hay» + 呢, que devuelve la pregunta: «¿y qué más?». La profesora la usa para que sigas hablando.'}
+    - {by: agent, date: '2026-12-04', kind: mnemonic, private: false, text: '还有 «hay más» y 呢 que tira del hilo: la profesora te pide un poco más.', aim: meaning}

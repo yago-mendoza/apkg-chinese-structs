@@ -305,3 +305,44 @@ entries:
     comments:
       - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, aim: meaning, text: 'Suerte 幸 + dicha 福: la felicidad de una vida que va bien. Xìng cae y fú sube, como un suspiro satisfecho.'}
       - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 'Más hondo que 高兴: 高兴 es estar contento ahora; 幸福, ser feliz con la vida que tienes.'}
+  - id: w.tangjie
+    use: hear
+    role: content
+    kind: word
+    pos: sustantivo
+    pos_reason: 'la lista del HSK no la trae'
+    level: 3
+    level_reason: 'fuera de la lista del HSK; familia cercana que sale en clase'
+    use_reason: 'en clase; en España una sola palabra, «prima»: basta reconocer el lado de la familia'
+    hanzi: 堂姐
+    pinyin: tángjiě
+    meaning: {es: 'prima mayor (hija de un hermano del padre)', en: 'older female cousin (father''s brother''s daughter)'}
+    connection: {kind: sound, with: [常], text: '尚 (shàng) da el sonido a 堂 táng y a 常 cháng: los dos acaban en -ang.'}
+    source: {origin: class, batch: 021-2026-12-04-quedar-series-y-paneles, file: wa-2026-12-04-0046.md (clase del 4 de diciembre), date: '2026-12-04'}
+    comments:
+    - {by: agent, date: '2026-12-04', kind: mnemonic, private: false, text: '堂 es la sala de la casa del padre: los primos 堂 llevan el mismo apellido que tú.', aim: meaning}
+  - id: w.biaojie
+    use: hear
+    role: content
+    kind: word
+    pos: sustantivo
+    pos_reason: 'la lista del HSK no la trae'
+    level: 3
+    level_reason: 'fuera de la lista del HSK; familia cercana que sale en clase'
+    use_reason: 'en clase; en España una sola palabra, «prima»: basta reconocer el lado de la familia'
+    hanzi: 表姐
+    pinyin: biǎojiě
+    meaning: {es: 'prima mayor (por parte de madre, o de una tía paterna)', en: 'older female cousin (other side)'}
+    source: {origin: class, batch: 021-2026-12-04-quedar-series-y-paneles, file: wa-2026-12-04-0046.md (clase del 4 de diciembre), date: '2026-12-04'}
+    comments:
+    - {by: agent, date: '2026-12-04', kind: mnemonic, private: false, text: '表 es «de fuera»: los primos 表 son los de otro apellido, los de la familia de tu madre.', aim: meaning}
+  - id: g.cousins
+    kind: group
+    basis: set
+    title: '堂姐 y 表姐: la prima según el lado'
+    explanation: 'El español dice «prima» a las dos; el chino separa el lado de la familia.'
+    members:
+      - {ref: w.tangjie, cue: '堂: misma familia y apellido que el padre'}
+      - {ref: w.biaojie, cue: '表: la familia de la madre'}
+    source: {origin: class, batch: 021-2026-12-04-quedar-series-y-paneles, file: wa-2026-12-04-0046.md (clase del 4 de diciembre), date: '2026-12-04'}
+    comments: []

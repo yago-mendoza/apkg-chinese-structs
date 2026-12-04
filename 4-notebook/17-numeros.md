@@ -219,12 +219,14 @@ Suenan igual, con el mismo tono. 五 es el número; 午 «mediodía» solo sale 
 - ✅ 他来过两次。 · tā lái guo liǎng cì · Ha venido dos veces.
 - ✅ 这本书我看了两遍。 · zhè běn shū wǒ kàn le liǎng biàn · Este libro lo he leído dos veces, entero.
 - ✅🃏 我有时间。 · wǒ yǒu shíjiān · Tengo tiempo.
-- ✅🃏 五十三，二十二，七十二，九十九，十八，四十一。 · wǔ shí sān èr shí èr qī shí èr jiǔ shí jiǔ shí bā sì shí yī · 53, 22, 72, 99, 18, 41.
-- ✅🃏 一百零五，三百二十，九百九十九，两百，六百零八。 · yì bǎi líng wǔ sān bǎi èr shí jiǔ bǎi jiǔ shí jiǔ liǎng bǎi liù bǎi líng bā · 105, 320, 999, 200, 608.
-- ✅🃏 两千零二十六，一万零五，三千五百，十一，十亿。 · liǎng qiān líng èr shí liù yí wàn líng wǔ sān qiān wǔ bǎi shí yī shí yì · 2026, 10.005, 3500, 11, mil millones.
+- ✅🃏 四十一。 · sì shí yī · 41
+- ✅🃏 六百零八。 · liù bǎi líng bā · 608
+- ✅🃏 一万零五。 · yí wàn líng wǔ · 10 005
+- ✅🃏 两千零二十六。 · liǎng qiān líng èr shí liù · 2026 (una cantidad; el año se dice cifra a cifra)
+- ✅🃏 三点五。 · sān diǎn wǔ · 3,5
+- ✅🃏 零点八。 · líng diǎn bā · 0,8
+- ✅🃏 二零零八年。 · èr líng líng bā nián · El año 2008.
 - ✅🃏 幺三八，零二幺五，六九四三。 · yāo sān bā líng èr yāo wǔ liù jiǔ sì sān · 138 0215 6943 (un número de teléfono).
-- ✅🃏 三点五，零点八，十二点三。 · sān diǎn wǔ líng diǎn bā shí èr diǎn sān · 3,5; 0,8; 12,3.
-- ✅🃏 一九八八年，二零二六年，二零零八年。 · yī jiǔ bā bā nián èr líng èr liù nián èr líng líng bā nián · 1988, 2026, 2008.
 - ✅🃏 你明天能来吗？ · nǐ míngtiān néng lái ma · ¿Puedes venir mañana?
 - ✅🃏 他二十岁，他很年轻。 · tā èr shí suì tā hěn niánqīng · Tiene veinte años; es muy joven.
 - ✅🃏 我三十二岁。 · wǒ sān shí èr suì · Tengo treinta y dos años.

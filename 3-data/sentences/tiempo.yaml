@@ -1473,3 +1473,88 @@ sentences:
     - {text: 。}
     translation: {es: 'Hoy tengo que dormirme antes, sin falta.', en: Today I really must go to bed earlier.}
     source: {origin: inbox, batch: 020-2026-12-01-quedar-servir-y-matices, file: wa-2026-11-30-0433.md, date: '2026-11-30'}
+  - id: s.mingtian-wo-xiang-zai-qu-jianshenfang
+    use: say
+    kind: example
+    useful: true
+    useful_reason: 'se dice tal cual al hacer planes'
+    segments:
+      - {text: 明天, ref: w.mingtian, pinyin: míngtiān}
+      - {text: 我, ref: w.wo, pinyin: wǒ}
+      - {text: 想, ref: w.xiang, pinyin: xiǎng}
+      - {text: 再, ref: w.zai.again, pinyin: zài}
+      - {text: 去, ref: w.qu, pinyin: qù}
+      - {text: 健身房, ref: w.jianshenfang, pinyin: jiànshēnfáng}
+      - {text: 。}
+    translation: {es: 'Mañana quiero volver al gimnasio.', en: 'Tomorrow I want to go to the gym again.'}
+    source: {origin: inbox, batch: 021-2026-12-04-quedar-series-y-paneles, file: wa-2026-12-02-1308.md, date: '2026-12-02'}
+  - id: s.xingqiwu-wo-you-bu-neng-lai-shangke-le
+    use: say
+    kind: example
+    useful: true
+    useful_reason: 'mensaje tal cual a la profesora'
+    segments:
+      - {text: 星期, ref: w.xingqi, pinyin: xīngqī}
+      - {text: 五, ref: w.num.wu, pinyin: wǔ}
+      - {text: 我, ref: w.wo, pinyin: wǒ}
+      - {text: 又, ref: w.you.repeat, pinyin: yòu}
+      - {text: 不, ref: w.bu, pinyin: bù}
+      - {text: 能, ref: w.neng, pinyin: néng}
+      - {text: 来, ref: w.lai, pinyin: lái}
+      - {text: 上课, ref: w.shangke, pinyin: shàngkè}
+      - {text: 了, ref: w.le, pinyin: le}
+      - {text: 。}
+    translation: {es: 'El viernes tampoco podré venir a clase.', en: 'On Friday I won''t be able to come to class again.'}
+    source: {origin: inbox, batch: 021-2026-12-04-quedar-series-y-paneles, file: wa-2026-12-02-1308.md, date: '2026-12-02'}
+  - id: s.ni-shi-ji-dian-chusheng-de
+    use: say
+    kind: example
+    segments:
+      - {text: 你, ref: w.ni, pinyin: nǐ}
+      - {text: 是, ref: w.shi, pinyin: shì}
+      - {text: 几, ref: w.ji, pinyin: jǐ}
+      - {text: 点, ref: w.dian.oclock, pinyin: diǎn}
+      - {text: 出生, ref: w.chusheng, pinyin: chūshēng}
+      - {text: 的, ref: w.de, pinyin: de}
+      - {text: ？}
+    translation: {es: '¿A qué hora naciste?', en: 'What time were you born?'}
+    source: {origin: inbox, batch: 021-2026-12-04-quedar-series-y-paneles, file: wa-2026-12-04-0046.md, date: '2026-12-04'}
+  - id: s.wo-zai-deng-ni
+    use: say
+    kind: example
+    useful: true
+    useful_reason: 'mensaje tal cual al llegar antes'
+    segments:
+      - {text: 我, ref: w.wo, pinyin: wǒ}
+      - {text: 在, ref: w.zai.progressive, pinyin: zài}
+      - {text: 等, ref: w.deng, pinyin: děng}
+      - {text: 你, ref: w.ni, pinyin: nǐ}
+      - {text: 。}
+    translation: {es: 'Te estoy esperando.', en: 'I''m waiting for you.'}
+    source: {origin: inbox, batch: 021-2026-12-04-quedar-series-y-paneles, file: wa-2026-12-04-0046.md, date: '2026-12-04'}
+  - id: s.zhege-zhoumo-you-shenme-jihua
+    use: say
+    kind: formula
+    segments:
+      - {text: 这, ref: w.zhe, pinyin: zhè}
+      - {text: 个, ref: w.ge, pinyin: ge}
+      - {text: 周末, ref: w.zhoumo, pinyin: zhōumò}
+      - {text: 有, ref: w.you.have, pinyin: yǒu}
+      - {text: 什么, ref: w.shenme, pinyin: shénme}
+      - {text: 计划, ref: w.jihua, pinyin: jìhuà}
+      - {text: ？}
+    translation: {es: '¿Qué planes tienes este fin de semana?', en: 'What are your plans this weekend?'}
+    source: {origin: class, batch: 021-2026-12-04-quedar-series-y-paneles, file: wa-2026-12-03-1520.md (curso transcrito), date: '2026-12-03'}
+  - id: s.zhege-zhoumo-you-anpai-ma
+    use: hear
+    kind: example
+    segments:
+      - {text: 这, ref: w.zhe, pinyin: zhè}
+      - {text: 个, ref: w.ge, pinyin: ge}
+      - {text: 周末, ref: w.zhoumo, pinyin: zhōumò}
+      - {text: 有, ref: w.you.have, pinyin: yǒu}
+      - {text: 安排, ref: w.anpai, pinyin: ānpái}
+      - {text: 吗, ref: w.ma, pinyin: ma}
+      - {text: ？}
+    translation: {es: '¿Tienes algo este fin de semana?', en: 'Do you have plans this weekend?'}
+    source: {origin: class, batch: 021-2026-12-04-quedar-series-y-paneles, file: wa-2026-12-03-1520.md (curso transcrito), date: '2026-12-03'}

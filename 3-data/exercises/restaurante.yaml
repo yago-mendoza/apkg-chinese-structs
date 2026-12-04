@@ -801,6 +801,7 @@ exercises:
     comments:
       - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '辣 es un adjetivo y va sin 是.'}
       - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '吗 al final: ¿esto pica?'}
+      - {by: agent, date: '2026-12-04', kind: tip, private: false, text: 'Cuatro piezas y nada más: 这个 «esto» + 辣 «pica» + 吗. Sin 是 ni 很: con 吗 detrás, el adjetivo va solo.'}
   - id: x.produce.hai-yao-biede-ma
     added: 2026-11-11
     lang: es
@@ -1509,4 +1510,26 @@ exercises:
     skills: [reading, discrimination]
     prompt: {text: '¿Cuál es pán, «plato de (clasificador: 一盘饺子)»?'}
     answer: {hanzi: 盘, pinyin: pán, meaning: 'plato de (clasificador: 一盘饺子)'}
+    comments: []
+  - id: x.listen.qing-gei-wo-yi-bei-shui
+    added: 2026-12-04
+    lang: es
+    type: listen
+    sentence: s.qing-gei-wo-yi-bei-shui
+    targets: [s.qing-gei-wo-yi-bei-shui]
+    context: [w.qing, w.gei.to, w.wo, w.num.yi, w.bei.cl, w.shui]
+    skills: [listening, comprehension]
+    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
+    answer: {meaning: 'Un vaso de agua, por favor.'}
+    comments: []
+  - id: x.produce.qing-gei-wo-yi-bei-shui
+    added: 2026-12-04
+    lang: es
+    type: produce
+    sentence: s.qing-gei-wo-yi-bei-shui
+    targets: [s.qing-gei-wo-yi-bei-shui]
+    context: [w.qing, w.gei.to, w.wo, w.num.yi, w.bei.cl, w.shui]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Deme un vaso de agua, por favor.» (con 给)'}
+    answer: {meaning: 'Deme un vaso de agua, por favor.'}
     comments: []

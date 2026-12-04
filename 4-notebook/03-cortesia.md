@@ -59,6 +59,9 @@
 - ✅🃏 对吧 duì ba [tweɪ˥˩ pa] · ¿verdad?, ¿a que sí? (al final de la frase) · _expresión_ · Palabra a palabra: 对 «correcto» + 吧 «¿no?»: lo dices tú y esperas un sí. · 对吧 es el «¿verdad?» del final de la frase, cuando esperas un sí.
 - ✅🃏 对啊 duì a [tweɪ˥˩ a] · ¡claro!, ¡ya ves! (dando la razón con ganas) · _expresión_ · Palabra a palabra: 对 «correcto» + 啊, que pone las ganas: «¡que sí!». · 啊 abre la boca: es el «¡ya te digo!» con que das la razón.
 - ✅🃏 棒 bàng [pɑŋ˥˩] · ¡genial!, muy bueno (太棒了) · _adjetivo_ · 棒 es un palo firme: algo sólido, de fiar, ¡genial! Suena casi como 帮 «ayudar», pero cae. · Se oye sobre todo en 太棒了！ «¡genial!» y 你真棒 «¡eres genial!».
+- ✅🃏 喂 wèi [weɪ˥˩] · ¿diga?, ¡oye! (al teléfono, o para llamar a alguien) · _verbo_ · Al teléfono casi todos dicen wéi, subiendo, como una pregunta: 喂，你好！ Para llamar a alguien, wèi, cortante. · Una boca 口 que da de comer 畏: al teléfono, lo primero que sale de la boca. 喂 también es «dar de comer».
+- ✅🃏 哎呀 āiyā [aɪ˥ ja˥] · ¡ay!, ¡vaya! (sorpresa o fastidio) · _expresión_ · Dos bocas 口 que se quejan: āi alto, yā alto. ¡Ay, ay! · Palabra a palabra: 哎 «¡ay!» + 呀, la misma exclamación alargada; 呀 lleva 牙 (yá), que le da el sonido.
+- ✅🃏 收到 shōudào [ʂoʊ˥ tɑʊ˥˩] · recibir (que algo te llegue) · _verbo_ · 收 «recoger» + 到 «llegar»: lo recoges y te llega. 到 detrás dice que se consiguió, como en 找到 «encontrar» y 看到 «ver». · 收到！ es el «recibido» de los mensajes: alto y plano, luego cae, como un visto.
 
 ## Formas de decir que sí
 
@@ -111,6 +114,23 @@ bāng y bàng: el tono separa «ayudar» de «¡genial!».
 - 帮 bāng · alto y plano: 我帮你
 - 棒 bàng · cae: 太棒了
 
+## Decir que sí a una propuesta: 好的, 行, 可以 y 没问题
+
+Los cuatro aceptan; cambia el tono. Para preguntar, cada uno con 吗: 好吗, 行吗, 可以吗.
+
+- 好的 hǎo de · el más neutro: 好的，收到了
+- 行 xíng · oral y rápido: 行，就这样
+- 可以 kěyǐ · da permiso: 可以，你去吧
+- 没问题 méi wèntí · te ofreces con ganas: 没问题，我来
+
+## 应该, 得 y 必须: deber y tener que
+
+De más suave a más fuerte: lo que conviene, lo que toca y lo que no tiene excusa.
+
+- 应该 yīnggāi · lo que conviene: 你应该多喝水
+- 得 děi · oral, toca hacerlo: 我得走了
+- 必须 bìxū · sin excusa: 你必须来
+
 ## Frases
 
 - ✅🃏 好的，谢谢！ · hǎo de xièxie · Vale, ¡gracias!
@@ -118,8 +138,6 @@ bāng y bàng: el tono separa «ayudar» de «¡genial!».
 - ✅🃏 嗯，谢谢！ · èn xièxie · Sí, gracias.
 - ✅🃏 不好意思，我来晚了。 · bù hǎoyìsi wǒ lái wǎn le · Perdona, he llegado tarde.
 - ✅🃏 对不起，我错了。 · duìbuqǐ wǒ cuò le · Lo siento, me he equivocado.
-- ✅🃏 对不起！没关系。 · duìbuqǐ méi guānxi · —¡Perdón! —No pasa nada.
-- ✅🃏 谢谢！不客气。 · xièxie bú kèqi · —¡Gracias! —De nada.
 - ✅🃏 太谢谢你了！ · tài xièxie nǐ le · ¡Muchísimas gracias!
 - ✅🃏 你可以帮我吗？ · nǐ kěyǐ bāng wǒ ma · ¿Me puedes ayudar?
 - ✅🃏 谢谢你的帮助。 · xièxie nǐ de bāngzhù · Gracias por tu ayuda.
@@ -132,7 +150,7 @@ bāng y bàng: el tono separa «ayudar» de «¡genial!».
 - ✅🃏 谁来帮帮我？ · shéi lái bāng bang wǒ · ¿Quién me echa una mano?
 - ✅🃏 都对了！ · dōu duì le · ¡Está todo bien!
 - ✅🃏 你需要帮助吗？ · nǐ xūyào bāngzhù ma · ¿Necesitas ayuda?
-- ✅🃏 谁来帮帮我？我来！你等一下。 · shéi lái bāng bang wǒ wǒ lái nǐ děng yíxià · —¿Quién me echa una mano? —¡Yo! Espera un momento.
+- ✅🃏 我来！你等一下。 · wǒ lái nǐ děng yíxià · ¡Yo! Espera un momento.
 - ✅🃏 请稍等。 · qǐng shāo děng · Espere un momento, por favor.
 - ✅🃏 你要小心。 · nǐ yào xiǎoxīn · Tienes que tener cuidado.
 - ✅🃏 请问，你需要什么帮助？ · qǐngwèn nǐ xūyào shénme bāngzhù · Disculpe, ¿qué ayuda necesita?
@@ -155,7 +173,7 @@ bāng y bàng: el tono separa «ayudar» de «¡genial!».
 - ✅🃏 你好漂亮！ · nǐ hǎo piàoliang · ¡Qué guapa estás!
 - ✅🃏 你真漂亮！ · nǐ zhēn piàoliang · ¡Qué guapa eres!
 - ✅🃏 我爱你。 · wǒ ài nǐ · Te quiero.
-- ✅🃏 可以吗？可以。 · kěyǐ ma kěyǐ · ¿Se puede? —Sí, se puede.
+- ✅🃏 可以吗？ · kěyǐ ma · ¿Se puede?
 - ✅🃏 我也喜欢。 · wǒ yě xǐhuan · A mí también me gusta.
 - ✅🃏 我错了。 · wǒ cuò le · Me he equivocado.
 - ✅🃏 你进来吧。 · nǐ jìn lái ba · Pasa, entra.
@@ -180,9 +198,11 @@ bāng y bàng: el tono separa «ayudar» de «¡genial!».
 - ✅🃏 我来帮你。 · wǒ lái bāng nǐ · Deja, que te ayudo.
 - ✅🃏 我自己来。 · wǒ zìjǐ lái · Ya lo hago yo solo (no hace falta que me ayudes).
 - ✅🃏 你好，我找人。 · nǐ hǎo wǒ zhǎo rén · Hola, busco a una persona.
-- ✅🃏 你好，我找人。他叫什么名字？他叫大卫。请稍等，他住在四二六房间。 · nǐ hǎo wǒ zhǎo rén tā jiào shénme míngzi tā jiào Dàwèi qǐng shāoděng tā zhù zài sì èr liù fángjiān · —Hola, busco a una persona. —¿Cómo se llama? —Se llama David. —Un momento: está en la habitación 426.
+- ✅🃏 他叫什么名字？ · tā jiào shénme míngzi · ¿Cómo se llama?
+- ✅🃏 他叫大卫。 · tā jiào Dàwèi · Se llama David.
+- ✅🃏 请稍等，他住在四二六房间。 · qǐng shāoděng tā zhù zài sì èr liù fángjiān · Un momento: está en la habitación 426.
 - ✅🃏 (你)要我帮你吗？ · nǐ yào wǒ bāng nǐ ma · ¿Quieres que te ayude?
-- ✅🃏 你想让我帮你吗？ · nǐ xiǎng ràng wǒ bāng nǐ ma · ¿Quieres que te ayude?
+- ✅🃏 你想让我帮你吗？ · nǐ xiǎng ràng wǒ bāng nǐ ma · ¿Te gustaría que te ayudara?
 - ✅🃏 我帮你吧。 · wǒ bāng nǐ ba · Te ayudo.
 - ✅🃏 请稍等，我去拿。 · qǐng shāo děng wǒ qù ná · Espere un momento, voy a buscarlo.
 - ✅ 等一下吧，他马上来。 · děng yíxià ba tā mǎshàng lái · Esperemos un poco: ya viene.
@@ -209,3 +229,8 @@ bāng y bàng: el tono separa «ayudar» de «¡genial!».
 - ✅ 对啊，太冷了！ · duì a tài lěng le · ¡Ya ves, qué frío hace!
 - ✅ 我可以喝酒，但是我不应该喝。 · wǒ kěyǐ hē jiǔ dànshì wǒ bù yīnggāi hē · Puedo beber alcohol (me dejan), pero no debería.
 - ✅ 我知道怎么游泳，但是我不会游泳。 · wǒ zhīdao zěnme yóuyǒng dànshì wǒ bú huì yóuyǒng · Sé cómo se nada, pero no sé nadar.
+- ✅🃏 喂，你好！ · wèi nǐ hǎo · ¿Diga? Hola.
+- ✅🃏 好的，收到了，我看一下。 · hǎo de shōudào le wǒ kàn yīxià · Vale, recibido; lo miro.
+- ✅🃏 我需要帮助。 · wǒ xūyào bāngzhù · Necesito ayuda.
+- ✅🃏 你做饭太有水平了！ · nǐ zuò fàn tài yǒu shuǐpíng le · ¡Qué nivel cocinando!
+- ✅🃏 好吧，走吧！ · hǎo ba zǒu ba · Vale, vamos.

@@ -377,3 +377,96 @@ exercises:
     comments:
     - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '平时 son «los días normales»: se opone a hoy o a una ocasión.'}
     - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '一般 es la regla general; de adjetivo, «normalito»: 这个饭店很一般.'}
+  - id: x.dictation.henshao
+    added: 2026-12-04
+    lang: es
+    type: listen
+    targets: [e.henshao]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: hen3 shao3, hanzi: 很少, pinyin: hěn shǎo, meaning: 'pocas veces, casi nunca'}
+    comments: []
+  - id: x.produce.henshao
+    added: 2026-12-04
+    lang: es
+    type: produce
+    targets: [e.henshao]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «pocas veces, casi nunca»? Escribe el pinyin.'}
+    answer: {typed: hen3 shao3, hanzi: 很少, pinyin: hěn shǎo, meaning: 'pocas veces, casi nunca'}
+    comments: []
+  - id: x.read.henshao
+    added: 2026-12-04
+    lang: es
+    type: read
+    targets: [e.henshao]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 很少}
+    answer: {hanzi: 很少, pinyin: hěn shǎo, meaning: 'pocas veces, casi nunca'}
+    comments: []
+  - id: x.tones.henshao
+    added: 2026-12-04
+    lang: es
+    type: tones
+    targets: [e.henshao]
+    skills: [tones, pinyin]
+    refs: [p.third-tone-sandhi]
+    prompt: {text: 'Escribe el tono de cada sílaba (1–4, 5 = neutro).', hanzi: 很少, pinyin: hen shao}
+    answer: {typed: '33', hanzi: 很少, pinyin: hěn shǎo, meaning: 'pocas veces, casi nunca'}
+    comments: []
+  - id: x.produce.wo-henshao-hejiu
+    added: 2026-12-04
+    lang: es
+    type: produce
+    sentence: s.wo-henshao-hejiu
+    targets: [s.wo-henshao-hejiu]
+    context: [w.wo, e.henshao, w.he.drink, w.jiu.alcohol]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Casi nunca bebo alcohol.»'}
+    answer: {meaning: Casi nunca bebo alcohol.}
+    comments: []
+  - id: x.produce.hejiu-de-shihou-wo-yiban-he-pijiu
+    added: 2026-12-04
+    lang: es
+    type: produce
+    sentence: s.hejiu-de-shihou-wo-yiban-he-pijiu
+    targets: [s.hejiu-de-shihou-wo-yiban-he-pijiu]
+    context: [w.he.drink, w.jiu.alcohol, w.de, w.shihou, w.wo, w.yiban.ordinary, w.pijiu]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Cuando bebo, (normalmente) bebo cerveza.»'}
+    answer: {meaning: 'Cuando bebo, (normalmente) bebo cerveza.'}
+    comments: []
+  - id: x.produce.pingshi-wo-he-shui
+    added: 2026-12-04
+    lang: es
+    type: produce
+    sentence: s.pingshi-wo-he-shui
+    targets: [s.pingshi-wo-he-shui]
+    context: [w.pingshi, w.wo, w.he.drink, w.shui]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Normalmente bebo agua.»'}
+    answer: {meaning: Normalmente bebo agua.}
+    comments:
+    - {by: agent, date: '2026-12-04', kind: tip, private: false, text: '很少 «casi nunca», 一般 «por lo general» y 平时 «en el día a día»: 平时 suele ir al principio y contrasta con una ocasión especial.'}
+  - id: x.listen.wo-jingchang-zuofan
+    added: 2026-12-04
+    lang: es
+    type: listen
+    sentence: s.wo-jingchang-zuofan
+    targets: [s.wo-jingchang-zuofan]
+    context: [w.wo, w.jingchang, w.zuofan]
+    skills: [listening, comprehension]
+    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
+    answer: {meaning: Cocino a menudo.}
+    comments: []
+  - id: x.produce.wo-jingchang-zuofan
+    added: 2026-12-04
+    lang: es
+    type: produce
+    sentence: s.wo-jingchang-zuofan
+    targets: [s.wo-jingchang-zuofan]
+    context: [w.wo, w.jingchang, w.zuofan]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Cocino a menudo.»'}
+    answer: {meaning: Cocino a menudo.}
+    comments: []

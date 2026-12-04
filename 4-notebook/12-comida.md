@@ -55,6 +55,7 @@
 - ✅🃏 好喝 hǎohē [xɑʊ˧˩˧ xɤ˥] · rico (de beber), que sabe bien · _adjetivo_ · 好喝 es «rico» para lo que se bebe (好 «bien» + 喝 «beber»): 这个茶很好喝. Para lo que se come, 好吃. · 好 «bueno» + 喝 «beber»: bueno de beber. Lo de comer es 好吃.
 - ✅🃏 酒 jiǔ [tɕjoʊ˧˩˧] · alcohol, bebida alcohólica · _sustantivo_ · 酒 es cualquier bebida con alcohol. 喝酒 «beber alcohol», 啤酒 «cerveza». En un bar: 你喝酒吗？ «¿bebes (alcohol)?». · 氵 es el agua; al lado, 酉 parece un vaso de cóctel con su sombrillita: 酒, alcohol.
 - ✅🃏 包子 bāozi [pɑʊ˥ tsɯ] · bollo relleno al vapor · _sustantivo_ · 包 «envolver» + 子: la masa que envuelve el relleno.
+- ✅🃏 羊肉 yángròu [jɑŋ˧˥ ʐoʊ˥˩] · cordero (carne) · _sustantivo_ · Como 牛肉 y 猪肉: el animal y luego 肉 «carne». 羊 es oveja o cabra. · El 羊 tiene cuernos arriba, dos 丷: la oveja. Yáng sube como un balido, y ròu cae en el plato.
 
 ## 喝 hē y 和 hé
 
@@ -133,14 +134,17 @@ Se parecen en la cruz central con trazos a los lados. 来 lleva encima un trazo 
 - ✅🃏 我要一杯水。 · wǒ yào yì bēi shuǐ · Quiero un vaso de agua.
 - ✅ 我喜欢茶，我想喝一杯。 · wǒ xǐhuan chá wǒ xiǎng hē yì bēi · Me gusta el té: me apetece una taza.
 - ✅🃏 我请客！ · wǒ qǐngkè · ¡Invito yo!
-- ✅🃏 你怎么了？我还没吃饭。走吧，我们去吃饭！ · nǐ zěnme le wǒ hái méi chīfàn zǒu ba wǒmen qù chīfàn · —¿Qué te pasa? —Todavía no he comido. —Venga, ¡vamos a comer!
+- ✅ 你怎么了？ · nǐ zěnme le · ¿Qué te pasa?
+- ✅🃏 走吧，我们去吃饭！ · zǒu ba wǒmen qù chīfàn · Venga, ¡vamos a comer!
 - ✅ 我喜欢喝茶。 · wǒ xǐhuan hē chá · Me gusta el té.
 - ✅🃏 我渴了。 · wǒ kě le · Tengo sed.
 - ✅ 我太渴了！ · wǒ tài kě le · ¡Me muero de sed!
 - ✅🃏 我饿了。 · wǒ è le · Tengo hambre.
 - ✅🃏 我不吃了。 · wǒ bù chī le · Ya no como más.
 - ✅🃏 我也想吃那个。 · wǒ yě xiǎng chī nà ge · Yo también quiero comer eso.
-- ✅🃏 你要水吗？不要，谢谢。没问题，因为我也没有水！ · nǐ yào shuǐ ma bú yào xièxie méi wèntí yīnwèi wǒ yě méiyǒu shuǐ · —¿Quieres agua? —No, gracias. —Sin problema, ¡porque yo tampoco tengo agua!
+- ✅ 你要水吗？ · nǐ yào shuǐ ma · ¿Quieres agua?
+- ✅ 不要，谢谢。 · bú yào xièxie · No, gracias.
+- ✅🃏 没问题，因为我也没有水！ · méi wèntí yīnwèi wǒ yě méiyǒu shuǐ · Sin problema, ¡porque yo tampoco tengo agua!
 - ✅🃏 我喜欢吃汉堡。 · wǒ xǐhuan chī hànbǎo · Me gustan las hamburguesas.
 - ✅🃏 我想吃汉堡。 · wǒ xiǎng chī hànbǎo · Me apetece una hamburguesa.
 - ✅🃏 我要一个汉堡。 · wǒ yào yí ge hànbǎo · Quiero una hamburguesa.
@@ -164,3 +168,7 @@ Se parecen en la cruz central con trazos a los lados. 来 lleva encima un trazo 
 - ✅🃏 这个茶很好喝。 · zhè ge chá hěn hǎohē · Este té está muy rico.
 - ✅🃏 我不喝酒。 · wǒ bù hē jiǔ · No bebo alcohol.
 - ✅ 我要一个包子。 · wǒ yào yí ge bāozi · Quiero un bollo relleno.
+- ✅ 除了咖啡，我还喝茶。 · chúle kāfēi wǒ hái hē chá · Además de café, también bebo té.
+- ✅🃏 这是我自己做的。 · zhè shì wǒ zìjǐ zuò de · Lo he hecho yo mismo.
+- ✅🃏 我更喜欢羊肉。 · wǒ gèng xǐhuan yángròu · Prefiero el cordero.
+- ✅🃏 我喜欢面条，因为很方便。 · wǒ xǐhuan miàntiáo yīnwèi hěn fāngbiàn · Me gustan los fideos porque son prácticos.

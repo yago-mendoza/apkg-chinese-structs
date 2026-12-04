@@ -2617,6 +2617,7 @@ exercises:
     - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 要 + persona + verbo es querer que otro lo haga (你要我帮你吗).}
     - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 'Con 想 hace falta 让: 你想让我帮你吗？ «¿te gustaría que te ayudara?».'}
     - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 'Sin persona, la acción es tuya: 我想去 «quiero ir»; 我要你去 «quiero que vayas».'}
+    - {by: agent, date: '2026-12-04', kind: tip, private: false, text: 'Palabra a palabra, sin «que»: ¿quieres 要 · yo 我 · ayudarte 帮你 · 吗? El chino junta las dos frases.'}
   - id: x.listen.ni-xiang-rang-wo-bang-ni-ma
     added: 2026-10-31
     lang: es
@@ -3549,3 +3550,167 @@ exercises:
     prompt: {text: 'Dilo en chino, en voz alta: «Tienes que tener cuidado.»'}
     answer: {meaning: Tienes que tener cuidado.}
     comments: []
+  - id: x.dictation.wei.hello
+    added: 2026-12-04
+    lang: es
+    type: listen
+    targets: [w.wei.hello]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: wei4, hanzi: 喂, pinyin: wèi, meaning: '¿diga?, ¡oye! (al teléfono, o para llamar a alguien)'}
+    comments: []
+  - id: x.produce.wei.hello
+    added: 2026-12-04
+    lang: es
+    type: produce
+    targets: [w.wei.hello]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «¿diga?, ¡oye! (al teléfono, o para llamar a alguien)»? Escribe el pinyin.'}
+    answer: {typed: wei4, hanzi: 喂, pinyin: wèi, meaning: '¿diga?, ¡oye! (al teléfono, o para llamar a alguien)'}
+    comments: []
+  - id: x.read.wei.hello
+    added: 2026-12-04
+    lang: es
+    type: read
+    targets: [w.wei.hello]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 喂}
+    answer: {hanzi: 喂, pinyin: wèi, meaning: '¿diga?, ¡oye! (al teléfono, o para llamar a alguien)'}
+    comments: []
+  - id: x.dictation.aiya
+    added: 2026-12-04
+    lang: es
+    type: listen
+    targets: [e.aiya]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: ai1 ya1, hanzi: 哎呀, pinyin: āiyā, meaning: '¡ay!, ¡vaya! (sorpresa o fastidio)'}
+    comments: []
+  - id: x.read.aiya
+    added: 2026-12-04
+    lang: es
+    type: read
+    targets: [e.aiya]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 哎呀}
+    answer: {hanzi: 哎呀, pinyin: āiyā, meaning: '¡ay!, ¡vaya! (sorpresa o fastidio)'}
+    comments: []
+  - id: x.produce.wei-ni-hao
+    added: 2026-12-04
+    lang: es
+    type: produce
+    sentence: s.wei-ni-hao
+    targets: [s.wei-ni-hao]
+    context: [w.wei.hello, e.nihao]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «¿Diga? Hola.»'}
+    answer: {meaning: '¿Diga? Hola.'}
+    comments: []
+  - id: x.listen.hao-de-shoudao-le-wo-kan-yixia
+    added: 2026-12-04
+    lang: es
+    type: listen
+    sentence: s.hao-de-shoudao-le-wo-kan-yixia
+    targets: [s.hao-de-shoudao-le-wo-kan-yixia]
+    context: [e.haode, w.shoudao, w.le, w.wo, w.kan, w.yixia]
+    skills: [listening, comprehension]
+    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
+    answer: {meaning: 'Vale, recibido; lo miro.'}
+    comments:
+    - {by: agent, date: '2026-12-04', kind: tip, private: false, text: 'Así contesta la profesora un mensaje: 好的 acepta, 收到了 «me ha llegado» y 我看一下 «le echo un vistazo». 一下 suaviza: un momento, sin compromiso.'}
+  - id: x.produce.hao-de-shoudao-le-wo-kan-yixia
+    added: 2026-12-04
+    lang: es
+    type: produce
+    sentence: s.hao-de-shoudao-le-wo-kan-yixia
+    targets: [s.hao-de-shoudao-le-wo-kan-yixia]
+    context: [e.haode, w.shoudao, w.le, w.wo, w.kan, w.yixia]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Vale, recibido; lo miro.»'}
+    answer: {meaning: 'Vale, recibido; lo miro.'}
+    comments:
+    - {by: agent, date: '2026-12-04', kind: tip, private: false, text: 'Así contesta la profesora un mensaje: 好的 acepta, 收到了 «me ha llegado» y 我看一下 «le echo un vistazo». 一下 suaviza: un momento, sin compromiso.'}
+  - id: x.produce.wo-xuyao-bangzhu
+    added: 2026-12-04
+    lang: es
+    type: produce
+    sentence: s.wo-xuyao-bangzhu
+    targets: [s.wo-xuyao-bangzhu]
+    context: [w.wo, w.xuyao, w.bangzhu]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Necesito ayuda.»'}
+    answer: {meaning: Necesito ayuda.}
+    comments: []
+  - id: x.dictation.shoudao
+    added: 2026-12-04
+    lang: es
+    type: listen
+    targets: [w.shoudao]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: shou1 dao4, hanzi: 收到, pinyin: shōudào, meaning: recibir (que algo te llegue)}
+    comments: []
+  - id: x.produce.shoudao
+    added: 2026-12-04
+    lang: es
+    type: produce
+    targets: [w.shoudao]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «recibir (que algo te llegue)»? Escribe el pinyin.'}
+    answer: {typed: shou1 dao4, hanzi: 收到, pinyin: shōudào, meaning: recibir (que algo te llegue)}
+    comments: []
+  - id: x.read.shoudao
+    added: 2026-12-04
+    lang: es
+    type: read
+    targets: [w.shoudao]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 收到}
+    answer: {hanzi: 收到, pinyin: shōudào, meaning: recibir (que algo te llegue)}
+    comments: []
+  - id: x.listen.ni-zuofan-tai-you-shuiping-le
+    added: 2026-12-04
+    lang: es
+    type: listen
+    sentence: s.ni-zuofan-tai-you-shuiping-le
+    targets: [s.ni-zuofan-tai-you-shuiping-le]
+    context: [w.ni, w.zuofan, w.tai, w.you.have, w.shuiping, w.le]
+    skills: [listening, comprehension]
+    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
+    answer: {meaning: ¡Qué nivel cocinando!}
+    comments: []
+  - id: x.produce.ni-zuofan-tai-you-shuiping-le
+    added: 2026-12-04
+    lang: es
+    type: produce
+    sentence: s.ni-zuofan-tai-you-shuiping-le
+    targets: [s.ni-zuofan-tai-you-shuiping-le]
+    context: [w.ni, w.zuofan, w.tai, w.you.have, w.shuiping, w.le]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «¡Qué nivel cocinando!»'}
+    answer: {meaning: ¡Qué nivel cocinando!}
+    comments:
+    - {by: agent, date: '2026-12-04', kind: tip, private: false, text: '太有水平了 va al final, detrás de lo que elogias: 你做饭太有水平了, nunca 太有水平了你做饭. Lo mismo con 太厉害了: 你拍照太厉害了.'}
+  - id: x.listen.hao-ba-zou-ba
+    added: 2026-12-04
+    lang: es
+    type: listen
+    sentence: s.hao-ba-zou-ba
+    targets: [s.hao-ba-zou-ba]
+    context: [e.haoba, w.zou, w.ba.particle]
+    skills: [listening, comprehension]
+    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
+    answer: {meaning: 'Vale, vamos.'}
+    comments: []
+  - id: x.produce.hao-ba-zou-ba
+    added: 2026-12-04
+    lang: es
+    type: produce
+    sentence: s.hao-ba-zou-ba
+    targets: [s.hao-ba-zou-ba]
+    context: [e.haoba, w.zou, w.ba.particle]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Vale, vamos.»'}
+    answer: {meaning: 'Vale, vamos.'}
+    comments:
+    - {by: agent, date: '2026-12-04', kind: tip, private: false, text: '好吧 va al principio: acepta, a veces a medias («vale, bueno»), y luego viene lo que propones.'}

@@ -400,6 +400,7 @@ entries:
     comments:
       - {by: agent, kind: linguistic, private: false, date: '2026-10-11', text: 'Palabra a palabra: 小 «pequeño» + 时 «tiempo». Lo que dura: 一个小时 «una hora», con 个. Para decir qué hora es, 点: 三点.'}
       - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, aim: meaning, text: '小 «pequeño» + 时 «tiempo»: el trozo pequeño de tiempo con que se reparte el día, la hora.'}
+      - {by: agent, date: '2026-12-04', kind: tip, private: false, text: 'La hora del reloj es 点 (几点？ 三点); 小时 es cuánto dura algo (两个小时). Por eso «¿a qué hora naciste?» lleva 点: 你是几点出生的.'}
   - id: w.xianzai
     use: say
     role: content
@@ -781,3 +782,61 @@ entries:
     comments:
     - {by: agent, date: '2026-11-24', kind: tip, private: false, text: '空 tiene dos lecturas: kòng es «tiempo libre» —你有空吗？ «¿tienes un rato?»— y kōng es «vacío» —这个房间是空的 «esta habitación está vacía»—. Para quedar, 有空 (kòng).'}
     - {by: yago, date: '2026-11-30', kind: mnemonic, private: false, text_en: "A cave 穴 on top and, below, 工 \"work\": free time is the time you spend in your cave, on your own things.", text: 'Una cueva 穴 arriba y, debajo, 工 «trabajo»: el rato libre es el que pasas en tu cueva, con lo tuyo.', aim: shape, original: 'kòng - tiempo libre /// mnemotecnia : es como una cueva h debajo se trabaja.'}
+  - id: e.youkong
+    use: say
+    role: content
+    kind: expression
+    level: 2
+    level_reason: 'fuera de la lista; 有 es HSK 1 y 空 HSK 2, de charla diaria'
+    hanzi: 有空
+    pinyin: yǒu kòng
+    meaning: {es: 'tener tiempo libre', en: 'to be free, to have time'}
+    source: {origin: inbox, batch: 021-2026-12-04-quedar-series-y-paneles, file: wa-2026-12-04-0046.md, date: '2026-12-04'}
+    comments:
+    - {by: agent, date: '2026-12-04', kind: linguistic, private: false, text: 'Palabra a palabra: 有 «tener» + 空 «hueco» (kòng, cuarto tono). 你明天有空吗？ «¿mañana tienes tiempo?». Delante de 再 + verbo: 有空再聊 «hablamos cuando tengas un rato».'}
+    - {by: agent, date: '2026-12-04', kind: mnemonic, private: false, text: 'Tener un hueco 空 en la agenda. Kòng cae, como algo que se vacía.', aim: meaning}
+  - id: g.days-relative
+    kind: group
+    basis: set
+    title: '昨天, 今天 y 明天'
+    explanation: 'Los tres llevan 天 «día»; cambia la primera pieza.'
+    members:
+      - {ref: w.zuotian, cue: '昨: el de antes'}
+      - {ref: w.jintian, cue: '今: el de ahora'}
+      - {ref: w.mingtian, cue: '明: el de la luz que viene'}
+    source: {origin: inbox, batch: 021-2026-12-04-quedar-series-y-paneles, file: wa-2026-12-04-0046.md, date: '2026-12-04'}
+    comments: []
+  - id: g.hours
+    kind: group
+    basis: set
+    title: '点, 小时 y 分钟'
+    explanation: 'La hora del reloj frente a cuánto dura algo.'
+    members:
+      - {ref: w.dian.oclock, cue: 'la hora: 三点, 几点'}
+      - {ref: w.xiaoshi, cue: 'cuánto dura: 两个小时'}
+      - {ref: w.fenzhong, cue: 'minutos que dura: 十分钟'}
+    source: {origin: inbox, batch: 021-2026-12-04-quedar-series-y-paneles, file: wa-2026-12-04-0046.md, date: '2026-12-04'}
+    comments: []
+  - id: w.jihua
+    use: say
+    role: content
+    kind: word
+    hanzi: 计划
+    pinyin: jìhuà
+    meaning: {es: 'plan; planear', en: 'plan; to plan'}
+    source: {origin: class, batch: 021-2026-12-04-quedar-series-y-paneles, file: wa-2026-12-03-1520.md (curso transcrito), date: '2026-12-03'}
+    comments:
+    - {by: agent, date: '2026-12-04', kind: linguistic, private: false, text: '有什么计划？ «¿qué planes tienes?». En la charla también se oye 安排, o se pregunta sin más qué haces el fin de semana.'}
+    - {by: agent, date: '2026-12-04', kind: mnemonic, private: false, text: '计 «contar, calcular» con palabras 讠 + 划 «trazar» con un cuchillo 刂: calcular y trazar, hacer un plan.', aim: shape}
+    - {by: agent, date: '2026-12-04', kind: character, private: false, text: '计 es contar con palabras 讠 hasta diez 十; el mismo 十 está en 汁 (zhī) de 果汁, allí por el sonido.'}
+  - id: w.anpai
+    use: hear
+    role: content
+    kind: word
+    use_reason: 'en clase, en la pregunta 这个周末有安排吗; basta reconocerla, para decir ya tienes 计划'
+    hanzi: 安排
+    pinyin: ānpái
+    meaning: {es: 'plan, lo que tienes organizado; organizar', en: 'arrangement; to arrange'}
+    source: {origin: class, batch: 021-2026-12-04-quedar-series-y-paneles, file: wa-2026-12-03-1520.md (curso transcrito), date: '2026-12-03'}
+    comments:
+    - {by: agent, date: '2026-12-04', kind: mnemonic, private: false, text: 'Poner en paz 安 las cosas en fila 排: organizarlas. Ān plano y pái sube.', aim: meaning}

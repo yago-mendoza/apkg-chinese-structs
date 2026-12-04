@@ -2673,3 +2673,151 @@ exercises:
     prompt: {text: 'Dilo en chino, en voz alta: «¿Adónde vas a mediodía?»'}
     answer: {meaning: '¿Adónde vas a mediodía?'}
     comments: []
+  - id: x.dictation.youkong
+    added: 2026-12-04
+    lang: es
+    type: listen
+    targets: [e.youkong]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: you3 kong4, hanzi: 有空, pinyin: yǒu kòng, meaning: tener tiempo libre}
+    comments: []
+  - id: x.produce.youkong
+    added: 2026-12-04
+    lang: es
+    type: produce
+    targets: [e.youkong]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «tener tiempo libre»? Escribe el pinyin.'}
+    answer: {typed: you3 kong4, hanzi: 有空, pinyin: yǒu kòng, meaning: tener tiempo libre}
+    comments: []
+  - id: x.read.youkong
+    added: 2026-12-04
+    lang: es
+    type: read
+    targets: [e.youkong]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 有空}
+    answer: {hanzi: 有空, pinyin: yǒu kòng, meaning: tener tiempo libre}
+    comments: []
+  - id: x.produce.mingtian-wo-xiang-zai-qu-jianshenfang
+    added: 2026-12-04
+    lang: es
+    type: produce
+    sentence: s.mingtian-wo-xiang-zai-qu-jianshenfang
+    targets: [s.mingtian-wo-xiang-zai-qu-jianshenfang]
+    context: [w.mingtian, w.wo, w.xiang, w.zai.again, w.qu, w.jianshenfang]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Mañana quiero volver al gimnasio.»'}
+    answer: {meaning: Mañana quiero volver al gimnasio.}
+    comments: []
+  - id: x.produce.xingqiwu-wo-you-bu-neng-lai-shangke-le
+    added: 2026-12-04
+    lang: es
+    type: produce
+    sentence: s.xingqiwu-wo-you-bu-neng-lai-shangke-le
+    targets: [s.xingqiwu-wo-you-bu-neng-lai-shangke-le]
+    context: [w.xingqi, w.num.wu, w.wo, w.you.repeat, w.bu, w.neng, w.lai, w.shangke, w.le]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «El viernes tampoco podré venir a clase.»'}
+    answer: {meaning: El viernes tampoco podré venir a clase.}
+    comments: []
+  - id: x.produce.wo-zai-deng-ni
+    added: 2026-12-04
+    lang: es
+    type: produce
+    sentence: s.wo-zai-deng-ni
+    targets: [s.wo-zai-deng-ni]
+    context: [w.wo, w.zai.progressive, w.deng, w.ni]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Te estoy esperando.»'}
+    answer: {meaning: Te estoy esperando.}
+    comments: []
+  - id: x.nuance.kanle-kanwanle
+    added: '2026-12-04'
+    lang: es
+    type: nuance
+    targets: [w.wan.finish]
+    context: [w.kan, w.le]
+    skills: [comprehension, discrimination]
+    prompt: {text: '我看了这本书 y 我看完这本书了: ¿lo has terminado?'}
+    answer: {short: '看了: lo leíste, sin decir si entero. 看完了: lo terminaste.', meaning: '完 detrás del verbo dice que la acción llegó al final: 吃完, 做完, 看完. Sin 完, 了 solo dice que la acción se hizo.'}
+    comments: []
+  - id: x.dictation.jihua
+    added: 2026-12-04
+    lang: es
+    type: listen
+    targets: [w.jihua]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: ji4 hua4, hanzi: 计划, pinyin: jìhuà, meaning: plan; planear}
+    comments: []
+  - id: x.produce.jihua
+    added: 2026-12-04
+    lang: es
+    type: produce
+    targets: [w.jihua]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «plan; planear»? Escribe el pinyin.'}
+    answer: {typed: ji4 hua4, hanzi: 计划, pinyin: jìhuà, meaning: plan; planear}
+    comments: []
+  - id: x.read.jihua
+    added: 2026-12-04
+    lang: es
+    type: read
+    targets: [w.jihua]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 计划}
+    answer: {hanzi: 计划, pinyin: jìhuà, meaning: plan; planear}
+    comments: []
+  - id: x.dictation.anpai
+    added: 2026-12-04
+    lang: es
+    type: listen
+    targets: [w.anpai]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: an1 pai2, hanzi: 安排, pinyin: ānpái, meaning: 'plan, lo que tienes organizado; organizar'}
+    comments: []
+  - id: x.read.anpai
+    added: 2026-12-04
+    lang: es
+    type: read
+    targets: [w.anpai]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 安排}
+    answer: {hanzi: 安排, pinyin: ānpái, meaning: 'plan, lo que tienes organizado; organizar'}
+    comments: []
+  - id: x.listen.zhege-zhoumo-you-shenme-jihua
+    added: 2026-12-04
+    lang: es
+    type: listen
+    sentence: s.zhege-zhoumo-you-shenme-jihua
+    targets: [s.zhege-zhoumo-you-shenme-jihua]
+    context: [w.zhe, w.ge, w.zhoumo, w.you.have, w.shenme, w.jihua]
+    skills: [listening, comprehension]
+    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
+    answer: {meaning: '¿Qué planes tienes este fin de semana?'}
+    comments: []
+  - id: x.produce.zhege-zhoumo-you-shenme-jihua
+    added: 2026-12-04
+    lang: es
+    type: produce
+    sentence: s.zhege-zhoumo-you-shenme-jihua
+    targets: [s.zhege-zhoumo-you-shenme-jihua]
+    context: [w.zhe, w.ge, w.zhoumo, w.you.have, w.shenme, w.jihua]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «¿Qué planes tienes este fin de semana?»'}
+    answer: {meaning: '¿Qué planes tienes este fin de semana?'}
+    comments: []
+  - id: x.listen.zhege-zhoumo-you-anpai-ma
+    added: 2026-12-04
+    lang: es
+    type: listen
+    sentence: s.zhege-zhoumo-you-anpai-ma
+    targets: [s.zhege-zhoumo-you-anpai-ma]
+    context: [w.zhe, w.ge, w.zhoumo, w.you.have, w.anpai, w.ma]
+    skills: [listening, comprehension]
+    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
+    answer: {meaning: '¿Tienes algo este fin de semana?'}
+    comments: []

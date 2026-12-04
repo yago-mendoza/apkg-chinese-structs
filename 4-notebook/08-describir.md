@@ -34,7 +34,7 @@
 - ✅🃏 有趣 yǒuqù [joʊ˧˩˧ tɕʰy˥˩] · interesante, divertido · _adjetivo_ · Palabra a palabra: 有 «tener» + 趣 «gracia». · En clase: 那本书真有趣！ «¡qué interesante es ese libro!». · 趣: sales corriendo 走 a coger 取 algo que te interesa muchísimo. · 有趣 y 有意思 son «interesante». 有意思 es más coloquial y vale para todo: 这个人很有意思. 有趣 destaca lo entretenido o curioso.
 - ✅🃏 有意思 yǒuyìsi [joʊ˧˩˧ i˥˩ sɯ] · interesante · _expresión_ · Palabra a palabra: 有 «tener» + 意思 «sentido»: «que tiene gracia». Es lo más corriente al hablar: 中文很有意思. · Tener 有 sentido 意思: algo con sustancia, que engancha.
 - ✅🃏 特别 tèbié [tʰɤ˥˩ pjɛ˧˥] · especialmente, muy · _adverbio_ · Delante de un adjetivo es más fuerte que 很: 今天特别冷 «hoy hace muchísimo frío». · Un buey en el templo 特 y algo aparte 别: no es uno cualquiera, es especial.
-- ✅🃏 多 duō [twɔ˥] · mucho, muchos · _adjetivo_ · Delante de una medida pregunta cuánto: 多大 «qué edad, qué tamaño», 多少 «cuánto». · Dos lunas 夕 apiladas: muchas noches. Duō, alto y plano, como una lista que no se acaba.
+- ✅🃏 多 duō [twɔ˥] · mucho, muchos · _adjetivo_ · Delante de una medida pregunta cuánto: 多大 «qué edad, qué tamaño», 多少 «cuánto». · Dos lunas 夕 apiladas: muchas noches. Duō, alto y plano, como una lista que no se acaba. · Detrás de un número, 多 es «y pico»: 二十多岁 «veintitantos años», 三十多岁.
 - ✅🃏 真的 zhēnde [ʈʂən˥ tɤ] · de verdad, en serio · _adverbio_ · 真 delante de un adjetivo es «qué…»: 真好. 真的 es «de verdad»: 我真的知道 «de verdad que lo sé»; 真的？, con tono de pregunta, ya es «¿en serio?». · 真 «verdadero» + 的: «lo verdadero». 真的？ con la voz que sube: «¿en serio?».
 - ✅🃏 快 kuài [kʰwaɪ˥˩] · rápido; pronto · _adjetivo_ · 他跑得很快 «corre muy rápido». Con 了, «ya casi»: 快八点了 «son casi las ocho». Lo contrario es 慢 màn. · 忄 es el corazón, que late tan rápido que tienes que decidir 夬 ya. Es inventada: 夬 da el sonido, como en 块.
 - ✅🃏 跑 pǎo [pʰɑʊ˧˩˧] · correr · _verbo_ · 他跑得很快 «corre muy rápido». 足 a la izquierda es «pie». · Pies 足 que corren con la bolsa 包 a cuestas; la voz baja y sube, pǎo, como cada zancada.
@@ -61,6 +61,9 @@
 - ✅🃏 有的 yǒude [joʊ˧˩˧ tɤ] · algunos, unos (… otros) · _pronombre_ · Casi siempre de dos en dos: 有的人喜欢茶，有的人喜欢咖啡 «a unos les gusta el té y a otros el café». · Los que tienen 有 algo 的: algunos sí y otros no.
 - ✅🃏 重 zhòng [ʈʂʊŋ˥˩] · pesado · _adjetivo_ · El mismo 重 de 重要 «importante»: lo que pesa. · Alguien que carga un saco atado: pesado. La voz cae con el peso, zhòng.
 - ✅🃏 有用 yǒuyòng [joʊ˧˩˧ jʊŋ˥˩] · útil; servir (de algo) · _adjetivo_ · 有 «tener» + 用 «uso»: que tiene uso. Suena casi como 游泳 «nadar», con los tonos al revés. · Negado, 没有用 «no sirve de nada»: 是没有用的 «es inútil».
+- ✅🃏 视力 shìlì [ʂɨ˥˩ li˥˩] · vista (la capacidad de ver) · _sustantivo_ · 视 «mirar» + 力 «fuerza»: la fuerza de los ojos.
+- ✅🃏 适合 shìhé [ʂɨ˥˩ xɤ˧˥] · sentar bien, ir bien a (algo o alguien) · _verbo_ · 适合 es un verbo y lleva a quién le va: 这件衣服适合你 «esta ropa te queda bien». Con el orden al revés, 合适, es un adjetivo y no lleva objeto: 这件衣服很合适. · 适合 empieza por 适, como el verbo empieza la acción: va delante de lo que le sienta bien (适合你).
+- ✅🃏 合适 héshì [xɤ˧˥ ʂɨ˥˩] · adecuado, que va bien · _adjetivo_ · 合适 es un adjetivo: va con 很 y termina la frase (很合适, 不合适). Para decir a quién le va, el verbo 适合: 适合你. · 合 encaja la tapa en la caja: lo que encaja es adecuado. Héshì sube y cae, como la tapa que encaja.
 
 ## 大, 太 y 天
 
@@ -179,6 +182,14 @@ Riman en -eng; uno sube el grado, el otro es poder.
 - 更 gèng · delante de un adjetivo, sube el grado: 更好, 更多
 - 能 néng · delante de un verbo: 我能去, 你能说慢一点吗？
 
+## 好, 更好 y 最好
+
+El grado sube con una palabra delante del adjetivo, sin cambiarlo.
+
+- 好 hǎo · el grado de base: 很好
+- 更 gèng · 更 delante: 更好, frente a otro
+- 最 zuì · 最 delante: 最好, frente a todos
+
 ## Frases
 
 - ✅🃏 他很高。 · tā hěn gāo · Él es alto.
@@ -224,7 +235,7 @@ Riman en -eng; uno sube el grado, el otro es poder.
 - ✅ 我真的很喜欢。 · wǒ zhēnde hěn xǐhuan · De verdad que me gusta mucho.
 - ✅🃏 她看起来很年轻。 · tā kànqǐlai hěn niánqīng · Parece muy joven.
 - ✅🃏 她很漂亮，你觉得呢？ · tā hěn piàoliang nǐ juéde ne · Es muy guapa, ¿no te parece?
-- ✅🃏 这件衣服真好看！你说得对。 · zhè jiàn yīfu zhēn hǎokàn nǐ shuō de duì · —¡Qué bonita es esta prenda! —Tienes razón.
+- ✅🃏 这件衣服真好看！ · zhè jiàn yīfu zhēn hǎokàn · ¡Qué bonita es esta prenda!
 - ✅🃏 我觉得这本书真有趣。 · wǒ juéde zhè běn shū zhēn yǒuqù · Este libro me parece muy interesante.
 - ✅🃏 她很漂亮，大家都喜欢她。 · tā hěn piàoliang dàjiā dōu xǐhuan tā · Es muy guapa y cae bien a todos.
 - ✅🃏 他很高，他喜欢打篮球。 · tā hěn gāo tā xǐhuan dǎ lánqiú · Es alto y le gusta jugar al baloncesto.
@@ -252,7 +263,7 @@ Riman en -eng; uno sube el grado, el otro es poder.
 - ✅ 这个电脑很老了。 · zhè ge diànnǎo hěn lǎo le · Este ordenador ya es muy viejo.
 - ✅ 你家远吗？ · nǐ jiā yuǎn ma · ¿Tu casa está lejos?
 - ✅🃏 我的手机坏了。 · wǒ de shǒujī huài le · Se me ha roto el móvil.
-- ✅🃏 你觉得这个怎么样？我觉得不错。我也觉得不错，我们买吧！ · nǐ juéde zhè ge zěnmeyàng wǒ juéde búcuò wǒ yě juéde búcuò wǒmen mǎi ba · —¿Qué te parece este? —Me parece bien. —A mí también, ¡nos lo llevamos!
+- ✅🃏 我也觉得不错，我们买吧！ · wǒ yě juéde búcuò wǒmen mǎi ba · A mí también me parece bien, ¡nos lo llevamos!
 - ✅ 今天我不累。 · jīntiān wǒ bù lèi · Hoy no estoy cansado.
 - ✅🃏 我是一个很忙的人。 · wǒ shì yí ge hěn máng de rén · Soy una persona muy ocupada.
 - ✅🃏 他是一个可以帮你的人。 · tā shì yí ge kěyǐ bāng nǐ de rén · Es alguien que puede ayudarte.
@@ -286,3 +297,6 @@ Riman en -eng; uno sube el grado, el otro es poder.
 - ✅ 我一般不看电视。 · wǒ yìbān bú kàn diànshì · Por norma no veo la tele.
 - ✅ 我一般早上喝茶。 · wǒ yìbān zǎoshang hē chá · Por lo general tomo té por la mañana.
 - ✅ 这个饭店很一般。 · zhè ge fàndiàn hěn yìbān · Este restaurante es normalito.
+- ✅🃏 我最近真的很忙。 · wǒ zuìjìn zhēnde hěn máng · Últimamente estoy muy ocupado, de verdad.
+- ✅🃏 你真忙！ · nǐ zhēn máng · ¡Qué ocupado estás!
+- ✅🃏 跟大家一样。 · gēn dàjiā yíyàng · Como todo el mundo.

@@ -1076,8 +1076,10 @@ sentences:
     translation: {en: This is all your fault., es: Todo esto es culpa tuya.}
     source: {origin: review, batch: 016-2026-11-06-improvisar-y-la-clase-del-6, file: review-015-2026-10-31-volver-a-casa-y-para-entender.md, date: '2026-11-06'}
   - id: s.men-kai-zhe
-    use: hear
+    use: say
     kind: example
+    useful: true
+    useful_reason: 'se dice tal cual al ver la puerta abierta'
     segments:
       - {pinyin: mén, ref: w.men, text: 门}
       - {pinyin: kāi, ref: w.kai, text: 开}
@@ -1190,3 +1192,14 @@ sentences:
     - {text: 。}
     translation: {es: 'Sé conducir, pero hoy no puedo conducir.', en: 'I can drive, but I can''t drive today.'}
     source: {origin: inbox, batch: 020-2026-12-01-quedar-servir-y-matices, file: wa-2026-11-25-0013.md, date: '2026-11-25'}
+  - id: s.wo-hai-xiang-qu
+    use: say
+    kind: example
+    segments:
+      - {text: 我, ref: w.wo, pinyin: wǒ}
+      - {text: 还, ref: w.hai.still, pinyin: hái}
+      - {text: 想, ref: w.xiang, pinyin: xiǎng}
+      - {text: 去, ref: w.qu, pinyin: qù}
+      - {text: 。}
+    translation: {es: 'Todavía quiero ir (o: también quiero ir).', en: 'I still want to go (or: I want to go too).'}
+    source: {origin: inbox, batch: 021-2026-12-04-quedar-series-y-paneles, file: wa-2026-12-04-0046.md, date: '2026-12-04'}
