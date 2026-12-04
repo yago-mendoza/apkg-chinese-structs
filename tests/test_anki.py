@@ -2214,3 +2214,56 @@ class OneTurnPerCard(unittest.TestCase):
             self.assertIn("listen", anki.required_cards(s, {}, eby={e["id"]: e for e in entries}), xid)
         self.assertEqual(anki.sentence_text(sby["s.ni-yi-ge-ren-qu-haishi-gen-pengyou"]), "你一个人去，还是跟朋友一起去？")
         self.assertEqual(anki.sentence_text(sby["s.wo-gen-pengyou-yiqi-qu"]), "我跟朋友一起去。")
+
+
+class PinyinInPanels(unittest.TestCase):
+    """2026-12-04 (`pinyin-in-panels`, `useful-say`, `series-panels`): todo hanzi de un panel lleva su pinyin; un
+    ejemplo útil se practica para decir; una serie larga no sale en ningún reverso."""
+
+    @classmethod
+    def setUpClass(cls):
+        cls.entries, cls.sentences, cls.exercises = anki.load()
+        cls.eby = {e["id"]: e for e in cls.entries}
+        cls.sby = {s["id"]: s for s in cls.sentences}
+
+    def pin(self, text, **kw):
+        return anki.annotate_pinyin(text, self.eby, self.sby, **kw)
+
+    def test_a_spanish_word_after_a_hanzi_is_not_its_pinyin(self):
+        out = self.pin("约 es quedar; 约 está aquí.")
+        self.assertIn("约 (yuē) es quedar", out)
+        self.assertEqual(out.count("(yuē)"), 1)          # una vez por trozo: lo repetido ya se leyó
+
+    def test_pinyin_already_there_is_not_repeated(self):
+        self.assertEqual(self.pin("吗 ma va al final."), "吗 ma va al final.")
+        self.assertEqual(self.pin("得 děi es deber."), "得 děi es deber.")
+        self.assertEqual(self.pin("你好 (nǐ hǎo) ya."), "你好 (nǐ hǎo) ya.")
+
+    def test_words_of_the_deck_read_as_words_and_the_card_fixes_polyphones(self):
+        self.assertIn("约朋友吃饭 (yuē péngyou chīfàn)", self.pin("约朋友吃饭 es quedar para comer."))
+        self.assertIn("我得走了 (wǒ děi zǒu le)", self.pin("我得走了", prefer={"得": "děi"}))
+        self.assertEqual(self.pin("上 «antes» + 午", known="上午"), "上 «antes» + 午")
+        self.assertEqual(self.pin("氵 es agua."), "氵 es agua.")     # un radical suelto se queda como está
+
+    def test_every_panel_of_a_card_carries_pinyin(self):
+        ex = next(x for x in self.exercises if x["id"] == "x.read.yue")
+        eby = dict(self.eby)
+        eby["w.yue"] = dict(eby["w.yue"], comments=[{"by": "agent", "kind": "usage", "private": False,
+                                                     "text": "约 es quedar: 约朋友吃饭 «quedar para comer»."}])
+        notes = anki.card_fields(ex, eby, self.sby, anki.load_manifest(), set())["notes"]
+        plain = re.sub(r"<[^>]+>", "", notes)
+        self.assertIn("约朋友吃饭 (yuē péngyou chīfàn)", plain)
+
+    def test_a_useful_example_is_said_unless_someone_else_says_it(self):
+        s = {"id": "s.t", "kind": "example", "useful": True, "useful_reason": "sirve", "use": "hear"}
+        self.assertTrue(anki.useful_hear_only(s))
+        self.assertFalse(anki.useful_hear_only(dict(s, use="say")))
+        self.assertFalse(anki.useful_hear_only(dict(s, use_reason="lo dice el camarero")))
+        self.assertFalse([x["id"] for x in self.sentences if anki.useful_hear_only(x)])
+
+    def test_a_long_series_is_split_or_kept_for_the_notebook(self):
+        g = {"id": "g.t", "kind": "group", "basis": "set", "members": [{"ref": f"w.{i}"} for i in range(5)]}
+        self.assertEqual(anki.oversized_sets([g]), [g])
+        self.assertEqual(anki.oversized_sets([dict(g, accept_long="la lista entera, para el cuaderno")]), [])
+        self.assertEqual(anki.oversized_sets([dict(g, members=g["members"][:4])]), [])
+        self.assertEqual(anki.oversized_sets(self.entries), [])

@@ -748,6 +748,24 @@
    "answer": "YAGO, 2026-12-04: los minidiálogos de pregunta y respuesta, partidos (docs/decisions.md)"
   },
   {
+   "id": "useful-say",
+   "group": "sentences",
+   "title": "Lo útil, también para decir",
+   "explain": "Un ejemplo útil que dirías tú se practica también de español a chino; solo se queda para oír si lo dice otro (el camarero, un precio), con su motivo.",
+   "type": "toggle",
+   "default": true,
+   "value": true,
+   "promptFragment": {
+    "true": "Un ejemplo con `useful: true` que dirías tú lleva `use: say` y gana su tarjeta de español a chino. Se queda en `hear` solo si lo dice otro (el camarero, un precio, una hora que te dan), con `use_reason`.",
+    "false": "Un ejemplo útil gana las tarjetas de su `use`, sea cual sea."
+   },
+   "enforcedBy": "`useful_hear_only` en `check` (aviso; `use_reason` con motivo)",
+   "deterministic": true,
+   "step": "3, 7",
+   "rule": "goal «Cómo se practican las frases» (tarjetas para las fórmulas)",
+   "answer": "YAGO, 2026-12-03 y 04, en los apuntes del lote 021 (docs/decisions.md)"
+  },
+  {
    "id": "pasted-lists",
    "group": "sentences",
    "title": "Listas de frases pegadas de un asistente",
@@ -1287,6 +1305,42 @@
    "deterministic": true,
    "step": "10",
    "rule": "design «Tarjetas» (colores por tono)"
+  },
+  {
+   "id": "pinyin-in-panels",
+   "group": "back",
+   "title": "Pinyin en los paneles",
+   "explain": "Todo hanzi de un panel lleva su pinyin detrás, también en los ejemplos, las piezas y las explicaciones; una vez por panel, y no donde ya se ve.",
+   "type": "toggle",
+   "default": true,
+   "value": true,
+   "promptFragment": {
+    "true": "Todo hanzi de un panel lleva su pinyin con tildes detrás, «约 (yuē)»: lo pone `card_fields` al montar la tarjeta, con la lectura de las entradas de la tarjeta para los polífonos. Al redactar un comentario no hace falta escribirlo; si se escribe, se respeta.",
+    "false": "Los paneles muestran el texto tal como se escribió."
+   },
+   "enforcedBy": "`annotate_pinyin` en `card_fields` (todos los paneles); prueba en `tests/`",
+   "deterministic": true,
+   "step": "7",
+   "rule": "goal «Cómo se practican las frases» (el reverso); design «Tarjetas» (pinyin en los paneles)",
+   "answer": "YAGO, 2026-12-04, en los apuntes del lote 021 (docs/decisions.md)"
+  },
+  {
+   "id": "series-panels",
+   "group": "back",
+   "title": "Series pequeñas en los paneles",
+   "explain": "El agente crea, sin esperar a que se confundan, series pequeñas (hasta 4) de lo que va junto: 好, 更好, 最好; ayer, hoy, mañana; siempre, a veces, nunca. Salen como panel en la tarjeta de cada miembro.",
+   "type": "toggle",
+   "default": true,
+   "value": true,
+   "promptFragment": {
+    "true": "En cuanto el mazo tiene dos miembros de una serie de significado, el agente crea su grupo `set` de hasta `GROUP_ROWS_MAX` miembros, con su pista, para que salga en el reverso de cada uno. Una lista más larga se parte en series pequeñas; entera, solo para el cuaderno, con `accept_long`.",
+    "false": "Los grupos se crean cuando el que aprende ya conoce un miembro o los ha confundido."
+   },
+   "enforcedBy": "`oversized_sets` en `check` (aviso; `accept_long` con motivo); elegir las series, criterio",
+   "deterministic": false,
+   "step": "5, 7",
+   "rule": "design «Datos» (grupos)",
+   "answer": "YAGO, 2026-12-04, en los apuntes del lote 021 (docs/decisions.md)"
   },
   {
    "id": "provenance-mark",

@@ -89,10 +89,12 @@ sentences:
     translation: {es: Volveré., en: I'll be back.}
     source: {origin: inbox, batch: 009-2026-10-10-situaciones-huecos-y-contrastes, file: review-008-2026-10-08-pedir-ayuda-lugares-y-finales.md, date: '2026-10-09'}
   - id: s.wo-kaiche-qu
-    use: hear
+    use: say
     kind: example
     useful: true
     useful_reason: 'Es la respuesta tal cual a «¿cómo vas?».'
+    listen: true
+    listen_reason: 'ya tenía su tarjeta de oír; se queda junto a la nueva de decir (useful-say)'
     segments:
       - {text: 我, ref: w.wo, pinyin: wǒ}
       - {text: 开车, ref: w.kaiche, pinyin: kāichē}
@@ -113,6 +115,7 @@ sentences:
     source: {origin: inbox, batch: 009-2026-10-10-situaciones-huecos-y-contrastes, file: review-008-2026-10-08-pedir-ayuda-lugares-y-finales.md, date: '2026-10-09'}
   - id: s.ta-chuqu-le
     use: hear
+    use_reason: 'te lo dicen cuando buscas a alguien'
     kind: example
     useful: true
     useful_reason: 'Es lo que te dicen tal cual cuando buscas a alguien que no está.'

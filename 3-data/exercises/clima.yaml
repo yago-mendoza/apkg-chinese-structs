@@ -712,3 +712,25 @@ exercises:
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: '¿Qué te parece el tiempo hoy?'}
     comments: []
+  - id: x.produce.xiayu-le
+    added: 2026-12-04
+    lang: es
+    type: produce
+    sentence: s.xiayu-le
+    targets: [s.xiayu-le]
+    context: [w.xiayu, w.le]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Se ha puesto a llover.»'}
+    answer: {meaning: Se ha puesto a llover.}
+    comments: []
+  - id: x.produce.yao-xiayu-le
+    added: 2026-12-04
+    lang: es
+    type: produce
+    sentence: s.yao-xiayu-le
+    targets: [s.yao-xiayu-le]
+    context: [w.yao, w.xiayu, w.le]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Va a llover.»'}
+    answer: {meaning: Va a llover.}
+    comments: []

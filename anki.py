@@ -916,6 +916,19 @@ def plain_example(sentence):
     return sentence.get("kind") == "example" and sentence.get("useful") is not True
 
 
+def useful_hear_only(s):
+    """Un ejemplo útil que no se practica para decir y no dice por qué (`useful-say`)."""
+    return (s.get("kind") == "example" and s.get("useful") is True and "say" not in use_modalities(s)
+            and not s.get("use_reason"))
+
+
+def oversized_sets(entries):
+    """Series (`basis: set`) de más de GROUP_ROWS_MAX miembros: no salen en el reverso de ninguna tarjeta de sus
+    miembros (`series-panels`); se parten en series pequeñas que sí salen."""
+    return [g for g in entries if g.get("kind") == "group" and g.get("basis") == "set"
+            and len(g.get("members", [])) > GROUP_ROWS_MAX and not g.get("accept_long")]
+
+
 def required_cards(item, groups_of, tone_picks=frozenset(), eby=None):
     """Tarjetas que exige una entrada o frase según su `use`, su tipo y su rol. `tone_picks`: las palabras elegidas
     para cubrir las parejas de tonos (tone_pair_picks); `eby`, las entradas, para saber si una frase es una fórmula."""
@@ -2727,20 +2740,84 @@ def nuance_split(ans):
     return lines[0], " ".join(lines[1:])
 
 
-def annotate_pinyin(text, eby, sby):
-    """Cada trozo en chino de una explicación lleva su pinyin detrás, «你好 (nǐ hǎo)», salvo si ya lo lleva. El de
-    las entradas y frases del mazo si coincide; si no, el de pypinyin."""
+_PINYIN_BY_HZ = {}
+TONE_MARK = re.compile(r"[āáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜ]")
+LATIN_AFTER = re.compile(r"^\s*([A-Za-züÜāáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜ']+)")
+PINYIN_WORD = re.compile(r"^(?:(?:zh|ch|sh|[bpmfdtnlgkhjqxrzcsyw])?(?:iang|iong|uang|ueng|ang|eng|ing|ong|ian|iao|uai|uan|üan|"
+                         r"ai|ei|ao|ou|an|en|er|in|un|ün|ia|ie|iu|ua|uo|ui|üe|a|o|e|i|u|ü)r?)+$")
+
+
+def _deck_pinyin(eby, sby):
+    """hanzi → pinyin de las frases y entradas del mazo (una vez por mazo cargado: se pide en cada panel)."""
+    key = (id(eby), len(eby), id(sby), len(sby))
+    if key not in _PINYIN_BY_HZ:
+        by_hz = {sentence_text(s).rstrip("。？！?!"): sentence_pinyin(s) for s in sby.values()}
+        by_hz |= {e.get("hanzi"): e.get("pinyin") for e in eby.values() if e.get("hanzi") and e.get("pinyin")}
+        _PINYIN_BY_HZ.clear()
+        _PINYIN_BY_HZ[key] = by_hz
+    return _PINYIN_BY_HZ[key]
+
+
+def _pinyin_follows(rest, py):
+    """Si lo que sigue a un trozo en chino ya es su pinyin: entre paréntesis, sus mismas sílabas (吗 ma), o una
+    palabra con tilde que se lee como sílabas de pinyin (得 děi). Una palabra en español detrás («约 es quedar»,
+    «约 está») no lo es."""
+    if re.match(r"^\s*\(\s*[A-Za-züāáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜ]", rest):
+        return True
+    m = LATIN_AFTER.match(rest)
+    if not m:
+        return False
+    word = strip_tones(m.group(1)).lower().replace("'", "")
+    if word == compact(strip_tones(py)).lower().replace("'", ""):
+        return True
+    return bool(TONE_MARK.search(m.group(1)) and PINYIN_WORD.match(word))
+
+
+def run_pinyin(run, by_hz, prefer=None):
+    """El pinyin de un trozo en chino: entero si el mazo lo tiene (o `prefer`); si no, palabra a palabra con las
+    del mazo de dos o más hanzi (朋友 péngyou, no péng yǒu), y lo demás con pypinyin, que lee cada carácter en su
+    contexto (走了 le)."""
     from pypinyin import Style, lazy_pinyin
-    by_hz = {sentence_text(s).rstrip("。？！?!"): sentence_pinyin(s) for s in sby.values()}
-    by_hz |= {e.get("hanzi"): e.get("pinyin") for e in eby.values() if e.get("hanzi") and e.get("pinyin")}
-    out, pos = [], 0
+    prefer = prefer or {}
+    if run in prefer or run in by_hz:
+        return prefer.get(run) or by_hz[run]
+    chars = lazy_pinyin(run, style=Style.TONE)
+    if len(chars) != len(run):
+        return " ".join(chars)
+    out, i = [], 0
+    while i < len(run):
+        for n in range(min(4, len(run) - i), 0, -1):
+            piece = run[i:i + n]
+            py = prefer.get(piece) or (by_hz.get(piece) if n > 1 else None)
+            if py:
+                out.append(py)
+                i += n
+                break
+        else:
+            out.append(chars[i])
+            i += 1
+    return " ".join(out)
+
+
+def annotate_pinyin(text, eby, sby, prefer=None, known=""):
+    """Cada trozo en chino de una explicación lleva su pinyin detrás, «你好 (nǐ hǎo)», salvo si ya lo lleva
+    (`pinyin-in-panels`). `prefer` (hanzi → pinyin, las entradas de la tarjeta) fija la lectura de un polífono
+    (得 děi o de); luego, las entradas y frases del mazo, y pypinyin. Una vez por trozo en cada texto (lo repetido
+    ya se leyó), y nunca lo que está en `known` (lo que el panel ya muestra con su pinyin, como el miembro de su
+    fila). Lo que pypinyin no sabe leer (un radical suelto) se queda como está."""
+    by_hz = _deck_pinyin(eby, sby)
+    out, pos, seen = [], 0, set()
     for m in HAN.finditer(text or ""):
         out.append(text[pos:m.end()])
         pos = m.end()
         run = m.group(0)
-        if PINYIN_AFTER.match(text[pos:]):
+        if run in seen or (known and run in known):
             continue
-        py = by_hz.get(run) or " ".join(lazy_pinyin(run, style=Style.TONE))
+        seen.add(run)
+        py = run_pinyin(run, by_hz, prefer)
+        # Lo que pypinyin no lee, o lee sin tono y el mazo no tiene (un radical suelto: 氵), se queda sin pinyin.
+        if HAN.search(py) or (run not in by_hz and not TONE_MARK.search(py)) or _pinyin_follows(text[pos:], py):
+            continue
         out.append(f" ({py})")
     out.append(text[pos:])
     return "".join(out)
@@ -3189,6 +3266,12 @@ def quality_rules(entries, sentences, exercises, eby, sby, errors, warnings):
     grammar_rules(entries, sentences, eby, sby, errors, warnings)
     standard_rules(entries, sentences, eby, errors, warnings)
     number_run_rules(sentences, exercises, errors)
+    # Series pequeñas, para que salgan en los paneles (`series-panels`, YAGO 2026-12-04: «u should do panels with this
+    # kind of comparisons»): una serie más larga que un recuadro no sale en ninguna tarjeta.
+    for g in oversized_sets(entries):
+        warnings.append(f"{g['id']}: serie de {len(g['members'])} miembros (más de {GROUP_ROWS_MAX}): no sale en el "
+                        f"reverso de ninguna tarjeta. Pártela en series pequeñas, que sí salen; la lista entera puede "
+                        f"quedarse para el cuaderno con accept_long y su motivo")
     turn_rules(sentences, errors)
     connection_rules(entries, sentences, eby, sby, errors, warnings)
     # Una pregunta, una respuesta (review 013): dos tarjetas que se ven igual al preguntar son la misma para el que
@@ -3479,6 +3562,11 @@ def validate(entries, sentences, exercises, require_audio=True):
                           f"useful_reason dice por qué sirve por sí solo")
         if s.get("useful") and s.get("kind") != "example":
             warnings.append(f"{s['id']}: useful solo tiene sentido en un ejemplo (una fórmula ya tiene sus tarjetas)")
+        # Lo útil que dirías tú, también de español a chino (`useful-say`, YAGO 2026-12-03: «frases como esta deberían
+        # tener cards de traducción es→chino»). Solo de oír, si lo dice otro (el camarero, un precio), con su motivo.
+        if useful_hear_only(s):
+            warnings.append(f"{s['id']}: ejemplo útil solo de oír: si lo dirías tú, use: say (gana su tarjeta de "
+                            f"español a chino); si solo lo dice otro, use_reason con el motivo")
         if "listen" in s and (not isinstance(s["listen"], bool) or not s.get("listen_reason")):
             errors.append(f"{s['id']}: listen (true | false) decide a mano si oírla es un reto y necesita listen_reason")
         if not s.get("translation"):
@@ -4592,12 +4680,17 @@ def card_fields(ex, eby, sby, manifest, media_files):
 
     notes = []
     add = lambda rank, html_note, kind=None: notes.append((rank, len(notes), html_note, kind))
+    # Todo hanzi de un panel, con su pinyin detrás (`pinyin-in-panels`): con la lectura de las entradas de la tarjeta
+    # para sus polífonos, y sin repetir la de lo que el panel ya muestra con su pinyin (`known`).
+    reading = {eby[t]["hanzi"]: eby[t]["pinyin"] for t in ex.get("targets", [])
+               if eby.get(t, {}).get("hanzi") and eby[t].get("pinyin")}
+    px = lambda text, known="": esc(annotate_pinyin(text, eby, sby, reading, known))
     if alts:
         add(8.5, "<h4>Otras formas de decirlo</h4>" + "".join(
             f'<div class="example">{render_sentence(sby[sid])}{sentence_tr(sby[sid], lang)}'
             f'{sound(sentence_text(sby[sid]), manifest, media_files)}</div>' for sid in alts), "alts")
     if ex.get("explanation"):
-        add(0, f"<h4>Explicación</h4>{esc(ex['explanation'])}")
+        add(0, f"<h4>Explicación</h4>{px(ex['explanation'])}")
     if why:                                      # el porqué del matiz, una frase por línea, justo bajo la respuesta
         add(0, f"<h4>Por qué</h4>{answer_lines_html(annotate_pinyin(why, eby, sby))}")
     # Grupos: el del ejercicio y los de sus objetivos (se recuerda mejor por contraste). Si un objetivo
@@ -4645,6 +4738,7 @@ def card_fields(ex, eby, sby, manifest, media_files):
         # Cada miembro en su fila, por columnas: hanzi, pinyin, significado y la pista que los separa; el que se
         # pregunta, resaltado (CSS .vs-row). La pareja lleva su frase en su fila, en el primer recuadro en que sale.
         rows = ""
+        in_rows = "".join(eby[m["ref"]].get("hanzi") or "" for m in g["members"] if m["ref"] in eby)
         # Nada de un nivel superior al de la tarjeta, tampoco en los recuadros (review 008); salvo el grupo de la
         # propia tarjeta de contraste, que es la pregunta y ya sale entero delante.
         members = [m for m in g["members"] if g is group or m["ref"] in targets or not card_lv
@@ -4656,7 +4750,7 @@ def card_fields(ex, eby, sby, manifest, media_files):
             rows += (f"<div class=\"vs-row{' is-target' if m['ref'] in targets else ''}\"><b class=\"vs-hz\">{esc(e.get('hanzi'))}</b>"
                      f"<span class=\"vs-py\">{esc(e.get('pinyin'))}{status_tag(e)}</span>"
                      f"<span class=\"vs-gl\">{esc(e.get('meaning', {}).get(lang))}</span>"
-                     + (f"<span class=\"vs-cue\">{esc(m.get('cue'))}</span>" if m.get("cue") else ""))
+                     + (f"<span class=\"vs-cue\">{px(m.get('cue'), in_rows)}</span>" if m.get("cue") else ""))
             if m["ref"] == partner_ref:
                 rows += partner_html
                 partner_ref = None
@@ -4668,7 +4762,7 @@ def card_fields(ex, eby, sby, manifest, media_files):
         # lo que solo se parece a la vista o al oído, lo último (su tarjeta de contraste ya lo separa).
         rank, kind = ((1.5, "group") if g is group else (9, "confusable") if g.get("basis") in CONFUSABLE_BASES
                       else (8.6, "family"))
-        add(rank, f"<h4>{esc(g.get('title'))}</h4>{esc(g.get('explanation'))}{rows}{diagrams_html(g, eby, targets)}", kind)
+        add(rank, f"<h4>{esc(g.get('title'))}</h4>{px(g.get('explanation'), in_rows)}{rows}{diagrams_html(g, eby, targets)}", kind)
     # Una franja (review 011: «mini diagramas que ayuden a entender», con 早上 y 上午): también en las tarjetas de
     # una palabra de la franja cuyo grupo no sale en la tarjeta.
     for g in eby.values():
@@ -4740,7 +4834,7 @@ def card_fields(ex, eby, sby, manifest, media_files):
     # Conexión con otros hanzi del mazo: un recuadro como mucho, el del primer objetivo (docs/goal.md).
     con = connection_for(first, list(eby.values())) if not sent else None
     if con and con.get("text"):
-        add(7, f"<h4>Conexión · {CONNECTION_KINDS.get(con.get('kind'), '')}</h4>{esc(con['text'])}")
+        add(7, f"<h4>Conexión · {CONNECTION_KINDS.get(con.get('kind'), '')}</h4>{px(con['text'])}")
     # Comentarios: solo los marcados private: false (del ejercicio y de sus objetivos).
     comments = list(ex.get("comments", []))
     for tid in note_targets:
@@ -4773,7 +4867,7 @@ def card_fields(ex, eby, sby, manifest, media_files):
         title = f"Uso y significado · {hz}" if hz else "Uso y significado"
         bys = {by for _, by in texts}
         add(rank["linguistic"], f"<h4>{esc(title)}{by_mark(bys.pop()) if len(bys) == 1 else ''}</h4>"
-            + "".join(f"<p>{esc(t)}</p>" for t, _ in texts), "linguistic")
+            + "".join(f"<p>{px(t)}</p>" for t, _ in texts), "linguistic")
     # «Por qué se escribe así» es otra forma de recordarlo: si la entrada ya tiene su mnemotecnia, manda la
     # mnemotecnia y el análisis del carácter no sale en la tarjeta (review 013); en el cuaderno se queda.
     with_mnemonic = {word_of.get(id(c)) for c in comments if c.get("kind") == "mnemonic" and c.get("private", True) is False}
@@ -4788,15 +4882,15 @@ def card_fields(ex, eby, sby, manifest, media_files):
                 hz = word_of.get(id(c)) or ans.get("hanzi") or ""
                 head = mnemonic_title(c, hz)
                 if hz:   # al museo de mnemotecnias de la web (`mnemonic-museum-link`)
-                    add(rank["mnemonic"], museum_note(head, esc(c.get("text")), hz, c.get("by")), mnemonic_kind(c))
+                    add(rank["mnemonic"], museum_note(head, px(c.get("text")), hz, c.get("by")), mnemonic_kind(c))
                     continue
-                add(rank["mnemonic"], f"<h4>{esc(head)}{by_mark(c.get('by'))}</h4>{esc(c.get('text'))}", mnemonic_kind(c))
+                add(rank["mnemonic"], f"<h4>{esc(head)}{by_mark(c.get('by'))}</h4>{px(c.get('text'))}", mnemonic_kind(c))
                 continue
-            add(rank.get(c.get("kind"), 3.5), f"<h4>{esc(head)}{by_mark(c.get('by'))}</h4>{esc(c.get('text'))}")
+            add(rank.get(c.get("kind"), 3.5), f"<h4>{esc(head)}{by_mark(c.get('by'))}</h4>{px(c.get('text'))}")
     # Las mnemotecnias de las palabras que salen en la tarjeta sin ser su objetivo (review 011: «tus mnemotecnias,
     # en todas partes»): en una frase, las de sus palabras; en una palabra, las de sus caracteres.
     for hz, py, text, c in spread:
-        add(3.15, museum_note(mnemonic_title(c, hz, py), esc(text), hz, c.get("by")), mnemonic_kind(c))
+        add(3.15, museum_note(mnemonic_title(c, hz, py), px(text), hz, c.get("by")), mnemonic_kind(c))
 
     typed = ans.get("typed", "")
     # Lo esperado para comparar lo escrito: tecleadas y frases para decir (en estas, escribir es opcional).

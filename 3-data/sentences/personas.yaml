@@ -219,6 +219,7 @@ sentences:
     source: {origin: review, batch: 012-2026-10-19-querer-poder-y-matices, file: 'review-011-2026-10-16-clase-primero-edad-y-opiniones.md', date: '2026-10-19'}
   - id: s.zhe-gen-ni-mei-guanxi
     use: hear
+    use_reason: 'brusco: basta reconocerlo cuando te lo dicen'
     kind: example
     useful: true
     useful_reason: 'Se oye tal cual en cualquier discusión.'
@@ -359,10 +360,12 @@ sentences:
     translation: {en: I live alone., es: Vivo solo.}
     source: {batch: 015-2026-10-31-volver-a-casa-y-para-entender, date: '2026-10-31', file: review-014-2026-10-26-duplicados-diagramas-y-recuadros.md, origin: review}
   - id: s.ni-yi-ge-ren-zhu-ma
-    use: hear
+    use: say
     kind: example
     useful: true
     useful_reason: 'Pregunta habitual al conocer a alguien.'
+    listen: true
+    listen_reason: 'ya tenía su tarjeta de oír; se queda junto a la nueva de decir (useful-say)'
     segments:
       - {pinyin: nǐ, ref: w.ni, text: 你}
       - {pinyin: yí ge rén, ref: e.yigeren, text: 一个人}

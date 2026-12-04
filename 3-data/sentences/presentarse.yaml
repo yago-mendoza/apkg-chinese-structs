@@ -33,10 +33,12 @@ sentences:
       - {text: 。}
     translation: {es: Encantado de conocerte., en: Nice to meet you.}
   - id: s.ni-shi-zhongguoren-ma
-    use: hear
+    use: say
     kind: example
     useful: true
     useful_reason: 'Se pregunta tal cual al conocer a alguien.'
+    listen: true
+    listen_reason: 'ya tenía su tarjeta de oír; se queda junto a la nueva de decir (useful-say)'
     segments:
       - {text: 你, ref: w.ni, pinyin: nǐ}
       - {text: 是, ref: w.shi, pinyin: shì}
@@ -207,10 +209,12 @@ sentences:
     translation: {es: Me gusta el chino., en: I like Chinese.}
     source: {origin: inbox, batch: 002-2026-09-29-clima-apellidos-y-caracteres, file: mixto_29_y_hoy la de hace 2 dias.md, date: '2026-09-27'}
   - id: s.mingtian-ni-lai-ma
-    use: hear
+    use: say
     kind: example
     useful: true
     useful_reason: 'Se pregunta tal cual al quedar.'
+    listen: true
+    listen_reason: 'ya tenía su tarjeta de oír; se queda junto a la nueva de decir (useful-say)'
     segments:
       - {text: 明天, ref: w.mingtian, pinyin: míngtiān}
       - {text: 你, ref: w.ni, pinyin: nǐ}
@@ -220,10 +224,12 @@ sentences:
     translation: {es: '¿Vienes mañana?', en: 'Are you coming tomorrow?'}
     source: {origin: inbox, batch: 002-2026-09-29-clima-apellidos-y-caracteres, file: mixto_29_y_hoy la de hace 2 dias.md, date: '2026-09-27'}
   - id: s.dajia-dou-lai-le
-    use: hear
+    use: say
     kind: example
     useful: true
     useful_reason: 'Se dice tal cual cuando ya ha llegado todo el grupo.'
+    listen: true
+    listen_reason: 'ya tenía su tarjeta de oír; se queda junto a la nueva de decir (useful-say)'
     segments:
       - {text: 大家, ref: w.dajia, pinyin: dàjiā}
       - {text: 都, ref: w.dou, pinyin: dōu}
@@ -1372,6 +1378,7 @@ sentences:
     source: {origin: review, batch: 013-2026-10-23-pagar-opinar-y-contrastes, file: review-012-2026-10-19-querer-poder-y-matices.md, date: '2026-10-23'}
   - id: s.mono-wo-jiao-mengyichen
     use: hear
+    use_reason: 'una presentación entera para entender de oído; la tuya se practica por partes'
     kind: example
     useful: true
     useful_reason: 'Presentación entera para entender de oído, como las de clase.'
