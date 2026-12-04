@@ -3041,6 +3041,55 @@ def number_run_rules(sentences, exercises, errors):
                           "una frase por número, o `accept_number_run` con motivo si se oye como una sola cosa")
 
 
+# El tono que se dice, escrito (docs/design.md, «Datos»: `sandhi`): 不 delante de cuarto tono se escribe bú (不对
+# búduì, 不客气 bú kèqi); 一 delante de cuarto tono, yí (一下 yíxià, 一份 yí fèn), y delante de primero, segundo o
+# tercero, yì (一起 yìqǐ). Sin cambio cuando cuenta o numera: cifra a cifra (一九八七), detrás de 第 o de otra cifra,
+# delante de 月, 号 o 日, y al final. Átonos (对不起, 猜一猜), como están.
+SANDHI_KEEP_BEFORE = NUMBER_CHARS | set("月号日楼层")
+SANDHI_KEEP_AFTER = NUMBER_CHARS | set("第")
+
+
+def sandhi_slips(pieces):
+    """[(carácter, sílaba escrita, sílaba que se dice)] de los 不 y 一 cuyo pinyin no lleva el tono que se dice.
+    `pieces`: [(hanzi, pinyin)] seguidos (los trozos de una frase, o una entrada sola); un trozo cuyo pinyin no alinea
+    con sus hanzi corta la cadena: no se compara a través de él."""
+    run = []                                       # [(carácter, sílaba, tono)] o None donde se corta
+    for hanzi, reading in pieces:
+        chars = "".join(c for c in hanzi or "" if "一" <= c <= "鿿")
+        syl = syllable_tones(chars, reading) if chars and reading else None
+        run += [(c, b, t) for c, (b, t) in zip(chars, syl)] if syl else [None]
+    out = []
+    for k, cur in enumerate(run):
+        if not cur or cur[0] not in "不一" or cur[2] == 5 or k + 1 >= len(run) or not run[k + 1]:
+            continue
+        c, bare, tone = cur
+        nxt_c, nxt = run[k + 1][0], run[k + 1][2]
+        if c == "不":
+            want = 2 if nxt == 4 else 4 if tone == 2 else tone
+        else:
+            prev = run[k - 1][0] if k and run[k - 1] else ""
+            if (prev and prev in SANDHI_KEEP_AFTER) or nxt_c in SANDHI_KEEP_BEFORE or nxt not in (1, 2, 3, 4):
+                continue
+            want = 2 if nxt == 4 else 4
+        if want != tone:
+            out.append((c, numeric_to_marked(f"{bare}{tone}"), numeric_to_marked(f"{bare}{want}")))
+    return out
+
+
+def sandhi_rules(entries, sentences, exercises, errors):
+    """不 y 一 con el tono que se dice, en las frases (trozo a trozo, mirando el siguiente), las entradas y las
+    respuestas de las tarjetas."""
+    for s in sentences:
+        pieces = [(seg["text"], seg.get("pinyin")) for seg in s.get("segments", []) if HAN.search(seg.get("text") or "")]
+        for c, wrote, said in sandhi_slips(pieces):
+            errors.append(f"{s['id']}: {c} se escribe {said}, no {wrote} (el tono que se dice; con `sandhi: true`)")
+    items = [(e["id"], e.get("hanzi"), e.get("pinyin")) for e in entries if e.get("kind") in ("word", "expression")]
+    items += [(x["id"], (x.get("answer") or {}).get("hanzi"), (x.get("answer") or {}).get("pinyin")) for x in exercises]
+    for iid, hz, py in items:
+        for c, wrote, said in sandhi_slips([(hz, py)]):
+            errors.append(f"{iid}: {c} se escribe {said}, no {wrote} (el tono que se dice, como en el resto del mazo)")
+
+
 def standard_rules(entries, sentences, eby, errors, warnings):
     """Mandarín estándar y contrastes (docs/goal.md, 2026-10-01): nada de erhua ni regionalismos en el mazo,
     y aviso de palabras que suenan igual y aún no se contrastan."""
@@ -3266,6 +3315,7 @@ def quality_rules(entries, sentences, exercises, eby, sby, errors, warnings):
     grammar_rules(entries, sentences, eby, sby, errors, warnings)
     standard_rules(entries, sentences, eby, errors, warnings)
     number_run_rules(sentences, exercises, errors)
+    sandhi_rules(entries, sentences, exercises, errors)
     # Series pequeñas, para que salgan en los paneles (`series-panels`, YAGO 2026-12-04: «u should do panels with this
     # kind of comparisons»): una serie más larga que un recuadro no sale en ninguna tarjeta.
     for g in oversized_sets(entries):

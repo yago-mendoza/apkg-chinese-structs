@@ -625,7 +625,7 @@ sentences:
       - {text: 你, ref: w.ni, pinyin: 'nǐ'}
       - {text: 说, ref: w.shuo, pinyin: 'shuō'}
       - {text: 得, ref: w.de.complement, pinyin: 'de'}
-      - {text: 不, ref: w.bu, pinyin: 'bù', sandhi: 'bù → bú delante de cuarto tono'}
+      - {text: 不, ref: w.bu, pinyin: 'bú', sandhi: true}
       - {text: 对, ref: w.dui, pinyin: 'duì'}
       - {text: 。}
     translation: {es: 'Lo que dices no es correcto.', en: 'What you''re saying isn''t right.'}
@@ -652,7 +652,7 @@ sentences:
     segments:
       - {text: 这, ref: w.zhe, pinyin: 'zhè'}
       - {text: 个, ref: w.ge, pinyin: 'ge'}
-      - {text: 不, ref: w.bu, pinyin: 'bù', sandhi: 'bù → bú delante de cuarto tono'}
+      - {text: 不, ref: w.bu, pinyin: 'bú', sandhi: true}
       - {text: 对, ref: w.dui, pinyin: 'duì'}
       - {text: 。}
     translation: {es: 'Esto no está bien (es incorrecto).', en: 'This isn''t right.'}
@@ -969,7 +969,7 @@ sentences:
       - {pinyin: 'nǐ', ref: w.ni, text: 你}
       - {pinyin: 'bāng', ref: w.bang, text: 帮}
       - {pinyin: 'wǒ', ref: w.wo, text: 我}
-      - {pinyin: 'yīxià', ref: w.yixia, text: 一下}
+      - {pinyin: 'yíxià', ref: w.yixia, sandhi: true, text: 一下}
       - {text: 。}
     translation: {en: 'Could you give me a hand, please?', es: '¿Me echas una mano, por favor?'}
     source: {origin: inbox, batch: 018-2026-11-23-paneles-y-contrastes, file: 'chat 2026-11-23', date: '2026-11-23'}
@@ -1134,7 +1134,7 @@ sentences:
       - {text: ，}
       - {text: 我, ref: w.wo, pinyin: wǒ}
       - {text: 看, ref: w.kan, pinyin: kàn}
-      - {text: 一下, ref: w.yixia, pinyin: yīxià}
+      - {text: 一下, ref: w.yixia, pinyin: yíxià, sandhi: true}
       - {text: 。}
     translation: {es: 'Vale, recibido; lo miro.', en: 'OK, got it; I''ll take a look.'}
     source: {origin: class, batch: 021-2026-12-04-quedar-series-y-paneles, file: wa-2026-12-04-0046.md (clase del 4 de diciembre), date: '2026-12-04'}

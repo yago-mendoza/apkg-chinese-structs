@@ -2289,3 +2289,31 @@ class NoLineDiagrams(unittest.TestCase):
                         for cls in ('class="timeline"', 'class="scale"', 'class="aspect"', "tl-row", "sc-pt", "as-row"):
                             self.assertNotIn(cls, html, ex["id"])
         self.assertGreater(seen, 20)
+
+
+class SandhiSpelling(unittest.TestCase):
+    """2026-12-04: 不 y 一 se escriben con el tono que se dice (不对 búduì, 一下 yíxià, 一起 yìqǐ), como el resto del
+    mazo; `check` da error si no (`sandhi_rules`)."""
+
+    def test_slips(self):
+        slip = lambda *pieces: [(c, said) for c, _, said in anki.sandhi_slips(list(pieces))]
+        self.assertEqual(slip(("不对", "bù duì")), [("不", "bú")])
+        self.assertEqual(slip(("不", "bù"), ("太", "tài"), ("好", "hǎo")), [("不", "bú")])
+        self.assertEqual(slip(("不", "bú"), ("冷", "lěng")), [("不", "bù")])        # bú solo delante de cuarto tono
+        self.assertEqual(slip(("一下", "yīxià")), [("一", "yí")])
+        self.assertEqual(slip(("一", "yì"), ("份", "fèn")), [("一", "yí")])
+        self.assertEqual(slip(("一起", "yīqǐ")), [("一", "yì")])
+        for ok in [("不是", "bú shì"), ("对不起", "duìbuqǐ"), ("一九八七", "yī jiǔ bā qī"), ("第一", "dì yī"),
+                   ("十一", "shíyī"), ("一月", "yīyuè"), ("猜一猜", "cāi yi cāi"), ("一个", "yí ge"), ("不好", "bù hǎo"),
+                   ("一二三", "yī èr sān")]:
+            self.assertEqual(slip(ok), [], ok)
+
+    def test_the_deck_writes_the_spoken_tone(self):
+        entries, sentences, exercises = anki.load()
+        errors = []
+        anki.sandhi_rules(entries, sentences, exercises, errors)
+        self.assertEqual(errors, [])
+        bad = [dict(s, segments=[dict(g, pinyin="bù", sandhi=None) if g.get("text") == "不" else g
+                                 for g in s["segments"]]) for s in sentences if s["id"] == "s.zhege-bu-dui"]
+        anki.sandhi_rules([], bad, [], errors)
+        self.assertEqual(len(errors), 1)

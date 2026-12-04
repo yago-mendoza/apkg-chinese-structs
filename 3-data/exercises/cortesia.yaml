@@ -598,7 +598,7 @@ exercises:
     targets: [e.bukeqi]
     skills: [listening, pinyin, tones]
     prompt: {text: Escucha y escribe el pinyin., audio: true}
-    answer: {typed: bu4 ke4 qi5, hanzi: 不客气, pinyin: bù kèqi, meaning: de nada}
+    answer: {typed: bu2 ke4 qi5, hanzi: 不客气, pinyin: bú kèqi, meaning: de nada}
     comments: []
   - id: x.produce.bukeqi
     added: 2026-10-01
@@ -607,7 +607,7 @@ exercises:
     targets: [e.bukeqi]
     skills: [production, pinyin]
     prompt: {text: '¿Cómo se dice «de nada»? Escribe el pinyin.'}
-    answer: {typed: bu4 ke4 qi5, hanzi: 不客气, pinyin: bù kèqi, meaning: de nada}
+    answer: {typed: bu2 ke4 qi5, hanzi: 不客气, pinyin: bú kèqi, meaning: de nada}
     comments: []
   - id: x.read.bukeqi
     added: 2026-10-01
@@ -616,7 +616,7 @@ exercises:
     targets: [e.bukeqi]
     skills: [reading, pinyin]
     prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 不客气}
-    answer: {hanzi: 不客气, pinyin: bù kèqi, meaning: de nada}
+    answer: {hanzi: 不客气, pinyin: bú kèqi, meaning: de nada}
     comments: []
   - id: x.tones.bukeqi
     added: 2026-10-01
@@ -626,7 +626,7 @@ exercises:
     skills: [tones, pinyin]
     refs: [p.neutral-tone]
     prompt: {text: 'Escribe el tono de cada sílaba (1–4, 5 = neutro).', hanzi: 不客气, pinyin: bu ke qi}
-    answer: {typed: '445', hanzi: 不客气, pinyin: bù kèqi, meaning: de nada}
+    answer: {typed: '245', hanzi: 不客气, pinyin: bú kèqi, meaning: de nada}
     comments: []
   - id: x.dictation.nizhenbang
     added: 2026-10-02
@@ -756,7 +756,7 @@ exercises:
     targets: [e.bukeqi]
     skills: [production, speaking]
     prompt: {text: 'Situación. Has ayudado a alguien y te dice esto. ¿Qué le contestas?', said: 谢谢}
-    answer: {hanzi: '不客气', pinyin: 'bù kèqi', meaning: 'de nada (literalmente, «no hagas cumplidos»)'}
+    answer: {hanzi: '不客气', pinyin: 'bú kèqi', meaning: 'de nada (literalmente, «no hagas cumplidos»)'}
     comments: []
   - id: x.situation.dui
     added: 2026-10-05
@@ -812,7 +812,7 @@ exercises:
     targets: [e.bukeqi, w.tianqi, w.shengqi]
     skills: [reading, pinyin, tones]
     prompt: {text: '¿Cómo suena este hanzi? Escribe la sílaba con su tono.', hanzi: 气}
-    answer: {typed: qi4, hanzi: 气, pinyin: qì, meaning: 'Sale en 不客气 bù kèqi «de nada», 天气 tiānqì «el tiempo (meteorológico)»,
+    answer: {typed: qi4, hanzi: 气, pinyin: qì, meaning: 'Sale en 不客气 bú kèqi «de nada», 天气 tiānqì «el tiempo (meteorológico)»,
         生气 shēngqì «enfadarse; enfadado».'}
     comments: []
   - id: x.situation.bu-zhidao
@@ -1146,7 +1146,7 @@ exercises:
     targets: [w.yixia]
     skills: [listening, pinyin, tones]
     prompt: {text: Escucha y escribe el pinyin., audio: true}
-    answer: {typed: yi1 xia4, hanzi: 一下, pinyin: yīxià, meaning: 'un momento, un poco (detrás del verbo)'}
+    answer: {typed: yi2 xia4, hanzi: 一下, pinyin: yíxià, meaning: 'un momento, un poco (detrás del verbo)'}
     comments: []
   - id: x.cloze.yixia
     added: 2026-10-08
@@ -1158,7 +1158,7 @@ exercises:
     context: [w.ni, w.deng]
     skills: [production, pinyin]
     prompt: {text: 'Completa en pinyin: «Espera un momento.»'}
-    answer: {typed: yi1 xia4, hanzi: 一下, pinyin: yīxià, meaning: 'un momento, un poco (detrás del verbo)'}
+    answer: {typed: yi2 xia4, hanzi: 一下, pinyin: yíxià, meaning: 'un momento, un poco (detrás del verbo)'}
     comments: []
   - id: x.read.yixia
     added: 2026-10-08
@@ -1167,7 +1167,7 @@ exercises:
     targets: [w.yixia]
     skills: [reading, pinyin]
     prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 一下}
-    answer: {hanzi: 一下, pinyin: yīxià, meaning: 'un momento, un poco (detrás del verbo)'}
+    answer: {hanzi: 一下, pinyin: yíxià, meaning: 'un momento, un poco (detrás del verbo)'}
     comments: []
   - id: x.tones.yixia
     added: 2026-10-08
@@ -1177,7 +1177,7 @@ exercises:
     skills: [tones, pinyin]
     refs: []
     prompt: {text: 'Escribe el tono de cada sílaba (1–4, 5 = neutro).', hanzi: 一下, pinyin: yi xia}
-    answer: {typed: '14', hanzi: 一下, pinyin: yīxià, meaning: 'un momento, un poco (detrás del verbo)'}
+    answer: {typed: '24', hanzi: 一下, pinyin: yíxià, meaning: 'un momento, un poco (detrás del verbo)'}
     comments: []
   - id: x.dictation.rang
     added: 2026-10-08
@@ -1389,7 +1389,7 @@ exercises:
     targets: [w.duibuqi, w.yiqi]
     skills: [reading, pinyin, tones]
     prompt: {text: '¿Cómo suena este hanzi? Escribe la sílaba con su tono.', hanzi: 起}
-    answer: {typed: qi3, hanzi: 起, pinyin: qǐ, meaning: 'Sale en 对不起 duìbuqǐ «lo siento», 一起 yīqǐ «juntos».'}
+    answer: {typed: qi3, hanzi: 起, pinyin: qǐ, meaning: 'Sale en 对不起 duìbuqǐ «lo siento», 一起 yìqǐ «juntos».'}
     comments: []
   - id: x.charsound.dao
     added: 2026-10-08
@@ -1624,7 +1624,7 @@ exercises:
     targets: [e.bukeqi, w.qingke]
     skills: [reading, pinyin, tones]
     prompt: {text: '¿Cómo suena este hanzi? Escribe la sílaba con su tono.', hanzi: 客}
-    answer: {typed: ke4, hanzi: 客, pinyin: kè, meaning: 'Sale en 不客气 bù kèqi «de nada», 请客 qǐngkè «invitar (pagar tú)».'}
+    answer: {typed: ke4, hanzi: 客, pinyin: kè, meaning: 'Sale en 不客气 bú kèqi «de nada», 请客 qǐngkè «invitar (pagar tú)».'}
     comments: []
   - id: x.contrast.wang.forget
     added: 2026-10-10
@@ -1726,7 +1726,7 @@ exercises:
     targets: [e.buyongxie]
     skills: [listening, pinyin, tones]
     prompt: {text: Escucha y escribe el pinyin., audio: true}
-    answer: {typed: bu4 yong4 xie4, hanzi: 不用谢, pinyin: bù yòng xiè, meaning: de nada (no hace falta dar las gracias)}
+    answer: {typed: bu2 yong4 xie4, hanzi: 不用谢, pinyin: bú yòng xiè, meaning: de nada (no hace falta dar las gracias)}
     comments: []
   - id: x.read.buyongxie
     added: 2026-10-11
@@ -1735,7 +1735,7 @@ exercises:
     targets: [e.buyongxie]
     skills: [reading, pinyin]
     prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 不用谢}
-    answer: {hanzi: 不用谢, pinyin: bù yòng xiè, meaning: de nada (no hace falta dar las gracias)}
+    answer: {hanzi: 不用谢, pinyin: bú yòng xiè, meaning: de nada (no hace falta dar las gracias)}
     comments: []
   - id: x.tones.buyongxie
     added: 2026-10-11
@@ -1745,7 +1745,7 @@ exercises:
     skills: [tones, pinyin]
     refs: []
     prompt: {text: 'Escribe el tono de cada sílaba (1–4, 5 = neutro).', hanzi: 不用谢, pinyin: bu yong xie}
-    answer: {typed: '444', hanzi: 不用谢, pinyin: bù yòng xiè, meaning: de nada (no hace falta dar las gracias)}
+    answer: {typed: '244', hanzi: 不用谢, pinyin: bú yòng xiè, meaning: de nada (no hace falta dar las gracias)}
     comments: []
   - id: x.produce.duibuqi-wo-lai-wan-le
     added: 2026-10-11
@@ -1766,7 +1766,7 @@ exercises:
     targets: [e.xiexie, e.buyongxie]
     skills: [reading, pinyin, tones]
     prompt: {text: '¿Cómo suena este hanzi? Escribe la sílaba con su tono.', hanzi: 谢}
-    answer: {typed: xie4, hanzi: 谢, pinyin: xiè, meaning: 'Sale en 谢谢 xièxie «gracias», 不用谢 bù yòng xiè «de nada (no hace falta
+    answer: {typed: xie4, hanzi: 谢, pinyin: xiè, meaning: 'Sale en 谢谢 xièxie «gracias», 不用谢 bú yòng xiè «de nada (no hace falta
         dar las gracias)».'}
     comments:
       - {by: agent, date: '2026-12-01', kind: tip, private: false, text: 'Suelto, 谢 es «agradecer»: 谢谢 lo repite, y 不用谢 dice que no hace falta.'}
