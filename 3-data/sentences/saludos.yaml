@@ -228,17 +228,12 @@ sentences:
       - {text: ？}
     translation: {es: '¿Sigues ahí?', en: 'Are you still there?'}
     source: {origin: inbox, batch: 009-2026-10-10-situaciones-huecos-y-contrastes, file: review-008-2026-10-08-pedir-ayuda-lugares-y-finales.md, date: '2026-10-09'}
-  - id: s.dlg-huilai
+  - id: s.wo-huilai-le-jintian-hao-leng
     use: hear
     kind: example
     listen: true
-    listen_reason: 'diálogo para oír: entender una miniescena turno a turno (docs/goal.md, monólogos y diálogos)'
-    speakers: [A, B, B]
+    listen_reason: 'Turno de un diálogo partido el 2026-12-04 (`one-turn-per-card`): hereda su tarjeta de oír.'
     segments:
-      - {text: 你, ref: w.ni, pinyin: nǐ}
-      - {text: 回来, ref: w.huilai, pinyin: huílai}
-      - {text: 了, ref: w.le, pinyin: le}
-      - {text: ！}
       - {text: 我, ref: w.wo, pinyin: wǒ}
       - {text: 回来, ref: w.huilai, pinyin: huílai}
       - {text: 了, ref: w.le, pinyin: le}
@@ -247,7 +242,7 @@ sentences:
       - {text: 好, ref: w.hao, pinyin: hǎo}
       - {text: 冷, ref: w.leng, pinyin: lěng}
       - {text: ！}
-    translation: {es: —¡Ya has vuelto! —Ya estoy aquí. ¡Qué frío hace hoy!, en: —You're back! —I'm back. It's so cold today!}
+    translation: {es: 'Ya estoy aquí. ¡Qué frío hace hoy!', en: 'I''m back. It''s so cold today!'}
     source: {origin: inbox, batch: 009-2026-10-10-situaciones-huecos-y-contrastes, file: review-008-2026-10-08-pedir-ayuda-lugares-y-finales.md, date: '2026-10-09'}
   - id: s.ni-xianzai-mang-ma
     use: say

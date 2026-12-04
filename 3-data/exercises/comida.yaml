@@ -773,14 +773,14 @@ exercises:
     added: 2026-10-10
     lang: es
     type: listen
-    sentence: s.dlg-zenmele
-    targets: [s.dlg-zenmele]
-    context: [w.ni, e.zenmele, w.wo, w.hai.still, w.mei, w.chifan, e.zouba, w.women, w.qu]
+    sentence: s.zou-ba-women-qu-chifan
+    targets: [s.zou-ba-women-qu-chifan]
+    context: [e.zouba, w.women, w.qu, w.chifan]
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
-    answer: {meaning: '—¿Qué te pasa? —Todavía no he comido. —Venga, ¡vamos a comer!'}
+    answer: {meaning: 'Venga, ¡vamos a comer!'}
     comments:
-      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '你怎么了？ «¿qué te pasa?». 走吧 «vamos»: 吧 propone.'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '走吧 «venga, vamos»: 吧 propone.'}
   - id: x.dictation.ke.thirsty
     added: 2026-10-11
     lang: es
@@ -887,14 +887,14 @@ exercises:
     added: 2026-10-11
     lang: es
     type: listen
-    sentence: s.dlg-shui
-    targets: [s.dlg-shui]
-    context: [w.ni, w.yao, w.shui, w.ma, w.bu, e.xiexie, e.meiwenti, w.yinwei, w.wo, w.ye, w.meiyou]
+    sentence: s.meiwenti-yinwei-wo-ye-meiyou-shui
+    targets: [s.meiwenti-yinwei-wo-ye-meiyou-shui]
+    context: [e.meiwenti, w.yinwei, w.wo, w.ye, w.meiyou, w.shui]
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
-    answer: {meaning: '—¿Quieres agua? —No, gracias. —Sin problema, ¡porque yo tampoco tengo agua!'}
+    answer: {meaning: 'Sin problema, ¡porque yo tampoco tengo agua!'}
     comments:
-      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '不要，谢谢 rechaza con educación. 因为 «porque» abre su parte de la frase.'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '因为 «porque» abre su parte de la frase. 也没有: «tampoco tengo».'}
   - id: x.contrast.ke.thirsty
     added: 2026-10-11
     lang: es

@@ -1099,12 +1099,12 @@ class Batch011(unittest.TestCase):
         self.assertLess(firsts[min(firsts)], 10)
 
     def test_a_listening_card_is_a_challenge_not_a_formula(self):
-        self.assertFalse(anki.listen_challenge(self.sby["s.xiexie-bukeqi"], self.eby))     # 谢谢！不客气。
+        self.assertFalse(anki.listen_challenge(self.sby["s.haode-xiexie"], self.eby))      # 好的，谢谢！
         self.assertTrue(anki.listen_challenge(self.sby["s.nin-guixing"], self.eby))        # corta, pero mezcla
         self.assertTrue(anki.listen_challenge(self.sby["s.ta-ershier-sui"], self.eby))     # 他二十二岁。
-        forced = dict(self.sby["s.xiexie-bukeqi"], listen=True, listen_reason="prueba")
+        forced = dict(self.sby["s.haode-xiexie"], listen=True, listen_reason="prueba")
         self.assertTrue(anki.listen_challenge(forced, self.eby))
-        bad = dict(self.sby["s.xiexie-bukeqi"], listen=True)
+        bad = dict(self.sby["s.haode-xiexie"], listen=True)
         errors, _ = anki.validate(self.entries, self.sentences + [dict(bad, id="s.t")], self.exercises, require_audio=False)
         self.assertTrue(any(e.startswith("s.t:") and "listen_reason" in e for e in errors))
 
@@ -1639,7 +1639,7 @@ class Lot014(unittest.TestCase):
 
 class Lot015(unittest.TestCase):
     """Lote 015 (review 014): «Para entender» en las tarjetas, lo opcional entre paréntesis, los clasificadores con su
-    recuadro, los diálogos turno a turno, otras formas que suenan igual, la lectura fijada de un polífono y el repaso
+    recuadro, otras formas que suenan igual, la lectura fijada de un polífono y el repaso
     de calidad."""
 
     def setUp(self):
@@ -1659,14 +1659,9 @@ class Lot015(unittest.TestCase):
         self.age = {"id": "s.age", "use": "say", "translation": {"es": "Tengo veinte años."},
                     "segments": [seg("我", "w.wo", "wǒ"), seg("今年", "w.jinnian", "jīnnián", optional=True),
                                  seg("二十", "w.ershi", "èrshí"), seg("岁", "w.sui", "suì"), {"text": "。"}]}
-        self.dlg = {"id": "s.dlg", "use": "hear", "speakers": ["A", "B", "B"],
-                    "translation": {"es": "—¿Viene él? —Viene. Viene ella."},
-                    "segments": [seg("他", "w.ta", "tā"), seg("来", "w.lai", "lái"), {"text": "？"},
-                                 seg("他", "w.ta", "tā"), seg("来", "w.lai", "lái"), {"text": "。"},
-                                 seg("她", "w.ta.she", "tā"), seg("来", "w.lai", "lái"), {"text": "。"}]}
         self.he = {"id": "s.he", "use": "say", "translation": {"es": "Viene."}, "segments": [seg("他", "w.ta", "tā"), seg("来", "w.lai", "lái")]}
         self.she = {"id": "s.she", "use": "say", "translation": {"es": "Viene."}, "segments": [seg("她", "w.ta.she", "tā"), seg("来", "w.lai", "lái")]}
-        self.sby = {s["id"]: s for s in (self.age, self.dlg, self.he, self.she)}
+        self.sby = {s["id"]: s for s in (self.age, self.he, self.she)}
 
     def test_tip_goes_first_under_the_line(self):
         ex = {"id": "x.read.sui", "type": "read", "targets": ["w.sui"], "prompt": {"text": "Lee", "hanzi": "岁"},
@@ -1696,26 +1691,6 @@ class Lot015(unittest.TestCase):
         errors, warnings = anki.validate([dict(e, theme="saludos") for e in self.eby.values()],
                                          [dict(self.age, theme="saludos", segments=[{"text": "。", "optional": True}])], [], require_audio=False)
         self.assertTrue(any("optional va en un trozo" in e for e in errors))
-
-    def test_dialogue_by_turns(self):
-        turns = anki.dialogue_turns(self.dlg)
-        self.assertEqual([(w, t, tr) for w, _, t, tr in turns], [("A", "他来？", "¿Viene él?"), ("B", "他来。她来。", "Viene. Viene ella.")])
-        self.assertTrue({"他来？", "他来。她来。"} <= anki.required_audio([], [self.dlg], []))
-        manifest = {t: {"file": f"{n}.mp3"} for n, t in enumerate(["他来？", "他来。她来。"])}
-        ex = {"id": "x.listen.dlg", "type": "listen", "sentence": "s.dlg", "targets": ["s.dlg"],
-              "prompt": {"text": "Escucha", "audio": True}, "answer": {"meaning": "—¿Viene él? —Viene. Viene ella."}}
-        orig = anki.MEDIA
-        with tempfile.TemporaryDirectory() as d:
-            anki.MEDIA = Path(d)
-            try:
-                for item in manifest.values():
-                    (Path(d) / item["file"]).write_bytes(b"x")
-                f = anki.card_fields(ex, self.eby, self.sby, manifest, set())
-            finally:
-                anki.MEDIA = orig
-        self.assertEqual(f["prompt_audio"].count('class="turn"'), 2)
-        self.assertIn("🗣️ B", f["back"])
-        self.assertEqual(anki.dialogue_turns(dict(self.dlg, speakers=["A"])), [])
 
     def test_alternative_that_sounds_the_same_is_flagged(self):
         ex = {"id": "x.produce.he", "type": "produce", "sentence": "s.he", "targets": ["s.he"], "also": ["s.she"],
@@ -1867,12 +1842,6 @@ class NightFixes(unittest.TestCase):
         self.assertEqual(rc, 1)
         self.assertNotIn("commit", [c[0] for c in calls])
 
-    def test_a_dialogue_turn_keeps_its_fixed_reading(self):
-        o = {"id": "w.o", "hanzi": "哦", "tts": "o 4"}
-        s = {"id": "s.d", "speakers": ["A", "B"], "translation": {"es": "—Soy del dragón. —¡Ah, yo también!"},
-             "segments": [{"text": "我", "ref": "w.wo"}, {"text": "属龙"}, {"text": "。"},
-                          {"text": "哦", "ref": "w.o"}, {"text": "，"}, {"text": "我也"}, {"text": "！"}]}
-        self.assertIn(("哦", "o 4"), anki.tts_readings("哦，我也！", [o], [s]))
 
 
 class NewCardOrderAddon(unittest.TestCase):
@@ -2201,3 +2170,47 @@ class OneNumberPerCard(unittest.TestCase):
                 continue
             text = "".join(seg["text"] for seg in sby[x["sentence"]]["segments"])
             self.assertNotRegex(text, "[，、]", x["id"])
+
+
+class OneTurnPerCard(unittest.TestCase):
+    """2026-12-04 (`one-turn-per-card`): una frase es el turno de una sola persona; un diálogo se parte."""
+
+    @staticmethod
+    def sentence(sid, text, es="", **extra):
+        return {"id": sid, "kind": "example", "segments": [{"text": c} for c in text],
+                "translation": {"es": es, "en": ""}, **extra}
+
+    def rules(self, *sentences):
+        errors = []
+        anki.turn_rules(list(sentences), errors)
+        return errors
+
+    def test_a_dialogue_is_caught_by_speakers_dashes_or_a_question_with_more(self):
+        qa = self.sentence("s.t-qa", "你一个人去，还是跟朋友一起去？我跟朋友一起去。")
+        self.assertTrue(any("pregunta seguida" in e for e in self.rules(qa)))
+        dashes = self.sentence("s.t-d", "谢谢！不客气。", "—¡Gracias! —De nada.")
+        self.assertTrue(any("raya por turno" in e for e in self.rules(dashes)))
+        spk = self.sentence("s.t-s", "我饿了。我也饿了。", speakers=["A", "B"])
+        self.assertTrue(any("speakers" in e for e in self.rules(spk)))
+        # Una persona: una pregunta sola, dos oraciones suyas o una pregunta con más texto aceptada con motivo.
+        self.assertEqual(self.rules(self.sentence("s.t-1", "你一个人去，还是跟朋友一起去？", "¿Vas solo o con amigos?")), [])
+        self.assertEqual(self.rules(self.sentence("s.t-2", "我先付钱。可以扫码吗？", "Primero pago. ¿Puedo pagar con el código?")), [])
+        self.assertEqual(self.rules(self.sentence("s.t-3", "你说什么？再说一遍。", accept_one_speaker="lo dice la misma persona")), [])
+        self.assertTrue(any("necesita su motivo" in e for e in self.rules(dict(qa, accept_one_speaker=""))))
+        self.assertEqual(self.rules(self.sentence("s.t-4", "他说：“你好。”", "Dijo: «hola»; —un inciso— y nada más.")), [])
+
+    def test_the_deck_has_no_dialogue_and_the_old_dialogue_cards_hold_one_turn(self):
+        entries, sentences, exercises = anki.load()
+        self.assertEqual(self.rules(*sentences), [])
+        self.assertFalse(any(s.get("speakers") for s in sentences))
+        self.assertFalse(hasattr(anki, "dialogue_turns"))
+        sby = {s["id"]: s for s in sentences}
+        # Los que se estudiaron conservan su ID (el progreso) y ahora preguntan un solo turno.
+        for xid in ("x.listen.dlg-yi-ge-ren-qu", "x.listen.dlg-zhao-ren", "x.listen.ni-cai-ta-duo-da-le",
+                    "x.listen.ni-jiao-shenme-wo-jiao-dawei"):
+            ex = next(x for x in exercises if x["id"] == xid)
+            s = sby[ex["sentence"]]
+            self.assertIsNone(anki.turn_problem(s), xid)
+            self.assertIn("listen", anki.required_cards(s, {}, eby={e["id"]: e for e in entries}), xid)
+        self.assertEqual(anki.sentence_text(sby["s.ni-yi-ge-ren-qu-haishi-gen-pengyou"]), "你一个人去，还是跟朋友一起去？")
+        self.assertEqual(anki.sentence_text(sby["s.wo-gen-pengyou-yiqi-qu"]), "我跟朋友一起去。")

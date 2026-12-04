@@ -572,12 +572,12 @@ exercises:
     added: 2026-10-23
     lang: es
     type: listen
-    sentence: s.jintian-tianqi-bu-leng-bu-re
-    targets: [s.jintian-tianqi-bu-leng-bu-re]
-    context: [w.ni, w.juede, w.jintian, w.de, w.tianqi, w.zenmeyang, w.wo, w.hen, w.hao, w.bu, w.leng, w.re]
+    sentence: s.jintian-tianqi-hen-hao-bu-leng-bu-re
+    targets: [s.jintian-tianqi-hen-hao-bu-leng-bu-re]
+    context: [w.wo, w.juede, w.jintian, w.de, w.tianqi, w.hen, w.hao, w.bu, w.leng, w.re]
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
-    answer: {meaning: '—¿Qué te parece el tiempo hoy? —Muy bueno: ni frío ni calor.'}
+    answer: {meaning: 'Me parece que hoy hace muy buen tiempo: ni frío ni calor.'}
     comments: []
   - id: x.produce.jintian-feng-hen-da
     added: 2026-10-23
@@ -701,3 +701,14 @@ exercises:
     answer: {meaning: Hoy hace sol.}
     comments:
       - {by: agent, date: '2026-12-01', kind: tip, private: false, text: 'Aquí sí va 是, porque 晴天 es un nombre: «día de sol».'}
+  - id: x.listen.ni-juede-jintian-tianqi-zenmeyang
+    added: 2026-12-04
+    lang: es
+    type: listen
+    sentence: s.ni-juede-jintian-tianqi-zenmeyang
+    targets: [s.ni-juede-jintian-tianqi-zenmeyang]
+    context: [w.ni, w.juede, w.jintian, w.de, w.tianqi, w.zenmeyang]
+    skills: [listening, comprehension]
+    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
+    answer: {meaning: '¿Qué te parece el tiempo hoy?'}
+    comments: []

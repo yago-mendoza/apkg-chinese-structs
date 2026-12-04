@@ -1609,14 +1609,14 @@ exercises:
     added: 2026-10-10
     lang: es
     type: listen
-    sentence: s.dlg-huilai
-    targets: [s.dlg-huilai]
-    context: [w.ni, w.huilai, w.le, w.wo, w.jintian, w.hao, w.leng]
+    sentence: s.wo-huilai-le-jintian-hao-leng
+    targets: [s.wo-huilai-le-jintian-hao-leng]
+    context: [w.wo, w.huilai, w.le, w.jintian, w.hao, w.leng]
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
-    answer: {meaning: —¡Ya has vuelto! —Ya estoy aquí. ¡Qué frío hace hoy!}
+    answer: {meaning: 'Ya estoy aquí. ¡Qué frío hace hoy!'}
     comments:
-      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '你回来了 no pregunta: es el saludo al ver llegar a alguien. En 好冷, 好 delante intensifica: «qué frío».'}
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '我回来了 «ya estoy aquí», al llegar a casa. En 好冷, 好 delante intensifica: «qué frío».'}
   - id: x.nuance.zaoshang-mingtian
     added: '2026-10-10'
     lang: es

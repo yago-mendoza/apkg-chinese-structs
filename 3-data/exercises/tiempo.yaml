@@ -955,12 +955,12 @@ exercises:
     added: 2026-10-10
     lang: es
     type: listen
-    sentence: s.dlg-shenmeshihou
-    targets: [s.dlg-shenmeshihou]
-    context: [w.ni, e.shenmeshihou, w.qu, w.zhongguo, w.mingnian, w.wo, w.xiang, w.zuo.sit, w.feiji]
+    sentence: s.mingnian-wo-xiang-zuo-feiji-qu
+    targets: [s.mingnian-wo-xiang-zuo-feiji-qu]
+    context: [w.mingnian, w.wo, w.xiang, w.zuo.sit, w.feiji, w.qu]
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
-    answer: {meaning: '—¿Cuándo vas a China? —El año que viene. Quiero ir en avión.'}
+    answer: {meaning: 'El año que viene. Quiero ir en avión.'}
     comments:
       - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '坐飞机去: cómo vas, delante del verbo, con 坐 «sentarse» para cualquier transporte.'}
   - id: x.charsound.hou
@@ -1414,12 +1414,12 @@ exercises:
     added: 2026-10-11
     lang: es
     type: listen
-    sentence: s.dlg-ji-dian
-    targets: [s.dlg-ji-dian]
-    context: [w.xianzai, w.ji, w.dian.oclock, w.ba, w.ban, w.tai, w.wan, w.le, w.women, w.zou, w.ba.particle]
+    sentence: s.tai-wan-le-women-zou-ba
+    targets: [s.tai-wan-le-women-zou-ba]
+    context: [w.tai, w.wan, w.le, w.women, w.zou, w.ba.particle]
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
-    answer: {meaning: '—¿Qué hora es? —Las ocho y media. —Es tardísimo, ¡vámonos!'}
+    answer: {meaning: 'Es tardísimo, ¡vámonos!'}
     comments:
       - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 'El 了 de 太晚了 no es pasado: da énfasis. 吧 convierte 我们走 en una propuesta.'}
   - id: x.contrast.dian.oclock
@@ -1993,7 +1993,7 @@ exercises:
     added: '2026-10-26'
     lang: es
     type: compose
-    targets: [s.ni-na-tian-keyi-lai, s.dlg-na-tian-jianmian, s.women-yiqi-qu-ba]
+    targets: [s.ni-na-tian-keyi-lai, s.women-na-tian-jianmian, s.women-yiqi-qu-ba]
     words: [w.na.which, w.jianmian, w.yiqi, w.keyi, w.ba.particle]
     skills: [production, speaking]
     prompt: {text: 'Construye. Quieres quedar con un compañero para comer esta semana: propón vernos y pregunta qué día puede, con estas palabras o con otras.'}
@@ -2047,14 +2047,14 @@ exercises:
     added: 2026-10-26
     lang: es
     type: listen
-    sentence: s.dlg-na-tian-jianmian
-    targets: [s.dlg-na-tian-jianmian]
-    context: [w.women, w.na.which, w.tian, w.jianmian, w.mingtian, w.zenmeyang, w.hao, w.jian]
+    sentence: s.women-na-tian-jianmian
+    targets: [s.women-na-tian-jianmian]
+    context: [w.women, w.na.which, w.tian, w.jianmian]
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
-    answer: {meaning: '—¿Qué día quedamos? —¿Qué tal mañana? —Vale, ¡hasta mañana!'}
+    answer: {meaning: '¿Qué día quedamos?'}
     comments:
-      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '哪天 va sin 个: 天 ya es una unidad. 明天见 «hasta mañana».'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '哪天 va sin 个: 天 ya es una unidad.'}
   - id: x.charsound.jing
     added: 2026-10-26
     lang: es
@@ -2320,14 +2320,14 @@ exercises:
     added: 2026-10-31
     lang: es
     type: listen
-    sentence: s.dlg-dao-jia-le-ma
-    targets: [s.dlg-dao-jia-le-ma]
-    context: [w.ni, w.dao.reach, w.jia, w.le, w.ma, w.hai.still, w.mei, w.wo, w.kuai.fast, w.hao, w.lushang, w.xiaoxin]
+    sentence: s.hai-mei-wo-kuai-dao-le
+    targets: [s.hai-mei-wo-kuai-dao-le]
+    context: [w.hai.still, w.mei, w.wo, w.kuai.fast, w.dao.reach, w.le]
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
-    answer: {meaning: '—¿Ya has llegado a casa? —Todavía no, ya casi estoy. —Vale, ¡ten cuidado por el camino!'}
+    answer: {meaning: 'Todavía no, ya casi estoy.'}
     comments:
-      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '路上小心 «ten cuidado por el camino»: se dice al despedir a alguien.'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '快…了 «a punto de»: 我快到了 «ya casi llego».'}
   - id: x.charsound.mian
     added: 2026-10-31
     lang: es
@@ -2442,12 +2442,12 @@ exercises:
     added: 2026-11-06
     lang: es
     type: listen
-    sentence: s.dlg-zhoumo-zuo-shenme
-    targets: [s.dlg-zhoumo-zuo-shenme]
-    context: [w.ni, w.zhoumo, w.zuo.do, w.shenme, w.le, w.mei, w.zai.at, w.jia, w.xiuxi]
+    sentence: s.mei-zuo-shenme-zai-jia-xiuxi
+    targets: [s.mei-zuo-shenme-zai-jia-xiuxi]
+    context: [w.mei, w.zuo.do, w.shenme, w.zai.at, w.jia, w.xiuxi]
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
-    answer: {meaning: '—¿Qué hiciste el fin de semana? —Nada especial: descansar en casa.'}
+    answer: {meaning: 'Nada especial: descansar en casa.'}
     comments:
       - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '没做什么 «nada especial»: 没 niega lo que pasó. 在家 va delante de 休息.'}
   - id: x.nuance.shuijiao-juede

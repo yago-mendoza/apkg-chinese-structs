@@ -121,39 +121,50 @@ sentences:
       - {text: ？}
     translation: {es: '¿Quieres ver la tele?', en: 'Do you want to watch TV?'}
     source: {origin: review, batch: 014-2026-10-26-duplicados-diagramas-y-recuadros, file: review-013-2026-10-23-pagar-opinar-y-contrastes.md, date: '2026-10-26'}
-  - id: s.dlg-shouji-zai-nali
+  - id: s.wo-de-shouji-zai-nali
+    use: hear
+    kind: example
+    segments:
+      - {text: 我, ref: w.wo, pinyin: wǒ}
+      - {text: 的, ref: w.de, pinyin: de}
+      - {text: 手机, ref: w.shouji, pinyin: shǒujī}
+      - {text: 在, ref: w.zai.at, pinyin: zài}
+      - {text: 哪里, ref: w.nali, pinyin: nǎlǐ}
+      - {text: ？}
+    translation: {es: '¿Dónde está mi móvil?', en: 'Where''s my phone?'}
+    source: {origin: review, batch: 014-2026-10-26-duplicados-diagramas-y-recuadros, file: review-013-2026-10-23-pagar-opinar-y-contrastes.md, date: '2026-10-26'}
+  - id: s.zai-zheli-zhege-shi-ni-de-ma
     use: hear
     kind: example
     listen: true
-    listen_reason: 'Diálogo hecho para oír, turno a turno.'
-    speakers: [A, B, B, A]
+    listen_reason: 'Turno de un diálogo partido el 2026-12-04 (`one-turn-per-card`): hereda su tarjeta de oír.'
     segments:
-      - {text: 我, ref: w.wo, pinyin: 'wǒ'}
-      - {text: 的, ref: w.de, pinyin: 'de'}
-      - {text: 手机, ref: w.shouji, pinyin: 'shǒujī'}
-      - {text: 在, ref: w.zai.at, pinyin: 'zài'}
-      - {text: 哪里, ref: w.nali, pinyin: 'nǎlǐ'}
-      - {text: ？}
-      - {text: 在, ref: w.zai.at, pinyin: 'zài'}
-      - {text: 这里, ref: w.zheli, pinyin: 'zhèlǐ'}
+      - {text: 在, ref: w.zai.at, pinyin: zài}
+      - {text: 这里, ref: w.zheli, pinyin: zhèlǐ}
       - {text: ！}
-      - {text: 这, ref: w.zhe, pinyin: 'zhè'}
-      - {text: 个, ref: w.ge, pinyin: 'ge'}
-      - {text: 是, ref: w.shi, pinyin: 'shì'}
-      - {text: 你, ref: w.ni, pinyin: 'nǐ'}
-      - {text: 的, ref: w.de, pinyin: 'de'}
-      - {text: 吗, ref: w.ma, pinyin: 'ma'}
+      - {text: 这, ref: w.zhe, pinyin: zhè}
+      - {text: 个, ref: w.ge, pinyin: ge}
+      - {text: 是, ref: w.shi, pinyin: shì}
+      - {text: 你, ref: w.ni, pinyin: nǐ}
+      - {text: 的, ref: w.de, pinyin: de}
+      - {text: 吗, ref: w.ma, pinyin: ma}
       - {text: ？}
-      - {text: 不, ref: w.bu, pinyin: 'bú', sandhi: true}
-      - {text: 是, ref: w.shi, pinyin: 'shì'}
+    translation: {es: '¡Aquí! ¿Este es tuyo?', en: 'Here! Is this yours?'}
+    source: {origin: review, batch: 014-2026-10-26-duplicados-diagramas-y-recuadros, file: review-013-2026-10-23-pagar-opinar-y-contrastes.md, date: '2026-10-26'}
+  - id: s.bushi-nage-shi-wo-de
+    use: hear
+    kind: example
+    segments:
+      - {text: 不, ref: w.bu, pinyin: bú, sandhi: true}
+      - {text: 是, ref: w.shi, pinyin: shì}
       - {text: ，}
-      - {text: 那, ref: w.na.that, pinyin: 'nà'}
-      - {text: 个, ref: w.ge, pinyin: 'ge'}
-      - {text: 是, ref: w.shi, pinyin: 'shì'}
-      - {text: 我, ref: w.wo, pinyin: 'wǒ'}
-      - {text: 的, ref: w.de, pinyin: 'de'}
+      - {text: 那, ref: w.na.that, pinyin: nà}
+      - {text: 个, ref: w.ge, pinyin: ge}
+      - {text: 是, ref: w.shi, pinyin: shì}
+      - {text: 我, ref: w.wo, pinyin: wǒ}
+      - {text: 的, ref: w.de, pinyin: de}
       - {text: 。}
-    translation: {es: '—¿Dónde está mi móvil? —¡Aquí! ¿Este es tuyo? —No, el mío es aquel.', en: '—Where is my phone? —Here! —Is this one yours? —No, mine is that one.'}
+    translation: {es: 'No, el mío es aquel.', en: 'No, that one is mine.'}
     source: {origin: review, batch: 014-2026-10-26-duplicados-diagramas-y-recuadros, file: review-013-2026-10-23-pagar-opinar-y-contrastes.md, date: '2026-10-26'}
   - id: s.wo-zhu-zai-san-lou
     use: say

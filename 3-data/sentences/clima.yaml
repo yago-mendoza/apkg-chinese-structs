@@ -143,34 +143,40 @@ sentences:
       - {text: ？}
     translation: {es: '¿Te parece que hoy hace calor?', en: 'Do you think it''s hot today?'}
     source: {origin: class, batch: 011-2026-10-16-clase-primero-edad-y-opiniones, file: 'diapositivas 2026-10-15', date: '2026-10-15'}
-  - id: s.jintian-tianqi-bu-leng-bu-re
+  - id: s.ni-juede-jintian-tianqi-zenmeyang
+    use: hear
+    kind: example
+    segments:
+      - {text: 你, ref: w.ni, pinyin: nǐ}
+      - {text: 觉得, ref: w.juede, pinyin: juéde}
+      - {text: 今天, ref: w.jintian, pinyin: jīntiān}
+      - {text: 的, ref: w.de, pinyin: de}
+      - {text: 天气, ref: w.tianqi, pinyin: tiānqì}
+      - {text: 怎么样, ref: w.zenmeyang, pinyin: zěnmeyàng}
+      - {text: ？}
+    translation: {es: '¿Qué te parece el tiempo hoy?', en: 'What do you think of today''s weather?'}
+    source: {origin: class, batch: 013-2026-10-23-pagar-opinar-y-contrastes, file: diapositivas 2026-10-23, date: '2026-10-23'}
+  - id: s.jintian-tianqi-hen-hao-bu-leng-bu-re
     use: hear
     kind: example
     listen: true
-    listen_reason: 'Diálogo breve de clase para entender de corrido: pregunta de opinión y respuesta con 不…不….'
+    listen_reason: 'Turno de un diálogo partido el 2026-12-04 (`one-turn-per-card`): hereda su tarjeta de oír.'
     segments:
-      - {text: 你, ref: w.ni, pinyin: 'nǐ'}
-      - {text: 觉得, ref: w.juede, pinyin: 'juéde'}
-      - {text: 今天, ref: w.jintian, pinyin: 'jīntiān'}
-      - {text: 的, ref: w.de, pinyin: 'de'}
-      - {text: 天气, ref: w.tianqi, pinyin: 'tiānqì'}
-      - {text: 怎么样, ref: w.zenmeyang, pinyin: 'zěnmeyàng'}
-      - {text: ？}
-      - {text: 我, ref: w.wo, pinyin: 'wǒ'}
-      - {text: 觉得, ref: w.juede, pinyin: 'juéde'}
-      - {text: 今天, ref: w.jintian, pinyin: 'jīntiān'}
-      - {text: 的, ref: w.de, pinyin: 'de'}
-      - {text: 天气, ref: w.tianqi, pinyin: 'tiānqì'}
-      - {text: 很, ref: w.hen, pinyin: 'hěn'}
-      - {text: 好, ref: w.hao, pinyin: 'hǎo'}
+      - {text: 我, ref: w.wo, pinyin: wǒ}
+      - {text: 觉得, ref: w.juede, pinyin: juéde}
+      - {text: 今天, ref: w.jintian, pinyin: jīntiān}
+      - {text: 的, ref: w.de, pinyin: de}
+      - {text: 天气, ref: w.tianqi, pinyin: tiānqì}
+      - {text: 很, ref: w.hen, pinyin: hěn}
+      - {text: 好, ref: w.hao, pinyin: hǎo}
       - {text: ，}
-      - {text: 不, ref: w.bu, pinyin: 'bù'}
-      - {text: 冷, ref: w.leng, pinyin: 'lěng'}
-      - {text: 不, ref: w.bu, pinyin: 'bù', sandhi: 'bù → bú delante de cuarto tono'}
-      - {text: 热, ref: w.re, pinyin: 'rè'}
+      - {text: 不, ref: w.bu, pinyin: bù}
+      - {text: 冷, ref: w.leng, pinyin: lěng}
+      - {text: 不, ref: w.bu, pinyin: bù, sandhi: bù → bú delante de cuarto tono}
+      - {text: 热, ref: w.re, pinyin: rè}
       - {text: 。}
-    translation: {es: '—¿Qué te parece el tiempo hoy? —Muy bueno: ni frío ni calor.', en: '—What do you think of today''s weather? —Very nice: neither cold nor hot.'}
-    source: {origin: class, batch: 013-2026-10-23-pagar-opinar-y-contrastes, file: 'diapositivas 2026-10-23', date: '2026-10-23'}
+    translation: {es: 'Me parece que hoy hace muy buen tiempo: ni frío ni calor.', en: 'I think the weather''s very nice today: neither cold nor hot.'}
+    source: {origin: class, batch: 013-2026-10-23-pagar-opinar-y-contrastes, file: diapositivas 2026-10-23, date: '2026-10-23'}
   - id: s.jintian-feng-hen-da
     use: say
     kind: example

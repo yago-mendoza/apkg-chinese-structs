@@ -555,30 +555,6 @@ exercises:
     prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 帮助}
     answer: {hanzi: 帮助, pinyin: bāngzhù, meaning: ayudar; ayuda}
     comments: []
-  - id: x.produce.duibuqi-meiguanxi
-    added: 2026-10-01
-    lang: es
-    type: produce
-    sentence: s.duibuqi-meiguanxi
-    targets: [s.duibuqi-meiguanxi]
-    context: [w.duibuqi, e.meiguanxi]
-    skills: [production, speaking]
-    prompt: {text: 'Alguien te pide perdón y le quitas importancia. Di los dos turnos en voz alta: «¡Perdón! —No pasa nada.»'}
-    answer: {meaning: —¡Perdón! —No pasa nada.}
-    comments:
-      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '没关系 es «no tiene relación»: no importa. Responde a una disculpa.'}
-  - id: x.produce.xiexie-bukeqi
-    added: 2026-10-01
-    lang: es
-    type: produce
-    sentence: s.xiexie-bukeqi
-    targets: [s.xiexie-bukeqi]
-    context: [e.xiexie, e.bukeqi]
-    skills: [production, speaking]
-    prompt: {text: 'Te dan las gracias y respondes. Di los dos turnos en voz alta: «¡Gracias! —De nada.»'}
-    answer: {meaning: —¡Gracias! —De nada.}
-    comments:
-      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '不客气 es «no hagas cumplidos»: la respuesta a 谢谢.'}
   - id: x.produce.tai-xiexie-ni-le
     added: 2026-10-01
     lang: es
@@ -716,18 +692,6 @@ exercises:
     prompt: {text: 'Escribe el tono de cada sílaba (1–4, 5 = neutro).', hanzi: 再说一遍, pinyin: zai shuo yi bian}
     answer: {typed: '4124', hanzi: 再说一遍, pinyin: zài shuō yí biàn, meaning: '¿puedes repetirlo?, dilo otra vez'}
     comments: []
-  - id: x.comprehension.llega-tarde
-    added: 2026-10-02
-    lang: es
-    type: comprehension
-    targets: [s.buhaoyisi-wo-lai-wan-le, s.duibuqi-meiguanxi]
-    skills: [reading, comprehension]
-    script: hanzi
-    prompt: {text: 'Lee el diálogo en voz alta. Al terminar, abre la pregunta.'}
-    question: {es: '¿Qué ha pasado, y qué le contestan?'}
-    answer: {meaning: 'Ha llegado tarde y pide perdón; le dicen que no pasa nada.'}
-    comments:
-      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '来晚了: venir + cómo salió, «tarde». 了 porque ya ha pasado.'}
   - id: x.tones.qingwen
     added: 2026-10-02
     lang: es
@@ -1390,12 +1354,12 @@ exercises:
     added: 2026-10-08
     lang: es
     type: listen
-    sentence: s.dlg-shei-lai-bang-wo
-    targets: [s.dlg-shei-lai-bang-wo]
-    context: [w.shei, w.lai, w.bang, w.wo, w.ni, w.deng, w.yixia]
+    sentence: s.wo-lai-ni-deng-yixia
+    targets: [s.wo-lai-ni-deng-yixia]
+    context: [w.wo, w.lai, w.ni, w.deng, w.yixia]
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
-    answer: {meaning: '—¿Quién me echa una mano? —¡Yo! Espera un momento.'}
+    answer: {meaning: '¡Yo! Espera un momento.'}
     comments:
       - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '谁来…？ «¿quién se encarga?»; 我来！ «¡yo!». 来 aquí es encargarse, no venir.'}
   - id: x.charsound.si
@@ -2171,12 +2135,12 @@ exercises:
     added: 2026-10-01
     lang: es
     type: produce
-    sentence: s.keyi-ma-keyi
-    targets: [s.keyi-ma-keyi]
+    sentence: s.keyi-ma
+    targets: [s.keyi-ma]
     context: [w.keyi, w.ma]
     skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «¿Se puede? —Sí, se puede.»'}
-    answer: {meaning: '¿Se puede? —Sí, se puede.'}
+    prompt: {text: 'Dilo en chino, en voz alta: «¿Se puede?»'}
+    answer: {meaning: '¿Se puede?'}
     comments:
       - {by: agent, date: '2026-12-01', kind: tip, private: false, text: 'Se contesta repitiendo el verbo: 可以吗？ —可以。 No hay un «sí» único.'}
   - id: x.produce.wo-ye-xihuan
@@ -2630,14 +2594,12 @@ exercises:
     added: 2026-10-31
     lang: es
     type: listen
-    sentence: s.dlg-zhao-ren
-    targets: [s.dlg-zhao-ren]
-    context: [e.nihao, w.wo, w.zhao, w.ren, w.ta.he, w.jiao, w.shenme, w.mingzi, w.dawei, w.qing, e.shaodeng, w.zhu.live,
-      w.zai.at, w.num.si, w.num.er, w.num.liu, w.fangjian]
+    sentence: s.qing-shaodeng-ta-zhu-zai-426
+    targets: [s.qing-shaodeng-ta-zhu-zai-426]
+    context: [w.qing, e.shaodeng, w.ta.he, w.zhu.live, w.zai.at, w.num.si, w.num.er, w.num.liu, w.fangjian]
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
-    answer: {meaning: '—Hola, busco a una persona. —¿Cómo se llama? —Se llama David. —Un momento: está en la habitación
-        426.'}
+    answer: {meaning: 'Un momento: está en la habitación 426.'}
     comments:
       - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '找人 es «buscar a alguien»; 请稍等 lo dice quien atiende. El número de la habitación se lee cifra a cifra: 四二六.'}
   - id: x.produce.yao-wo-bang-ni-ma
@@ -3543,3 +3505,25 @@ exercises:
     answer: {meaning: 'Mañana no tienes que trabajar, ¿verdad?'}
     comments:
       - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '不用 + verbo: no tener que. 对吧 al final pide que te den la razón.'}
+  - id: x.listen.ta-jiao-shenme-mingzi
+    added: 2026-12-04
+    lang: es
+    type: listen
+    sentence: s.ta-jiao-shenme-mingzi
+    targets: [s.ta-jiao-shenme-mingzi]
+    context: [w.ta.he, w.jiao, w.shenme, w.mingzi]
+    skills: [listening, comprehension]
+    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
+    answer: {meaning: '¿Cómo se llama?'}
+    comments: []
+  - id: x.listen.ta-jiao-dawei
+    added: 2026-12-04
+    lang: es
+    type: listen
+    sentence: s.ta-jiao-dawei
+    targets: [s.ta-jiao-dawei]
+    context: [w.ta.he, w.jiao, w.dawei]
+    skills: [listening, comprehension]
+    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
+    answer: {meaning: Se llama David.}
+    comments: []

@@ -614,34 +614,39 @@ def sentence_core(s):
     return "".join(g["text"] for g in s.get("segments", []) if not g.get("optional"))
 
 
-TURN_END = {"。", "？", "！", "?", "!"}
+# Un turno por frase (`one-turn-per-card`, YAGO 2026-12-04): una frase es lo que dice una sola persona. Un diálogo
+# («¿Vas solo o con amigos? —Voy con amigos.») se parte en sus turnos, cada uno su frase; las conversaciones enteras
+# viven aparte, en 3-data/conversations/, para la web.
+TURN_DASH = re.compile(r"(?:^|\s)—\S")
+QUESTION_THEN_MORE = re.compile(r"[？?][^？?！!。]*\S.*[\u3400-\u9fff]")
 
 
-def dialogue_turns(s):
-    """Un diálogo (`speakers`: quién dice cada oración, en orden) partido en turnos: [(quién, segmentos, texto,
-    traducción)]. Las oraciones seguidas de la misma persona son un turno; la traducción se parte por sus rayas
-    («—¿Vas solo? —Voy con amigos.»). Sin `speakers`, o si no cuadra, []. Review 014: «tres audios distintos, cada
-    uno con su persona, para entender que es una conversación y escucharlos uno a uno»."""
-    who = s.get("speakers") or []
-    pieces, cur = [], []
-    for g in s.get("segments", []):
-        cur.append(g)
-        if g["text"] in TURN_END:
-            pieces.append(cur)
-            cur = []
-    if cur:
-        pieces.append(cur)
-    if not who or len(who) != len(pieces):
-        return []
-    turns = []
-    for w, segs in zip(who, pieces):
-        if turns and turns[-1][0] == w:
-            turns[-1] = (w, turns[-1][1] + segs)
-        else:
-            turns.append((w, segs))
-    tr = [t.strip() for t in ((s.get("translation") or {}).get("es") or "").split("—") if t.strip()]
-    tr = tr if len(tr) == len(turns) else [""] * len(turns)
-    return [(w, segs, "".join(g["text"] for g in segs), t) for (w, segs), t in zip(turns, tr)]
+def turn_problem(s):
+    """Por qué esta frase parece llevar más de un turno (dos personas), o None. `speakers` o una traducción con una
+    raya por turno lo dicen seguro; una pregunta seguida de más texto, casi: si es de una sola persona (你说什么？再说
+    一遍。), lleva `accept_one_speaker` con su motivo."""
+    if s.get("speakers"):
+        return "lleva `speakers`: es un diálogo"
+    tr = s.get("translation") or {}
+    if any(len(TURN_DASH.findall(tr.get(k) or "")) >= 2 for k in ("es", "en")):
+        return "su traducción lleva una raya por turno: es un diálogo"
+    if QUESTION_THEN_MORE.search(sentence_text(s)) and not s.get("accept_one_speaker"):
+        return ("una pregunta seguida de más texto: si contesta otra persona, es un diálogo; si es de la misma, "
+                "`accept_one_speaker` con motivo")
+    return None
+
+
+def turn_rules(sentences, errors):
+    """`one-turn-per-card`: error por cada frase que lleva más de un turno."""
+    for s in sentences:
+        reason = s.get("accept_one_speaker")
+        if reason is not None and not (isinstance(reason, str) and reason.strip()):
+            errors.append(f"{s['id']}: accept_one_speaker necesita su motivo")
+            continue
+        why = turn_problem(s)
+        if why:
+            errors.append(f"{s['id']}: {why}. Una frase es el turno de una sola persona, nunca una pregunta con su "
+                          "respuesta: partirla en una frase por turno")
 
 
 def sentence_text(s):
@@ -2779,7 +2784,6 @@ def required_audio(entries, sentences, exercises):
             texts.update(nuance_audio_pieces(ex, eby))
     for s in sentences:                   # toda frase puede salir como ejemplo en cualquier tarjeta
         texts.add(sentence_text(s))
-        texts.update(t[2] for t in dialogue_turns(s))   # y un diálogo, además, turno a turno
     for e in entries:
         if e.get("audio_text"):
             texts.add(e["audio_text"])
@@ -3185,6 +3189,7 @@ def quality_rules(entries, sentences, exercises, eby, sby, errors, warnings):
     grammar_rules(entries, sentences, eby, sby, errors, warnings)
     standard_rules(entries, sentences, eby, errors, warnings)
     number_run_rules(sentences, exercises, errors)
+    turn_rules(sentences, errors)
     connection_rules(entries, sentences, eby, sby, errors, warnings)
     # Una pregunta, una respuesta (review 013): dos tarjetas que se ven igual al preguntar son la misma para el que
     # aprende; un contraste de oído con una opción que suena igual que la respuesta no se puede acertar.
@@ -3487,13 +3492,6 @@ def validate(entries, sentences, exercises, require_audio=True):
             errors.append(f"{s['id']}: optional va en un trozo con su palabra (ref), no en la puntuación")
         if opt and all(g.get("optional") or not g.get("ref") for g in s.get("segments", [])):
             errors.append(f"{s['id']}: todo es opcional; algo tiene que quedar")
-        # Un diálogo turno a turno: una persona por oración, y la traducción con una raya por turno.
-        if s.get("speakers"):
-            turns = dialogue_turns(s)
-            if not turns:
-                errors.append(f"{s['id']}: speakers lleva una persona por oración (acabada en 。？！), en orden")
-            elif not all(t[3] for t in turns):
-                warnings.append(f"{s['id']}: la traducción de un diálogo lleva una raya (—) por turno")
     # Fórmula o ejemplo (docs/design.md, «Datos»): en cuanto se clasifican, ninguna frase se queda sin decidir.
     if any("kind" in s for s in sentences):
         warnings += [f"{s['id']}: frase sin kind (formula o example)" for s in sentences if "kind" not in s]
@@ -3579,10 +3577,8 @@ def validate(entries, sentences, exercises, require_audio=True):
         # bórralas»). Un matiz que necesita un párrafo se parte en situaciones o huecos.
         # En un matiz cuenta la línea de delante (`answer.short`, o su primera frase); el porqué va a su panel.
         graded = nuance_split(ans)[0] if ex.get("type") == "nuance" else (ans.get("meaning") or "")
-        # Lo que no se puntúa por su `meaning`: dónde sale un hanzi suelto, un diálogo turno a turno, leer o construir.
-        dialogue = (sby.get(ex.get("sentence")) or {}).get("speakers") or any(
-            (sby.get(t) or {}).get("speakers") for t in ex.get("targets", []))
-        if (ex.get("type") not in ("comprehension", "compose", "charsound") and not ex.get("pair") and not dialogue
+        # Lo que no se puntúa por su `meaning`: dónde sale un hanzi suelto, leer o construir.
+        if (ex.get("type") not in ("comprehension", "compose", "charsound") and not ex.get("pair")
                 and len(graded) > ANSWER_MAX):
             warnings.append(f"{xid}: respuesta de {len(graded)} caracteres (máximo {ANSWER_MAX}): una "
                             f"respuesta que se puede puntuar es corta; el porqué va a un panel (en un matiz, "
@@ -3799,11 +3795,6 @@ def tts_readings(text, entries, sentences):
     for s in sentences:
         if sentence_text(s) == text:
             return [(g["text"], fixed.get(g.get("ref"))) for g in s["segments"]]
-    # Un turno de un diálogo, que suena aparte (哦，我也属龙！ lleva su 哦 ò como la frase entera).
-    for s in sentences:
-        for _, segs, turn, _ in dialogue_turns(s):
-            if turn == text:
-                return [(g["text"], fixed.get(g.get("ref"))) for g in segs]
     # Un hanzi suelto es un solo audio para todas sus entradas: la lectura fijada solo vale si todas la comparten
     # (得 es děi en w.dei y de en w.de.complement; con děi, las tarjetas de de sonaban mal).
     same = {e.get("tts") for e in entries if e.get("hanzi") == text}
@@ -4048,9 +4039,6 @@ hr.split { border: 0; border-top: 2px solid var(--line); margin: 16px 0 6px; }
 /* Lo opcional, entre paréntesis y algo más apagado (review 014); suena igual en el audio. */
 .seg.opt { opacity: .62; }
 /* Un diálogo, turno a turno, cada persona con su audio (review 014). */
-.turns { display: flex; flex-direction: column; align-items: center; gap: 6px; margin-top: 8px; }
-.turn .who, .turn-line .who { font: 700 14px/1 Menlo, Consolas, monospace; color: var(--muted); margin-right: 8px; }
-.turn-line { padding: 8px 0; } .turn-line + .turn-line { border-top: 1px solid var(--line); }
 .seg.opt .py::before, .seg.opt .hz::before { content: "("; } .seg.opt .py::after, .seg.opt .hz::after { content: ")"; }
 .seg.opt .py.none::before, .seg.opt .py.none::after { content: none; }
 /* Los clasificadores, con un recuadro dentro de la línea, como un atajo de teclado (review 014). */
@@ -4524,12 +4512,6 @@ def card_fields(ex, eby, sby, manifest, media_files):
         # las dos, una tras otra, y se pregunta cuál es cuál; detrás, las dos con su audio para volver a compararlas.
         prompt_audio = " ".join(f'<span class="pair-n">{i}</span>{sound(it["hanzi"], manifest, media_files)}'
                                 for i, it in enumerate(ex["pair"], 1))
-    turns = dialogue_turns(sent) if sent and ex["type"] == "listen" else []
-    if turns and prompt.get("audio"):
-        # Un diálogo, turno a turno: cada persona con su audio, para oírlo como una conversación (review 014).
-        prompt_audio = '<div class="turns">' + "".join(
-            f'<div class="turn"><span class="who">🗣️ {esc(w)}</span>{sound(text, manifest, media_files)}</div>'
-            for w, _, text, _ in turns) + "</div>"
     if prompt.get("audio") and not prompt_audio:
         # Solo ocurre con --allow-missing-audio: que la tarjeta no parezca rota.
         prompt_audio = '<div class="task">(audio pendiente)</div>'
@@ -4569,11 +4551,6 @@ def card_fields(ex, eby, sby, manifest, media_files):
                        f'<span class="vs-py">{esc(it["pinyin"])}</span><span class="vs-gl">{esc(it.get("meaning", ""))}</span>'
                        f'{sound(it["hanzi"], manifest, media_files)}</div>' for i, it in enumerate(ex["pair"], 1))
         meaning = ans.get("meaning")
-    elif turns:
-        back = "".join(f'<div class="turn-line"><span class="who">🗣️ {esc(w)}</span>{render_sentence(sent, segments=segs)}'
-                       + sentence_tr(sent, lang, tr)
-                       + f'{sound(text, manifest, media_files)}</div>' for w, segs, text, tr in turns)
-        meaning = None if all(t[3] for t in turns) else ans.get("meaning")
     elif sent:
         back = render_sentence(sent)
         meaning = sent.get("translation", {}).get(lang) if ex["type"] == "cloze" else ans.get("meaning")
@@ -5715,9 +5692,6 @@ def export_dictionary(entries, sentences, exercises, history_cache=None, batch=N
                       "pinyin": sentence_pinyin(x),
                       "segments": [{"text": g["text"], "ref": g.get("ref"), "pinyin": g.get("pinyin")}
                                    | ({"optional": True} if g.get("optional") else {}) for g in x.get("segments", [])],
-                      # Un diálogo, turno a turno: quién habla, su texto y su audio (la web puede oírlo por turnos).
-                      **({"turns": [{"speaker": w, "text": t, "translation": tr, "audio": audio(t)}
-                                    for w, _, t, tr in dialogue_turns(x)]} if dialogue_turns(x) else {}),
                       "translation": x.get("translation") or {}, "audio": audio(sentence_text(x)),
                       "kind": x.get("kind")}
                      for x in sentences if x.get("use") != "drop"]

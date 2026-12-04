@@ -1516,14 +1516,14 @@ exercises:
     added: 2026-10-16
     lang: es
     type: listen
-    sentence: s.dlg-yifu-zhen-haokan
-    targets: [s.dlg-yifu-zhen-haokan]
-    context: [w.zhe, w.jian.cl, w.yifu, w.zhen, w.haokan, w.ni, w.shuo, w.de.complement, w.dui]
+    sentence: s.zhe-jian-yifu-zhen-haokan
+    targets: [s.zhe-jian-yifu-zhen-haokan]
+    context: [w.zhe, w.jian.cl, w.yifu, w.zhen, w.haokan]
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
-    answer: {meaning: —¡Qué bonita es esta prenda! —Tienes razón.}
+    answer: {meaning: '¡Qué bonita es esta prenda!'}
     comments:
-      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '件 es el clasificador de la ropa. 你说得对 «tienes razón»: verbo + 得 + valoración.'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '件 es el clasificador de la ropa. 真 delante del adjetivo: «qué bonita».'}
   - id: x.listen.wo-juede-zhe-ben-shu-zhen-youqu
     added: 2026-10-16
     lang: es
@@ -2292,14 +2292,14 @@ exercises:
     added: 2026-10-23
     lang: es
     type: listen
-    sentence: s.dlg-ni-juede-zhege-zenmeyang
-    targets: [s.dlg-ni-juede-zhege-zenmeyang]
-    context: [w.ni, w.juede, w.zhe, w.ge, w.zenmeyang, w.wo, w.bucuo, w.ye, w.women, w.mai, w.ba.particle]
+    sentence: s.wo-ye-juede-bucuo-women-mai-ba
+    targets: [s.wo-ye-juede-bucuo-women-mai-ba]
+    context: [w.wo, w.ye, w.juede, w.bucuo, w.women, w.mai, w.ba.particle]
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
-    answer: {meaning: '—¿Qué te parece este? —Me parece bien. —A mí también, ¡nos lo llevamos!'}
+    answer: {meaning: 'A mí también me parece bien, ¡nos lo llevamos!'}
     comments:
-      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '怎么样 pide una opinión. 吧 al final propone: 我们买吧 «nos lo llevamos».'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '我也觉得不错 «a mí también me parece bien». 吧 al final propone: 我们买吧 «nos lo llevamos».'}
   - id: x.cloze.geng
     added: '2026-10-26'
     lang: es

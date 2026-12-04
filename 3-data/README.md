@@ -34,9 +34,10 @@ Fuente de verdad del mazo, mantenida por el agente. Un archivo por tema en cada 
 ## Frases (`sentences/`)
 
 - `id` con prefijo `s.`; `use: say` (frase modelo, se practica diciéndola) o `hear` (de ejemplo, se practica escuchándola). `kind: formula | example`: fórmula que se usa tal cual en una situación, o ejemplo que enseña una palabra o estructura (`docs/design.md`, «Datos»). `listen: true | false` con `listen_reason` decide a mano la tarjeta de oír. `useful: true` con `useful_reason`: un ejemplo que sirve por sí solo en la vida real y gana las tarjetas de su `use`; un ejemplo sin él no tiene tarjetas propias (`cards-for-formulas-only`).
-- `segments: [{text, ref, pinyin, sandhi, optional}]`: cada trozo enlaza a su entrada; `sandhi` si el pinyin escrito es el realizado (不 → bú); `optional: true` si se puede quitar sin cambiar el sentido (sale entre paréntesis; el audio lo dice). `speakers: [A, B, …]` en un diálogo: quién dice cada oración, en orden.
+- `segments: [{text, ref, pinyin, sandhi, optional}]`: cada trozo enlaza a su entrada; `sandhi` si el pinyin escrito es el realizado (不 → bú); `optional: true` si se puede quitar sin cambiar el sentido (sale entre paréntesis; el audio lo dice). Una frase es el turno de una sola persona (`one-turn-per-card`): nada de `speakers` ni de pregunta y respuesta juntas.
 - `translation: {es, en}`; `source`.
 - `accept_number_run` (motivo): la frase encadena varios números y se oye como una sola cosa (un teléfono, contar del uno al diez). Sin él, `check` da error con dos o más números sueltos seguidos (`one-number-per-card`); vale también en un ejercicio cuya respuesta en chino los encadena.
+- `accept_one_speaker` (motivo): la frase lleva una pregunta seguida de más texto y lo dice todo la misma persona (你说什么？再说一遍。). Sin él, `check` lo da por un diálogo.
 
 ## Ejercicios (`exercises/`)
 

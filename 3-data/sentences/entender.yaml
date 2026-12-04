@@ -192,22 +192,21 @@ sentences:
       - {text: 。}
     translation: {es: Esto… quería preguntar una cosa., en: Um… I wanted to ask something.}
     source: {origin: inbox, batch: 010-2026-10-11-construir-numeros-y-movimiento, file: review-009-2026-10-10-situaciones-huecos-y-contrastes.md, date: '2026-10-11'}
-  - id: s.dlg-shenme-yisi
+  - id: s.wo-ye-bu-zhidao
     use: hear
     kind: example
-    speakers: [A, B, A]
     segments:
-      - {text: 这, ref: w.zhe, pinyin: zhè}
-      - {text: 个, ref: w.ge, pinyin: ge}
-      - {text: 是, ref: w.shi, pinyin: shì}
-      - {text: 什么, ref: w.shenme, pinyin: shénme}
-      - {text: 意思, ref: w.yisi, pinyin: yìsi}
-      - {text: ？}
       - {text: 我, ref: w.wo, pinyin: wǒ}
       - {text: 也, ref: w.ye, pinyin: yě}
       - {text: 不, ref: w.bu, pinyin: bù}
       - {text: 知道, ref: w.zhidao, pinyin: zhīdao}
       - {text: 。}
+    translation: {es: 'Yo tampoco lo sé.', en: 'I don''t know either.'}
+    source: {origin: inbox, batch: 010-2026-10-11-construir-numeros-y-movimiento, file: review-009-2026-10-10-situaciones-huecos-y-contrastes.md, date: '2026-10-11'}
+  - id: s.meiguanxi-women-wen-yixia-laoshi-ba
+    use: hear
+    kind: example
+    segments:
       - {text: 没关系, ref: e.meiguanxi, pinyin: méi guānxi}
       - {text: ，}
       - {text: 我们, ref: w.women, pinyin: wǒmen}
@@ -216,7 +215,7 @@ sentences:
       - {text: 老师, ref: w.laoshi, pinyin: lǎoshī}
       - {text: 吧, ref: w.ba.particle, pinyin: ba}
       - {text: ！}
-    translation: {es: '—¿Qué significa esto? —Yo tampoco lo sé. —No pasa nada, ¡preguntemos a la profesora!', en: '—What does this mean? —I don''t know either. —No problem, let''s ask the teacher!'}
+    translation: {es: 'No pasa nada, ¡preguntemos a la profesora!', en: 'No problem, let''s ask the teacher!'}
     source: {origin: inbox, batch: 010-2026-10-11-construir-numeros-y-movimiento, file: review-009-2026-10-10-situaciones-huecos-y-contrastes.md, date: '2026-10-11'}
   - id: s.wo-mei-ting-mingbai
     use: say
@@ -707,6 +706,7 @@ sentences:
   - id: s.ni-shuo-shenme-zai-shuo-yi-bian
     use: say
     kind: formula
+    accept_one_speaker: 'Lo dice la misma persona: pregunta y pide que se lo repitan.'
     segments:
       - {pinyin: nǐ, ref: w.ni, text: 你}
       - {pinyin: shuō, ref: w.shuo, text: 说}

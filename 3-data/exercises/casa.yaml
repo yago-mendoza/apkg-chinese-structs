@@ -934,14 +934,14 @@ exercises:
     added: 2026-10-26
     lang: es
     type: listen
-    sentence: s.dlg-shouji-zai-nali
-    targets: [s.dlg-shouji-zai-nali]
-    context: [w.wo, w.de, w.shouji, w.zai.at, w.nali, w.zheli, w.zhe, w.ge, w.shi, w.ni, w.ma, w.bu, w.na.that]
+    sentence: s.zai-zheli-zhege-shi-ni-de-ma
+    targets: [s.zai-zheli-zhege-shi-ni-de-ma]
+    context: [w.zai.at, w.zheli, w.zhe, w.ge, w.shi, w.ni, w.de, w.ma]
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
-    answer: {meaning: '—¿Dónde está mi móvil? —¡Aquí! —¿Este es tuyo? —No, el mío es aquel.'}
+    answer: {meaning: '¡Aquí! ¿Este es tuyo?'}
     comments:
-      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '这个 «este», 那个 «aquel». En 那个是我的 basta con 的: la cosa ya se sabe.'}
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '这个 «este». 你的 «tuyo»: 的 detrás del pronombre, y la cosa ya se sabe.'}
   - id: x.pair.shu-chu
     added: '2026-10-31'
     lang: es

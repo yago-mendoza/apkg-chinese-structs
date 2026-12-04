@@ -1849,12 +1849,12 @@ exercises:
     added: 2026-10-23
     lang: es
     type: listen
-    sentence: s.zhege-beizi-duoshao-qian-35
-    targets: [s.zhege-beizi-duoshao-qian-35]
-    context: [w.zhe, w.ge, w.beizi, e.duoshaoqian, w.num.san, w.num.shi, w.num.wu, w.yuan.money]
+    sentence: s.zhege-beizi-sanshiwu-yuan
+    targets: [s.zhege-beizi-sanshiwu-yuan]
+    context: [w.zhe, w.ge, w.beizi, w.num.san, w.num.shi, w.num.wu, w.yuan.money]
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
-    answer: {meaning: '—¿Cuánto cuesta este vaso? —Treinta y cinco yuanes.'}
+    answer: {meaning: 'Este vaso cuesta treinta y cinco yuanes.'}
     comments:
       - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '元 es lo que pone en la etiqueta; al hablar se dice 块: 三十五块.'}
   - id: x.produce.zheli-you-hen-duo-ren
@@ -1941,27 +1941,26 @@ exercises:
     added: 2026-10-23
     lang: es
     type: listen
-    sentence: s.dlg-zai-chaoshi
-    targets: [s.dlg-zai-chaoshi]
-    context: [w.zhe, w.ge, e.duoshaoqian, w.num.shi, w.num.wu, w.kuai, w.youdian, w.gui, w.keyi, w.pianyi, w.yidian, w.ma, w.hao,
-      w.ba.particle, w.num.er]
+    sentence: s.youdian-gui-keyi-pianyi-yidian-ma
+    targets: [s.youdian-gui-keyi-pianyi-yidian-ma]
+    context: [w.youdian, w.gui, w.keyi, w.pianyi, w.yidian, w.ma]
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
-    answer: {meaning: '—¿Cuánto cuesta esto? —Quince yuanes. —Es un poco caro, ¿me lo deja más barato? —Vale, doce.'}
+    answer: {meaning: 'Es un poco caro, ¿me lo deja más barato?'}
     comments:
-      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '有点贵 se queja del precio; 便宜一点 pide una rebaja; 好吧 la acepta: «vale».'}
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '有点贵 se queja del precio; 便宜一点 pide una rebaja.'}
   - id: x.listen.dlg-xian-fuqian-saoma
     added: 2026-10-23
     lang: es
     type: listen
-    sentence: s.dlg-xian-fuqian-saoma
-    targets: [s.dlg-xian-fuqian-saoma]
+    sentence: s.wo-xian-fuqian-keyi-saoma-ma
+    targets: [s.wo-xian-fuqian-keyi-saoma-ma]
     context: [w.wo, w.xian.first, w.fuqian, w.keyi, w.saoma, w.ma]
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
-    answer: {meaning: '—Primero pago. ¿Puedo pagar con el código? —Sí.'}
+    answer: {meaning: 'Primero pago. ¿Puedo pagar con el código?'}
     comments:
-      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '先 «primero» va delante del verbo: 我先付钱. Se contesta 可以 «sí, se puede».'}
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '先 «primero» va delante del verbo: 我先付钱. 扫码, «escanear el código», es pagar con el móvil.'}
   - id: x.cloze.yao.must
     added: '2026-10-26'
     lang: es
@@ -2035,12 +2034,12 @@ exercises:
     added: 2026-10-26
     lang: es
     type: listen
-    sentence: s.dlg-yao-nage
-    targets: [s.dlg-yao-nage]
-    context: [w.ni, w.yao, w.nage, w.wo, w.zhe, w.ge, w.bu, w.na.that, w.tai, w.gui, w.le, w.pianyi, w.yidian]
+    sentence: s.wo-yao-zhege-buyao-nage
+    targets: [s.wo-yao-zhege-buyao-nage]
+    context: [w.wo, w.yao, w.zhe, w.ge, w.bu, w.na.that, w.tai, w.gui, w.le, w.pianyi, w.yidian]
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
-    answer: {meaning: '—¿Cuál quieres? —Este, aquel no. Este es demasiado caro; aquel es un poco más barato.'}
+    answer: {meaning: 'Este, aquel no. Este es demasiado caro; aquel es un poco más barato.'}
     comments:
       - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '太…了 es «demasiado»; 一点 detrás del adjetivo compara: 便宜一点 «un poco más barato».'}
   - id: x.choice.yao-you-weight
@@ -2353,3 +2352,14 @@ exercises:
     answer: {choice: b, hanzi: 在, pinyin: zài, meaning: estar en (un lugar)}
     comments:
     - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 'Los dos llevan una cruz: en 这, la X de 文 sobre el camino 辶; en 在, la cruz de 土 abajo a la derecha.'}
+  - id: x.listen.zhege-beizi-duoshao-qian
+    added: 2026-12-04
+    lang: es
+    type: listen
+    sentence: s.zhege-beizi-duoshao-qian
+    targets: [s.zhege-beizi-duoshao-qian]
+    context: [w.zhe, w.ge, w.beizi, e.duoshaoqian]
+    skills: [listening, comprehension]
+    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
+    answer: {meaning: '¿Cuánto cuesta este vaso?'}
+    comments: []

@@ -286,28 +286,28 @@ sentences:
       - {text: ！}
     translation: {es: ¡Invito yo!, en: My treat!}
     source: {origin: inbox, batch: 009-2026-10-10-situaciones-huecos-y-contrastes, file: review-008-2026-10-08-pedir-ayuda-lugares-y-finales.md, date: '2026-10-09'}
-  - id: s.dlg-zenmele
+  - id: s.ni-zenme-le
     use: hear
     kind: example
-    listen: true
-    listen_reason: 'Diálogo hecho para oír, turno a turno.'
-    speakers: [A, B, A]
     segments:
       - {text: 你, ref: w.ni, pinyin: nǐ}
       - {text: 怎么了, ref: e.zenmele, pinyin: zěnme le}
       - {text: ？}
-      - {text: 我, ref: w.wo, pinyin: wǒ}
-      - {text: 还, ref: w.hai.still, pinyin: hái}
-      - {text: 没, ref: w.mei, pinyin: méi}
-      - {text: 吃饭, ref: w.chifan, pinyin: chīfàn}
-      - {text: 。}
+    translation: {es: '¿Qué te pasa?', en: 'What''s wrong?'}
+    source: {origin: inbox, batch: 009-2026-10-10-situaciones-huecos-y-contrastes, file: review-008-2026-10-08-pedir-ayuda-lugares-y-finales.md, date: '2026-10-09'}
+  - id: s.zou-ba-women-qu-chifan
+    use: hear
+    kind: example
+    listen: true
+    listen_reason: 'Turno de un diálogo partido el 2026-12-04 (`one-turn-per-card`): hereda su tarjeta de oír.'
+    segments:
       - {text: 走吧, ref: e.zouba, pinyin: zǒu ba}
       - {text: ，}
       - {text: 我们, ref: w.women, pinyin: wǒmen}
       - {text: 去, ref: w.qu, pinyin: qù}
       - {text: 吃饭, ref: w.chifan, pinyin: chīfàn}
       - {text: ！}
-    translation: {es: '—¿Qué te pasa? —Todavía no he comido. —Venga, ¡vamos a comer!', en: '—What''s wrong? —I haven''t eaten yet. —Come on, let''s go eat!'}
+    translation: {es: 'Venga, ¡vamos a comer!', en: 'Come on, let''s go eat!'}
     source: {origin: inbox, batch: 009-2026-10-10-situaciones-huecos-y-contrastes, file: review-008-2026-10-08-pedir-ayuda-lugares-y-finales.md, date: '2026-10-09'}
   - id: s.wo-xihuan-he-cha
     use: say
@@ -377,23 +377,34 @@ sentences:
       - {text: 。}
     translation: {es: Yo también quiero comer eso., en: I'd like to eat that too.}
     source: {origin: inbox, batch: 010-2026-10-11-construir-numeros-y-movimiento, file: review-009-2026-10-10-situaciones-huecos-y-contrastes.md, date: '2026-10-11'}
-  - id: s.dlg-shui
+  - id: s.ni-yao-shui-ma
     use: hear
     kind: example
-    listen: true
-    listen_reason: 'Diálogo hecho para oír, turno a turno.'
-    speakers: [A, B, A]
     segments:
       - {text: 你, ref: w.ni, pinyin: nǐ}
       - {text: 要, ref: w.yao, pinyin: yào}
       - {text: 水, ref: w.shui, pinyin: shuǐ}
       - {text: 吗, ref: w.ma, pinyin: ma}
       - {text: ？}
+    translation: {es: '¿Quieres agua?', en: 'Do you want water?'}
+    source: {origin: inbox, batch: 010-2026-10-11-construir-numeros-y-movimiento, file: review-009-2026-10-10-situaciones-huecos-y-contrastes.md, date: '2026-10-11'}
+  - id: s.buyao-xiexie
+    use: hear
+    kind: example
+    segments:
       - {text: 不, ref: w.bu, pinyin: bú, sandhi: true}
       - {text: 要, ref: w.yao, pinyin: yào}
       - {text: ，}
       - {text: 谢谢, ref: e.xiexie, pinyin: xièxie}
       - {text: 。}
+    translation: {es: 'No, gracias.', en: 'No, thanks.'}
+    source: {origin: inbox, batch: 010-2026-10-11-construir-numeros-y-movimiento, file: review-009-2026-10-10-situaciones-huecos-y-contrastes.md, date: '2026-10-11'}
+  - id: s.meiwenti-yinwei-wo-ye-meiyou-shui
+    use: hear
+    kind: example
+    listen: true
+    listen_reason: 'Turno de un diálogo partido el 2026-12-04 (`one-turn-per-card`): hereda su tarjeta de oír.'
+    segments:
       - {text: 没问题, ref: e.meiwenti, pinyin: méi wèntí}
       - {text: ，}
       - {text: 因为, ref: w.yinwei, pinyin: yīnwèi}
@@ -402,7 +413,7 @@ sentences:
       - {text: 没有, ref: w.meiyou, pinyin: méiyǒu}
       - {text: 水, ref: w.shui, pinyin: shuǐ}
       - {text: ！}
-    translation: {es: '—¿Quieres agua? —No, gracias. —Sin problema, ¡porque yo tampoco tengo agua!', en: '—Do you want water? —No, thanks. —No problem, because I don''t have any water either!'}
+    translation: {es: 'Sin problema, ¡porque yo tampoco tengo agua!', en: 'No problem, because I don''t have any water either!'}
     source: {origin: inbox, batch: 010-2026-10-11-construir-numeros-y-movimiento, file: review-009-2026-10-10-situaciones-huecos-y-contrastes.md, date: '2026-10-11'}
   - id: s.wo-xihuan-chi-hanbao
     use: say

@@ -1842,14 +1842,14 @@ exercises:
     added: 2026-10-11
     lang: es
     type: listen
-    sentence: s.dlg-e-le
-    targets: [s.dlg-e-le]
-    context: [w.ni, e.zenmele, w.wo, w.e.hungry, w.le, w.ye, w.women, w.qu, w.chifan, w.ba.particle]
+    sentence: s.wo-ye-e-le-women-qu-chifan-ba
+    targets: [s.wo-ye-e-le-women-qu-chifan-ba]
+    context: [w.wo, w.ye, w.e.hungry, w.le, w.women, w.qu, w.chifan, w.ba.particle]
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
-    answer: {meaning: '—¿Qué te pasa? —Tengo hambre. —Yo también, ¡vamos a comer!'}
+    answer: {meaning: 'Yo también tengo hambre, ¡vamos a comer!'}
     comments:
-      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '你怎么了 es «¿qué te pasa?». 饿了: el 了 dice que ahora tienes hambre.'}
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '饿了: el 了 dice que ahora tienes hambre. 我也饿了 «yo también».'}
   - id: x.contrast.nan
     added: 2026-10-11
     lang: es

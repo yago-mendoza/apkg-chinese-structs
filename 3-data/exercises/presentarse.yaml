@@ -1939,12 +1939,12 @@ exercises:
     added: 2026-10-10
     lang: es
     type: listen
-    sentence: s.dlg-zhende
-    targets: [s.dlg-zhende]
-    context: [w.wo, w.hui.can, w.shuo, w.zhongwen, e.zhendema, w.zhende, w.zai.progressive, w.xuexi]
+    sentence: s.zhende-wo-zai-xuexi-zhongwen
+    targets: [s.zhende-wo-zai-xuexi-zhongwen]
+    context: [w.zhende, w.wo, w.zai.progressive, w.xuexi, w.zhongwen]
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
-    answer: {meaning: '—Hablo chino. —¿En serio? —¡De verdad! Lo estoy estudiando.'}
+    answer: {meaning: '¡De verdad! Estoy estudiando chino.'}
     comments:
       - {by: agent, kind: tip, private: false, date: '2026-12-01', text: '真的 sirve de pregunta, 真的吗？ «¿en serio?», y de respuesta, 真的！ «¡de verdad!».'}
   - id: x.contrast.wang.surname
@@ -2168,23 +2168,23 @@ exercises:
     added: 2026-10-16
     lang: es
     type: listen
-    sentence: s.dlg-zhongguo-xuesheng-ma
-    targets: [s.dlg-zhongguo-xuesheng-ma]
-    context: [w.ni, w.shi, w.zhongguo, w.xuesheng, w.ma, w.bu, w.wo, w.meiguo]
+    sentence: s.bushi-wo-shi-meiguo-xuesheng
+    targets: [s.bushi-wo-shi-meiguo-xuesheng]
+    context: [w.bu, w.shi, w.wo, w.meiguo, w.xuesheng]
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
-    answer: {meaning: '—¿Eres estudiante chino? —No, soy estudiante estadounidense.'}
+    answer: {meaning: 'No, soy estudiante estadounidense.'}
     comments: []
   - id: x.listen.dlg-ni-shi-xuesheng-ma
     added: 2026-10-16
     lang: es
     type: listen
-    sentence: s.dlg-ni-shi-xuesheng-ma
-    targets: [s.dlg-ni-shi-xuesheng-ma]
-    context: [w.ni, w.shi, w.xuesheng, w.ma, w.bu, w.wo, w.laoshi]
+    sentence: s.bushi-wo-shi-laoshi
+    targets: [s.bushi-wo-shi-laoshi]
+    context: [w.bu, w.shi, w.wo, w.laoshi]
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
-    answer: {meaning: '—¿Eres estudiante? —No, soy profesora.'}
+    answer: {meaning: 'No, soy profesora.'}
     comments: []
   - id: x.listen.dawei-shi-meiguoren
     added: 2026-10-16
@@ -2237,14 +2237,14 @@ exercises:
     added: 2026-10-16
     lang: es
     type: listen
-    sentence: s.ni-jiao-shenme-wo-jiao-dawei
-    targets: [s.ni-jiao-shenme-wo-jiao-dawei]
-    context: [w.ni, w.jiao, w.shenme, w.mingzi, w.wo, w.dawei]
+    sentence: s.ni-jiao-shenme-mingzi
+    targets: [s.ni-jiao-shenme-mingzi]
+    context: [w.ni, w.jiao, w.shenme, w.mingzi]
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
-    answer: {meaning: '—¿Cómo te llamas? —Me llamo David.'}
+    answer: {meaning: '¿Cómo te llamas?'}
     comments:
-      - {by: agent, kind: tip, private: false, date: '2026-12-01', text: 'La respuesta repite la pregunta y pone el nombre donde estaba 什么名字.'}
+      - {by: agent, kind: tip, private: false, date: '2026-12-01', text: '叫 «llamarse» + 什么名字: literalmente, «¿te llamas qué nombre?».'}
   - id: x.listen.nin-jiao-shenme-mingzi
     added: 2026-10-16
     lang: es
@@ -2887,25 +2887,24 @@ exercises:
     added: 2026-10-23
     lang: es
     type: listen
-    sentence: s.ni-cai-ta-duo-da-le
-    targets: [s.ni-cai-ta-duo-da-le]
-    context: [w.ni, w.cai.guess, w.ta.he, w.duoda, w.le, w.wo, w.jinnian, w.num.er, w.num.shi, w.sui, w.zuoyou]
+    sentence: s.wo-cai-ta-ershi-sui-zuoyou
+    targets: [s.wo-cai-ta-ershi-sui-zuoyou]
+    context: [w.wo, w.cai.guess, w.ta.he, w.jinnian, w.num.er, w.num.shi, w.sui, w.zuoyou]
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
-    answer: {meaning: '—¿Cuántos años crees que tiene? —Creo que tiene unos veinte.'}
+    answer: {meaning: 'Creo que tiene unos veinte años.'}
     comments:
-      - {by: agent, kind: tip, private: false, date: '2026-12-01', text: '我猜… contesta a 你猜…: la respuesta repite el verbo de la pregunta.'}
+      - {by: agent, kind: tip, private: false, date: '2026-12-01', text: '猜 es «adivinar»: 我猜 «diría que», a ojo. 左右 detrás de la cifra: «más o menos».'}
   - id: x.listen.pengyou-na-nian-chusheng
     added: 2026-10-23
     lang: es
     type: listen
-    sentence: s.pengyou-na-nian-chusheng
-    targets: [s.pengyou-na-nian-chusheng]
-    context: [w.ni, w.de, w.pengyou, w.shi, w.na.which, w.nian, w.chusheng, w.ta.he, w.num.yi, w.num.jiu, w.num.wu, w.shu.belong,
-      w.zhu]
+    sentence: s.ta-1995-nian-chusheng-shu-zhu
+    targets: [s.ta-1995-nian-chusheng-shu-zhu]
+    context: [w.ta.he, w.shi, w.num.yi, w.num.jiu, w.num.wu, w.nian, w.chusheng, w.de, w.shu.belong, w.zhu]
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
-    answer: {meaning: '—¿En qué año nació tu amigo? —En 1995; es cerdo.'}
+    answer: {meaning: 'Nació en 1995; es cerdo.'}
     comments: []
   - id: x.listen.ba-ma-wo-lai-jieshao
     added: 2026-10-23
@@ -3104,12 +3103,12 @@ exercises:
     added: 2026-10-23
     lang: es
     type: listen
-    sentence: s.dlg-o-wo-ye-shu-long
-    targets: [s.dlg-o-wo-ye-shu-long]
-    context: [w.ni, w.shu.belong, w.shenme, w.wo, w.long, w.o.interj, w.ye]
+    sentence: s.o-wo-ye-shu-long
+    targets: [s.o-wo-ye-shu-long]
+    context: [w.o.interj, w.wo, w.ye, w.shu.belong, w.long]
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
-    answer: {meaning: '—¿De qué signo eres? —Dragón. —¡Anda, yo también!'}
+    answer: {meaning: '¡Anda, yo también soy dragón!'}
     comments:
       - {by: agent, kind: tip, private: false, date: '2026-12-01', text: '也 va delante del verbo: 我也属龙 «yo también».'}
   - id: x.listen.mono-wo-jiao-mengyichen
@@ -3664,3 +3663,47 @@ exercises:
     answer: {choice: a, hanzi: 会, pinyin: huì, meaning: '会: saber hacerlo, porque lo aprendiste.'}
     comments:
     - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '可以 es el permiso; 会, la habilidad aprendida: 我知道怎么游泳，但是我不会游泳.'}
+  - id: x.listen.ni-shi-zhongguo-xuesheng-ma
+    added: 2026-12-04
+    lang: es
+    type: listen
+    sentence: s.ni-shi-zhongguo-xuesheng-ma
+    targets: [s.ni-shi-zhongguo-xuesheng-ma]
+    context: [w.ni, w.shi, w.zhongguo, w.xuesheng, w.ma]
+    skills: [listening, comprehension]
+    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
+    answer: {meaning: '¿Eres estudiante chino?'}
+    comments: []
+  - id: x.listen.ni-shi-xuesheng-ma
+    added: 2026-12-04
+    lang: es
+    type: listen
+    sentence: s.ni-shi-xuesheng-ma
+    targets: [s.ni-shi-xuesheng-ma]
+    context: [w.ni, w.shi, w.xuesheng, w.ma]
+    skills: [listening, comprehension]
+    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
+    answer: {meaning: '¿Eres estudiante?'}
+    comments: []
+  - id: x.listen.ni-cai-ta-duoda-le
+    added: 2026-12-04
+    lang: es
+    type: listen
+    sentence: s.ni-cai-ta-duoda-le
+    targets: [s.ni-cai-ta-duoda-le]
+    context: [w.ni, w.cai.guess, w.ta.he, w.duoda, w.le]
+    skills: [listening, comprehension]
+    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
+    answer: {meaning: '¿Cuántos años crees que tiene?'}
+    comments: []
+  - id: x.listen.ni-de-pengyou-na-nian-chusheng
+    added: 2026-12-04
+    lang: es
+    type: listen
+    sentence: s.ni-de-pengyou-na-nian-chusheng
+    targets: [s.ni-de-pengyou-na-nian-chusheng]
+    context: [w.ni, w.de, w.pengyou, w.shi, w.na.which, w.nian, w.chusheng]
+    skills: [listening, comprehension]
+    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
+    answer: {meaning: '¿En qué año nació tu amigo?'}
+    comments: []

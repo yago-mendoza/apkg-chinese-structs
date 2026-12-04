@@ -1317,14 +1317,14 @@ exercises:
     added: 2026-10-26
     lang: es
     type: listen
-    sentence: s.dlg-qu-nali-chifan
-    targets: [s.dlg-qu-nali-chifan]
-    context: [w.women, w.qu, w.nali, w.chifan, w.nali.there, w.ba.particle, w.tai, w.yuan.far, w.le, w.zai.at, w.zheli, w.chi]
+    sentence: s.nali-tai-yuan-le-women-zai-zheli-chi-ba
+    targets: [s.nali-tai-yuan-le-women-zai-zheli-chi-ba]
+    context: [w.nali.there, w.tai, w.yuan.far, w.le, w.women, w.zai.at, w.zheli, w.chi, w.ba.particle]
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
-    answer: {meaning: '—¿Dónde vamos a comer? —Vamos allí. —Allí está demasiado lejos; comamos aquí.'}
+    answer: {meaning: 'Allí está demasiado lejos; comamos aquí.'}
     comments:
-      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '去哪里吃饭: dos verbos seguidos, ir y luego comer. 吧 lo convierte en propuesta.'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '太…了 «demasiado»: 太远了. 吧 convierte 我们在这里吃 en una propuesta.'}
   - id: x.pair.chaoshi-chaoji
     added: '2026-10-31'
     lang: es

@@ -726,8 +726,26 @@
    "enforcedBy": "`number_run_rules` en `check` (error; `accept_number_run` con motivo)",
    "deterministic": true,
    "step": "3, 7",
-   "rule": "goal «Cómo se practican las frases» (un número por tarjeta)",
+   "rule": "goal «Cómo se practican las frases» (una tarjeta, una cosa)",
    "answer": "YAGO, 2026-12-04, al oír una ristra de números en una de oír (docs/decisions.md)"
+  },
+  {
+   "id": "one-turn-per-card",
+   "group": "sentences",
+   "title": "Un turno por frase",
+   "explain": "Una frase es lo que dice una sola persona: nunca una pregunta con su respuesta; un diálogo se parte en sus turnos, cada uno con sus tarjetas.",
+   "type": "toggle",
+   "default": true,
+   "value": true,
+   "promptFragment": {
+    "true": "Una frase es el turno de una sola persona: nunca una pregunta con su respuesta ni un intercambio entre dos. Un diálogo que llega en los apuntes se parte en sus turnos, cada uno su frase con su traducción y su audio y las tarjetas que merezca; la conversación entera, si vale la pena, va a 3-data/conversations/ para la web. Una pregunta seguida de más texto que dice la misma persona lleva `accept_one_speaker` con motivo.",
+    "false": "Un diálogo breve puede ser una frase con `speakers`, y su tarjeta de oír suena turno a turno."
+   },
+   "enforcedBy": "`turn_rules` en `check` (error; `accept_one_speaker` con motivo)",
+   "deterministic": true,
+   "step": "3, 7",
+   "rule": "goal «Cómo se practican las frases» (una tarjeta, una cosa)",
+   "answer": "YAGO, 2026-12-04: los minidiálogos de pregunta y respuesta, partidos (docs/decisions.md)"
   },
   {
    "id": "pasted-lists",
@@ -925,7 +943,7 @@
     {
      "value": "harder",
      "label": "Hacerlas más difíciles",
-     "effect": "Por debajo del 8 % de fallos en un mes, frases más largas, números y diálogos."
+     "effect": "Por debajo del 8 % de fallos en un mes, frases más largas, números y monólogos."
     },
     {
      "value": "keep",
@@ -939,7 +957,7 @@
     }
    ],
    "promptFragment": {
-    "harder": "Si oír falla menos de un 8 % en un mes, las nuevas de oír pasan a frases más largas, con números y diálogos turno a turno.",
+    "harder": "Si oír falla menos de un 8 % en un mes, las nuevas de oír pasan a frases más largas, con números y monólogos.",
     "keep": "Las tarjetas de oír siguen el criterio de siempre, sin endurecerse por su tasa de fallos.",
     "fewer": "Se crean menos tarjetas de oír."
    },

@@ -55,6 +55,7 @@ sentences:
   - id: s.dlg-ni-shi-shei
     use: hear
     kind: example
+    accept_one_speaker: 'Un monólogo: todas las preguntas son de la misma persona.'
     segments:
       - {text: 你, ref: w.ni, pinyin: nǐ}
       - {text: 是, ref: w.shi, pinyin: shì}
@@ -313,30 +314,37 @@ sentences:
       - {text: 。}
     translation: {es: 'Voy contigo.', en: 'I will go with you.'}
     source: {origin: review, batch: 014-2026-10-26-duplicados-diagramas-y-recuadros, file: review-013-2026-10-23-pagar-opinar-y-contrastes.md, date: '2026-10-26'}
-  - id: s.dlg-yi-ge-ren-qu
+  - id: s.ni-yi-ge-ren-qu-haishi-gen-pengyou
     use: hear
     kind: example
-    speakers: [A, B]
+    listen: true
+    listen_reason: 'Turno de un diálogo partido el 2026-12-04 (`one-turn-per-card`): hereda su tarjeta de oír.'
     segments:
-      - {text: 你, ref: w.ni, pinyin: 'nǐ'}
-      - {text: 一, ref: w.num.yi, pinyin: 'yí', sandhi: true}
-      - {text: 个, ref: w.ge, pinyin: 'ge'}
-      - {text: 人, ref: w.ren, pinyin: 'rén'}
-      - {text: 去, ref: w.qu, pinyin: 'qù'}
+      - {text: 你, ref: w.ni, pinyin: nǐ}
+      - {text: 一, ref: w.num.yi, pinyin: yí, sandhi: true}
+      - {text: 个, ref: w.ge, pinyin: ge}
+      - {text: 人, ref: w.ren, pinyin: rén}
+      - {text: 去, ref: w.qu, pinyin: qù}
       - {text: ，}
-      - {text: 还是, ref: w.haishi, pinyin: 'háishi'}
-      - {text: 跟, ref: w.gen, pinyin: 'gēn'}
-      - {text: 朋友, ref: w.pengyou, pinyin: 'péngyou'}
-      - {text: 一起, ref: w.yiqi, pinyin: 'yìqǐ', sandhi: true}
-      - {text: 去, ref: w.qu, pinyin: 'qù'}
+      - {text: 还是, ref: w.haishi, pinyin: háishi}
+      - {text: 跟, ref: w.gen, pinyin: gēn}
+      - {text: 朋友, ref: w.pengyou, pinyin: péngyou}
+      - {text: 一起, ref: w.yiqi, pinyin: yìqǐ, sandhi: true}
+      - {text: 去, ref: w.qu, pinyin: qù}
       - {text: ？}
-      - {text: 我, ref: w.wo, pinyin: 'wǒ'}
-      - {text: 跟, ref: w.gen, pinyin: 'gēn'}
-      - {text: 朋友, ref: w.pengyou, pinyin: 'péngyou'}
-      - {text: 一起, ref: w.yiqi, pinyin: 'yìqǐ', sandhi: true}
-      - {text: 去, ref: w.qu, pinyin: 'qù'}
+    translation: {es: '¿Vas solo o con amigos?', en: 'Are you going alone or with friends?'}
+    source: {origin: review, batch: 014-2026-10-26-duplicados-diagramas-y-recuadros, file: review-013-2026-10-23-pagar-opinar-y-contrastes.md, date: '2026-10-26'}
+  - id: s.wo-gen-pengyou-yiqi-qu
+    use: hear
+    kind: example
+    segments:
+      - {text: 我, ref: w.wo, pinyin: wǒ}
+      - {text: 跟, ref: w.gen, pinyin: gēn}
+      - {text: 朋友, ref: w.pengyou, pinyin: péngyou}
+      - {text: 一起, ref: w.yiqi, pinyin: yìqǐ, sandhi: true}
+      - {text: 去, ref: w.qu, pinyin: qù}
       - {text: 。}
-    translation: {es: '—¿Vas solo o con amigos? —Voy con unos amigos.', en: '—Are you going alone or with friends? —I am going with friends.'}
+    translation: {es: 'Voy con unos amigos.', en: 'I''m going with friends.'}
     source: {origin: review, batch: 014-2026-10-26-duplicados-diagramas-y-recuadros, file: review-013-2026-10-23-pagar-opinar-y-contrastes.md, date: '2026-10-26'}
   - id: s.wo-yi-ge-ren-zhu
     use: say

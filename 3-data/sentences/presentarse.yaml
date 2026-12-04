@@ -4,6 +4,8 @@ sentences:
   - id: s.ni-jiao-shenme-mingzi
     use: say
     kind: formula
+    listen: true
+    listen_reason: 'Turno de un diálogo partido el 2026-12-04 (`one-turn-per-card`): hereda su tarjeta de oír.'
     segments:
       - {text: 你, ref: w.ni, pinyin: nǐ}
       - {text: 叫, ref: w.jiao, pinyin: jiào}
@@ -605,20 +607,20 @@ sentences:
       - {text: 。}
     translation: {es: Él y yo somos amigos., en: He and I are friends.}
     source: {origin: inbox, batch: 009-2026-10-10-situaciones-huecos-y-contrastes, file: review-008-2026-10-08-pedir-ayuda-lugares-y-finales.md, date: '2026-10-09'}
-  - id: s.dlg-zhende
+  - id: s.zhende-ma
     use: hear
     kind: example
-    useful: true
-    useful_reason: 'Diálogo breve que se oye tal cual, para entenderlo de oído.'
-    speakers: [A, B, A, A]
     segments:
-      - {text: 我, ref: w.wo, pinyin: wǒ}
-      - {text: 会, ref: w.hui.can, pinyin: huì}
-      - {text: 说, ref: w.shuo, pinyin: shuō}
-      - {text: 中文, ref: w.zhongwen, pinyin: Zhōngwén}
-      - {text: 。}
       - {text: 真的吗, ref: e.zhendema, pinyin: zhēn de ma}
       - {text: ？}
+    translation: {es: '¿En serio?', en: 'Really?'}
+    source: {origin: inbox, batch: 009-2026-10-10-situaciones-huecos-y-contrastes, file: review-008-2026-10-08-pedir-ayuda-lugares-y-finales.md, date: '2026-10-09'}
+  - id: s.zhende-wo-zai-xuexi-zhongwen
+    use: hear
+    kind: example
+    listen: true
+    listen_reason: 'Turno de un diálogo partido el 2026-12-04 (`one-turn-per-card`): hereda su tarjeta de oír.'
+    segments:
       - {text: 真的, ref: w.zhende, pinyin: zhēnde}
       - {text: ！}
       - {text: 我, ref: w.wo, pinyin: wǒ}
@@ -626,7 +628,7 @@ sentences:
       - {text: 学习, ref: w.xuexi, pinyin: xuéxí}
       - {text: 中文, ref: w.zhongwen, pinyin: Zhōngwén}
       - {text: 。}
-    translation: {es: '—Hablo chino. —¿En serio? —¡De verdad! Lo estoy estudiando.', en: '—I speak Chinese. —Really? —Really! I''m studying it.'}
+    translation: {es: '¡De verdad! Estoy estudiando chino.', en: 'Really! I''m studying Chinese.'}
     source: {origin: inbox, batch: 009-2026-10-10-situaciones-huecos-y-contrastes, file: review-008-2026-10-08-pedir-ayuda-lugares-y-finales.md, date: '2026-10-09'}
   - id: s.ta-shi-yi-ge-hen-hao-de-laoshi
     use: say
@@ -692,46 +694,60 @@ sentences:
       - {text: ？}
     translation: {es: '¿De qué país eres?', en: 'Which country are you from?'}
     source: {origin: class, batch: 011-2026-10-16-clase-primero-edad-y-opiniones, file: 'diapositivas 2026-10-15', date: '2026-10-15'}
-  - id: s.dlg-zhongguo-xuesheng-ma
+  - id: s.ni-shi-zhongguo-xuesheng-ma
     use: hear
     kind: example
-    speakers: [A, B]
     segments:
-      - {text: 你, ref: w.ni, pinyin: 'nǐ'}
-      - {text: 是, ref: w.shi, pinyin: 'shì'}
-      - {text: 中国, ref: w.zhongguo, pinyin: 'Zhōngguó'}
-      - {text: 学生, ref: w.xuesheng, pinyin: 'xuéshēng'}
-      - {text: 吗, ref: w.ma, pinyin: 'ma'}
+      - {text: 你, ref: w.ni, pinyin: nǐ}
+      - {text: 是, ref: w.shi, pinyin: shì}
+      - {text: 中国, ref: w.zhongguo, pinyin: Zhōngguó}
+      - {text: 学生, ref: w.xuesheng, pinyin: xuéshēng}
+      - {text: 吗, ref: w.ma, pinyin: ma}
       - {text: ？}
-      - {text: 不, ref: w.bu, pinyin: 'bú', sandhi: 'bù → bú delante de cuarto tono'}
-      - {text: 是, ref: w.shi, pinyin: 'shì'}
-      - {text: ，}
-      - {text: 我, ref: w.wo, pinyin: 'wǒ'}
-      - {text: 是, ref: w.shi, pinyin: 'shì'}
-      - {text: 美国, ref: w.meiguo, pinyin: 'Měiguó'}
-      - {text: 学生, ref: w.xuesheng, pinyin: 'xuéshēng'}
-      - {text: 。}
-    translation: {es: '—¿Eres estudiante chino? —No, soy estudiante estadounidense.', en: 'Are you a Chinese student? No, I''m an American student.'}
-    source: {origin: class, batch: 011-2026-10-16-clase-primero-edad-y-opiniones, file: 'audio de los deberes 2026-09-22', date: '2026-09-22'}
-  - id: s.dlg-ni-shi-xuesheng-ma
+    translation: {es: '¿Eres estudiante chino?', en: 'Are you a Chinese student?'}
+    source: {origin: class, batch: 011-2026-10-16-clase-primero-edad-y-opiniones, file: audio de los deberes 2026-09-22, date: '2026-09-22'}
+  - id: s.bushi-wo-shi-meiguo-xuesheng
     use: hear
     kind: example
-    speakers: [A, B]
+    listen: true
+    listen_reason: 'Turno de un diálogo partido el 2026-12-04 (`one-turn-per-card`): hereda su tarjeta de oír.'
     segments:
-      - {text: 你, ref: w.ni, pinyin: 'nǐ'}
-      - {text: 是, ref: w.shi, pinyin: 'shì'}
-      - {text: 学生, ref: w.xuesheng, pinyin: 'xuéshēng'}
-      - {text: 吗, ref: w.ma, pinyin: 'ma'}
-      - {text: ？}
-      - {text: 不, ref: w.bu, pinyin: 'bú', sandhi: 'bù → bú delante de cuarto tono'}
-      - {text: 是, ref: w.shi, pinyin: 'shì'}
+      - {text: 不, ref: w.bu, pinyin: bú, sandhi: bù → bú delante de cuarto tono}
+      - {text: 是, ref: w.shi, pinyin: shì}
       - {text: ，}
-      - {text: 我, ref: w.wo, pinyin: 'wǒ'}
-      - {text: 是, ref: w.shi, pinyin: 'shì'}
-      - {text: 老师, ref: w.laoshi, pinyin: 'lǎoshī'}
+      - {text: 我, ref: w.wo, pinyin: wǒ}
+      - {text: 是, ref: w.shi, pinyin: shì}
+      - {text: 美国, ref: w.meiguo, pinyin: Měiguó}
+      - {text: 学生, ref: w.xuesheng, pinyin: xuéshēng}
       - {text: 。}
-    translation: {es: '—¿Eres estudiante? —No, soy profesora.', en: 'Are you a student? No, I''m a teacher.'}
-    source: {origin: class, batch: 011-2026-10-16-clase-primero-edad-y-opiniones, file: 'audio de los deberes 2026-09-22', date: '2026-09-22'}
+    translation: {es: 'No, soy estudiante estadounidense.', en: 'No, I''m an American student.'}
+    source: {origin: class, batch: 011-2026-10-16-clase-primero-edad-y-opiniones, file: audio de los deberes 2026-09-22, date: '2026-09-22'}
+  - id: s.ni-shi-xuesheng-ma
+    use: hear
+    kind: example
+    segments:
+      - {text: 你, ref: w.ni, pinyin: nǐ}
+      - {text: 是, ref: w.shi, pinyin: shì}
+      - {text: 学生, ref: w.xuesheng, pinyin: xuéshēng}
+      - {text: 吗, ref: w.ma, pinyin: ma}
+      - {text: ？}
+    translation: {es: '¿Eres estudiante?', en: 'Are you a student?'}
+    source: {origin: class, batch: 011-2026-10-16-clase-primero-edad-y-opiniones, file: audio de los deberes 2026-09-22, date: '2026-09-22'}
+  - id: s.bushi-wo-shi-laoshi
+    use: hear
+    kind: example
+    listen: true
+    listen_reason: 'Turno de un diálogo partido el 2026-12-04 (`one-turn-per-card`): hereda su tarjeta de oír.'
+    segments:
+      - {text: 不, ref: w.bu, pinyin: bú, sandhi: bù → bú delante de cuarto tono}
+      - {text: 是, ref: w.shi, pinyin: shì}
+      - {text: ，}
+      - {text: 我, ref: w.wo, pinyin: wǒ}
+      - {text: 是, ref: w.shi, pinyin: shì}
+      - {text: 老师, ref: w.laoshi, pinyin: lǎoshī}
+      - {text: 。}
+    translation: {es: 'No, soy profesora.', en: 'No, I''m a teacher.'}
+    source: {origin: class, batch: 011-2026-10-16-clase-primero-edad-y-opiniones, file: audio de los deberes 2026-09-22, date: '2026-09-22'}
   - id: s.dawei-shi-meiguoren
     use: hear
     kind: example
@@ -791,21 +807,6 @@ sentences:
       - {text: 老师, ref: w.laoshi, pinyin: 'lǎoshī'}
       - {text: 。}
     translation: {es: 'La conozco: es mi profesora.', en: 'I know her; she''s my teacher.'}
-    source: {origin: class, batch: 011-2026-10-16-clase-primero-edad-y-opiniones, file: 'deberes 2026-09-17', date: '2026-09-17'}
-  - id: s.ni-jiao-shenme-wo-jiao-dawei
-    use: hear
-    kind: example
-    segments:
-      - {text: 你, ref: w.ni, pinyin: 'nǐ'}
-      - {text: 叫, ref: w.jiao, pinyin: 'jiào'}
-      - {text: 什么, ref: w.shenme, pinyin: 'shénme'}
-      - {text: 名字, ref: w.mingzi, pinyin: 'míngzi'}
-      - {text: ？}
-      - {text: 我, ref: w.wo, pinyin: 'wǒ'}
-      - {text: 叫, ref: w.jiao, pinyin: 'jiào'}
-      - {text: 大卫, ref: w.dawei, pinyin: 'Dàwèi'}
-      - {text: 。}
-    translation: {es: '—¿Cómo te llamas? —Me llamo David.', en: 'What''s your name? I''m David.'}
     source: {origin: class, batch: 011-2026-10-16-clase-primero-edad-y-opiniones, file: 'deberes 2026-09-17', date: '2026-09-17'}
   - id: s.nin-jiao-shenme-mingzi
     use: say
@@ -1124,56 +1125,72 @@ sentences:
       - {text: ？}
     translation: {es: '¿De qué signo es usted?', en: 'What''s your sign? (polite)'}
     source: {origin: class, batch: 011-2026-10-16-clase-primero-edad-y-opiniones, file: 'diapositivas 2026-10-13', date: '2026-10-13'}
-  - id: s.ni-cai-ta-duo-da-le
+  - id: s.ni-cai-ta-duoda-le
     use: hear
     kind: example
     segments:
-      - {text: 你, ref: w.ni, pinyin: 'nǐ'}
-      - {text: 猜, ref: w.cai.guess, pinyin: 'cāi'}
-      - {text: 他, ref: w.ta.he, pinyin: 'tā'}
-      - {text: 多大, ref: w.duoda, pinyin: 'duō dà'}
-      - {text: 了, ref: w.le, pinyin: 'le'}
+      - {text: 你, ref: w.ni, pinyin: nǐ}
+      - {text: 猜, ref: w.cai.guess, pinyin: cāi}
+      - {text: 他, ref: w.ta.he, pinyin: tā}
+      - {text: 多大, ref: w.duoda, pinyin: duō dà}
+      - {text: 了, ref: w.le, pinyin: le}
       - {text: ？}
-      - {text: 我, ref: w.wo, pinyin: 'wǒ'}
-      - {text: 猜, ref: w.cai.guess, pinyin: 'cāi'}
-      - {text: 他, ref: w.ta.he, pinyin: 'tā'}
-      - {text: 今年, ref: w.jinnian, pinyin: 'jīnnián', optional: true}
-      - {text: 二, ref: w.num.er, pinyin: 'èr'}
-      - {text: 十, ref: w.num.shi, pinyin: 'shí'}
-      - {text: 岁, ref: w.sui, pinyin: 'suì'}
-      - {text: 左右, ref: w.zuoyou, pinyin: 'zuǒyòu'}
+    translation: {es: '¿Cuántos años crees que tiene?', en: 'How old do you think he is?'}
+    source: {origin: class, batch: 013-2026-10-23-pagar-opinar-y-contrastes, file: diapositivas 2026-10-23, date: '2026-10-23'}
+  - id: s.wo-cai-ta-ershi-sui-zuoyou
+    use: hear
+    kind: example
+    listen: true
+    listen_reason: 'Turno de un diálogo partido el 2026-12-04 (`one-turn-per-card`): hereda su tarjeta de oír.'
+    segments:
+      - {text: 我, ref: w.wo, pinyin: wǒ}
+      - {text: 猜, ref: w.cai.guess, pinyin: cāi}
+      - {text: 他, ref: w.ta.he, pinyin: tā}
+      - {text: 今年, ref: w.jinnian, pinyin: jīnnián, optional: true}
+      - {text: 二, ref: w.num.er, pinyin: èr}
+      - {text: 十, ref: w.num.shi, pinyin: shí}
+      - {text: 岁, ref: w.sui, pinyin: suì}
+      - {text: 左右, ref: w.zuoyou, pinyin: zuǒyòu}
       - {text: 。}
-    translation: {es: '—¿Cuántos años crees que tiene? —Creo que tiene unos veinte.', en: '—How old do you think he is? —I guess he''s about twenty.'}
-    source: {origin: class, batch: 013-2026-10-23-pagar-opinar-y-contrastes, file: 'diapositivas 2026-10-23', date: '2026-10-23'}
-  - id: s.pengyou-na-nian-chusheng
+    translation: {es: 'Creo que tiene unos veinte años.', en: 'I''d guess he''s about twenty.'}
+    source: {origin: class, batch: 013-2026-10-23-pagar-opinar-y-contrastes, file: diapositivas 2026-10-23, date: '2026-10-23'}
+  - id: s.ni-de-pengyou-na-nian-chusheng
     use: hear
     kind: example
     segments:
-      - {text: 你, ref: w.ni, pinyin: 'nǐ'}
-      - {text: 的, ref: w.de, pinyin: 'de'}
-      - {text: 朋友, ref: w.pengyou, pinyin: 'péngyou'}
-      - {text: 是, ref: w.shi, pinyin: 'shì'}
-      - {text: 哪, ref: w.na.which, pinyin: 'nǎ'}
-      - {text: 年, ref: w.nian, pinyin: 'nián'}
-      - {text: 出生, ref: w.chusheng, pinyin: 'chūshēng'}
-      - {text: 的, ref: w.de, pinyin: 'de'}
+      - {text: 你, ref: w.ni, pinyin: nǐ}
+      - {text: 的, ref: w.de, pinyin: de}
+      - {text: 朋友, ref: w.pengyou, pinyin: péngyou}
+      - {text: 是, ref: w.shi, pinyin: shì}
+      - {text: 哪, ref: w.na.which, pinyin: nǎ}
+      - {text: 年, ref: w.nian, pinyin: nián}
+      - {text: 出生, ref: w.chusheng, pinyin: chūshēng}
+      - {text: 的, ref: w.de, pinyin: de}
       - {text: ？}
-      - {text: 他, ref: w.ta.he, pinyin: 'tā'}
-      - {text: 是, ref: w.shi, pinyin: 'shì', optional: true}
-      - {text: 一, ref: w.num.yi, pinyin: 'yī'}
-      - {text: 九, ref: w.num.jiu, pinyin: 'jiǔ'}
-      - {text: 九, ref: w.num.jiu, pinyin: 'jiǔ'}
-      - {text: 五, ref: w.num.wu, pinyin: 'wǔ'}
-      - {text: 年, ref: w.nian, pinyin: 'nián'}
-      - {text: 出生, ref: w.chusheng, pinyin: 'chūshēng'}
-      - {text: 的, ref: w.de, pinyin: 'de', optional: true}
+    translation: {es: '¿En qué año nació tu amigo?', en: 'What year was your friend born?'}
+    source: {origin: class, batch: 013-2026-10-23-pagar-opinar-y-contrastes, file: diapositivas 2026-10-23, date: '2026-10-23'}
+  - id: s.ta-1995-nian-chusheng-shu-zhu
+    use: hear
+    kind: example
+    listen: true
+    listen_reason: 'Turno de un diálogo partido el 2026-12-04 (`one-turn-per-card`): hereda su tarjeta de oír.'
+    segments:
+      - {text: 他, ref: w.ta.he, pinyin: tā}
+      - {text: 是, ref: w.shi, pinyin: shì, optional: true}
+      - {text: 一, ref: w.num.yi, pinyin: yī}
+      - {text: 九, ref: w.num.jiu, pinyin: jiǔ}
+      - {text: 九, ref: w.num.jiu, pinyin: jiǔ}
+      - {text: 五, ref: w.num.wu, pinyin: wǔ}
+      - {text: 年, ref: w.nian, pinyin: nián}
+      - {text: 出生, ref: w.chusheng, pinyin: chūshēng}
+      - {text: 的, ref: w.de, pinyin: de, optional: true}
       - {text: ，}
-      - {text: 他, ref: w.ta.he, pinyin: 'tā'}
-      - {text: 属, ref: w.shu.belong, pinyin: 'shǔ'}
-      - {text: 猪, ref: w.zhu, pinyin: 'zhū'}
+      - {text: 他, ref: w.ta.he, pinyin: tā}
+      - {text: 属, ref: w.shu.belong, pinyin: shǔ}
+      - {text: 猪, ref: w.zhu, pinyin: zhū}
       - {text: 。}
-    translation: {es: '—¿En qué año nació tu amigo? —En 1995; es cerdo.', en: '—What year was your friend born? —In 1995; he''s a Pig.'}
-    source: {origin: class, batch: 013-2026-10-23-pagar-opinar-y-contrastes, file: 'diapositivas 2026-10-23', date: '2026-10-23'}
+    translation: {es: 'Nació en 1995; es cerdo.', en: 'He was born in 1995; he''s a Pig.'}
+    source: {origin: class, batch: 013-2026-10-23-pagar-opinar-y-contrastes, file: diapositivas 2026-10-23, date: '2026-10-23'}
   - id: s.ba-ma-wo-lai-jieshao
     use: say
     kind: example
@@ -1328,29 +1345,30 @@ sentences:
       - {text: 。}
     translation: {es: 'Vengo de España (soy de España).', en: 'I come from Spain.'}
     source: {origin: review, batch: 013-2026-10-23-pagar-opinar-y-contrastes, file: review-012-2026-10-19-querer-poder-y-matices.md, date: '2026-10-23'}
-  - id: s.dlg-o-wo-ye-shu-long
+  - id: s.wo-shu-long
     use: hear
     kind: example
-    useful: true
-    useful_reason: 'Diálogo breve de una charla cualquiera, para entenderlo de oído.'
-    speakers: [A, B, A]
     segments:
-      - {text: 你, ref: w.ni, pinyin: 'nǐ'}
-      - {text: 属, ref: w.shu.belong, pinyin: 'shǔ'}
-      - {text: 什么, ref: w.shenme, pinyin: 'shénme'}
-      - {text: ？}
-      - {text: 我, ref: w.wo, pinyin: 'wǒ'}
-      - {text: 属, ref: w.shu.belong, pinyin: 'shǔ'}
-      - {text: 龙, ref: w.long, pinyin: 'lóng'}
+      - {text: 我, ref: w.wo, pinyin: wǒ}
+      - {text: 属, ref: w.shu.belong, pinyin: shǔ}
+      - {text: 龙, ref: w.long, pinyin: lóng}
       - {text: 。}
-      - {text: 哦, ref: w.o.interj, pinyin: 'ò'}
+    translation: {es: 'Soy dragón.', en: 'I''m a Dragon.'}
+    source: {origin: review, batch: 013-2026-10-23-pagar-opinar-y-contrastes, file: review-012-2026-10-19-querer-poder-y-matices.md, date: '2026-10-23'}
+  - id: s.o-wo-ye-shu-long
+    use: hear
+    kind: example
+    listen: true
+    listen_reason: 'Turno de un diálogo partido el 2026-12-04 (`one-turn-per-card`): hereda su tarjeta de oír.'
+    segments:
+      - {text: 哦, ref: w.o.interj, pinyin: ò}
       - {text: ，}
-      - {text: 我, ref: w.wo, pinyin: 'wǒ'}
-      - {text: 也, ref: w.ye, pinyin: 'yě'}
-      - {text: 属, ref: w.shu.belong, pinyin: 'shǔ'}
-      - {text: 龙, ref: w.long, pinyin: 'lóng'}
+      - {text: 我, ref: w.wo, pinyin: wǒ}
+      - {text: 也, ref: w.ye, pinyin: yě}
+      - {text: 属, ref: w.shu.belong, pinyin: shǔ}
+      - {text: 龙, ref: w.long, pinyin: lóng}
       - {text: ！}
-    translation: {es: '—¿De qué signo eres? —Dragón. —¡Anda, yo también!', en: '—What''s your sign? —Dragon. —Oh, me too!'}
+    translation: {es: '¡Anda, yo también soy dragón!', en: 'Oh, I''m a Dragon too!'}
     source: {origin: review, batch: 013-2026-10-23-pagar-opinar-y-contrastes, file: review-012-2026-10-19-querer-poder-y-matices.md, date: '2026-10-23'}
   - id: s.mono-wo-jiao-mengyichen
     use: hear

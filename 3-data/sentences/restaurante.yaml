@@ -279,25 +279,10 @@ sentences:
       - {text: 。}
     translation: {en: 'Not to go, thanks; we''ll eat here.', es: 'Para llevar no, gracias: comemos aquí.'}
     source: {origin: inbox, batch: 017-2026-11-11-pedir-en-el-restaurante, file: 2026-11-11_para-llevar.md, date: '2026-11-11', with_class: '2026-11-09'}
-  - id: s.dlg-dian-cai
+  - id: s.bu-dabao-women-zai-zheli-chi
     use: hear
     kind: example
-    speakers: [A, B, A, B, A, B, B, A, B]
     segments:
-      - {pinyin: nǐ hǎo, ref: e.nihao, text: 你好}
-      - {text: ，}
-      - {pinyin: jǐ, ref: w.ji, text: 几}
-      - {pinyin: wèi, ref: w.wei.cl, text: 位}
-      - {text: ？}
-      - {pinyin: liǎng, ref: w.liang, text: 两}
-      - {pinyin: wèi, ref: w.wei.cl, text: 位}
-      - {text: 。}
-      - {pinyin: zài, ref: w.zai.at, text: 在}
-      - {pinyin: zhèlǐ, ref: w.zheli, text: 这里}
-      - {pinyin: chī, ref: w.chi, text: 吃}
-      - {pinyin: háishi, ref: w.haishi, text: 还是}
-      - {pinyin: dǎbāo, ref: w.dabao, text: 打包}
-      - {text: ？}
       - {pinyin: bù, ref: w.bu, text: 不}
       - {pinyin: dǎbāo, ref: w.dabao, text: 打包}
       - {text: ，}
@@ -306,10 +291,12 @@ sentences:
       - {pinyin: zhèlǐ, ref: w.zheli, text: 这里}
       - {pinyin: chī, ref: w.chi, text: 吃}
       - {text: 。}
-      - {pinyin: zhè, ref: w.zhe, text: 这}
-      - {pinyin: shì, ref: w.shi, text: 是}
-      - {pinyin: càidān, ref: w.caidan, text: 菜单}
-      - {text: 。}
+    translation: {es: 'No es para llevar: comemos aquí.', en: 'Not to go; we''ll eat here.'}
+    source: {origin: inbox, batch: 017-2026-11-11-pedir-en-el-restaurante, file: 2026-11-11_para-llevar.md, date: '2026-11-11', with_class: '2026-11-09'}
+  - id: s.wo-yao-jiaozi-hai-yao-tang-duoshao-qian
+    use: hear
+    kind: example
+    segments:
       - {pinyin: wǒ, ref: w.wo, text: 我}
       - {pinyin: yào, ref: w.yao, text: 要}
       - {pinyin: jiǎozi, ref: w.jiaozi, text: 饺子}
@@ -321,17 +308,18 @@ sentences:
       - {pinyin: duōshao, ref: w.duoshao, text: 多少}
       - {pinyin: qián, ref: w.qian, text: 钱}
       - {text: ？}
+    translation: {es: 'Quiero jiaozi, y también sopa. ¿Cuánto es?', en: 'Dumplings, and soup too. How much is it?'}
+    source: {origin: inbox, batch: 017-2026-11-11-pedir-en-el-restaurante, file: 2026-11-11_para-llevar.md, date: '2026-11-11', with_class: '2026-11-09'}
+  - id: s.yigong-wushi-kuai
+    use: hear
+    kind: example
+    segments:
       - {pinyin: yígòng, ref: w.yigong, text: 一共}
       - {pinyin: wǔ, ref: w.num.wu, text: 五}
       - {pinyin: shí, ref: w.num.shi, text: 十}
       - {pinyin: kuài, ref: w.kuai, text: 块}
       - {text: 。}
-      - {pinyin: hǎo, ref: w.hao, text: 好}
-      - {text: ，}
-      - {pinyin: wǒ, ref: w.wo, text: 我}
-      - {pinyin: mǎidān, ref: w.maidan, text: 买单}
-      - {text: 。}
-    translation: {en: '—Hello, how many? —Two. —For here or to go? —Not to go; we''ll eat here. —Here''s the menu. —Dumplings, and soup too. How much? —Fifty altogether. —OK, I''ll pay.', es: '—Hola, ¿cuántos son? —Dos. —¿Para tomar aquí o para llevar? —Para llevar no: comemos aquí. —Aquí tiene la carta. —Quiero jiaozi, y también sopa. ¿Cuánto es? —Cincuenta en total. —Vale, pago yo.'}
+    translation: {es: 'Cincuenta yuanes en total.', en: 'Fifty yuan altogether.'}
     source: {origin: inbox, batch: 017-2026-11-11-pedir-en-el-restaurante, file: 2026-11-11_para-llevar.md, date: '2026-11-11', with_class: '2026-11-09'}
   - id: s.buhaoyisi-keyi-gei-wo-caidan-ma
     use: say
@@ -540,6 +528,7 @@ sentences:
   - id: s.zenmeyang-hai-manyi-ma
     use: hear
     kind: formula
+    accept_one_speaker: 'Lo dice el camarero: dos preguntas seguidas.'
     segments:
       - {pinyin: zěnmeyàng, ref: w.zenmeyang, text: 怎么样}
       - {text: ？}
@@ -673,6 +662,7 @@ sentences:
   - id: s.chi-bao-le-ma-bu-gou-hai-you
     use: hear
     kind: formula
+    accept_one_speaker: 'Lo dice el anfitrión: pregunta y ofrece más.'
     segments:
       - {pinyin: 'chī', ref: w.chi, text: 吃}
       - {pinyin: 'bǎo', ref: w.bao.full, text: 饱}

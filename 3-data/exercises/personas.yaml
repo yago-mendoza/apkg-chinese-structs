@@ -1535,12 +1535,12 @@ exercises:
     added: 2026-10-26
     lang: es
     type: listen
-    sentence: s.dlg-yi-ge-ren-qu
-    targets: [s.dlg-yi-ge-ren-qu]
-    context: [w.ni, w.num.yi, w.ge, w.ren, w.qu, w.haishi, w.gen, w.pengyou, w.yiqi, w.wo]
+    sentence: s.ni-yi-ge-ren-qu-haishi-gen-pengyou
+    targets: [s.ni-yi-ge-ren-qu-haishi-gen-pengyou]
+    context: [w.ni, w.num.yi, w.ge, w.ren, w.qu, w.haishi, w.gen, w.pengyou, w.yiqi]
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
-    answer: {meaning: '—¿Vas solo o con amigos? —Voy con unos amigos.'}
+    answer: {meaning: '¿Vas solo o con amigos?'}
     comments:
       - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '还是 es la «o» de las preguntas: ¿solo o con amigos?'}
       - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '一个人 y 跟朋友一起 van delante del verbo 去.'}

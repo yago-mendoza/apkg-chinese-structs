@@ -599,27 +599,33 @@ sentences:
       - {text: ？}
     translation: {es: '¿Puedo probármelo?', en: 'Can I try it on?'}
     source: {origin: inbox, batch: 010-2026-10-11-construir-numeros-y-movimiento, file: review-009-2026-10-10-situaciones-huecos-y-contrastes.md, date: '2026-10-11'}
-  - id: s.zhege-beizi-duoshao-qian-35
+  - id: s.zhege-beizi-duoshao-qian
     use: hear
     kind: example
-    useful: true
-    useful_reason: 'Un intercambio real de tienda, para entender el precio que te dicen.'
     segments:
-      - {text: 这, ref: w.zhe, pinyin: 'zhè'}
-      - {text: 个, ref: w.ge, pinyin: 'ge'}
-      - {text: 杯子, ref: w.beizi, pinyin: 'bēizi'}
-      - {text: 多少钱, ref: e.duoshaoqian, pinyin: 'duōshao qián'}
+      - {text: 这, ref: w.zhe, pinyin: zhè}
+      - {text: 个, ref: w.ge, pinyin: ge}
+      - {text: 杯子, ref: w.beizi, pinyin: bēizi}
+      - {text: 多少钱, ref: e.duoshaoqian, pinyin: duōshao qián}
       - {text: ？}
-      - {text: 这, ref: w.zhe, pinyin: 'zhè'}
-      - {text: 个, ref: w.ge, pinyin: 'ge'}
-      - {text: 杯子, ref: w.beizi, pinyin: 'bēizi'}
-      - {text: 三, ref: w.num.san, pinyin: 'sān'}
-      - {text: 十, ref: w.num.shi, pinyin: 'shí'}
-      - {text: 五, ref: w.num.wu, pinyin: 'wǔ'}
-      - {text: 元, ref: w.yuan.money, pinyin: 'yuán'}
+    translation: {es: '¿Cuánto cuesta este vaso?', en: 'How much is this cup?'}
+    source: {origin: class, batch: 013-2026-10-23-pagar-opinar-y-contrastes, file: diapositivas 2026-10-23, date: '2026-10-23'}
+  - id: s.zhege-beizi-sanshiwu-yuan
+    use: hear
+    kind: example
+    listen: true
+    listen_reason: 'Turno de un diálogo partido el 2026-12-04 (`one-turn-per-card`): hereda su tarjeta de oír.'
+    segments:
+      - {text: 这, ref: w.zhe, pinyin: zhè}
+      - {text: 个, ref: w.ge, pinyin: ge}
+      - {text: 杯子, ref: w.beizi, pinyin: bēizi}
+      - {text: 三, ref: w.num.san, pinyin: sān}
+      - {text: 十, ref: w.num.shi, pinyin: shí}
+      - {text: 五, ref: w.num.wu, pinyin: wǔ}
+      - {text: 元, ref: w.yuan.money, pinyin: yuán}
       - {text: 。}
-    translation: {es: '—¿Cuánto cuesta este vaso? —Treinta y cinco yuanes.', en: '—How much is this cup? —Thirty-five yuan.'}
-    source: {origin: class, batch: 013-2026-10-23-pagar-opinar-y-contrastes, file: 'diapositivas 2026-10-23', date: '2026-10-23'}
+    translation: {es: 'Este vaso cuesta treinta y cinco yuanes.', en: 'This cup is thirty-five yuan.'}
+    source: {origin: class, batch: 013-2026-10-23-pagar-opinar-y-contrastes, file: diapositivas 2026-10-23, date: '2026-10-23'}
   - id: s.zheli-you-liang-jin-zuoyou-de-pingguo
     use: say
     kind: example
@@ -764,56 +770,60 @@ sentences:
       - {text: 。}
     translation: {es: 'Quiero ver otra cosa.', en: 'I''d like to see something else.'}
     source: {origin: gaps, batch: 013-2026-10-23-pagar-opinar-y-contrastes, file: 'propuesta del agente: HSK 1 por frecuencia', date: '2026-10-23'}
-  - id: s.dlg-zai-chaoshi
+  - id: s.shiwu-kuai
     use: hear
     kind: example
-    useful: true
-    useful_reason: 'Un regateo real, de principio a fin.'
-    speakers: [A, B, A, B]
     segments:
-      - {text: 这, ref: w.zhe, pinyin: 'zhè'}
-      - {text: 个, ref: w.ge, pinyin: 'ge'}
-      - {text: 多少钱, ref: e.duoshaoqian, pinyin: 'duōshao qián'}
-      - {text: ？}
-      - {text: 十, ref: w.num.shi, pinyin: 'shí'}
-      - {text: 五, ref: w.num.wu, pinyin: 'wǔ'}
-      - {text: 块, ref: w.kuai, pinyin: 'kuài'}
+      - {text: 十, ref: w.num.shi, pinyin: shí}
+      - {text: 五, ref: w.num.wu, pinyin: wǔ}
+      - {text: 块, ref: w.kuai, pinyin: kuài}
       - {text: 。}
-      - {text: 有点, ref: w.youdian, pinyin: 'yǒudiǎn'}
-      - {text: 贵, ref: w.gui, pinyin: 'guì'}
-      - {text: ，}
-      - {text: 可以, ref: w.keyi, pinyin: 'kěyǐ'}
-      - {text: 便宜, ref: w.pianyi, pinyin: 'piányi'}
-      - {text: 一点, ref: w.yidian, pinyin: 'yìdiǎn', sandhi: 'yī → yì delante de primer, segundo o tercer tono'}
-      - {text: 吗, ref: w.ma, pinyin: 'ma'}
-      - {text: ？}
-      - {text: 好, ref: w.hao, pinyin: 'hǎo'}
-      - {text: 吧, ref: w.ba.particle, pinyin: 'ba'}
-      - {text: ，}
-      - {text: 十, ref: w.num.shi, pinyin: 'shí'}
-      - {text: 二, ref: w.num.er, pinyin: 'èr'}
-      - {text: 块, ref: w.kuai, pinyin: 'kuài'}
-      - {text: 。}
-    translation: {es: '—¿Cuánto cuesta esto? —Quince yuanes. —Es un poco caro, ¿me lo deja más barato? —Vale, doce.', en: '—How much is this? —Fifteen yuan. —That''s a bit expensive, can you make it cheaper? —OK, twelve.'}
+    translation: {es: 'Quince yuanes.', en: 'Fifteen yuan.'}
     source: {origin: review, batch: 013-2026-10-23-pagar-opinar-y-contrastes, file: review-012-2026-10-19-querer-poder-y-matices.md, date: '2026-10-22'}
-  - id: s.dlg-xian-fuqian-saoma
+  - id: s.youdian-gui-keyi-pianyi-yidian-ma
     use: hear
     kind: example
-    useful: true
-    useful_reason: 'Un pago real en la caja.'
-    speakers: [A, A, B]
+    listen: true
+    listen_reason: 'Turno de un diálogo partido el 2026-12-04 (`one-turn-per-card`): hereda su tarjeta de oír.'
     segments:
-      - {text: 我, ref: w.wo, pinyin: 'wǒ'}
-      - {text: 先, ref: w.xian.first, pinyin: 'xiān'}
-      - {text: 付钱, ref: w.fuqian, pinyin: 'fùqián'}
-      - {text: 。}
-      - {text: 可以, ref: w.keyi, pinyin: 'kěyǐ'}
-      - {text: 扫码, ref: w.saoma, pinyin: 'sǎomǎ'}
-      - {text: 吗, ref: w.ma, pinyin: 'ma'}
+      - {text: 有点, ref: w.youdian, pinyin: yǒudiǎn}
+      - {text: 贵, ref: w.gui, pinyin: guì}
+      - {text: ，}
+      - {text: 可以, ref: w.keyi, pinyin: kěyǐ}
+      - {text: 便宜, ref: w.pianyi, pinyin: piányi}
+      - {text: 一点, ref: w.yidian, pinyin: yìdiǎn, sandhi: 'yī → yì delante de primer, segundo o tercer tono'}
+      - {text: 吗, ref: w.ma, pinyin: ma}
       - {text: ？}
-      - {text: 可以, ref: w.keyi, pinyin: 'kěyǐ'}
+    translation: {es: 'Es un poco caro, ¿me lo deja más barato?', en: 'That''s a bit expensive, can you make it cheaper?'}
+    source: {origin: review, batch: 013-2026-10-23-pagar-opinar-y-contrastes, file: review-012-2026-10-19-querer-poder-y-matices.md, date: '2026-10-22'}
+  - id: s.hao-ba-shier-kuai
+    use: hear
+    kind: example
+    segments:
+      - {text: 好, ref: w.hao, pinyin: hǎo}
+      - {text: 吧, ref: w.ba.particle, pinyin: ba}
+      - {text: ，}
+      - {text: 十, ref: w.num.shi, pinyin: shí}
+      - {text: 二, ref: w.num.er, pinyin: èr}
+      - {text: 块, ref: w.kuai, pinyin: kuài}
       - {text: 。}
-    translation: {es: '—Primero pago. ¿Puedo pagar con el código? —Sí.', en: '—I''ll pay first. Can I scan the code? —Yes.'}
+    translation: {es: 'Vale, doce yuanes.', en: 'OK, twelve yuan.'}
+    source: {origin: review, batch: 013-2026-10-23-pagar-opinar-y-contrastes, file: review-012-2026-10-19-querer-poder-y-matices.md, date: '2026-10-22'}
+  - id: s.wo-xian-fuqian-keyi-saoma-ma
+    use: hear
+    kind: example
+    listen: true
+    listen_reason: 'Turno de un diálogo partido el 2026-12-04 (`one-turn-per-card`): hereda su tarjeta de oír.'
+    segments:
+      - {text: 我, ref: w.wo, pinyin: wǒ}
+      - {text: 先, ref: w.xian.first, pinyin: xiān}
+      - {text: 付钱, ref: w.fuqian, pinyin: fùqián}
+      - {text: 。}
+      - {text: 可以, ref: w.keyi, pinyin: kěyǐ}
+      - {text: 扫码, ref: w.saoma, pinyin: sǎomǎ}
+      - {text: 吗, ref: w.ma, pinyin: ma}
+      - {text: ？}
+    translation: {es: 'Primero pago. ¿Puedo pagar con el código?', en: 'I''ll pay first. Can I scan the code?'}
     source: {origin: review, batch: 013-2026-10-23-pagar-opinar-y-contrastes, file: review-012-2026-10-19-querer-poder-y-matices.md, date: '2026-10-22'}
   - id: s.shangdian-you-shui-ma
     use: say
@@ -882,39 +892,34 @@ sentences:
       - {text: 。}
     translation: {es: 'Quiero este, aquel no.', en: 'I want this one, not that one.'}
     source: {origin: review, batch: 014-2026-10-26-duplicados-diagramas-y-recuadros, file: review-013-2026-10-23-pagar-opinar-y-contrastes.md, date: '2026-10-26'}
-  - id: s.dlg-yao-nage
+  - id: s.wo-yao-zhege-buyao-nage
     use: hear
     kind: example
-    useful: true
-    useful_reason: 'Una elección real en una tienda, para entenderla de oído.'
-    speakers: [A, B, B]
+    listen: true
+    listen_reason: 'Turno de un diálogo partido el 2026-12-04 (`one-turn-per-card`): hereda su tarjeta de oír.'
     segments:
-      - {text: 你, ref: w.ni, pinyin: 'nǐ'}
-      - {text: 要, ref: w.yao, pinyin: 'yào'}
-      - {text: 哪个, ref: w.nage, pinyin: 'nǎge'}
-      - {text: ？}
-      - {text: 我, ref: w.wo, pinyin: 'wǒ'}
-      - {text: 要, ref: w.yao, pinyin: 'yào'}
-      - {text: 这, ref: w.zhe, pinyin: 'zhè'}
-      - {text: 个, ref: w.ge, pinyin: 'ge'}
+      - {text: 我, ref: w.wo, pinyin: wǒ}
+      - {text: 要, ref: w.yao, pinyin: yào}
+      - {text: 这, ref: w.zhe, pinyin: zhè}
+      - {text: 个, ref: w.ge, pinyin: ge}
       - {text: ，}
-      - {text: 不, ref: w.bu, pinyin: 'bú', sandhi: true}
-      - {text: 要, ref: w.yao, pinyin: 'yào'}
-      - {text: 那, ref: w.na.that, pinyin: 'nà'}
-      - {text: 个, ref: w.ge, pinyin: 'ge'}
+      - {text: 不, ref: w.bu, pinyin: bú, sandhi: true}
+      - {text: 要, ref: w.yao, pinyin: yào}
+      - {text: 那, ref: w.na.that, pinyin: nà}
+      - {text: 个, ref: w.ge, pinyin: ge}
       - {text: 。}
-      - {text: 这, ref: w.zhe, pinyin: 'zhè'}
-      - {text: 个, ref: w.ge, pinyin: 'ge'}
-      - {text: 太, ref: w.tai, pinyin: 'tài'}
-      - {text: 贵, ref: w.gui, pinyin: 'guì'}
-      - {text: 了, ref: w.le, pinyin: 'le'}
+      - {text: 这, ref: w.zhe, pinyin: zhè}
+      - {text: 个, ref: w.ge, pinyin: ge}
+      - {text: 太, ref: w.tai, pinyin: tài}
+      - {text: 贵, ref: w.gui, pinyin: guì}
+      - {text: 了, ref: w.le, pinyin: le}
       - {text: ，}
-      - {text: 那, ref: w.na.that, pinyin: 'nà'}
-      - {text: 个, ref: w.ge, pinyin: 'ge'}
-      - {text: 便宜, ref: w.pianyi, pinyin: 'piányi'}
-      - {text: 一点, ref: w.yidian, pinyin: 'yìdiǎn', sandhi: true}
+      - {text: 那, ref: w.na.that, pinyin: nà}
+      - {text: 个, ref: w.ge, pinyin: ge}
+      - {text: 便宜, ref: w.pianyi, pinyin: piányi}
+      - {text: 一点, ref: w.yidian, pinyin: yìdiǎn, sandhi: true}
       - {text: 。}
-    translation: {es: '—¿Cuál quieres? —Este, aquel no. Este es demasiado caro; aquel es un poco más barato.', en: '—Which one do you want? —This one, not that one. This one is too expensive; that one is a bit cheaper.'}
+    translation: {es: 'Este, aquel no. Este es demasiado caro; aquel es un poco más barato.', en: 'This one, not that one. This one is too expensive; that one is a bit cheaper.'}
     source: {origin: review, batch: 014-2026-10-26-duplicados-diagramas-y-recuadros, file: review-013-2026-10-23-pagar-opinar-y-contrastes.md, date: '2026-10-26'}
   - id: s.wo-qu-chaoshi-mai-shuiguo
     use: say

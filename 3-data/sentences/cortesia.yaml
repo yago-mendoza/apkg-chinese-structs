@@ -55,26 +55,6 @@ sentences:
       - {text: 。}
     translation: {es: 'Lo siento, me he equivocado.', en: 'I''m sorry, I was wrong.'}
     source: {origin: inbox, batch: 003-2026-10-01-comer-dinero-y-contrastes, file: sin-fecha_pegado-en-el-chat.md, date: '2026-10-01'}
-  - id: s.duibuqi-meiguanxi
-    use: say
-    kind: formula
-    segments:
-      - {text: 对不起, ref: w.duibuqi, pinyin: duìbuqǐ}
-      - {text: ！}
-      - {text: 没关系, ref: e.meiguanxi, pinyin: méi guānxi}
-      - {text: 。}
-    translation: {es: '—¡Perdón! —No pasa nada.', en: '—Sorry! —It''s OK.'}
-    source: {origin: inbox, batch: 003-2026-10-01-comer-dinero-y-contrastes, file: sin-fecha_pegado-en-el-chat-2.md, date: '2026-10-01'}
-  - id: s.xiexie-bukeqi
-    use: say
-    kind: formula
-    segments:
-      - {text: 谢谢, ref: e.xiexie, pinyin: xièxie}
-      - {text: ！}
-      - {text: 不客气, ref: e.bukeqi, pinyin: bú kèqi, sandhi: bù → bú delante de cuarto tono}
-      - {text: 。}
-    translation: {es: '—¡Gracias! —De nada.', en: '—Thanks! —You''re welcome.'}
-    source: {origin: inbox, batch: 003-2026-10-01-comer-dinero-y-contrastes, file: sin-fecha_pegado-en-el-chat-2.md, date: '2026-10-01'}
   - id: s.tai-xiexie-ni-le
     use: say
     kind: formula
@@ -202,27 +182,20 @@ sentences:
       - {text: ？}
     translation: {es: '¿Necesitas ayuda?', en: 'Do you need help?'}
     source: {origin: inbox, batch: 008-2026-10-08-pedir-ayuda-lugares-y-finales, file: review-007-2026-10-07-fechas-ordinales-y-clasificadores.md, date: '2026-10-08'}
-  - id: s.dlg-shei-lai-bang-wo
+  - id: s.wo-lai-ni-deng-yixia
     use: hear
     kind: example
     listen: true
-    listen_reason: 'diálogo para oír: entender una miniescena turno a turno (docs/goal.md, monólogos y diálogos)'
-    speakers: [A, B, B]
+    listen_reason: 'Turno de un diálogo partido el 2026-12-04 (`one-turn-per-card`): hereda su tarjeta de oír.'
     segments:
-      - {text: 谁, ref: w.shei, pinyin: 'shéi'}
-      - {text: 来, ref: w.lai, pinyin: 'lái'}
-      - {text: 帮, ref: w.bang, pinyin: 'bāng'}
-      - {text: 帮, ref: w.bang, pinyin: 'bang', sandhi: 'el verbo repetido va en tono neutro'}
-      - {text: 我, ref: w.wo, pinyin: 'wǒ'}
-      - {text: ？}
-      - {text: 我, ref: w.wo, pinyin: 'wǒ'}
-      - {text: 来, ref: w.lai, pinyin: 'lái'}
+      - {text: 我, ref: w.wo, pinyin: wǒ}
+      - {text: 来, ref: w.lai, pinyin: lái}
       - {text: ！}
-      - {text: 你, ref: w.ni, pinyin: 'nǐ'}
-      - {text: 等, ref: w.deng, pinyin: 'děng'}
-      - {text: 一下, ref: w.yixia, pinyin: 'yíxià', sandhi: true}
+      - {text: 你, ref: w.ni, pinyin: nǐ}
+      - {text: 等, ref: w.deng, pinyin: děng}
+      - {text: 一下, ref: w.yixia, pinyin: yíxià, sandhi: true}
       - {text: 。}
-    translation: {es: '—¿Quién me echa una mano? —¡Yo! Espera un momento.', en: '—Who can give me a hand? —Me! Wait a moment.'}
+    translation: {es: '¡Yo! Espera un momento.', en: 'Me! Wait a moment.'}
   - id: s.qing-shaodeng
     use: say
     kind: formula
@@ -471,16 +444,14 @@ sentences:
       - {text: 。}
     translation: {es: Te quiero., en: I love you.}
     source: {origin: inbox, batch: 002-2026-09-29-clima-apellidos-y-caracteres, file: mixto_29_y_hoy la de hace 2 dias.md, date: '2026-09-27'}
-  - id: s.keyi-ma-keyi
+  - id: s.keyi-ma
     use: say
     kind: formula
     segments:
       - {text: 可以, ref: w.keyi, pinyin: kěyǐ}
       - {text: 吗, ref: w.ma, pinyin: ma}
       - {text: ？}
-      - {text: 可以, ref: w.keyi, pinyin: kěyǐ}
-      - {text: 。}
-    translation: {es: '¿Se puede? —Sí, se puede.', en: 'May I? —Sure.'}
+    translation: {es: '¿Se puede?', en: 'May I?'}
     source: {origin: inbox, batch: 003-2026-10-01-comer-dinero-y-contrastes, file: sin-fecha_pegado-en-el-chat.md, date: '2026-10-01'}
   - id: s.wo-ye-xihuan
     use: say
@@ -739,27 +710,33 @@ sentences:
       - {text: 。}
     translation: {en: 'Hello, I am looking for someone.', es: 'Hola, busco a una persona.'}
     source: {batch: 015-2026-10-31-volver-a-casa-y-para-entender, date: '2026-10-30', file: vídeos del curso 2026-10-30, origin: class}
-  - id: s.dlg-zhao-ren
+  - id: s.ta-jiao-shenme-mingzi
     use: hear
     kind: example
-    listen: true
-    listen_reason: 'diálogo para oír: entender una miniescena turno a turno (docs/goal.md, monólogos y diálogos)'
     segments:
-      - {pinyin: nǐ hǎo, ref: e.nihao, text: 你好}
-      - {text: ，}
-      - {pinyin: wǒ, ref: w.wo, text: 我}
-      - {pinyin: zhǎo, ref: w.zhao, text: 找}
-      - {pinyin: rén, ref: w.ren, text: 人}
-      - {text: 。}
       - {pinyin: tā, ref: w.ta.he, text: 他}
       - {pinyin: jiào, ref: w.jiao, text: 叫}
       - {pinyin: shénme, ref: w.shenme, text: 什么}
       - {pinyin: míngzi, ref: w.mingzi, text: 名字}
       - {text: ？}
+    translation: {es: '¿Cómo se llama?', en: 'What''s his name?'}
+    source: {batch: 015-2026-10-31-volver-a-casa-y-para-entender, date: '2026-10-30', file: vídeos del curso 2026-10-30, origin: class}
+  - id: s.ta-jiao-dawei
+    use: hear
+    kind: example
+    segments:
       - {pinyin: tā, ref: w.ta.he, text: 他}
       - {pinyin: jiào, ref: w.jiao, text: 叫}
       - {pinyin: Dàwèi, ref: w.dawei, text: 大卫}
       - {text: 。}
+    translation: {es: 'Se llama David.', en: 'His name is David.'}
+    source: {batch: 015-2026-10-31-volver-a-casa-y-para-entender, date: '2026-10-30', file: vídeos del curso 2026-10-30, origin: class}
+  - id: s.qing-shaodeng-ta-zhu-zai-426
+    use: hear
+    kind: example
+    listen: true
+    listen_reason: 'Turno de un diálogo partido el 2026-12-04 (`one-turn-per-card`): hereda su tarjeta de oír.'
+    segments:
       - {pinyin: qǐng, ref: w.qing, text: 请}
       - {pinyin: shāoděng, ref: e.shaodeng, text: 稍等}
       - {text: ，}
@@ -771,8 +748,7 @@ sentences:
       - {pinyin: liù, ref: w.num.liu, text: 六}
       - {pinyin: fángjiān, ref: w.fangjian, text: 房间}
       - {text: 。}
-    translation: {en: '—Hello, I am looking for someone. —What is his name? —His name is David. —One moment: he is in room 426.', es: '—Hola, busco a una persona. —¿Cómo se llama? —Se llama David. —Un momento: está en la habitación 426.'}
-    speakers: [A, B, A, B]
+    translation: {es: 'Un momento: está en la habitación 426.', en: 'One moment: he''s in room 426.'}
     source: {batch: 015-2026-10-31-volver-a-casa-y-para-entender, date: '2026-10-30', file: vídeos del curso 2026-10-30, origin: class}
   - id: s.yao-wo-bang-ni-ma
     use: say
