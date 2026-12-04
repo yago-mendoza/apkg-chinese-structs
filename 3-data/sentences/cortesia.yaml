@@ -196,7 +196,7 @@ sentences:
       - {text: 等, ref: w.deng, pinyin: děng}
       - {text: 一下, ref: w.yixia, pinyin: yíxià, sandhi: true}
       - {text: 。}
-    translation: {es: '¡Yo! Espera un momento.', en: 'Me! Wait a moment.'}
+    translation: {es: '¡Deja, lo hago yo! Espera un momento.', en: 'Let me do it! Wait a moment.'}
   - id: s.qing-shaodeng
     use: say
     kind: formula
@@ -768,12 +768,11 @@ sentences:
     translation: {en: 'Do you want me to help you?', es: '¿Quieres que te ayude?'}
     source: {batch: 015-2026-10-31-volver-a-casa-y-para-entender, date: '2026-10-31', file: review-014-2026-10-26-duplicados-diagramas-y-recuadros.md, origin: review}
   - id: s.ni-xiang-rang-wo-bang-ni-ma
-    use: say
+    use: hear
+    use_reason: 'Para ofrecer ayuda se dice 你要我帮你吗 (s.yao-wo-bang-ni-ma); esta, más formal, se entiende al oírla.'
     kind: example
-    useful: true
-    useful_reason: 'se oye tal cual cuando alguien te ofrece ayuda'
     listen: true
-    listen_reason: 'ya tenía su tarjeta de oír; se queda junto a la nueva de decir (useful-say)'
+    listen_reason: 'Se oye tal cual cuando alguien te ofrece ayuda; tiene repasos.'
     segments:
       - {pinyin: nǐ, ref: w.ni, text: 你}
       - {pinyin: xiǎng, ref: w.xiang, text: 想}
@@ -1099,23 +1098,6 @@ sentences:
     - {text: 喝, ref: w.he.drink, pinyin: hē}
     - {text: 。}
     translation: {es: 'Puedo beber alcohol (me dejan), pero no debería.', en: 'I''m allowed to drink, but I shouldn''t.'}
-    source: {origin: inbox, batch: 020-2026-12-01-quedar-servir-y-matices, file: wa-2026-11-25-0013.md, date: '2026-11-25'}
-  - id: s.wo-zhidao-zenme-youyong-danshi-wo-bu-hui-youyong
-    use: hear
-    kind: example
-    segments:
-    - {text: 我, ref: w.wo, pinyin: wǒ}
-    - {text: 知道, ref: w.zhidao, pinyin: zhīdao}
-    - {text: 怎么, ref: w.zenme, pinyin: zěnme}
-    - {text: 游泳, ref: w.youyong, pinyin: yóuyǒng}
-    - {text: ，}
-    - {text: 但是, ref: w.danshi, pinyin: dànshì}
-    - {text: 我, ref: w.wo, pinyin: wǒ}
-    - {text: 不, ref: w.bu, pinyin: bú, sandhi: true}
-    - {text: 会, ref: w.hui.can, pinyin: huì}
-    - {text: 游泳, ref: w.youyong, pinyin: yóuyǒng}
-    - {text: 。}
-    translation: {es: 'Sé cómo se nada, pero no sé nadar.', en: 'I know how swimming works, but I can''t swim.'}
     source: {origin: inbox, batch: 020-2026-12-01-quedar-servir-y-matices, file: wa-2026-11-25-0013.md, date: '2026-11-25'}
   - id: s.wei-ni-hao
     use: say

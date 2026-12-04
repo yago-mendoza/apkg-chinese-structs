@@ -848,12 +848,12 @@ exercises:
     type: produce
     sentence: s.ni-you-shijian-de-shihou-gei-wo-da-dianhua
     targets: [s.ni-you-shijian-de-shihou-gei-wo-da-dianhua]
-    context: [w.ni, w.you.have, w.shijian, w.de, w.shihou, w.gei.to, w.wo, w.dadianhua]
+    context: [w.ni, w.you.have, w.shijian, w.gei.to, w.wo, w.dadianhua, w.ba.particle]
     skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Cuando tengas tiempo, llámame.»'}
-    answer: {meaning: 'Cuando tengas tiempo, llámame.'}
+    prompt: {text: 'Dilo en chino, en voz alta: «Llámame cuando tengas un rato.»'}
+    answer: {meaning: 'Llámame cuando tengas un rato.'}
     comments:
-      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: '…的时候 «cuando…» va detrás de lo que pasa: 你有时间的时候. 给我 «a mí» va delante de 打电话.'}
+      - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 'Hablando, «cuando tengas tiempo» es solo 你有时间, sin 的时候. 给我 «a mí» va delante de 打电话, y 吧 lo deja en invitación.'}
   - id: x.charsound.shi
     added: 2026-10-08
     lang: es
