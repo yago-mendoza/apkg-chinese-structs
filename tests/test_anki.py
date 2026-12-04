@@ -2145,12 +2145,10 @@ class NotebookLinks(unittest.TestCase):
         # La marca de las mnemotecnias: un solo dibujo, de máscara, con su `-webkit-` para los Anki del móvil.
         self.assertEqual(anki.CSS.count("data:image/svg+xml"), 1)
         self.assertIn("-webkit-mask-image: var(--mnemonic-mark)", anki.CSS)
-        # Grande y saliéndose de la esquina del panel (2026-12-02): el panel no la corta, `.box` aísla las capas para
-        # que quede detrás del texto, y a la derecha no sale más que el margen de la tarjeta (sin scroll lateral).
+        # Grande y cortada por el borde del panel (2026-12-02, visto en el móvil): el panel la corta y aísla sus capas,
+        # así que queda encima de su fondo y detrás de su texto, y nunca se sale de él.
         mark = anki.mnemonic_mark_css()
         self.assertGreaterEqual(anki.MNEMONIC_MARK_WIDTH, 130)
-        self.assertNotIn("overflow: hidden", mark)
-        self.assertIn(".box { isolation: isolate; }", mark)
+        self.assertIn("position: relative; isolation: isolate; overflow: hidden;", mark)
         self.assertIn("z-index: -1", mark)
-        self.assertGreater(anki.MNEMONIC_MARK_OFFSET[0], -8)
 

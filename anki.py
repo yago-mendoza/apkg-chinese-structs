@@ -4060,17 +4060,17 @@ a.nb:active { text-decoration: underline; background: rgba(127,127,127,.14); bor
 """
 
 # La marca de las mnemotecnias (docs/assets/mnemonic-mark.svg, el dibujo del dueño pasado a vector): de
-# marca de agua en cada panel de mnemotecnia, grande, en la esquina de abajo a la derecha y saliéndose de ella (el
-# dueño, 2026-12-02: «más grande, aunque quede overflowing»), girada y casi transparente, en verde. Va dentro del CSS
-# como data URI: funciona sin conexión y sin archivo de medios en todos los Anki. Una sola copia del dibujo, de máscara
-# (`mask-image`, con su `-webkit-` para AnkiMobile y AnkiDroid) sobre un `::after` del panel, y el color y la opacidad
-# por tema: cada tarjeta lleva el CSS de su nota, así que cada copia pesaba en cada una (y la variable evita una
-# segunda para `-webkit-`). El panel no la corta: `.box` aísla las capas y la marca queda debajo de todo lo de dentro
-# (los fondos de los paneles son translúcidos, así que se ve a través, y ningún texto queda debajo de ella). A la
-# derecha sale menos que el margen de la tarjeta (`.card`, 8px), para que el móvil no gane desplazamiento lateral.
+# marca de agua en cada panel de mnemotecnia, grande, en la esquina de abajo a la derecha y cortada por el borde del
+# panel (el dueño, 2026-12-02: primero «más grande, aunque quede overflowing»; luego, visto en el móvil, que se salía
+# y que el borde la cortara), girada y casi transparente, en verde. Va dentro del CSS como data URI: funciona sin
+# conexión y sin archivo de medios en todos los Anki. Una sola copia del dibujo, de máscara (`mask-image`, con su
+# `-webkit-` para AnkiMobile y AnkiDroid) sobre un `::after` del panel, y el color y la opacidad por tema: cada tarjeta
+# lleva el CSS de su nota, así que cada copia pesaba en cada una (y la variable evita una segunda para `-webkit-`). El
+# panel la corta (`overflow: hidden`, que sigue también su esquina redonda) y aísla sus capas (`isolation`): la marca
+# queda encima del fondo del panel y debajo de todo su texto.
 MNEMONIC_MARK = ROOT / "docs" / "assets" / "mnemonic-mark.svg"
-MNEMONIC_MARK_WIDTH = 140                     # px (antes 88, cortada); sale por abajo y un poco por la derecha
-MNEMONIC_MARK_OFFSET = (-6, -44)              # (right, bottom) en px: lo que se sale del panel
+MNEMONIC_MARK_WIDTH = 140                     # px (antes 88); el borde del panel la corta
+MNEMONIC_MARK_OFFSET = (-6, -44)              # (right, bottom) en px: lo que queda fuera, cortado
 MNEMONIC_MARK_LOOK = {   # selector del panel → (color, opacidad); la suya y las demás, el mismo verde
     ".note.note--mnemonic.note--mnemonic": ("#2f8a4e", .08),
     ".nightMode .note.note--mnemonic.note--mnemonic, .night_mode .note.note--mnemonic.note--mnemonic": ("#5cc27a", .1),
@@ -4092,8 +4092,7 @@ def mnemonic_mark_css():
     width, (right, bottom) = MNEMONIC_MARK_WIDTH, MNEMONIC_MARK_OFFSET
     first = next(iter(MNEMONIC_MARK_LOOK))
     pseudo = lambda sel: ", ".join(f"{one.strip()}::after" for one in sel.split(","))
-    out = (".box { isolation: isolate; }\n"
-           f"{first} {{ position: relative; }}\n"
+    out = (f"{first} {{ position: relative; isolation: isolate; overflow: hidden; }}\n"
            f'{pseudo(first)} {{ content: ""; position: absolute; z-index: -1; pointer-events: none; '
            f"right: {right}px; bottom: {bottom}px; width: {width}px; height: {width * vh / vw:.1f}px; "
            f"--mnemonic-mark: {uri}; -webkit-mask-image: var(--mnemonic-mark); mask-image: var(--mnemonic-mark); "
