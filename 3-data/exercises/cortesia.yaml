@@ -1127,18 +1127,6 @@ exercises:
     answer: {meaning: Se me ha olvidado.}
     comments:
       - {by: agent, kind: usage, private: false, date: '2026-10-26', text: 'Al hablar se oye más 我忘了; 我忘记了 es la forma completa y dice lo mismo.'}
-  - id: x.produce.xiaoxin-2
-    added: 2026-10-06
-    lang: es
-    type: produce
-    sentence: s.xiaoxin
-    targets: [s.xiaoxin]
-    context: [w.xiaoxin]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «¡Cuidado!»'}
-    answer: {meaning: ¡Cuidado!}
-    comments:
-      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '小心 funciona solo, como grito de aviso: ¡cuidado!'}
   - id: x.dictation.yixia
     added: 2026-10-08
     lang: es
@@ -2059,18 +2047,6 @@ exercises:
     answer: {meaning: Me parece muy bien.}
     comments:
       - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '觉得 «parecerle a uno» + lo que opinas. Y 很好, sin 是.'}
-  - id: x.produce.tai-hao-le
-    added: 2026-09-29
-    lang: es
-    type: produce
-    sentence: s.tai-hao-le
-    targets: [s.tai-hao-le]
-    context: [w.tai, w.hao, w.le]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «¡Genial!»'}
-    answer: {meaning: ¡Genial!}
-    comments:
-      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '太…了 aquí no es «demasiado»: es «¡qué…!». Y el 了 no marca pasado.'}
   - id: x.listen.ni-hen-piaoliang
     added: 2026-10-02
     lang: es

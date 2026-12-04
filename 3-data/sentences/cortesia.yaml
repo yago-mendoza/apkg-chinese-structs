@@ -110,7 +110,8 @@ sentences:
     translation: {es: 'Se me ha olvidado.', en: 'I forgot.'}
     source: {origin: inbox, batch: 006-2026-10-06-edad-numeros-y-familia, file: review-005-2026-10-05-saludos-y-sonidos.md, date: '2026-10-06'}
   - id: s.xiaoxin
-    use: say
+    use: hear
+    use_reason: 'Es 小心 tal cual: se dice en la tarjeta de su entrada, y esta frase no repite la de decir.'
     kind: formula
     segments:
       - {text: 小心, ref: w.xiaoxin, pinyin: 'xiǎoxīn'}
@@ -383,7 +384,10 @@ sentences:
     translation: {es: 'Me parece muy bien.', en: 'I think it''s great.'}
     source: {origin: class, batch: 011-2026-10-16-clase-primero-edad-y-opiniones, file: 'diapositivas 2026-10-15', date: '2026-10-15'}
   - id: s.tai-hao-le
-    use: say
+    use: hear
+    use_reason: 'Es 太好了 tal cual: se dice en la tarjeta de su entrada, y esta frase no repite la de decir.'
+    listen: false
+    listen_reason: 'Es 太好了 tal cual: se oye en las tarjetas de su entrada, e.taihaole.'
     kind: formula
     segments:
       - {text: 太, ref: w.tai, pinyin: tài}

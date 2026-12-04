@@ -374,7 +374,7 @@ exercises:
     lang: es
     type: produce
     sentence: s.chifan-le-ma
-    targets: [s.chifan-le-ma]
+    targets: [s.chifan-le-ma, e.chifanlema]
     context: [w.chifan, w.le, w.ma]
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «¿Has comido? (como saludo)»'}
@@ -2223,18 +2223,6 @@ exercises:
     prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 开心}
     answer: {hanzi: 开心, pinyin: kāixīn, meaning: 'contento, alegre'}
     comments: []
-  - id: x.produce.shengri-kuaile
-    added: 2026-11-11
-    lang: es
-    type: produce
-    sentence: s.shengri-kuaile
-    targets: [s.shengri-kuaile]
-    context: [w.shengri, w.kuaile]
-    skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «¡Feliz cumpleaños!»'}
-    answer: {meaning: ¡Feliz cumpleaños!}
-    comments:
-      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: 'El orden es el de «cumpleaños feliz»: lo que se celebra, y luego 快乐.'}
   - id: x.produce.wo-hen-kaixin
     added: 2026-11-11
     lang: es

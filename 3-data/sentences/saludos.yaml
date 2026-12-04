@@ -5,9 +5,7 @@ sentences:
     use: say
     kind: formula
     segments:
-      - {text: 你, ref: w.ni, pinyin: nǐ}
-      - {text: 好, ref: w.hao, pinyin: hǎo}
-      - {text: 吗, ref: w.ma, pinyin: ma}
+      - {text: 你好吗, ref: e.nihaoma, pinyin: nǐ hǎo ma}
       - {text: ？}
     translation: {es: '¿Qué tal estás?', en: 'How are you?'}
   - id: s.wo-hen-hao-ni-ne
@@ -54,9 +52,7 @@ sentences:
     use: say
     kind: formula
     segments:
-      - {text: 吃饭, ref: w.chifan, pinyin: chīfàn}
-      - {text: 了, ref: w.le, pinyin: le}
-      - {text: 吗, ref: w.ma, pinyin: ma}
+      - {text: 吃饭了吗, ref: e.chifanlema, pinyin: chīfàn le ma}
       - {text: ？}
     translation: {es: '¿Has comido? (como saludo)', en: 'Have you eaten? (as a greeting)'}
     source: {origin: inbox, batch: 003-2026-10-01-comer-dinero-y-contrastes, file: sin-fecha_pegado-en-el-chat.md, date: '2026-10-01'}
@@ -104,8 +100,7 @@ sentences:
     use: say
     kind: formula
     segments:
-      - {text: 最近, ref: w.zuijin, pinyin: zuìjìn}
-      - {text: 怎么样, ref: w.zenmeyang, pinyin: zěnmeyàng}
+      - {text: 最近怎么样, ref: e.zuijinzenmeyang, pinyin: zuìjìn zěnmeyàng}
       - {text: ？}
     translation: {es: '¿Qué tal últimamente?', en: 'How have you been?'}
     source: {origin: inbox, batch: 005-2026-10-05-saludos-y-sonidos, file: 2026-10-05_pegado-en-el-chat.md, date: '2026-10-05'}
@@ -115,8 +110,7 @@ sentences:
     segments:
       - {text: 好久不见, ref: e.haojiubujian, pinyin: hǎojiǔ bú jiàn, sandhi: true}
       - {text: ，}
-      - {text: 最近, ref: w.zuijin, pinyin: zuìjìn}
-      - {text: 怎么样, ref: w.zenmeyang, pinyin: zěnmeyàng}
+      - {text: 最近怎么样, ref: e.zuijinzenmeyang, pinyin: zuìjìn zěnmeyàng}
       - {text: ？}
     translation: {es: 'Cuánto tiempo, ¿qué tal últimamente?', en: 'Long time no see, how have you been?'}
     source: {origin: inbox, batch: 005-2026-10-05-saludos-y-sonidos, file: 2026-10-05_pegado-en-el-chat.md, date: '2026-10-05'}
@@ -124,9 +118,7 @@ sentences:
     use: say
     kind: formula
     segments:
-      - {text: 最近, ref: w.zuijin, pinyin: zuìjìn}
-      - {text: 忙, ref: w.mang, pinyin: máng}
-      - {text: 吗, ref: w.ma, pinyin: ma}
+      - {text: 最近忙吗, ref: e.zuijinmangma, pinyin: zuìjìn máng ma}
       - {text: ？}
     translation: {es: '¿Mucho lío últimamente?', en: 'Busy lately?'}
     source: {origin: inbox, batch: 005-2026-10-05-saludos-y-sonidos, file: 2026-10-05_pegado-en-el-chat.md, date: '2026-10-05'}
@@ -148,8 +140,7 @@ sentences:
       - {text: 吃, ref: w.chi, pinyin: chī}
       - {text: 了, ref: w.le, pinyin: le}
       - {text: ，}
-      - {text: 你, ref: w.ni, pinyin: nǐ}
-      - {text: 呢, ref: w.ne, pinyin: ne}
+      - {text: 你呢, ref: e.nine, pinyin: nǐ ne}
       - {text: ？}
     translation: {es: 'Sí, ya he comido, ¿y tú?', en: 'I have, and you?'}
     source: {origin: inbox, batch: 005-2026-10-05-saludos-y-sonidos, file: 2026-10-05_pegado-en-el-chat.md, date: '2026-10-05'}
@@ -455,11 +446,11 @@ sentences:
     translation: {en: 'When are you coming back?', es: '¿Cuándo vuelves (aquí)?'}
     source: {origin: review, batch: 016-2026-11-06-improvisar-y-la-clase-del-6, file: review-015-2026-10-31-volver-a-casa-y-para-entender.md, date: '2026-11-06'}
   - id: s.shengri-kuaile
-    use: say
+    use: hear
+    use_reason: 'Es 生日快乐 tal cual: se dice en la tarjeta de su entrada, y esta frase no repite la de decir.'
     kind: formula
     segments:
-      - {pinyin: shēngrì, ref: w.shengri, text: 生日}
-      - {pinyin: kuàilè, ref: w.kuaile, text: 快乐}
+      - {text: 生日快乐, ref: e.shengrikuaile, pinyin: shēngrì kuàilè}
       - {text: ！}
     translation: {en: Happy birthday!, es: ¡Feliz cumpleaños!}
     source: {origin: review, batch: 017-2026-11-11-pedir-en-el-restaurante, file: review-016-2026-11-06-improvisar-y-la-clase-del-6.md, date: '2026-11-11'}
