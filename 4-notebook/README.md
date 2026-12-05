@@ -22,7 +22,7 @@ Todo lo aprendido, por temas. ✅ aprender · 🟡 reconocer · ❌ descartado �
 - [El tiempo y la naturaleza](16-clima.md) · 17 entradas, 21 frases
 - [Números](17-numeros.md) · 65 entradas, 74 frases
 - [Cosas y actividades](18-cosas.md) · 86 entradas, 99 frases
-- [Trabajo y estudio](19-trabajo.md) · 48 entradas, 51 frases
+- [Trabajo y estudio](19-trabajo.md) · 49 entradas, 51 frases
 - [Tiempo libre y deporte](20-ocio.md) · 27 entradas, 19 frases
 - [Casa y objetos](21-casa.md) · 46 entradas, 34 frases
 - [Lugares y transporte](22-lugares.md) · 63 entradas, 59 frases

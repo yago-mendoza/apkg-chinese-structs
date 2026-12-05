@@ -50,6 +50,13 @@
 - ✅🃏 休假 xiūjià [ɕjoʊ˥ tɕja˥˩] · estar de vacaciones, disfrutar del permiso · _verbo_ · 请假 es pedir el permiso; 休假, disfrutarlo: 他在休假 «está de vacaciones». 放假 es la fiesta que os dan a todos. · 休 «descansar» (una persona 亻 apoyada en un árbol 木) + 假 jià «vacaciones»: descansar en tus vacaciones.
 - ✅🃏 加班 jiābān [tɕja˥ pan˥] · hacer horas extra · _verbo_ · 加 «añadir» + 班 «turno»: le añades un turno al trabajo. Como 上班 y 下班, con el mismo 班.
 
+## 学 xué y 学习 xuéxí: aprender y estudiar
+
+学 es aprender algo o a hacer algo; 学习, estudiar como actividad, algo más formal. Con un idioma valen los dos, y 学中文 es lo más corriente al hablar.
+
+- 学 xué · algo concreto, o delante de otro verbo: 我想学游泳
+- 学习 xuéxí · la actividad, sin decir qué: 我在学习
+
 ## 学 y 雪
 
 Solo los separa el tono.
