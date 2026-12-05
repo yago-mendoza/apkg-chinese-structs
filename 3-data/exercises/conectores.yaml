@@ -464,7 +464,7 @@ exercises:
     context: [w.zai.progressive]
     skills: [comprehension, discrimination]
     prompt: {text: '再 y 又, los dos «otra vez»: ¿cuándo cada uno?'}
-    answer: {short: '再: volver a hacerlo, aún no hecho; 又: se repite (ya pasó, o vuelve sin remedio).', meaning: '再: lo que aún no ha pasado (我明天再来). 又: lo que ya se ha repetido (他又来了). El otro zài, 在, es «estar».'}
+    answer: {short: '又: otra vez ocurre (他又来了, 明天我又要上班了). 再: vuelves a hacerlo tú, cuando toque (我明天再来).', meaning: 'Ninguno marca pasado o futuro: 又 constata que algo se repite, haya pasado ya o vaya a volver sin remedio; 再 es volver a hacerlo, o dejarlo para luego. El otro zài, 在, es «estar».'}
     comments:
     - {by: yago, date: '2026-12-02', kind: note, private: false, text: '又 también sale hacia delante cuando lo de siempre vuelve sin remedio: 明天我又要上班了, 星期五我又不能来上课了. 再 es volver a hacerlo porque quieres: 明天我想再去健身房.', original: '又 vs 再 en el futuro: 明天我又要上班了 / 明天我想再去健身房 / 星期五我又不能来上课了. 又 «otra vez ocurre», 再 «volver a hacerlo».'}
   - id: x.dictation.haishi
@@ -1320,4 +1320,15 @@ exercises:
     refs: [p.neutral-tone]
     prompt: {text: 'Escribe el tono de cada sílaba (1–4, 5 = neutro).', hanzi: 还有呢, pinyin: hai you ne}
     answer: {typed: '235', hanzi: 还有呢, pinyin: hái yǒu ne, meaning: '¿y qué más?'}
+    comments: []
+  - id: x.produce.chule-kafei-wo-shenme-dou-bu-he
+    added: 2026-12-05
+    lang: es
+    type: produce
+    sentence: s.chule-kafei-wo-shenme-dou-bu-he
+    targets: [s.chule-kafei-wo-shenme-dou-bu-he]
+    context: [w.chule, w.kafei, w.wo, w.shenme, w.dou, w.bu, w.he.drink]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «No bebo nada más que café.»'}
+    answer: {meaning: No bebo nada más que café.}
     comments: []
