@@ -710,3 +710,14 @@ YAGO, 5 de diciembre, tras una revisión del lote 021: «HABIA MUCHA EXPLICACION
 - **GGUF.OS.** Es una norma de contenido del flujo, no de cómo se estructura el mazo en Anki: ninguna pantalla cambia.
 
 Vive en: `docs/design.md` («Flujo de un lote», paso 3; «Log, ficha de control y estado»: el log y «Cifras»), `docs/norms.md`, `settings/pipeline.json`.
+
+### 2026-12-05 · Las conversaciones, aparte de lo estudiado; lo que saben, a los lotes
+
+YAGO, 5 de diciembre, tras oír en la escucha de fondo «有，生啤、瓶装的都有» con «lo que he estudiado» puesto: «no recuerdo haber puesto barril en mi WhatsApp en mi vida»; «mantenerlas completamente separadas… solo un espacio donde ocasionalmente voy a mirar una conversación»; «no quiero que contamine… lo de “lo que he visto” pierde todo su sentido»; y «encuentra una solución robusta… que explote lo más posible el conocimiento en vez de dejarlo sin usar, y que sea robusta a futuras escuchas o tests».
+
+- **Qué falló.** La web contaba cada frase de conversación como estudiada, fueran cuales fueran sus palabras: unas 196 de las ~511 piezas de «lo que he estudiado» (38 %) eran frases nunca estudiadas, y las conversaciones del 24 de noviembre traen palabras que el mazo no tiene (生啤, 瓶装, 地铁站, 门口, 味道).
+- **La norma** (`conversations-apart`, nueva). Una conversación se escucha entera en su ventana y nunca cuenta como estudiado. «Lo que he estudiado» es, en la web, una sola definición (`studied.ts`, `studiedTargets`): los `targets` de las tarjetas respondidas en Anki; toda escucha o test futuro la toma de ahí.
+- **Lo que saben no se tira.** `gaps` lista las palabras de las conversaciones que no están ni en el mazo ni en el desván (`conversation_words_outside`; el 5 de diciembre, 127, con trozos mal cortados que el lote descarta). Cada lote lleva lo útil a una entrada o al desván con su frase como contexto, o una frase buena como frase o fórmula del mazo; desde que se estudia su tarjeta, cuenta y suena.
+- **GGUF.OS.** La norma sale en la página de ajustes del chino (apartado «Lecciones»), desde `settings/pipeline.json`.
+
+Vive en: `docs/design.md` («Conversaciones»), `docs/norms.md`, `settings/pipeline.json`, `anki.py` (`conversation_words_outside`, `cmd_gaps`), prueba `ConversationsApart`; en infraphysics, `Dictation.tsx` y `studied.ts` (commit 37e3c1de).
