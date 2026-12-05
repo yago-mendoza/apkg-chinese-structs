@@ -5326,7 +5326,7 @@ def pills_html(pilled, uid):
             continue
         pid = f"pill-{uid}-{key}"
         boxes.append(f'<input type="checkbox" class="pill-box" id="{pid}" data-pill="{key}">')
-        labels.append(f'<label class="pill" for="{pid}" data-pill="{key}" style="--pc:{color}"><i>{glyph}</i>'
+        labels.append(f'<label class="pill" for="{pid}" data-pill="{key}" style="--pc:{color}"{TAP_TOGGLE}><i>{glyph}</i>'
                       f'<b>{title}</b>{hint_html}</label>')
         panels.append(f'<div class="pill-panel" data-pill="{key}" style="--pc:{color}">'
                       + "".join(note_section(n, k) for n, k in items) + "</div>")
@@ -5341,6 +5341,12 @@ def pills_html(pilled, uid):
 
 
 _PILL_ROWS = []
+
+# AnkiMobile se queda los toques sobre lo que no es enlace, botón ni tiene manejador propio (los toma por sus gestos),
+# así que una etiqueta `for=` no llegaba a marcar su casilla en el móvil (YAGO, 2026-12-05: «las pills no son
+# clicables»). Cada etiqueta lleva su `onclick`, que marca la casilla y anula el toque por defecto (en el ordenador,
+# sin él, la casilla cambiaría dos veces).
+TAP_TOGGLE = ' onclick="var b=document.getElementById(this.htmlFor);if(b){b.checked=!b.checked}return false"'
 
 
 def pill_row_in(html_notes):
@@ -5366,7 +5372,7 @@ def slots_html(sent, ex_id):
             continue
         sid = f"slot-{uid}-{i}"
         width = max(1, len(text))
-        out.append(f'<input type="checkbox" class="slot-box" id="{sid}"><label class="slot" for="{sid}" '
+        out.append(f'<input type="checkbox" class="slot-box" id="{sid}"><label class="slot" for="{sid}"{TAP_TOGGLE} '
                    f'style="--w:{width}"><span class="slot-py">{esc(seg.get("pinyin", ""))}</span>'
                    f'<span class="slot-hz">{esc(text)}</span></label>')
     return f'<div class="slots" aria-label="Pistas: una por palabra">{"".join(out)}</div>' if out else ""
