@@ -117,7 +117,7 @@ entries:
     source: {origin: inbox, batch: 005-2026-10-05-saludos-y-sonidos, file: 2026-10-05_pegado-en-el-chat.md, date: '2026-10-05'}
     comments:
       - {by: agent, kind: linguistic, private: false, date: '2026-10-05', text: 'Es el 再 de 再见 «adiós», literalmente «volver a ver», y de 再说一遍 «dilo otra vez». Va delante del verbo y habla de algo que aún no ha pasado: 我明天再来 «vuelvo mañana».'}
-      - {by: agent, date: '2026-10-31', kind: tip, private: false, text: '在 zài es estar: 我在学习. 再 zài es otra vez, de lo que aún no ha pasado: 我明天再学习. 又 yòu es otra vez, de lo que ya pasó: 他又来了. El 再 de 再见 y de 再说一遍 es el mismo.'}
+      - {by: agent, date: '2026-10-31', kind: tip, private: false, text: '在 zài es estar: 我在学习. 再 zài es volver a hacerlo, algo aún pendiente: 我明天再学习. 又 yòu constata que algo se repite: 他又来了, y también lo que volverá sin remedio, 明天我又要上班了. El 再 de 再见 y de 再说一遍 es el mismo.'}
       - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, aim: shape, text: 'Dos rayas arriba, como un 2: otra vez, una segunda. Zài cae decidido: «¡otra!».'}
   - id: g.zai-zai
     kind: group
@@ -171,11 +171,11 @@ entries:
     kind: word
     hanzi: 又
     pinyin: 'yòu'
-    meaning: {es: 'otra vez (lo que ya ha pasado)', en: 'again (already happened)'}
+    meaning: {es: 'otra vez (algo se repite)', en: 'again (something repeats)'}
     source: {origin: review, batch: 011-2026-10-16-clase-primero-edad-y-opiniones, file: 'review-010-2026-10-11-construir-numeros-y-movimiento.md', date: '2026-10-16'}
     comments:
-      - {by: agent, kind: linguistic, private: false, date: '2026-10-16', text: '又 cuenta una repetición que ya ha ocurrido: 他又来了 «ha vuelto a venir». Para lo que aún no ha pasado se usa 再: 我明天再来.'}
-      - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, aim: shape, text: 'Una mano que vuelve a agarrar lo mismo: otra vez, y ya ha pasado. Yòu cae como un «¡otra vez no!».'}
+      - {by: agent, kind: linguistic, private: false, date: '2026-10-16', text: '又 constata que algo se repite: 他又来了 «ha vuelto a venir»; también hacia delante, si vuelve sin remedio: 明天我又要上班了. Volver a hacerlo porque quieres es 再: 我明天再来.'}
+      - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, aim: shape, text: 'Una mano que vuelve a agarrar lo mismo: otra vez, ya está aquí. Yòu cae como un «¡otra vez no!».'}
   - id: w.haishi
     use: say
     role: function
@@ -355,6 +355,7 @@ entries:
     - {by: agent, date: '2026-11-24', kind: tip, private: false, text: '除了 cambia de sentido según lo que sigue: con 都 excluye —除了咖啡，我什么都喝 «bebo de todo menos café»—; con 还 añade —除了中文，我还学英语 «además de chino, estudio inglés».'}
     - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, text: '除 «quitar» + 了: quitando esto. 除了咖啡，我什么都喝 «quitando el café, bebo de todo».', aim: meaning}
     - {by: agent, date: '2026-12-04', kind: tip, private: false, text: '除了 con 还 o 也 suma, «además de»: 除了咖啡，我还喝茶. Con 都 resta, «todos menos»: 除了他，大家都来了.'}
+    - {by: yago, date: '2026-12-05', kind: linguistic, private: false, text: 'Con una palabra de pregunta, 都不 cierra del todo: 除了咖啡，我什么都不喝 «no bebo nada más que café»; 除了你，我谁都不认识 «no conozco a nadie más que a ti».', original: '除了你，我谁都不喜欢。 No me gusta nadie excepto tú. 除了咖啡，我什么都不喝。 No bebo nada excepto café.'}
   - id: w.zhi.only
     use: [say]
     use_reason: la lectura y el sonido de 只 ya los cubre 只 zhī (clasificador); este sentido, adverbio, se practica en hueco
@@ -370,6 +371,8 @@ entries:
     comments:
     - {by: agent, date: '2026-11-24', kind: tip, private: false, text: '只 zhǐ «solo» va delante del verbo: 我只喝水 «solo bebo agua». Con 有, delante del sujeto: 只有我喜欢 «solo a mí me gusta». El 只 zhī de 一只猫 es otra palabra.'}
     - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, text: '只 es una boca 口 sobre dos patitas: una boca y nada más, solo eso.', aim: shape}
+    - {by: yago, date: '2026-12-05', kind: teacher, private: false, text: 'En clase: 只 va justo delante de lo que limita. 你只在周末… «solo los fines de semana…»; 你的周末只… «tu fin de semana solo…».', original: '你只在周末…… Nǐ zhǐ zài zhōumò… You only… on weekends / 你的周末只…… Nǐ de zhōumò zhǐ… Your weekend only…'}
+    - {by: yago, date: '2026-12-05', kind: linguistic, private: false, text: '只能 es «solo poder»: 只 + 能 + verbo, 我只能喝水 «solo puedo beber agua», 我只能在家学习.', original: 'Adverb + modal + verb: 只 + 能 + 看. 我只能喝水。 — I can only drink water. 我只能在家学习。 — I can only study at home.'}
   - id: w.buguo
     use: say
     role: function

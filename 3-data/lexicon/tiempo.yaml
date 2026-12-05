@@ -352,6 +352,7 @@ entries:
       - {by: agent, kind: linguistic, private: false, date: '2026-10-11', text: 'Es el mismo 点 de la coma decimal: 三点五 «tres coma cinco». En la hora, lo que sigue son minutos: 三点五分 «las tres y cinco».'}
       - {by: yago, aim: shape, date: '2026-10-31', kind: mnemonic, original: 'MNEMOTECNIA, es como un reloj de madera / En 点 (diǎn) veo una cajita con un palito y cuatro patitas debajo.', private: false, text_en: "点: 占, a little box with a stick on top, on four little legs 灬: a wooden clock marking a point in time, 十一点.", text: '点: 占, una cajita con un palito encima, sobre cuatro patitas 灬: un reloj de madera que marca un punto en el tiempo, 十一点.'}
       - {by: agent, date: '2026-10-31', kind: character, private: false, text: 'Las cuatro patitas 灬 no son fuego aquí: son lo que quedó de 黑 «negro» en 點, la forma antigua. 占 da el sonido, como en 店 y 站.'}
+      - {by: yago, date: '2026-12-05', kind: linguistic, private: false, text: 'La hora se pregunta con 几点: 几 pide un número. 什么点 no se dice, y 哪一点 es «qué punto»: 你不同意哪一点？ «¿en qué punto no estás de acuerdo?».', original: 'Para preguntar la hora, la expresión natural es 几点 (jǐ diǎn), no 什么点 ni 哪点. 你不同意哪一点？ — ¿Con qué punto no estás de acuerdo?'}
     connection: {kind: sound, with: [店], text: '占 da el sonido a 点 diǎn y a 店 diàn: suenan casi igual.'}
   - id: w.ban
     use: say
@@ -413,6 +414,7 @@ entries:
       - {by: agent, kind: linguistic, private: false, date: '2026-10-11', text: '现在几点？ «¿qué hora es?». Va delante del verbo o al principio: 你现在忙吗？ «¿estás ocupado ahora?».'}
       - {by: yago, aim: meaning, kind: mnemonic, private: false, date: '2026-10-26', text_en: "现 is what's in sight: something appears and becomes present. It's the real \"now\", this moment; 今 is the period you're in (今天, 今年).", text: '现 es lo que está a la vista: algo aparece y se hace presente. Es el «ahora» de verdad, este momento; 今 es el periodo en que estás (今天, 今年).', original: 'JIN es lo que deñsla de entre algos lo actusl periodo actusl un poco como este" El xiàn es el verdadero AHORA y es unico […] Para recordarlo, conecta «presente» con «estar a la vista»: algo aparece y se hace presente.'}
       - {by: agent, kind: linguistic, private: false, date: '2026-10-26', text: '现 xiàn no es 先 xiān «primero»: suenan parecido, pero cambian el tono y el carácter. 现在 no lleva ningún «primero».'}
+      - {by: yago, date: '2026-12-05', kind: linguistic, private: false, text: '现在 es ahora mismo, 我现在在开会, y también la etapa de ahora, 我现在住在上海. Más formal, 目前 mùqián, «actualmente»; si es provisional, 暂时 zànshí [HSK 5], «de momento».', original: 'En este ejemplo es «ahora mismo». En otras frases puede abarcar una etapa. […] 目前: se parece a 现在, con un tono más formal. […] 暂时: aquí sí se indica que la situación es provisional.'}
   - id: w.shangci
     use: say
     role: content
@@ -435,6 +437,7 @@ entries:
     comments:
       - {by: agent, kind: linguistic, private: false, date: '2026-10-11', text: 'Palabra a palabra: 下 «abajo, siguiente» + 次 «vez». 下次见！ «¡hasta la próxima!». «Cada vez» es 每次 měi cì [HSK 3].'}
       - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, aim: meaning, text: 'En la lista de veces, la de abajo 下: la que viene. Los dos tonos caen, como bajando por la lista.'}
+      - {by: yago, date: '2026-12-05', kind: linguistic, private: false, text: '每次…都 es «cada vez que»: se cumple en cada ocasión, aunque sean pocas, 我每次去北京都吃烤鸭. Para «a menudo», 常常.', original: 'Se cumple en cada visita, aunque solo vaya una vez al año. No significa que vaya a menudo.'}
   - id: w.zheci
     use: hear
     role: content
@@ -483,6 +486,7 @@ entries:
       - {by: agent, kind: linguistic, private: false, date: '2026-10-11', text: 'Palabra a palabra: 多 «cuánto» + 久 «mucho tiempo». Pregunta lo que dura: 你等了多久？ «¿cuánto tiempo has esperado?». En qué momento es 什么时候.'}
       - {by: yago, kind: linguistic, private: false, date: '2026-10-26', text: '久 es la duración, «mucho tiempo»: 好久不见, 你等了多久？. El tiempo del reloj es 时间: 你有时间吗？.', original: '久 means “a long time” or “for a long time.” It describes duration. […] Compare 你有时间吗？—“Do you have time?”—with 你等了多久？'}
       - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, aim: meaning, text: '久 se hunde y se alarga, como algo que no se acaba: 多久, ¿cuánto se alarga?'}
+      - {by: yago, date: '2026-12-05', kind: linguistic, private: false, text: 'Lo que dura va detrás del verbo: 学三年 «estudiar tres años», 等一天 «esperar un día». El cuándo va delante; el cuánto dura, detrás.', original: 'Spanish requires durante tres años. Mandarin can put the duration directly after the verb. 学三年 — Study for three years. 等一天 — Wait for one day.'}
   - id: g.ci-order
     kind: group
     basis: set
@@ -526,6 +530,7 @@ entries:
     comments:
       - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, aim: meaning, text: '以 + 前 «delante»: el tiempo que ya recorriste, el de antes. Lo contrario, 以后.'}
       - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 'Al principio de la frase o detrás de una acción: 以前你帮我 «antes tú me ayudabas»; 吃饭以前 «antes de comer».'}
+      - {by: yago, date: '2026-12-05', kind: linguistic, private: false, text: '以前 sitúa algo antes de ahora; que fuera un hábito lo dice la frase entera: 我以前住在北京，现在住在上海. Para «hubo un tiempo en que…», 曾经 céngjīng [HSK 3]: 我曾经是老师.', original: '以前 no significa «a menudo» ni expresa por sí solo un hábito. […] 曾经 destaca que esa situación existió en tu pasado.'}
   - id: w.yihou
     use: hear
     role: content
@@ -537,6 +542,8 @@ entries:
     comments:
       - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, aim: meaning, text: '以 + 后 «detrás»: lo que aún viene detrás, el después. 后 cae, como la cuesta que queda por bajar.'}
       - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 'Al principio de la frase o detrás de una acción: 以后我帮你 «después te ayudo yo»; 吃饭以后 «después de comer».'}
+      - {by: yago, date: '2026-12-05', kind: linguistic, private: false, text: 'Solo, sin una acción delante, 以后 es «más adelante»: 以后我想住在中国. 将来 jiānglái [HSK 3] mira más lejos, «en el futuro», sin ningún hecho previo.', original: 'Usado sin esa referencia explícita, también puede significar «más adelante». […] 将来: mira hacia el futuro, sin necesitar un acontecimiento previo.'}
+      - {by: yago, date: '2026-12-05', kind: tip, private: false, text: '后来 hòulái cuenta lo que pasó después dentro de una historia pasada: 小时候我怕水，后来学会了游泳. Para «te llamo luego» no vale; se dice 我一会给你打电话.', original: '后来: cuenta qué ocurrió después dentro de una historia, normalmente pasada. No es la opción habitual para «más tarde» en «te llamaré más tarde».'}
   - id: w.yijing
     use: say
     role: function
@@ -583,6 +590,7 @@ entries:
       - {by: agent, kind: linguistic, private: false, date: '2026-10-19', text: 'Delante del verbo: 我刚到 «acabo de llegar». Sin 了: el «hace un momento» ya lo dice 刚.'}
       - {by: agent, date: '2026-11-11', kind: usage, private: false, text: '我刚到！ «¡acabo de llegar!». 刚刚 gānggāng lo aprieta más: «justo ahora mismo».'}
       - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, aim: meaning, text: '刚 alto y plano, como un eco que aún suena: acaba de pasar. 我刚到 «acabo de llegar».'}
+      - {by: yago, date: '2026-12-05', kind: linguistic, private: false, text: '刚 va delante de la acción: «acabar de», 我刚吃完饭. 刚才 nombra el momento, «hace un rato», y va donde va un cuándo, también delante de todo: 刚才你说什么？ «¿qué decías antes?».', original: '刚 + acción permite expresar «acabar de hacer algo». 刚才 nombra el momento: «hace un momento».'}
   - id: w.dasuan
     use: say
     role: content
@@ -627,6 +635,7 @@ entries:
     comments:
       - {by: agent, kind: linguistic, private: false, date: '2026-10-19', text: 'Palabra a palabra: 最 «lo más» + 后 «detrás»: lo que va más atrás. 我是最后一个 «soy el último».'}
       - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, aim: meaning, text: '最 «lo más» + 后 «detrás»: el que va más atrás de todos. Los dos caen, como el último de la fila.'}
+      - {by: yago, date: '2026-12-05', kind: linguistic, private: false, text: '最后 marca el último paso de una serie: 先…，然后…，最后…. El alivio de «¡por fin!» es 终于 zhōngyú [HSK 3].', original: 'Marca el último paso. No expresa necesariamente el alivio de «¡por fin!».'}
   - id: w.jianmian
     use: say
     role: content

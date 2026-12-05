@@ -12,6 +12,7 @@ entries:
     comments:
       - {by: agent, kind: linguistic, private: false, date: '2026-10-11', text: 'Palabra a palabra: 有 «hay» + 时候 «momentos»: «hay veces que». Va delante del verbo o al principio: 我有时候很累 «a veces estoy muy cansado». Más corto, 有时.'}
       - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, aim: meaning, text: '有时候 es «hay momentos»: unas veces sí, otras no. 有 baja y vuelve a subir, como algo que va y viene.'}
+      - {by: yago, date: '2026-12-05', kind: linguistic, private: false, text: 'Doble, reparte: 我有时候喝茶，有时候喝咖啡 «unas veces té y otras café». No dice que sea poco: «de vez en cuando» es 偶尔 ǒu''ěr [HSK 5], y «rara vez», 很少.', original: '我有时候喝茶，有时候喝咖啡。 A veces tomo té; otras veces, café. Nota: No significa necesariamente «raramente» ni establece una proporción entre las dos opciones.'}
     accept_pinyin_mismatch: '候 va en tono neutro: yǒushíhou'
   - id: w.changchang
     use: say
@@ -60,11 +61,12 @@ entries:
     comments:
       - {by: agent, kind: linguistic, private: false, date: '2026-10-19', text: '我总是喝茶 «siempre tomo té»: más que 常常 «a menudo». Va delante del verbo o del adjetivo: 他总是很忙.'}
       - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, aim: meaning, text: '总 «todo, en total» + 是 «es»: en total, siempre es así. 是 cae firme, sin excepción.'}
+      - {by: yago, date: '2026-12-05', kind: tip, private: false, text: '总是 es el «siempre» de lo que se repite cada vez: 他总是迟到 «siempre llega tarde» (迟到 chídào [HSK 4]). 一直 es el «siempre» de lo que no para en un tramo: 我一直在等你.', original: 'Aquí destaca la continuidad durante un período. Compáralo con 总是: «siempre llega tarde» describe una conducta que se repite en distintas ocasiones.'}
   - id: g.frequency
     kind: group
     basis: set
     title: 'Cuántas veces: 很少, 有时候, 常常 y 总是'
-    explanation: 'Van delante del verbo, de menos a más. Para «no a menudo», 不常.'
+    explanation: 'Van delante del verbo, de menos a más. Para «no a menudo», 不常; para «nunca», 从来不: 我从来不喝酒.'
     members:
       - {ref: e.henshao, cue: '很 + 少 «poco»: casi nunca'}
       - {ref: w.youshihou, cue: '有 «hay» + 时候: hay veces'}
@@ -163,3 +165,4 @@ entries:
     comments:
     - {by: agent, date: '2026-12-04', kind: linguistic, private: false, text: 'Palabra a palabra: 很 + 少 «poco». Delante del verbo dice cuántas veces: 我很少喝酒 «casi nunca bebo». Delante de un nombre es «poco»: 很少人.'}
     - {by: agent, date: '2026-12-04', kind: mnemonic, private: false, text: 'Dos terceros tonos seguidos: el primero sube (hén shǎo), como quien casi lo hace pero no.', aim: meaning}
+    - {by: yago, date: '2026-12-05', kind: linguistic, private: false, text: '很少 son pocas veces; «nunca» es 从来不 cónglái bù, de lo que no haces (我从来不喝酒), y 从来没…过, de lo que no has hecho en la vida (我从来没去过中国).', original: '很少: recalca que las ocasiones son pocas. No significa «nunca». […] 从不: describe tu conducta habitual. No equivale por sí solo a «nunca he fumado en toda mi vida».'}

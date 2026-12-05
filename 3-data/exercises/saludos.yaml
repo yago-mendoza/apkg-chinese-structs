@@ -511,6 +511,7 @@ exercises:
     answer: {meaning: 'Nos vemos por la tarde, ¿vale?'}
     comments:
       - {by: agent, date: '2026-12-01', kind: tip, private: false, text: 'El cuándo + 见: 下午见. 吧 lo propone: «¿vale?».'}
+      - {by: yago, date: '2026-12-05', kind: tip, private: false, text: 'Para proponer quedar esta tarde basta 我们下午见吧: decirlo ya es quedar, sin 约.', original: 'No necesitas introducir 约 porque, al pronunciar esa misma frase, ya estás concertando el encuentro.'}
   - id: x.comprehension.saludo-y-quedada
     added: 2026-10-02
     lang: es
@@ -2422,6 +2423,7 @@ exercises:
     answer: {meaning: 'Me gustaría quedar contigo, para conocernos.'}
     comments:
       - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '约你见面: quedar contigo para veros. 认识一下: conocerse un poco; 一下 lo hace ligero.'}
+      - {by: yago, date: '2026-12-05', kind: tip, private: false, text: 'Construcción pivote (兼语句 jiānyǔjù): 约你见面: 你 es con quien quedas y quien viene a verte, sin nada en medio.', original: 'Se llama construcción de pivote (兼语句, jiānyǔjù). El objeto del primer verbo funciona simultáneamente como sujeto del segundo. […] en español necesitamos introducir «a», «para» o «que», dependiendo del verbo. En chino, los dos verbos se conectan directamente mediante la persona, sin necesidad de un nexo.'}
   - id: x.produce.women-xiaci-zai-liao
     added: 2026-12-01
     lang: es
@@ -2494,9 +2496,10 @@ exercises:
     context: [w.wo, w.hao, w.le]
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
-    answer: {meaning: Ya estoy listo.}
+    answer: {meaning: Ya estoy bien.}
     comments:
-    - {by: agent, date: '2026-12-04', kind: tip, private: false, text: '了 al final dice que algo ha cambiado: antes no estaba listo y ahora sí. El 了 de 太好了 no es un cambio: es la exclamación, «¡genial!».'}
+    - {by: agent, date: '2026-12-04', kind: tip, private: false, text: '好了 dice que algo ha llegado a su punto: antes estabas malo y ahora ya estás bien; según la escena, también «ya estoy listo». 好的 es asentir, «vale». El 了 de 太好了 es la exclamación, «¡genial!».'}
+    - {by: yago, date: '2026-12-05', kind: teacher, private: false, text: 'En clase: 我好了 es «ya me he recuperado».', original: 'wo hao le (i have recovered)'}
   - id: x.produce.wo-hao-le
     added: 2026-12-04
     lang: es
@@ -2505,10 +2508,11 @@ exercises:
     targets: [s.wo-hao-le]
     context: [w.wo, w.hao, w.le]
     skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «Ya estoy listo.»'}
-    answer: {meaning: Ya estoy listo.}
+    prompt: {text: 'Dilo en chino, en voz alta: «Ya estoy bien.»'}
+    answer: {meaning: Ya estoy bien.}
     comments:
-    - {by: agent, date: '2026-12-04', kind: tip, private: false, text: '了 al final dice que algo ha cambiado: antes no estaba listo y ahora sí. El 了 de 太好了 no es un cambio: es la exclamación, «¡genial!».'}
+    - {by: agent, date: '2026-12-04', kind: tip, private: false, text: '好了 dice que algo ha llegado a su punto: antes estabas malo y ahora ya estás bien; según la escena, también «ya estoy listo». 好的 es asentir, «vale». El 了 de 太好了 es la exclamación, «¡genial!».'}
+    - {by: yago, date: '2026-12-05', kind: teacher, private: false, text: 'En clase: 我好了 es «ya me he recuperado».', original: 'wo hao le (i have recovered)'}
   - id: x.produce.women-mingtian-zai-jianshenfang-jian
     added: 2026-12-04
     lang: es
@@ -2555,6 +2559,7 @@ exercises:
     answer: {meaning: Me gustaría quedar contigo para comer.}
     comments:
     - {by: agent, date: '2026-12-04', kind: tip, private: false, text: '约你 + lo que haréis: 约你吃饭, 约你喝咖啡, 约你看电影. En español sobra «quedar contigo para…»; en chino, 约 lleva a la persona y luego el plan.'}
+    - {by: yago, date: '2026-12-05', kind: tip, private: false, text: 'Construcción pivote (兼语句 jiānyǔjù): 你 es con quien quedas y quien come contigo. El español pide «para»; el chino no pone nada en medio.', original: 'Se llama construcción de pivote (兼语句, jiānyǔjù). El objeto del primer verbo funciona simultáneamente como sujeto del segundo. […] en español necesitamos introducir «a», «para» o «que», dependiendo del verbo. En chino, los dos verbos se conectan directamente mediante la persona, sin necesidad de un nexo.'}
   - id: x.produce.women-yue-ge-shijian-ba
     added: 2026-12-04
     lang: es
