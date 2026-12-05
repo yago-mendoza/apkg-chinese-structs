@@ -173,14 +173,16 @@ class Panels(LessonsCase):
         return anki.strip_notebook_links(anki.strip_tone_spans(anki.card_fields(ex, eby, sby, {}, set())["notes"]))
 
     def test_card_with_a_lesson_gets_one_panel_with_its_link(self):
+        # Con `card-pills` (2026-12-05), la lección es una pastilla que enlaza a la web, con su título en la etiqueta.
         notes = self.fields("x.read.hen")
-        self.assertEqual(notes.count('class="note note--lesson"'), 1)
-        self.assertIn("Lección · El adjetivo hace de verbo", notes)
+        self.assertEqual(notes.count("pill--lesson"), 1)
+        self.assertIn("El adjetivo hace de verbo", notes)
         self.assertIn(anki.LESSON_URL + "l.adjective-is-verb", notes)
-        self.assertIn("Ver la lección", notes)
 
     def test_card_without_a_lesson_has_no_panel(self):
-        self.assertNotIn("note--lesson", self.fields("x.read.mao"))
+        notes = self.fields("x.read.mao")
+        self.assertNotIn("note--lesson", notes)
+        self.assertNotIn("pill--lesson", notes)
 
     def test_structure_beats_key(self):
         # El calco comparte estructura con la primera y nada con la segunda: la primera.
@@ -202,10 +204,10 @@ class Panels(LessonsCase):
     def test_panel_shows_only_the_lesson_title_and_idea(self):
         # Nada personal: el panel no lleva más que el título, la idea y el enlace (ni ids internos, ni el cuerpo).
         notes = self.fields("x.read.hen")
-        panel = notes.split('class="note note--lesson"')[1].split("</section>")[0]
+        panel = notes.split("pill--lesson")[1].split("</a>")[0]
         self.assertNotIn("w.hen", panel)
         self.assertNotIn("En 他很高 no hay verbo", panel)
-        self.assertEqual(panel.count("<a "), 2)
+        self.assertNotIn("<a ", panel)
 
     def test_mnemonic_links_to_the_museum(self):
         notes = self.fields("x.read.shi")

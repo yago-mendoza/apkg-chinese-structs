@@ -740,7 +740,7 @@ class Batch005(unittest.TestCase):
         self.assertIsNone(anki.partner_example(ex, self.sby, self.eby))
         notes = self.fields("x.read.num.shi")["notes"]
         self.assertNotIn("Para no confundirlo", notes)
-        box = notes.split("No confundir")[1]
+        box = "".join(notes.split("No confundir")[1:])   # con `card-pills`, la etiqueta de la pastilla y su panel
         self.assertTrue(any(f'class="vs-hz">{hz}</b>' in box for hz in "是事试"))
         self.assertNotIn("vs-ex", box)
 
@@ -1671,9 +1671,10 @@ class Lot015(unittest.TestCase):
         notes = anki.card_fields(ex, self.eby, self.sby, {}, set())["notes"]
         self.assertIn('note--tip', notes)
         self.assertIn("Para entender", notes)
-        self.assertLess(notes.index('<hr class="split">'), notes.index("note--tip"))
+        # Con `card-pills` (2026-12-05) la línea es la fila de pastillas: el ejemplo, encima; «Para entender», la primera.
+        self.assertLess(notes.index("Ejemplo"), notes.index('class="pills'))
+        self.assertLess(notes.index('data-pill="understand"'), notes.index('data-pill="remember"'))
         self.assertLess(notes.index("note--tip"), notes.index("note--mnemonic"))
-        self.assertLess(notes.index("Ejemplo"), notes.index('<hr class="split">'))
 
     def test_optional_in_brackets_spoken_whole_and_typed_either_way(self):
         self.assertEqual(anki.sentence_text(self.age), "我今年二十岁。")

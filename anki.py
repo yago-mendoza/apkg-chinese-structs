@@ -1380,9 +1380,9 @@ LESSON_STYLE = [   # (patrón, qué evitar): avisos de estilo en los textos de l
 def load_lessons():
     """{units, lessons, gaps} de 3-data/lessons.yaml, o vacío si no existe."""
     if not LESSONS.exists():
-        return {"units": [], "lessons": [], "gaps": []}
+        return {"bands": [], "units": [], "lessons": [], "gaps": []}
     data = yaml.safe_load(LESSONS.read_text(encoding="utf-8")) or {}
-    return {k: data.get(k) or [] for k in ("units", "lessons", "gaps")}
+    return {k: data.get(k) or [] for k in ("bands", "units", "lessons", "gaps")}
 
 
 def lesson_sets(les, eby):
@@ -1692,7 +1692,10 @@ def lesson_book(data, entries, sentences, exercises):
     for u in data["units"]:
         mine = [r for r in out if r["unit"] == u["id"]]
         lvs = [r["level"] for r in mine if r["level"]]
-        out_units.append({"id": u["id"], "order": unit_pos[u["id"]], "title": u.get("title") or {},
+        # La banda y el animal de cada estantería (`lesson-shelves`, 2026-12-05): la portada de las lecciones las
+        # agrupa por banda y pone el animal de marca de agua.
+        out_units.append({"id": u["id"], "order": unit_pos[u["id"]], "band": u.get("band"), "mark": u.get("mark"),
+                          "title": u.get("title") or {},
                           "oneLine": u.get("one_line") or {}, "intro": u.get("intro") or {},
                           "sections": [{"id": s["id"], "title": s.get("title") or {}, "oneLine": s.get("one_line") or {},
                                         "groups": s.get("groups") or [],
@@ -1718,7 +1721,8 @@ def export_lessons(entries, sentences, exercises):
     if not data["lessons"]:
         return {"units": [], "lessons": []}, {}
     units, lessons, index = lesson_book(data, entries, sentences, exercises)
-    return {"units": units, "lessons": lessons}, index
+    bands = [{"id": b["id"], "title": b.get("title") or {}, "oneLine": b.get("one_line") or {}} for b in data.get("bands") or []]
+    return {"bands": bands, "units": units, "lessons": lessons}, index
 
 
 def lesson_text_problems(where, value, langs=LESSON_LANGS):
@@ -4284,6 +4288,50 @@ details.question .hz-line { font-size: 24px; margin-top: 8px; }
 a.nb { color: inherit; text-decoration: none; -webkit-tap-highlight-color: rgba(127,127,127,.2); }
 a.nb:hover { text-decoration: underline dotted; text-decoration-color: var(--muted); text-underline-offset: 3px; }
 a.nb:active { text-decoration: underline; background: rgba(127,127,127,.14); border-radius: 3px; }
+/* Traducir con huecos (`translate-slots`): una casilla por palabra; tocarla enseña esa palabra. */
+.slots { display: flex; flex-wrap: wrap; justify-content: center; align-items: flex-end; gap: 6px; margin: 14px auto 0; max-width: 30em; }
+.slot-box { position: absolute; opacity: 0; pointer-events: none; width: 0; height: 0; }
+.slot { display: inline-flex; flex-direction: column; align-items: center; justify-content: flex-end; min-width: calc(var(--w) * 1.25em + 10px);
+        height: 2.9em; padding: 2px 5px; border-bottom: 2px solid var(--muted); border-radius: 6px 6px 0 0; background: rgba(127,127,127,.08);
+        cursor: pointer; user-select: none; -webkit-user-select: none; -webkit-tap-highlight-color: transparent; }
+.slot span { visibility: hidden; line-height: 1.2; }
+.slot-py { font-size: 12px; color: var(--muted); } .slot-hz { font-size: 20px; }
+.slot-box:checked + .slot { background: transparent; }
+.slot-box:checked + .slot span { visibility: visible; }
+.slot-punct { font-size: 20px; color: var(--muted); padding-bottom: 2px; }
+/* Las píldoras (`card-pills`): la ayuda plegada en una tira; cada una con su glifo y su color, y se abre aquí mismo. */
+.hz-run { display: inline-block; padding: 0 .2em; margin: 0 .04em; border-radius: 3px; white-space: nowrap;
+  background: repeating-linear-gradient(100deg, rgba(120,80,30,.05) 0 2px, transparent 2px 7px), linear-gradient(#efdcb8, #dcc095);
+  border: 1px solid #c29e69; box-shadow: inset 0 1px 0 rgba(255,255,255,.55), 0 1px 0 rgba(110,75,30,.35); }
+.nightMode .hz-run, .night_mode .hz-run { background: linear-gradient(#5a4630, #4a3926); border-color: #7a5f3e;
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.12), 0 1px 0 rgba(0,0,0,.5); }
+.gloss { padding: 0 .32em; border-radius: 3px; background: rgba(60,45,20,.06); box-shadow: inset 0 1px 2px rgba(60,45,20,.28); }
+.nightMode .gloss, .night_mode .gloss { background: rgba(0,0,0,.25); box-shadow: inset 0 1px 2px rgba(0,0,0,.7); }
+.pills { margin: 14px 0 0; padding-top: 10px; border-top: 1px solid var(--line); }
+.pill-box { position: absolute; opacity: 0; pointer-events: none; width: 0; height: 0; }
+.pill-row { display: flex; flex-wrap: wrap; gap: 6px; }
+.pill { display: inline-flex; align-items: center; gap: 6px; max-width: 100%; padding: 3px 11px 3px 3px; border-radius: 999px;
+        border: 1px solid var(--line); background: var(--panel); color: var(--muted); font-size: 13px; line-height: 1.25;
+        text-decoration: none; cursor: pointer; user-select: none; -webkit-user-select: none; -webkit-tap-highlight-color: transparent; }
+.pill i { flex: none; display: grid; place-items: center; width: 22px; height: 22px; border-radius: 50%; background: var(--pc);
+          color: #fff; font-style: normal; font-size: 12px; }
+.pill b { color: var(--pc); font-weight: 600; white-space: nowrap; }
+.pill-hint { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+a.pill--lesson { border-style: dashed; }
+.pill-panel { display: none; margin-top: 8px; padding-left: 8px; border-left: 3px solid var(--pc); }
+.pill-panel .note { margin-top: 6px; }
+.pill-box[data-pill="understand"]:checked ~ .pill-panel[data-pill="understand"],
+.pill-box[data-pill="remember"]:checked ~ .pill-panel[data-pill="remember"],
+.pill-box[data-pill="chars"]:checked ~ .pill-panel[data-pill="chars"],
+.pill-box[data-pill="sound"]:checked ~ .pill-panel[data-pill="sound"],
+.pill-box[data-pill="confuse"]:checked ~ .pill-panel[data-pill="confuse"],
+.pill-box[data-pill="family"]:checked ~ .pill-panel[data-pill="family"] { display: block; }
+.pill-box[data-pill="understand"]:checked ~ .pill-row .pill[data-pill="understand"],
+.pill-box[data-pill="remember"]:checked ~ .pill-row .pill[data-pill="remember"],
+.pill-box[data-pill="chars"]:checked ~ .pill-row .pill[data-pill="chars"],
+.pill-box[data-pill="sound"]:checked ~ .pill-row .pill[data-pill="sound"],
+.pill-box[data-pill="confuse"]:checked ~ .pill-row .pill[data-pill="confuse"],
+.pill-box[data-pill="family"]:checked ~ .pill-row .pill[data-pill="family"] { border-color: var(--pc); box-shadow: inset 0 0 0 1px var(--pc); }
 """
 
 # La marca de las mnemotecnias (docs/assets/mnemonic-mark.svg, el dibujo del dueño pasado a vector): de
@@ -5185,6 +5233,8 @@ def card_fields(ex, eby, sby, manifest, media_files, exercises=None):
     elif ex["type"] == "produce" and sent:
         exp_py, exp_hz = sentence_pinyin(sent), sentence_text(sent)
         front += '<span class="acs-typable" style="display:none"></span>'
+        if TRANSLATE_SLOTS:
+            front += slots_html(sent, ex["id"])
     else:
         exp_py = exp_hz = ""
     if exp_py or exp_hz:
@@ -5203,15 +5253,140 @@ def card_fields(ex, eby, sby, manifest, media_files, exercises=None):
     hints = notebook_hints(ex, eby, sby, examples + alts + list(per_member.values()) + ([partner[1]] if partner else []))
     return {"typed": typed, "task": esc(task), "front": tone_color(front), "prompt_audio": prompt_audio,
             "back": hidden + notebook_links(tone_color(back), eby, hints), "answer_audio": answer_audio,
-            "notes": notebook_links(tone_color(f'<div class="box">{notes_html(notes)}</div>'), eby, hints) if notes else ""}
+            "notes": hz_runs(pill_row_in(notebook_links(tone_color(f'<div class="box">{notes_html(notes, ex)}</div>'), eby, hints)))
+                     if notes else ""}
 
 
 HELP_RANK = 2.9   # desde aquí, la ayuda (Para entender, En clase, mnemotecnias, notas…); antes, la respuesta y su contraste
 
 
-def notes_html(notes):
+# El reverso con píldoras (`card-pills`, YAGO 2026-12-05: «panelecitos delgados, con el link»; «me gusta lo de pills…
+# las pills tendrían identidad visual»; «en parte me gustaba tener todo allí... apretadito»; «uso real importantísimo»).
+# A la vista, lo que responde (la respuesta, su contraste, los ejemplos), «Uso real» y «En clase»; el resto, en
+# píldoras que se abren dentro de la propia tarjeta, sin script (una casilla y su etiqueta: funciona igual en Anki, en
+# el móvil y en la web). Solo «Lección» sale fuera, a la web.
+CARD_PILLS = True
+# Cada píldora: (clave, glifo, título, color) en el orden en que salen en la tira.
+PILLS = (("lesson", "课", "Lección", "#b3301d"), ("understand", "解", "Para entender", "#2f6fb3"),
+         ("remember", "记", "Para recordar", "#3c8a5a"), ("chars", "字", "Caracteres", "#7a6a2f"),
+         ("sound", "音", "Cómo suena", "#a0522d"), ("confuse", "别", "No confundir", "#8a4fb3"),
+         ("family", "家", "Su familia", "#c2551f"))
+PILL_OF = {"lesson": "lesson", "tip": "understand", "linguistic": "understand", "note": "understand",
+           "text": "understand", "connection": "understand", "mnemonic": "remember", "mnemonic mine": "remember",
+           "chars": "chars", "character": "chars", "status": "chars", "sound": "sound", "confusable": "confuse",
+           "family": "family"}
+OPEN_TITLES = ("para decirlo",)      # de «status», lo que corrige: un componente no se dice así
+
+
+def pill_kind(rank, html_note, kind):
+    """La píldora de una nota del reverso, o None si va a la vista: lo que responde (antes de `HELP_RANK`), «Uso
+    real», «En clase», «Otras formas de decirlo» y «Para decirlo»."""
+    if rank < HELP_RANK:
+        return None
+    m = re.match(r"<h4>(.*?)</h4>", html_note, re.S)
+    title = re.sub(r"<[^>]+>", "", m.group(1)).strip().lower() if m else ""
+    if not kind:
+        kind = next((k for prefix, k in NOTE_KIND if title.startswith(prefix)), None) or "text"
+    if title.startswith(OPEN_TITLES):
+        return None
+    if title.startswith("otros sentidos"):
+        return "understand"
+    return PILL_OF.get(kind)
+
+
+def pill_hint(key, items):
+    """Lo que dice la píldora junto a su título: la lección, los hanzi que no hay que confundir, la familia."""
+    plain = lambda h: re.sub(r"\s+", " ", re.sub(r"<[^>]+>", "", h)).strip()
+    if key == "lesson":
+        m = re.search(r"<h4>(.*?)</h4>", items[0][0], re.S)
+        return plain(m.group(1)).split("·", 1)[-1].strip() if m else ""
+    if key == "confuse":
+        hz = [plain(h) for html_note, _ in items for h in re.findall(r'class="vs-hz">(.*?)</', html_note, re.S)]
+        return " · ".join(dict.fromkeys(h.replace(" ", "") for h in hz if h))
+    if key == "family":
+        return " · ".join(plain(re.search(r"<h4>(.*?)</h4>", n, re.S).group(1)).split(":")[0] for n, _ in items
+                          if re.search(r"<h4>", n))
+    return ""
+
+
+def pills_html(pilled, uid):
+    """La tira: una casilla, una etiqueta y un panel por píldora. «Lección» es un enlace a la web, sin panel."""
+    boxes, labels, panels = [], [], []
+    for key, glyph, title, color in PILLS:
+        items = pilled.get(key)
+        if not items:
+            continue
+        hint = pill_hint(key, items)
+        hint_html = f' <span class="pill-hint">{esc(hint)}</span>' if hint else ""
+        if key == "lesson":
+            m = re.search(r'href="([^"]+)"', items[0][0])
+            if m:
+                labels.append(f'<a class="pill pill--lesson" style="--pc:{color}" href="{m.group(1)}"><i>{glyph}</i>'
+                              f'<b>{title}</b>{hint_html}</a>')
+            continue
+        pid = f"pill-{uid}-{key}"
+        boxes.append(f'<input type="checkbox" class="pill-box" id="{pid}" data-pill="{key}">')
+        labels.append(f'<label class="pill" for="{pid}" data-pill="{key}" style="--pc:{color}"><i>{glyph}</i>'
+                      f'<b>{title}</b>{hint_html}</label>')
+        panels.append(f'<div class="pill-panel" data-pill="{key}" style="--pc:{color}">'
+                      + "".join(note_section(n, k) for n, k in items) + "</div>")
+    if not labels:
+        return ""
+    # La fila de etiquetas va aparte y se pone después de colorear y enlazar el reverso (`pill_row_in`): un enlace al
+    # cuaderno dentro de una etiqueta se llevaría el toque que la abre.
+    row = f'<div class="pill-row">{"".join(labels)}</div>'
+    slot = f'<span class="pill-slot" data-row="{len(_PILL_ROWS)}"></span>'
+    _PILL_ROWS.append(row)
+    return f'<div class="pills">{"".join(boxes)}{slot}{"".join(panels)}</div>'
+
+
+_PILL_ROWS = []
+
+
+def pill_row_in(html_notes):
+    """Pone en su sitio las filas de píldoras que `pills_html` dejó aparte, sin colorear ni enlazar."""
+    return re.sub(r'<span class="pill-slot" data-row="(\d+)"></span>', lambda m: _PILL_ROWS[int(m.group(1))], html_notes)
+
+
+# Traducir con huecos (`translate-slots`, YAGO 2026-12-05: «las de traducción las veo más necesarias, con los gaps y
+# todo, un poco como los tests de la web»): en una frase para decir, debajo de la consigna, una casilla por palabra
+# en su orden, como «Traducir» del cuaderno. Cada una se toca para ver esa palabra (pinyin y hanzi): una pista, no la
+# respuesta entera. Sin script, como las píldoras.
+TRANSLATE_SLOTS = True
+
+
+def slots_html(sent, ex_id):
+    """Los huecos de una frase para traducir: uno por palabra (los signos, tal cual, sin hueco)."""
+    uid = hashlib.sha1(ex_id.encode()).hexdigest()[:8]
+    out = []
+    for i, seg in enumerate(sent.get("segments") or []):
+        text = seg.get("text") or ""
+        if not seg.get("pinyin") and not re.search(r"[㐀-鿿]", text):
+            out.append(f'<span class="slot-punct">{esc(text)}</span>')
+            continue
+        sid = f"slot-{uid}-{i}"
+        width = max(1, len(text))
+        out.append(f'<input type="checkbox" class="slot-box" id="{sid}"><label class="slot" for="{sid}" '
+                   f'style="--w:{width}"><span class="slot-py">{esc(seg.get("pinyin", ""))}</span>'
+                   f'<span class="slot-hz">{esc(text)}</span></label>')
+    return f'<div class="slots" aria-label="Pistas: una por palabra">{"".join(out)}</div>' if out else ""
+
+
+def notes_html(notes, ex=None):
     """Las notas del reverso en su orden; entre lo que responde (el contraste de la propia tarjeta, los ejemplos) y lo
-    que ayuda a entender y recordar, una línea (review 014: «una línea que separe el contraste de arriba del resto»)."""
+    que ayuda a entender y recordar, una línea (review 014: «una línea que separe el contraste de arriba del resto»).
+    Con `CARD_PILLS` y una tarjeta (`ex`), la ayuda va en píldoras (`pills_html`) y a la vista solo lo que responde,
+    «Uso real» y «En clase»."""
+    if CARD_PILLS and ex is not None:
+        shown, pilled = [], {}
+        for rank, seq, html_note, kind in sorted(notes, key=lambda x: x[:2]):
+            key = pill_kind(rank, html_note, kind)
+            if key:
+                pilled.setdefault(key, []).append((html_note, kind))
+            else:
+                shown.append(note_section(html_note, kind))
+        uid = hashlib.sha1(ex["id"].encode()).hexdigest()[:8]
+        return "".join(shown) + pills_html(pilled, uid)
     out, split = [], False
     ordered = sorted(notes, key=lambda x: x[:2])
     for rank, _, html_note, kind in ordered:
@@ -5421,6 +5596,43 @@ def character_lines(hanzi, lang="es", entries=None, max_level=None, own_memory=(
     return "".join(lines)
 
 
+# Lo que se cita, hundido en la página (YAGO, 2026-12-05: «las traducciones, en vez de comillas, en un cuadradito
+# como si se hundiera un poco en la página»; «si algo es "…: […]", quitaría los dos puntos y pondría ([…])»).
+# Los hanzi enlazados del cuerpo de un panel van en una ficha de madera (CSS, `.note-body a.nb`).
+GLOSS_MARKS = True
+GLOSS_RE = re.compile(r"«([^«»<>]{1,160})»")
+GLOSS_AFTER_COLON_RE = re.compile(r":\s*«([^«»<>]{1,160})»")
+
+
+def gloss_marks(html_body):
+    """Cambia «…» por un recuadro hundido (`span.gloss`); «X: «…»» queda «X («…»)», sin los dos puntos."""
+    if not GLOSS_MARKS:
+        return html_body
+    html_body = GLOSS_AFTER_COLON_RE.sub(lambda m: f' (<span class="gloss">{m.group(1)}</span>)', html_body)
+    return GLOSS_RE.sub(lambda m: f'<span class="gloss">{m.group(1)}</span>', html_body)
+
+
+# Los paneles que explican (no los ejemplos, ni los caracteres, ni «No confundir», que ya tienen su aspecto).
+HZ_RUN_KINDS = {"tip", "linguistic", "usage", "teacher", "mnemonic", "connection", "note", "text", "status", "alts"}
+HZ_RUN_RE = re.compile(r'(?:<a class="nb" href="[^"]*">(?:(?!</a>).)*?</a>[，。！？、；：]?)+', re.S)
+SECTION_RE = re.compile(r'(<section class="note ([^"]*)">)(.*?)(</section>)', re.S)
+
+
+def hz_runs(html_notes):
+    """Cada tramo seguido de hanzi enlazados de un panel que explica, en una ficha de madera (`span.hz-run`)."""
+    if not GLOSS_MARKS:
+        return html_notes
+    def section(m):
+        kinds = {c.removeprefix("note--") for c in m.group(2).split()}
+        if not kinds & HZ_RUN_KINDS:
+            return m.group(0)
+        head, sep, body = m.group(3).partition('<div class="note-body">')
+        if not sep:
+            return m.group(0)
+        return m.group(1) + head + sep + HZ_RUN_RE.sub(lambda r: f'<span class="hz-run">{r.group(0)}</span>', body) + m.group(4)
+    return SECTION_RE.sub(section, html_notes)
+
+
 def note_section(html_note, kind=None):
     """Una nota del reverso («<h4>título</h4>cuerpo») como sección con su clase: grupo de palabras, ejemplo,
     mnemotecnia, profesora, sonido, estatus o texto; `kind` la fija cuando el título no basta (familia, parecidos,
@@ -5429,6 +5641,7 @@ def note_section(html_note, kind=None):
     if not m:
         return f'<section class="note note--text"><div class="note-body">{html_note}</div></section>'
     title, body = m.groups()
+    body = gloss_marks(body)
     t = title.lower()
     kind = kind or next((k for prefix, k in NOTE_KIND if t.startswith(prefix)), None)
     if not kind:
@@ -6517,8 +6730,12 @@ def new_card_order(entries, sentences, exercises, pending=None, met=None):
     for ex in exercises:
         if not dates[ex["id"]] and ex["id"] not in met_ids:
             by_level.setdefault(exercise_level(ex, eby, sby, levels), []).append(ex)
+    # Dentro de cada nivel, por fuente (`source-order`, YAGO, 2026-11-30): primero lo que salió de sus notas, sus
+    # reviews o la clase, y después lo que añadió el agente para cubrir huecos (`gaps`, `attic`).
     for lv in sorted(by_level, key=lambda v: (v is None, v or 0)):
-        order += interleave_streams(by_level[lv], key, needs=needs)
+        rank = lambda ex: source_rank(ex, eby, sby)
+        for r in sorted({rank(ex) for ex in by_level[lv]}):
+            order += interleave_streams([ex for ex in by_level[lv] if rank(ex) == r], key, needs=needs)
     order = context_first(order, xby, needs)
     return {ex_id: pos for pos, ex_id in enumerate(order)}
 
@@ -6601,6 +6818,21 @@ def context_first(order, xby, needs=None):
     return out
 
 
+# El orden de las fuentes entre las nuevas (`source-order`): lo de clase va aparte, delante (`class_date`); aquí,
+# el resto. «own-notes» es lo que entró por sus notas o sus reviews; «agent», lo que el agente añadió por su cuenta.
+SOURCE_ORDER = ["class", "own-notes", "agent"]
+SOURCE_OF_ORIGIN = {"class": "class", "class-audio": "class", "inbox": "own-notes", "review": "own-notes",
+                    "gaps": "agent", "attic": "agent"}
+
+
+def source_rank(ex, eby, sby):
+    """Puesto de la fuente del objetivo de `ex` en `SOURCE_ORDER` (sin origen conocido: con sus notas)."""
+    t = (ex.get("targets") or [None])[0]
+    origin = ((eby.get(t) or sby.get(t) or {}).get("source") or {}).get("origin")
+    src = SOURCE_OF_ORIGIN.get(origin, "own-notes")
+    return SOURCE_ORDER.index(src) if src in SOURCE_ORDER else len(SOURCE_ORDER)
+
+
 CLASS_RECENT_SHARE = 0.7   # de cada 10 nuevas de clase, 7 de la cola reciente y 3 de la atrasada (YAGO, lote 012)
 
 
@@ -6647,7 +6879,7 @@ def class_date(ex, eby, sby):
 # Lo ya visto, antes (interruptor `met-first-order`; YAGO, 2026-12-04, al ver que iba muy por delante del mazo): una
 # palabra o frase que ya le salió en tarjetas que estudió, sin haber estudiado aún una suya, sale junto a lo de clase.
 MET_FIRST_ORDER = True
-MET_SHARE = 0.3            # de cada 10 nuevas de la parte delantera, 3 de lo ya visto y 7 de lo de clase
+MET_SHARE = 0.3           # de cada 10 nuevas de la parte delantera, 3 de lo ya visto y 7 de lo de clase
 
 
 def studied_in(snap):

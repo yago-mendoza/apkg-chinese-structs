@@ -1184,6 +1184,24 @@
    "rule": "goal «Cómo se practican las frases» (el reverso); design «Integración de lo nuevo»"
   },
   {
+   "id": "real-use-open",
+   "group": "back",
+   "title": "«Uso real», siempre a la vista",
+   "explain": "Cómo se dice de verdad (a quién, en qué situación, qué suena a manual) va abierto en el reverso, nunca en una pastilla, y el agente lo escribe en toda palabra o frase que se use al hablar.",
+   "type": "toggle",
+   "default": true,
+   "value": true,
+   "promptFragment": {
+    "true": "Toda palabra o frase que se dice al hablar lleva un panel «Uso real» (a quién, cuándo, qué suena natural y qué suena a libro), abierto en el reverso. Es el panel que más falta: el 5 de diciembre había 112 frente a 888 mnemotecnias.",
+    "false": "«Uso real» solo cuando el lote lo trae."
+   },
+   "enforcedBy": "parcial: `pill_kind` lo deja abierto; escribirlo, criterio del agente",
+   "deterministic": false,
+   "step": "5, 7",
+   "rule": "goal «Cómo se practican las frases» (el reverso)",
+   "answer": "YAGO, 2026-12-05, al revisar los 21 lotes y las tiras de reverso (docs/decisions.md)"
+  },
+  {
    "id": "explain-the-new",
    "group": "back",
    "title": "Lo raro o nuevo, explicado",
@@ -1325,6 +1343,24 @@
    "rule": "design «Tarjetas» (colores por tono)"
   },
   {
+   "id": "translate-slots",
+   "group": "back",
+   "title": "Huecos de palabras al traducir",
+   "explain": "El anverso de traducir una frase lleva una casilla por palabra, como el test «Traducir» de la web: al tocarla enseña su pinyin y su hanzi. Sirve de pista sin regalar la frase.",
+   "type": "toggle",
+   "default": true,
+   "value": true,
+   "promptFragment": {
+    "true": "Las tarjetas de traducir una frase llevan en el anverso una casilla por palabra que se destapa al tocarla (su pinyin y su hanzi), como el test de la web.",
+    "false": "Traducir una frase, sin pistas en el anverso."
+   },
+   "enforcedBy": "`TRANSLATE_SLOTS`, `slots_html` (en `card_fields`, rama `produce`)",
+   "deterministic": true,
+   "step": "7",
+   "rule": "design «Tarjetas» (traducir)",
+   "answer": "YAGO, 2026-12-05, al revisar los 21 lotes y las tiras de reverso (docs/decisions.md)"
+  },
+  {
    "id": "pinyin-in-panels",
    "group": "back",
    "title": "Pinyin en los paneles",
@@ -1364,7 +1400,7 @@
    "id": "no-confundir-panel",
    "group": "back",
    "title": "Recuadro «No confundir»",
-   "explain": "Lo que se confunde con la palabra, en un solo recuadro al final del reverso: hasta 4 filas con su marca (👀 se parece, 🔊 suena igual, 💭 significa algo cercano, 🧩 misma familia), el hanzi y su pinyin, la pista que los separa y el código de la tarjeta que lo practica.",
+   "explain": "Lo que se confunde con la palabra, en un solo recuadro (con `card-pills`, la pastilla 别 «No confundir», que se abre en el sitio): hasta 4 filas con su marca (👀 se parece, 🔊 suena igual, 💭 significa algo cercano, 🧩 misma familia), el hanzi y su pinyin, la pista que los separa y el código de la tarjeta que lo practica.",
    "type": "toggle",
    "default": true,
    "value": true,
@@ -1377,6 +1413,42 @@
    "step": "5, 7",
    "rule": "design «Tarjetas» (No confundir); design «Datos» (grupos)",
    "answer": "YAGO, 2026-12-04, en los apuntes del lote 021 (docs/decisions.md)"
+  },
+  {
+   "id": "card-pills",
+   "group": "back",
+   "title": "Pastillas en el reverso",
+   "explain": "Bajo la respuesta se ve lo que hace falta siempre: el ejemplo, «Uso real», «En clase» y «Para decirlo». El resto va en pastillas con su color y su carácter (解 Para entender, 记 Para recordar, 字 Caracteres, 音 Cómo suena, 别 No confundir, 家 Su familia) que se abren en el sitio; la lección es una pastilla que enlaza a la web.",
+   "type": "toggle",
+   "default": true,
+   "value": true,
+   "promptFragment": {
+    "true": "El reverso enseña abierto el ejemplo, «Uso real», «En clase» y «Para decirlo»; los demás paneles se escriben igual y la tarjeta los muestra como pastillas que se abren en el sitio, con una pista corta en la etiqueta (el título de la lección, los hanzi de «No confundir», el nombre de la familia). Cada panel, de un solo tipo, para que caiga en su pastilla.",
+    "false": "Todos los paneles abiertos, uno debajo de otro."
+   },
+   "enforcedBy": "`CARD_PILLS`, `PILLS`, `PILL_OF`, `pill_kind`, `pill_hint`, `pills_html`, `pill_row_in`, `notes_html`",
+   "deterministic": true,
+   "step": "7",
+   "rule": "design «Tarjetas» (reverso por importancia)",
+   "answer": "YAGO, 2026-12-05, al revisar los 21 lotes y las tiras de reverso (docs/decisions.md)"
+  },
+  {
+   "id": "quote-marks",
+   "group": "back",
+   "title": "Hanzi en ficha, traducciones hundidas",
+   "explain": "En los paneles que explican y en las lecciones, cada tramo de hanzi va en una pequeña ficha de madera, y lo citado (las traducciones) en un recuadro hundido en vez de entre comillas; «X: «…»» se lee «X («…»)».",
+   "type": "toggle",
+   "default": true,
+   "value": true,
+   "promptFragment": {
+    "true": "Las traducciones y glosas se escriben entre «» como siempre: la tarjeta y la web las muestran hundidas, y los hanzi del texto en ficha. No hace falta otro formato.",
+    "false": "Comillas y hanzi tal cual."
+   },
+   "enforcedBy": "`GLOSS_MARKS`, `gloss_marks`, `hz_runs`; en la web, `glossed` (lecciones)",
+   "deterministic": true,
+   "step": "7, 10",
+   "rule": "design «Tarjetas» (pastillas)",
+   "answer": "YAGO, 2026-12-05: «los hanzis, como dentro de un cuadradito in-line, de madera»; «las traducciones, en vez de comillas, como si se hundieran un poco en la página»"
   },
   {
    "id": "provenance-mark",
@@ -1579,7 +1651,7 @@
    "id": "lessons-balance",
    "group": "lessons",
    "title": "Lecciones anidadas y equilibradas",
-   "explain": "Unidad › apartado › lección, por tipo de idea y por nivel, sin unidades desbocadas ni apartados de una lección.",
+   "explain": "Banda › estantería › apartado › lección. Las estanterías van por tipo y no tienen por qué ser iguales; dentro de cada una, apartados sin desbocar y ninguno de una sola lección.",
    "type": "toggle",
    "default": true,
    "value": true,
@@ -1591,6 +1663,24 @@
    "deterministic": false,
    "step": "8b, 9",
    "rule": "design «Lecciones»; design «Flujo», paso 8b"
+  },
+  {
+   "id": "lesson-shelves",
+   "group": "lessons",
+   "title": "Lecciones por estanterías",
+   "explain": "El libro se abre por tipo de idea: cuatro bandas (Oír y leer, Armar la frase, Palabras con mucho dentro, Hablar de verdad) y doce estanterías, cada una con su animal del zodiaco de marca de agua; dentro de cada estantería, sus apartados y las lecciones por nivel HSK.",
+   "type": "toggle",
+   "default": true,
+   "value": true,
+   "promptFragment": {
+    "true": "Cada lección va en la estantería de su tipo: sonidos y pinyin; palabras por dentro; no confundir (oído, vista, sentido); cómo se arma la frase; el tiempo de la acción; construcciones; palabras sin traducción (还, 就, 才, 都…, con narrativa: la relación que dicen y un uso por línea); una palabra, muchos usos (好, 点, 上…); grupos y series; rarezas del chino (una palabra española, varias chinas; falsos amigos; lo que el chino no pone); uso real; escenas (un guion por situación). Lo que relaciona tres palabras o más, o un mecanismo, es lección; una pareja suelta es tarjeta de contraste y «No confundir».",
+    "false": "Unidades por tema gramatical, en el orden del libro."
+   },
+   "enforcedBy": "`load_lessons` (`bands`), `lesson_book`, `export_lessons`; en la web, `showShelves`",
+   "deterministic": false,
+   "step": "8b",
+   "rule": "design «Lecciones»",
+   "answer": "YAGO, 2026-12-05, al revisar los 21 lotes y las tiras de reverso (docs/decisions.md)"
   },
   {
    "id": "lesson-panel",
@@ -1752,7 +1842,7 @@
    "promptFragment": {
     "*": "Orden indicativo de las nuevas, por fuente: {items}. Cada tramo sale mezclado y, dentro, por nivel; no es estricto: lo que una tarjeta enseña sale antes que ella."
    },
-   "enforcedBy": "pendiente: new_card_order solo separa clase y el resto",
+   "enforcedBy": "`class_date` y `class_queues` (clase, delante); `SOURCE_ORDER`, `source_rank` en `new_card_order` (dentro de cada nivel, sus notas y reviews antes que lo que añade el agente: `gaps`, `attic`)",
    "deterministic": false,
    "answer": "respuestas a las 36 preguntas, 2026-11-30",
    "step": "10",
