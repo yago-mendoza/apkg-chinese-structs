@@ -61,6 +61,20 @@ A quien saludas + 好. El registro cambia según a quién te diriges.
 - 下午好 xiàwǔ hǎo · por la tarde, en tiendas y recepciones
 - 晚上好 wǎnshang hǎo · por la noche, al llegar (al irte, 晚安)
 
+## 晚上好 y 晚安: «buenas noches»
+
+Uno saluda y el otro despide.
+
+- 晚上好 wǎnshang hǎo · al llegar o al encontrarse
+- 晚安 wǎn'ān · al irse a dormir, lo último del día
+
+## 忙 máng y 忘 wàng
+
+Comparten 亡, que les da el sonido; el corazón cambia de sitio.
+
+- 忙 máng · 忄 a la izquierda; sube (2.º)
+- 忘 wàng · 心 debajo; cae (4.º)
+
 ## Preguntar qué tal
 
 Seis maneras de interesarse por alguien; cambian la situación y la cercanía, no el sentido literal.
@@ -110,6 +124,13 @@ La misma sílaba: solo los separa el tono.
 
 - 还 hái · sube (2.º tono): 你还好吗
 - 嗨 hāi · alto y plano (1.º): 嗨，你好！
+
+## 给 gěi y 约 yuē
+
+Los dos llevan 纟 a la izquierda; los separa la derecha.
+
+- 给 gěi · 合 a la derecha
+- 约 yuē · 勺 a la derecha: un gancho con un punto
 
 ## 约, 见 y 见面: quedar y verse
 
@@ -164,7 +185,7 @@ La misma sílaba: solo los separa el tono.
 - ✅🃏 我还好。 · wǒ hái hǎo · Voy tirando.
 - ✅🃏 好啊，明天见！ · hǎo a míngtiān jiàn · ¡Vale, hasta mañana!
 - ✅🃏 你什么时候回来？ · nǐ shénme shíhou huílai · ¿Cuándo vuelves (aquí)?
-- ✅🃏 生日快乐！ · shēngrì kuàilè · ¡Feliz cumpleaños!
+- ✅ 生日快乐！ · shēngrì kuàilè · ¡Feliz cumpleaños!
 - ✅ 跟你在一起很快乐。 · gēn nǐ zài yìqǐ hěn kuàilè · Soy feliz estando contigo.
 - ✅🃏 我很开心。 · wǒ hěn kāixīn · Estoy contento.
 - ✅🃏 一切都好。 · yíqiè dōu hǎo · Todo bien.
@@ -174,7 +195,7 @@ La misma sílaba: solo los separa el tono.
 - ✅🃏 我们下次再聊。 · wǒmen xiàcì zài liáo · Ya hablaremos otro día.
 - ✅🃏 下次再说吧。 · xiàcì zài shuō ba · Ya lo hablaremos la próxima vez.
 - ✅🃏 我们改天再约吧。 · wǒmen gǎitiān zài yuē ba · Ya quedaremos otro día.
-- ✅🃏 我好了。 · wǒ hǎo le · Ya estoy bien (ya me he recuperado).
+- ✅🃏 我好了。 · wǒ hǎo le · Ya estoy listo.
 - ✅🃏 我们明天在健身房见。 · wǒmen míngtiān zài jiànshēnfáng jiàn · Nos vemos mañana en el gimnasio.
 - ✅🃏 改天再聊吧。 · gǎitiān zài liáo ba · Ya hablaremos otro día, sin fijar cuál.
 - ✅🃏 有空再聊吧。 · yǒu kòng zài liáo ba · Hablamos cuando tengas un rato.

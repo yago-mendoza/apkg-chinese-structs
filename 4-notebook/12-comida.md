@@ -109,7 +109,7 @@ Se parecen en la cruz central con trazos a los lados. 来 lleva encima un trazo 
 
 ## Frases
 
-- ✅🃏 你喝水吗？ · nǐ hē shuǐ ma · ¿Bebes agua?
+- ✅🃏 你喝水吗？ · nǐ hē shuǐ ma · ¿Quieres agua?
 - ✅ 我喜欢喝咖啡。 · wǒ xǐhuan hē kāfēi · Me gusta tomar café.
 - ✅🃏 我要水。 · wǒ yào shuǐ · Quiero agua.
 - ✅ 我需要水。 · wǒ xūyào shuǐ · Necesito agua.

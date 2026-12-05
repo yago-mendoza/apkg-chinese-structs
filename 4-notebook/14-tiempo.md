@@ -94,13 +94,6 @@ Los dos se traducen «cuándo» o «cuánto tiempo», y preguntan cosas distinta
 - 什么时候 shénme shíhou · en qué momento: 你什么时候来？
 - 多久 duōjiǔ · cuánto dura: 你等了多久？
 
-## 店 diàn y 点 diǎn
-
-Se parecen al oído y comparten 占, que les da el sonido.
-
-- 店 diàn · cae; con techo 广: un local
-- 点 diǎn · baja y sube; cuatro puntos 灬 debajo
-
 ## 晚, 完 y 万
 
 La misma sílaba: solo los separa el tono.
@@ -183,7 +176,7 @@ La hora del reloj frente a cuánto dura algo.
 - ✅ 今天星期四。 · jīntiān xīngqī sì · Hoy es jueves.
 - ✅ 明天星期天。 · míngtiān xīngqītiān · Mañana es domingo.
 - ✅ 今年是二零二六年。 · jīnnián shì èr líng èr liù nián · Este año es 2026.
-- ✅🃏 你有时间的时候，给我打电话。 · nǐ yǒu shíjiān de shíhou gěi wǒ dǎ diànhuà · Cuando tengas tiempo, llámame.
+- ✅🃏 你有时间给我打电话吧。 · nǐ yǒu shíjiān gěi wǒ dǎ diànhuà ba · Llámame cuando tengas un rato.
 - ✅🃏 你什么时候来？ · nǐ shénme shíhou lái · ¿Cuándo vienes?
 - ✅ 你什么时候去中国？ · nǐ shénme shíhou qù Zhōngguó · ¿Cuándo vas a China?
 - ✅🃏 明年。我想坐飞机去。 · míngnián wǒ xiǎng zuò fēijī qù · El año que viene. Quiero ir en avión.
@@ -225,12 +218,12 @@ La hora del reloj frente a cuánto dura algo.
 - ✅🃏 我吃完了。 · wǒ chī wán le · He terminado de comer.
 - ✅🃏 我是最后一个。 · wǒ shì zuìhòu yí ge · Soy el último.
 - ✅🃏 我们明天见面吧。 · wǒmen míngtiān jiànmiàn ba · Quedamos mañana.
-- ✅ 我常去这里。 · wǒ cháng qù zhèlǐ · Vengo aquí a menudo.
+- ✅ 我常来这里。 · wǒ cháng lái zhèlǐ · Vengo aquí a menudo.
 - ✅ 我不常喝咖啡。 · wǒ bù cháng hē kāfēi · No suelo tomar café.
 - ✅ 我常常忘记。 · wǒ chángcháng wàngjì · Se me olvidan las cosas a menudo.
 - ✅🃏 你先说吧。 · nǐ xiān shuō ba · Habla tú primero.
 - ✅🃏 我先看看。 · wǒ xiān kànkan · Primero voy a echar un vistazo.
-- ✅🃏 我先问一下。 · wǒ xiān wèn yīxià · Primero voy a preguntar.
+- ✅🃏 我先问一下。 · wǒ xiān wèn yíxià · Primero voy a preguntar.
 - ✅🃏 我先回家。 · wǒ xiān huíjiā · Primero me voy a casa.
 - ✅🃏 你先走吧。 · nǐ xiān zǒu ba · Ve tú primero.
 - ✅🃏 我明天来。 · wǒ míngtiān lái · Vengo mañana.

@@ -162,7 +162,7 @@ De menos a más fuerza: apetecer, querer, querer tener, necesitar.
 - ✅🃏 我们去商场吧。 · wǒmen qù shāngchǎng ba · Vamos al centro comercial.
 - ✅🃏 门票多少钱？ · ménpiào duōshao qián · ¿Cuánto cuesta la entrada?
 - ✅🃏 还有吗？ · háiyǒu ma · ¿Queda más? (¿hay más?)
-- ✅🃏 这个怎么样？ · zhè ge zěnmeyàng · ¿Qué tal este?
+- ✅🃏 这个怎么样？ · zhège zěnmeyàng · ¿Qué tal este?
 - ✅🃏 我可以试一下吗？ · wǒ kěyǐ shì yíxià ma · ¿Puedo probármelo?
 - ✅🃏 我能试一下吗？ · wǒ néng shì yíxià ma · ¿Puedo probármelo?
 - ✅🃏 这个杯子多少钱？ · zhè ge bēizi duōshao qián · ¿Cuánto cuesta este vaso?

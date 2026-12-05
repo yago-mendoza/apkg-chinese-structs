@@ -30,6 +30,14 @@
 - ✅🃏 堂姐 tángjiě [tʰɑŋ˧˥ tɕjɛ˧˩˧] · prima mayor (hija de un hermano del padre) · _sustantivo_ · 堂 es la sala de la casa del padre: los primos 堂 llevan el mismo apellido que tú.
 - ✅🃏 表姐 biǎojiě [pjɑʊ˧˩˧ tɕjɛ˧˩˧] · prima mayor (por parte de madre, o de una tía paterna) · _sustantivo_ · 表 es «de fuera»: los primos 表 son los de otro apellido, los de la familia de tu madre.
 
+## 儿子, 女儿 y 孩子
+
+孩子 no dice si es chico o chica; 儿子 y 女儿, sí.
+
+- 儿子 érzi · 儿 delante: el chico
+- 女儿 nǚ'ér · 女 delante: la chica
+- 孩子 háizi · sin decir cuál; también un crío cualquiera
+
 ## 好, 女儿 y 儿子
 
 Las mismas piezas en distinto orden: 女 «mujer», 子 «niño» y 儿 «niño pequeño».

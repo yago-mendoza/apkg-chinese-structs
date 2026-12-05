@@ -7,6 +7,7 @@
 - ✅🃏 中国 Zhōngguó [ʈʂʊŋ˥ kwɔ˧˥] · China · _nombre propio_ · 国: un territorio cerrado 口 que guarda el sello de jade 玉 del rey: el país.
 - ✅🃏 西班牙 Xībānyá [ɕi˥ pan˥ ja˧˥] · España · _nombre propio_ · Xī-bān-yá suena a «Hispania»: dos sílabas altas y planas, como la meseta, y al final 牙 «diente» sube. · Transcripción fonética: los caracteres imitan el sonido, no el significado. · 西 xī «oeste» es el mismo de 东西 dōngxi «cosas».
 - ✅🃏 美国 Měiguó [meɪ˧˩˧ kwɔ˧˥] · Estados Unidos · _nombre propio_ · 美: 大 «persona» con 羊 «carnero» encima, como adorno de cuernos: bello. · 美国 es en parte transcripción: 美 měi imita el sonido de «América» y de paso significa «bello». · 💡 Lo que más fallas al leer (8 de 22): no lo confundas con 英国 Yīngguó «Reino Unido». 美 lleva los cuernos del carnero 羊 arriba; 英 lleva la hierba 艹. Měi baja y sube, como al decir «Mé-rica».
+- ✅ 美 měi · bonito; (en 美国) América
 - ✅🃏 中文 Zhōngwén [ʈʂʊŋ˥ wən˧˥] · chino (la lengua) · _nombre propio_ · 中: una flecha 丨 clavada en el centro de la diana 口. 文: un pecho con un tatuaje, la escritura. La escritura del país del centro. · Modificador + núcleo: 中 «China» especifica 文 «lengua, escritura».
 - ✅🃏 是 shì [ʂɨ˥˩] · ser · _verbo_ · 是: el sol 日 sobre un pie 疋 que camina recto: lo que está a plena luz, lo que es. Shì cae seco, como un sello. · 是 une dos nombres: 我是学生. Con un adjetivo va 很: 我很高, nunca 我是高.
 - ✅🃏 不 bù [pu˥˩] · no · _adverbio_ · 不: un pájaro que vuela hacia el cielo 一 y choca con él: no pasa. Bù cae en seco, como un portazo.
@@ -55,6 +56,14 @@
 - ✅🃏 法国 Fǎguó [fa˧˩˧ kwɔ˧˥] · Francia · _nombre propio_ · 法 fǎ suena a «France»: 法国 es Francia. Fǎ baja y sube, como la curva de una baguette.
 - ✅🃏 加拿大 Jiānádà [tɕja˥ na˧˥ ta˥˩] · Canadá · _nombre propio_ · Jiā-ná-dà suena casi igual que «Canadá»: una sílaba alta, una que sube y una que cae. · Se escribe por cómo suena, Jiā-ná-dà: no busques el sentido de cada hanzi (加 «sumar», 拿 «coger», 大 «grande»).
 
+## 美, 每 y 没: mei
+
+美 y 每 suenan igual; 没 sube. Por la forma, cada uno es otra cosa.
+
+- 美 měi · 羊 sin cola arriba y 大 abajo (美国)
+- 每 měi · 母 abajo (每天)
+- 没 méi · 氵 a la izquierda; sube (2.º)
+
 ## 是 shì y 十 shí
 
 Solo cambia el tono: 是 cae, 十 sube.
@@ -75,6 +84,13 @@ Van donde iría la respuesta, sin cambiar el orden de la frase.
 - 为什么 wèishénme · pide la causa: 你为什么学中文？
 - 哪 nǎ · uno de un grupo, delante de un nombre: 哪国人？
 - 怎么样 zěnmeyàng · pide opinión o estado: 这个怎么样？
+
+## 美国 Měiguó y 英国 Yīngguó
+
+Los dos acaban en 国; los separa el primer carácter.
+
+- 美国 Měiguó · 美: 羊 con cuernos arriba, 大 abajo
+- 英国 Yīngguó · 英: hierba 艹 arriba, 央 abajo
 
 ## 先生 y 学生
 
@@ -177,7 +193,7 @@ Misma sílaba, distinto tono.
 - ✅ 你们都是哪国人？ · nǐmen dōu shì nǎ guó rén · ¿De dónde sois todos?
 - ✅🃏 我在学习汉语。 · wǒ zài xuéxí Hànyǔ · Estoy estudiando chino.
 - ✅ 我会开车。 · wǒ huì kāichē · Sé conducir.
-- ✅🃏 我介绍一下。 · wǒ jièshào yīxià · Os presento (os hago las presentaciones).
+- ✅🃏 我介绍一下。 · wǒ jièshào yíxià · Os presento (os hago las presentaciones).
 - ✅🃏 你住在哪里？ · nǐ zhù zài nǎlǐ · ¿Dónde vives?
 - ✅🃏 他是谁？ · tā shì shéi · ¿Quién es él?
 - ✅🃏 你的爱好是什么？ · nǐ de àihào shì shénme · ¿Cuál es tu afición?
@@ -194,7 +210,7 @@ Misma sílaba, distinto tono.
 - ✅🃏 我猜他(今年)二十岁左右。 · wǒ cāi tā jīnnián èr shí suì zuǒyòu · Creo que tiene unos veinte años.
 - ✅🃏 你的朋友是哪年出生的？ · nǐ de péngyou shì nǎ nián chūshēng de · ¿En qué año nació tu amigo?
 - ✅🃏 他(是)一九九五年出生(的)，他属猪。 · tā shì yī jiǔ jiǔ wǔ nián chūshēng de tā shǔ zhū · Nació en 1995; es cerdo.
-- ✅🃏 爸，妈，我来介绍一下，这是我的同学。 · bà mā wǒ lái jièshào yīxià zhè shì wǒ de tóngxué · Papá, mamá, os presento: es mi compañero de clase.
+- ✅🃏 爸，妈，我来介绍一下，这是我的同学。 · bà mā wǒ lái jièshào yíxià zhè shì wǒ de tóngxué · Papá, mamá, os presento: es mi compañero de clase.
 - ✅🃏 哦，你属什么？ · ò nǐ shǔ shénme · Ah, ¿y de qué signo eres?
 - ✅🃏 我属龙，(今年)二十四岁。 · wǒ shǔ lóng jīnnián èr shí sì suì · Soy dragón; tengo veinticuatro años.
 - ✅🃏 他(今年)二十岁。 · tā jīnnián èr shí suì · Tiene veinte años.
@@ -229,5 +245,5 @@ Misma sílaba, distinto tono.
 - ✅🃏 我和他一样大。 · wǒ hé tā yíyàng dà · Tengo la misma edad que él.
 - ✅🃏 你哪年出生？ · nǐ nǎ nián chūshēng · ¿En qué año naciste?
 - ✅ 我可以开车，但是我不会开车。 · wǒ kěyǐ kāichē dànshì wǒ bú huì kāichē · Me dejan conducir, pero no sé conducir.
-- ✅🃏 你介绍一下她。 · nǐ jièshào yīxià tā · Preséntala (un momento).
+- ✅🃏 你介绍一下她。 · nǐ jièshào yíxià tā · Preséntala (un momento).
 - ✅🃏 你再介绍一次。 · nǐ zài jièshào yí cì · Preséntala otra vez.

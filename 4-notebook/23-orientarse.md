@@ -46,7 +46,7 @@ Solo los separa el tono: se distinguen de oído por cómo sube o baja la voz.
 
 ## Frases
 
-- ✅ 我会在家附近喝咖啡。 · wǒ huì zài jiā fùjìn hē kāfēi · Tomaré un café cerca de casa.
+- ✅ 我去家附近喝杯咖啡。 · wǒ qù jiā fùjìn hē bēi kāfēi · Voy a tomar un café cerca de casa.
 - ✅ 上海的街很漂亮。 · Shànghǎi de jiē hěn piàoliang · Las calles de Shanghái son muy bonitas.
 - ✅ 北京在中国的北边。 · Běijīng zài Zhōngguó de běi biān · Pekín está en el norte de China.
 - ✅ 上海在北京的南边。 · Shànghǎi zài Běijīng de nán biān · Shanghái está al sur de Pekín.

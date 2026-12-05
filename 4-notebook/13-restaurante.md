@@ -81,10 +81,10 @@ Suenan igual, dào: 到 «llegar» lleva 至 a la izquierda; 倒 «echar», una 
 - ✅🃏 你们想好了吗？ · nǐmen xiǎng hǎo le ma · ¿Ya saben qué van a pedir?
 - ✅🃏 我还没决定。 · wǒ hái méi juédìng · Todavía no he decidido.
 - ✅🃏 你们这里有什么好吃的？ · nǐmen zhèlǐ yǒu shénme hǎochī de · ¿Qué tienen de bueno aquí?
-- ✅🃏 我要一份饺子。 · wǒ yào yì fèn jiǎozi · Una de jiaozi.
+- ✅🃏 我要一份饺子。 · wǒ yào yí fèn jiǎozi · Una de jiaozi.
 - ✅🃏 不要辣。 · bú yào là · Sin picante.
 - ✅🃏 这个辣吗？ · zhè ge là ma · ¿Esto pica?
-- ✅ 不辣，放心吧。 · bù là fàngxīn ba · No pica, tranquilo.
+- ✅ 不辣，放心吧。 · bú là fàngxīn ba · No pica, tranquilo.
 - ✅🃏 还要别的吗？ · hái yào biéde ma · ¿Algo más?
 - ✅🃏 对了，再来一杯水。 · duì le zài lái yì bēi shuǐ · Ah, y otro vaso de agua.
 - ✅🃏 你决定吧！ · nǐ juédìng ba · ¡Decide tú!

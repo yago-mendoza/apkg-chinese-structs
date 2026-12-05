@@ -44,7 +44,7 @@ Casi iguales al oído y con el mismo tono: solo cambia la vocal. En 热, la e os
 - ✅ 今天的月亮很亮。 · jīntiān de yuèliang hěn liàng · Hoy la luna brilla mucho.
 - ✅🃏 你觉得今天热吗？ · nǐ juéde jīntiān rè ma · ¿Te parece que hoy hace calor?
 - ✅🃏 你觉得今天的天气怎么样？ · nǐ juéde jīntiān de tiānqì zěnmeyàng · ¿Qué te parece el tiempo hoy?
-- ✅🃏 我觉得今天的天气很好，不冷不热。 · wǒ juéde jīntiān de tiānqì hěn hǎo bù lěng bù rè · Me parece que hoy hace muy buen tiempo: ni frío ni calor.
+- ✅🃏 我觉得今天的天气很好，不冷不热。 · wǒ juéde jīntiān de tiānqì hěn hǎo bù lěng bú rè · Me parece que hoy hace muy buen tiempo: ni frío ni calor.
 - ✅🃏 今天风很大。 · jīntiān fēng hěn dà · Hoy hace mucho viento.
 - ✅ 我们到岛上了！ · wǒmen dào dǎo shàng le · ¡Hemos llegado a la isla!
 - ✅🃏 好热！ · hǎo rè · ¡Qué calor!

@@ -17,7 +17,7 @@
 - ✅🃏 不好意思 bù hǎoyìsi [pu˥˩ xɑʊ˧˩˧ i˥˩ sɯ] · perdona; qué vergüenza; me sabe mal · _expresión_ · Palabra a palabra: 不 «no» + 好意思 «tener cara para algo»: «no tengo cara», qué apuro. · Para una molestia pequeña: llegar tarde, pasar, interrumpir, pedir algo. Es muy cotidiano, también entre jóvenes, y no suena formal. · 不好意思 es «me da apuro»: «perdona» al molestar o pasar, y también «qué vergüenza». Más suave que 对不起, que es pedir perdón de verdad. · «No tengo buena cara para esto»: 不 + 好意思. Te pones colorado al molestar y lo dices con una sonrisa de apuro.
 - ✅🃏 对不起 duìbuqǐ [tweɪ˥˩ pu tɕʰi˧˩˧] · lo siento · _verbo_ · 对得起 es estar a la altura con alguien; 对不起, no estarlo: te he fallado, perdón. · 对不起 empieza por 对 «sí, correcto»: al pedir perdón juntas las manos, como quien afirma y reza. El que empieza por 不 «no», 不客气, es la mano que dice que no: «no hay de qué».
 - ✅🃏 没关系 méi guānxi [meɪ˧˥ kwan˥ ɕi] · no pasa nada · _expresión_ · La respuesta a 对不起 o a 不好意思: «no pasa nada». · Palabra a palabra: 没 «no hay» + 关系 [HSK 3] «relación»: no tiene que ver, no importa. Para quitar importancia a algo que ha pasado; para aceptar algo que te piden, 没问题. · Truco: «¡eso no tiene relación con nada importante!». · 关 «cerrar» y 系 «atar»: lo que está cerrado y atado a otra cosa tiene 关系, «relación». 关 sale solo en 关门 «cerrar la puerta».
-- ✅🃏 不客气 bù kèqi [pu˥˩ kʰɤ˥˩ tɕʰi] · de nada · _expresión_ · La respuesta a 谢谢. Literalmente, «no hagas cumplidos». · Palabra a palabra: 客气 [HSK 5] es tener cumplidos, como un invitado 客; 不客气, «no hace falta cumplido». Su 气 qi no es el 起 qǐ de 对不起: son caracteres distintos. · 客 kè es «invitado»: 不客气, «no hace falta tanta ceremonia». El invitado o el cliente es 客人 kèrén [HSK 2]; como con 商人 shāngrén [HSK 2], sin 人 no se usa. · 客 es el invitado: 不客气, «no te portes como un invitado», aquí estás en tu casa. De nada.
+- ✅🃏 不客气 bú kèqi [pu˧˥ kʰɤ˥˩ tɕʰi] · de nada · _expresión_ · La respuesta a 谢谢. Literalmente, «no hagas cumplidos». · Palabra a palabra: 客气 [HSK 5] es tener cumplidos, como un invitado 客; 不客气, «no hace falta cumplido». Su 气 qi no es el 起 qǐ de 对不起: son caracteres distintos. · 客 kè es «invitado»: 不客气, «no hace falta tanta ceremonia». El invitado o el cliente es 客人 kèrén [HSK 2]; como con 商人 shāngrén [HSK 2], sin 人 no se usa. · 客 es el invitado: 不客气, «no te portes como un invitado», aquí estás en tu casa. De nada.
 - ✅🃏 帮 bāng [pɑŋ˥] · ayudar (a alguien) · _verbo_ · Con la persona detrás: 帮我 «ayúdame». Es la forma corriente al hablar. · Una ciudad 阝 tan próspera 丰 que reparte telas 巾 a quien las necesita: eso es ayudar. · 帮: todo el país 邦 se une para ayudar a alguien que se ha quedado sin ropa, y cada uno aporta un paño 巾. · Arriba, 邦 bāng da el sonido (antes era «país»; hoy, al hablar, país es 国家); abajo, 巾 jīn «paño, tela», el mismo de 帅.
 - ✅🃏 帮忙 bāngmáng [pɑŋ˥ mɑŋ˧˥] · echar una mano · _verbo_ · No lleva a quién detrás: 他来帮忙 «viene a echar una mano». «Ayúdame» es 帮我. · 帮 «ayudar» + 忙 «ocupado»: ayudar a quien está liado, echar una mano. Las dos sílabas riman: bāng-máng.
 - ✅🃏 帮助 bāngzhù [pɑŋ˥ ʈʂu˥˩] · ayudar; ayuda · _verbo_ · Más formal que 帮, y también sustantivo: 谢谢你的帮助 «gracias por tu ayuda». · 助 lleva la fuerza 力: ayudar 帮 poniendo fuerza. Es la ayuda formal, la de 谢谢你的帮助.
@@ -31,7 +31,7 @@
 - ✅🃏 对的 duì de [tweɪ˥˩ tɤ] · eso es, correcto · _expresión_ · Palabra a palabra: 对 «correcto» + 的: «eso es». · Como 对, algo más enfático y coloquial. · 对 «correcto» con un 的 de remate: la casilla marcada y bien marcada. Más rotundo que 对 solo.
 - ✅🃏 没问题 méi wèntí [meɪ˧˥ wən˥˩ tʰi˧˥] · sin problema · _expresión_ · Palabra a palabra: 没 «no hay» + 问题 «problema». Para aceptar algo que te piden; para quitar importancia a algo que ha pasado, 没关系. · No es la respuesta a 谢谢 (eso es 不客气): se dice cuando te piden algo y aceptas. como a «¿me ayudas?». · También para aceptar una propuesta: —我选地方，你选时间，怎么样？ —没问题！ «yo elijo el sitio y tú la hora, ¿vale? —¡Sin problema!». · 没 «no hay» + 问题 «problema»: ningún problema a la vista. El «no problem» de siempre.
 - ✅🃏 明白 míngbai [miŋ˧˥ paɪ] · entender, tener claro · _verbo_ · 明 «claro» + 白 «blanco»: claro como el día. 我明白了 «ya lo entiendo». · Es verbo y adjetivo: 我明白 «entiendo»; 很明白 «muy claro». 我明白了 «ahora lo entiendo»: el 了 dice que antes no lo entendías. 懂 solo es verbo. · 明 junta el sol 日 y la luna 月, y 白 es blanco: claro como el día. Lo tienes claro, lo entiendes.
-- ✅🃏 一下 yīxià [i˥ ɕja˥˩] · un momento, un poco (detrás del verbo) · _clasificador_ · Detrás del verbo: 等一下 «espera un momento», 看一下 «echa un vistazo». Hace la acción breve y suaviza lo que pides; a menudo no se traduce. · Si hay algo detrás, 一下 va antes: 看一下你的手机 «déjame ver tu móvil». · No es lo mismo que 一遍: 说一遍 es decirlo entero; 说一下, comentarlo un momento. · 我想问一下 «quería preguntar una cosa»; 帮我拿一下 «sujétamelo un momento». · 一下 es «un toque»: hacer algo un momento, sin más, como en 看一下, «echa un vistazo».
+- ✅🃏 一下 yíxià [i˧˥ ɕja˥˩] · un momento, un poco (detrás del verbo) · _clasificador_ · Detrás del verbo: 等一下 «espera un momento», 看一下 «echa un vistazo». Hace la acción breve y suaviza lo que pides; a menudo no se traduce. · Si hay algo detrás, 一下 va antes: 看一下你的手机 «déjame ver tu móvil». · No es lo mismo que 一遍: 说一遍 es decirlo entero; 说一下, comentarlo un momento. · 我想问一下 «quería preguntar una cosa»; 帮我拿一下 «sujétamelo un momento». · 一下 es «un toque»: hacer algo un momento, sin más, como en 看一下, «echa un vistazo».
 - ✅🃏 让 ràng [ʐɑŋ˥˩] · dejar, hacer que · _verbo_ · 让 + persona + verbo: 让我想一下 «déjame pensarlo un momento». · Con palabras 讠 le dices al otro «sube 上, pasa tú»: le dejas, le cedes el paso. Ràng cae, como quien se aparta.
 - ✅🃏 解释 jiěshì [tɕjɛ˧˩˧ ʂɨ˥˩] · explicar · _verbo_ · 你可以解释一下吗？ «¿me lo puedes explicar?»: para clase y para el trabajo. · 解 es un cuchillo 刀 que separa el cuerno 角 de la vaca 牛: explicar es desmontar algo pieza a pieza.
 - ✅🃏 翻译 fānyì [fan˥ i˥˩] · traducir; traductor · _verbo_ · 帮我翻译一下 «tradúcemelo, por favor». · 翻 lleva alas 羽: las palabras vuelan de un idioma a otro. 译 lleva la palabra 讠: traducir.
@@ -39,7 +39,7 @@
 - ✅🃏 走吧 zǒu ba [tsoʊ˧˩˧ pa] · ¡vamos!, vámonos · _expresión_ · Palabra a palabra: 走 «irse, andar» + 吧, que lo propone: «vámonos». · 走 «andar» + 吧, que lo propone: ¡andando! El «venga, vámonos» de quien se levanta de la silla.
 - ✅🃏 我的错 wǒ de cuò [wɔ˧˩˧ tɤ tsʰwɔ˥˩] · es culpa mía · _expresión_ · 我的错 «culpa mía» asume la culpa; 我错了 «me he equivocado» reconoce un error. · Palabra a palabra: 我的 «mi» + 错 «error»: «mi error», que es como se dice «culpa mía» en chino. · «Mi error»: levantas la mano y te señalas a ti mismo. Es culpa mía.
 - ✅🃏 稍等 shāo děng [ʂɑʊ˥ tɤŋ˧˩˧] · un momento (espere) · _expresión_ · Más cortés que 等一下: lo dice el que atiende. 请稍等 «espere un momento, por favor». · Palabra a palabra: 稍 «un poco» + 等 «esperar»: «espere un poco». · 等 lleva el bambú 竹 arriba: esperar un poco 稍, lo que tarda en crecer un brote. Lo dice quien te atiende.
-- ✅🃏 不用谢 bù yòng xiè [pu˥˩ jʊŋ˥˩ ɕjɛ˥˩] · de nada (no hace falta dar las gracias) · _expresión_ · Palabra a palabra: 不用 «no hace falta» + 谢 «agradecer». Responde a 谢谢, como 不客气. · 不用 «no hace falta» + 谢 «dar las gracias»: no hace falta que me las des.
+- ✅🃏 不用谢 bú yòng xiè [pu˧˥ jʊŋ˥˩ ɕjɛ˥˩] · de nada (no hace falta dar las gracias) · _expresión_ · Palabra a palabra: 不用 «no hace falta» + 谢 «agradecer». Responde a 谢谢, como 不客气. · 不用 «no hace falta» + 谢 «dar las gracias»: no hace falta que me las des.
 - ✅🃏 应该 yīnggāi [iŋ˥ kaɪ˥] · deber (lo que toca hacer); seguramente · _verbo_ · Dos usos: lo que toca, 你应该休息 «deberías descansar»; y lo que se cree, 应该是 «seguramente sí». Para una obligación de verdad, 得 děi. · 该 gāi y 孩 hái llevan 亥 hài, que les da el sonido: -ai en los tres. · Yīnggāi, dos sílabas altas y planas, como un dedo firme que señala: «deberías», «es lo que toca».
 - ✅🃏 不用 búyòng [pu˧˥ jʊŋ˥˩] · no hace falta · _adverbio_ · 不用谢 «de nada» (no hace falta dar las gracias); 不用了 «no, gracias, no hace falta». · 不 «no» + 用 «usar»: no hay que usarlo, no hace falta.
 - ✅🃏 没什么 méi shénme [meɪ˧˥ ʂən˧˥ mɤ] · no es nada; no pasa nada · _expresión_ · Palabra a palabra: 没 «no hay» + 什么 «nada»: «no hay nada». Ante un 谢谢 o una pregunta preocupada. · 没 «no hay» + 什么 «qué»: no hay de qué, nada que agradecer ni que temer.
@@ -102,10 +102,10 @@ El español dice «poder» para los tres primeros; el chino separa saber, ser ca
 
 Cada una contesta a una cosa distinta: a unas gracias, a una disculpa o a un favor que te piden.
 
-- 不客气 bù kèqi · responde a 谢谢
+- 不客气 bú kèqi · responde a 谢谢
 - 没关系 méi guānxi · responde a 对不起
 - 没问题 méi wèntí · responde a «¿me ayudas?»
-- 不用谢 bù yòng xiè · responde a 谢谢, igual que 不客气
+- 不用谢 bú yòng xiè · responde a 谢谢, igual que 不客气
 
 ## 帮 y 棒
 
@@ -143,14 +143,14 @@ De más suave a más fuerte: lo que conviene, lo que toca y lo que no tiene excu
 - ✅🃏 谢谢你的帮助。 · xièxie nǐ de bāngzhù · Gracias por tu ayuda.
 - ✅🃏 我不知道。 · wǒ bù zhīdao · No lo sé.
 - ✅🃏 我忘了。 · wǒ wàng le · Se me ha olvidado.
-- ✅🃏 小心！ · xiǎoxīn · ¡Cuidado!
+- ✅ 小心！ · xiǎoxīn · ¡Cuidado!
 - ✅🃏 你等一下。 · nǐ děng yíxià · Espera un momento.
 - ✅🃏 请你看一下。 · qǐng nǐ kàn yíxià · Échale un vistazo, por favor.
 - ✅🃏 帮我拿一下。 · bāng wǒ ná yíxià · Sujétamelo un momento.
 - ✅🃏 谁来帮帮我？ · shéi lái bāng bang wǒ · ¿Quién me echa una mano?
 - ✅🃏 都对了！ · dōu duì le · ¡Está todo bien!
 - ✅🃏 你需要帮助吗？ · nǐ xūyào bāngzhù ma · ¿Necesitas ayuda?
-- ✅🃏 我来！你等一下。 · wǒ lái nǐ děng yíxià · ¡Yo! Espera un momento.
+- ✅🃏 我来！你等一下。 · wǒ lái nǐ děng yíxià · ¡Deja, lo hago yo! Espera un momento.
 - ✅🃏 请稍等。 · qǐng shāo děng · Espere un momento, por favor.
 - ✅🃏 你要小心。 · nǐ yào xiǎoxīn · Tienes que tener cuidado.
 - ✅🃏 请问，你需要什么帮助？ · qǐngwèn nǐ xūyào shénme bāngzhù · Disculpe, ¿qué ayuda necesita?
@@ -167,7 +167,7 @@ De más suave a más fuerte: lo que conviene, lo que toca y lo que no tiene excu
 - ✅🃏 别太累了！ · bié tài lèi le · ¡No te canses demasiado!
 - ✅🃏 我没错。 · wǒ méi cuò · No me he equivocado (no es culpa mía).
 - ✅🃏 我觉得很好。 · wǒ juéde hěn hǎo · Me parece muy bien.
-- ✅🃏 太好了！ · tài hǎo le · ¡Genial!
+- ✅ 太好了！ · tài hǎo le · ¡Genial!
 - ✅🃏 你很漂亮！ · nǐ hěn piàoliang · ¡Eres muy guapa!
 - ✅🃏 你说得很好。 · nǐ shuō de hěn hǎo · Hablas muy bien.
 - ✅🃏 你好漂亮！ · nǐ hǎo piàoliang · ¡Qué guapa estás!
@@ -190,9 +190,9 @@ De más suave a más fuerte: lo que conviene, lo que toca y lo que no tiene excu
 - ✅🃏 我同意。 · wǒ tóngyì · Estoy de acuerdo.
 - ✅🃏 你同意吗？ · nǐ tóngyì ma · ¿Estás de acuerdo?
 - ✅🃏 我不同意。 · wǒ bù tóngyì · No estoy de acuerdo.
-- ✅🃏 你说得不对。 · nǐ shuō de bù duì · Lo que dices no es correcto.
+- ✅🃏 你说得不对。 · nǐ shuō de bú duì · Lo que dices no es correcto.
 - ✅🃏 你做得很好。 · nǐ zuò de hěn hǎo · Lo has hecho muy bien.
-- ✅🃏 这个不对。 · zhè ge bù duì · Esto no está bien (es incorrecto).
+- ✅🃏 这个不对。 · zhè ge bú duì · Esto no está bien (es incorrecto).
 - ✅🃏 没事。 · méi shì · No pasa nada.
 - ✅🃏 我来！ · wǒ lái · ¡Ya me encargo yo!
 - ✅🃏 我来帮你。 · wǒ lái bāng nǐ · Deja, que te ayudo.
@@ -217,7 +217,7 @@ De más suave a más fuerte: lo que conviene, lo que toca y lo que no tiene excu
 - ✅🃏 这里可以坐吗？ · zhèlǐ kěyǐ zuò ma · ¿Me puedo sentar aquí?
 - ✅🃏 请给我五星！谢谢！ · qǐng gěi wǒ wǔ xīng xièxie · ¡Ponme cinco estrellas, por favor! ¡Gracias!
 - ✅ 对，我想请你喝咖啡，但是今天不行了。 · duì wǒ xiǎng qǐng nǐ hē kāfēi dànshì jīntiān bù xíng le · Sí, quiero invitarte a un café, pero hoy ya no puedo.
-- ✅🃏 麻烦你帮我一下。 · máfan nǐ bāng wǒ yīxià · ¿Me echas una mano, por favor?
+- ✅🃏 麻烦你帮我一下。 · máfan nǐ bāng wǒ yíxià · ¿Me echas una mano, por favor?
 - ✅🃏 别开玩笑了！ · bié kāi wánxiào le · ¡No bromees!
 - ✅🃏 我开玩笑的！ · wǒ kāi wánxiào de · ¡Es broma!
 - ✅🃏 你得小心。 · nǐ děi xiǎoxīn · Tienes que tener cuidado.
@@ -228,9 +228,8 @@ De más suave a más fuerte: lo que conviene, lo que toca y lo que no tiene excu
 - ✅🃏 你明天不用工作，对吧？ · nǐ míngtiān búyòng gōngzuò duì ba · Mañana no tienes que trabajar, ¿verdad?
 - ✅ 对啊，太冷了！ · duì a tài lěng le · ¡Ya ves, qué frío hace!
 - ✅ 我可以喝酒，但是我不应该喝。 · wǒ kěyǐ hē jiǔ dànshì wǒ bù yīnggāi hē · Puedo beber alcohol (me dejan), pero no debería.
-- ✅ 我知道怎么游泳，但是我不会游泳。 · wǒ zhīdao zěnme yóuyǒng dànshì wǒ bú huì yóuyǒng · Sé cómo se nada, pero no sé nadar.
 - ✅🃏 喂，你好！ · wèi nǐ hǎo · ¿Diga? Hola.
-- ✅🃏 好的，收到了，我看一下。 · hǎo de shōudào le wǒ kàn yīxià · Vale, recibido; lo miro.
+- ✅🃏 好的，收到了，我看一下。 · hǎo de shōudào le wǒ kàn yíxià · Vale, recibido; lo miro.
 - ✅🃏 我需要帮助。 · wǒ xūyào bāngzhù · Necesito ayuda.
 - ✅🃏 你做饭太有水平了！ · nǐ zuò fàn tài yǒu shuǐpíng le · ¡Qué nivel cocinando!
 - ✅🃏 好吧，走吧！ · hǎo ba zǒu ba · Vale, vamos.

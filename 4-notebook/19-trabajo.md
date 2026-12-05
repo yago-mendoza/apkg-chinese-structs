@@ -100,7 +100,8 @@ Descansar, pedir permiso y tener fiesta: quién decide que no trabajas.
 - ✅🃏 对，我还在学习中文。 · duì wǒ hái zài xuéxí Zhōngwén · Sí, sigo estudiando chino.
 - ✅🃏 对，但是我还不太会说中文。 · duì dànshì wǒ hái bú tài huì shuō Zhōngwén · Sí, pero todavía no hablo muy bien chino.
 - ✅ 你会说外语吗？ · nǐ huì shuō wàiyǔ ma · ¿Hablas algún idioma extranjero?
-- ✅ 他得到了一个好工作。 · tā dédào le yí ge hǎo gōngzuò · Ha conseguido un buen trabajo.
+- ✅ 他找到了一份好工作。 · tā zhǎodào le yí fèn hǎo gōngzuò · Ha encontrado un buen trabajo.
+- ✅ 我得到了很多帮助。 · wǒ dédào le hěn duō bāngzhù · He recibido mucha ayuda.
 - ✅🃏 我记一下。 · wǒ jì yíxià · Lo apunto.
 - ✅ 今天我有中文课。 · jīntiān wǒ yǒu Zhōngwén kè · Hoy tengo clase de chino.
 - ✅🃏 我们几点上课？ · wǒmen jǐ diǎn shàngkè · ¿A qué hora empieza la clase?
@@ -112,7 +113,7 @@ Descansar, pedir permiso y tener fiesta: quién decide que no trabajas.
 - ✅ 他在学院工作。 · tā zài xuéyuàn gōngzuò · Trabaja en la facultad.
 - ✅🃏 他们是大学生吗？ · tāmen shì dàxuéshēng ma · ¿Son estudiantes universitarios?
 - ✅🃏 下课以后，他在教室里看手机。 · xiàkè yǐhòu tā zài jiàoshì lǐ kàn shǒujī · Después de clase, se queda en el aula mirando el móvil.
-- ✅🃏 你读一下。 · nǐ dú yīxià · Léelo (en voz alta), por favor.
+- ✅🃏 你读一下。 · nǐ dú yíxià · Léelo (en voz alta), por favor.
 - ✅🃏 他们继续聊天。 · tāmen jìxù liáotiān · Siguen charlando.
 - ✅🃏 她在外国大学教中文。 · tā zài wàiguó dàxué jiāo Zhōngwén · Enseña chino en una universidad extranjera.
 - ✅🃏 她在北京工作。 · tā zài Běijīng gōngzuò · Trabaja en Pekín.

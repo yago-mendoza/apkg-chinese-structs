@@ -97,13 +97,6 @@ Salen juntos al hablar de dinero (两千块钱): 千 es alto y plano, 钱 sube.
 - 百 bǎi · baja y sube
 - 白 bái · sube
 
-## 万 wàn y 晚 wǎn
-
-万 cae; 晚 baja y sube (晚上).
-
-- 万 wàn · cae
-- 晚 wǎn · baja y sube
-
 ## 几 jǐ y 鸡 jī
 
 几 baja y sube (几岁); 鸡 es alto y plano.

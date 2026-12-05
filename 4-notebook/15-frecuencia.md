@@ -31,7 +31,7 @@ Casi las mismas sílabas: 一般 «normal» baja y queda plano; 一半 «la mita
 
 - 一般 yìbān · baja y luego plano
 - 一半 yíbàn · sube y luego cae
-- 一边 yībiān · baja y plano, con -ian: biān
+- 一边 yìbiān · baja y plano, con -ian: biān
 
 ## Frases
 

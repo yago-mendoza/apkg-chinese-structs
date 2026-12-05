@@ -117,13 +117,6 @@ Los cuatro van delante del adjetivo, pero no dicen lo mismo.
 - 非常 fēicháng · más grado, también por escrito: 非常好
 - 太 tài · exclama, con 了 al final: 太好了！
 
-## 的 y 得: los dos de
-
-Suenan igual, átonos, y se escriben distinto.
-
-- 的 de · va antes del sustantivo: 我的书, 漂亮的猫
-- 得 de · va tras un verbo: 说得很好
-
 ## 高 y 亮
 
 La parte de arriba es la misma; cambia lo de abajo.
@@ -172,7 +165,7 @@ Empiezan por yi, con otro tono: yí en 一样 y 一定, yì en 一起, yī en �
 
 - 一样 yíyàng · 样 yàng «forma»: de una misma forma
 - 一定 yídìng · 定 dìng «fijo»: fijado, sin falta
-- 一起 yīqǐ · 起 qǐ «levantarse»: a la vez
+- 一起 yìqǐ · 起 qǐ «levantarse»: a la vez
 - 医生 yīshēng · yī, en primer tono: no es 一, es 医 «curar»
 
 ## 更 y 能
@@ -250,21 +243,21 @@ El grado sube con una palabra delante del adjetivo, sin cambiarlo.
 - ✅🃏 你真年轻！ · nǐ zhēn niánqīng · ¡Qué joven estás!
 - ✅🃏 我觉得不错。 · wǒ juéde búcuò · Me parece bien.
 - ✅🃏 我觉得可以。 · wǒ juéde kěyǐ · Me parece bien, vale.
-- ✅🃏 我觉得不太好。 · wǒ juéde bù tài hǎo · No me parece muy bien.
+- ✅🃏 我觉得不太好。 · wǒ juéde bú tài hǎo · No me parece muy bien.
 - ✅🃏 我觉得一般。 · wǒ juéde yìbān · Me parece normalito.
-- ✅🃏 我不太喜欢。 · wǒ bù tài xǐhuan · No me gusta mucho.
+- ✅🃏 我不太喜欢。 · wǒ bú tài xǐhuan · No me gusta mucho.
 - ✅🃏 今天有点冷。 · jīntiān yǒudiǎn lěng · Hoy hace un poco de frío.
 - ✅ 大家都忙。 · dàjiā dōu máng · Todo el mundo está ocupado.
-- ✅ 这个不贵。 · zhè ge bù guì · Esto no es caro.
-- ✅ 她不是老师。 · tā bù shì lǎoshī · No es profesora.
+- ✅ 这个不贵。 · zhè ge bú guì · Esto no es caro.
+- ✅ 她不是老师。 · tā bú shì lǎoshī · No es profesora.
 - ✅🃏 我一定来。 · wǒ yídìng lái · Vengo seguro.
 - ✅ 这是我的新电脑。 · zhè shì wǒ de xīn diànnǎo · Es mi ordenador nuevo.
 - ✅ 这个杯子太小了。 · zhè ge bēizi tài xiǎo le · Este vaso es demasiado pequeño.
-- ✅ 这个电脑很老了。 · zhè ge diànnǎo hěn lǎo le · Este ordenador ya es muy viejo.
+- ✅ 我爸爸老了。 · wǒ bàba lǎo le · Mi padre se ha hecho mayor.
 - ✅ 你家远吗？ · nǐ jiā yuǎn ma · ¿Tu casa está lejos?
 - ✅🃏 我的手机坏了。 · wǒ de shǒujī huài le · Se me ha roto el móvil.
 - ✅🃏 我也觉得不错，我们买吧！ · wǒ yě juéde búcuò wǒmen mǎi ba · A mí también me parece bien, ¡nos lo llevamos!
-- ✅ 今天我不累。 · jīntiān wǒ bù lèi · Hoy no estoy cansado.
+- ✅ 今天我不累。 · jīntiān wǒ bú lèi · Hoy no estoy cansado.
 - ✅🃏 我是一个很忙的人。 · wǒ shì yí ge hěn máng de rén · Soy una persona muy ocupada.
 - ✅🃏 他是一个可以帮你的人。 · tā shì yí ge kěyǐ bāng nǐ de rén · Es alguien que puede ayudarte.
 - ✅🃏 他多高？ · tā duō gāo · ¿Cuánto mide?
@@ -287,6 +280,7 @@ El grado sube con una palabra delante del adjetivo, sin cambiarlo.
 - ✅ 我的手机是黑色的。 · wǒ de shǒujī shì hēisè de · Mi móvil es negro.
 - ✅ 中国人喜欢红色。 · Zhōngguó rén xǐhuan hóngsè · A los chinos les gusta el rojo.
 - ✅ 他高兴地走了。 · tā gāoxìng de zǒu le · Se fue contento.
+- ✅ 他认真地学习中文。 · tā rènzhēn de xuéxí Zhōngwén · Estudia chino con dedicación.
 - ✅ 这个包很重。 · zhè ge bāo hěn zhòng · Esta bolsa pesa mucho.
 - ✅ 医院里有很多病人。 · yīyuàn lǐ yǒu hěn duō bìngrén · En el hospital hay muchos enfermos.
 - ✅🃏 快来！ · kuài lái · ¡Ven rápido!

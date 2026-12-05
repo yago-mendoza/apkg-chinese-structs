@@ -10,7 +10,7 @@
 - ✅🃏 就 jiù [tɕjoʊ˥˩] · entonces (consecuencia) · _adverbio_ · Tras 如果, marca la consecuencia, detrás del sujeto: 如果你喜欢，就买吧. En inglés se omite el «then»; en chino suele decirse. · 💡 就 junta una cosa con la siguiente, sin espera. 我就来 «voy enseguida». 他一来，我就走 «en cuanto venga, me voy». 就这个 «este mismo». Lo contrario es 才: tarde o poco. · Subes a la capital 京, que está en alto, y llegas: 就, lo que pasa enseguida. Jiù cae rápido, sin esperar.
 - ✅🃏 虽然 suīrán [sweɪ˥ ʐan˧˥] · aunque · _conjunción_ · Aunque 虽 sea así 然: aunque. Suī alto y plano, rán sube, y luego llega el «pero». · Va con 但是 en la segunda parte: 虽然很累，但是我很高兴. En español basta con «aunque».
 - ✅🃏 但是 dànshì [tan˥˩ ʂɨ˥˩] · pero · _conjunción_ · Con 虽然 se dicen los dos: 虽然很累，但是我很高兴. · Una persona 亻 al amanecer 旦: es 是 de día, pero aún tiene sueño. Dàn cae como el «pero» que corta.
-- ✅🃏 一边 yībiān [i˥ pjɛn˥] · mientras (一边…一边…) · _adverbio_ · 一边 + verbo + 一边 + verbo: dos cosas a la vez, 他一边吃一边说. Así se dice «leo y tomo té»: 和 no une acciones. · Un lado 边 para cada cosa: con una mano comes y con la otra pasas página. Dos cosas a la vez.
+- ✅🃏 一边 yìbiān [i˥˩ pjɛn˥] · mientras (一边…一边…) · _adverbio_ · 一边 + verbo + 一边 + verbo: dos cosas a la vez, 他一边吃一边说. Así se dice «leo y tomo té»: 和 no une acciones. · Un lado 边 para cada cosa: con una mano comes y con la otra pasas página. Dos cosas a la vez.
 - ✅🃏 吧 ba [pa] · partícula de propuesta (venga, vale) · _partícula_ · Al final, convierte la frase en propuesta: 我们下午见吧 «nos vemos por la tarde, ¿vale?»; 买吧 «cómpralo». · 吧 es como el «va» de «vinga, va»: anima a hacerlo, sin mandar. · Propone (我们走吧 «vámonos»), suaviza una orden (你坐吧 «siéntate, anda») o supone (你累了吧？ «estarás cansado, ¿no?»). · Una boca 口 junto a media puerta 巴: «venga, vámonos», mientras la empuja para salir. · 💡 吧 propone o suaviza: 走吧 «vamos», 好吧 «vale». 呢 devuelve la pregunta: 你呢？ «¿y tú?». Al aceptar un plan, 好啊; 走吧 es «vámonos ya».
 - ✅🃏 再 zài [tsaɪ˥˩] · otra vez, de nuevo; luego, después · _adverbio_ · Es el 再 de 再见 «adiós», literalmente «volver a ver», y de 再说一遍 «dilo otra vez». Va delante del verbo y habla de algo que aún no ha pasado: 我明天再来 «vuelvo mañana». · 💡 在 zài es estar: 我在学习. 再 zài es otra vez, de lo que aún no ha pasado: 我明天再学习. 又 yòu es otra vez, de lo que ya pasó: 他又来了. El 再 de 再见 y de 再说一遍 es el mismo. · Dos rayas arriba, como un 2: otra vez, una segunda. Zài cae decidido: «¡otra!».
 - ✅🃏 也许 yěxǔ [jɛ˧˩˧ ɕy˧˩˧] · quizá · _adverbio_ · Va delante del verbo: 也许他不来 «quizá no venga». · 午 wǔ da el sonido a 许 xǔ: mismo tono, aunque hoy la vocal es otra (xu lleva ü). · También 也 podría permitirse 许: quizá. Una puerta que ni se abre ni se cierra.
@@ -25,11 +25,11 @@
 - ✅🃏 然后 ránhòu [ʐan˧˥ xoʊ˥˩] · después, luego · _conjunción_ · Para seguir hablando: 然后呢？ «¿y luego?». Para contar en orden: 先…，然后… «primero…, luego…». · Así 然 y después 后: luego. Rán sube y hòu cae: un paso y el siguiente.
 - ✅🃏 比如 bǐrú [pi˧˩˧ ʐu˧˥] · por ejemplo · _verbo_ · Comparar 比 como 如: por ejemplo. Bǐ se hunde al señalar y rú sube al poner el caso. · Va delante de los ejemplos, tras una coma: 我喜欢中国的食物，比如牛肉.
 - ✅🃏 对了 duì le [tweɪ˥˩ lɤ] · por cierto; ¡ah, ya! · _expresión_ · Para cambiar de tema o acordarte de algo: 对了，你明天有时间吗？ «por cierto, ¿tienes tiempo mañana?». 也对 es otra cosa: «eso también es verdad». · Palabra a palabra: 对 «correcto» + 了, el cambio: «¡ah, cierto!», algo que acaba de venirte a la cabeza. · Correcto 对, ya 了: «¡ah, cierto!», cuando te acuerdas de algo de golpe. Duì cae como un chasquido de dedos.
-- ✅ 会 huì [xweɪ˥˩] · (lo que va a pasar) va a, seguro que · _verbo_ · El mismo 会 de «saber hacer» (我会说中文), aquí para lo que va a pasar: 我会在家附近喝咖啡 «tomaré un café cerca de casa», 明天会下雨 «mañana lloverá». · Gente 人 reunida que habla 云: la reunión ya está convocada, va a pasar. Huì cae, seguro.
+- ✅ 会 huì [xweɪ˥˩] · (lo que va a pasar) va a, seguro que · _verbo_ · El mismo 会 de «saber hacer» (我会说中文), aquí para lo que va a pasar: 明天会下雨 «mañana lloverá», 我觉得明天会下雨 «creo que mañana lloverá». · Gente 人 reunida que habla 云: la reunión ya está convocada, va a pasar. Huì cae, seguro.
 - ✅🃏 才 cái [tsʰaɪ˧˥] · no… hasta (más tarde de lo esperado); solo (menos de lo esperado) · _adverbio_ · 💡 才 dice que algo llega tarde o se queda corto. 他十点才来 «no viene hasta las diez». 我才二十岁 «solo tengo veinte años». Lo contrario de 就, que es pronto o directo. · Un brote que acaba de salir: llega tarde y es poquito. Cái sube despacio, como quien llega a las tantas.
 - ✅🃏 除了 chúle [ʈʂʰu˧˥ lɤ] · excepto; además de · _preposición_ · 💡 除了 cambia de sentido según lo que sigue: con 都 excluye —除了咖啡，我什么都喝 «bebo de todo menos café»—; con 还 añade —除了中文，我还学英语 «además de chino, estudio inglés». · 除 «quitar» + 了: quitando esto. 除了咖啡，我什么都喝 «quitando el café, bebo de todo». · 💡 除了 con 还 o 也 suma, «además de»: 除了咖啡，我还喝茶. Con 都 resta, «todos menos»: 除了他，大家都来了.
 - ✅🃏 只 zhǐ [ʈʂɨ˧˩˧] · solo, solamente · _adverbio_ · 💡 只 zhǐ «solo» va delante del verbo: 我只喝水 «solo bebo agua». Con 有, delante del sujeto: 只有我喜欢 «solo a mí me gusta». El 只 zhī de 一只猫 es otra palabra. · 只 es una boca 口 sobre dos patitas: una boca y nada más, solo eso.
-- ✅🃏 不过 bùguò [pu˥˩ kwɔ˥˩] · pero (más suave que 但是) · _conjunción_ · 不过 es un «pero» más suave y de charla que 但是: 不过没事 «pero no pasa nada». · 不 «no» + 过 «pasar»: lo dicho vale, pero hasta ahí. Un «pero» que no levanta la voz.
+- ✅🃏 不过 búguò [pu˧˥ kwɔ˥˩] · pero (más suave que 但是) · _conjunción_ · 不过 es un «pero» más suave y de charla que 但是: 不过没事 «pero no pasa nada». · 不 «no» + 过 «pasar»: lo dicho vale, pero hasta ahí. Un «pero» que no levanta la voz.
 - ✅🃏 还有呢 hái yǒu ne [xaɪ˧˥ joʊ˧˩˧ nɤ] · ¿y qué más? · _expresión_ · Palabra a palabra: 还有 «además hay» + 呢, que devuelve la pregunta: «¿y qué más?». La profesora la usa para que sigas hablando. · 还有 «hay más» y 呢 que tira del hilo: la profesora te pide un poco más.
 
 ## 八 bā, 爸 bà y 吧 ba
@@ -85,13 +85,13 @@ Acaban igual, en shi; el primero opone, el segundo dice que algo no cambia.
 - ✅🃏 你喜欢就买吧。 · nǐ xǐhuan jiù mǎi ba · Si te gusta, cómpralo.
 - ✅🃏 我明天再来。 · wǒ míngtiān zài lái · Vuelvo mañana.
 - ✅ 我一边吃饭，一边看手机。 · wǒ yìbiān chīfàn yìbiān kàn shǒujī · Como mientras miro el móvil.
-- ✅ 我明天再学习中文。 · wǒ míngtiān zài xuéxí Zhōngwén · Mañana vuelvo a estudiar chino.
+- ✅ 我明天再学习中文。 · wǒ míngtiān zài xuéxí Zhōngwén · Ya estudiaré chino mañana.
 - ✅🃏 他又来了。 · tā yòu lái le · Ha vuelto a venir.
 - ✅ 你想跟我一起去，还是想在家？ · nǐ xiǎng gēn wǒ yìqǐ qù háishi xiǎng zài jiā · ¿Quieres venir conmigo o prefieres quedarte en casa?
 - ✅ 如果明天我有时间，我想去看你。 · rúguǒ míngtiān wǒ yǒu shíjiān wǒ xiǎng qù kàn nǐ · Si mañana tengo tiempo, me gustaría ir a verte.
 - ✅🃏 我明天再做。 · wǒ míngtiān zài zuò · Ya lo haré mañana.
 - ✅🃏 是男的还是女的？ · shì nán de háishi nǚ de · ¿Es hombre o mujer?
-- ✅ 你最好问一下老师。 · nǐ zuìhǎo wèn yīxià lǎoshī · Mejor pregúntale a la profesora.
+- ✅ 你最好问一下老师。 · nǐ zuìhǎo wèn yíxià lǎoshī · Mejor pregúntale a la profesora.
 - ✅🃏 你要水还是茶？ · nǐ yào shuǐ háishi chá · ¿Quieres agua o té?
 - ✅🃏 水或者茶都可以。 · shuǐ huòzhě chá dōu kěyǐ · Agua o té, me da igual.
 - ✅ 我还是想去。 · wǒ háishi xiǎng qù · Sigo queriendo ir.
@@ -103,7 +103,7 @@ Acaban igual, en shi; el primero opone, el segundo dice que algo no cambia.
 - ✅ 我很想去中国，但是我没有钱。 · wǒ hěn xiǎng qù Zhōngguó dànshì wǒ méiyǒu qián · Tengo muchas ganas de ir a China, pero no tengo dinero.
 - ✅🃏 然后呢？ · ránhòu ne · ¿Y luego?
 - ✅ 我先回家，然后去超市。 · wǒ xiān huíjiā ránhòu qù chāoshì · Primero voy a casa y luego al súper.
-- ✅ 我喜欢中国的食物，比如牛肉。 · wǒ xǐhuan Zhōngguó de shíwù bǐrú niúròu · Me gusta la comida china, por ejemplo la ternera.
+- ✅ 我喜欢中国菜，比如饺子。 · wǒ xǐhuan Zhōngguó cài bǐrú jiǎozi · Me gusta la comida china, por ejemplo los jiaozi.
 - ✅🃏 我学习中文，因为我想去中国。 · wǒ xuéxí Zhōngwén yīnwèi wǒ xiǎng qù Zhōngguó · Estudio chino porque quiero ir a China.
 - ✅ 因为我很忙，所以我还没买机票。 · yīnwèi wǒ hěn máng suǒyǐ wǒ hái méi mǎi jīpiào · Como estoy muy ocupado, aún no he comprado el billete de avión.
 - ✅🃏 因为我喜欢中文，也想去中国。 · yīnwèi wǒ xǐhuan Zhōngwén yě xiǎng qù Zhōngguó · Porque me gusta el chino, y también quiero ir a China.
@@ -124,4 +124,4 @@ Acaban igual, en shi; el primero opone, el segundo dice que algo no cambia.
 - ✅🃏 那好吧。 · nà hǎo ba · Pues vale.
 - ✅🃏 那我就不去了。 · nà wǒ jiù bú qù le · Pues entonces no voy.
 - ✅ 那我们就明天见吧。 · nà wǒmen jiù míngtiān jiàn ba · Pues nos vemos mañana.
-- ✅🃏 还有呢？ · hái yǒu ne · ¿Y qué más?
+- ✅ 还有呢？ · hái yǒu ne · ¿Y qué más?

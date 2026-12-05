@@ -137,13 +137,6 @@ Suenan igual: la frase decide. 比 compara (他比我高); 笔 es el bolígrafo.
 - 比 bǐ · A 比 B: 他比我高
 - 笔 bǐ · un objeto: 这是我的笔
 
-## 左 zuǒ y 坐 zuò
-
-左 baja y sube; 坐 cae.
-
-- 左 zuǒ · baja y sube
-- 坐 zuò · cae
-
 ## 是, 试, 事 y 十: shì y shí
 
 是 y 试 suenan exactamente igual, shì con cuarto tono: solo el contexto los separa. 十 shí sube.
@@ -341,7 +334,7 @@ Los dos llevan una cruz: en 这, la X de 文 sobre el camino 辶; en 在, la cru
 - ✅🃏 我们开始吧！ · wǒmen kāishǐ ba · ¡Empecemos!
 - ✅ 我打开电脑。 · wǒ dǎkāi diànnǎo · Enciendo el ordenador.
 - ✅🃏 我今天要开会。 · wǒ jīntiān yào kāihuì · Hoy tengo reunión.
-- ✅🃏 我出去一下。 · wǒ chūqu yīxià · Salgo un momento.
+- ✅🃏 我出去一下。 · wǒ chūqu yíxià · Salgo un momento.
 - ✅ 他离开中国了。 · tā líkāi Zhōngguó le · Se ha ido de China.
 - ✅🃏 我们走路去吧。 · wǒmen zǒulù qù ba · Vamos andando.
 - ✅🃏 我去取钱。 · wǒ qù qǔ qián · Voy a sacar dinero.
@@ -361,6 +354,7 @@ Los dos llevan una cruz: en 这, la X de 文 sobre el camino 辶; en 在, la cru
 - ✅🃏 我想先洗澡。 · wǒ xiǎng xiān xǐzǎo · Quiero ducharme primero.
 - ✅ 这都是你的错。 · zhè dōu shì nǐ de cuò · Todo esto es culpa tuya.
 - ✅🃏 门开着。 · mén kāi zhe · La puerta está abierta.
+- ✅ 他坐着吃饭。 · tā zuò zhe chīfàn · Come sentado.
 - ✅🃏 我身上没有钱。 · wǒ shēnshang méiyǒu qián · No llevo dinero encima.
 - ✅🃏 你在干什么？ · nǐ zài gàn shénme · ¿Qué haces?
 - ✅🃏 别动！ · bié dòng · ¡No te muevas!

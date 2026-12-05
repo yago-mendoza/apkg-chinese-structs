@@ -27,7 +27,7 @@
 - ✅🃏 小姐 xiǎojiě [ɕjɑʊ˧˩˧ tɕjɛ˧˩˧] · señorita (tras el apellido) · _sustantivo_ · La hermana mayor 姐, pero pequeña 小: la señorita, joven y formal. · Va detrás del apellido: 王小姐 «la señorita Wang». Para llamar a una camarera ya no se usa: puede sonar mal.
 - ✅🃏 小朋友 xiǎopéngyǒu [ɕjɑʊ˧˩˧ pʰɤŋ˧˥ joʊ˧˩˧] · niño, niña (al hablarle) · _sustantivo_ · Así se llama a un niño que no conoces: 小朋友，你几岁？. · El amigo 朋友 pequeño 小: así se llama a cualquier niño, como un «amiguito».
 - ✅🃏 跟 gēn [kən˥] · con (alguien) · _preposición_ · 跟 + persona + verbo: 你想跟我一起吃饭吗？ «¿quieres comer conmigo?». Suele ir con 一起. · 跟我来 «sígueme»: 跟 también es «seguir». 跟 dice con quién y 一起, que juntos; se juntan a menudo: 我跟你(一起)去 «voy contigo». · Gēn, alto y plano, como una sombra que va siempre a tu misma altura: con alguien, pegado a él. · 跟他说 y 对他说 son los dos «decirle»: 跟 suena a charla entre los dos; 对, a dirigirse a él (对他说：“谢谢”).
-- ✅🃏 一起 yīqǐ [i˥ tɕʰi˧˩˧] · juntos · _sustantivo_ · Va delante del verbo: 一起吃饭 «comer juntos». · 一起: varias personas que se levantan 起 a la vez, como una sola 一: juntos. · 💡 一起 va delante del verbo: 我们一起去吧 «vamos juntos». Con alguien: 跟 + persona + 一起 + verbo, 我跟你一起去.
+- ✅🃏 一起 yìqǐ [i˥˩ tɕʰi˧˩˧] · juntos · _sustantivo_ · Va delante del verbo: 一起吃饭 «comer juntos». · 一起: varias personas que se levantan 起 a la vez, como una sola 一: juntos. · 💡 一起 va delante del verbo: 我们一起去吧 «vamos juntos». Con alguien: 跟 + persona + 一起 + verbo, 我跟你一起去.
 - ✅🃏 给 gěi [keɪ˧˩˧] · a, para (alguien) · _preposición_ · 给 + persona va delante del verbo: 给我打电话 «llámame». Suelto, el verbo 给 es «dar». · Gěi baja y sube, como la mano que baja a coger algo y sube para dártelo: para ti.
 - ✅🃏 男 nán [nan˧˥] · hombre, masculino (en carteles: 男) · _adjetivo_ · En las puertas de los baños: 男 «hombres», 女 «mujeres». 男朋友 «novio». · El campo 田 y la fuerza 力: el hombre que levanta la azada. Nán sube, como la azada que se alza.
 - ✅🃏 女 nǚ [ny˧˩˧] · mujer, femenino (en carteles: 女) · _adjetivo_ · En las puertas de los baños: 女 «mujeres», 男 «hombres». 女朋友 «novia»; 女儿 «hija». · Nǚ se hunde y vuelve a subir, como la figura que se arrodilla y se levanta: mujer.
@@ -63,6 +63,13 @@
 - ✅🃏 看医生 kàn yīshēng [kʰan˥˩ i˥ ʂɤŋ˥] · ir al médico · _expresión_ · Palabra a palabra: 看 «ver» + 医生 «médico». 我得去看医生 «tengo que ir al médico»; 我得去医院 dice el sitio, el hospital. · Vas a que el médico te vea, y lo dices al revés: tú «ves» al médico.
 - ✅🃏 好朋友 hǎo péngyou [xɑʊ˧˩˧ pʰɤŋ˧˥ joʊ] · buen amigo, amigo íntimo · _expresión_ · Palabra a palabra: 好 «bueno» + 朋友 «amigo», sin 的. 最好的朋友 «el mejor amigo» sí lo lleva: 最好 ya es una descripción entera. · En clase, 最好的朋友 con ilusión en el 最: zuì sube la voz, como el que presume de su mejor amigo.
 
+## 都 dōu y 大家 dàjiā: «todos»
+
+都 dice que algo alcanza a todos; 大家 los nombra.
+
+- 都 dōu · delante del verbo: 我们都去
+- 大家 dàjiā · hace de sujeto u objeto: 大家好, 谢谢大家
+
 ## 他, 她 y 它: los tres son tā
 
 Suenan igual; solo la escritura distingue a quién se refiere.
@@ -92,6 +99,13 @@ Los dos encierran algo: 医 en una caja abierta a la derecha, 国 en un cuadro c
 - 医生 yīshēng · 医 (医生): caja abierta 匸 con una flecha 矢 dentro
 - 国 guó · 国: cuadro cerrado 囗 con 玉 «jade» dentro
 
+## 跟 gēn y 和 hé: «con» y «y»
+
+Los dos unen a dos personas; cambia dónde van.
+
+- 跟 gēn · delante del verbo: 我跟你去
+- 和 hé · entre dos nombres: 你和我, 茶和咖啡
+
 ## 男 y 女
 
 En las puertas de los baños y en los formularios.
@@ -120,6 +134,13 @@ Empiezan casi igual y se confunden al oído y al decirlos.
 
 - 朋友 péngyou · péng con e; la segunda sílaba, átona
 - 苹果 píngguǒ · píng con i; la segunda, guǒ, con su tercer tono
+
+## 老师 lǎoshī y 教师 jiàoshī
+
+La misma persona; cambia quién habla.
+
+- 老师 lǎoshī · el trato de cada día: así se le llama, 王老师
+- 教师 jiàoshī · la profesión, por escrito: formularios, noticias
 
 ## 教师 jiàoshī y 教室 jiàoshì
 
