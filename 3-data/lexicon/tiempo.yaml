@@ -591,6 +591,43 @@ entries:
       - {by: agent, date: '2026-11-11', kind: usage, private: false, text: '我刚到！ «¡acabo de llegar!». 刚刚 gānggāng lo aprieta más: «justo ahora mismo».'}
       - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, aim: meaning, text: '刚 alto y plano, como un eco que aún suena: acaba de pasar. 我刚到 «acabo de llegar».'}
       - {by: yago, date: '2026-12-05', kind: linguistic, private: false, text: '刚 va delante de la acción: «acabar de», 我刚吃完饭. 刚才 nombra el momento, «hace un rato», y va donde va un cuándo, también delante de todo: 刚才你说什么？ «¿qué decías antes?».', original: '刚 + acción permite expresar «acabar de hacer algo». 刚才 nombra el momento: «hace un momento».'}
+  - id: w.gangcai
+    use: say
+    role: content
+    kind: word
+    hanzi: 刚才
+    pinyin: gāngcái
+    meaning: {es: 'hace un momento, hace un rato', en: 'just now, a moment ago'}
+    source: {origin: inbox, batch: 021-2026-12-04-quedar-series-y-paneles, file: wa-2026-12-02-1308.md, date: '2026-12-02'}
+    comments:
+      - {by: yago, date: '2026-12-05', kind: linguistic, private: false, text: '刚才 nombra un momento que acaba de pasar y va donde va un cuándo: 你刚才说什么？ «¿qué has dicho?». Un periodo, estos días, es 最近. 刚 va pegado a la acción: 我刚到 «acabo de llegar».', original: 'Señala un momento reciente. No es «últimamente», que abarca un período más amplio. […] 刚 + acción permite expresar «acabar de hacer algo». 刚才 nombra el momento: «hace un momento».'}
+      - {by: agent, date: '2026-12-05', kind: mnemonic, private: false, text: '刚 «justo» + 才 «apenas»: justo apenas hace nada, hace un momento.', aim: meaning}
+  - id: w.yizhi
+    use: say
+    role: function
+    kind: word
+    hanzi: 一直
+    pinyin: yìzhí
+    meaning: {es: 'todo el rato, sin parar; todo recto', en: 'all along, continuously; straight on'}
+    source: {origin: attic, batch: 010-2026-10-11-construir-numeros-y-movimiento, file: review-009-2026-10-10-situaciones-huecos-y-contrastes.md, date: '2026-10-11', rescued: 021-2026-12-04-quedar-series-y-paneles}
+    comments:
+      - {by: yago, date: '2026-12-05', kind: linguistic, private: false, text: '一直 es sin parar a lo largo de un tramo: 我一直在学中文 «llevo todo este tiempo estudiando chino». 总是 es lo que se repite cada vez; 常常, a menudo; 每天, cada día.', original: '常常 Frecuentemente / 每天 Todos los días / 总是 Siempre, habitualmente / 一直 Continuamente, sin dejar de hacerlo. […] No significa necesariamente estudiar las 24 horas del día, sino mantener la actividad a lo largo de un período.'}
+      - {by: agent, date: '2026-12-05', kind: linguistic, private: false, text: 'Viene de 直 zhí «recto» [HSK 3]: 一直走 «sigue todo recto», en las indicaciones de una calle.'}
+      - {by: yago, date: '2026-12-05', kind: mnemonic, private: false, text: '一 «uno» + 直 «recto»: una única línea recta que sigue en el tiempo.', aim: meaning, text_en: '一 "one" + 直 "straight": a single straight line that carries on through time.', original: '一直 (yìzhí) contiene 一 (yī, uno) y 直 (zhí, recto). Mnemotecnia: una única línea recta que continúa en el tiempo.'}
+  - id: w.yihui
+    use: say
+    role: content
+    kind: word
+    hanzi: 一会
+    pinyin: yíhuì
+    pos: sustantivo
+    level: 1
+    level_reason: 'es 一会儿 del HSK 1 sin la r final'
+    meaning: {es: 'un rato; dentro de un rato', en: 'a little while; in a moment'}
+    source: {origin: inbox, batch: 021-2026-12-04-quedar-series-y-paneles, file: wa-2026-12-04-0046.md, date: '2026-12-04'}
+    comments:
+      - {by: yago, date: '2026-12-05', kind: linguistic, private: false, text: 'Detrás del verbo, lo que dura: 等一会 «espera un rato», 玩一会 «juega un rato». Delante, cuándo: 我一会给你打电话 «te llamo en un rato». 一下 es un momento, un toque: 等一下, 看一下.', original: '等一下 Wait a second. 等一会 Wait a little while. 看一下 Take a quick look. 看一会 Watch for a while. […] 一下 often makes an action brief, casual or less imposing. 一会 emphasises a short duration.'}
+      - {by: agent, date: '2026-12-05', kind: mnemonic, private: false, text: '一 «un» + 会 «reunión, rato»: un rato. Un ratito, un vistazo: 一会, 一下.', aim: meaning}
   - id: w.dasuan
     use: say
     role: content

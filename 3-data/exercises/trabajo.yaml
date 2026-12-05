@@ -1668,3 +1668,21 @@ exercises:
     prompt: {text: 'Dilo en chino, en voz alta: «Hoy tengo que hacer horas extra.»'}
     answer: {meaning: Hoy tengo que hacer horas extra.}
     comments: []
+  - id: x.dictation.xiujia
+    added: 2026-12-05
+    lang: es
+    type: listen
+    targets: [w.xiujia]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: xiu1 jia4, hanzi: 休假, pinyin: xiūjià, meaning: 'estar de vacaciones, disfrutar del permiso'}
+    comments: []
+  - id: x.read.xiujia
+    added: 2026-12-05
+    lang: es
+    type: read
+    targets: [w.xiujia]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 休假}
+    answer: {hanzi: 休假, pinyin: xiūjià, meaning: 'estar de vacaciones, disfrutar del permiso'}
+    comments: []

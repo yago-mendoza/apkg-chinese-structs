@@ -513,6 +513,17 @@ entries:
     comments:
     - {by: agent, date: '2026-12-04', kind: linguistic, private: false, text: '放假 es la fiesta que te dan (el colegio, la empresa, el país); 请假 es el permiso que pides tú; 休息 es descansar.'}
     - {by: agent, date: '2026-12-04', kind: mnemonic, private: false, text: '放 «soltar» + 假 «vacaciones»: te sueltan de vacaciones.', aim: meaning}
+  - id: w.xiujia
+    use: hear
+    role: content
+    kind: word
+    hanzi: 休假
+    pinyin: xiūjià
+    meaning: {es: 'estar de vacaciones, disfrutar del permiso', en: 'to be on leave'}
+    source: {origin: inbox, batch: 021-2026-12-04-quedar-series-y-paneles, file: wa-2026-12-02-1308.md, date: '2026-12-02'}
+    comments:
+      - {by: yago, date: '2026-12-05', kind: linguistic, private: false, text: '请假 es pedir el permiso; 休假, disfrutarlo: 他在休假 «está de vacaciones». 放假 es la fiesta que os dan a todos.', original: 'La distinción importante: 请假 es solicitar el permiso, 休假 es disfrutar del permiso, 放假 es tener un período libre establecido y 休息 es descansar, independientemente de si tienes vacaciones o no.'}
+      - {by: agent, date: '2026-12-05', kind: mnemonic, private: false, text: '休 «descansar» (una persona 亻 apoyada en un árbol 木) + 假 «vacaciones»: descansar en tus vacaciones.', aim: meaning}
   - id: w.jiaban
     use: say
     role: content
@@ -526,11 +537,12 @@ entries:
   - id: g.time-off
     kind: group
     basis: set
-    title: '休息, 请假 y 放假'
-    explanation: 'Descansar, pedir permiso y tener fiesta: quién decide que no trabajas.'
+    title: '休息, 请假, 休假 y 放假'
+    explanation: 'Descansar, pedir el permiso, disfrutarlo y tener fiesta: quién decide que no trabajas. 休息 es parar, tengas vacaciones o no.'
     members:
       - {ref: w.xiuxi, cue: 'tú paras un rato'}
       - {ref: w.qingjia, cue: 'lo pides tú: 我想请假'}
+      - {ref: w.xiujia, cue: 'disfrutas lo pedido: 他在休假'}
       - {ref: w.fangjia, cue: 'te lo dan a todos: 明天放假'}
     source: {origin: inbox, batch: 021-2026-12-04-quedar-series-y-paneles, file: wa-2026-12-02-1308.md, date: '2026-12-02'}
     comments: []

@@ -2631,3 +2631,14 @@ exercises:
     answer: {meaning: '2026 (una cantidad; el año se dice cifra a cifra)'}
     comments:
       - {by: agent, kind: tip, private: false, date: '2026-12-04', text: 'Como cantidad, 两千零二十六; como año, cifra a cifra: 二零二六年.'}
+  - id: x.nuance.ci-yici-xiaci
+    added: '2026-12-05'
+    lang: es
+    type: nuance
+    targets: [w.ci, w.xiaci, w.shangci]
+    context: [w.zai.again]
+    skills: [comprehension, discrimination]
+    prompt: {text: '请再说一次, 下次见 y 上次: ¿qué es 次?'}
+    answer: {short: '次 es «vez»: 一次 una vez, 再…一次 una vez más, 下次 la próxima, 上次 la anterior.', meaning: '请再说一次 «dilo otra vez», con 再 delante del verbo y 一次 detrás. 下次见 «hasta la próxima». 上次 «la otra vez, la última vez».'}
+    comments:
+    - {by: yago, date: '2026-12-05', kind: note, private: false, text: 'Pidió el contraste de 一次 con 下次 y 上次.', original: 'ni zai jieshao yixia ta yici (ZAI and YICI) […] contrast with xiaci and shangci also card with that […] cì contrast card needed between character and word and ''time'' (like shang ci and xiaci)'}

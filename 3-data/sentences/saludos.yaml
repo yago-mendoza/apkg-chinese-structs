@@ -659,3 +659,36 @@ sentences:
       - {text: 。}
     translation: {es: 'Esta noche tiene una cita.', en: 'He has a date tonight.'}
     source: {origin: inbox, batch: 021-2026-12-04-quedar-series-y-paneles, file: wa-2026-12-04-0046.md, date: '2026-12-04'}
+  - id: s.xiaci-yiqi-a
+    use: say
+    kind: formula
+    segments:
+      - {text: 下次, ref: w.xiaci, pinyin: 'xiàcì'}
+      - {text: 一起, ref: w.yiqi, pinyin: 'yìqǐ'}
+      - {text: 啊, ref: w.a.particle, pinyin: 'a'}
+      - {text: ！}
+    translation: {es: '¡La próxima, juntos!', en: 'Next time, together!'}
+    source: {origin: class, batch: 021-2026-12-04-quedar-series-y-paneles, file: 'wa-2026-12-03-1520.md (curso transcrito)', date: '2026-12-03'}
+  - id: s.youkong-yiqi-chifan
+    use: say
+    kind: formula
+    segments:
+      - {text: 有空, ref: e.youkong, pinyin: 'yǒukòng'}
+      - {text: 一起, ref: w.yiqi, pinyin: 'yìqǐ'}
+      - {text: 吃饭, ref: w.chifan, pinyin: 'chīfàn'}
+      - {text: ？}
+    translation: {es: '¿Comemos juntos cuando tengas un rato?', en: 'Lunch together when you''re free?'}
+    source: {origin: class, batch: 021-2026-12-04-quedar-series-y-paneles, file: 'wa-2026-12-03-1520.md (curso transcrito)', date: '2026-12-03'}
+  - id: s.ni-ye-xihuan-he-cha-a
+    use: say
+    kind: formula
+    segments:
+      - {text: 你, ref: w.ni, pinyin: 'nǐ'}
+      - {text: 也, ref: w.ye, pinyin: 'yě'}
+      - {text: 喜欢, ref: w.xihuan, pinyin: 'xǐhuan'}
+      - {text: 喝, ref: w.he.drink, pinyin: 'hē'}
+      - {text: 茶, ref: w.cha, pinyin: 'chá'}
+      - {text: 啊, ref: w.a.particle, pinyin: 'a'}
+      - {text: ？}
+    translation: {es: '¿A ti también te gusta el té?', en: 'You like tea too?'}
+    source: {origin: class, batch: 021-2026-12-04-quedar-series-y-paneles, file: 'wa-2026-12-03-1520.md (curso transcrito)', date: '2026-12-03'}

@@ -470,3 +470,14 @@ exercises:
     prompt: {text: 'Dilo en chino, en voz alta: «Cocino a menudo.»'}
     answer: {meaning: Cocino a menudo.}
     comments: []
+  - id: x.nuance.henshao-yiban-pingshi
+    added: '2026-12-05'
+    lang: es
+    type: nuance
+    targets: [e.henshao, w.yiban.ordinary, w.pingshi]
+    context: [w.pijiu, w.jiu.alcohol]
+    skills: [comprehension, discrimination]
+    prompt: {text: '我很少喝酒。喝酒的时候，我一般喝啤酒。平时我喝水。: ¿qué dice cada uno de 很少, 一般 y 平时?'}
+    answer: {short: '很少: pocas veces. 一般: lo normal cuando pasa. 平时: tu día a día.', meaning: '«Rara vez bebo alcohol. Cuando bebo, por lo general, cerveza. En mi día a día, agua.» 很少 cuenta veces; 一般 dice qué es lo normal dentro de esas veces; 平时 mira a los días corrientes.'}
+    comments:
+    - {by: yago, date: '2026-12-05', kind: note, private: false, text: 'Frase suya para contrastar los tres.', original: '我很少喝酒。喝酒的时候，我（一般）喝啤酒。平时我喝水。 […] PERFECTA PARA CONTRASTAR'}

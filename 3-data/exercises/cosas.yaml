@@ -3140,3 +3140,34 @@ exercises:
     answer: {meaning: La puerta está abierta.}
     comments:
     - {by: agent, date: '2026-12-04', kind: tip, private: false, text: '着 detrás del verbo dice que el estado sigue: la puerta se abrió y sigue abierta. 门开了 dice que se acaba de abrir.'}
+  - id: x.nuance.zhaole-zhaodaole
+    added: '2026-12-05'
+    lang: es
+    type: nuance
+    targets: [w.zhao, w.zhaodao]
+    context: [w.le]
+    skills: [comprehension, discrimination]
+    prompt: {text: '我找了 y 我找到了: ¿qué cambia?'}
+    answer: {short: '找了: he buscado, quizá en vano. 找到了: lo he encontrado.', meaning: '到 dice que lo consigues; 了, que ya pasó: hacen falta los dos. Para lo que aún no ha pasado, sin 了: 我想找到他 «quiero encontrarlo».'}
+    comments: []
+  - id: x.produce.wo-mei-kandao-ni
+    added: 2026-12-05
+    lang: es
+    type: produce
+    sentence: s.wo-mei-kandao-ni
+    targets: [s.wo-mei-kandao-ni]
+    context: [w.wo, w.mei, w.kandao, w.ni]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «No te he visto.»'}
+    answer: {meaning: No te he visto.}
+    comments: []
+  - id: x.charsound.xiu
+    added: 2026-12-05
+    lang: es
+    type: charsound
+    targets: [w.xiuxi, w.xiujia]
+    skills: [reading, pinyin, tones]
+    prompt: {text: '¿Cómo suena este hanzi? Escribe la sílaba con su tono.', hanzi: 休}
+    answer: {typed: xiu1, hanzi: 休, pinyin: xiū, meaning: 'Sale en 休息 xiūxi «descansar», 休假 xiūjià «estar de vacaciones, disfrutar
+        del permiso».'}
+    comments: []

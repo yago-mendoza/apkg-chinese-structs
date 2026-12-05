@@ -632,6 +632,43 @@ sentences:
       - {text: 。}
     translation: {es: 'Acabo de llegar.', en: 'I''ve just arrived.'}
     source: {origin: review, batch: 012-2026-10-19-querer-poder-y-matices, file: 'review-011-2026-10-16-clase-primero-edad-y-opiniones.md', date: '2026-10-19'}
+  - id: s.ni-gangcai-shuo-shenme
+    use: say
+    kind: formula
+    segments:
+      - {text: 你, ref: w.ni, pinyin: 'nǐ'}
+      - {text: 刚才, ref: w.gangcai, pinyin: 'gāngcái'}
+      - {text: 说, ref: w.shuo, pinyin: 'shuō'}
+      - {text: 什么, ref: w.shenme, pinyin: 'shénme'}
+      - {text: ？}
+    translation: {es: '¿Qué has dicho hace un momento?', en: 'What did you just say?'}
+    source: {origin: inbox, batch: 021-2026-12-04-quedar-series-y-paneles, file: wa-2026-12-02-1308.md, date: '2026-12-02'}
+  - id: s.wo-yizhi-zai-xue-zhongwen
+    use: say
+    kind: example
+    useful: true
+    useful_reason: 'Se dice tal cual cuando te preguntan por tu chino.'
+    segments:
+      - {text: 我, ref: w.wo, pinyin: 'wǒ'}
+      - {text: 一直, ref: w.yizhi, pinyin: 'yìzhí'}
+      - {text: 在, ref: w.zai.progressive, pinyin: 'zài'}
+      - {text: 学, ref: w.xue, pinyin: 'xué'}
+      - {text: 中文, ref: w.zhongwen, pinyin: 'Zhōngwén'}
+      - {text: 。}
+    translation: {es: 'Llevo todo este tiempo estudiando chino.', en: 'I''ve been studying Chinese all along.'}
+    source: {origin: inbox, batch: 021-2026-12-04-quedar-series-y-paneles, file: wa-2026-12-04-0046.md, date: '2026-12-04'}
+  - id: s.wo-yihui-gei-ni-da-dianhua
+    use: say
+    kind: formula
+    segments:
+      - {text: 我, ref: w.wo, pinyin: 'wǒ'}
+      - {text: 一会, ref: w.yihui, pinyin: 'yíhuì'}
+      - {text: 给, ref: w.gei.to, pinyin: 'gěi'}
+      - {text: 你, ref: w.ni, pinyin: 'nǐ'}
+      - {text: 打电话, ref: w.dadianhua, pinyin: 'dǎ diànhuà'}
+      - {text: 。}
+    translation: {es: 'Te llamo en un rato.', en: 'I''ll call you in a bit.'}
+    source: {origin: inbox, batch: 021-2026-12-04-quedar-series-y-paneles, file: wa-2026-12-04-0046.md, date: '2026-12-04'}
   - id: s.wo-mashang-lai
     use: say
     kind: formula

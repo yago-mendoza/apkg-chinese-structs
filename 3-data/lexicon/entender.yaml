@@ -252,6 +252,17 @@ entries:
       - {cue: '3.er tono, se hunde: 我的脚', ref: w.jiao.foot}
     source: {batch: 015-2026-10-31-volver-a-casa-y-para-entender, date: '2026-10-31', file: review-014-2026-10-26-duplicados-diagramas-y-recuadros.md, origin: review}
     comments: []
+  - id: g.certainty
+    kind: group
+    basis: set
+    title: 'Cuánta certeza: 可能, 会 y 一定'
+    explanation: 'Delante del verbo, de menos a más: 他可能来 «puede que venga», 他会来 «vendrá», 他一定会来 «vendrá seguro». 可能会 junta los dos: «es fácil que».'
+    members:
+      - {ref: w.keneng, cue: 'puede que sí: 他可能来'}
+      - {ref: w.hui.will, cue: 'lo das por hecho: 他会来'}
+      - {ref: w.yiding, cue: 'sin duda: 他一定会来'}
+    source: {origin: inbox, batch: 021-2026-12-04-quedar-series-y-paneles, file: wa-2026-12-04-0046.md, date: '2026-12-04'}
+    comments: []
   - id: w.keneng
     use: say
     role: content
