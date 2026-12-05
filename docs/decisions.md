@@ -739,3 +739,13 @@ YAGO, 5 de diciembre, tras ver las tiras de reverso: «pills con identidad visua
 - **Tarjetas nuevas, cuando convenga** (YAGO: «empieza a escribir cuando consideres»): contraste por el canal donde confunde (huecos con opciones para lo que confunde por el sentido) y el hueco trampa. Pendiente de lote.
 
 Vive en: `docs/design.md` («Tarjetas»: «Pastillas», «Traducir con huecos»; «Lecciones»: «Por estanterías»), `docs/norms.md`, `settings/pipeline.json`, `anki.py` (`CARD_PILLS`, `pills_html`, `TRANSLATE_SLOTS`, `slots_html`, `load_lessons`, `export_lessons`), `3-data/lessons.yaml`.
+
+### 2026-12-05 · Las lecciones, en prosa; la web las enseña con su panel
+
+YAGO, tras leerlas publicadas: «si las explicaciones pudieran ser un poco más literarias en vez de ir al grano frase por frase, sería mejor… habrá que reescribirlas todas»; «en las lecciones, sobre todo en móvil, una franja más distinguida, más PANEL relleno, para lo de arriba, y fuera del panel, debajo, ya empieza la explicación»; «cuando haya pinyin, píntalo del color que toca por tono, como en las cards, y subrayado con rayitas»; «estaría bien que se pudiera seleccionar lección en una parte tipo matrices con paneles y que se vean todos».
+
+- **Prosa.** Las 167 lecciones se reescriben en tres a seis párrafos seguidos, con los mismos hechos y ejemplos (los revisados hoy) dentro de las frases. Sin etiquetas al principio de párrafo («La idea:», «La trampa:»).
+- **Pinyin por tono en la web.** Tras un tramo de hanzi, tantas sílabas de pinyin como caracteres se pintan con el color de su tono y una raya discontinua debajo; así un «qué» o un «sí» del español no se toman por pinyin.
+- **La portada de lecciones, una matriz.** Cada estantería es un panel con su animal bien visible y todas sus lecciones a la vista, por apartados; la cabecera de cada lección va en un panel relleno y la explicación empieza debajo.
+
+Vive en: `docs/design.md` («Lección», «Lecciones»), `3-data/lessons.yaml` y, en la web, el cuaderno (`glossed`, `pinyinAfter`, `showShelves`).
