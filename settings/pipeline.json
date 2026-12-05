@@ -1238,6 +1238,24 @@
    "rule": "goal «Cómo se le habla»"
   },
   {
+   "id": "explanations-to-panels",
+   "group": "back",
+   "title": "Cada explicación, a su sitio",
+   "explain": "Toda explicación o contraste que llega en el inbox, también dentro de las respuestas de un asistente que pegas, es una unidad de conocimiento: acaba en un panel, en una tarjeta o en el desván, o el log dice por qué no. La ficha de control las cuenta.",
+   "type": "toggle",
+   "default": true,
+   "value": true,
+   "promptFragment": {
+    "true": "Al leer el inbox, el agente lista cada explicación o contraste, los de sus notas y los que vienen dentro de las respuestas de un asistente que pega, y le da destino: una nota en su entrada (del tipo que toque: uso, lengua, «Para entender», «En clase»), la explicación o la pista de un grupo, una serie pequeña, un matiz, un párrafo de lección, o el origen o la imagen de un carácter; una tarjeta si pide practicarse; el desván si su palabra aún no entra. Lo que se queda fuera lleva su motivo en el log. La ficha de control lo cuenta en «Cifras»: «explicaciones: N, en panel M, al desván K, fuera J con motivo».",
+    "false": "Las explicaciones pegadas se leen como contexto; solo entra lo que el agente juzga necesario."
+   },
+   "enforcedBy": "criterio del agente (la cuenta, en la ficha de control)",
+   "deterministic": false,
+   "step": "3, 5, 9",
+   "rule": "design «Flujo», pasos 3 y 9; design «Log, ficha de control y estado»",
+   "answer": "YAGO, 2026-12-05, revisión del lote 021 (docs/decisions.md)"
+  },
+  {
    "id": "min-help-panels",
    "group": "back",
    "title": "Ningún reverso vacío",
