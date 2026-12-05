@@ -5997,7 +5997,10 @@ def export_dictionary(entries, sentences, exercises, history_cache=None, batch=N
         if e.get("kind") == "group":
             out_groups.append({"id": e["id"], "basis": e.get("basis"), "title": e.get("title"),
                                "explanation": e.get("explanation"), "theme": e.get("theme"),
-                               "members": [{"ref": m["ref"], "cue": m.get("cue")} for m in e.get("members", [])]})
+                               "members": [{"ref": m["ref"], "cue": m.get("cue")} for m in e.get("members", [])]}
+                              # Los números de sus diagramas (franja, escala, eje): las tarjetas ya no los dibujan
+                              # (`no-line-diagrams`); el cuaderno de la web sí, con su propio dibujo.
+                              | {k: e[k] for k in DIAGRAM_KINDS if e.get(k)})
             continue
         computed = e.get("kind") in ("structure", "pronunciation")   # nivel calculado de sus piezas o por regla
         row = {"id": e["id"], "kind": e.get("kind"), "entryType": entry_type(e), "theme": e.get("theme"),

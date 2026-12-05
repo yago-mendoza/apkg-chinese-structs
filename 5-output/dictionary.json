@@ -40733,6 +40733,24 @@
      "ref": "w.tai",
      "cue": "exclama, con 了 al final: 太好了！"
     }
+   ],
+   "scale": [
+    {
+     "ref": "w.youdian",
+     "label": "un poco (y no gusta)"
+    },
+    {
+     "ref": "w.hen",
+     "label": "muy, o solo une"
+    },
+    {
+     "ref": "w.feichang",
+     "label": "muchísimo"
+    },
+    {
+     "ref": "w.tai",
+     "label": "demasiado"
+    }
    ]
   },
   {
@@ -41061,6 +41079,24 @@
      "ref": "w.gongjin",
      "cue": "1 kg, dos 斤: 一公斤"
     }
+   ],
+   "scale": [
+    {
+     "ref": "w.ke.gram",
+     "label": "1 g"
+    },
+    {
+     "ref": "w.liang.weight",
+     "label": "50 g = 50 克"
+    },
+    {
+     "ref": "w.jin.weight",
+     "label": "500 g = 10 两"
+    },
+    {
+     "ref": "w.gongjin",
+     "label": "1 kg = 2 斤"
+    }
    ]
   },
   {
@@ -41348,6 +41384,33 @@
      "ref": "w.wanshang",
      "cue": "晚 «tarde», sin 午: desde las 6"
     }
+   ],
+   "timeline": [
+    {
+     "ref": "w.zaoshang",
+     "from": 5,
+     "to": 9
+    },
+    {
+     "ref": "w.shangwu",
+     "from": 8,
+     "to": 12
+    },
+    {
+     "ref": "w.zhongwu",
+     "from": 12,
+     "to": 14
+    },
+    {
+     "ref": "w.xiawu",
+     "from": 14,
+     "to": 18
+    },
+    {
+     "ref": "w.wanshang",
+     "from": 18,
+     "to": 24
+    }
    ]
   },
   {
@@ -41449,6 +41512,26 @@
      "ref": "w.yihou",
      "cue": "后 «detrás»: lo que viene"
     }
+   ],
+   "aspect": [
+    {
+     "ref": "w.yiqian",
+     "from": -3,
+     "to": -0.5,
+     "label": "antes"
+    },
+    {
+     "ref": "w.xianzai",
+     "from": 0,
+     "to": 0,
+     "label": "ahora"
+    },
+    {
+     "ref": "w.yihou",
+     "from": 0.5,
+     "to": 3,
+     "label": "después"
+    }
    ]
   },
   {
@@ -41481,6 +41564,44 @@
     {
      "ref": "st.hai-mei-v",
      "cue": "aún no, sin 了"
+    }
+   ],
+   "aspect": [
+    {
+     "ref": "st.v-guo",
+     "from": -3,
+     "to": -1,
+     "label": "alguna vez, antes"
+    },
+    {
+     "ref": "w.yijing",
+     "from": -1.5,
+     "to": 0,
+     "label": "ya, antes de ahora"
+    },
+    {
+     "ref": "st.v-le",
+     "from": -1,
+     "to": 0,
+     "label": "ya pasó o ya cambió"
+    },
+    {
+     "ref": "st.zai-v",
+     "from": -0.5,
+     "to": 0.5,
+     "label": "en curso, ahora"
+    },
+    {
+     "ref": "w.kuaiyao",
+     "from": 0.5,
+     "to": 0.5,
+     "label": "a punto de pasar"
+    },
+    {
+     "ref": "st.hai-mei-v",
+     "from": 0.5,
+     "to": 2,
+     "label": "todavía no; se espera"
     }
    ]
   },
@@ -41582,6 +41703,24 @@
     {
      "ref": "w.zongshi",
      "cue": "el máximo, sin excepción"
+    }
+   ],
+   "scale": [
+    {
+     "ref": "e.henshao",
+     "label": "casi nunca"
+    },
+    {
+     "ref": "w.youshihou",
+     "label": "a veces"
+    },
+    {
+     "ref": "w.changchang",
+     "label": "a menudo"
+    },
+    {
+     "ref": "w.zongshi",
+     "label": "siempre"
     }
    ]
   },
