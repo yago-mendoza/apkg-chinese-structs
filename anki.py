@@ -218,6 +218,41 @@ def conversation_lines(c):
     return [x for x in c.get("lines", []) if x.get("who")]
 
 
+def conversation_words_outside(convs, entries, attic):
+    """Lo que dicen las conversaciones y el mazo no tiene, ni como entrada ni en el desván (norma
+    `conversations-apart`): [(palabra, ids de conversación, una frase donde sale)], en orden de aparición. Las
+    conversaciones nunca cuentan como estudiado; su vocabulario llega a las tarjetas por un lote, y este informe es
+    la lista de lo que hay para llevar. Cada frase se corta por la palabra más larga (hasta 6 hanzi) que conozcan el
+    mazo, el desván o la lista del HSK 3.0; sale lo que no es del mazo ni del desván: una palabra del HSK, o un
+    trozo que nadie conoce (palabra fuera de lista o nombre), que el lote decide. Los nombres de quien habla, no."""
+    have = {e["hanzi"] for e in entries if e.get("hanzi")} | {a["hanzi"] for a in attic if a.get("hanzi")}
+    known = have | set(hsk_levels())
+    names = {sp.get("zh") for c in convs for sp in (c.get("speakers") or {}).values() if isinstance(sp, dict)}
+    out = {}
+
+    def note(w, c, line):
+        if w and w not in have and w not in names:
+            hit = out.setdefault(w, [[], line])
+            if c not in hit[0]:
+                hit[0].append(c)
+
+    for c in convs:
+        for x in conversation_lines(c):
+            t, i, run = x.get("hanzi", ""), 0, ""
+            while i < len(t):
+                if not ("一" <= t[i] <= "鿿"):
+                    note(run, c["id"], x["hanzi"]); run, i = "", i + 1
+                    continue
+                m = next((k for k in range(min(6, len(t) - i), 0, -1) if t[i:i + k] in known), 0)
+                if m:
+                    note(run, c["id"], x["hanzi"]); run = ""
+                    note(t[i:i + m], c["id"], x["hanzi"]); i += m
+                else:
+                    run, i = run + t[i], i + 1
+            note(run, c["id"], x["hanzi"])
+    return [(w, ids, line) for w, (ids, line) in out.items()]
+
+
 def conversation_audio(convs):
     """Lo que hay que oír: {(voz, texto)}. Un mismo texto dicho por dos personas son dos audios."""
     return {(c["speakers"][x["who"]]["voice"], x["hanzi"]) for c in convs for x in conversation_lines(c)
@@ -1909,6 +1944,10 @@ def cmd_gaps():
                  and not f.name.startswith(("summary-", "review-"))) if INBOX.exists() else []
     print(f"Inbox sin procesar: {len(raw)}" + (f" → {', '.join(raw)}" if raw else ""))
     attic, lv = load_attic(), hsk_levels()
+    outside = conversation_words_outside(load_conversations(), entries, attic)
+    print(f"Palabras de las conversaciones fuera del mazo y del desván: {len(outside)}"
+          + (f" → {', '.join(w for w, _, _ in outside)}" if outside else "")
+          + ("  (cada lote lleva las útiles a una entrada o al desván: `conversations-apart`)" if outside else ""))
     if attic:
         from collections import Counter
         by = Counter(lv.get(x.get("hanzi")) or x.get("level") for x in attic)

@@ -2393,3 +2393,20 @@ class NoConfundir(unittest.TestCase):
             grp = {"id": "g.t", "kind": "group", "basis": "phonetic",
                    "members": [{"ref": "w.t.mang", "cue": "a"}, {"ref": "w.t.wang", "cue": "b"}]}
             self.assertEqual(anki.confusion_candidates([mang, wang, grp], lapses={}), [])
+
+
+class ConversationsApart(unittest.TestCase):
+    """Norma `conversations-apart`: las conversaciones no cuentan como estudiado; `gaps` lista lo que dicen y el mazo
+    no tiene, para que un lote lo lleve a una entrada o al desván."""
+
+    def test_lists_only_what_the_deck_and_attic_lack(self):
+        convs = [{"id": "bar", "speakers": {"a": {"zh": "小李", "voice": "v"}},
+                  "lines": [{"who": "a", "hanzi": "小李，有生啤吗？"}, {"scene": "x"}, {"who": "a", "hanzi": "我要啤酒。"}]}]
+        entries = [{"id": "w.you", "hanzi": "有"}, {"id": "w.ma", "hanzi": "吗"}, {"id": "w.wo", "hanzi": "我"},
+                   {"id": "w.yao", "hanzi": "要"}]
+        attic = [{"id": "a.pijiu", "hanzi": "啤酒"}]
+        with mock.patch.object(anki, "hsk_levels", return_value={"生啤": 6}):
+            got = anki.conversation_words_outside(convs, entries, attic)
+        self.assertEqual([w for w, _, _ in got], ["生啤"])
+        self.assertEqual(got[0][1], ["bar"])
+        self.assertEqual(got[0][2], "小李，有生啤吗？")

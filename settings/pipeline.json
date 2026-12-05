@@ -1628,6 +1628,24 @@
    "answer": "YAGO en el chat, 2026-12-01"
   },
   {
+   "id": "conversations-apart",
+   "group": "lessons",
+   "title": "Las conversaciones, aparte de lo estudiado",
+   "explain": "Una conversación se escucha entera en su ventana. Nunca cuenta como estudiado ni suena en la escucha de fondo ni en nada que diga «lo que he estudiado». Su vocabulario llega al mazo por un lote, y desde que se estudia su tarjeta cuenta.",
+   "type": "toggle",
+   "default": true,
+   "value": true,
+   "promptFragment": {
+    "true": "Las conversaciones son material para escuchar, aparte: nunca cuentan como estudiado, y en la web solo «lo que he estudiado» sale de las tarjetas respondidas en Anki (sus `targets`). Su conocimiento se aprovecha por la vía normal: cada lote mira en `gaps` «Palabras de las conversaciones fuera del mazo y del desván» y lleva las útiles a una entrada (con su `use`) o al desván con su frase de la conversación como contexto; una frase útil de una conversación puede proponerse como frase del mazo o fórmula, con sus tarjetas. Lo que no sirve se deja; un nombre o un trozo mal cortado, también.",
+    "false": "Las conversaciones cuentan como estudiadas y suenan en la escucha de fondo."
+   },
+   "enforcedBy": "`conversation_words_outside` (informe en `gaps`); en la web, `Dictation.tsx` solo lee tarjetas estudiadas",
+   "deterministic": false,
+   "step": "3, 9",
+   "rule": "design «Conversaciones»",
+   "answer": "YAGO en el chat, 2026-12-05"
+  },
+  {
    "id": "tts-doubt",
    "group": "audio",
    "title": "Si no se puede comprobar cómo lee la voz",
