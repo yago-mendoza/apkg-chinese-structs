@@ -1622,13 +1622,31 @@
    "default": true,
    "value": true,
    "promptFragment": {
-    "true": "Cada estructura, grupo o matiz nuevo se cuelga de una lección de 3-data/lessons.yaml o abre una nueva en la unidad y el apartado de su tipo; primero se amplía, luego se crea.",
+    "true": "Cada estructura, grupo o matiz nuevo se cuelga de una lección de 3-data/lessons.yaml o abre una nueva en la unidad y el apartado de su tipo; primero se amplía, luego se crea. Una explicación que relaciona tres palabras o más, o un mecanismo (también la que pega de otro asistente, tomada como consulta y comprobada), es lección; una pareja suelta es grupo con su matiz y su tarjeta. La lección nombra en `cards` las tarjetas que la practican, para que su reverso lleve la pastilla «Lección».",
     "false": "Las lecciones no se tocan en el lote."
    },
-   "enforcedBy": "`load_lessons`, `validate_lessons`, `lesson_book`, `export_lessons` (exportación: `lessons`, `lessonIndex`, `counts.lessons`)",
+   "enforcedBy": "`load_lessons`, `validate_lessons`, `lesson_book`, `export_lessons` (exportación: `lessons`, `lessonIndex`, `counts.lessons`); `card_lesson` (`cards`, `lesson_match`)",
    "deterministic": false,
    "step": "8b",
    "rule": "design «Lecciones»; design «Flujo», paso 8b"
+  },
+  {
+   "id": "lesson-prose",
+   "group": "lessons",
+   "title": "Lecciones en prosa",
+   "explain": "Cada lección se cuenta en prosa, en tres a seis párrafos que se leen seguidos, con los ejemplos del mazo dentro de las frases; nada de un punto por línea ni etiquetas al principio de párrafo.",
+   "type": "toggle",
+   "default": true,
+   "value": true,
+   "promptFragment": {
+    "true": "El cuerpo de una lección son tres a seis párrafos de prosa clara y algo literaria, en `es` y `en` con los mismos párrafos: la idea primero, el porqué que tropieza a un hispanohablante y los casos como consecuencia, con los ejemplos tejidos en las frases. El hanzi lleva su pinyin justo detrás, con tantas sílabas como caracteres (国家 (guójiā)), y la glosa entre «» («…» en `en` entre comillas dobles). Sin rayas, flechas, «X, no Y» ni etiquetas tipo «La idea:».",
+    "false": "Cuerpo libre."
+   },
+   "enforcedBy": "`lesson_text_problems` (`LESSON_STYLE`); en la web, `glossed` y `pinyinAfter` pintan el pinyin por tono",
+   "deterministic": false,
+   "step": "8b",
+   "rule": "design «Lecciones»",
+   "answer": "YAGO, 2026-12-05: «si las explicaciones pudieran ser un poco más literarias en vez de ir al grano frase por frase, sería mejor… habrá que reescribirlas todas»"
   },
   {
    "id": "lesson-practice",
@@ -1673,7 +1691,7 @@
    "default": true,
    "value": true,
    "promptFragment": {
-    "true": "Cada lección va en la estantería de su tipo: sonidos y pinyin; palabras por dentro; no confundir (oído, vista, sentido); cómo se arma la frase; el tiempo de la acción; construcciones; palabras sin traducción (还, 就, 才, 都…, con narrativa: la relación que dicen y un uso por línea); una palabra, muchos usos (好, 点, 上…); grupos y series; rarezas del chino (una palabra española, varias chinas; falsos amigos; lo que el chino no pone); uso real; escenas (un guion por situación). Lo que relaciona tres palabras o más, o un mecanismo, es lección; una pareja suelta es tarjeta de contraste y «No confundir».",
+    "true": "Cada lección va en la estantería de su tipo: sonidos y pinyin; palabras por dentro; no confundir (oído, vista, sentido); cómo se arma la frase; el tiempo de la acción; construcciones; palabras sin traducción (还, 就, 才, 都…, contadas por la relación que dicen); una palabra, muchos usos (好, 点, 上…); grupos y series; rarezas del chino (una palabra española, varias chinas; falsos amigos; lo que el chino no pone); uso real; escenas (un guion por situación). Lo que relaciona tres palabras o más, o un mecanismo, es lección; una pareja suelta es tarjeta de contraste y «No confundir».",
     "false": "Unidades por tema gramatical, en el orden del libro."
    },
    "enforcedBy": "`load_lessons` (`bands`), `lesson_book`, `export_lessons`; en la web, `showShelves`",

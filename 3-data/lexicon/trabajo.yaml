@@ -240,6 +240,16 @@ entries:
     comments:
       - {by: agent, date: '2026-10-31', kind: linguistic, private: false, text: 'Para aprender a hacer algo, 学 a secas: 我想学游泳 «quiero aprender a nadar».'}
       - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, aim: shape, text: 'Un niño 子 bajo un techo, con tres chispas de ideas encima: aprender. Xué sube como la mano que se levanta para preguntar.'}
+  - id: g.xue-xuexi
+    kind: group
+    basis: meaning
+    title: '学 xué y 学习 xuéxí: aprender y estudiar'
+    explanation: '学 es aprender algo o a hacer algo; 学习, estudiar como actividad, algo más formal. Con un idioma valen los dos, y 学中文 es lo más corriente al hablar.'
+    members:
+      - {ref: w.xue, cue: 'algo concreto, o delante de otro verbo: 我想学游泳'}
+      - {ref: w.xuexi, cue: 'la actividad, sin decir qué: 我在学习'}
+    source: {origin: inbox, file: 'pegado en el chat: 学 y 学习', date: '2026-12-05'}
+    comments: []
   - id: w.zuoye
     use: say
     role: content
