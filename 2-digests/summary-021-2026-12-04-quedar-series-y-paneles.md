@@ -129,3 +129,37 @@ Lo que pediste para todas las tarjetas, en concreto:
 **Tu pregunta de las 01:26** (si se capturan bien las fórmulas raras). Una fórmula entra con tarjeta si la dirías tal cual (好吧，走吧, 还有呢, 我看看，让我想想, 你做饭太有水平了), y lo que tiene de raro va en su reverso. Las combinaciones que reutilizan palabras de forma inesperada (上床 / 床上, 好玩, 打包, 约你见面, 收到) se explican en un matiz, una serie o un «Para entender». Lo que solo recombina palabras que ya tienes no suma tarjetas. Este lote revisó con ese criterio todo lo que llegó; lo que no entró está arriba, con su motivo.
 
 **Avisos.** A 40 nuevas al día, la cola de tu nivel son unos 80 días. El lote no sube a Anki hasta que confirmes que el móvil está sincronizado.
+
+## Cambios posteriores
+
+### Revisión 2026-12-05: explicaciones que faltaban
+
+Lo pediste el 5: «HABIA MUCHA EXPLICACION Y CONTRASTE QUE DEBERIA HABER SIDO PANEL… LOS PANELES TAMBIEN SON PARA EXPLICAR CONTRASTES». Se repasaron los tres archivos del lote, línea a línea, y salieron 71 puntos: 65 explicaciones o contrastes (cuatro estaban repetidos y se juntaron: 从来不 cónglái bù, 一直 yìzhí / 总是 zǒngshì, el potencial 听得懂 tīngdedǒng y 我好了 wǒ hǎo le) y 6 de vocabulario. Norma nueva para que no vuelva a pasar: `explanations-to-panels` (`docs/norms.md`, paso 3 de `docs/design.md`, decisión del 2026-12-05).
+
+**Cifras.** explicaciones: 65, en panel 60, al desván 2, fuera 3 con motivo. Notas nuevas: 47 en palabras y series, 19 en tarjetas. Entradas nuevas: 4 y 1 serie. Frases nuevas: 12. Tarjetas nuevas: 40 (31 estándar y 9 matices). Audio nuevo: 29 clips. Lecciones: 1 nueva y 11 ampliadas. Desván: 12 nuevas, 3 motivos corregidos y 1 rescatada.
+
+**Notas en el reverso.** Casi todas son tuyas (lo que pegaste, resumido, con el texto original guardado):
+- Tiempo: 以前 yǐqián y 曾经 céngjīng; 刚 gāng y 刚才 gāngcái; 最近 zuìjìn; 现在 xiànzài, 目前 mùqián y 暂时 zànshí; 以后 yǐhòu, 将来 jiānglái y 后来 hòulái («te llamo luego» es 我一会给你打电话); 最后 zuìhòu y 终于 zhōngyú; 每次…都 měi cì… dōu; 仍然 réngrán en 还 hái; la duración detrás del verbo en 多久 duōjiǔ; 几点 jǐ diǎn y 哪一点 nǎ yì diǎn.
+- Frecuencia: 很少 hěn shǎo y 从来不 / 从来没…过; 有时候…有时候 y 偶尔 ǒu'ěr; 总是 frente a 一直.
+- Uso y contrastes: 除了…都不 chúle… dōu bù; 只 zhǐ, dónde va (de clase) y 只能 zhǐ néng; 太有水平了 / 太厉害了 (de clase); 改天 gǎitiān, 有空 y 回头 como «cuándo»; 约 yuē con 下午 y con 我们 / 我; 间 jiān, 面 miàn y 里 lǐ; 上班 shàngbān, que se abre, y 班上; 地方 dìfang y 里; 行 xíng, «¿te va?» (tu mnemotecnia); cómo corregirte al hablar en 意思 yìsi; 为什么不 para proponer; 觉得 / 感到; 一个人 / 孤单; 一口水 yì kǒu shuǐ; 帮我买 / 给我买; 舒服 / 不好意思; 哦 ó al final; 我想 + frase, «creo que»; 听得懂; 找了 / 找到了; 哎呀 āiyā en tres registros; 饭店 / 饭馆 / 餐厅.
+- Series: 好吗, 行吗, 可以吗 sin 的 (好的吗 pregunta por una cualidad); el registro de 必须 bìxū; 我们下午见吧 ya es quedar; 间 jiān frente a 健 / 见 jiàn; 从来不 en la serie de frecuencia.
+- Tarjetas: 这样怎么样 / 这样对吗; 我们下午见吧; y la construcción pivote (兼语句 jiānyǔjù) en las diez tarjetas con 请, 让 o 约 + persona + verbo.
+
+**Traducciones corregidas.** 放心，我没事 fàngxīn, wǒ méi shì: «Tranquilo, no me pasa nada» (没事 niega que haya un problema). 我好了 wǒ hǎo le: «Ya estoy bien» (de clase: «me he recuperado»). 我去健身 wǒ qù jiànshēn: «Me voy al gimnasio», con la pista del hábito (每天, 经常). 再 zài / 又 yòu: el matiz y la lección dejan de hablar de pasado y futuro; 又, «otra vez ocurre»; 再, «volver a hacerlo».
+
+**Palabras, serie y frases.** 刚才 gāngcái, 一直 yìzhí (del desván), 一会 yíhuì (el 一会儿 del HSK 1, sin erhua) y 休假 xiūjià, para oír, en la serie 休息 / 请假 / 休假 / 放假. Serie nueva de certeza: 可能 kěnéng, 会 huì y 一定 yídìng. Frases para decir: 你刚才说什么？, 我一直在学中文。, 我一会给你打电话。, 我没看到你。, 除了咖啡，我什么都不喝。; de clase (págs. 10 a 12), 下次一起啊！, 有空一起吃饭？, 你也喜欢喝茶啊？, 你觉得中国怎么样？, 你来北京多久了？ y 你以后想住在中国吗？; para oír, 他在休假。.
+
+**Matices nuevos (9).** 很少 / 一般 / 平时 con tu frase de la cerveza («PERFECTA PARA CONTRASTAR»); 一直 / 总是; 几点 frente a 什么点; 刚 / 刚才; 次 cì en 再…一次, 下次 y 上次; 看不到 / 没看到; 找了 / 找到了; 好的 / 好了; 一下 / 一会.
+
+**Lecciones.** Nueva: «Poder o no conseguirlo: 听得懂, 看不到» (el complemento potencial, que pediste como lección; sale de los huecos). 让 ràng pasa a «让, 请 y 约: la persona en medio hace lo que sigue», con la construcción pivote. Ampliadas: 找了 / 找到了 en la del resultado, 我去健身 en «El verbo no cambia», 一下 / 一会, 有时候…有时候, encontrar algo en común y cerrar la charla en las respuestas hechas, las seis raíces de sitio (房, 间, 室, 厅, 店, 家), la duración y el tema delante (这本书，我很喜欢), palabra de pregunta + 都不, y 上班 abierto.
+
+**Caracteres.** 游 yóu: se fundió con 遊 al simplificar, por eso 游戏 lleva agua. 气 qì: su familia (天气, 空气, 生气, 客气). 直 zhí: su porqué, que faltaba.
+
+**Al desván, con su idea en la nota.** 曾经, 目前, 将来, 仍然, 后来, 当然, 游戏, 把, 感到, 方法, 其实 y 回头. 通常 y 偶尔 tenían un motivo contradictorio («ya lo cubren»); ahora dicen qué matiz guardan. 把 bǎ espera su lección (sigue en los huecos).
+
+**Fuera, y por qué.**
+- La razón de que 一般 y 一半 suenen distinto es teoría de pronunciación: va al cuaderno, en la regla de 一 (`no-pronunciation-theory`).
+- Una sección de lecciones de «palabras que lían» por HSK: no se hizo. La tarjeta ya trae su «No confundir» y sus series, y una lista aparte repetiría las lecciones.
+- La familia de 戏, 孩子 / 女孩子, 探望, 躺上三年 y los caracteres sueltos (痒, 躺, 咳嗽): poco valor ahora.
+- Sin tarjeta, con la idea en una nota: 暂时, 从不 y 孤单 (HSK 5 o más); 只能 y 每次 (combinan palabras que ya tienes).
+- Sin tarjeta ni nota: 打招呼 (HSK 7, de una nota a mano sin frase); 看懂, que funciona como 听懂; 是吗？为什么？ y 改天聊 (ya están 是吗, 为什么 y 改天再聊吧).
