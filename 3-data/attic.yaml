@@ -610,6 +610,7 @@ items:
     reason: 'HSK 3, del examen y del resumen de gramática.'
     notes:
       - {text: 'Casi siempre negativo: 我从来没去过 «no he ido nunca»; refuerza 没…过.'}
+      - {text: '从来不 es lo que no haces nunca (我从来不喝酒); 从来没…过, lo que no has hecho en la vida. Ya está en la serie de frecuencia y en la nota de 很少.'}
     source: {batch: 012-2026-10-19-querer-poder-y-matices, file: 'review-011-2026-10-16-clase-primero-edad-y-opiniones.md', date: '2026-10-19'}
   - id: a.buzai
     hanzi: 不再
@@ -1206,7 +1207,9 @@ items:
     meaning: {es: 'normalmente, por lo general'}
     theme: frecuencia
     links: [一般, 平时]
-    reason: 'HSK 3, de tu lista de adverbios de frecuencia; 一般 y 平时 ya lo cubren. Entrará en su serie si sale en clase.'
+    reason: 'HSK 3, de tu lista de adverbios de frecuencia. Dice cuál es la opción de costumbre, un matiz que 一般 cubre al hablar. Entrará en su serie si sale en clase.'
+    notes:
+      - {text: '通常 elige la opción de costumbre: 通常我坐地铁 «normalmente voy en metro». Para cuántas veces, 常常.'}
     source: {batch: 021-2026-12-04-quedar-series-y-paneles, file: wa-2026-12-02-1308.md, date: '2026-12-02'}
   - id: a.ouer
     hanzi: 偶尔
@@ -1214,7 +1217,9 @@ items:
     meaning: {es: 'de vez en cuando'}
     theme: frecuencia
     links: [不常, 从不, 从来]
-    reason: 'HSK 5, de tu lista de adverbios de frecuencia; 有时候 ya lo dice. Entrará en la serie de frecuencia si vuelve.'
+    reason: 'HSK 5: de momento, sin tarjeta. La idea queda en la nota de 有时候. Entrará en la serie de frecuencia si vuelve.'
+    notes:
+      - {text: '偶尔 es de vez en cuando, más esporádico que 有时候: 我偶尔喝酒.'}
     source: {batch: 021-2026-12-04-quedar-series-y-paneles, file: wa-2026-12-02-1308.md, date: '2026-12-02'}
   - id: a.dang
     hanzi: 当
@@ -1232,3 +1237,123 @@ items:
     links: [花, 花钱, 花时间]
     reason: 'HSK 5 y de registro escrito; para hablar, 花 (花时间, 花钱) basta.'
     source: {batch: 021-2026-12-04-quedar-series-y-paneles, file: 'wa-2026-12-03-1520.md (curso transcrito)', date: '2026-12-03'}
+  - id: a.cengjing
+    hanzi: 曾经
+    pinyin: céngjīng
+    meaning: {es: 'hubo un tiempo en que; alguna vez'}
+    theme: tiempo
+    links: [以前, 过]
+    reason: 'HSK 3, de tus notas de tiempo. Hablando, 以前 ya sitúa algo antes de ahora; entrará con una frase de clase.'
+    notes:
+      - {text: '曾经 subraya que esa situación existió en tu pasado: 我曾经是老师 «hubo un tiempo en que fui profesor».'}
+    source: {batch: 021-2026-12-04-quedar-series-y-paneles, file: wa-2026-12-02-1308.md, date: '2026-12-02'}
+  - id: a.muqian
+    hanzi: 目前
+    pinyin: mùqián
+    meaning: {es: 'actualmente, de momento'}
+    theme: tiempo
+    links: [现在]
+    reason: 'HSK 3 y de registro formal; hablando, 现在 lo dice.'
+    notes:
+      - {text: '目前 es el 现在 de una etapa, más formal: 目前我在上海工作.'}
+    source: {batch: 021-2026-12-04-quedar-series-y-paneles, file: wa-2026-12-02-1308.md, date: '2026-12-02'}
+  - id: a.jianglai
+    hanzi: 将来
+    pinyin: jiānglái
+    meaning: {es: 'en el futuro'}
+    theme: tiempo
+    links: [以后]
+    reason: 'HSK 3; 以后 dice lo mismo al hablar. Entrará si sale en clase.'
+    notes:
+      - {text: '将来 mira al futuro sin ningún hecho previo; 以后 suele ir detrás de uno (下班以后).'}
+    source: {batch: 021-2026-12-04-quedar-series-y-paneles, file: wa-2026-12-02-1308.md, date: '2026-12-02'}
+  - id: a.rengran
+    hanzi: 仍然
+    pinyin: réngrán
+    meaning: {es: 'todavía, aun así'}
+    theme: tiempo
+    links: [还]
+    reason: 'HSK 3 y de registro escrito; hablando, 还 lo dice.'
+    notes:
+      - {text: '仍然 es 还 formal: algo sigue pese al tiempo o a un cambio. 十年过去了，我们仍然是朋友.'}
+    source: {batch: 021-2026-12-04-quedar-series-y-paneles, file: wa-2026-12-02-1308.md, date: '2026-12-02'}
+  - id: a.houlai
+    hanzi: 后来
+    pinyin: hòulái
+    meaning: {es: 'después (en una historia pasada)'}
+    theme: tiempo
+    links: [以后, 然后]
+    reason: 'HSK 2. Sirve para contar historias pasadas, que aún no salen en clase; entrará cuando cuentes algo en pasado.'
+    notes:
+      - {text: '后来 cuenta lo que pasó luego dentro de una historia: 小时候我怕水，后来学会了游泳. Para «te llamo luego», 一会.'}
+    source: {batch: 021-2026-12-04-quedar-series-y-paneles, file: wa-2026-12-02-1308.md, date: '2026-12-02'}
+  - id: a.dangran
+    hanzi: 当然
+    pinyin: dāngrán
+    meaning: {es: 'claro, por supuesto'}
+    theme: cortesia
+    links: [可以, 没问题]
+    reason: 'HSK 3, de pasada en una explicación, sin frase tuya ni contraste.'
+    notes:
+      - {text: '当然 «claro»: 当然可以 «claro que sí».'}
+    source: {batch: 021-2026-12-04-quedar-series-y-paneles, file: wa-2026-12-04-0046.md, date: '2026-12-04'}
+  - id: a.youxi
+    hanzi: 游戏
+    pinyin: yóuxì
+    meaning: {es: 'juego'}
+    theme: ocio
+    links: [游, 玩, 旅游]
+    reason: 'HSK 3, de la explicación de 游; sin frase tuya.'
+    notes:
+      - {text: '游戏 lleva agua porque al simplificar 游 se fundió con 遊 «pasear, divertirse» (tradicional 遊戲).'}
+    source: {batch: 021-2026-12-04-quedar-series-y-paneles, file: wa-2026-12-04-0046.md, date: '2026-12-04'}
+  - id: a.ba
+    hanzi: 把
+    pinyin: bǎ
+    meaning: {es: '(adelanta el objeto para decir qué le haces)'}
+    theme: estructuras
+    links: [放, 拿]
+    reason: 'HSK 3; la construcción con 把 pide su lección (está en los huecos de las lecciones), no una palabra suelta.'
+    notes:
+      - {text: '把 + objeto + verbo + resultado: 把书放在这里 «deja el libro aquí». Sale cuando mueves o cambias algo.'}
+    source: {batch: 021-2026-12-04-quedar-series-y-paneles, file: wa-2026-12-04-0046.md, date: '2026-12-04'}
+  - id: a.gandao
+    hanzi: 感到
+    pinyin: gǎndào
+    meaning: {es: 'sentir, notar'}
+    theme: estados
+    links: [觉得]
+    reason: 'HSK 2; hablando, 觉得 vale para lo mismo.'
+    notes:
+      - {text: '感到 subraya que sientes algo: 我感到很开心. 觉得 opina o nota, y en la charla cubre los dos.'}
+    source: {batch: 021-2026-12-04-quedar-series-y-paneles, file: wa-2026-12-04-0046.md, date: '2026-12-04'}
+  - id: a.fangfa
+    hanzi: 方法
+    pinyin: fāngfǎ
+    meaning: {es: 'método, manera'}
+    theme: cosas
+    links: [办法]
+    reason: 'HSK 2; salió de pasada, sin frase tuya.'
+    notes:
+      - {text: '方法 «manera de hacer algo»: 学中文的方法.'}
+    source: {batch: 021-2026-12-04-quedar-series-y-paneles, file: wa-2026-12-04-0046.md, date: '2026-12-04'}
+  - id: a.qishi
+    hanzi: 其实
+    pinyin: qíshí
+    meaning: {es: 'en realidad'}
+    theme: entender
+    links: [意思, 不对]
+    reason: 'HSK 3; queda en la nota de 意思, entre las formas de corregirte al hablar. Entrará con una frase de clase.'
+    notes:
+      - {text: '其实 «en realidad» corrige o matiza lo dicho: 其实我不太喜欢.'}
+    source: {batch: 021-2026-12-04-quedar-series-y-paneles, file: wa-2026-12-04-0046.md, date: '2026-12-04'}
+  - id: a.huitou
+    hanzi: 回头
+    pinyin: huítóu
+    meaning: {es: 'luego, más tarde'}
+    theme: saludos
+    links: [改天, 有空]
+    reason: 'HSK 5; 改天 y 有空 dicen lo mismo y ya están.'
+    notes:
+      - {text: '回头 «volver la cabeza» hace de cuándo: 回头见, 回头再聊吧.'}
+    source: {batch: 021-2026-12-04-quedar-series-y-paneles, file: wa-2026-12-04-0046.md, date: '2026-12-04'}
