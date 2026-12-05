@@ -50,7 +50,7 @@ Las mismas sílabas con los tonos al revés: yǒuyòng «útil», yóuyǒng «na
 - ✅ 我喜欢唱歌。 · wǒ xǐhuan chànggē · Me gusta cantar.
 - ✅ 我想学游泳。 · wǒ xiǎng xué yóuyǒng · Quiero aprender a nadar.
 - ✅🃏 你明天有时间吗？我们一起去游泳吧！ · nǐ míngtiān yǒu shíjiān ma wǒmen yìqǐ qù yóuyǒng ba · ¿Tienes tiempo mañana? ¡Vamos a nadar juntos!
-- ✅🃏 我去健身。 · wǒ qù jiànshēn · Voy al gimnasio.
+- ✅🃏 我去健身。 · wǒ qù jiànshēn · Me voy al gimnasio.
 - ✅🃏 这里可以拍照吗？ · zhèlǐ kěyǐ pāizhào ma · ¿Se pueden hacer fotos aquí?
 - ✅🃏 我们出去玩吧。 · wǒmen chūqu wán ba · Salgamos a divertirnos.
 - ✅🃏 我喜欢踢足球。 · wǒ xǐhuan tī zúqiú · Me gusta jugar al fútbol.

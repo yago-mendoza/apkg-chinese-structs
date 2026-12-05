@@ -5,8 +5,8 @@
 ## Vocabulario
 
 - ✅🃏 问题 wèntí [wən˥˩ tʰi˧˥] · pregunta; problema · _sustantivo_ · Palabra a palabra: 问 «preguntar» + 题 «tema, ejercicio». · 题 lleva 是 a la izquierda, que le daba el sonido (hoy ya no se parece: tí), y 页 «página» a la derecha. · 💡 问题 es «pregunta» y también «problema»: 我有一个问题 «tengo una pregunta», 没问题 «sin problema», 好问题 «¡buena pregunta!». · Lo que preguntas 问 sobre un tema 题: una pregunta; y si no tiene respuesta, un problema.
-- ✅🃏 懂 dǒng [tʊŋ˧˩˧] · entender, comprender · _verbo_ · Solo es verbo: 我懂了 «ya lo entiendo»; 听不懂 «no lo entiendo (al oírlo)». 明白 es lo mismo, y además puede ser adjetivo, «claro»: 很明白 «muy claro». · 懂: el corazón 忄, de pie a la izquierda, y 董 dǒng, que da el sonido: entender de corazón. 喜 de 喜欢 no lleva nada a su izquierda.
-- ✅🃏 意思 yìsi [i˥˩ sɯ] · significado, sentido · _sustantivo_ · 这个是什么意思？ «¿qué significa esto?». Es el mismo 意思 de 不好意思, literalmente «no es buena intención». · 意: una voz 音 que sale del corazón 心: una intención. 思: un campo 田 de ideas cultivado en el corazón 心: pensar. · 什么意思？ «¿qué significa?»; 我的意思是… «lo que quiero decir es…». · 你是什么意思？ puede sonar desafiante; sin tensión, 你是说…？ «¿quieres decir que…?». · 意 y 思 casi nunca van solos.
+- ✅🃏 懂 dǒng [tʊŋ˧˩˧] · entender, comprender · _verbo_ · Solo es verbo: 我懂了 «ya lo entiendo»; 听不懂 «no lo entiendo (al oírlo)». 明白 es lo mismo, y además puede ser adjetivo, «claro»: 很明白 «muy claro». · 懂: el corazón 忄, de pie a la izquierda, y 董 dǒng, que da el sonido: entender de corazón. 喜 de 喜欢 no lleva nada a su izquierda. · Con 得 (de) en medio, sí se puede: 我听得懂 wǒ tīngdedǒng «soy capaz de entenderlo». Con 不, no: 我听不懂. Y 没听懂 es que esta vez no lo entendiste.
+- ✅🃏 意思 yìsi [i˥˩ sɯ] · significado, sentido · _sustantivo_ · 这个是什么意思？ «¿qué significa esto?». Es el mismo 意思 de 不好意思, literalmente «no es buena intención». · 意: una voz 音 que sale del corazón 心: una intención. 思: un campo 田 de ideas cultivado en el corazón 心: pensar. · 什么意思？ «¿qué significa?»; 我的意思是… «lo que quiero decir es…». · 你是什么意思？ puede sonar desafiante; sin tensión, 你是说…？ «¿quieres decir que…?». · 意 y 思 casi nunca van solos. · Para corregirte al hablar: 不对 «no, espera», 其实 qíshí [HSK 3] «en realidad», 应该说 «mejor dicho», 我的意思是… «lo que quiero decir es…». Mientras piensas, 呃 è, «eh…».
 - ✅🃏 清楚 qīngchu [tɕʰiŋ˥ ʈʂʰu] · claro, nítido (que se ve o se oye bien) · _adjetivo_ · 我没听清楚 «no lo he oído bien»: el problema es el sonido, no entenderlo. 清 lleva 青 qīng, que le da el sonido, como a 请 qǐng. · Detrás del verbo, 清楚 dice que algo se percibe bien: 听清楚 «oír bien», 看清楚 «ver bien», 说清楚 «explicar bien». · 💡 Oírlo y no entenderlo: 听不懂. No oír nada: 听不见. · Agua limpia 清 donde se ve el fondo: claro. Qīng, alto y nítido; chu, flojo.
 - ✅🃏 读 dú [tu˧˥] · leer (en voz alta) · _verbo_ · 这个字怎么读？ «¿cómo se lee este carácter?». Leer para uno mismo, en silencio, también es 看: 看书 «leer un libro». · Dú sube, como la voz que se alza al leer en voz alta.
 - ✅🃏 慢 màn [man˥˩] · lento, despacio · _adjetivo_ · 请说慢一点 «hable un poco más despacio, por favor». Lo contrario es 快 kuài «rápido». · Tu corazón 忄 quiere avanzar, pero una mano 又 tiene que desenredar una red 罒 que ha atrapado al sol 日: tira con tanto cuidado, tan despacio, que parece que el día no acaba nunca.
@@ -19,7 +19,7 @@
 - ✅🃏 忘记 wàngjì [wɑŋ˥˩ tɕi˥˩] · olvidar · _verbo_ · 我忘记了 «se me ha olvidado». Al hablar se oye mucho 忘了 a secas. · Lo apuntado 记 que se te ha perdido 亡 del corazón 心: olvidado. Wàng y jì caen los dos, como algo que se te cae de la cabeza.
 - ✅🃏 话 huà [xwa˥˩] · palabras, lo que se dice · _sustantivo_ · El mismo 话 de 说话 «hablar» y 电话 «teléfono»: 我不明白他的话 «no entiendo lo que dice». · Huà cae, como cada palabra que suelta quien habla: lo que se dice.
 - ✅🃏 别的 biéde [pjɛ˧˥ tɤ] · otro, otra cosa · _pronombre_ · 我想看看别的 «quiero ver otra cosa». No confundir con 别 «no (lo hagas)». · Bié sube, como la mano que aparta este y pide otro: otra cosa.
-- ✅🃏 哦 ò [ɔ˥˩] · ¡ah!, ya veo · _interjección_ · Ò cae, como el «¡oh!» de quien por fin lo entiende. · 哦 es el «¡ah!» de quien se entera de algo: 哦，我明白了 «ah, ya lo entiendo».
+- ✅🃏 哦 ò [ɔ˥˩] · ¡ah!, ya veo · _interjección_ · Ò cae, como el «¡oh!» de quien por fin lo entiende. · 哦 es el «¡ah!» de quien se entera de algo: 哦，我明白了 «ah, ya lo entiendo». · 哦 al final de la frase suaviza un aviso, como nuestro «¿eh?»: 只能看一会哦 «solo un ratito, ¿eh?».
 - ✅🃏 看到 kàndào [kʰan˥˩ tɑʊ˥˩] · ver (llegar a ver) · _verbo_ · Palabra a palabra: 看 «mirar» + 到 «llegar»: mirar y conseguirlo. 我看到你了！ «¡te he visto!». · Mirar 看 hasta llegar 到: lo ves. Kàn y dào caen los dos, como la mirada que se clava.
 - ✅🃏 听到 tīngdào [tʰiŋ˥ tɑʊ˥˩] · oír (llegar a oír) · _verbo_ · Como 看到: 听 «escuchar» + 到 «llegar». 你听到了吗？ «¿lo has oído?». · Escuchar 听 hasta que el sonido llega 到: lo oyes.
 - ✅🃏 可能 kěnéng [kʰɤ˧˩˧ nɤŋ˧˥] · quizá, puede que · _verbo_ · Poder 可 y ser capaz 能: puede ser. Kě se hunde, dudando, y néng sube: «quizá». · 可能 va delante del verbo: 他可能不来 «puede que no venga». Solo, como respuesta, es «puede ser».
@@ -30,7 +30,7 @@
 - ✅ 点 diǎn [tjɛn˧˩˧] · un poco (一点 sin el 一: 来点水) · _adverbio_ · Hablando rápido, 一点 pierde el 一: 来点水 es lo mismo que 来一点水. · Un punto 点 de algo, una gota: un poco.
 - ✅🃏 聊 liáo [ljɑʊ˧˥] · charlar (de algo) · _verbo_ · 聊 lleva el tema detrás: 你想聊什么？ «¿de qué quieres hablar?». 聊天 es la actividad, sin tema. · La oreja 耳 a un lado: charlar es, sobre todo, escuchar al otro.
 - ✅🃏 大声 dàshēng [ta˥˩ ʂɤŋ˥] · en voz alta, alto · _adverbio_ · 大 «grande» + 声 «voz»: hablar con la voz grande. 请大声一点 «más alto, por favor». · 大声 va delante del verbo: 大声说 «decirlo en voz alta». Detrás de 请, con 一点: 请大声一点 «más alto, por favor».
-- ✅🃏 水平 shuǐpíng [ʂweɪ˧˩˧ pʰiŋ˧˥] · nivel · _sustantivo_ · El nivel del agua 水 cuando está plana 平: el nivel de algo o de alguien. 你的中文水平很高 «tu chino es de nivel».
+- ✅🃏 水平 shuǐpíng [ʂweɪ˧˩˧ pʰiŋ˧˥] · nivel · _sustantivo_ · El nivel del agua 水 cuando está plana 平: el nivel de algo o de alguien. 你的中文水平很高 «tu chino es de nivel». · En clase: 太有水平了 alaba lo hecho, el nivel de un plato o de un trabajo (你做饭太有水平了); 太厉害了 alaba a la persona.
 - ✅🃏 认为 rènwéi [ʐən˥˩ weɪ˧˥] · opinar, considerar · _verbo_ · 我认为 es «considero, opino»: más formal que 我觉得, que es lo que se dice en la charla. · Reconocer 认 algo como 为 tal: «lo considero así». Rèn cae firme, wéi sube.
 - ✅🃏 英语 Yīngyǔ [iŋ˥ y˧˩˧] · inglés (el idioma) · _nombre propio_ · 英语 y 英文 son los dos «inglés»; 英语 es la lengua que se habla, 英文 sobre todo la escrita, pero en la charla se cruzan. · El 英 de 英国 «Inglaterra» y 语 «lengua» (讠, la palabra): la lengua de Inglaterra.
 
@@ -48,6 +48,14 @@ Solo los separa el tono.
 - 叫 jiào · 4.º tono, baja fuerte: 我叫王明
 - 教 jiāo · 1.er tono, alto y plano: 老师教我们
 - 脚 jiǎo · 3.er tono, se hunde: 我的脚
+
+## Cuánta certeza: 可能, 会 y 一定
+
+Delante del verbo, de menos a más: 他可能来 «puede que venga», 他会来 «vendrá», 他一定会来 «vendrá seguro». 可能会 junta los dos: «es fácil que».
+
+- 可能 kěnéng · puede que sí: 他可能来
+- 会 huì · lo das por hecho: 他会来
+- 一定 yídìng · sin duda: 他一定会来
 
 ## Frases
 

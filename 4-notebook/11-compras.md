@@ -4,7 +4,7 @@
 
 ## Vocabulario
 
-- ✅🃏 想 xiǎng [ɕjɑŋ˧˩˧] · querer o tener pensado (hacer algo); pensar · _verbo_ · Dos sentidos: «pensar» y «querer, tener ganas de». · 我想想 «déjame pensar»: el verbo repetido es «un momento, un poco», como 看看 «echar un vistazo». · 💡 想, tres usos: con un verbo, ganas (我想去); solo, pensar (我在想); con una persona, echarla de menos (我想你). Si ya está decidido, 打算: 我打算明年去中国. · 想: un árbol 木 y un ojo 目 sobre el corazón 心: miras el árbol y el corazón se va lejos; piensas y deseas. Xiǎng se hunde y sube, como un suspiro soñador. · En clase: 想 + persona es «echar de menos»: 我很想你们. 想 + verbo, «tener ganas»: 我想学中文.
+- ✅🃏 想 xiǎng [ɕjɑŋ˧˩˧] · querer o tener pensado (hacer algo); pensar · _verbo_ · Dos sentidos: «pensar» y «querer, tener ganas de». · 我想想 «déjame pensar»: el verbo repetido es «un momento, un poco», como 看看 «echar un vistazo». · 💡 想, tres usos: con un verbo, ganas (我想去); solo, pensar (我在想); con una persona, echarla de menos (我想你). Si ya está decidido, 打算: 我打算明年去中国. · 想: un árbol 木 y un ojo 目 sobre el corazón 心: miras el árbol y el corazón se va lejos; piensas y deseas. Xiǎng se hunde y sube, como un suspiro soñador. · En clase: 想 + persona es «echar de menos»: 我很想你们. 想 + verbo, «tener ganas»: 我想学中文. · 我想 + una frase entera es «creo que»: 我想他在中国 «creo que está en China». Con un verbo, ganas: 我想去中国.
 - ✅🃏 去 qù [tɕʰy˥˩] · ir · _verbo_ · Un pie 厶 que se despega del suelo 土: se va. Qù cae seco, como el portazo al salir.
 - ✅🃏 买 mǎi [maɪ˧˩˧] · comprar · _verbo_ · 买 es 卖 «vender» sin el 十 de arriba: quien compra aún no tiene. Mǎi se hunde y sube, como quien duda antes de comprar.
 - ✅🃏 商店 shāngdiàn [ʂɑŋ˥ tjɛn˥˩] · tienda · _sustantivo_ · 商: dos personas dentro de una casa, negociando: el comercio.

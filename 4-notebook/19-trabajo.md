@@ -15,7 +15,7 @@
 - ✅🃏 同事 tóngshì [tʰʊŋ˧˥ ʂɨ˥˩] · compañero de trabajo · _sustantivo_ · 同 «mismo»: 同学 es quien estudia contigo y 同事, quien trabaja contigo. · 同 es compartir algo: 同学 la clase, 同事 el trabajo, 同意 la idea, y 不同 bùtóng [HSK 2] es «distinto». 事 es un asunto que atender; 工, el trabajo técnico de 工作 y 工程师. · El mismo 同 asunto 事: quien lleva los mismos asuntos que tú, tu compañero de trabajo.
 - ✅🃏 准备 zhǔnbèi [ʈʂwən˧˩˧ peɪ˥˩] · preparar(se) · _verbo_ · Palabra a palabra: 准 «exacto» + 备 «tener listo». 你准备好了吗？ «¿estás listo?». · Las cabezas de la estantería 隹 se quedan sin hielo 冫 y se descongelan; voy con mis piernas 夂 al campo 田 y lo preparo para plantarlas. · 准备 + verbo es «tener pensado, ir a»: 我们准备吃牛肉 «vamos a comer ternera», no «prepararla».
 - ✅🃏 电脑 diànnǎo [tjɛn˥˩ nɑʊ˧˩˧] · ordenador · _sustantivo_ · Palabra a palabra: 电 «electricidad» + 脑 «cerebro»: el cerebro eléctrico. · 电: un sol con un cable del que sale electricidad. En 脑, 月 aquí es carne (una parte del cuerpo), y a la derecha, bajo una tapa 亠, unas conexiones cruzadas 乂 dentro del cráneo 凵.
-- ✅🃏 上班 shàngbān [ʂɑŋ˥˩ pan˥] · ir a trabajar, estar trabajando · _verbo_ · Palabra a palabra: 上 «subir, empezar» + 班 «turno». 我明天上班 «mañana trabajo». Al salir, 下班. · 我今天不上班 es «hoy no trabajo», aunque tengas empleo. 工作 es el trabajo en sí: 我在工作 «estoy trabajando». · Subir 上 al turno 班: entrar a trabajar; 下班 es bajar del turno. Shàng cae como el dedo que ficha al entrar.
+- ✅🃏 上班 shàngbān [ʂɑŋ˥˩ pan˥] · ir a trabajar, estar trabajando · _verbo_ · Palabra a palabra: 上 «subir, empezar» + 班 «turno». 我明天上班 «mañana trabajo». Al salir, 下班. · 我今天不上班 es «hoy no trabajo», aunque tengas empleo. 工作 es el trabajo en sí: 我在工作 «estoy trabajando». · Subir 上 al turno 班: entrar a trabajar; 下班 es bajar del turno. Shàng cae como el dedo que ficha al entrar. · 上班 es verbo + objeto y se abre: 我上了八个小时的班 «he trabajado ocho horas». Con las piezas al revés, 班上 es «en la clase, en el grupo».
 - ✅🃏 知识 zhīshi [ʈʂɨ˥ ʂɨ] · conocimiento, saber · _sustantivo_ · Palabra a palabra: 知 «saber» (el de 知道) + 识 «conocer» (el de 认识). · 识, el de 认识 y 知识, es «reconocer»: el habla 讠 junto a algo que parece un caballete de pintor.
 - ✅🃏 事 shì [ʂɨ˥˩] · asunto, cosa (que hacer) · _sustantivo_ · 我今天有事 «hoy tengo cosas que hacer». 没事 méi shì «no pasa nada, estoy bien». · Una mano 彐 atravesada por un palo, ocupada: el asunto que tienes entre manos. Shì cae seco: «tengo cosas».
 - ✅🃏 下班 xiàbān [ɕja˥˩ pan˥] · salir de trabajar · _verbo_ · Lo contrario de 上班 «ir a trabajar»: 上 «subir» al turno y 下 «bajar» de él. · Bajar 下 del turno 班: salir de trabajar. Xià cae como dejarse caer en el sofá al llegar a casa.
@@ -23,7 +23,7 @@
 - ✅🃏 经理 jīnglǐ [tɕiŋ˥ li˧˩˧] · jefe, gerente · _sustantivo_ · En 理 lǐ, 里 lǐ da el sonido: suenan igual. · El que pasa 经 por todo y lo pone en orden 理: el gerente. Jīng plano y seguro, como su firma.
 - ✅🃏 大学 dàxué [ta˥˩ ɕɥœ˧˥] · universidad · _sustantivo_ · Grande 大 + estudiar 学: la escuela grande, la universidad. Dà cae como un golpe y xué sube como la nota. · Estudiar en la universidad: 在大学学习, con 在 + sitio delante del verbo.
 - ✅🃏 教 jiāo [tɕjɑʊ˥] · enseñar · _verbo_ · A quién y qué, sin nada entre medias: 老师教我们中文 «la profesora nos enseña chino». · Un niño bajo su tejado y, al lado, una mano con una vara 攵: enseñar. Jiāo plano y paciente, como quien repite la lección.
-- ✅🃏 班 bān [pan˥] · clase, grupo (de alumnos) · _sustantivo_ · 我们班 «mi clase». El mismo 班 de 上班 «ir a trabajar»: el turno. · Un cuchillo 刂 reparte el jade 王 en dos montones: la gente repartida en grupos, la clase. Bān plano, como pasar lista.
+- ✅🃏 班 bān [pan˥] · clase, grupo (de alumnos) · _sustantivo_ · 我们班 «mi clase». El mismo 班 de 上班 «ir a trabajar»: el turno. · Un cuchillo 刂 reparte el jade 王 en dos montones: la gente repartida en grupos, la clase. Bān plano, como pasar lista. · 班上 «en la clase» lleva las piezas de 上班 al revés: 上 detrás es un sitio, «en».
 - ✅🃏 学 xué [ɕɥœ˧˥] · aprender, estudiar · _verbo_ · Para aprender a hacer algo, 学 a secas: 我想学游泳 «quiero aprender a nadar». · Un niño 子 bajo un techo, con tres chispas de ideas encima: aprender. Xué sube como la mano que se levanta para preguntar.
 - ✅🃏 作业 zuòyè [tswɔ˥˩ jɛ˥˩] · deberes · _sustantivo_ · Palabra a palabra: 作 «hacer, obra» + 业 «tarea». Se hacen con 做: 做作业. 作 y 做 suenan igual; 作 va dentro de palabras (工作, 作业), 做 es el verbo suelto. · Hacer 作 la tarea 业: los deberes. Zuò y yè caen los dos, como dos libros que se dejan sobre la mesa.
 - ✅🃏 处理 chǔlǐ [ʈʂʰu˧˩˧ li˧˩˧] · encargarse de, resolver · _verbo_ · 我会处理的 «descuida, me encargo yo»: tranquiliza a quien te lo pide, en el trabajo sobre todo. · Alguien llega andando 夂 y lo pone en orden 理, como el jade según su veta: se encarga y lo resuelve.
@@ -47,6 +47,7 @@
 - ✅🃏 继续 jìxù [tɕi˥˩ ɕy˥˩] · seguir, continuar · _verbo_ · 继续 + verbo: 继续聊天 «seguir charlando», 继续说 «sigue (hablando)». Salió en clase, en el texto de dos estudiantes que se conocen. · Dos hilos 纟: uno se acaba y se ata al siguiente para seguir. Jì-xù, dos caídas seguidas, sin pararse.
 - ✅🃏 学医 xué yī [ɕɥœ˧˥ i˥] · estudiar medicina · _expresión_ · Palabra a palabra: 学 «estudiar» + 医 «medicina» (el de 医生 y 医院). 医 es yī, primer tono, alto y plano. · El 医 de 医生 y 医院: estudiar lo que hacen ellos.
 - ✅🃏 放假 fàngjià [fɑŋ˥˩ tɕja˥˩] · tener vacaciones, tener fiesta (todos a la vez) · _verbo_ · 放假 es la fiesta que te dan (el colegio, la empresa, el país); 请假 es el permiso que pides tú; 休息 es descansar. · 放 «soltar» + 假 «vacaciones»: te sueltan de vacaciones.
+- ✅🃏 休假 xiūjià [ɕjoʊ˥ tɕja˥˩] · estar de vacaciones, disfrutar del permiso · _verbo_ · 请假 es pedir el permiso; 休假, disfrutarlo: 他在休假 «está de vacaciones». 放假 es la fiesta que os dan a todos. · 休 «descansar» (una persona 亻 apoyada en un árbol 木) + 假 jià «vacaciones»: descansar en tus vacaciones.
 - ✅🃏 加班 jiābān [tɕja˥ pan˥] · hacer horas extra · _verbo_ · 加 «añadir» + 班 «turno»: le añades un turno al trabajo. Como 上班 y 下班, con el mismo 班.
 
 ## 学 y 雪
@@ -63,12 +64,13 @@ Solo los separa el tono: se distinguen de oído por cómo sube o baja la voz.
 - 也 yě · baja y sube: 我也是
 - 页 yè · cae: 第十页
 
-## 休息, 请假 y 放假
+## 休息, 请假, 休假 y 放假
 
-Descansar, pedir permiso y tener fiesta: quién decide que no trabajas.
+Descansar, pedir el permiso, disfrutarlo y tener fiesta: quién decide que no trabajas. 休息 es parar, tengas vacaciones o no.
 
 - 休息 xiūxi · tú paras un rato
 - 请假 qǐngjià · lo pides tú: 我想请假
+- 休假 xiūjià · disfrutas lo pedido: 他在休假
 - 放假 fàngjià · te lo dan a todos: 明天放假
 
 ## Frases
@@ -123,3 +125,4 @@ Descansar, pedir permiso y tener fiesta: quién decide que no trabajas.
 - ✅🃏 明天我又要上班了。 · míngtiān wǒ yòu yào shàngbān le · Mañana otra vez a trabajar.
 - ✅🃏 明天放假。 · míngtiān fàngjià · Mañana es fiesta.
 - ✅🃏 我今天要加班。 · wǒ jīntiān yào jiābān · Hoy tengo que hacer horas extra.
+- ✅ 他在休假。 · tā zài xiūjià · Está de vacaciones.

@@ -18,7 +18,7 @@
 - ✅🃏 对不起 duìbuqǐ [tweɪ˥˩ pu tɕʰi˧˩˧] · lo siento · _verbo_ · 对得起 es estar a la altura con alguien; 对不起, no estarlo: te he fallado, perdón. · 对不起 empieza por 对 «sí, correcto»: al pedir perdón juntas las manos, como quien afirma y reza. El que empieza por 不 «no», 不客气, es la mano que dice que no: «no hay de qué».
 - ✅🃏 没关系 méi guānxi [meɪ˧˥ kwan˥ ɕi] · no pasa nada · _expresión_ · La respuesta a 对不起 o a 不好意思: «no pasa nada». · Palabra a palabra: 没 «no hay» + 关系 [HSK 3] «relación»: no tiene que ver, no importa. Para quitar importancia a algo que ha pasado; para aceptar algo que te piden, 没问题. · Truco: «¡eso no tiene relación con nada importante!». · 关 «cerrar» y 系 «atar»: lo que está cerrado y atado a otra cosa tiene 关系, «relación». 关 sale solo en 关门 «cerrar la puerta».
 - ✅🃏 不客气 bú kèqi [pu˧˥ kʰɤ˥˩ tɕʰi] · de nada · _expresión_ · La respuesta a 谢谢. Literalmente, «no hagas cumplidos». · Palabra a palabra: 客气 [HSK 5] es tener cumplidos, como un invitado 客; 不客气, «no hace falta cumplido». Su 气 qi no es el 起 qǐ de 对不起: son caracteres distintos. · 客 kè es «invitado»: 不客气, «no hace falta tanta ceremonia». El invitado o el cliente es 客人 kèrén [HSK 2]; como con 商人 shāngrén [HSK 2], sin 人 no se usa. · 客 es el invitado: 不客气, «no te portes como un invitado», aquí estás en tu casa. De nada.
-- ✅🃏 帮 bāng [pɑŋ˥] · ayudar (a alguien) · _verbo_ · Con la persona detrás: 帮我 «ayúdame». Es la forma corriente al hablar. · Una ciudad 阝 tan próspera 丰 que reparte telas 巾 a quien las necesita: eso es ayudar. · 帮: todo el país 邦 se une para ayudar a alguien que se ha quedado sin ropa, y cada uno aporta un paño 巾. · Arriba, 邦 bāng da el sonido (antes era «país»; hoy, al hablar, país es 国家); abajo, 巾 jīn «paño, tela», el mismo de 帅.
+- ✅🃏 帮 bāng [pɑŋ˥] · ayudar (a alguien) · _verbo_ · Con la persona detrás: 帮我 «ayúdame». Es la forma corriente al hablar. · Una ciudad 阝 tan próspera 丰 que reparte telas 巾 a quien las necesita: eso es ayudar. · 帮: todo el país 邦 se une para ayudar a alguien que se ha quedado sin ropa, y cada uno aporta un paño 巾. · Arriba, 邦 bāng da el sonido (antes era «país»; hoy, al hablar, país es 国家); abajo, 巾 jīn «paño, tela», el mismo de 帅. · 帮我买 lleva ayuda: «ayúdame a comprarlo, cómpramelo tú». 给我买 solo dice para quién es: «cómpramelo a mí».
 - ✅🃏 帮忙 bāngmáng [pɑŋ˥ mɑŋ˧˥] · echar una mano · _verbo_ · No lleva a quién detrás: 他来帮忙 «viene a echar una mano». «Ayúdame» es 帮我. · 帮 «ayudar» + 忙 «ocupado»: ayudar a quien está liado, echar una mano. Las dos sílabas riman: bāng-máng.
 - ✅🃏 帮助 bāngzhù [pɑŋ˥ ʈʂu˥˩] · ayudar; ayuda · _verbo_ · Más formal que 帮, y también sustantivo: 谢谢你的帮助 «gracias por tu ayuda». · 助 lleva la fuerza 力: ayudar 帮 poniendo fuerza. Es la ayuda formal, la de 谢谢你的帮助.
 - ✅🃏 你真棒 nǐ zhēn bàng [ni˧˩˧ ʈʂən˥ pɑŋ˥˩] · ¡eres genial!, ¡qué bien lo haces! · _expresión_ · Palabra a palabra: 你 «tú» + 真 «de verdad» + 棒 «estupendo»: «eres estupendo de verdad». · 棒 es un palo firme: «eres un palo de verdad», alguien sólido, ¡genial! Bàng cae con fuerza, como un aplauso.
@@ -44,14 +44,14 @@
 - ✅🃏 不用 búyòng [pu˧˥ jʊŋ˥˩] · no hace falta · _adverbio_ · 不用谢 «de nada» (no hace falta dar las gracias); 不用了 «no, gracias, no hace falta». · 不 «no» + 用 «usar»: no hay que usarlo, no hace falta.
 - ✅🃏 没什么 méi shénme [meɪ˧˥ ʂən˧˥ mɤ] · no es nada; no pasa nada · _expresión_ · Palabra a palabra: 没 «no hay» + 什么 «nada»: «no hay nada». Ante un 谢谢 o una pregunta preocupada. · 没 «no hay» + 什么 «qué»: no hay de qué, nada que agradecer ni que temer.
 - ✅🃏 同意 tóngyì [tʰʊŋ˧˥ i˥˩] · estar de acuerdo · _verbo_ · 我同意 «estoy de acuerdo», 我不同意 «no estoy de acuerdo», 你同意吗？ «¿estás de acuerdo?». Para contestar rápido también valen 对 y 好的. · 同 «mismo» + 意 «idea»: tenemos la misma idea, así que estamos de acuerdo.
-- ✅🃏 行 xíng [ɕiŋ˧˥] · vale, está bien; (algo) sirve · _verbo_ · 行！ «¡vale!», 行吗？ «¿te parece bien?», 都行 «cualquiera me vale», 不行 «no puede ser». · 行 dice que algo sirve; 可以, además, que hay permiso. Leído háng es otra palabra: 银行 [HSK 2] «banco». · 行 es un cruce de caminos, 彳 a un lado y 亍 al otro: si el camino sirve, 行, ¡adelante! Xíng sube, como un pulgar arriba.
+- ✅🃏 行 xíng [ɕiŋ˧˥] · vale, está bien; (algo) sirve · _verbo_ · 行！ «¡vale!», 行吗？ «¿te parece bien?», 都行 «cualquiera me vale», 不行 «no puede ser». · 行 dice que algo sirve; 可以, además, que hay permiso. Leído háng es otra palabra: 银行 [HSK 2] «banco». · 行 es un cruce de caminos, 彳 a un lado y 亍 al otro: si el camino sirve, 行, ¡adelante! Xíng sube, como un pulgar arriba. · 行 es «ir», y en español también algo «va»: 行 «va bien», 不行 «no va», 行吗？ «¿te va?».
 - ✅🃏 是吗 shì ma [ʂɨ˥˩ ma] · ¿ah, sí? · _expresión_ · Para reaccionar a lo que te cuentan sin dudar de ello: 是吗？ «¿ah, sí?». 真的吗？ es más sorpresa: «¿de verdad?». · Palabra a palabra: 是 «ser, así es» + 吗, la pregunta: «¿es así?». · 是 «es así» + 吗: «¿es así?». Arqueas las cejas: ¿ah, sí?
 - ✅🃏 开玩笑 kāi wánxiào [kʰaɪ˥ wan˧˥ ɕjɑʊ˥˩] · bromear, gastar una broma · _verbo_ · 开玩笑的！ «¡es broma!», tras decir algo en serio que no lo era. 你开玩笑吧？ «¿estás de broma?». · 开 + 玩笑 «broma» es «gastar una broma», y se puede partir: 他开了个玩笑 «hizo una broma». Lo de cada día: 我开玩笑的！ «¡es broma!», 别开玩笑了！ «¡no bromees!». · 笑 es una cara bajo el bambú 竹 que se dobla de risa: abres 开 el juego 玩 y todos se ríen.
 - ✅🃏 放心 fàngxīn [fɑŋ˥˩ ɕin˥] · estar tranquilo, no preocuparse · _verbo_ · 放心吧 «tranquilo, no te preocupes»: 不辣，放心吧 «no pica, tranquilo». · 放 «soltar, dejar» + 心 «corazón»: dejar el corazón en paz. · 放 «soltar» + 心 «corazón»: suelta el corazón y déjalo tranquilo. No te preocupes.
 - ✅🃏 麻烦 máfan [ma˧˥ fan] · molestar (al pedir un favor); molestia · _adjetivo_ · 麻烦你 + lo que pides: 麻烦你帮我一下 «¿me echas una mano, por favor?». Al acabar, 麻烦你了 «perdona las molestias». 太麻烦了 «¡qué lío!». · 💡 Para llamar la atención, 不好意思; para preguntar algo, 请问; para pedir que te hagan algo, 麻烦你; si has hecho algo mal, 对不起. · 麻 son matas de cáñamo enredadas bajo un techo, y 烦 es fuego 火 en la cabeza 页: un lío que te calienta la cabeza.
 - ✅🃏 有道理 yǒu dàolǐ [joʊ˧˩˧ tɑʊ˥˩ li˧˩˧] · tiene sentido; tienes razón · _expresión_ · Palabra a palabra: 有 «tener» + 道理 «razón, lógica»: tiene lógica. 你说得有道理 «lo que dices tiene sentido». · 有 «tener» + 道理 «el camino de la razón»: lo que dices lleva a algún sitio. Asientes despacio: tiene sentido.
 - ✅🃏 意见 yìjiàn [i˥˩ tɕjɛn˥˩] · opinión; objeción · _sustantivo_ · 我没意见 «por mí, bien»: literalmente «no tengo objeción». Se usa para decir que te parece bien lo que proponen. · 意 «idea» + 见 «ver»: cómo ves tú la idea, tu opinión. 我没意见, «no veo nada en contra».
-- ✅🃏 厉害 lìhai [li˥˩ xaɪ] · impresionante, tremendo; (de algo) fuerte, intenso · _adjetivo_ · 厉害 alaba, «¡qué crack!»: 你太厉害了！ También es «fuerte, intenso» para algo duro: 今天风很厉害 «hoy hace un viento tremendo». · 厉 era la piedra de afilar, bajo su peñasco 厂: algo afilado, tremendo, para bien o para mal.
+- ✅🃏 厉害 lìhai [li˥˩ xaɪ] · impresionante, tremendo; (de algo) fuerte, intenso · _adjetivo_ · 厉害 alaba, «¡qué crack!»: 你太厉害了！ También es «fuerte, intenso» para algo duro: 今天风很厉害 «hoy hace un viento tremendo». · 厉 era la piedra de afilar, bajo su peñasco 厂: algo afilado, tremendo, para bien o para mal. · En clase: 太厉害了 alaba a la persona, «¡qué crack!»; para alabar lo que ha hecho, 太有水平了.
 - ✅🃏 太好了 tài hǎo le [tʰaɪ˥˩ xɑʊ˧˩˧ lɤ] · ¡qué bien!, ¡genial! · _expresión_ · Palabra a palabra: 太 «demasiado» + 好 «bien» + 了: «¡qué bien!». El patrón 太…了 marca el grado alto. · 太 «demasiado» + 好 «bien»: tan bien que se pasa. ¡Genial!
 - ✅🃏 我的天 wǒ de tiān [wɔ˧˩˧ tɤ tʰjɛn˥] · ¡madre mía!, ¡Dios mío! · _expresión_ · Palabra a palabra: 我的天 es «mi cielo», o sea «¡madre mía!». Reacción de sorpresa; también 我的天啊. · «¡Mi cielo!»: 我的 «mi» + 天 «cielo». Como nuestro «¡madre mía!».
 - ✅🃏 真的假的 zhēn de jiǎ de [ʈʂən˥ tɤ tɕja˧˩˧ tɤ] · ¿en serio?, ¿va en serio? · _expresión_ · Palabra a palabra: 真的 «de verdad» + 假的 «falso»: «¿verdad o mentira?», o sea «¿en serio?». Se suelta ante algo que sorprende. · «¿De verdad o de mentira?»: 真的 y 假的, las dos opciones a la vez, como 去不去.
@@ -60,7 +60,7 @@
 - ✅🃏 对啊 duì a [tweɪ˥˩ a] · ¡claro!, ¡ya ves! (dando la razón con ganas) · _expresión_ · Palabra a palabra: 对 «correcto» + 啊, que pone las ganas: «¡que sí!». · 啊 abre la boca: es el «¡ya te digo!» con que das la razón.
 - ✅🃏 棒 bàng [pɑŋ˥˩] · ¡genial!, muy bueno (太棒了) · _adjetivo_ · 棒 es un palo firme: algo sólido, de fiar, ¡genial! Suena casi como 帮 «ayudar», pero cae. · Se oye sobre todo en 太棒了！ «¡genial!» y 你真棒 «¡eres genial!».
 - ✅🃏 喂 wèi [weɪ˥˩] · ¿diga?, ¡oye! (al teléfono, o para llamar a alguien) · _verbo_ · Al teléfono casi todos dicen wéi, subiendo, como una pregunta: 喂，你好！ Para llamar a alguien, wèi, cortante. · Una boca 口 que da de comer 畏: al teléfono, lo primero que sale de la boca. 喂 también es «dar de comer».
-- ✅🃏 哎呀 āiyā [aɪ˥ ja˥] · ¡ay!, ¡vaya! (sorpresa o fastidio) · _expresión_ · Dos bocas 口 que se quejan: āi alto, yā alto. ¡Ay, ay! · Palabra a palabra: 哎 «¡ay!» + 呀, la misma exclamación alargada; 呀 lleva 牙 (yá), que le da el sonido.
+- ✅🃏 哎呀 āiyā [aɪ˥ ja˥] · ¡ay!, ¡vaya! (sorpresa o fastidio) · _expresión_ · Dos bocas 口 que se quejan: āi alto, yā alto. ¡Ay, ay! · Palabra a palabra: 哎 «¡ay!» + 呀, la misma exclamación alargada; 呀 lleva 牙 (yá), que le da el sonido. · 哎呀 vale para casi todo lo que se suelta en voz alta: fastidio, 哎呀，我忘了！; quitar hierro, 哎呀，别担心！; queja, 哎呀，好贵啊！ «¡qué caro!».
 - ✅🃏 收到 shōudào [ʂoʊ˥ tɑʊ˥˩] · recibir (que algo te llegue) · _verbo_ · 收 «recoger» + 到 «llegar»: lo recoges y te llega. 到 detrás dice que se consiguió, como en 找到 «encontrar» y 看到 «ver». · 收到！ es el «recibido» de los mensajes: alto y plano, luego cae, como un visto.
 
 ## Formas de decir que sí
@@ -116,7 +116,7 @@ bāng y bàng: el tono separa «ayudar» de «¡genial!».
 
 ## Decir que sí a una propuesta: 好的, 行, 可以 y 没问题
 
-Los cuatro aceptan; cambia el tono. Para preguntar, cada uno con 吗: 好吗, 行吗, 可以吗.
+Los cuatro aceptan; cambia el tono. Para preguntar, sin 的: 好吗, 行吗, 可以吗. 好的吗 pregunta por una cualidad: 这些苹果都是好的吗？
 
 - 好的 hǎo de · el más neutro: 好的，收到了
 - 行 xíng · oral y rápido: 行，就这样
@@ -125,11 +125,11 @@ Los cuatro aceptan; cambia el tono. Para preguntar, cada uno con 吗: 好吗, �
 
 ## 应该, 得 y 必须: deber y tener que
 
-De más suave a más fuerte: lo que conviene, lo que toca y lo que no tiene excusa.
+De más suave a más fuerte: lo que conviene, lo que toca y lo que no tiene excusa. 得 es de charla; 必须 suena a norma, también por escrito.
 
 - 应该 yīnggāi · lo que conviene: 你应该多喝水
 - 得 děi · oral, toca hacerlo: 我得走了
-- 必须 bìxū · sin excusa: 你必须来
+- 必须 bìxū · sin excusa, de norma o de ley: 你必须来
 
 ## Frases
 

@@ -21,7 +21,7 @@ Se solapan, pero cada una tiene su situación típica.
 
 ## Frases
 
-- ✅🃏 放心，我没事！ · fàngxīn wǒ méi shì · Tranquilo, estoy bien.
+- ✅🃏 放心，我没事！ · fàngxīn wǒ méi shì · Tranquilo, no me pasa nada.
 - ✅🃏 你应该多喝水。 · nǐ yīnggāi duō hē shuǐ · Deberías beber más agua.
 - ✅🃏 我有点累。 · wǒ yǒudiǎn lèi · Estoy un poco cansado.
 - ✅🃏 他怎么了？ · tā zěnme le · ¿Qué le pasa?

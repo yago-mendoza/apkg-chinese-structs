@@ -20,7 +20,7 @@
 - ✅🃏 钟 zhōng [ʈʂʊŋ˥] · reloj (de pared) · _sustantivo_ · 钟 es el reloj de pared o el de una torre; el de pulsera es 手表. · Metal 钅 en el centro 中 de la torre: la campana que da la hora. Zhōng plano, como un tañido largo.
 - ✅🃏 手表 shǒubiǎo [ʂoʊ˧˩˧ pjɑʊ˧˩˧] · reloj (de pulsera) · _sustantivo_ · Palabra a palabra: 手 «mano» + 表 «indicador». · En clase: 我没有手表。 «No tengo reloj.» · En biǎo, la a bien marcada y la o floja. · Lo que se lleva a la vista 表 en la mano 手: el reloj de pulsera.
 - ✅🃏 耳机 ěrjī [ɑɻ˧˩˧ tɕi˥] · auriculares · _sustantivo_ · Palabra a palabra: 耳 «oreja» + 机 «aparato». · La máquina 机 de la oreja 耳: los auriculares. Ěr se hunde como el auricular dentro de la oreja.
-- ✅🃏 房间 fángjiān [fɑŋ˧˥ tɕjɛn˥] · habitación · _sustantivo_ · Con un lugar, 在 + sitio + 里: 我在房间里 «estoy en la habitación». · Palabra a palabra: 房 «casa» + 间 «sala, espacio». El chino suele precisar con una segunda pieza: 洗手间 es «la sala de lavarse las manos». 空间 kōngjiān [HSK 4] es «espacio». · El hueco 间 de la casa 房: una habitación. Fáng sube como la puerta al abrirse.
+- ✅🃏 房间 fángjiān [fɑŋ˧˥ tɕjɛn˥] · habitación · _sustantivo_ · Con un lugar, 在 + sitio + 里: 我在房间里 «estoy en la habitación». · Palabra a palabra: 房 «casa» + 间 «sala, espacio». El chino suele precisar con una segunda pieza: 洗手间 es «la sala de lavarse las manos». 空间 kōngjiān [HSK 4] es «espacio». · El hueco 间 de la casa 房: una habitación. Fáng sube como la puerta al abrirse. · 间, 面 y 里 se mezclan: 间 es el espacio (房间), 面 miàn la cara o el lado (外面 «fuera»), 里 el dentro (房间里). 间 también cuenta habitaciones: 一间房.
 - ✅🃏 打电话 dǎ diànhuà [ta˧˩˧ tjɛn˥˩ xwa˥˩] · llamar por teléfono · _verbo_ · Palabra a palabra: 打 «dar, golpear» + 电话 «teléfono». A quién se llama va delante, con 给: 给我打电话 «llámame». · Golpear 打 el teléfono 电话: en los de antes se marcaba a golpe de dedo. Llamar por teléfono.
 - ✅🃏 关 guān [kwan˥] · cerrar; apagar · _verbo_ · 关门 «cerrar la puerta»; 关手机 «apagar el móvil». Es el 关 de 没关系: 关系 guānxi [HSK 3] es «relación». · Dos cuernos sobre la tranca de la puerta: cerrar. Guān plano, como una puerta que se queda cerrada.
 - ✅🃏 桌子 zhuōzi [ʈʂwɔ˥ tsɯ] · mesa · _sustantivo_ · Madera 木 alta 卓: la mesa. Zhuō plano y alto, como su tablero. · Mesa y silla van juntas: 桌子 y 椅子, las dos con 木 «madera» y el sufijo 子.
@@ -70,7 +70,7 @@ La misma sílaba: solo los separa el tono.
 
 ## Las estancias: 房, 间 y 厅
 
-房 es la estancia para vivir o hacer algo; 间, un espacio cerrado; 厅, una sala grande.
+房 es la estancia para vivir o hacer algo; 间, un espacio cerrado; 厅, una sala grande. 间 suena jiān, alto y plano: 健 y 见 son jiàn.
 
 - 房间 fángjiān · 房 + 间, para dormir
 - 洗手间 xǐshǒujiān · 洗手 «lavarse las manos» + 间

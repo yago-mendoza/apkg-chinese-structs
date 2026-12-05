@@ -63,7 +63,7 @@ Tres familias que el español junta en una sola s o ch. z c s: lengua plana tras
 
 ## 一: yī, yí o yì
 
-Suelto, contando o en un número, yī (第一, 十一). Delante de un cuarto tono, yí: 一个 yí ge. Delante de los demás tonos, yì: 一本 yì běn, 一百 yì bǎi. En números de teléfono, yāo, para no confundirlo con 七 qī.
+Suelto, contando o en un número, yī (第一, 十一). Delante de un cuarto tono, yí: 一个 yí ge. Delante de los demás tonos, yì: 一本 yì běn, 一百 yì bǎi. Por eso suenan distinto 一般 yìbān «normal» y 一半 yíbàn «la mitad», o 一万 yíwàn. En números de teléfono, yāo, para no confundirlo con 七 qī.
 
 
 ## e, i y o: cuándo no suenan como en español

@@ -23,9 +23,9 @@
 - ✅🃏 下午好 xiàwǔ hǎo [ɕja˥˩ u˧˩˧ xɑʊ˧˩˧] · buenas tardes · _expresión_ · Palabra a palabra: 下午 «tarde» (下 «después» + 午 «mediodía») + 好 «bien». · Se oye en tiendas, recepciones y al abrir una reunión. Entre amigos casi no se usa: se saluda con 你好 o con la situación. · 午 es el mediodía y 下, «después»: lo que viene tras el mediodía. 下午好, buenas tardes.
 - ✅🃏 晚上好 wǎnshang hǎo [wan˧˩˧ ʂɑŋ xɑʊ˧˩˧] · buenas noches (al llegar) · _expresión_ · Palabra a palabra: 晚上 «noche» + 好 «bien». · 晚上好 saluda al llegar por la noche; 晚安 wǎnān se dice al irse a dormir. Como «buenas noches» en español, pero son dos frases distintas. · 晚上 «la noche» + 好: buenas noches al llegar. Para irte a dormir, otra cosa: 晚安.
 - ✅🃏 好久不见 hǎojiǔ bú jiàn [xɑʊ˧˩˧ tɕjoʊ˧˩˧ pu˧˥ tɕjɛn˥˩] · ¡cuánto tiempo (sin vernos)! · _expresión_ · Palabra a palabra: 好久 «mucho tiempo» + 不见 «sin verse». Suele seguirle 最近怎么样？, como en 好久不见，最近怎么样？ «cuánto tiempo, ¿qué tal últimamente?». · 久 es una grulla de cuello largo, con una pata levantada, esperando un pez sin moverse: mucho tiempo.
-- ✅🃏 最近 zuìjìn [tsweɪ˥˩ tɕin˥˩] · últimamente, estos días · _sustantivo_ · 最 es una mano que coge 取 bajo una tapa: lo más. 近 lleva el camino 辶: lo más cercano en el tiempo, estos días. · Va delante del verbo, como marco de tiempo: 我最近很忙 «últimamente estoy liado».
+- ✅🃏 最近 zuìjìn [tsweɪ˥˩ tɕin˥˩] · últimamente, estos días · _sustantivo_ · 最 es una mano que coge 取 bajo una tapa: lo más. 近 lleva el camino 辶: lo más cercano en el tiempo, estos días. · Va delante del verbo, como marco de tiempo: 我最近很忙 «últimamente estoy liado». · 最近 es un periodo, estos días o semanas: 最近我工作很忙. Un momento concreto que acaba de pasar es 刚才, como en 你刚才说什么？ «¿qué has dicho?».
 - ✅🃏 忙 máng [mɑŋ˧˥] · ocupado, atareado · _verbo_ · 忙 es el corazón 忄 junto a 亡 «perderse»: tan liado que pierdes el corazón. Máng sube, como el estrés. · Es adjetivo: va con 很 y sin 是. 我很忙 «estoy liado»; 你忙吗？ «¿estás ocupado?».
-- ✅🃏 还 hái [xaɪ˧˥] · todavía; aún · _adverbio_ · Con otra lectura, huán, es «devolver». En 你还好吗？ es «¿sigues bien?». · Suena igual que el 孩 de 孩子 «niño», pero es otro carácter. Con 要 es «más»: 你还要水吗？ «¿quieres más agua?». · 💡 La idea de 还: algo sigue, o se suma a lo de antes. Sigue: 我还在工作 «todavía estoy trabajando». Se suma: 我还要一杯 «otro más». Ojo: 我还好 es «estoy bastante bien», no «sigo bien». · Hái sube, como algo que sigue en pie: todavía. 还 lleva el camino 辶: aún estás en camino.
+- ✅🃏 还 hái [xaɪ˧˥] · todavía; aún · _adverbio_ · Con otra lectura, huán, es «devolver». En 你还好吗？ es «¿sigues bien?». · Suena igual que el 孩 de 孩子 «niño», pero es otro carácter. Con 要 es «más»: 你还要水吗？ «¿quieres más agua?». · 💡 La idea de 还: algo sigue, o se suma a lo de antes. Sigue: 我还在工作 «todavía estoy trabajando». Se suma: 我还要一杯 «otro más». Ojo: 我还好 es «estoy bastante bien», no «sigo bien». · Hái sube, como algo que sigue en pie: todavía. 还 lleva el camino 辶: aún estás en camino. · 仍然 réngrán [HSK 3] es este mismo 还 en registro escrito: algo sigue pese al tiempo o a un cambio, 十年过去了，我们仍然是朋友.
 - ✅🃏 你好吗 nǐ hǎo ma [ni˧˩˧ xɑʊ˧˩˧ ma] · ¿cómo estás? · _expresión_ · Palabra a palabra: 你 «tú» + 好 «bien» + 吗 (pregunta): «¿tú, bien?». · Entre amigos suena escolar: mejor 最近怎么样？. · 你好 «hola» + 吗, la pregunta: «¿estás bien?». Correcto pero de libro, como «¿cómo está usted?».
 - ✅🃏 最近怎么样 zuìjìn zěnmeyàng [tsweɪ˥˩ tɕin˥˩ tsən˧˩˧ mɤ jɑŋ˥˩] · ¿qué tal últimamente? · _expresión_ · Palabra a palabra: 最近 «últimamente» + 怎么样 «¿qué tal?». · La opción más versátil para preguntar qué tal: abarca trabajo, estudios y ánimo, y suena cercana sin ser íntima. · 最近 «estos días» + 怎么样 «¿qué tal?»: el «¿qué tal te va?» que vale para todo.
 - ✅🃏 你还好吗 nǐ hái hǎo ma [ni˧˩˧ xaɪ˧˥ xɑʊ˧˩˧ ma] · ¿estás bien? · _expresión_ · Palabra a palabra: 你 «tú» + 还 «todavía» + 好 «bien» + 吗: «¿sigues bien?». · Da por hecho que algo va mal: alguien se ha caído, parece triste o ha tenido un problema. Como saludo sin motivo suena alarmado. · 还 «todavía»: «¿sigues bien?», como quien ayuda a levantarse a alguien que se ha caído.
@@ -43,9 +43,9 @@
 - ✅🃏 嗨 hāi [xaɪ˥] · ¡hola! (informal) · _interjección_ · Préstamo del inglés hi, como 哈喽 de hello: entre amigos. Entre amigos también se saluda solo con el nombre. · 口 «boca» + 海 hǎi «mar», que da el sonido: un saludo que suena a «hi». · El «hi» del inglés: hāi, alto y plano, con la mano levantada.
 - ✅🃏 周末愉快 zhōumò yúkuài [ʈʂoʊ˥ mwɔ˥˩ y˧˥ kʰwaɪ˥˩] · ¡buen fin de semana! · _expresión_ · Para despedirse el viernes, hasta la semana siguiente. · Palabra a palabra: 周末 «fin de semana» + 愉快 yúkuài [HSK 6] «alegre, agradable». Igual se dice 生日快乐 para el cumpleaños.
 - ✅🃏 开心 kāixīn [kʰaɪ˥ ɕin˥] · contento, alegre · _adjetivo_ · Lo más de diario para «estoy contento»: 我很开心. Casi como 高兴; 快乐 es más «feliz» en general y el de las felicitaciones. · 开 «abrir» + 心 «corazón»: el corazón abierto. · Abres 开 el corazón 心 como una ventana y entra el sol: contento. Al revés que 小心, el corazón encogido.
-- ✅🃏 约 yuē [ɥœ˥] · quedar, citarse (con alguien) · _verbo_ · 约 es quedar para verse: 下次再约 «ya quedamos otro día», 约朋友吃饭 «quedar con un amigo para comer». · Un hilo 纟 que ata a dos para verse: quedar es atarse a una cita. Suena como 月 «luna», pero alto y plano. · 改天再约吧 «ya quedaremos otro día»: 改天 hace de complemento de tiempo, 约 es el verbo y 再 es «más adelante», no «otra vez». El molde vale con otros cuándos: 改天再聊吧, 回头再聊吧, 有空再聊吧, 等一下再聊吧. · 约你见面 no es redundante: 约 es tomar la iniciativa de la cita y 见面, el encuentro. 约你 + plan: 约你吃饭, 约你喝咖啡, 约你看电影.
+- ✅🃏 约 yuē [ɥœ˥] · quedar, citarse (con alguien) · _verbo_ · 约 es quedar para verse: 下次再约 «ya quedamos otro día», 约朋友吃饭 «quedar con un amigo para comer». · Un hilo 纟 que ata a dos para verse: quedar es atarse a una cita. Suena como 月 «luna», pero alto y plano. · 改天再约吧 «ya quedaremos otro día»: 改天 hace de complemento de tiempo, 约 es el verbo y 再 es «más adelante», no «otra vez». El molde vale con otros cuándos: 改天再聊吧, 回头再聊吧, 有空再聊吧, 等一下再聊吧. · 约你见面 no es redundante: 约 es tomar la iniciativa de la cita y 见面, el encuentro. 约你 + plan: 约你吃饭, 约你喝咖啡, 约你看电影. · 下午 cambia de sitio y de sentido: 我约你下午见面, la cita es por la tarde; 我下午再约你, por la tarde te escribo para quedar. Con 我们 lo proponéis los dos; con 我, tomas tú la iniciativa.
 - ✅🃏 你呢 nǐ ne [ni˧˩˧ nɤ] · ¿y tú? · _expresión_ · Palabra a palabra: 你 «tú» + 呢 (partícula que devuelve la pregunta). 我很好，你呢？ «estoy bien, ¿y tú?». · 呢 devuelve la pelota: lo que te han preguntado, ahora para el otro (我很好，你呢).
-- ✅🃏 改天 gǎitiān [kaɪ˧˩˧ tʰjɛn˥] · otro día (sin fijar cuál) · _adverbio_ · 改 «cambiar» + 天 «día»: cambiar de día. Lo dejas para otro, sin decir cuál. · 改天 deja el día sin fijar; 下次 es «la próxima vez» que toque.
+- ✅🃏 改天 gǎitiān [kaɪ˧˩˧ tʰjɛn˥] · otro día (sin fijar cuál) · _adverbio_ · 改 «cambiar» + 天 «día»: cambiar de día. Lo dejas para otro, sin decir cuál. · 改天 deja el día sin fijar; 下次 es «la próxima vez» que toque. · 改天 es «cambiar de día», pero hace de cuándo, como 有空 «cuando haya tiempo» o 回头 huítóu «luego»: 改天再聊吧, 有空再聊吧. Se parece a nuestro «a la vuelta».
 - ✅🃏 约会 yuēhuì [ɥœ˥ xweɪ˥˩] · cita (de pareja); tener una cita · _verbo_ · 约 «quedar» + 会 «encuentro». Para quedar con amigos se dice 约 o 见面; 约会 suena a cita romántica. · Una cita 约 que acaba en encuentro 会: la cita de pareja.
 
 ## Saludos con 好
@@ -134,7 +134,7 @@ Los dos llevan 纟 a la izquierda; los separa la derecha.
 
 ## 约, 见 y 见面: quedar y verse
 
-约 es tomar la iniciativa de la cita; 见 y 见面, el encuentro. 见面 ya lleva su objeto: con persona, 跟…见面.
+约 es tomar la iniciativa de la cita; 见 y 见面, el encuentro. 见面 ya lleva su objeto: con persona, 跟…见面. Para quedar esta tarde basta 我们下午见吧: decirlo ya es quedar.
 
 - 约 yuē · 约你: proponer la cita
 - 见 jiàn · 见你: el encuentro, con persona detrás
@@ -195,7 +195,7 @@ Los dos llevan 纟 a la izquierda; los separa la derecha.
 - ✅🃏 我们下次再聊。 · wǒmen xiàcì zài liáo · Ya hablaremos otro día.
 - ✅🃏 下次再说吧。 · xiàcì zài shuō ba · Ya lo hablaremos la próxima vez.
 - ✅🃏 我们改天再约吧。 · wǒmen gǎitiān zài yuē ba · Ya quedaremos otro día.
-- ✅🃏 我好了。 · wǒ hǎo le · Ya estoy listo.
+- ✅🃏 我好了。 · wǒ hǎo le · Ya estoy bien.
 - ✅🃏 我们明天在健身房见。 · wǒmen míngtiān zài jiànshēnfáng jiàn · Nos vemos mañana en el gimnasio.
 - ✅🃏 改天再聊吧。 · gǎitiān zài liáo ba · Ya hablaremos otro día, sin fijar cuál.
 - ✅🃏 有空再聊吧。 · yǒu kòng zài liáo ba · Hablamos cuando tengas un rato.
@@ -203,3 +203,6 @@ Los dos llevan 纟 a la izquierda; los separa la derecha.
 - ✅🃏 我们约个时间吧。 · wǒmen yuē ge shíjiān ba · Quedemos a una hora.
 - ✅🃏 我约了朋友。 · wǒ yuē le péngyou · He quedado con un amigo.
 - ✅ 他今天晚上有约会。 · tā jīntiān wǎnshang yǒu yuēhuì · Esta noche tiene una cita.
+- ✅🃏 下次一起啊！ · xiàcì yìqǐ a · ¡La próxima, juntos!
+- ✅🃏 有空一起吃饭？ · yǒukòng yìqǐ chīfàn · ¿Comemos juntos cuando tengas un rato?
+- ✅🃏 你也喜欢喝茶啊？ · nǐ yě xǐhuan hē chá a · ¿A ti también te gusta el té?

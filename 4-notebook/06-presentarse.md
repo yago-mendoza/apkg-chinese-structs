@@ -40,7 +40,7 @@
 - ✅🃏 出生 chūshēng [ʈʂʰu˥ ʂɤŋ˥] · nacer · _verbo_ · 出 «salir» + 生 «nacer»: salir al mundo. · 出生 es salir a la vida; y lleva dos tonos altos y planos, como el golpe de gong del momento en que sales.
 - ✅🃏 属 shǔ [ʂu˧˩˧] · ser (de un signo del zodiaco) · _verbo_ · 我属马 «soy caballo»: el signo del año en que naciste. Se pregunta 你属什么？. · Llevas dentro tu animal del zodiaco: 尸 es el cuerpo que lo envuelve, y dentro se ven la cabeza cuadrada y la cola del animal.
 - ✅🃏 猜 cāi [tsʰaɪ˥] · adivinar · _verbo_ · 猜: un perro 犭 olfatea algo verde 青 escondido entre la hierba y adivina qué es. Cāi, alto y plano, como el olfato atento.
-- ✅🃏 觉得 juéde [tɕɥœ˧˥ tɤ] · creer, parecerle a uno · _verbo_ · Para dar tu opinión: 我觉得很好 «me parece bien». 你觉得怎么样？ «¿qué te parece?». · Ves 见 algo bajo una cubierta 冖 y te saltan tres chispas ⺍ en la cabeza: «¡creo que sé qué es!». Para comprobarlo das un paso 彳 al amanecer 旦 y lo tanteas con la mano 寸: después de verlo y tocarlo, dices «me parece que…». Y juéde suena a «juzgar», opinar. · 💡 Para una opinión, 觉得: 我觉得很好. 我想 es querer o tener pensado: 我想去中国. Y 怎么样 pregunta «¿qué tal?»; 你觉得怎么样？, «¿qué te parece?».
+- ✅🃏 觉得 juéde [tɕɥœ˧˥ tɤ] · creer, parecerle a uno · _verbo_ · Para dar tu opinión: 我觉得很好 «me parece bien». 你觉得怎么样？ «¿qué te parece?». · Ves 见 algo bajo una cubierta 冖 y te saltan tres chispas ⺍ en la cabeza: «¡creo que sé qué es!». Para comprobarlo das un paso 彳 al amanecer 旦 y lo tanteas con la mano 寸: después de verlo y tocarlo, dices «me parece que…». Y juéde suena a «juzgar», opinar. · 💡 Para una opinión, 觉得: 我觉得很好. 我想 es querer o tener pensado: 我想去中国. Y 怎么样 pregunta «¿qué tal?»; 你觉得怎么样？, «¿qué te parece?». · 觉得 es opinar o notar; 感到 gǎndào [HSK 2] subraya que sientes algo: 我感到很开心. Hablando, 觉得 vale para los dos: 我觉得很开心.
 - ✅🃏 王 Wáng [wɑŋ˧˥] · Wang (apellido) · _sustantivo_ · 王: tres rayas, el cielo, el hombre y la tierra, unidas por un trazo: el rey. Como apellido, Wáng sube, como quien sube al trono. · Como palabra suelta, 王 es «rey» [HSK 4]; aquí es el apellido.
 - ✅🃏 哪个 nǎge [na˧˩˧ kɤ] · cuál, qué (de varios) · _interrogativo_ · 哪 pregunta y 个 señala una cosa: «¿cuál de ellas?». Nǎ baja y sube, como el dedo que duda entre varias. · Palabra a palabra: 哪 «cuál» + 个, el clasificador. Para elegir entre varios: 哪个人？ «¿qué persona?», 哪个国家？ «¿qué país?».
 - ✅🃏 国家 guójiā [kwɔ˧˥ tɕja˥] · país · _sustantivo_ · 家: un cerdo 豕 bajo un techo 宀, la casa de siempre. 国家: el país es la casa grande de todos. · Palabra a palabra: 国 «país» + 家 «casa». Con 哪个 va la palabra entera: 你来自哪个国家？. · ¿De dónde eres? Lo normal: 你是哪国人？. Más llano: 你哪里人？. Muy educado: 请问您来自哪个国家？.
@@ -247,3 +247,6 @@ Misma sílaba, distinto tono.
 - ✅ 我可以开车，但是我不会开车。 · wǒ kěyǐ kāichē dànshì wǒ bú huì kāichē · Me dejan conducir, pero no sé conducir.
 - ✅🃏 你介绍一下她。 · nǐ jièshào yíxià tā · Preséntala (un momento).
 - ✅🃏 你再介绍一次。 · nǐ zài jièshào yí cì · Preséntala otra vez.
+- ✅🃏 你觉得中国怎么样？ · nǐ juéde Zhōngguó zěnmeyàng · ¿Qué te parece China?
+- ✅🃏 你来北京多久了？ · nǐ lái Běijīng duōjiǔ le · ¿Cuánto llevas en Pekín?
+- ✅🃏 你以后想住在中国吗？ · nǐ yǐhòu xiǎng zhù zài Zhōngguó ma · ¿Te gustaría vivir en China más adelante?
