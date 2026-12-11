@@ -6923,15 +6923,14 @@ STAGE_GAP = 40     # posiciones (las nuevas de un día, STUDY_PACE) entre un pas
 def new_card_order(entries, sentences, exercises, pending=None, met=None):
     """Posición de cada ejercicio entre las nuevas (interruptor `everyday-first`, «lo cotidiano primero»). Cada
     tarjeta lleva una puntuación (`order_scores`): lo que sirve en la charla de todos los días, lo frecuente al hablar,
-    lo básico del HSK, lo que ya se lee con hanzi conocidos y, con más peso, lo de clase (y sus notas, por
-    `source-order`); una palabra de clase muy rara pierde casi todo ese peso, pero nunca todo, así que sale después de
-    lo cotidiano y antes que algo igual de raro que no es de clase. Se ordena por puntuación en tramos de
-    `ORDER_BAND` tarjetas, cada tramo mezclado por tipo (YAGO, 2026-10-10: «el mazo siempre debe estar mezclado»;
-    `interleave_streams`): cualquier tramo trae de oír, decir, leer y lo demás, y los pasos de una entrada (leer,
-    oír, tonos, decir) salen separados `STAGE_GAP` posiciones. A su lado, lo ya visto (`met`, de `met_items`: con
-    `MET_FIRST_ORDER`, `MET_SHARE` de cada 10 nuevas, en su propio orden por puntuación). Y lo que una tarjeta enseña
-    escrito sale antes que ella (`context_first`). Con `pending` (los ids que siguen nuevos en Anki), se ordenan solo
-    esas, y los hanzi de las demás cuentan como ya conocidos."""
+    lo básico del HSK, lo que ya se lee con hanzi conocidos y, un poco, su fuente. Con ella se ordenan tres colas que se
+    reparten las posiciones: lo de clase, `order-class-share` (`class_share`), con lo muy raro de clase al final de lo
+    suyo; lo ya visto (`met`, de `met_items`: con `MET_FIRST_ORDER`, `MET_SHARE` de lo demás); y el resto, con lo
+    básico delante. Cada cola va en tramos de `order_band()` tarjetas mezclados por tipo (YAGO, 2026-10-10: «el mazo
+    siempre debe estar mezclado»; `interleave_streams`), y los pasos de una entrada (leer, oír, tonos, decir) salen
+    separados `STAGE_GAP` posiciones. Lo que una tarjeta enseña escrito sale antes que ella (`context_first`). Con
+    `pending` (los ids que siguen nuevos en Anki), se ordenan solo esas, y los hanzi de las demás cuentan como ya
+    conocidos."""
     known = set()
     if pending is not None:
         known = known_hanzi(entries, sentences, [x for x in exercises if x["id"] not in pending])
@@ -6944,7 +6943,8 @@ def new_card_order(entries, sentences, exercises, pending=None, met=None):
 
     def key(ex):
         th, n = items.get(first(ex), (99, 0))
-        return (-score[ex["id"]], first(ex) or "", STAGE.get(ex.get("type"), 1), th, n, ex["id"])
+        # A igual puntuación (lo básico empata a menudo), por el orden de los temas: saludar, presentarse, comer…
+        return (-round(score[ex["id"]], 3), th, first(ex) or "", STAGE.get(ex.get("type"), 1), n, ex["id"])
 
     # El contexto que se ve, antes que la tarjeta (lote 013): dentro de cada tramo, al mezclar; entre tramos, al final.
     pw = prompt_words_finder(entries)
@@ -6954,11 +6954,22 @@ def new_card_order(entries, sentences, exercises, pending=None, met=None):
     # clase no, porque ya lleva su peso.
     met_ids = {ex["id"] for ex in exercises if MET_FIRST_ORDER and met and not class_date(ex, eby, sby)
                and ex.get("targets") and all(t in met for t in ex["targets"])}
-    order = order_bands([ex for ex in exercises if ex["id"] not in met_ids], key, needs)
+    # Tres colas, cada una por puntuación: lo de clase, `order-class-share` de las posiciones (YAGO: lo de clase, con
+    # más peso; lo raro de clase, al final de la suya); lo ya visto, `MET_SHARE` del resto; y lo demás, donde lo básico
+    # de cada día sale delante.
+    class_ids = {ex["id"] for ex in exercises if ex["id"] not in met_ids and class_date(ex, eby, sby)}
+    order = order_bands([ex for ex in exercises if ex["id"] not in met_ids | class_ids], key, needs)
+    merged = False
     if met_ids:
         order = class_queues([order], [order_bands([ex for ex in exercises if ex["id"] in met_ids], key, needs)],
                              share=1 - MET_SHARE)
-        # Al juntar las dos colas pueden juntarse tarjetas de un mismo tipo: otra mezcla, tramo a tramo, respetando
+        merged = True
+    if class_ids:
+        order = class_queues([order_bands([ex for ex in exercises if ex["id"] in class_ids], key, needs)], [order],
+                             share=class_share())
+        merged = True
+    if merged:
+        # Al juntar las colas pueden juntarse tarjetas de un mismo tipo: otra mezcla, tramo a tramo, respetando
         # dentro de cada tipo el orden de las colas.
         at, xby = {x: n for n, x in enumerate(order)}, {ex["id"]: ex for ex in exercises}
         band = order_band()
@@ -6966,6 +6977,11 @@ def new_card_order(entries, sentences, exercises, pending=None, met=None):
                  for x in interleave_streams([xby[y] for y in order[i:i + band]], lambda ex: at[ex["id"]], needs=needs)]
     order = context_first(order, {ex["id"]: ex for ex in exercises}, needs)
     return {ex_id: pos for pos, ex_id in enumerate(order)}
+
+
+def class_share():
+    """La parte de las posiciones de las nuevas que va a lo de clase (`order-class-share`), mientras quede."""
+    return float(setting("order-class-share", 0.45))
 
 
 def order_band():
@@ -6998,6 +7014,7 @@ FREQ_FILE = ROOT / "sources" / "wordfreq" / "zh-zipf.tsv"
 FREQ_RARE, FREQ_COMMON = 2.5, 5.5     # Zipf: por debajo, rara (0); por encima, de todos los días (1)
 # Lo que no está en FREQ_FILE (entró después de generarlo): la mediana de su nivel del HSK en la lista (None, fuera).
 FREQ_BY_LEVEL = {1: 5.0, 2: 4.8, 3: 4.8, 4: 4.4, 5: 4.4, 6: 4.2, 7: 3.8, None: 3.5}
+EVERYDAY_MAX = 2.0      # lo cotidiano puede pasar de 1: el núcleo del día (comer, dormir, moverse…) y las fórmulas
 CLASS_AGE_DAYS = 60   # en tantos días tras la clase más reciente, lo de una clase pierde toda su `order-class-recency`
 _ORDER_DATA = {}
 
@@ -7012,11 +7029,11 @@ def setting(sid, default=None):
 
 def order_weights():
     """Los pesos del orden de las nuevas, de settings/pipeline.json."""
-    return {"everyday": float(setting("order-weight-everyday", 1.0)),
+    return {"everyday": float(setting("order-weight-everyday", 2.0)),
             "frequency": float(setting("order-weight-frequency", 1.0)),
-            "hsk": float(setting("order-weight-hsk", 1.0)),
+            "hsk": float(setting("order-weight-hsk", 2.0)),
             "hanzi": float(setting("order-weight-hanzi", 0.5)),
-            "source": float(setting("order-weight-source", 0.4)),
+            "source": float(setting("order-weight-source", 0.05)),
             "odd_keep": float(setting("order-odd-class-keep", 0.25)),
             "odd_below": float(setting("order-odd-below", 0.5)),
             "common_above": float(setting("order-common-above", 0.65)),
@@ -7081,20 +7098,51 @@ def item_signals(item_id, eby, sby, levels, known=frozenset()):
         daily = max(daily, fn.get(it.get("kind"), 0), fn.get(pos_of(it) or "", 0))
     mods = use_modalities(it)
     daily *= (table.get("uses") or {}).get("say" if "say" in mods else "hear" if "hear" in mods else "read", 1.0)
+    # Lo que entró como «lo básico de cada día» (el HSK 1 de la vida diaria que propuso el agente en el lote 022, las
+    # funciones de conversación y los verbos del 023, lo básico por temas del 024) lleva al menos su valor (`basics`:
+    # cada regla dice el número del lote y, si hace falta, el origen o la clase: `formula`, las funciones).
+    src, basic_item = it.get("source") or {}, False
+    for rule in table.get("basics") or []:
+        if (str(src.get("batch") or "")[:3] == rule.get("batch") and rule.get("origin") in (None, src.get("origin"))
+                and rule.get("kind") in (None, it.get("kind"))):
+            daily, basic_item = max(daily, float(rule.get("value", 0.0))), True
+    # Y las palabras de la rutina que viven en otro tema (洗澡 en «Cosas y actividades»): `core_words`.
+    if (it.get("hanzi") or "") in (table.get("core_words") or {}):
+        daily, basic_item = max(daily, float(table["core_words"][it["hanzi"]])), True
+    floor = table.get("spoken_floor") or {}
+
+    def spoken(z, lv):
+        # wordfreq cuenta sobre todo texto escrito: lo de los niveles básicos nunca baja de su suelo (`spoken_floor`).
+        return max(max(0.0, min(1.0, (z - FREQ_RARE) / (FREQ_COMMON - FREQ_RARE))), floor.get(str(lv), 0.0))
+
     if is_sentence:
+        # Una frase, por la media de sus palabras: un nombre propio raro (马德里) no hunde una fórmula de cada día.
         words = [eby[g["ref"]] for g in it.get("segments", []) if g.get("ref") in eby
                  and eby[g["ref"]].get("kind") in ("word", "expression")]
-        zs = [word_zipf(w.get("hanzi"), level_of(w["id"], eby, sby, levels)) for w in words]
-        z = min(zs) if zs else word_zipf(sentence_text(it), level)
+        pairs = [(word_zipf(w.get("hanzi"), lv), lv) for w in words for lv in [level_of(w["id"], eby, sby, levels)]]
+        z = min(p[0] for p in pairs) if pairs else word_zipf(sentence_text(it), level)
+        freq = sum(spoken(*p) for p in pairs) / len(pairs) if pairs else spoken(z, level)
         text = sentence_text(it)
     elif it.get("kind") in ("word", "expression", "character", "component"):
         z, text = word_zipf(it.get("hanzi"), level), it.get("hanzi") or ""
+        freq = spoken(z, level)
     else:                                        # estructuras, grupos, pronunciación: por su nivel
         z, text = FREQ_BY_LEVEL.get(level, FREQ_BY_LEVEL[None]), ""
+        freq = spoken(z, level)
+        pairs = []
+    curve = table.get("hsk") or {}
+    basic = lambda lv: float(curve.get(str(lv) if lv else "none", (7 - lv) / 6 if lv else 0.5))
+    # Una frase, por la media de sus palabras también aquí: 别客气 no es de HSK 5 porque 客气 lo sea.
+    hsk = sum(basic(p[1]) for p in pairs) / len(pairs) if is_sentence and pairs else basic(level)
+    if basic_item:
+        # Lo elegido como básico no se hunde porque wordfreq o la lista del HSK lo pongan alto (头疼, de HSK 6, en
+        # 我头疼): su frecuencia y su nivel cuentan al menos `basics_floor`.
+        floor_b = float(table.get("basics_floor", 0.0))
+        freq, hsk = max(freq, floor_b), max(hsk, floor_b)
     chars = set(HAN_CHARS.findall(text))
-    return {"everyday": max(0.0, min(1.0, daily)),
-            "frequency": max(0.0, min(1.0, (z - FREQ_RARE) / (FREQ_COMMON - FREQ_RARE))),
-            "hsk": (7 - level) / 6 if level else 0.5,
+    return {"everyday": max(0.0, min(EVERYDAY_MAX, daily)),
+            "frequency": freq,
+            "hsk": hsk,
             "hanzi": len(chars & known) / len(chars) if chars and known else 0.0,
             "zipf": z, "level": level}
 
