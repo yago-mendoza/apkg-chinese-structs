@@ -1622,7 +1622,7 @@
    "default": true,
    "value": true,
    "promptFragment": {
-    "true": "Cada estructura, grupo o matiz nuevo se cuelga de una lección de 3-data/lessons.yaml o abre una nueva en la unidad y el apartado de su tipo; primero se amplía, luego se crea. Una explicación que relaciona tres palabras o más, o un mecanismo (también la que pega de otro asistente, tomada como consulta y comprobada), es lección; una pareja suelta es grupo con su matiz y su tarjeta. La lección nombra en `cards` las tarjetas que la practican, para que su reverso lleve la pastilla «Lección».",
+    "true": "Cada estructura, grupo o matiz nuevo se cuelga de una lección de 3-data/lessons.yaml o abre una nueva en la unidad y el apartado de su tipo; primero se amplía, luego se crea. Es lección lo que tiene matiz, estructura o choque con el español (también la explicación que pega de otro asistente, tomada como consulta y comprobada); cada grupo de cosas parecidas o que chocan lo cubre exactamente una lección. Lo que se aprende repitiendo, y lo que las tarjetas ya enseñan, se queda en tarjetas; una pareja sin más matiz que su diferencia es grupo con su matiz y su tarjeta. La lección nombra en `cards` las tarjetas que la practican, para que su reverso lleve la pastilla «Lección».",
     "false": "Las lecciones no se tocan en el lote."
    },
    "enforcedBy": "`load_lessons`, `validate_lessons`, `lesson_book`, `export_lessons` (exportación: `lessons`, `lessonIndex`, `counts.lessons`); `card_lesson` (`cards`, `lesson_match`)",
@@ -1634,19 +1634,37 @@
    "id": "lesson-prose",
    "group": "lessons",
    "title": "Lecciones en prosa",
-   "explain": "Cada lección se cuenta en prosa, en tres a seis párrafos que se leen seguidos, con los ejemplos del mazo dentro de las frases; nada de un punto por línea ni etiquetas al principio de párrafo.",
+   "explain": "La forma antigua de las lecciones: tres a seis párrafos que se leen seguidos, con los ejemplos del mazo dentro de las frases. Apagado: lo nuevo y lo reescrito sigue «Cada lección, desde una pregunta», y las lecciones que aún están en prosa conservan su cuerpo hasta migrarlas.",
+   "type": "toggle",
+   "default": false,
+   "value": false,
+   "promptFragment": {
+    "true": "El cuerpo de una lección son tres a seis párrafos de prosa clara y algo literaria, en `es` y `en` con los mismos párrafos: la idea primero, el porqué que tropieza a un hispanohablante y los casos como consecuencia, con los ejemplos tejidos en las frases. El hanzi lleva su pinyin justo detrás, con tantas sílabas como caracteres (国家 (guójiā)), y la glosa entre «» («…» en `en` entre comillas dobles). Sin rayas, flechas, «X, no Y» ni etiquetas tipo «La idea:».",
+    "false": "No se escribe prosa nueva: una lección nueva o reescrita sigue `lesson-question`. Una lección que aún está en prosa (`body`) se puede corregir en su sitio; si se toca a fondo, se reescribe entera con su pregunta y pierde `body`."
+   },
+   "enforcedBy": "`lesson_text_problems` (`LESSON_STYLE`), en las lecciones sin `question`; en la web, `glossed` y `pinyinAfter` pintan el pinyin por tono",
+   "deterministic": false,
+   "step": "8b",
+   "rule": "design «Lecciones» (las que aún están en prosa)",
+   "answer": "YAGO, 2026-12-05: «si las explicaciones pudieran ser un poco más literarias en vez de ir al grano frase por frase, sería mejor… habrá que reescribirlas todas»; sustituida el 2026-12-11 por `lesson-question` (docs/decisions.md)"
+  },
+  {
+   "id": "lesson-question",
+   "group": "lessons",
+   "title": "Cada lección, desde una pregunta",
+   "explain": "Cada lección parte de una pregunta concreta y da un modelo mental: primero lo que comparten, luego las diferencias, al final la trampa. Explicación, ejemplos, entradas y pinyin, cada cosa en su línea.",
    "type": "toggle",
    "default": true,
    "value": true,
    "promptFragment": {
-    "true": "El cuerpo de una lección son tres a seis párrafos de prosa clara y algo literaria, en `es` y `en` con los mismos párrafos: la idea primero, el porqué que tropieza a un hispanohablante y los casos como consecuencia, con los ejemplos tejidos en las frases. El hanzi lleva su pinyin justo detrás, con tantas sílabas como caracteres (国家 (guójiā)), y la glosa entre «» («…» en `en` entre comillas dobles). Sin rayas, flechas, «X, no Y» ni etiquetas tipo «La idea:».",
-    "false": "Cuerpo libre."
+    "true": "Una lección nueva o reescrita lleva `question` (una pregunta concreta que le da identidad: «¿A o B?», «¿por qué…?», «¿cómo…?», «¿qué se dice cuando…?», nunca genérica), `model` (el modelo mental, lo que comparten, de una a tres líneas), `parts` (de dos a seis diferencias o usos, cada una con `head` corto, `text` de una a tres líneas sin ejemplos dentro y `show`, las frases y entradas del mazo que la ilustran, también en `examples` o `entries`), `trap` (la trampa clásica, una o dos líneas) y, si hace falta, `more` (una línea que abre a otra idea u otra lección); sin `body`. Una lección, una cosa; concreta, y general solo en `more`. Solo es lección lo que tiene matiz, estructura o choque con el español; lo que se aprende repitiendo y lo que ya enseñan las tarjetas, no. Cada grupo de cosas parecidas o que chocan, en exactamente una lección. Cada matiz, comprobado en diccionarios o gramáticas de confianza, y `source` dice dónde.",
+    "false": "Las lecciones se escriben en prosa (`lesson-prose`)."
    },
-   "enforcedBy": "`lesson_text_problems` (`LESSON_STYLE`); en la web, `glossed` y `pinyinAfter` pintan el pinyin por tono",
+   "enforcedBy": "`validate_lessons` (`lesson_v2_problems`: idiomas, de dos a seis partes, filas que existen y están en la lección, sin `body`; avisos de líneas y de trampa), `lesson_v2_export`, `lesson_panel` (la pregunta en el panel); el resto, criterio; en la web, el cuaderno dibuja la pregunta, el modelo, las partes con sus filas y la trampa",
    "deterministic": false,
    "step": "8b",
    "rule": "design «Lecciones»",
-   "answer": "YAGO, 2026-12-05: «si las explicaciones pudieran ser un poco más literarias en vez de ir al grano frase por frase, sería mejor… habrá que reescribirlas todas»"
+   "answer": "Decidido con YAGO el 2026-12-11: sus doce reglas de una lección (docs/decisions.md)"
   },
   {
    "id": "lesson-practice",
@@ -1691,7 +1709,7 @@
    "default": true,
    "value": true,
    "promptFragment": {
-    "true": "Cada lección va en la estantería de su tipo: sonidos y pinyin; palabras por dentro; no confundir (oído, vista, sentido); cómo se arma la frase; el tiempo de la acción; construcciones; palabras sin traducción (还, 就, 才, 都…, contadas por la relación que dicen); una palabra, muchos usos (好, 点, 上…); grupos y series; rarezas del chino (una palabra española, varias chinas; falsos amigos; lo que el chino no pone); uso real; escenas (un guion por situación). Lo que relaciona tres palabras o más, o un mecanismo, es lección; una pareja suelta es tarjeta de contraste y «No confundir».",
+    "true": "Cada lección va en la estantería de su tipo: sonidos y pinyin; palabras por dentro; no confundir (oído, vista, sentido); cómo se arma la frase; el tiempo de la acción; construcciones; palabras sin traducción (还, 就, 才, 都…, contadas por la relación que dicen); una palabra, muchos usos (好, 点, 上…); grupos y series; rarezas del chino (una palabra española, varias chinas; falsos amigos; lo que el chino no pone); uso real; escenas (un guion por situación). Una lección amplia puede ser un mapa cruzado, y de ella cuelgan lecciones cortas para las parejas con matiz; una pareja sin más matiz que su diferencia es tarjeta de contraste y «No confundir».",
     "false": "Unidades por tema gramatical, en el orden del libro."
    },
    "enforcedBy": "`load_lessons` (`bands`), `lesson_book`, `export_lessons`; en la web, `showShelves`",
@@ -1704,7 +1722,7 @@
    "id": "lesson-panel",
    "group": "lessons",
    "title": "Panel «Lección» en el reverso",
-   "explain": "Una tarjeta que comparte algo con una lección lleva su título, su idea y el enlace a la lección entera en la web.",
+   "explain": "Una tarjeta que comparte algo con una lección lleva su título, su pregunta (o su idea, si la lección aún está en prosa) y el enlace a la lección entera en la web.",
    "type": "toggle",
    "default": true,
    "value": true,

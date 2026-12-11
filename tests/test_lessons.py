@@ -156,6 +156,134 @@ class Export(LessonsCase):
         self.assertTrue(block["lessons"][1]["levelEstimated"])
 
 
+def v2(les):
+    """La lección `les` reescrita en v2 (2026-12-11): pregunta, modelo, partes y trampa, sin `body`."""
+    les = dict(les)
+    del les["body"]
+    les.update({
+        "question": bi("¿Por qué 他很高 no lleva verbo?", "Why does 他很高 have no verb?"),
+        "model": bi(["Un adjetivo ya dice «ser así»."], ["An adjective already says \"to be so\"."]),
+        "parts": [{"head": bi("很 + adjetivo", "很 + adjective"), "text": bi(["很 apenas pesa."], ["很 barely weighs."]),
+                   "show": ["s.ta-hen-gao", "w.hen"]},
+                  {"head": bi("El adjetivo solo", "The bare adjective"), "text": bi(["Solo, compara."], ["Alone, it compares."]),
+                   "show": ["w.gao"]}],
+        "trap": bi(["是 delante del adjetivo sobra."], ["是 before the adjective is one word too many."]),
+        "more": bi("Lo mismo pasa con los verbos de estado.", "The same goes for state verbs.")})
+    return les
+
+
+class LessonsV2(LessonsCase):
+    def setUp(self):
+        super().setUp()
+        self.data["lessons"][0] = v2(self.data["lessons"][0])
+
+    def v2_errors(self):
+        errors, warnings = self.validate()
+        return [e for e in errors if "l.adjective-is-verb" in e], [w for w in warnings if "l.adjective-is-verb" in w]
+
+    def test_clean_v2_lesson_has_no_errors(self):
+        errors, warnings = self.v2_errors()
+        self.assertEqual(errors, [])
+        self.assertFalse(any("trap" in w or "líneas" in w for w in warnings))
+
+    def test_v2_does_not_take_a_body(self):
+        self.data["lessons"][0]["body"] = bi(["Prosa."], ["Prose."])
+        errors, _ = self.v2_errors()
+        self.assertTrue(any("no lleva `body`" in e for e in errors))
+
+    def test_parts_between_two_and_six(self):
+        les = self.data["lessons"][0]
+        les["parts"] = les["parts"][:1]
+        self.assertTrue(any("de 2 a 6 partes" in e for e in self.v2_errors()[0]))
+        les["parts"] = [copy.deepcopy(les["parts"][0]) for _ in range(7)]
+        self.assertTrue(any("de 2 a 6 partes" in e for e in self.v2_errors()[0]))
+
+    def test_every_text_needs_both_languages(self):
+        les = self.data["lessons"][0]
+        les["question"]["en"] = ""
+        les["model"]["es"] = []
+        del les["parts"][1]["head"]["en"]
+        les["parts"][0]["text"]["en"] = []
+        errors, _ = self.v2_errors()
+        for where in ("question", "model", "parts[2] head", "parts[1] text"):
+            self.assertTrue(any(f"l.adjective-is-verb {where}" in e and "falta el texto" in e for e in errors), where)
+
+    def test_part_needs_head_text_and_show(self):
+        self.data["lessons"][0]["parts"][1]["show"] = []
+        self.assertTrue(any("falta `show`" in e for e in self.v2_errors()[0]))
+
+    def test_show_ids_exist_and_are_in_the_lesson(self):
+        les = self.data["lessons"][0]
+        les["parts"][0]["show"] = ["s.no-existe", "s.ta-shi-mao", "w.no-existe", "w.mao"]
+        errors, _ = self.v2_errors()
+        self.assertTrue(any("la frase s.no-existe no existe" in e for e in errors))
+        self.assertTrue(any("s.ta-shi-mao no está en `examples`" in e for e in errors))
+        self.assertTrue(any("la entrada w.no-existe no existe" in e for e in errors))
+        self.assertTrue(any("w.mao no está en `key` ni en `entries`" in e for e in errors))
+
+    def test_key_entry_counts_as_in_the_lesson(self):
+        self.assertIn("w.hen", self.data["lessons"][0]["key"])
+        self.assertNotIn("w.hen", self.data["lessons"][0]["entries"])
+        self.assertEqual(self.v2_errors()[0], [])
+
+    def test_missing_trap_is_only_a_warning(self):
+        del self.data["lessons"][0]["trap"]
+        errors, warnings = self.v2_errors()
+        self.assertEqual(errors, [])
+        self.assertTrue(any("sin `trap`" in w for w in warnings))
+
+    def test_too_many_lines_and_style_are_warnings(self):
+        les = self.data["lessons"][0]
+        les["model"] = bi(["a", "b", "c", "d"], ["a", "b", "c", "d"])
+        les["trap"]["es"] = ["Va así → siempre."]
+        errors, warnings = self.v2_errors()
+        self.assertEqual(errors, [])
+        self.assertTrue(any("model (es): 4 líneas" in w for w in warnings))
+        self.assertTrue(any("flecha" in w for w in warnings))
+
+    def test_export_carries_v2_fields_and_no_body(self):
+        block, index = anki.export_lessons(ENTRIES, SENTENCES, EXERCISES)
+        les = {r["id"]: r for r in block["lessons"]}
+        new, old = les["l.adjective-is-verb"], les["l.shi"]
+        self.assertEqual(new["question"]["es"], "¿Por qué 他很高 no lleva verbo?")
+        self.assertEqual(new["model"]["en"], ["An adjective already says \"to be so\"."])
+        self.assertEqual(new["parts"][0], {"head": bi("很 + adjetivo", "很 + adjective"),
+                                           "text": bi(["很 apenas pesa."], ["很 barely weighs."]),
+                                           "show": ["s.ta-hen-gao", "w.hen"]})
+        self.assertEqual(new["trap"]["es"], ["是 delante del adjetivo sobra."])
+        self.assertEqual(new["more"]["en"], "The same goes for state verbs.")
+        self.assertEqual(new["body"], {})
+        # Lo demás sigue igual: lo calculado, la relación con las tarjetas y el índice.
+        self.assertEqual(new["conceptCards"], ["x.calque.hen-adj", "x.nuance.hen"])
+        self.assertEqual(index["s.ta-hen-gao"], ["l.adjective-is-verb"])
+        # Una lección aún en prosa: su cuerpo, sin campos v2.
+        self.assertEqual(old["body"]["es"], ["是 iguala dos cosas."])
+        for field in ("question", "model", "parts", "trap", "more"):
+            self.assertNotIn(field, old)
+
+    def test_export_without_trap_or_more_gives_null(self):
+        del self.data["lessons"][0]["trap"]
+        del self.data["lessons"][0]["more"]
+        block, _ = anki.export_lessons(ENTRIES, SENTENCES, EXERCISES)
+        new = next(r for r in block["lessons"] if r["id"] == "l.adjective-is-verb")
+        self.assertIsNone(new["trap"])
+        self.assertIsNone(new["more"])
+
+    def test_panel_line_is_the_question(self):
+        eby, sby = {e["id"]: e for e in ENTRIES}, {s["id"]: s for s in SENTENCES}
+        ex = next(x for x in EXERCISES if x["id"] == "x.read.hen")
+        panel = anki.lesson_panel(ex, eby, sby)
+        self.assertIn("¿Por qué 他很高 no lleva verbo?", panel)
+        self.assertNotIn("Un adjetivo ya dice", panel)
+        self.assertIn("Why does 他很高 have no verb?", anki.lesson_panel(ex, eby, sby, "en"))
+
+    def test_panel_line_without_question_is_the_one_line(self):
+        self.data["lessons"][0] = copy.deepcopy(LESSONS["lessons"][0])
+        eby, sby = {e["id"]: e for e in ENTRIES}, {s["id"]: s for s in SENTENCES}
+        ex = next(x for x in EXERCISES if x["id"] == "x.read.hen")
+        self.assertIn("Un adjetivo ya dice «ser así».", anki.lesson_panel(ex, eby, sby))
+
+
 class Provenance(unittest.TestCase):
     def test_comment_without_by_or_aim_is_an_error(self):
         entries = copy.deepcopy(ENTRIES)

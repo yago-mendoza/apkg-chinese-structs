@@ -1367,6 +1367,10 @@ NOTEBOOK_LINKS = True
 LESSON_MATCH = {"named": 6, "structure": 5, "group": 4, "key": 3, "example": 2, "entry": 1}
 LESSON_PRACTICE_MIN = LESSON_MATCH["example"]   # desde aquí, una tarjeta especial practica la lección
 LESSONS_FLAT_MAX = 10       # más lecciones sin apartados en una unidad: se parte (`lessons-balance`)
+# Lecciones v2 (interruptor `lesson-question`, 2026-12-11): una lección con `question` parte de una pregunta concreta y
+# se escribe como modelo, partes y trampa, sin `body`. Cuántas partes y cuántas líneas lleva cada bloque.
+LESSON_PARTS = (2, 6)
+LESSON_LINES = {"model": (1, 3), "text": (1, 3), "trap": (1, 2)}
 LESSON_STYLE = [   # (patrón, qué evitar): avisos de estilo en los textos de las lecciones
     (re.compile(r"[—–]"), "una raya (— o –); usar coma, dos puntos o punto"),
     (re.compile(r"→|←|->|<-|=>"), "una flecha; decirlo con palabras"),
@@ -1466,12 +1470,15 @@ def card_lesson(ex, eby, sby=None):
 
 
 def lesson_panel(ex, eby, sby, lang="es"):
-    """«Lección»: el título y la idea de la lección de la tarjeta, con el enlace a la lección entera en la web."""
+    """«Lección»: el título y la pregunta (o, sin ella, la idea) de la lección de la tarjeta, con el enlace a la
+    lección entera en la web."""
     les = card_lesson(ex, eby, sby)
     if not les:
         return ""
     title = (les.get("title") or {}).get(lang) or (les.get("title") or {}).get("es") or ""
-    line = (les.get("one_line") or {}).get(lang) or (les.get("one_line") or {}).get("es") or ""
+    # Una lección v2 se presenta por su pregunta; las demás, por su idea en una línea.
+    head = les.get("question") or les.get("one_line") or {}
+    line = head.get(lang) or head.get("es") or ""
     url = LESSON_URL + urllib.parse.quote(les["id"], safe=".-")
     return (f'<h4><a href="{esc(url)}">Lección · {esc(title)}</a></h4><p>{esc(line)}</p>'
             f'<p class="note-more"><a href="{esc(url)}">Ver la lección</a></p>')
@@ -1677,16 +1684,18 @@ def lesson_book(data, entries, sentences, exercises):
             elif hit & concept:
                 training.add(x["id"])
         level, estimated, why = lv[les["id"]]
-        out.append({"id": les["id"], "unit": les.get("unit"), "section": les.get("section"),
-                    "position": les.get("order"), "order": book[les["id"]], "after": les.get("after") or [],
-                    "title": les.get("title") or {}, "oneLine": les.get("one_line") or {},
-                    "body": les.get("body") or {},
-                    "level": level, "levelEstimated": estimated, "levelWhy": why,
-                    "key": les.get("key") or [], "examples": les.get("examples") or [],
-                    "entries": list(dict.fromkeys((les.get("key") or []) + (les.get("entries") or []))),
-                    "structures": les.get("structures") or [], "groups": les.get("groups") or [],
-                    "theory": les.get("theory") or [],
-                    "cardsTraining": len(training), "conceptCards": [i for *_, i in sorted(special)]})
+        row = {"id": les["id"], "unit": les.get("unit"), "section": les.get("section"),
+               "position": les.get("order"), "order": book[les["id"]], "after": les.get("after") or [],
+               "title": les.get("title") or {}, "oneLine": les.get("one_line") or {},
+               "body": {} if les.get("question") else les.get("body") or {},
+               "level": level, "levelEstimated": estimated, "levelWhy": why,
+               "key": les.get("key") or [], "examples": les.get("examples") or [],
+               "entries": list(dict.fromkeys((les.get("key") or []) + (les.get("entries") or []))),
+               "structures": les.get("structures") or [], "groups": les.get("groups") or [],
+               "theory": les.get("theory") or [],
+               "cardsTraining": len(training), "conceptCards": [i for *_, i in sorted(special)]}
+        row.update(lesson_v2_export(les))
+        out.append(row)
     out.sort(key=lambda r: r["order"])
     out_units = []
     for u in data["units"]:
@@ -1713,6 +1722,20 @@ def lesson_book(data, entries, sentences, exercises):
     for x_id, ls in links.items():   # una tarjeta especial: primero la lección con la que más comparte
         index[x_id] = sorted(ls, key=lambda lid: (-ls[lid], book[lid]))
     return out_units, out, index
+
+
+def lesson_v2_export(les):
+    """Los campos de una lección v2 (`lesson-question`): la pregunta, el modelo, las partes, la trampa y la puerta
+    final; {} si la lección aún está en prosa."""
+    if not les.get("question"):
+        return {}
+    lines = lambda v: {lang: list((v or {}).get(lang) or []) for lang in LESSON_LANGS}
+    pair = lambda v: {lang: (v or {}).get(lang) or "" for lang in LESSON_LANGS}
+    return {"question": pair(les["question"]), "model": lines(les.get("model")),
+            "parts": [{"head": pair(p.get("head")), "text": lines(p.get("text")), "show": list(p.get("show") or [])}
+                      for p in les.get("parts") or []],
+            "trap": lines(les["trap"]) if les.get("trap") else None,
+            "more": pair(les["more"]) if les.get("more") else None}
 
 
 def export_lessons(entries, sentences, exercises):
@@ -1788,9 +1811,68 @@ def lessons_balance(data, book):
     return warnings
 
 
+def lesson_v2_problems(where, les, eby, sby):
+    """(errores, avisos) de una lección v2 (`lesson-question`): pregunta, modelo y partes en `es` y `en`, entre
+    LESSON_PARTS partes con su cabeza, sus líneas y sus filas; cada fila (`show`) existe y está ya en la lección (una
+    frase, en `examples`; una entrada, en `key` o `entries`), para que la relación con las tarjetas siga igual; sin
+    `body`. La trampa puede faltar, con aviso; el número de líneas de cada bloque, también aviso."""
+    errors, warnings = [], []
+
+    def text(label, value, span=None):
+        e, w = lesson_text_problems(f"{where} {label}", value)
+        errors.extend(e)
+        warnings.extend(w)
+        if span and not e:
+            lo, hi = span
+            for lang in LESSON_LANGS:
+                got = value[lang]
+                n = len(got) if isinstance(got, list) else 1
+                if not isinstance(got, list):
+                    errors.append(f"{where} {label}: `{lang}` va como lista de líneas")
+                elif not lo <= n <= hi:
+                    warnings.append(f"{where} {label} ({lang}): {n} líneas; van de {lo} a {hi}")
+
+    if les.get("body"):
+        errors.append(f"{where}: una lección con `question` no lleva `body` (sus partes lo sustituyen)")
+    text("question", les.get("question"))
+    text("model", les.get("model"), LESSON_LINES["model"])
+    parts = les.get("parts") or []
+    lo, hi = LESSON_PARTS
+    if not isinstance(parts, list) or not lo <= len(parts) <= hi:
+        errors.append(f"{where}: una lección con `question` lleva de {lo} a {hi} partes (`parts`)")
+        parts = parts if isinstance(parts, list) else []
+    examples = set(les.get("examples") or [])
+    entries = set(les.get("key") or []) | set(les.get("entries") or [])
+    for n, part in enumerate(parts, 1):
+        part = part if isinstance(part, dict) else {}
+        text(f"parts[{n}] head", part.get("head"))
+        text(f"parts[{n}] text", part.get("text"), LESSON_LINES["text"])
+        show = part.get("show") or []
+        if not show:
+            errors.append(f"{where} parts[{n}]: falta `show` (las filas que enseña)")
+        for i in show:
+            if str(i).startswith("s."):
+                if i not in sby:
+                    errors.append(f"{where} parts[{n}]: la frase {i} no existe")
+                elif i not in examples:
+                    errors.append(f"{where} parts[{n}]: la frase {i} no está en `examples`")
+            elif i not in eby:
+                errors.append(f"{where} parts[{n}]: la entrada {i} no existe")
+            elif i not in entries:
+                errors.append(f"{where} parts[{n}]: la entrada {i} no está en `key` ni en `entries`")
+    if les.get("trap"):
+        text("trap", les["trap"], LESSON_LINES["trap"])
+    else:
+        warnings.append(f"{where}: sin `trap`; solo si de verdad no hay trampa clásica")
+    if les.get("more"):
+        text("more", les["more"])
+    return errors, warnings
+
+
 def validate_lessons(data, entries, sentences, exercises):
     """(errores, avisos) de 3-data/lessons.yaml. Errores: un id que no existe, ids o posiciones repetidos, una
-    lección sin clave o con menos de dos ejemplos y entradas, un texto sin `es` o `en`. Avisos: el estilo, un nivel
+    lección sin clave o con menos de dos ejemplos y entradas, un texto sin `es` o `en`, una lección v2 mal formada
+    (`lesson_v2_problems`). Avisos: el estilo, un nivel
     forzado sin motivo, el equilibrio (`lessons-balance`) y una lección sin ninguna tarjeta especial que la practique
     (`lesson-practice`)."""
     errors, warnings = [], []
@@ -1842,8 +1924,15 @@ def validate_lessons(data, entries, sentences, exercises):
                           f"{positions[(les.get('unit'), les['order'])]}")
         else:
             positions[(les.get("unit"), les["order"])] = lid
-        for field in ("title", "one_line", "body"):
-            text(f"{where} {field}", les.get(field))
+        if les.get("question") is not None:
+            for field in ("title", "one_line"):
+                text(f"{where} {field}", les.get(field))
+            e, w = lesson_v2_problems(where, les, eby, sby)
+            errors.extend(e)
+            warnings.extend(w)
+        else:
+            for field in ("title", "one_line", "body"):
+                text(f"{where} {field}", les.get(field))
         if not les.get("key"):
             errors.append(f"{where}: falta `key` (las entradas que fijan su nivel)")
         for i in (les.get("key") or []) + (les.get("entries") or []):
