@@ -91,14 +91,13 @@ Tres formas de ayudar; al hablar, la corriente es 帮. 帮忙 es tan básico com
 - 帮忙 bāngmáng · sin decir a quién: no lleva nada detrás
 - 帮助 bāngzhù · también es nombre, y más formal: 谢谢你的帮助
 
-## 会, 能, 可以 y 得: poder y tener que
+## 会, 能 y 可以: poder
 
-El español dice «poder» para los tres primeros; el chino separa saber, ser capaz y tener permiso. 得 es «tener que».
+El español dice «poder» para los tres; el chino separa saber, ser capaz y tener permiso. La obligación (得, 应该, 必须) es otro grupo.
 
 - 会 huì · porque lo aprendiste: 我会说中文
 - 能 néng · por capacidad, o porque la situación lo permite: 你能说中文吗？
 - 可以 kěyǐ · tener permiso, estar bien: 可以坐这里吗？
-- 得 děi · obligación: 我得走了
 
 ## Respuestas hechas: a qué responde cada una
 
