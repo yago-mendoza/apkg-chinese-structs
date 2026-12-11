@@ -19,6 +19,7 @@ Lo que creemos que ayuda a aprender a quien estudia con este mazo, cómo se comp
 - **Regla**: `docs/goal.md`, «Qué entra y qué sale primero».
 - **Lote 012 (2026-10-19)**: lo de clase sale por dos colas, la reciente (7 de cada 10) y la atrasada (3 de cada 10). Se mide igual, y además si lo de la semana le sale antes de la clase siguiente y si la cola de clase baja.
 - **Lote 024 (2026-12-11)**: sigue sin medir por separado. Y tiene un coste que ya se ve: lo de clase (1413 nuevas, unos 35 días) va delante de todo, y lo básico de cada día del lote 023 queda detrás (la mitad de sus 420 tarjetas, a unos 98 días). El orden, para una sesión de trabajo.
+- **2026-12-11**: las dos colas se sustituyen por una puntuación (`everyday-first`): lo de clase pesa más, pero lo muy raro de clase sale tras lo cotidiano que falta. Se mide igual, y además si lo cotidiano básico (早饭, 睡觉) deja de quedarse atrás. **Ver**: `docs/decisions.md`, 2026-12-11.
 
 ### 🧪 Menos tarjetas de oír, y más difíciles, no le quitan oído
 
@@ -50,6 +51,7 @@ Lo que creemos que ayuda a aprender a quien estudia con este mazo, cómo se comp
 - **Cómo se mide**: el «Otra vez» de las palabras con mnemotecnia propia frente a las que no la tienen, y lo que diga en el review.
 - **Regla**: `docs/design.md`, «Tarjetas» (reverso).
 - **2026-11-30**: se amplía a todo: cada palabra y carácter nuevo lleva una mnemotecnia sugerida por el agente, genérica y nunca personal, y toda tarjeta, al menos dos paneles. Se mide igual, con las que el agente sugiere frente a las que no tienen ninguna. **Ver**: `docs/decisions.md`, 2026-11-30.
+- **2026-12-11**: en todas partes no: la tarjeta de una palabra lleva la suya en su ficha, y la de una frase ya no lleva las de sus palabras (`back-by-card-kind`). Se mide igual, en las tarjetas de palabra. **Ver**: `docs/decisions.md`, 2026-12-11.
 
 ### 🧪 Una pregunta por tarjeta: sin anversos iguales, no parece que las tarjetas se repitan
 
