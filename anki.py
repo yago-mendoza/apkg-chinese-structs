@@ -7370,7 +7370,7 @@ def class_date(ex, eby, sby):
 
 
 # Lo ya visto, antes (interruptor `met-first-order`; YAGO, 2026-12-04, al ver que iba muy por delante del mazo): una
-# palabra o frase que ya le salió en tarjetas que estudió, sin haber estudiado aún una suya, sale junto a lo de clase.
+# palabra o frase que ya le salió en tarjetas que estudió, sin haber estudiado aún una suya, sale delante: `MET_SHARE` de lo que no es de clase.
 MET_FIRST_ORDER = True
 MET_SHARE = 0.3           # de cada 10 nuevas de la parte delantera, 3 de lo ya visto y 7 de lo de clase
 
@@ -8002,8 +8002,8 @@ def push_dry_run():
               f"las demás; no cambia la programación de ninguna tarjeta que ya exista.")
         if MET_FIRST_ORDER:
             met = met_items(*load(), studied_in(before))
-            print(f"Orden de nuevas: {len(met)} palabra(s) y frase(s) ya vistas en tarjetas estudiadas saldrían junto "
-                  "a lo de clase.")
+            print(f"Orden de nuevas: {len(met)} palabra(s) y frase(s) ya vistas en tarjetas estudiadas saldrían delante "
+                  "(3 de cada 10 de lo que no es de clase).")
         lost = unlogged_resets(before)
         if lost:
             print(f"Aviso: {len(lost)} tarjeta(s) nuevas con repasos en el registro (perdieron su programación antes; "
@@ -8172,7 +8172,7 @@ def cmd_push(allow_missing_audio, sync, prune=False, reset=False, force=False, p
     try:
         moved = reorder_new(lambda pending: new_card_order(entries, sentences, exercises, pending, met=met))
         print(f"Orden de nuevas: {moved} tarjeta(s) recolocada(s)"
-              + (f"; {len(met)} palabra(s) y frase(s) ya vistas en tarjetas estudiadas salen junto a lo de clase."
+              + (f"; {len(met)} palabra(s) y frase(s) ya vistas en tarjetas estudiadas salen delante (3 de cada 10 de lo que no es de clase)."
                  if met else "."))
     except RuntimeError as e:
         print(f"Orden de nuevas: sin aplicar ({e}).")
