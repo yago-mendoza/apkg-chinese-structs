@@ -1900,29 +1900,94 @@ lessons:
   section: u.es-zh.one-many
   order: 5
   title:
-    es: '会 y 能: saber hacer y poder'
-    en: '会 and 能: knowing how and being able'
+    es: '会, 能 y 可以: tres maneras de poder'
+    en: '会, 能 and 可以: three ways of "can"'
   one_line:
-    es: 会 es poder porque lo aprendiste; 能, porque eres capaz o la situación lo permite.
-    en: 会 is can because you learned it; 能 is can because you are capable or the situation allows it.
-  body:
+    es: '会 es poder porque lo aprendiste; 能, porque eres capaz o la situación lo permite; 可以, porque alguien te da permiso.'
+    en: '会 is can because you learned it; 能, because you are capable or the situation allows it; 可以, because someone lets you.'
+  question:
+    es: '«Puedo conducir»: ¿会, 能 o 可以?'
+    en: '"I can drive": 会, 能 or 可以?'
+  model:
     es:
-    - 'El «poder» del español se reparte en chino según de dónde venga la capacidad. 会 huì es poder porque lo aprendiste:
-      我会游泳 «sé nadar», 我会说中文 «sé hablar chino». Por eso 会 suele traducirse por el «saber» de las habilidades.'
-    - 能 néng es poder porque eres capaz o porque la situación lo permite. 我今天不能开车 «hoy no puedo conducir» deja intacto lo
-      aprendido y dice que hoy algo lo impide.
-    - 'El «saber» de los datos es otra palabra, 知道 zhīdào: un nombre o una dirección se saben con 知道, y nadar se sabe con
-      会. Además, 会 tiene un segundo oficio, que es predecir: 明天会下雨 «mañana lloverá».'
+    - 'El chino no tiene un solo «poder»: elige la palabra según de dónde viene la posibilidad.'
+    - 'De lo aprendido, 会; de la capacidad o de las circunstancias, 能; del permiso de alguien, 可以.'
     en:
-    - 'The single "can" of English is split in Chinese according to where the ability comes from. 会 huì is being able because
-      you learned it: 我会游泳 "I can swim", 我会说中文 "I can speak Chinese". That is why 会 often matches "know how to".'
-    - 能 néng is being able because you are capable or because the situation allows it. 我今天不能开车 "I can't drive today" leaves
-      what you learned untouched and says that something prevents it today.
-    - 'Knowing a fact is another word, 知道 zhīdào: a name or an address is known with 知道, and swimming is known with 会. 会 also
-      has a second job, which is predicting: 明天会下雨 "it will rain tomorrow".'
+    - 'Chinese has no single "can": it picks the word by where the possibility comes from.'
+    - 'From what you learned, 会; from your capacity or the circumstances, 能; from someone''s permission, 可以.'
+  parts:
+  - head:
+      es: '会: lo aprendido'
+      en: '会: what you learned'
+    text:
+      es:
+      - 'Es poder porque aprendiste a hacerlo, lo que en español suele ser «saber»: nadar, conducir, hablar chino.'
+      - '不会 dice que no sabes hacerlo; cuando por fin aprendes, 会了.'
+      en:
+      - 'It is being able because you learned how, what Spanish usually calls "saber": swimming, driving, speaking Chinese.'
+      - '不会 says you don''t know how; once you finally learn, 会了.'
+    show:
+    - s.wo-hui-kaiche
+    - s.wo-hui-youyong
+    - s.yiqian-bu-hui-youyong
+    - w.hui.can
+  - head:
+      es: '能: la capacidad o la situación'
+      en: '能: capacity or the situation'
+    text:
+      es:
+      - 'Es poder porque eres capaz o porque nada lo impide en ese momento.'
+      - '不能 deja intacto lo aprendido: sabes hacerlo, pero hoy algo no lo permite.'
+      en:
+      - 'It is being able because you are capable or because nothing prevents it at that moment.'
+      - '不能 leaves what you learned untouched: you know how, but today something does not allow it.'
+    show:
+    - s.wo-hui-kaiche-danshi-jintian-bu-neng-kaiche
+    - s.wo-jintian-bu-neng-kaiche
+    - s.shengbing-bu-neng-youyong
+    - w.neng
+  - head:
+      es: '可以: el permiso'
+      en: '可以: permission'
+    text:
+      es:
+      - 'Es poder porque alguien te deja: con él se pide permiso y se concede.'
+      - 'Que te dejen no quiere decir que sepas: el permiso y la habilidad van por separado.'
+      en:
+      - 'It is being able because someone lets you: you ask for permission with it and grant it with it.'
+      - 'Being allowed does not mean you know how: permission and skill go separately.'
+    show:
+    - s.wo-keyi-kaiche-ma
+    - s.wo-keyi-kaiche-danshi-wo-bu-hui-kaiche
+    - w.keyi
+  - head:
+      es: 'Al pedir permiso, 能 y 可以 se cruzan'
+      en: 'Asking permission, 能 and 可以 overlap'
+    text:
+      es:
+      - 'Para preguntar si se puede, valen los dos y piden lo mismo.'
+      - 'Al contestar, el «sí» es 可以; el «no», 不能 o 不可以.'
+      en:
+      - 'To ask whether you may, both work and ask the same thing.'
+      - 'When answering, "yes" is 可以; "no" is 不能 or 不可以.'
+    show:
+    - s.wo-keyi-shi-yixia-ma
+    - s.wo-neng-shi-yixia-ma
+    - s.wo-neng-jinqu-ma
+  trap:
+    es:
+    - 'El otro «saber» del español, el de los datos, es 知道: un nombre, una hora o una dirección se saben con 知道.'
+    - 'Con 会 se sabe hacer algo; con 知道, que algo es así. «Sé hablar chino» lleva 会.'
+    en:
+    - 'The other Spanish "saber", knowing facts, is 知道: a name, a time or an address is known with 知道.'
+    - 'With 会 you know how to do something; with 知道, that something is so. "I can speak Chinese" takes 会.'
+  more:
+    es: '会 tiene además otro oficio, predecir lo que va a pasar; ese va con las palabras del futuro.'
+    en: '会 also has another job, predicting what will happen; that one goes with the words for the future.'
   key:
   - w.hui.can
   - w.neng
+  - w.keyi
   examples:
   - s.wo-hui-youyong
   - s.wo-hui-shuo-zhongwen
@@ -1930,15 +1995,23 @@ lessons:
   - s.wo-neng-jinqu-ma
   - s.wo-hui-kaiche-danshi-jintian-bu-neng-kaiche
   - s.wo-keyi-kaiche-danshi-wo-bu-hui-kaiche
+  - s.wo-hui-kaiche
+  - s.yiqian-bu-hui-youyong
+  - s.wo-jintian-bu-neng-kaiche
+  - s.shengbing-bu-neng-youyong
+  - s.wo-keyi-kaiche-ma
+  - s.wo-keyi-shi-yixia-ma
+  - s.wo-neng-shi-yixia-ma
   entries:
   - w.hui.can
   - w.neng
   - w.zhidao
+  - w.keyi
   structures:
   - st.hui-v
   groups:
   - g.can
-  source: grupo g.can; estructura st.hui-v (calco 我知道说中文); matiz x.nuance.hui-uses; tip de 能
+  source: grupo g.can; estructura st.hui-v (calco 我知道说中文); matiz x.nuance.hui-uses; tip de 能; v2 (2026-12-11) contrastado con la gramática de AllSet (会, 能 y 可以)
 - id: l.keyi-dei
   unit: u.es-zh
   section: u.es-zh.one-many
@@ -2907,26 +2980,74 @@ lessons:
   one_line:
     es: 有点 + adjetivo se queja; adjetivo + 一点 compara; 一点 + nombre es poca cantidad.
     en: 有点 + adjective complains; adjective + 一点 compares; 一点 + noun is a small quantity.
-  body:
+  question:
+    es: '¿Un poco caro o un poco más barato?'
+    en: 'A bit expensive, or a bit cheaper?'
+  model:
     es:
-    - 'El español dice «un poco» para cosas que el chino separa con cuidado: una queja, una comparación, una cantidad. Las
-      piezas son 有点 (yǒudiǎn) y 一点 (yìdiǎn), y lo que cambia es dónde se ponen.'
-    - '有点 delante del adjetivo se queja: 有点贵 «es un poco caro», y se entiende que no gusta. 今天有点冷 «hoy hace un poco de frío»
-      lleva ese mismo matiz de algo que molesta.'
-    - 'Puesto detrás del adjetivo, 一点 compara: 便宜一点 es «un poco más barato» que lo que se tiene delante. Es la forma de pedir
-      otro mejor en una tienda, 大一点的 o 便宜一点的, y también de pedir que alguien hable más despacio: 请说慢一点 «más despacio, por
-      favor».'
-    - 'Delante de un nombre, 一点 es simplemente poca cantidad: 一点水 «un poco de agua». Y si lo que se quiere hacer poco es una
-      acción, la palabra es otra, 一下 (yíxià): 等一下 «espera un momento».'
+    - 'El «un poco» del español se parte en chino según lo que mida.'
+    - '有点 dice cómo es algo ahora, y casi siempre es algo que no gusta; 一点 mide una diferencia o una cantidad pequeña.'
+    - 'El sitio lo dice todo: 有点 va delante del adjetivo; 一点, detrás del adjetivo o delante del nombre.'
     en:
-    - 'English says "a little" for things Chinese keeps carefully apart: a complaint, a comparison, a quantity. The pieces
-      are 有点 (yǒudiǎn) and 一点 (yìdiǎn), and what changes is where they go.'
-    - '有点 before the adjective complains: 有点贵 "it''s a bit expensive", and it is understood that you don''t like it. 今天有点冷
-      "it''s a bit cold today" carries the same shade of something bothersome.'
-    - '一点 after the adjective compares: 便宜一点 is "a little cheaper" than what is in front of you. It is the way to ask for
-      a better one in a shop, 大一点的 or 便宜一点的, and also to ask someone to speak more slowly: 请说慢一点 "a bit slower, please".'
-    - 'Before a noun, 一点 is simply a small quantity: 一点水 "a little water". And if what you want to do a little of is an action,
-      the word is a different one, 一下 (yíxià): 等一下 "wait a moment".'
+    - 'The Spanish "un poco" splits in Chinese according to what it measures.'
+    - '有点 says how something is right now, and almost always something you dislike; 一点 measures a small difference or quantity.'
+    - 'The position says it all: 有点 goes before the adjective; 一点, after the adjective or before the noun.'
+  parts:
+  - head:
+      es: '有点 + adjetivo: la queja'
+      en: '有点 + adjective: the complaint'
+    text:
+      es:
+      - 'Es «un poco demasiado» para quien habla: una queja suave.'
+      - 'Por eso va con lo que molesta: caro, frío, cansado.'
+      en:
+      - 'It is "a bit too much" for the speaker: a mild complaint.'
+      - 'That is why it goes with what bothers you: expensive, cold, tired.'
+    show:
+    - s.youdian-gui
+    - s.jintian-youdian-leng
+    - s.wo-you-dian-lei
+    - w.youdian
+  - head:
+      es: 'adjetivo + 一点: la comparación'
+      en: 'adjective + 一点: the comparison'
+    text:
+      es:
+      - 'Compara con lo que hay delante: «un poco más» así.'
+      - 'Es lo que se pide en una tienda o a quien habla deprisa; con 的 detrás, pide otro: «uno un poco más grande».'
+      en:
+      - 'It compares with what is in front of you: "a little more" so.'
+      - 'It is what you ask for in a shop or from someone who talks fast; with 的 after it, it asks for another one: "a slightly bigger one".'
+    show:
+    - s.zhege-gui-yidian
+    - s.keyi-pianyi-yidian-ma
+    - s.qing-shuo-man-yidian
+    - s.you-da-yidian-de-ma
+    - w.yidian
+  - head:
+      es: '一点 + nombre: la cantidad'
+      en: '一点 + noun: the quantity'
+    text:
+      es:
+      - 'Delante de un nombre ya no compara: es poca cantidad de esa cosa.'
+      - '一点点 es todavía menos, un poquito.'
+      en:
+      - 'Before a noun it no longer compares: it is a small amount of that thing.'
+      - '一点点 is even less, a tiny bit.'
+    show:
+    - s.gei-wo-yidian-shui
+    - s.lai-yidiandian-shui
+    - w.yidiandian
+  trap:
+    es:
+    - '一点 nunca va delante del adjetivo: para quejarse se dice 有点, y para «un poco más», el adjetivo y luego 一点.'
+    - 'El «poco» de una acción, el rato que dura, lo mide otra palabra, 一下: «espera un poco» es 等一下.'
+    en:
+    - '一点 never goes before the adjective: to complain you say 有点, and for "a little more", the adjective and then 一点.'
+    - 'The "little" of an action, how long it lasts, is measured by another word, 一下: "wait a bit" is 等一下.'
+  more:
+    es: 'Hacer algo un poco más o un poco menos (多吃一点, 少倒一点) es otra lección, la de 更 y 多.'
+    en: 'Doing something a little more or a little less (多吃一点, 少倒一点) is another lesson, the one on 更 and 多.'
   key:
   - w.yidian
   - w.youdian
@@ -2937,6 +3058,9 @@ lessons:
   - s.gei-wo-yidian-shui
   - s.qing-shuo-man-yidian
   - s.lai-yidiandian-shui
+  - s.wo-you-dian-lei
+  - s.keyi-pianyi-yidian-ma
+  - s.you-da-yidian-de-ma
   entries:
   - w.yidian
   - w.youdian
@@ -2945,7 +3069,7 @@ lessons:
   - w.dian.bit
   structures:
   - st.adj-yidian-de
-  source: estructura st.adj-yidian-de; matices x.nuance.yidian-youdian, shao-yidian; tip de 一点 (tres yi); tema recurrente
+  source: estructura st.adj-yidian-de; matices x.nuance.yidian-youdian, shao-yidian; tip de 一点 (tres yi); tema recurrente; v2 (2026-12-11) contrastado con la gramática de AllSet (有点 y 一点; V + 一下 mide el rato, 一点 la cosa)
 - id: l.geng-duo
   unit: u.es-zh
   section: u.es-zh.one-many
