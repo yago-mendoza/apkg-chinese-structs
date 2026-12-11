@@ -20,6 +20,10 @@
 - ✅🃏 风 fēng [fɤŋ˥] · viento · _sustantivo_ · Con 大: 今天风很大 «hoy hace mucho viento». Termina en -ng. · Una vela 几 hinchada y, dentro, un aspa 乂 que gira: el viento. fēng sopla alto y sin parar.
 - ✅🃏 星 xīng [ɕiŋ˥] · estrella (también en una valoración: 五星) · _sustantivo_ · Para valorar algo: 五星 «cinco estrellas». 请给我五星！ «¡ponme cinco estrellas!». · El mismo 星 de 星期 «semana» y 星星 «estrellas». · Un sol 日 pequeño que nace 生 shēng por la noche: una estrella. 生 le presta el sonido: xīng, alto como el cielo.
 - ✅🃏 晴天 qíngtiān [tɕʰiŋ˧˥ tʰjɛn˥] · día despejado, día de sol · _sustantivo_ · qíng, no míng: sube como 情, no como 明. · 日 «sol» + 青 qīng, que da el sonido (como en 请 y 清): el cielo limpio con sol. · Sol 日 en un cielo azul 青: despejado. qíng sube, como el sol por la mañana; 天 es el día entero.
+- ✅🃏 春天 chūntiān [ʈʂʰwən˥ tʰjɛn˥] · primavera · _sustantivo_ · Las cuatro estaciones van igual: 春 primavera, 夏 verano, 秋 otoño, 冬 invierno, más 天 «día, tiempo». 春节 es la Fiesta de la Primavera, el Año Nuevo chino. · 春: el sol 日 que asoma bajo las plantas que brotan.
+- ✅🃏 夏天 xiàtiān [ɕja˥˩ tʰjɛn˥] · verano · _sustantivo_ · Las cuatro estaciones van igual: 春 primavera, 夏 verano, 秋 otoño, 冬 invierno, más 天 «día, tiempo». · El tiempo 天 del verano: xià cae a plomo, como el sol de agosto.
+- ✅🃏 秋天 qiūtiān [tɕʰjoʊ˥ tʰjɛn˥] · otoño · _sustantivo_ · Las cuatro estaciones van igual: 春 primavera, 夏 verano, 秋 otoño, 冬 invierno, más 天 «día, tiempo». 秋 lleva el cereal 禾 y el fuego 火: la cosecha y las hojas rojas. · El cereal 禾 junto al fuego 火: el otoño de la cosecha.
+- ✅🃏 冬天 dōngtiān [tʊŋ˥ tʰjɛn˥] · invierno · _sustantivo_ · Las cuatro estaciones van igual: 春 primavera, 夏 verano, 秋 otoño, 冬 invierno, más 天 «día, tiempo». Los dos puntos de abajo de 冬 son el hielo. · Los dos trazos de hielo bajo 冬: el invierno.
 
 ## 热 rè y 日 rì
 
@@ -27,6 +31,15 @@ Casi iguales al oído y con el mismo tono: solo cambia la vocal. En 热, la e os
 
 - 热 rè · e oscura
 - 日 rì · zumbido, sin vocal
+
+## Las cuatro estaciones: 春, 夏, 秋, 冬
+
+Las cuatro se forman igual, la estación + 天.
+
+- 春天 chūntiān · 春: la primera, la del Año Nuevo chino
+- 夏天 xiàtiān · 夏: la del calor
+- 秋天 qiūtiān · 秋: la de la cosecha
+- 冬天 dōngtiān · 冬: la del hielo
 
 ## Frases
 
@@ -51,3 +64,7 @@ Casi iguales al oído y con el mismo tono: solo cambia la vocal. En 热, la e os
 - ✅ 今天跟昨天一样冷。 · jīntiān gēn zuótiān yíyàng lěng · Hoy hace tanto frío como ayer.
 - ✅ 外面还是很冷。 · wàimiàn háishi hěn lěng · Fuera sigue haciendo mucho frío.
 - ✅🃏 今天是晴天。 · jīntiān shì qíngtiān · Hoy hace sol.
+- ✅🃏 我最喜欢秋天。 · wǒ zuì xǐhuan qiūtiān · Lo que más me gusta es el otoño.
+- ✅🃏 马德里的夏天很热。 · Mǎdélǐ de xiàtiān hěn rè · En Madrid el verano es muy caluroso.
+- ✅🃏 北京的冬天很冷。 · Běijīng de dōngtiān hěn lěng · En Pekín el invierno es muy frío.
+- ✅🃏 春天来了！ · chūntiān lái le · ¡Ya llegó la primavera!

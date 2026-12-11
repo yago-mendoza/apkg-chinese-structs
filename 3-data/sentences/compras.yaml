@@ -1249,3 +1249,96 @@ sentences:
     translation: {es: '¿Dónde está mi cartera?', en: 'Where''s my wallet?'}
     source: {origin: gaps, batch: 022-2026-12-11-valorar-aceptar-y-matices, file: 'propuesta del agente: HSK 1 por frecuencia
         (vida diaria)', date: '2026-12-11'}
+  - id: s.wo-lai-fu-ba
+    use: say
+    kind: formula
+    segments:
+      - {text: 我, ref: w.wo, pinyin: wǒ}
+      - {text: 来, ref: w.lai, pinyin: lái}
+      - {text: 付, ref: w.fu, pinyin: fù}
+      - {text: 吧, ref: w.ba.particle, pinyin: ba}
+      - {text: 。}
+    translation: {es: Pago yo., en: Let me pay.}
+    source: {origin: inbox, batch: 023-2026-12-11-lo-basico-de-cada-dia, file: nota-2026-12-11-lo-basico-de-cada-dia.md, date: '2026-12-11'}
+  - id: s.wo-zai-cun-qian
+    use: say
+    kind: formula
+    segments:
+      - {text: 我, ref: w.wo, pinyin: wǒ}
+      - {text: 在, ref: w.zai.progressive, pinyin: zài}
+      - {text: 存, ref: w.cun, pinyin: cún}
+      - {text: 钱, ref: w.qian, pinyin: qián}
+      - {text: 。}
+    translation: {es: Estoy ahorrando., en: I'm saving money.}
+    source: {origin: inbox, batch: 023-2026-12-11-lo-basico-de-cada-dia, file: nota-2026-12-11-lo-basico-de-cada-dia.md, date: '2026-12-11'}
+  - id: s.ta-zhuan-hen-duo-qian
+    use: say
+    kind: example
+    useful: true
+    useful_reason: se dice tal cual al hablar de trabajos
+    segments:
+      - {text: 他, ref: w.ta.he, pinyin: tā}
+      - {text: 赚, ref: w.zhuan, pinyin: zhuàn}
+      - {text: 很, ref: w.hen, pinyin: hěn}
+      - {text: 多, ref: w.duo, pinyin: duō}
+      - {text: 钱, ref: w.qian, pinyin: qián}
+      - {text: 。}
+    translation: {es: Gana mucho dinero., en: He earns a lot of money.}
+    source: {origin: inbox, batch: 023-2026-12-11-lo-basico-de-cada-dia, file: nota-2026-12-11-lo-basico-de-cada-dia.md, date: '2026-12-11'}
+  - id: s.wo-xiang-huan-yi-ge
+    use: say
+    kind: formula
+    segments:
+      - {text: 我, ref: w.wo, pinyin: wǒ}
+      - {text: 想, ref: w.xiang, pinyin: xiǎng}
+      - {text: 换, ref: w.huan, pinyin: huàn}
+      - {text: 一, ref: w.num.yi, pinyin: yí, sandhi: true}
+      - {text: 个, ref: w.ge, pinyin: ge}
+      - {text: 。}
+    translation: {es: Quiero cambiarlo por otro., en: I'd like to exchange it.}
+    source: {origin: inbox, batch: 023-2026-12-11-lo-basico-de-cada-dia, file: nota-2026-12-11-lo-basico-de-cada-dia.md, date: '2026-12-11'}
+  - id: s.women-bu-shou-xianjin
+    use: hear
+    kind: formula
+    segments:
+      - {text: 我们, ref: w.women, pinyin: wǒmen}
+      - {text: 不, ref: w.bu, pinyin: bù}
+      - {text: 收, ref: w.shou.receive, pinyin: shōu}
+      - {text: 现金, ref: w.xianjin, pinyin: xiànjīn}
+      - {text: 。}
+    translation: {es: No aceptamos efectivo., en: We don't take cash.}
+    source: {origin: inbox, batch: 023-2026-12-11-lo-basico-de-cada-dia, file: nota-2026-12-11-lo-basico-de-cada-dia.md, date: '2026-12-11'}
+  - id: s.keyi-fu-xianjin-ma
+    use: say
+    kind: formula
+    segments:
+      - {text: 可以, ref: w.keyi, pinyin: kěyǐ}
+      - {text: 付, ref: w.fu, pinyin: fù}
+      - {text: 现金, ref: w.xianjin, pinyin: xiànjīn}
+      - {text: 吗, ref: w.ma, pinyin: ma}
+      - {text: ？}
+    translation: {es: '¿Puedo pagar en efectivo?', en: 'Can I pay in cash?'}
+    source: {origin: inbox, batch: 023-2026-12-11-lo-basico-de-cada-dia, file: nota-2026-12-11-lo-basico-de-cada-dia.md, date: '2026-12-11'}
+  - id: s.wo-yao-ji-zhege
+    use: say
+    kind: formula
+    segments:
+      - {text: 我, ref: w.wo, pinyin: wǒ}
+      - {text: 要, ref: w.yao, pinyin: yào}
+      - {text: 寄, ref: w.ji.mail, pinyin: jì}
+      - {text: 这, ref: w.zhe, pinyin: zhè}
+      - {text: 个, ref: w.ge, pinyin: ge}
+      - {text: 。}
+    translation: {es: Quiero enviar esto., en: I'd like to send this.}
+    source: {origin: inbox, batch: 023-2026-12-11-lo-basico-de-cada-dia, file: nota-2026-12-11-lo-basico-de-cada-dia.md, date: '2026-12-11'}
+  - id: s.keyi-yong-weixin-ma
+    use: say
+    kind: formula
+    segments:
+      - {text: 可以, ref: w.keyi, pinyin: kěyǐ}
+      - {text: 用, ref: w.yong, pinyin: yòng}
+      - {text: 微信, ref: w.weixin, pinyin: Wēixìn}
+      - {text: 吗, ref: w.ma, pinyin: ma}
+      - {text: ？}
+    translation: {es: '¿Puedo pagar con WeChat?', en: 'Can I pay with WeChat?'}
+    source: {origin: inbox, batch: 023-2026-12-11-lo-basico-de-cada-dia, file: nota-2026-12-11-lo-basico-de-cada-dia.md, date: '2026-12-11'}

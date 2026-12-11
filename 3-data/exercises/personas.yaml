@@ -2490,3 +2490,50 @@ exercises:
     prompt: {text: '¿Cuál es gěi, «a, para (alguien)»?'}
     answer: {hanzi: 给, pinyin: gěi, meaning: 'a, para (alguien)'}
     comments: []
+  - id: x.dictation.reqing
+    added: 2026-12-11
+    lang: es
+    type: listen
+    targets: [w.reqing]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: re4 qing2, hanzi: 热情, pinyin: rèqíng, meaning: 'cálido, acogedor, entusiasta'}
+    comments: []
+  - id: x.produce.reqing
+    added: 2026-12-11
+    lang: es
+    type: produce
+    targets: [w.reqing]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «cálido, acogedor, entusiasta»? Escribe el pinyin.'}
+    answer: {typed: re4 qing2, hanzi: 热情, pinyin: rèqíng, meaning: 'cálido, acogedor, entusiasta'}
+    comments: []
+  - id: x.read.reqing
+    added: 2026-12-11
+    lang: es
+    type: read
+    targets: [w.reqing]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 热情}
+    answer: {hanzi: 热情, pinyin: rèqíng, meaning: 'cálido, acogedor, entusiasta'}
+    comments: []
+  - id: x.charsound.tou
+    added: 2026-12-11
+    lang: es
+    type: charsound
+    targets: [w.toufa, w.touteng]
+    skills: [reading, pinyin, tones]
+    prompt: {text: '¿Cómo suena este hanzi? Escribe la sílaba con su tono.', hanzi: 头}
+    answer: {typed: tou2, hanzi: 头, pinyin: tóu, meaning: 'Sale en 头发 tóufa «pelo (de la cabeza)», 头疼 tóuténg «dolor de cabeza;
+        tener dolor de cabeza».'}
+    comments: []
+  - id: x.charsound.qing-2
+    added: 2026-12-11
+    lang: es
+    type: charsound
+    targets: [w.reqing, w.shiqing]
+    skills: [reading, pinyin, tones]
+    prompt: {text: '¿Cómo suena este hanzi? Escribe la sílaba con su tono.', hanzi: 情}
+    answer: {typed: qing2, hanzi: 情, pinyin: qíng, meaning: 'Sale en 热情 rèqíng «cálido, acogedor, entusiasta», 事情 shìqing «asunto,
+        cosa (que pasa o hay que hacer)».'}
+    comments: []

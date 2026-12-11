@@ -185,3 +185,129 @@ entries:
           algo: 厕所在右边 «el baño está a la derecha».'}
       - {by: agent, date: '2026-12-11', kind: mnemonic, private: false, aim: shape, text: '右 lleva abajo 口, la boca: la mano
           derecha es la que se lleva la comida a la boca.'}
+  - id: w.jie.pickup
+    alike_seen: [w.jie]
+    use: say
+    role: content
+    kind: word
+    hanzi: 接
+    pinyin: jiē
+    meaning: {es: 'ir a buscar, recoger (a alguien); coger (el teléfono)', en: to pick up (someone); to answer (the phone)}
+    source: {origin: inbox, batch: 023-2026-12-11-lo-basico-de-cada-dia, file: nota-2026-12-11-lo-basico-de-cada-dia.md, date: '2026-12-11'}
+    comments:
+      - {by: agent, date: '2026-12-11', kind: usage, private: false, text: '我去机场接你 «te voy a buscar al aeropuerto». Con el teléfono:
+          接电话 «coger el teléfono». Lo contrario, 送 «llevar, despedir».'}
+      - {by: agent, date: '2026-12-11', kind: mnemonic, private: false, aim: shape, text: 'La mano 扌 que recibe a quien llega:
+          ir a buscarlo.'}
+  - id: w.dai.take
+    alike_seen: [w.dai.stay]
+    use: say
+    role: content
+    kind: word
+    hanzi: 带
+    pinyin: dài
+    meaning: {es: llevar (consigo); llevar (a alguien), en: 'to bring, to take along'}
+    source: {origin: inbox, batch: 023-2026-12-11-lo-basico-de-cada-dia, file: nota-2026-12-11-lo-basico-de-cada-dia.md, date: '2026-12-11'}
+    comments:
+      - {by: agent, date: '2026-12-11', kind: usage, private: false, text: 'Llevar algo encima, 你带护照了吗？ «¿llevas el pasaporte?»,
+          o llevar a alguien: 我带你去 «te llevo». 带来 es traer.'}
+      - {by: agent, date: '2026-12-11', kind: mnemonic, private: false, aim: shape, text: 'Un cinturón con cosas colgadas: lo
+          que llevas encima.'}
+  - id: w.zhuan.stroll
+    alike_seen: [w.zhuan]
+    use: say
+    role: content
+    kind: word
+    hanzi: 转
+    pinyin: zhuàn
+    accept_pinyin_mismatch: aquí es zhuàn, dar vueltas; zhuǎn es girar
+    meaning: {es: 'dar una vuelta, pasear (por un sitio)', en: to stroll around}
+    source: {origin: inbox, batch: 023-2026-12-11-lo-basico-de-cada-dia, file: nota-2026-12-11-lo-basico-de-cada-dia.md, date: '2026-12-11'}
+    comments:
+      - {by: agent, date: '2026-12-11', kind: usage, private: false, text: 'Doblado, 转转, es dar una vuelta sin prisa: 出去转转 «salir
+          a dar una vuelta». Leído zhuǎn es girar: 往左转 «gira a la izquierda».'}
+      - {by: agent, date: '2026-12-11', kind: mnemonic, private: false, aim: shape, text: 'El carro 车 que da vueltas: pasear
+          sin rumbo.'}
+  - id: w.ting.stop
+    alike_seen: [w.ting.quite, w.ting]
+    use: say
+    role: content
+    kind: word
+    hanzi: 停
+    pinyin: tíng
+    meaning: {es: parar, en: to stop}
+    source: {origin: inbox, batch: 023-2026-12-11-lo-basico-de-cada-dia, file: nota-2026-12-11-lo-basico-de-cada-dia.md, date: '2026-12-11'}
+    comments:
+      - {by: agent, date: '2026-12-11', kind: usage, private: false, text: 'En un taxi: 请在这里停一下 «pare aquí, por favor». 停车 es
+          aparcar.'}
+      - {by: agent, date: '2026-12-11', kind: mnemonic, private: false, aim: shape, text: 'La persona 亻 que se queda junto al
+          pabellón 亭: se detiene.'}
+  - id: w.dai.stay
+    use: say
+    role: content
+    kind: word
+    hanzi: 待
+    pinyin: dāi
+    accept_pinyin_mismatch: al hablar de quedarse es dāi; dài es tratar
+    meaning: {es: quedarse (un tiempo), en: to stay}
+    source: {origin: inbox, batch: 023-2026-12-11-lo-basico-de-cada-dia, file: nota-2026-12-11-lo-basico-de-cada-dia.md, date: '2026-12-11'}
+    comments:
+      - {by: agent, date: '2026-12-11', kind: usage, private: false, text: 'Para cuánto tiempo estás en un sitio: 我要在这里待一个星期
+          «me quedo una semana». Leído dài es «tratar»: 对待.'}
+      - {by: agent, date: '2026-12-11', kind: mnemonic, private: false, aim: shape, text: 'Esperar en el camino 彳 un tiempo:
+          quedarse. Dāi suena plano y quieto.'}
+  - id: w.milu
+    use: say
+    use_reason: 'HSK 7 por la lista, pero es lo primero que hace falta decir de viaje'
+    role: content
+    kind: word
+    hanzi: 迷路
+    pinyin: mílù
+    meaning: {es: perderse, en: to get lost}
+    source: {origin: inbox, batch: 023-2026-12-11-lo-basico-de-cada-dia, file: nota-2026-12-11-lo-basico-de-cada-dia.md, date: '2026-12-11'}
+    comments:
+      - {by: agent, date: '2026-12-11', kind: usage, private: false, text: 我迷路了 «me he perdido». Va con 了 porque ya ha pasado.}
+      - {by: agent, date: '2026-12-11', kind: mnemonic, private: false, aim: meaning, text: 'Confundido 迷 en el camino 路: perdido.'}
+  - id: w.chuchai
+    use: say
+    role: content
+    kind: word
+    hanzi: 出差
+    pinyin: chūchāi
+    meaning: {es: viajar por trabajo, en: to go on a business trip}
+    source: {origin: attic, batch: 013-2026-10-23-pagar-opinar-y-contrastes, file: diapositivas 2026-10-23, date: '2026-10-23',
+      rescued: 023-2026-12-11-lo-basico-de-cada-dia}
+    comments:
+      - {by: agent, date: '2026-12-11', kind: usage, private: false, text: 我是来出差的 «he venido por trabajo». 他出差了 «está de viaje
+          de trabajo».}
+      - {by: agent, date: '2026-12-11', kind: mnemonic, private: false, aim: meaning, text: 'Salir 出 con un encargo 差: el viaje
+          de trabajo.'}
+  - id: w.huochezhan
+    use: say
+    role: content
+    kind: word
+    hanzi: 火车站
+    pinyin: huǒchēzhàn
+    pos: sustantivo
+    level: 1
+    level_reason: no está en la lista como palabra; 火车 y 站 son HSK 1
+    meaning: {es: estación de tren, en: train station}
+    source: {origin: inbox, batch: 023-2026-12-11-lo-basico-de-cada-dia, file: nota-2026-12-11-lo-basico-de-cada-dia.md, date: '2026-12-11'}
+    comments:
+      - {by: agent, date: '2026-12-11', kind: linguistic, private: false, text: 'Palabra a palabra: 火车 «tren» + 站 «estación».
+          Igual 地铁站 «estación de metro» y 公交车站 «parada de autobús».'}
+      - {by: agent, date: '2026-12-11', kind: mnemonic, private: false, aim: meaning, text: 'La parada 站 del tren 火车, el coche
+          de fuego de antes.'}
+  - id: w.yaodian
+    use: say
+    role: content
+    kind: word
+    hanzi: 药店
+    pinyin: yàodiàn
+    meaning: {es: farmacia, en: pharmacy}
+    source: {origin: inbox, batch: 023-2026-12-11-lo-basico-de-cada-dia, file: nota-2026-12-11-lo-basico-de-cada-dia.md, date: '2026-12-11'}
+    comments:
+      - {by: agent, date: '2026-12-11', kind: usage, private: false, text: '药店在哪里？ «¿dónde hay una farmacia?». 药 es la medicina:
+          吃药 «tomar la medicina».'}
+      - {by: agent, date: '2026-12-11', kind: mnemonic, private: false, aim: meaning, text: 'La tienda 店 de las medicinas 药,
+          que eran hierbas 艹.'}

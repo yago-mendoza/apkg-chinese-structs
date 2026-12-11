@@ -1037,3 +1037,79 @@ exercises:
     prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 好听}
     answer: {hanzi: 好听, pinyin: hǎotīng, meaning: 'bonito (de oír), que suena bien'}
     comments: []
+  - id: x.dictation.canjia
+    added: 2026-12-11
+    lang: es
+    type: listen
+    targets: [w.canjia]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: can1 jia1, hanzi: 参加, pinyin: cānjiā, meaning: 'ir a, participar en, apuntarse'}
+    comments: []
+  - id: x.produce.canjia
+    added: 2026-12-11
+    lang: es
+    type: produce
+    targets: [w.canjia]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «ir a, participar en, apuntarse»? Escribe el pinyin.'}
+    answer: {typed: can1 jia1, hanzi: 参加, pinyin: cānjiā, meaning: 'ir a, participar en, apuntarse'}
+    comments: []
+  - id: x.read.canjia
+    added: 2026-12-11
+    lang: es
+    type: read
+    targets: [w.canjia]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 参加}
+    answer: {hanzi: 参加, pinyin: cānjiā, meaning: 'ir a, participar en, apuntarse'}
+    comments: []
+  - id: x.dictation.tuijian
+    added: 2026-12-11
+    lang: es
+    type: listen
+    targets: [w.tuijian]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: tui1 jian4, hanzi: 推荐, pinyin: tuījiàn, meaning: recomendar}
+    comments: []
+  - id: x.produce.tuijian
+    added: 2026-12-11
+    lang: es
+    type: produce
+    targets: [w.tuijian]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «recomendar»? Escribe el pinyin.'}
+    answer: {typed: tui1 jian4, hanzi: 推荐, pinyin: tuījiàn, meaning: recomendar}
+    comments: []
+  - id: x.read.tuijian
+    added: 2026-12-11
+    lang: es
+    type: read
+    targets: [w.tuijian]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 推荐}
+    answer: {hanzi: 推荐, pinyin: tuījiàn, meaning: recomendar}
+    comments: []
+  - id: x.produce.ni-canjia-ma
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.ni-canjia-ma
+    targets: [s.ni-canjia-ma]
+    context: [w.ni, w.canjia, w.ma]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «¿Te apuntas?»'}
+    answer: {meaning: '¿Te apuntas?'}
+    comments: []
+  - id: x.produce.ni-you-shenme-tuijian-de-ma
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.ni-you-shenme-tuijian-de-ma
+    targets: [s.ni-you-shenme-tuijian-de-ma]
+    context: [w.ni, w.you.have, w.shenme, w.tuijian, w.de, w.ma]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «¿Qué me recomiendas?»'}
+    answer: {meaning: '¿Qué me recomiendas?'}
+    comments: []

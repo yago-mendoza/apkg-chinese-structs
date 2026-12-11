@@ -35,6 +35,10 @@
 - ✅🃏 英语 Yīngyǔ [iŋ˥ y˧˩˧] · inglés (el idioma) · _nombre propio_ · 英语 y 英文 son los dos «inglés»; 英语 es la lengua que se habla, 英文 sobre todo la escrita, pero en la charla se cruzan. · El 英 de 英国 «Inglaterra» y 语 «lengua» (讠, la palabra): la lengua de Inglaterra.
 - ✅🃏 是不是 shì bu shì [ʂɨ˥˩ pu ʂɨ˥˩] · ¿no?, ¿verdad que…? · _verbo_ · Pregunta sí o no con 是 y 不是: 你是不是累了？ «estás cansado, ¿no?». Delante del verbo pregunta por todo lo que sigue. · Sí 是, no 不是: la pregunta pone las dos respuestas sobre la mesa.
 - ✅🃏 听见 tīngjiàn [tʰiŋ˥ tɕjɛn˥˩] · oír (que llega el sonido) · _verbo_ · 听 es escuchar; 见 dice que llega: 听见 «oír». 没听见 «no lo he oído», 听不见 «no se oye». · Escuchar 听 y que se vea 见 el resultado: el sonido te llega.
+- ✅🃏 原来 yuánlái [ɥœn˧˥ laɪ˧˥] · así que (era eso); al principio · _adverbio_ · Para cuando por fin entiendes algo: 原来是这样！ «¡ah, así que era eso!». También es «al principio, antes»: 原来我住在这里. · Lo que venía 来 desde el origen 原: así que era eso desde el principio.
+- ✅🃏 没想到 méi xiǎngdào [meɪ˧˥ ɕjɑŋ˧˩˧ tɑʊ˥˩] · no me esperaba, quién iba a decir · _expresión_ · Palabra a palabra: 没 «no» + 想到 «llegar a pensar»: no se me había ocurrido. 没想到这么好吃！ «¡no me esperaba que estuviera tan bueno!». · No 没 llegó 到 a pasarte por la cabeza 想: la sorpresa.
+- ✅🃏 怪不得 guàibude [kwaɪ˥˩ pu tɤ] · con razón, ya decía yo · _adverbio_ · Cuando algo por fin se explica: 怪不得你的中文这么好！ «¡con razón hablas tan bien chino!». · No se puede 不得 culpar 怪: ahora todo tiene sentido.
+- ✅🃏 差不多 chàbuduō [ʈʂʰa˥˩ pu twɔ˥] · casi, más o menos igual · _expresión_ · 跟西班牙差不多 «es más o menos como en España», 差不多了 «ya casi está». Lo contrario, 不一样. · La diferencia 差 no 不 es mucha 多: casi igual.
 
 ## 话 huà y 花 huā
 
@@ -145,3 +149,10 @@ Delante del verbo, de menos a más: 他可能来 «puede que venga», 他会来 
 - ✅🃏 谁都可以来。 · shéi dōu kěyǐ lái · Puede venir cualquiera.
 - ✅🃏 我哪里都不想去。 · wǒ nǎlǐ dōu bù xiǎng qù · No quiero ir a ninguna parte.
 - ✅🃏 你是不是累了？ · nǐ shì bu shì lèi le · Estás cansado, ¿no?
+- ✅🃏 你能写一下吗？ · nǐ néng xiě yíxià ma · ¿Me lo puedes escribir?
+- ✅🃏 原来是这样！ · yuánlái shì zhèyàng · ¡Ah, así que era eso!
+- ✅🃏 没想到这么好吃！ · méi xiǎngdào zhème hǎochī · ¡No me esperaba que estuviera tan bueno!
+- ✅🃏 怪不得你的中文这么好！ · guàibude nǐ de Zhōngwén zhème hǎo · ¡Con razón hablas tan bien chino!
+- ✅🃏 跟西班牙不一样。 · gēn Xībānyá bù yíyàng · Es distinto que en España.
+- ✅🃏 跟西班牙差不多。 · gēn Xībānyá chàbuduō · Es más o menos como en España.
+- ✅🃏 我不太明白。 · wǒ bú tài míngbai · No acabo de entenderlo.

@@ -70,3 +70,70 @@ sentences:
       - {text: 。}
     translation: {es: Normalmente como mientras veo la tele., en: I usually watch TV while I eat.}
     source: {origin: inbox, batch: 022-2026-12-11-valorar-aceptar-y-matices, file: wa-2026-12-09-0245.md, date: '2026-12-09'}
+  - id: s.ji-dian-jian
+    use: say
+    kind: formula
+    segments:
+      - {text: 几, ref: w.ji, pinyin: jǐ}
+      - {text: 点, ref: w.dian.oclock, pinyin: diǎn}
+      - {text: 见, ref: w.jian, pinyin: jiàn}
+      - {text: ？}
+    translation: {es: '¿A qué hora quedamos?', en: 'What time shall we meet?'}
+    source: {origin: inbox, batch: 023-2026-12-11-lo-basico-de-cada-dia, file: nota-2026-12-11-lo-basico-de-cada-dia.md, date: '2026-12-11'}
+  - id: s.ni-ji-dian-shuijiao
+    use: say
+    kind: formula
+    segments:
+      - {text: 你, ref: w.ni, pinyin: nǐ}
+      - {text: 几, ref: w.ji, pinyin: jǐ}
+      - {text: 点, ref: w.dian.oclock, pinyin: diǎn}
+      - {text: 睡觉, ref: w.shuijiao, pinyin: shuìjiào}
+      - {text: ？}
+    translation: {es: '¿A qué hora te acuestas?', en: 'What time do you go to bed?'}
+    source: {origin: inbox, batch: 023-2026-12-11-lo-basico-de-cada-dia, file: nota-2026-12-11-lo-basico-de-cada-dia.md, date: '2026-12-11'}
+  - id: s.wo-yiban-shiyi-dian-shuijiao
+    use: say
+    kind: example
+    useful: true
+    useful_reason: se dice tal cual al hablar de horarios
+    segments:
+      - {text: 我, ref: w.wo, pinyin: wǒ}
+      - {text: 一般, ref: w.yiban.ordinary, pinyin: yìbān}
+      - {text: 十, ref: w.num.shi, pinyin: shí}
+      - {text: 一, ref: w.num.yi, pinyin: yī}
+      - {text: 点, ref: w.dian.oclock, pinyin: diǎn}
+      - {text: 睡觉, ref: w.shuijiao, pinyin: shuìjiào}
+      - {text: 。}
+    translation: {es: Normalmente me acuesto a las once., en: I usually go to bed at eleven.}
+    source: {origin: inbox, batch: 023-2026-12-11-lo-basico-de-cada-dia, file: nota-2026-12-11-lo-basico-de-cada-dia.md, date: '2026-12-11'}
+  - id: s.wo-qiantian-hen-mang
+    use: say
+    kind: example
+    useful: true
+    useful_reason: se dice tal cual al contar los últimos días
+    segments:
+      - {text: 我, ref: w.wo, pinyin: wǒ}
+      - {text: 前天, ref: w.qiantian, pinyin: qiántiān}
+      - {text: 很, ref: w.hen, pinyin: hěn}
+      - {text: 忙, ref: w.mang, pinyin: máng}
+      - {text: 。}
+    translation: {es: Anteayer estuve muy liado., en: I was very busy the day before yesterday.}
+    source: {origin: inbox, batch: 023-2026-12-11-lo-basico-de-cada-dia, file: nota-2026-12-11-lo-basico-de-cada-dia.md, date: '2026-12-11'}
+  - id: s.houtian-jian
+    use: say
+    kind: formula
+    segments:
+      - {text: 后天, ref: w.houtian, pinyin: hòutiān}
+      - {text: 见, ref: w.jian, pinyin: jiàn}
+      - {text: ！}
+    translation: {es: ¡Hasta pasado mañana!, en: See you the day after tomorrow!}
+    source: {origin: inbox, batch: 023-2026-12-11-lo-basico-de-cada-dia, file: nota-2026-12-11-lo-basico-de-cada-dia.md, date: '2026-12-11'}
+  - id: s.yihui-jian
+    use: say
+    kind: formula
+    segments:
+      - {text: 一会, ref: w.yihui, pinyin: yíhuì}
+      - {text: 见, ref: w.jian, pinyin: jiàn}
+      - {text: ！}
+    translation: {es: '¡Hasta luego, nos vemos en un rato!', en: See you in a bit!}
+    source: {origin: inbox, batch: 023-2026-12-11-lo-basico-de-cada-dia, file: nota-2026-12-11-lo-basico-de-cada-dia.md, date: '2026-12-11'}

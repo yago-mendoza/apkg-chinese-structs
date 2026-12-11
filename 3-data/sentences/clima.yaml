@@ -250,3 +250,54 @@ sentences:
       - {text: 。}
     translation: {en: 'It''s sunny today.', es: 'Hoy hace sol.'}
     source: {origin: class, batch: 018-2026-11-23-paneles-y-contrastes, file: 'chat 2026-11-23: apuntes de clase', date: '2026-11-23'}
+  - id: s.wo-zui-xihuan-qiutian
+    use: say
+    kind: example
+    useful: true
+    useful_reason: se dice tal cual al hablar del tiempo o de gustos
+    segments:
+      - {text: 我, ref: w.wo, pinyin: wǒ}
+      - {text: 最, ref: w.zui, pinyin: zuì}
+      - {text: 喜欢, ref: w.xihuan, pinyin: xǐhuan}
+      - {text: 秋天, ref: w.qiutian, pinyin: qiūtiān}
+      - {text: 。}
+    translation: {es: Lo que más me gusta es el otoño., en: Autumn is my favourite season.}
+    source: {origin: inbox, batch: 023-2026-12-11-lo-basico-de-cada-dia, file: nota-2026-12-11-lo-basico-de-cada-dia.md, date: '2026-12-11'}
+  - id: s.madeli-de-xiatian-hen-re
+    use: say
+    kind: example
+    useful: true
+    useful_reason: se dice tal cual al hablar de tu ciudad
+    segments:
+      - {text: 马德里, ref: w.madeli, pinyin: Mǎdélǐ}
+      - {text: 的, ref: w.de, pinyin: de}
+      - {text: 夏天, ref: w.xiatian, pinyin: xiàtiān}
+      - {text: 很, ref: w.hen, pinyin: hěn}
+      - {text: 热, ref: w.re, pinyin: rè}
+      - {text: 。}
+    translation: {es: En Madrid el verano es muy caluroso., en: Summer in Madrid is very hot.}
+    source: {origin: inbox, batch: 023-2026-12-11-lo-basico-de-cada-dia, file: nota-2026-12-11-lo-basico-de-cada-dia.md, date: '2026-12-11'}
+  - id: s.beijing-de-dongtian-hen-leng
+    use: say
+    kind: example
+    useful: true
+    useful_reason: se dice tal cual al comparar ciudades
+    segments:
+      - {text: 北京, ref: w.beijing, pinyin: Běijīng}
+      - {text: 的, ref: w.de, pinyin: de}
+      - {text: 冬天, ref: w.dongtian, pinyin: dōngtiān}
+      - {text: 很, ref: w.hen, pinyin: hěn}
+      - {text: 冷, ref: w.leng, pinyin: lěng}
+      - {text: 。}
+    translation: {es: En Pekín el invierno es muy frío., en: Winter in Beijing is very cold.}
+    source: {origin: inbox, batch: 023-2026-12-11-lo-basico-de-cada-dia, file: nota-2026-12-11-lo-basico-de-cada-dia.md, date: '2026-12-11'}
+  - id: s.chuntian-lai-le
+    use: say
+    kind: formula
+    segments:
+      - {text: 春天, ref: w.chuntian, pinyin: chūntiān}
+      - {text: 来, ref: w.lai, pinyin: lái}
+      - {text: 了, ref: w.le, pinyin: le}
+      - {text: ！}
+    translation: {es: ¡Ya llegó la primavera!, en: Spring is here!}
+    source: {origin: inbox, batch: 023-2026-12-11-lo-basico-de-cada-dia, file: nota-2026-12-11-lo-basico-de-cada-dia.md, date: '2026-12-11'}

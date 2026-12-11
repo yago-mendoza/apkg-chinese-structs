@@ -16,6 +16,15 @@
 - ✅🃏 门口 ménkǒu [mən˧˥ kʰoʊ˧˩˧] · la puerta, la entrada (de un sitio) · _sustantivo_ · Para quedar: 我在门口等你 «te espero en la puerta». Es el sitio de la entrada; la puerta misma es 门. · La boca 口 de la puerta 门: la entrada, donde se queda.
 - ✅🃏 左边 zuǒbian [tswɔ˧˩˧ pjɛn] · la izquierda · _sustantivo_ · 边 es «lado»: 左边 «el lado izquierdo», 右边 «el derecho», 这边 «este lado». 左 solo se usa poco al hablar. · 左 lleva abajo 工, la escuadra que sostiene la mano izquierda mientras la derecha trabaja.
 - ✅🃏 右边 yòubian [joʊ˥˩ pjɛn] · la derecha · _sustantivo_ · 边 es «lado»: 右边 «el lado derecho». Para situar algo: 厕所在右边 «el baño está a la derecha». · 右 lleva abajo 口, la boca: la mano derecha es la que se lleva la comida a la boca.
+- ✅🃏 接 jiē [tɕjɛ˥] · ir a buscar, recoger (a alguien); coger (el teléfono) · _verbo_ · 我去机场接你 «te voy a buscar al aeropuerto». Con el teléfono: 接电话 «coger el teléfono». Lo contrario, 送 «llevar, despedir». · La mano 扌 que recibe a quien llega: ir a buscarlo.
+- ✅🃏 带 dài [taɪ˥˩] · llevar (consigo); llevar (a alguien) · _verbo_ · Llevar algo encima, 你带护照了吗？ «¿llevas el pasaporte?», o llevar a alguien: 我带你去 «te llevo». 带来 es traer. · Un cinturón con cosas colgadas: lo que llevas encima.
+- ✅🃏 转 zhuàn [ʈʂwan˥˩] · dar una vuelta, pasear (por un sitio) · _verbo_ · Doblado, 转转, es dar una vuelta sin prisa: 出去转转 «salir a dar una vuelta». Leído zhuǎn es girar: 往左转 «gira a la izquierda». · El carro 车 que da vueltas: pasear sin rumbo.
+- ✅🃏 停 tíng [tʰiŋ˧˥] · parar · _verbo_ · En un taxi: 请在这里停一下 «pare aquí, por favor». 停车 es aparcar. · La persona 亻 que se queda junto al pabellón 亭: se detiene.
+- ✅🃏 待 dāi [taɪ˥] · quedarse (un tiempo) · _verbo_ · Para cuánto tiempo estás en un sitio: 我要在这里待一个星期 «me quedo una semana». Leído dài es «tratar»: 对待. · Esperar en el camino 彳 un tiempo: quedarse. Dāi suena plano y quieto.
+- ✅🃏 迷路 mílù [mi˧˥ lu˥˩] · perderse · _verbo_ · 我迷路了 «me he perdido». Va con 了 porque ya ha pasado. · Confundido 迷 en el camino 路: perdido.
+- ✅🃏 出差 chūchāi [ʈʂʰu˥ ʈʂʰaɪ˥] · viajar por trabajo · _verbo_ · 我是来出差的 «he venido por trabajo». 他出差了 «está de viaje de trabajo». · Salir 出 con un encargo 差: el viaje de trabajo.
+- ✅🃏 火车站 huǒchēzhàn [xwɔ˧˩˧ ʈʂʰɤ˥ ʈʂan˥˩] · estación de tren · _sustantivo_ · Palabra a palabra: 火车 «tren» + 站 «estación». Igual 地铁站 «estación de metro» y 公交车站 «parada de autobús». · La parada 站 del tren 火车, el coche de fuego de antes.
+- ✅🃏 药店 yàodiàn [jɑʊ˥˩ tjɛn˥˩] · farmacia · _sustantivo_ · 药店在哪里？ «¿dónde hay una farmacia?». 药 es la medicina: 吃药 «tomar la medicina». · La tienda 店 de las medicinas 药, que eran hierbas 艹.
 
 ## 东, 南, 西 y 北
 
@@ -62,3 +71,20 @@ Solo los separa el tono: se distinguen de oído por cómo sube o baja la voz.
 - ✅🃏 我在门口等你。 · wǒ zài ménkǒu děng nǐ · Te espero en la puerta.
 - ✅🃏 厕所在右边。 · cèsuǒ zài yòubian · El baño está a la derecha.
 - ✅🃏 在左边。 · zài zuǒbian · A la izquierda.
+- ✅🃏 我去机场接你。 · wǒ qù jīchǎng jiē nǐ · Te voy a buscar al aeropuerto.
+- ✅🃏 我带你去转转。 · wǒ dài nǐ qù zhuàn zhuan · Te llevo a dar una vuelta.
+- ✅🃏 请在这里停一下。 · qǐng zài zhèlǐ tíng yíxià · Pare aquí, por favor.
+- ✅🃏 我要在这里待一个星期。 · wǒ yào zài zhèlǐ dāi yí ge xīngqī · Me quedo aquí una semana.
+- ✅🃏 我迷路了。 · wǒ mílù le · Me he perdido.
+- ✅🃏 我昨天刚到北京。 · wǒ zuótiān gāng dào Běijīng · Llegué ayer a Pekín.
+- ✅🃏 这是我第一次来中国。 · zhè shì wǒ dì-yī cì lái Zhōngguó · Es la primera vez que vengo a China.
+- ✅🃏 我是来旅游的。 · wǒ shì lái lǚyóu de · He venido de turismo.
+- ✅🃏 我是来出差的。 · wǒ shì lái chūchāi de · He venido por trabajo.
+- ✅🃏 这里有什么好玩的地方？ · zhèlǐ yǒu shénme hǎowán de dìfang · ¿Qué sitios chulos hay por aquí?
+- ✅🃏 附近有超市吗？ · fùjìn yǒu chāoshì ma · ¿Hay algún súper cerca?
+- ✅🃏 去火车站怎么走？ · qù huǒchēzhàn zěnme zǒu · ¿Cómo se va a la estación de tren?
+- ✅🃏 远不远？ · yuǎn bu yuǎn · ¿Está lejos?
+- ✅🃏 要多长时间？ · yào duō cháng shíjiān · ¿Cuánto se tarda?
+- ✅🃏 可以帮我拍照吗？ · kěyǐ bāng wǒ pāizhào ma · ¿Me puedes hacer una foto?
+- ✅🃏 你想去哪里？ · nǐ xiǎng qù nǎlǐ · ¿Adónde quieres ir?
+- ✅🃏 药店在哪里？ · yàodiàn zài nǎlǐ · ¿Dónde hay una farmacia?

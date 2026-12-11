@@ -451,3 +451,444 @@ exercises:
     prompt: {text: 'Dilo en chino, en voz alta: «A la izquierda.»'}
     answer: {meaning: A la izquierda.}
     comments: []
+  - id: x.nuance.dai-zhu
+    added: '2026-12-11'
+    lang: es
+    type: nuance
+    targets: [w.dai.stay]
+    context: [w.zhu.live]
+    skills: [comprehension, discrimination]
+    prompt: {text: '我在北京住 y 我在北京待一个星期: ¿cuál es una estancia corta?'}
+    answer: {short: '待: quedarte un tiempo · 住: vivir o alojarte', meaning: 'Los dos dicen dónde estás. 住 es vivir o dormir
+        en un sitio; 待 dāi cuenta el tiempo que pasas allí: 待一个星期 «quedarse una semana».'}
+    comments: []
+  - id: x.dictation.jie.pickup
+    added: 2026-12-11
+    lang: es
+    type: listen
+    targets: [w.jie.pickup]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: jie1, hanzi: 接, pinyin: jiē, meaning: 'ir a buscar, recoger (a alguien); coger (el teléfono)'}
+    comments: []
+  - id: x.produce.jie.pickup
+    added: 2026-12-11
+    lang: es
+    type: produce
+    targets: [w.jie.pickup]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «ir a buscar, recoger (a alguien); coger (el teléfono)»? Escribe el pinyin.'}
+    answer: {typed: jie1, hanzi: 接, pinyin: jiē, meaning: 'ir a buscar, recoger (a alguien); coger (el teléfono)'}
+    comments: []
+  - id: x.read.jie.pickup
+    added: 2026-12-11
+    lang: es
+    type: read
+    targets: [w.jie.pickup]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 接}
+    answer: {hanzi: 接, pinyin: jiē, meaning: 'ir a buscar, recoger (a alguien); coger (el teléfono)'}
+    comments: []
+  - id: x.dictation.dai.take
+    added: 2026-12-11
+    lang: es
+    type: listen
+    targets: [w.dai.take]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: dai4, hanzi: 带, pinyin: dài, meaning: llevar (consigo); llevar (a alguien)}
+    comments: []
+  - id: x.produce.dai.take
+    added: 2026-12-11
+    lang: es
+    type: produce
+    targets: [w.dai.take]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «llevar (consigo); llevar (a alguien)»? Escribe el pinyin.'}
+    answer: {typed: dai4, hanzi: 带, pinyin: dài, meaning: llevar (consigo); llevar (a alguien)}
+    comments: []
+  - id: x.read.dai.take
+    added: 2026-12-11
+    lang: es
+    type: read
+    targets: [w.dai.take]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 带}
+    answer: {hanzi: 带, pinyin: dài, meaning: llevar (consigo); llevar (a alguien)}
+    comments: []
+  - id: x.dictation.zhuan.stroll
+    added: 2026-12-11
+    lang: es
+    type: listen
+    targets: [w.zhuan.stroll]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: zhuan4, hanzi: 转, pinyin: zhuàn, meaning: 'dar una vuelta, pasear (por un sitio)'}
+    comments: []
+  - id: x.produce.zhuan.stroll
+    added: 2026-12-11
+    lang: es
+    type: produce
+    targets: [w.zhuan.stroll]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «dar una vuelta, pasear (por un sitio)»? Escribe el pinyin.'}
+    answer: {typed: zhuan4, hanzi: 转, pinyin: zhuàn, meaning: 'dar una vuelta, pasear (por un sitio)'}
+    comments: []
+  - id: x.read.zhuan.stroll
+    added: 2026-12-11
+    lang: es
+    type: read
+    targets: [w.zhuan.stroll]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 转}
+    answer: {hanzi: 转, pinyin: zhuàn, meaning: 'dar una vuelta, pasear (por un sitio)'}
+    comments: []
+  - id: x.dictation.ting.stop
+    added: 2026-12-11
+    lang: es
+    type: listen
+    targets: [w.ting.stop]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: ting2, hanzi: 停, pinyin: tíng, meaning: parar}
+    comments: []
+  - id: x.produce.ting.stop
+    added: 2026-12-11
+    lang: es
+    type: produce
+    targets: [w.ting.stop]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «parar»? Escribe el pinyin.'}
+    answer: {typed: ting2, hanzi: 停, pinyin: tíng, meaning: parar}
+    comments: []
+  - id: x.read.ting.stop
+    added: 2026-12-11
+    lang: es
+    type: read
+    targets: [w.ting.stop]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 停}
+    answer: {hanzi: 停, pinyin: tíng, meaning: parar}
+    comments: []
+  - id: x.dictation.dai.stay
+    added: 2026-12-11
+    lang: es
+    type: listen
+    targets: [w.dai.stay]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: dai1, hanzi: 待, pinyin: dāi, meaning: quedarse (un tiempo)}
+    comments: []
+  - id: x.produce.dai.stay
+    added: 2026-12-11
+    lang: es
+    type: produce
+    targets: [w.dai.stay]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «quedarse (un tiempo)»? Escribe el pinyin.'}
+    answer: {typed: dai1, hanzi: 待, pinyin: dāi, meaning: quedarse (un tiempo)}
+    comments: []
+  - id: x.read.dai.stay
+    added: 2026-12-11
+    lang: es
+    type: read
+    targets: [w.dai.stay]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 待}
+    answer: {hanzi: 待, pinyin: dāi, meaning: quedarse (un tiempo)}
+    comments: []
+  - id: x.dictation.milu
+    added: 2026-12-11
+    lang: es
+    type: listen
+    targets: [w.milu]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: mi2 lu4, hanzi: 迷路, pinyin: mílù, meaning: perderse}
+    comments: []
+  - id: x.produce.milu
+    added: 2026-12-11
+    lang: es
+    type: produce
+    targets: [w.milu]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «perderse»? Escribe el pinyin.'}
+    answer: {typed: mi2 lu4, hanzi: 迷路, pinyin: mílù, meaning: perderse}
+    comments: []
+  - id: x.read.milu
+    added: 2026-12-11
+    lang: es
+    type: read
+    targets: [w.milu]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 迷路}
+    answer: {hanzi: 迷路, pinyin: mílù, meaning: perderse}
+    comments: []
+  - id: x.dictation.chuchai
+    added: 2026-12-11
+    lang: es
+    type: listen
+    targets: [w.chuchai]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: chu1 chai1, hanzi: 出差, pinyin: chūchāi, meaning: viajar por trabajo}
+    comments: []
+  - id: x.produce.chuchai
+    added: 2026-12-11
+    lang: es
+    type: produce
+    targets: [w.chuchai]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «viajar por trabajo»? Escribe el pinyin.'}
+    answer: {typed: chu1 chai1, hanzi: 出差, pinyin: chūchāi, meaning: viajar por trabajo}
+    comments: []
+  - id: x.read.chuchai
+    added: 2026-12-11
+    lang: es
+    type: read
+    targets: [w.chuchai]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 出差}
+    answer: {hanzi: 出差, pinyin: chūchāi, meaning: viajar por trabajo}
+    comments: []
+  - id: x.dictation.huochezhan
+    added: 2026-12-11
+    lang: es
+    type: listen
+    targets: [w.huochezhan]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: huo3 che1 zhan4, hanzi: 火车站, pinyin: huǒchēzhàn, meaning: estación de tren}
+    comments: []
+  - id: x.produce.huochezhan
+    added: 2026-12-11
+    lang: es
+    type: produce
+    targets: [w.huochezhan]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «estación de tren»? Escribe el pinyin.'}
+    answer: {typed: huo3 che1 zhan4, hanzi: 火车站, pinyin: huǒchēzhàn, meaning: estación de tren}
+    comments: []
+  - id: x.read.huochezhan
+    added: 2026-12-11
+    lang: es
+    type: read
+    targets: [w.huochezhan]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 火车站}
+    answer: {hanzi: 火车站, pinyin: huǒchēzhàn, meaning: estación de tren}
+    comments: []
+  - id: x.dictation.yaodian
+    added: 2026-12-11
+    lang: es
+    type: listen
+    targets: [w.yaodian]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: yao4 dian4, hanzi: 药店, pinyin: yàodiàn, meaning: farmacia}
+    comments: []
+  - id: x.produce.yaodian
+    added: 2026-12-11
+    lang: es
+    type: produce
+    targets: [w.yaodian]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «farmacia»? Escribe el pinyin.'}
+    answer: {typed: yao4 dian4, hanzi: 药店, pinyin: yàodiàn, meaning: farmacia}
+    comments: []
+  - id: x.read.yaodian
+    added: 2026-12-11
+    lang: es
+    type: read
+    targets: [w.yaodian]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 药店}
+    answer: {hanzi: 药店, pinyin: yàodiàn, meaning: farmacia}
+    comments: []
+  - id: x.produce.wo-qu-jichang-jie-ni
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.wo-qu-jichang-jie-ni
+    targets: [s.wo-qu-jichang-jie-ni]
+    context: [w.wo, w.qu, w.jichang, w.jie.pickup, w.ni]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Te voy a buscar al aeropuerto.»'}
+    answer: {meaning: Te voy a buscar al aeropuerto.}
+    comments: []
+  - id: x.produce.qing-zai-zheli-ting-yixia
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.qing-zai-zheli-ting-yixia
+    targets: [s.qing-zai-zheli-ting-yixia]
+    context: [w.qing, w.zai.at, w.zheli, w.ting.stop, w.yixia]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Pare aquí, por favor.»'}
+    answer: {meaning: 'Pare aquí, por favor.'}
+    comments: []
+  - id: x.produce.wo-yao-zai-zheli-dai-yi-ge-xingqi
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.wo-yao-zai-zheli-dai-yi-ge-xingqi
+    targets: [s.wo-yao-zai-zheli-dai-yi-ge-xingqi]
+    context: [w.wo, w.yao, w.zai.at, w.zheli, w.dai.stay, w.num.yi, w.ge, w.xingqi]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Me quedo aquí una semana.»'}
+    answer: {meaning: Me quedo aquí una semana.}
+    comments: []
+  - id: x.produce.wo-milu-le
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.wo-milu-le
+    targets: [s.wo-milu-le]
+    context: [w.wo, w.milu, w.le]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Me he perdido.»'}
+    answer: {meaning: Me he perdido.}
+    comments: []
+  - id: x.produce.wo-zuotian-gang-dao-beijing
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.wo-zuotian-gang-dao-beijing
+    targets: [s.wo-zuotian-gang-dao-beijing]
+    context: [w.wo, w.zuotian, w.gang, w.dao.reach, w.beijing]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Llegué ayer a Pekín.»'}
+    answer: {meaning: Llegué ayer a Pekín.}
+    comments: []
+  - id: x.produce.zhe-shi-wo-diyici-lai-zhongguo
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.zhe-shi-wo-diyici-lai-zhongguo
+    targets: [s.zhe-shi-wo-diyici-lai-zhongguo]
+    context: [w.zhe, w.shi, w.wo, w.diyici, w.lai, w.zhongguo]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Es la primera vez que vengo a China.»'}
+    answer: {meaning: Es la primera vez que vengo a China.}
+    comments: []
+  - id: x.produce.wo-shi-lai-lvyou-de
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.wo-shi-lai-lvyou-de
+    targets: [s.wo-shi-lai-lvyou-de]
+    context: [w.wo, w.shi, w.lai, w.lvyou, w.de]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «He venido de turismo.»'}
+    answer: {meaning: He venido de turismo.}
+    comments: []
+  - id: x.produce.wo-shi-lai-chuchai-de
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.wo-shi-lai-chuchai-de
+    targets: [s.wo-shi-lai-chuchai-de]
+    context: [w.wo, w.shi, w.lai, w.chuchai, w.de]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «He venido por trabajo.»'}
+    answer: {meaning: He venido por trabajo.}
+    comments: []
+  - id: x.produce.zheli-you-shenme-haowan-de-difang
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.zheli-you-shenme-haowan-de-difang
+    targets: [s.zheli-you-shenme-haowan-de-difang]
+    context: [w.zheli, w.you.have, w.shenme, w.haowan, w.de, w.difang]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «¿Qué sitios chulos hay por aquí?»'}
+    answer: {meaning: '¿Qué sitios chulos hay por aquí?'}
+    comments: []
+  - id: x.produce.fujin-you-chaoshi-ma
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.fujin-you-chaoshi-ma
+    targets: [s.fujin-you-chaoshi-ma]
+    context: [w.fujin, w.you.have, w.chaoshi, w.ma]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «¿Hay algún súper cerca?»'}
+    answer: {meaning: '¿Hay algún súper cerca?'}
+    comments: []
+  - id: x.produce.qu-huochezhan-zenme-zou
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.qu-huochezhan-zenme-zou
+    targets: [s.qu-huochezhan-zenme-zou]
+    context: [w.qu, w.huochezhan, w.zenme, w.zou]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «¿Cómo se va a la estación de tren?»'}
+    answer: {meaning: '¿Cómo se va a la estación de tren?'}
+    comments: []
+  - id: x.produce.yao-duo-chang-shijian
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.yao-duo-chang-shijian
+    targets: [s.yao-duo-chang-shijian]
+    context: [w.yao, w.duo, w.chang, w.shijian]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «¿Cuánto se tarda?»'}
+    answer: {meaning: '¿Cuánto se tarda?'}
+    comments: []
+  - id: x.produce.keyi-bang-wo-paizhao-ma
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.keyi-bang-wo-paizhao-ma
+    targets: [s.keyi-bang-wo-paizhao-ma]
+    context: [w.keyi, w.bang, w.wo, w.paizhao, w.ma]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «¿Me puedes hacer una foto?»'}
+    answer: {meaning: '¿Me puedes hacer una foto?'}
+    comments: []
+  - id: x.produce.ni-xiang-qu-nali
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.ni-xiang-qu-nali
+    targets: [s.ni-xiang-qu-nali]
+    context: [w.ni, w.xiang, w.qu, w.nali]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «¿Adónde quieres ir?»'}
+    answer: {meaning: '¿Adónde quieres ir?'}
+    comments: []
+  - id: x.produce.yaodian-zai-nali
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.yaodian-zai-nali
+    targets: [s.yaodian-zai-nali]
+    context: [w.yaodian, w.zai.at, w.nali]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «¿Dónde hay una farmacia?»'}
+    answer: {meaning: '¿Dónde hay una farmacia?'}
+    comments: []
+  - id: x.produce.wo-dai-ni-qu-zhuanzhuan
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.wo-dai-ni-qu-zhuanzhuan
+    targets: [s.wo-dai-ni-qu-zhuanzhuan]
+    context: [w.wo, w.dai.take, w.ni, w.qu, w.zhuan.stroll]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Te llevo a dar una vuelta.»'}
+    answer: {meaning: Te llevo a dar una vuelta.}
+    comments: []
+  - id: x.produce.yuan-bu-yuan
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.yuan-bu-yuan
+    targets: [s.yuan-bu-yuan]
+    context: [w.yuan.far, w.bu]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «¿Está lejos?»'}
+    answer: {meaning: '¿Está lejos?'}
+    comments: []

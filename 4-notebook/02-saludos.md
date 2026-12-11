@@ -47,6 +47,7 @@
 - ✅🃏 你呢 nǐ ne [ni˧˩˧ nɤ] · ¿y tú? · _expresión_ · Palabra a palabra: 你 «tú» + 呢 (partícula que devuelve la pregunta). 我很好，你呢？ «estoy bien, ¿y tú?». · 呢 devuelve la pelota: lo que te han preguntado, ahora para el otro (我很好，你呢).
 - ✅🃏 改天 gǎitiān [kaɪ˧˩˧ tʰjɛn˥] · otro día (sin fijar cuál) · _adverbio_ · 改 «cambiar» + 天 «día»: cambiar de día. Lo dejas para otro, sin decir cuál. · 改天 deja el día sin fijar; 下次 es «la próxima vez» que toque. · 改天 es «cambiar de día», pero hace de cuándo, como 有空 «cuando haya tiempo» o 回头 huítóu «luego»: 改天再聊吧, 有空再聊吧. Se parece a nuestro «a la vuelta».
 - ✅🃏 约会 yuēhuì [ɥœ˥ xweɪ˥˩] · cita (de pareja); tener una cita · _verbo_ · 约 «quedar» + 会 «encuentro». Para quedar con amigos se dice 约 o 见面; 约会 suena a cita romántica. · Una cita 约 que acaba en encuentro 会: la cita de pareja.
+- ✅🃏 随便 suíbiàn [sweɪ˧˥ pjɛn˥˩] · como quieras, lo que sea; sin cumplidos · _adjetivo_ · Al recibir a alguien: 随便坐 «siéntate donde quieras». Como respuesta, 随便 «me da igual», que suena seco si va solo; con 都可以 queda más amable. · Seguir 随 lo que sea cómodo 便: como quieras.
 
 ## Saludos con 好
 
@@ -206,3 +207,6 @@ Los dos llevan 纟 a la izquierda; los separa la derecha.
 - ✅🃏 下次一起啊！ · xiàcì yìqǐ a · ¡La próxima, juntos!
 - ✅🃏 有空一起吃饭？ · yǒukòng yìqǐ chīfàn · ¿Comemos juntos cuando tengas un rato?
 - ✅🃏 你也喜欢喝茶啊？ · nǐ yě xǐhuan hē chá a · ¿A ti también te gusta el té?
+- ✅🃏 请进！ · qǐng jìn · ¡Pasa, pasa!
+- ✅🃏 随便坐！ · suíbiàn zuò · ¡Siéntate donde quieras!
+- ✅🃏 到了告诉我。 · dào le gàosu wǒ · Avísame cuando llegues.

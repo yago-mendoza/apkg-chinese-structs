@@ -135,3 +135,4 @@ Suenan igual, dào: 到 «llegar» lleva 至 a la izquierda; 倒 «echar», una 
 - ✅🃏 下次我买单。 · xiàcì wǒ mǎidān · La próxima vez pago yo.
 - ✅🃏 请给我一杯水。 · qǐng gěi wǒ yì bēi shuǐ · Deme un vaso de agua, por favor.
 - ✅🃏 这个菜有猪肉的吗？ · zhè ge cài yǒu zhūròu de ma · ¿Este plato lo hay con cerdo?
+- ✅🃏 这里的菜太好吃了！ · zhèlǐ de cài tài hǎochī le · ¡La comida de aquí está buenísima!

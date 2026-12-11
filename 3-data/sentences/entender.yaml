@@ -1031,3 +1031,79 @@ sentences:
     translation: {es: 'Estás cansado, ¿no?', en: 'You''re tired, aren''t you?'}
     source: {origin: gaps, batch: 022-2026-12-11-valorar-aceptar-y-matices, file: 'propuesta del agente: HSK 1 por frecuencia
         (vida diaria)', date: '2026-12-11'}
+  - id: s.ni-neng-xie-yixia-ma
+    use: say
+    kind: formula
+    segments:
+      - {text: 你, ref: w.ni, pinyin: nǐ}
+      - {text: 能, ref: w.neng, pinyin: néng}
+      - {text: 写, ref: w.xie, pinyin: xiě}
+      - {text: 一下, ref: w.yixia, pinyin: yíxià}
+      - {text: 吗, ref: w.ma, pinyin: ma}
+      - {text: ？}
+    translation: {es: '¿Me lo puedes escribir?', en: 'Could you write it down?'}
+    source: {origin: inbox, batch: 023-2026-12-11-lo-basico-de-cada-dia, file: nota-2026-12-11-lo-basico-de-cada-dia.md, date: '2026-12-11'}
+  - id: s.yuanlai-shi-zheyang
+    use: say
+    kind: formula
+    segments:
+      - {text: 原来, ref: w.yuanlai, pinyin: yuánlái}
+      - {text: 是, ref: w.shi, pinyin: shì}
+      - {text: 这样, ref: w.zheyang, pinyin: zhèyàng}
+      - {text: ！}
+    translation: {es: '¡Ah, así que era eso!', en: 'Oh, so that''s how it is!'}
+    source: {origin: inbox, batch: 023-2026-12-11-lo-basico-de-cada-dia, file: nota-2026-12-11-lo-basico-de-cada-dia.md, date: '2026-12-11'}
+  - id: s.mei-xiangdao-zheme-haochi
+    use: say
+    kind: formula
+    segments:
+      - {text: 没想到, ref: e.meixiangdao, pinyin: méi xiǎngdào}
+      - {text: 这么, ref: w.zheme, pinyin: zhème}
+      - {text: 好吃, ref: w.haochi, pinyin: hǎochī}
+      - {text: ！}
+    translation: {es: ¡No me esperaba que estuviera tan bueno!, en: I didn't expect it to be so good!}
+    source: {origin: inbox, batch: 023-2026-12-11-lo-basico-de-cada-dia, file: nota-2026-12-11-lo-basico-de-cada-dia.md, date: '2026-12-11'}
+  - id: s.guaibude-ni-de-zhongwen-zheme-hao
+    use: say
+    kind: formula
+    segments:
+      - {text: 怪不得, ref: w.guaibude, pinyin: guàibude}
+      - {text: 你, ref: w.ni, pinyin: nǐ}
+      - {text: 的, ref: w.de, pinyin: de}
+      - {text: 中文, ref: w.zhongwen, pinyin: Zhōngwén}
+      - {text: 这么, ref: w.zheme, pinyin: zhème}
+      - {text: 好, ref: w.hao, pinyin: hǎo}
+      - {text: ！}
+    translation: {es: ¡Con razón hablas tan bien chino!, en: No wonder your Chinese is so good!}
+    source: {origin: inbox, batch: 023-2026-12-11-lo-basico-de-cada-dia, file: nota-2026-12-11-lo-basico-de-cada-dia.md, date: '2026-12-11'}
+  - id: s.gen-xibanya-bu-yiyang
+    use: say
+    kind: formula
+    segments:
+      - {text: 跟, ref: w.gen, pinyin: gēn}
+      - {text: 西班牙, ref: w.xibanya, pinyin: Xībānyá}
+      - {text: 不, ref: w.bu, pinyin: bù}
+      - {text: 一样, ref: w.yiyang, pinyin: yíyàng}
+      - {text: 。}
+    translation: {es: Es distinto que en España., en: It's different from Spain.}
+    source: {origin: inbox, batch: 023-2026-12-11-lo-basico-de-cada-dia, file: nota-2026-12-11-lo-basico-de-cada-dia.md, date: '2026-12-11'}
+  - id: s.gen-xibanya-chabuduo
+    use: say
+    kind: formula
+    segments:
+      - {text: 跟, ref: w.gen, pinyin: gēn}
+      - {text: 西班牙, ref: w.xibanya, pinyin: Xībānyá}
+      - {text: 差不多, ref: w.chabuduo, pinyin: chàbuduō}
+      - {text: 。}
+    translation: {es: Es más o menos como en España., en: It's about the same as in Spain.}
+    source: {origin: inbox, batch: 023-2026-12-11-lo-basico-de-cada-dia, file: nota-2026-12-11-lo-basico-de-cada-dia.md, date: '2026-12-11'}
+  - id: s.wo-bu-tai-mingbai
+    use: say
+    kind: formula
+    segments:
+      - {text: 我, ref: w.wo, pinyin: wǒ}
+      - {text: 不太, ref: e.butai, pinyin: bú tài}
+      - {text: 明白, ref: w.mingbai, pinyin: míngbai}
+      - {text: 。}
+    translation: {es: No acabo de entenderlo., en: I don't quite understand.}
+    source: {origin: inbox, batch: 023-2026-12-11-lo-basico-de-cada-dia, file: nota-2026-12-11-lo-basico-de-cada-dia.md, date: '2026-12-11'}

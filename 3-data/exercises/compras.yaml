@@ -2568,3 +2568,290 @@ exercises:
     prompt: {text: 'Dilo en chino, en voz alta: «¿Dónde está mi cartera?»'}
     answer: {meaning: '¿Dónde está mi cartera?'}
     comments: []
+  - id: x.nuance.huan-bian
+    added: '2026-12-11'
+    lang: es
+    type: nuance
+    targets: [w.huan, w.bian.change]
+    skills: [comprehension, discrimination]
+    prompt: {text: '我想换一个 y 你变了: ¿qué cambia en cada una?'}
+    answer: {short: '换: una cosa por otra · 变: algo cambia por sí mismo', meaning: 'Los dos son cambiar. 换 pone otra cosa en
+        su lugar: 换钱, 换衣服; 变 es volverse distinto: 天气变冷了.'}
+    comments: []
+  - id: x.dictation.cun
+    added: 2026-12-11
+    lang: es
+    type: listen
+    targets: [w.cun]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: cun2, hanzi: 存, pinyin: cún, meaning: 'guardar, ahorrar (dinero)'}
+    comments: []
+  - id: x.produce.cun
+    added: 2026-12-11
+    lang: es
+    type: produce
+    targets: [w.cun]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «guardar, ahorrar (dinero)»? Escribe el pinyin.'}
+    answer: {typed: cun2, hanzi: 存, pinyin: cún, meaning: 'guardar, ahorrar (dinero)'}
+    comments: []
+  - id: x.read.cun
+    added: 2026-12-11
+    lang: es
+    type: read
+    targets: [w.cun]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 存}
+    answer: {hanzi: 存, pinyin: cún, meaning: 'guardar, ahorrar (dinero)'}
+    comments: []
+  - id: x.dictation.zhuan
+    added: 2026-12-11
+    lang: es
+    type: listen
+    targets: [w.zhuan]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: zhuan4, hanzi: 赚, pinyin: zhuàn, meaning: ganar (dinero)}
+    comments: []
+  - id: x.produce.zhuan
+    added: 2026-12-11
+    lang: es
+    type: produce
+    targets: [w.zhuan]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «ganar (dinero)»? Escribe el pinyin.'}
+    answer: {typed: zhuan4, hanzi: 赚, pinyin: zhuàn, meaning: ganar (dinero)}
+    comments: []
+  - id: x.read.zhuan
+    added: 2026-12-11
+    lang: es
+    type: read
+    targets: [w.zhuan]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 赚}
+    answer: {hanzi: 赚, pinyin: zhuàn, meaning: ganar (dinero)}
+    comments: []
+  - id: x.dictation.huan
+    added: 2026-12-11
+    lang: es
+    type: listen
+    targets: [w.huan]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: huan4, hanzi: 换, pinyin: huàn, meaning: cambiar (una cosa por otra)}
+    comments: []
+  - id: x.produce.huan
+    added: 2026-12-11
+    lang: es
+    type: produce
+    targets: [w.huan]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «cambiar (una cosa por otra)»? Escribe el pinyin.'}
+    answer: {typed: huan4, hanzi: 换, pinyin: huàn, meaning: cambiar (una cosa por otra)}
+    comments: []
+  - id: x.read.huan
+    added: 2026-12-11
+    lang: es
+    type: read
+    targets: [w.huan]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 换}
+    answer: {hanzi: 换, pinyin: huàn, meaning: cambiar (una cosa por otra)}
+    comments: []
+  - id: x.dictation.shou.receive
+    added: 2026-12-11
+    lang: es
+    type: listen
+    targets: [w.shou.receive]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: shou1, hanzi: 收, pinyin: shōu, meaning: 'recibir, aceptar; recoger'}
+    comments: []
+  - id: x.produce.shou.receive
+    added: 2026-12-11
+    lang: es
+    type: produce
+    targets: [w.shou.receive]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «recibir, aceptar; recoger»? Escribe el pinyin.'}
+    answer: {typed: shou1, hanzi: 收, pinyin: shōu, meaning: 'recibir, aceptar; recoger'}
+    comments: []
+  - id: x.read.shou.receive
+    added: 2026-12-11
+    lang: es
+    type: read
+    targets: [w.shou.receive]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 收}
+    answer: {hanzi: 收, pinyin: shōu, meaning: 'recibir, aceptar; recoger'}
+    comments: []
+  - id: x.dictation.xianjin
+    added: 2026-12-11
+    lang: es
+    type: listen
+    targets: [w.xianjin]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: xian4 jin1, hanzi: 现金, pinyin: xiànjīn, meaning: 'efectivo, dinero en metálico'}
+    comments: []
+  - id: x.produce.xianjin
+    added: 2026-12-11
+    lang: es
+    type: produce
+    targets: [w.xianjin]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «efectivo, dinero en metálico»? Escribe el pinyin.'}
+    answer: {typed: xian4 jin1, hanzi: 现金, pinyin: xiànjīn, meaning: 'efectivo, dinero en metálico'}
+    comments: []
+  - id: x.read.xianjin
+    added: 2026-12-11
+    lang: es
+    type: read
+    targets: [w.xianjin]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 现金}
+    answer: {hanzi: 现金, pinyin: xiànjīn, meaning: 'efectivo, dinero en metálico'}
+    comments: []
+  - id: x.dictation.ji.mail
+    added: 2026-12-11
+    lang: es
+    type: listen
+    targets: [w.ji.mail]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: ji4, hanzi: 寄, pinyin: jì, meaning: enviar (por correo)}
+    comments: []
+  - id: x.produce.ji.mail
+    added: 2026-12-11
+    lang: es
+    type: produce
+    targets: [w.ji.mail]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «enviar (por correo)»? Escribe el pinyin.'}
+    answer: {typed: ji4, hanzi: 寄, pinyin: jì, meaning: enviar (por correo)}
+    comments: []
+  - id: x.read.ji.mail
+    added: 2026-12-11
+    lang: es
+    type: read
+    targets: [w.ji.mail]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 寄}
+    answer: {hanzi: 寄, pinyin: jì, meaning: enviar (por correo)}
+    comments: []
+  - id: x.produce.wo-zai-cun-qian
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.wo-zai-cun-qian
+    targets: [s.wo-zai-cun-qian]
+    context: [w.wo, w.zai.progressive, w.cun, w.qian]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Estoy ahorrando.»'}
+    answer: {meaning: Estoy ahorrando.}
+    comments: []
+  - id: x.produce.ta-zhuan-hen-duo-qian
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.ta-zhuan-hen-duo-qian
+    targets: [s.ta-zhuan-hen-duo-qian]
+    context: [w.ta.he, w.zhuan, w.hen, w.duo, w.qian]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Gana mucho dinero.»'}
+    answer: {meaning: Gana mucho dinero.}
+    comments: []
+  - id: x.produce.wo-xiang-huan-yi-ge
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.wo-xiang-huan-yi-ge
+    targets: [s.wo-xiang-huan-yi-ge]
+    context: [w.wo, w.xiang, w.huan, w.num.yi, w.ge]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Quiero cambiarlo por otro.»'}
+    answer: {meaning: Quiero cambiarlo por otro.}
+    comments: []
+  - id: x.listen.women-bu-shou-xianjin
+    added: 2026-12-11
+    lang: es
+    type: listen
+    sentence: s.women-bu-shou-xianjin
+    targets: [s.women-bu-shou-xianjin]
+    context: [w.women, w.bu, w.shou.receive, w.xianjin]
+    skills: [listening, comprehension]
+    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
+    answer: {meaning: No aceptamos efectivo.}
+    comments: []
+  - id: x.produce.wo-yao-ji-zhege
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.wo-yao-ji-zhege
+    targets: [s.wo-yao-ji-zhege]
+    context: [w.wo, w.yao, w.ji.mail, w.zhe, w.ge]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Quiero enviar esto.»'}
+    answer: {meaning: Quiero enviar esto.}
+    comments: []
+  - id: x.produce.keyi-yong-weixin-ma
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.keyi-yong-weixin-ma
+    targets: [s.keyi-yong-weixin-ma]
+    context: [w.keyi, w.yong, w.weixin, w.ma]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «¿Puedo pagar con WeChat?»'}
+    answer: {meaning: '¿Puedo pagar con WeChat?'}
+    comments: []
+  - id: x.dictation.fu
+    added: 2026-12-11
+    lang: es
+    type: listen
+    targets: [w.fu]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: fu4, hanzi: 付, pinyin: fù, meaning: 'pagar (el verbo suelto: 我来付)'}
+    comments: []
+  - id: x.produce.fu
+    added: 2026-12-11
+    lang: es
+    type: produce
+    targets: [w.fu]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «pagar (el verbo suelto: 我来付)»? Escribe el pinyin.'}
+    answer: {typed: fu4, hanzi: 付, pinyin: fù, meaning: 'pagar (el verbo suelto: 我来付)'}
+    comments: []
+  - id: x.read.fu
+    added: 2026-12-11
+    lang: es
+    type: read
+    targets: [w.fu]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 付}
+    answer: {hanzi: 付, pinyin: fù, meaning: 'pagar (el verbo suelto: 我来付)'}
+    comments: []
+  - id: x.produce.wo-lai-fu-ba
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.wo-lai-fu-ba
+    targets: [s.wo-lai-fu-ba]
+    context: [w.wo, w.lai, w.fu, w.ba.particle]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Pago yo.»'}
+    answer: {meaning: Pago yo.}
+    comments: []
+  - id: x.produce.keyi-fu-xianjin-ma
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.keyi-fu-xianjin-ma
+    targets: [s.keyi-fu-xianjin-ma]
+    context: [w.keyi, w.fu, w.xianjin, w.ma]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «¿Puedo pagar en efectivo?»'}
+    answer: {meaning: '¿Puedo pagar en efectivo?'}
+    comments: []

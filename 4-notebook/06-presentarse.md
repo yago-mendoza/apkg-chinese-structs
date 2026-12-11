@@ -55,6 +55,11 @@
 - ✅🃏 见到 jiàndào [tɕjɛn˥˩ tɑʊ˥˩] · ver (a alguien), encontrarse con · _verbo_ · 见: un ojo sobre unas piernas 儿 que andan, ver. 到: llegar. Ver por fin a alguien que ha llegado. Jiàn y dào caen, como dos pasos firmes. · 我想再见到你 «quiero volver a verte». Con 见到 no se confunde con 再见 «adiós»: 我想再见你 se puede leer «quiero decirte adiós otra vez». · 见 «ver» + 到 «llegar, conseguir»: ver de verdad, encontrarse.
 - ✅🃏 法国 Fǎguó [fa˧˩˧ kwɔ˧˥] · Francia · _nombre propio_ · 法 fǎ suena a «France»: 法国 es Francia. Fǎ baja y sube, como la curva de una baguette.
 - ✅🃏 加拿大 Jiānádà [tɕja˥ na˧˥ ta˥˩] · Canadá · _nombre propio_ · Jiā-ná-dà suena casi igual que «Canadá»: una sílaba alta, una que sube y una que cae. · Se escribe por cómo suena, Jiā-ná-dà: no busques el sentido de cada hanzi (加 «sumar», 拿 «coger», 大 «grande»).
+- ✅🃏 微信 Wēixìn [weɪ˥ ɕin˥˩] · WeChat · _nombre propio_ · La aplicación de mensajes y pagos de China: 加个微信吧 «¿nos agregamos en WeChat?», 发微信 «mandar un WeChat», 可以用微信吗？ «¿puedo pagar con WeChat?». · Mensajes 信 pequeños 微: los del móvil.
+- ✅🃏 加 jiā [tɕja˥] · añadir, sumar; agregar (un contacto) · _verbo_ · En la calle sobre todo para agregar a alguien: 加个微信吧. También es sumar: 一加一. · La fuerza 力 de la boca 口 que añade algo más: sumar.
+- ✅🃏 兄弟姐妹 xiōngdì jiěmèi [ɕjʊŋ˥ ti˥˩ tɕjɛ˧˩˧ meɪ˥˩] · hermanos (en general) · _expresión_ · Palabra a palabra: 兄 «hermano mayor», 弟 «hermano menor», 姐 «hermana mayor», 妹 «hermana menor». Se pregunta con 你有兄弟姐妹吗？ «¿tienes hermanos?». · Los cuatro hermanos en fila, de mayor a menor: chicos primero, chicas después.
+- ✅🃏 结婚 jiéhūn [tɕjɛ˧˥ xwən˥] · casarse · _verbo_ · 你结婚了吗？ «¿estás casado?» es pregunta corriente en China, nada atrevida. Para esquivarla con gracia: 你猜！ «¡adivina!». · Atar 结 el lazo de la boda 婚: casarse.
+- ✅🃏 马德里 Mǎdélǐ [ma˧˩˧ tɤ˧˥ li˧˩˧] · Madrid · _nombre propio_ · 我是从马德里来的 «soy de Madrid», 欢迎来马德里！ «¡bienvenido a Madrid!». · Mǎ-dé-lǐ: Ma-drid dicho a la china, con caballo 马 delante.
 
 ## 美, 每 y 没: mei
 
@@ -251,3 +256,18 @@ Misma sílaba, distinto tono.
 - ✅🃏 你来北京多久了？ · nǐ lái Běijīng duōjiǔ le · ¿Cuánto llevas en Pekín?
 - ✅🃏 你以后想住在中国吗？ · nǐ yǐhòu xiǎng zhù zài Zhōngguó ma · ¿Te gustaría vivir en China más adelante?
 - ✅🃏 你是说你家还是我家？ · nǐ shì shuō nǐ jiā háishi wǒ jiā · ¿Quieres decir tu casa o la mía?
+- ✅🃏 加个微信吧！ · jiā ge Wēixìn ba · ¿Nos agregamos en WeChat?
+- ✅🃏 你有兄弟姐妹吗？ · nǐ yǒu xiōngdì jiěmèi ma · ¿Tienes hermanos?
+- ✅🃏 你结婚了吗？ · nǐ jiéhūn le ma · ¿Estás casado?
+- ✅🃏 你猜！ · nǐ cāi · ¡Adivina!
+- ✅🃏 我是从马德里来的。 · wǒ shì cóng Mǎdélǐ lái de · Soy de Madrid.
+- ✅🃏 欢迎来马德里！ · huānyíng lái Mǎdélǐ · ¡Bienvenido a Madrid!
+- ✅🃏 你是哪里人？ · nǐ shì nǎlǐ rén · ¿De dónde eres?
+- ✅🃏 我的中文不太好。 · wǒ de Zhōngwén bú tài hǎo · Mi chino no es muy bueno.
+- ✅🃏 哪里哪里！ · nǎlǐ nǎlǐ · ¡Qué va, qué va! (al recibir un elogio)
+- ✅🃏 你喜欢这里吗？ · nǐ xǐhuan zhèlǐ ma · ¿Te gusta esto?
+- ✅🃏 你平时喜欢做什么？ · nǐ píngshí xǐhuan zuò shénme · ¿Qué te gusta hacer normalmente?
+- ✅🃏 周末你一般做什么？ · zhōumò nǐ yìbān zuò shénme · ¿Qué sueles hacer los fines de semana?
+- ✅🃏 你去过西班牙吗？ · nǐ qù guo Xībānyá ma · ¿Has estado en España?
+- ✅🃏 你什么时候到？ · nǐ shénme shíhou dào · ¿Cuándo llegas?
+- ✅🃏 我住在马德里。 · wǒ zhù zài Mǎdélǐ · Vivo en Madrid.

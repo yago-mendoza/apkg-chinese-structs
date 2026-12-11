@@ -2065,3 +2065,227 @@ exercises:
     prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 听见}
     answer: {hanzi: 听见, pinyin: tīngjiàn, meaning: oír (que llega el sonido)}
     comments: []
+  - id: x.dictation.yuanlai
+    added: 2026-12-11
+    lang: es
+    type: listen
+    targets: [w.yuanlai]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: yuan2 lai2, hanzi: 原来, pinyin: yuánlái, meaning: así que (era eso); al principio}
+    comments: []
+  - id: x.produce.yuanlai
+    added: 2026-12-11
+    lang: es
+    type: produce
+    targets: [w.yuanlai]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «así que (era eso); al principio»? Escribe el pinyin.'}
+    answer: {typed: yuan2 lai2, hanzi: 原来, pinyin: yuánlái, meaning: así que (era eso); al principio}
+    comments: []
+  - id: x.read.yuanlai
+    added: 2026-12-11
+    lang: es
+    type: read
+    targets: [w.yuanlai]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 原来}
+    answer: {hanzi: 原来, pinyin: yuánlái, meaning: así que (era eso); al principio}
+    comments: []
+  - id: x.dictation.meixiangdao
+    added: 2026-12-11
+    lang: es
+    type: listen
+    targets: [e.meixiangdao]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: mei2 xiang3 dao4, hanzi: 没想到, pinyin: méi xiǎngdào, meaning: 'no me esperaba, quién iba a decir'}
+    comments: []
+  - id: x.produce.meixiangdao
+    added: 2026-12-11
+    lang: es
+    type: produce
+    targets: [e.meixiangdao]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «no me esperaba, quién iba a decir»? Escribe el pinyin.'}
+    answer: {typed: mei2 xiang3 dao4, hanzi: 没想到, pinyin: méi xiǎngdào, meaning: 'no me esperaba, quién iba a decir'}
+    comments: []
+  - id: x.read.meixiangdao
+    added: 2026-12-11
+    lang: es
+    type: read
+    targets: [e.meixiangdao]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 没想到}
+    answer: {hanzi: 没想到, pinyin: méi xiǎngdào, meaning: 'no me esperaba, quién iba a decir'}
+    comments: []
+  - id: x.produce.ni-neng-xie-yixia-ma
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.ni-neng-xie-yixia-ma
+    targets: [s.ni-neng-xie-yixia-ma]
+    context: [w.ni, w.neng, w.xie, w.yixia, w.ma]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «¿Me lo puedes escribir?»'}
+    answer: {meaning: '¿Me lo puedes escribir?'}
+    comments: []
+  - id: x.produce.yuanlai-shi-zheyang
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.yuanlai-shi-zheyang
+    targets: [s.yuanlai-shi-zheyang]
+    context: [w.yuanlai, w.shi, w.zheyang]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «¡Ah, así que era eso!»'}
+    answer: {meaning: '¡Ah, así que era eso!'}
+    comments: []
+  - id: x.produce.mei-xiangdao-zheme-haochi
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.mei-xiangdao-zheme-haochi
+    targets: [s.mei-xiangdao-zheme-haochi]
+    context: [e.meixiangdao, w.zheme, w.haochi]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «¡No me esperaba que estuviera tan bueno!»'}
+    answer: {meaning: ¡No me esperaba que estuviera tan bueno!}
+    comments: []
+  - id: x.produce.gen-xibanya-bu-yiyang
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.gen-xibanya-bu-yiyang
+    targets: [s.gen-xibanya-bu-yiyang]
+    context: [w.gen, w.xibanya, w.bu, w.yiyang]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Es distinto que en España.»'}
+    answer: {meaning: Es distinto que en España.}
+    comments: []
+  - id: x.produce.wo-bu-tai-mingbai
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.wo-bu-tai-mingbai
+    targets: [s.wo-bu-tai-mingbai]
+    context: [w.wo, e.butai, w.mingbai]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «No acabo de entenderlo.»'}
+    answer: {meaning: No acabo de entenderlo.}
+    comments: []
+  - id: x.charsound.yuan-2
+    added: 2026-12-11
+    lang: es
+    type: charsound
+    targets: [w.yuanlai, w.yuanyin]
+    skills: [reading, pinyin, tones]
+    prompt: {text: '¿Cómo suena este hanzi? Escribe la sílaba con su tono.', hanzi: 原}
+    answer: {typed: yuan2, hanzi: 原, pinyin: yuán, meaning: 'Sale en 原来 yuánlái «así que (era eso); al principio», 原因 yuányīn
+        «causa, motivo».'}
+    comments: []
+  - id: x.charsound.gan
+    added: 2026-12-11
+    lang: es
+    type: charsound
+    targets: [w.ganjue, w.ganmao]
+    skills: [reading, pinyin, tones]
+    prompt: {text: '¿Cómo suena este hanzi? Escribe la sílaba con su tono.', hanzi: 感}
+    answer: {typed: gan3, hanzi: 感, pinyin: gǎn, meaning: 'Sale en 感觉 gǎnjué «sentir; sensación», 感冒 gǎnmào «resfriado; resfriarse».'}
+    comments: []
+  - id: x.dictation.guaibude
+    added: 2026-12-11
+    lang: es
+    type: listen
+    targets: [w.guaibude]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: guai4 bu5 de5, hanzi: 怪不得, pinyin: guàibude, meaning: 'con razón, ya decía yo'}
+    comments: []
+  - id: x.produce.guaibude
+    added: 2026-12-11
+    lang: es
+    type: produce
+    targets: [w.guaibude]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «con razón, ya decía yo»? Escribe el pinyin.'}
+    answer: {typed: guai4 bu5 de5, hanzi: 怪不得, pinyin: guàibude, meaning: 'con razón, ya decía yo'}
+    comments: []
+  - id: x.read.guaibude
+    added: 2026-12-11
+    lang: es
+    type: read
+    targets: [w.guaibude]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 怪不得}
+    answer: {hanzi: 怪不得, pinyin: guàibude, meaning: 'con razón, ya decía yo'}
+    comments: []
+  - id: x.tones.guaibude
+    added: 2026-12-11
+    lang: es
+    type: tones
+    targets: [w.guaibude]
+    skills: [tones, pinyin]
+    refs: [p.neutral-tone]
+    prompt: {text: 'Escribe el tono de cada sílaba (1–4, 5 = neutro).', hanzi: 怪不得, pinyin: guai bu de}
+    answer: {typed: '455', hanzi: 怪不得, pinyin: guàibude, meaning: 'con razón, ya decía yo'}
+    comments: []
+  - id: x.dictation.chabuduo
+    added: 2026-12-11
+    lang: es
+    type: listen
+    targets: [w.chabuduo]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: cha4 bu5 duo1, hanzi: 差不多, pinyin: chàbuduō, meaning: 'casi, más o menos igual'}
+    comments: []
+  - id: x.produce.chabuduo
+    added: 2026-12-11
+    lang: es
+    type: produce
+    targets: [w.chabuduo]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «casi, más o menos igual»? Escribe el pinyin.'}
+    answer: {typed: cha4 bu5 duo1, hanzi: 差不多, pinyin: chàbuduō, meaning: 'casi, más o menos igual'}
+    comments: []
+  - id: x.read.chabuduo
+    added: 2026-12-11
+    lang: es
+    type: read
+    targets: [w.chabuduo]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 差不多}
+    answer: {hanzi: 差不多, pinyin: chàbuduō, meaning: 'casi, más o menos igual'}
+    comments: []
+  - id: x.tones.chabuduo
+    added: 2026-12-11
+    lang: es
+    type: tones
+    targets: [w.chabuduo]
+    skills: [tones, pinyin]
+    refs: [p.neutral-tone]
+    prompt: {text: 'Escribe el tono de cada sílaba (1–4, 5 = neutro).', hanzi: 差不多, pinyin: cha bu duo}
+    answer: {typed: '451', hanzi: 差不多, pinyin: chàbuduō, meaning: 'casi, más o menos igual'}
+    comments: []
+  - id: x.produce.guaibude-ni-de-zhongwen-zheme-hao
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.guaibude-ni-de-zhongwen-zheme-hao
+    targets: [s.guaibude-ni-de-zhongwen-zheme-hao]
+    context: [w.guaibude, w.ni, w.de, w.zhongwen, w.zheme, w.hao]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «¡Con razón hablas tan bien chino!»'}
+    answer: {meaning: ¡Con razón hablas tan bien chino!}
+    comments: []
+  - id: x.produce.gen-xibanya-chabuduo
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.gen-xibanya-chabuduo
+    targets: [s.gen-xibanya-chabuduo]
+    context: [w.gen, w.xibanya, w.chabuduo]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Es más o menos como en España.»'}
+    answer: {meaning: Es más o menos como en España.}
+    comments: []

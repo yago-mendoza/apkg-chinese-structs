@@ -48,6 +48,13 @@
 - ✅🃏 够 gòu [koʊ˥˩] · bastar, haber suficiente · _verbo_ · 钱不够 «no llega el dinero», 时间不够 «no da tiempo». 够了！ es «¡ya basta!»; para «ya tengo suficiente» en la mesa, 我吃饱了. · 够: 多 «mucho» y, al lado, 句, que da el sonido: con «mucho» ya hay bastante. Gòu cae seco: ¡basta!
 - ✅🃏 方便 fāngbiàn [fɑŋ˥ pjɛn˥˩] · cómodo, práctico · _verbo_ · Para cosas y para planes: 很方便 «es muy práctico»; 你方便吗？ «¿te va bien (ahora)?». · Un camino cuadrado 方 que lo hace fácil 便: práctico. Fāng plano, biàn cae: «¡listo!».
 - ✅🃏 钱包 qiánbāo [tɕʰjɛn˧˥ pɑʊ˥] · cartera, monedero · _sustantivo_ · Palabra a palabra: 钱 «dinero» + 包 «bolsa»: la bolsa del dinero. Con 包 se hacen más bolsas: 书包 «mochila del colegio». · Dinero 钱 dentro de una bolsa 包: la cartera.
+- ✅🃏 付 fù [fu˥˩] · pagar (el verbo suelto: 我来付) · _verbo_ · 我来付 «pago yo», 付钱 «pagar». Para invitar del todo: 我请客. · La persona 亻 que tiende la mano 寸 con el dinero: pagar.
+- ✅🃏 存 cún [tsʰwən˧˥] · guardar, ahorrar (dinero) · _verbo_ · 存钱 «ahorrar dinero». También es dejar algo guardado: 存行李 «dejar las maletas en consigna». · Un niño 子 bajo techo, a salvo: guardar.
+- ✅🃏 赚 zhuàn [ʈʂwan˥˩] · ganar (dinero) · _verbo_ · 赚钱 «ganar dinero»; 赚得多 «gana mucho». · La concha 贝 de la izquierda es el dinero de antes: ganarlo.
+- ✅🃏 换 huàn [xwan˥˩] · cambiar (una cosa por otra) · _verbo_ · Cambiar una cosa por otra: 我想换一个 «quiero cambiarlo por otro», 换钱 «cambiar dinero», 换车 «hacer transbordo». Para cambiar uno mismo, 变. · La mano 扌 que da una cosa y toma otra: cambiar.
+- ✅🃏 收 shōu [ʂoʊ˥] · recibir, aceptar; recoger · _verbo_ · En tiendas: 我们不收现金 «no aceptamos efectivo». 收到 es «recibir» algo que te mandan. · La mano 攵 que recoge lo que le llega: recibir.
+- ✅🃏 现金 xiànjīn [ɕjɛn˥˩ tɕin˥] · efectivo, dinero en metálico · _sustantivo_ · 可以付现金吗？ «¿puedo pagar en efectivo?». Con tarjeta es 刷卡, y con el móvil, 微信 o 支付宝. · El oro 金 que tienes ahora 现, en la mano: el efectivo.
+- ✅🃏 寄 jì [tɕi˥˩] · enviar (por correo) · _verbo_ · Para paquetes y cartas: 我要寄这个 «quiero enviar esto». Un mensaje se 发. · Bajo el techo 宀 de otro: lo que dejas a su cuidado para que llegue.
 
 ## Querer, necesitar, gustar, amar
 
@@ -213,3 +220,11 @@ De menos a más fuerza: apetecer, querer, querer tener, necesitar.
 - ✅🃏 这件衣服很合适。 · zhè jiàn yīfu hěn héshì · Esta ropa va bien.
 - ✅🃏 这件衣服很适合你。 · zhè jiàn yīfu hěn shìhé nǐ · Esta ropa te queda muy bien.
 - ✅🃏 我的钱包呢？ · wǒ de qiánbāo ne · ¿Dónde está mi cartera?
+- ✅🃏 我来付吧。 · wǒ lái fù ba · Pago yo.
+- ✅🃏 我在存钱。 · wǒ zài cún qián · Estoy ahorrando.
+- ✅🃏 他赚很多钱。 · tā zhuàn hěn duō qián · Gana mucho dinero.
+- ✅🃏 我想换一个。 · wǒ xiǎng huàn yí ge · Quiero cambiarlo por otro.
+- ✅🃏 我们不收现金。 · wǒmen bù shōu xiànjīn · No aceptamos efectivo.
+- ✅🃏 可以付现金吗？ · kěyǐ fù xiànjīn ma · ¿Puedo pagar en efectivo?
+- ✅🃏 我要寄这个。 · wǒ yào jì zhè ge · Quiero enviar esto.
+- ✅🃏 可以用微信吗？ · kěyǐ yòng Wēixìn ma · ¿Puedo pagar con WeChat?

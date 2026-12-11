@@ -636,3 +636,94 @@ entries:
           la bolsa del dinero. Con 包 se hacen más bolsas: 书包 «mochila del colegio».'}
       - {by: agent, date: '2026-12-11', kind: mnemonic, private: false, aim: meaning, text: 'Dinero 钱 dentro de una bolsa 包:
           la cartera.'}
+  - id: w.fu
+    use: say
+    role: content
+    kind: word
+    hanzi: 付
+    pinyin: fù
+    meaning: {es: 'pagar (el verbo suelto: 我来付)', en: to pay}
+    source: {origin: inbox, batch: 023-2026-12-11-lo-basico-de-cada-dia, file: nota-2026-12-11-lo-basico-de-cada-dia.md, date: '2026-12-11'}
+    comments:
+      - {by: agent, date: '2026-12-11', kind: usage, private: false, text: '我来付 «pago yo», 付钱 «pagar». Para invitar del todo:
+          我请客.'}
+      - {by: agent, date: '2026-12-11', kind: mnemonic, private: false, aim: shape, text: 'La persona 亻 que tiende la mano 寸
+          con el dinero: pagar.'}
+  - id: w.cun
+    use: say
+    role: content
+    kind: word
+    hanzi: 存
+    pinyin: cún
+    meaning: {es: 'guardar, ahorrar (dinero)', en: 'to save, to deposit'}
+    source: {origin: inbox, batch: 023-2026-12-11-lo-basico-de-cada-dia, file: nota-2026-12-11-lo-basico-de-cada-dia.md, date: '2026-12-11'}
+    comments:
+      - {by: agent, date: '2026-12-11', kind: usage, private: false, text: '存钱 «ahorrar dinero». También es dejar algo guardado:
+          存行李 «dejar las maletas en consigna».'}
+      - {by: agent, date: '2026-12-11', kind: mnemonic, private: false, aim: shape, text: 'Un niño 子 bajo techo, a salvo: guardar.'}
+  - id: w.zhuan
+    use: say
+    role: content
+    kind: word
+    hanzi: 赚
+    pinyin: zhuàn
+    meaning: {es: ganar (dinero), en: to earn}
+    source: {origin: inbox, batch: 023-2026-12-11-lo-basico-de-cada-dia, file: nota-2026-12-11-lo-basico-de-cada-dia.md, date: '2026-12-11'}
+    comments:
+      - {by: agent, date: '2026-12-11', kind: usage, private: false, text: 赚钱 «ganar dinero»; 赚得多 «gana mucho».}
+      - {by: agent, date: '2026-12-11', kind: mnemonic, private: false, aim: shape, text: 'La concha 贝 de la izquierda es el
+          dinero de antes: ganarlo.'}
+  - id: w.huan
+    use: say
+    role: content
+    kind: word
+    hanzi: 换
+    pinyin: huàn
+    meaning: {es: cambiar (una cosa por otra), en: 'to change, to exchange'}
+    source: {origin: inbox, batch: 023-2026-12-11-lo-basico-de-cada-dia, file: nota-2026-12-11-lo-basico-de-cada-dia.md, date: '2026-12-11'}
+    comments:
+      - {by: agent, date: '2026-12-11', kind: usage, private: false, text: 'Cambiar una cosa por otra: 我想换一个 «quiero cambiarlo
+          por otro», 换钱 «cambiar dinero», 换车 «hacer transbordo». Para cambiar uno mismo, 变.'}
+      - {by: agent, date: '2026-12-11', kind: mnemonic, private: false, aim: shape, text: 'La mano 扌 que da una cosa y toma
+          otra: cambiar.'}
+  - id: w.shou.receive
+    alike_seen: [w.shou, w.shou.hand]
+    use: say
+    role: content
+    kind: word
+    hanzi: 收
+    pinyin: shōu
+    meaning: {es: 'recibir, aceptar; recoger', en: 'to receive, to accept'}
+    source: {origin: inbox, batch: 023-2026-12-11-lo-basico-de-cada-dia, file: nota-2026-12-11-lo-basico-de-cada-dia.md, date: '2026-12-11'}
+    comments:
+      - {by: agent, date: '2026-12-11', kind: usage, private: false, text: 'En tiendas: 我们不收现金 «no aceptamos efectivo». 收到 es
+          «recibir» algo que te mandan.'}
+      - {by: agent, date: '2026-12-11', kind: mnemonic, private: false, aim: shape, text: 'La mano 攵 que recoge lo que le llega:
+          recibir.'}
+  - id: w.xianjin
+    use: say
+    role: content
+    kind: word
+    hanzi: 现金
+    pinyin: xiànjīn
+    meaning: {es: 'efectivo, dinero en metálico', en: cash}
+    source: {origin: inbox, batch: 023-2026-12-11-lo-basico-de-cada-dia, file: nota-2026-12-11-lo-basico-de-cada-dia.md, date: '2026-12-11'}
+    comments:
+      - {by: agent, date: '2026-12-11', kind: usage, private: false, text: '可以付现金吗？ «¿puedo pagar en efectivo?». Con tarjeta
+          es 刷卡, y con el móvil, 微信 o 支付宝.'}
+      - {by: agent, date: '2026-12-11', kind: mnemonic, private: false, aim: meaning, text: 'El oro 金 que tienes ahora 现, en
+          la mano: el efectivo.'}
+  - id: w.ji.mail
+    alike_seen: [w.ji, w.ji.note, w.ji.chicken]
+    use: say
+    role: content
+    kind: word
+    hanzi: 寄
+    pinyin: jì
+    meaning: {es: enviar (por correo), en: to send by post}
+    source: {origin: inbox, batch: 023-2026-12-11-lo-basico-de-cada-dia, file: nota-2026-12-11-lo-basico-de-cada-dia.md, date: '2026-12-11'}
+    comments:
+      - {by: agent, date: '2026-12-11', kind: usage, private: false, text: 'Para paquetes y cartas: 我要寄这个 «quiero enviar esto».
+          Un mensaje se 发.'}
+      - {by: agent, date: '2026-12-11', kind: mnemonic, private: false, aim: shape, text: 'Bajo el techo 宀 de otro: lo que dejas
+          a su cuidado para que llegue.'}

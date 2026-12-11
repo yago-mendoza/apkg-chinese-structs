@@ -198,3 +198,67 @@ entries:
       - {by: yago, date: '2026-11-23', kind: sound, private: false, text: 'qíng, no míng: sube como 情, no como 明.'}
       - {by: agent, date: '2026-11-23', kind: character, private: false, text: '日 «sol» + 青 qīng, que da el sonido (como en 请 y 清): el cielo limpio con sol.'}
       - {by: agent, aim: shape, date: '2026-12-01', kind: mnemonic, private: false, text: 'Sol 日 en un cielo azul 青: despejado. qíng sube, como el sol por la mañana; 天 es el día entero.'}
+  - id: w.chuntian
+    use: say
+    role: content
+    kind: word
+    hanzi: 春天
+    pinyin: chūntiān
+    meaning: {es: primavera, en: spring}
+    source: {origin: inbox, batch: 023-2026-12-11-lo-basico-de-cada-dia, file: nota-2026-12-11-lo-basico-de-cada-dia.md, date: '2026-12-11'}
+    comments:
+      - {by: agent, date: '2026-12-11', kind: linguistic, private: false, text: 'Las cuatro estaciones van igual: 春 primavera,
+          夏 verano, 秋 otoño, 冬 invierno, más 天 «día, tiempo». 春节 es la Fiesta de la Primavera, el Año Nuevo chino.'}
+      - {by: agent, date: '2026-12-11', kind: mnemonic, private: false, aim: shape, text: '春: el sol 日 que asoma bajo las plantas
+          que brotan.'}
+  - id: w.xiatian
+    use: say
+    role: content
+    kind: word
+    hanzi: 夏天
+    pinyin: xiàtiān
+    meaning: {es: verano, en: summer}
+    source: {origin: inbox, batch: 023-2026-12-11-lo-basico-de-cada-dia, file: nota-2026-12-11-lo-basico-de-cada-dia.md, date: '2026-12-11'}
+    comments:
+      - {by: agent, date: '2026-12-11', kind: linguistic, private: false, text: 'Las cuatro estaciones van igual: 春 primavera,
+          夏 verano, 秋 otoño, 冬 invierno, más 天 «día, tiempo».'}
+      - {by: agent, date: '2026-12-11', kind: mnemonic, private: false, aim: meaning, text: 'El tiempo 天 del verano: xià cae
+          a plomo, como el sol de agosto.'}
+  - id: w.qiutian
+    use: say
+    role: content
+    kind: word
+    hanzi: 秋天
+    pinyin: qiūtiān
+    meaning: {es: otoño, en: autumn}
+    source: {origin: inbox, batch: 023-2026-12-11-lo-basico-de-cada-dia, file: nota-2026-12-11-lo-basico-de-cada-dia.md, date: '2026-12-11'}
+    comments:
+      - {by: agent, date: '2026-12-11', kind: linguistic, private: false, text: 'Las cuatro estaciones van igual: 春 primavera,
+          夏 verano, 秋 otoño, 冬 invierno, más 天 «día, tiempo». 秋 lleva el cereal 禾 y el fuego 火: la cosecha y las hojas rojas.'}
+      - {by: agent, date: '2026-12-11', kind: mnemonic, private: false, aim: shape, text: 'El cereal 禾 junto al fuego 火: el
+          otoño de la cosecha.'}
+  - id: w.dongtian
+    use: say
+    role: content
+    kind: word
+    hanzi: 冬天
+    pinyin: dōngtiān
+    meaning: {es: invierno, en: winter}
+    source: {origin: inbox, batch: 023-2026-12-11-lo-basico-de-cada-dia, file: nota-2026-12-11-lo-basico-de-cada-dia.md, date: '2026-12-11'}
+    comments:
+      - {by: agent, date: '2026-12-11', kind: linguistic, private: false, text: 'Las cuatro estaciones van igual: 春 primavera,
+          夏 verano, 秋 otoño, 冬 invierno, más 天 «día, tiempo». Los dos puntos de abajo de 冬 son el hielo.'}
+      - {by: agent, date: '2026-12-11', kind: mnemonic, private: false, aim: shape, text: 'Los dos trazos de hielo bajo 冬: el
+          invierno.'}
+  - id: g.seasons
+    kind: group
+    basis: set
+    title: 'Las cuatro estaciones: 春, 夏, 秋, 冬'
+    explanation: Las cuatro se forman igual, la estación + 天.
+    members:
+      - {ref: w.chuntian, cue: '春: la primera, la del Año Nuevo chino'}
+      - {ref: w.xiatian, cue: '夏: la del calor'}
+      - {ref: w.qiutian, cue: '秋: la de la cosecha'}
+      - {ref: w.dongtian, cue: '冬: la del hielo'}
+    source: {origin: inbox, batch: 023-2026-12-11-lo-basico-de-cada-dia, file: nota-2026-12-11-lo-basico-de-cada-dia.md, date: '2026-12-11'}
+    comments: []

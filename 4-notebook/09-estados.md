@@ -15,6 +15,13 @@
 - ✅🃏 还不错 hái búcuò [xaɪ˧˥ pu˧˥ tsʰwɔ˥˩] · está bastante bien · _expresión_ · Palabra a palabra: 还 «dentro de lo que cabe» + 不错 «nada mal»: «está bastante bien». 还 rebaja un poco el elogio de 不错, pero dice más que 还行. · Todavía 还 sin errores 不错: lo miras con lupa y no encuentras fallos. Bastante bien.
 - ✅🃏 挺 tǐng [tʰiŋ˧˩˧] · bastante, muy (al hablar) · _adverbio_ · 挺 es de la calle y suele cerrar con 的: 挺好的 «está bastante bien», 挺不错的. Por escrito, 很. · Va delante del adjetivo, como 很, y su grado suele quedar un poco por debajo: 挺好 «bastante bien». Frente a 还好 «no está mal», 挺好 ya es un elogio claro. · 挺: una mano 扌 que endereza algo hasta dejarlo bastante recto. Tǐng baja y vuelve a subir, como quien asiente: «bastante».
 - ✅🃏 不太 bú tài [pu˧˥ tʰaɪ˥˩] · no muy, no mucho · _nombre propio_ · Palabra a palabra: 不 «no» + 太 «demasiado»: «no demasiado», o sea, «no muy». No lleva 了: 不太好, 我不太喜欢. · 💡 Primero lo que comparten: 太 y 不太 hablan de grado. Luego se separan: 太…了 exagera y exclama (太好了！ «¡genial!») y casi siempre cierra con 了; 不太 rebaja y es la forma cortés del no (不太好 «no muy bien»), sin 了. Con 不 detrás de 太, lo negativo crece: 太不一样了 «¡qué diferente!», frente a 不太一样 «no del todo igual». · Un «no» 不 que frena al «demasiado» 太: se queda en «no muy». Bú sube y tài cae, como quien dice «bueno… no tanto».
+- ✅🃏 担心 dānxīn [tan˥ ɕin˥] · preocuparse · _verbo_ · 💡 Primero lo que comparten: 担心 y 怕 hablan de algo malo que puede pasar. El matiz: 担心 es preocuparse (por alguien o por algo que vendrá); 怕 es tener miedo. 别担心 «no te preocupes». · Cargar 担 con algo en el corazón 心: preocuparse.
+- ✅🃏 怕 pà [pʰa˥˩] · tener miedo, temer · _verbo_ · 我怕狗 «me dan miedo los perros», 别怕 «no tengas miedo». También suaviza una suposición: 我怕来不及 «me temo que no llego». · El corazón 忄 que se queda en blanco 白: el miedo. Pà cae de golpe, como un susto.
+- ✅🃏 哭 kū [kʰu˥] · llorar · _verbo_ · 别哭了 «no llores más». Su contrario, 笑 «reír». · Dos bocas 口 arriba, los ojos que lloran, y un perro 犬 abajo que aúlla.
+- ✅🃏 相信 xiāngxìn [ɕjɑŋ˥ ɕin˥˩] · creer (a alguien), confiar en · _verbo_ · 我相信你 «te creo, confío en ti». Para opinar se usa 觉得; 相信 es dar algo por cierto. · Uno a otro 相, la palabra 信 que se da: creer en alguien.
+- ✅🃏 希望 xīwàng [ɕi˥ wɑŋ˥˩] · esperar, desear; esperanza · _verbo_ · Desear que algo pase: 希望你喜欢 «espero que te guste». Para esperar a alguien, 等. · Mirar 望 a lo lejos lo que todavía es raro 希: tener esperanza.
+- ✅🃏 头疼 tóuténg [tʰoʊ˧˥ tʰɤŋ˧˥] · dolor de cabeza; tener dolor de cabeza · _adjetivo_ · 我头疼 «me duele la cabeza». Igual se forma 肚子疼 «me duele la tripa». · La cabeza 头 que duele 疼.
+- ✅🃏 感冒 gǎnmào [kan˧˩˧ mɑʊ˥˩] · resfriado; resfriarse · _verbo_ · 我感冒了 «estoy resfriado». Es nombre y verbo a la vez. · Sentir 感 que algo te sale 冒 por la nariz: el resfriado.
 
 ## Contento, feliz, a gusto
 
@@ -43,3 +50,10 @@ Los cuatro dicen que algo está bien; cambia cuánto, de menos a más. 还 rebaj
 - ✅🃏 好累啊！ · hǎo lèi a · ¡Qué cansado estoy!
 - ✅ 多喝水很健康。 · duō hē shuǐ hěn jiànkāng · Beber mucha agua es sano.
 - ✅🃏 我要去看病。 · wǒ yào qù kànbìng · Tengo que ir al médico.
+- ✅🃏 别担心。 · bié dānxīn · No te preocupes.
+- ✅🃏 别怕！ · bié pà · ¡No tengas miedo!
+- ✅🃏 别哭了。 · bié kū le · No llores más.
+- ✅🃏 我相信你。 · wǒ xiāngxìn nǐ · Te creo.
+- ✅🃏 希望你喜欢。 · xīwàng nǐ xǐhuan · Espero que te guste.
+- ✅🃏 我头疼。 · wǒ tóuténg · Me duele la cabeza.
+- ✅🃏 我感冒了。 · wǒ gǎnmào le · Estoy resfriado.

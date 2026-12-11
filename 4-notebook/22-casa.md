@@ -45,6 +45,10 @@
 - ✅🃏 客厅 kètīng [kʰɤ˥˩ tʰiŋ˥] · salón (de una casa) · _sustantivo_ · 客 «invitado» + 厅 «sala»: la sala donde recibes a los invitados. 餐厅, con 餐 «comida», es el restaurante.
 - ✅🃏 上床 shàngchuáng [ʂɑŋ˥˩ ʈʂʰwɑŋ˧˥] · meterse en la cama, irse a la cama · _verbo_ · 上 delante del nombre es moverse hacia él: 上床 «subir a la cama», 上车 «subir al coche». Detrás, es el sitio: 床上 «en la cama». · Primero el movimiento 上, luego la cama: el orden de lo que haces.
 - ✅🃏 床上 chuángshang [ʈʂʰwɑŋ˧˥ ʂɑŋ] · en la cama (encima) · _expresión_ · Palabra a palabra: 床 «cama» + 上 «encima», sin tono: el sitio, como 车上 «en el coche» y 桌子上 «en la mesa». Va con 在: 猫在床上. · Primero la cama, luego 上 encima de ella: un sitio, no un movimiento.
+- ✅🃏 生活 shēnghuó [ʂɤŋ˥ xwɔ˧˥] · vida (la de cada día); vivir · _verbo_ · La vida diaria: 我喜欢这里的生活 «me gusta la vida de aquí». Para «vivir en un sitio», 住. · Nacer 生 y seguir vivo 活: la vida de cada día.
+- ✅🃏 上网 shàngwǎng [ʂɑŋ˥˩ wɑŋ˧˩˧] · conectarse a internet · _verbo_ · 这里能上网吗？ «¿aquí hay internet?». 网 es la red: 网上 «en internet». · Subir 上 a la red 网: conectarse.
+- ✅🃏 密码 mìmǎ [mi˥˩ ma˧˩˧] · contraseña · _sustantivo_ · WiFi的密码是多少？ «¿cuál es la contraseña del wifi?». Se pregunta con 多少 porque suele ser un número. · El código 码 secreto 密.
+- ✅🃏 充电 chōngdiàn [ʈʂʰʊŋ˥ tjɛn˥˩] · cargar (el móvil) · _verbo_ · 我要充电 «tengo que cargar el móvil». Sin batería: 手机没电了. · Llenar 充 de electricidad 电: el móvil enchufado.
 
 ## 住 y 猪
 
@@ -122,3 +126,7 @@ Delante del nombre, 上 es moverse hacia él; detrás, sin tono, es el sitio enc
 - ✅🃏 我要上床睡觉了。 · wǒ yào shàngchuáng shuìjiào le · Me voy a la cama a dormir.
 - ✅ 妈妈在厨房。 · māma zài chúfáng · Mamá está en la cocina.
 - ✅ 我们在客厅看电视。 · wǒmen zài kètīng kàn diànshì · Vemos la tele en el salón.
+- ✅🃏 我喜欢这里的生活。 · wǒ xǐhuan zhèlǐ de shēnghuó · Me gusta la vida de aquí.
+- ✅🃏 这里能上网吗？ · zhèlǐ néng shàngwǎng ma · ¿Aquí hay internet?
+- ✅🃏 密码是多少？ · mìmǎ shì duōshao · ¿Cuál es la contraseña?
+- ✅🃏 这里可以充电吗？ · zhèlǐ kěyǐ chōngdiàn ma · ¿Puedo cargar el móvil aquí?

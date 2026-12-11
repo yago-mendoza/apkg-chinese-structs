@@ -84,3 +84,70 @@ sentences:
     translation: {es: Tengo que ir al médico., en: I have to go to the doctor.}
     source: {origin: gaps, batch: 022-2026-12-11-valorar-aceptar-y-matices, file: 'propuesta del agente: HSK 1 por frecuencia
         (vida diaria)', date: '2026-12-11'}
+  - id: s.bie-danxin
+    use: say
+    kind: formula
+    segments:
+      - {text: 别, ref: w.bie, pinyin: bié}
+      - {text: 担心, ref: w.danxin, pinyin: dānxīn}
+      - {text: 。}
+    translation: {es: No te preocupes., en: Don't worry.}
+    source: {origin: inbox, batch: 023-2026-12-11-lo-basico-de-cada-dia, file: nota-2026-12-11-lo-basico-de-cada-dia.md, date: '2026-12-11'}
+  - id: s.bie-pa
+    use: say
+    kind: formula
+    segments:
+      - {text: 别, ref: w.bie, pinyin: bié}
+      - {text: 怕, ref: w.pa, pinyin: pà}
+      - {text: ！}
+    translation: {es: ¡No tengas miedo!, en: Don't be afraid!}
+    source: {origin: inbox, batch: 023-2026-12-11-lo-basico-de-cada-dia, file: nota-2026-12-11-lo-basico-de-cada-dia.md, date: '2026-12-11'}
+  - id: s.bie-ku-le
+    use: say
+    kind: formula
+    segments:
+      - {text: 别, ref: w.bie, pinyin: bié}
+      - {text: 哭, ref: w.ku, pinyin: kū}
+      - {text: 了, ref: w.le, pinyin: le}
+      - {text: 。}
+    translation: {es: No llores más., en: Don't cry.}
+    source: {origin: inbox, batch: 023-2026-12-11-lo-basico-de-cada-dia, file: nota-2026-12-11-lo-basico-de-cada-dia.md, date: '2026-12-11'}
+  - id: s.wo-xiangxin-ni
+    use: say
+    kind: formula
+    segments:
+      - {text: 我, ref: w.wo, pinyin: wǒ}
+      - {text: 相信, ref: w.xiangxin, pinyin: xiāngxìn}
+      - {text: 你, ref: w.ni, pinyin: nǐ}
+      - {text: 。}
+    translation: {es: Te creo., en: I believe you.}
+    source: {origin: inbox, batch: 023-2026-12-11-lo-basico-de-cada-dia, file: nota-2026-12-11-lo-basico-de-cada-dia.md, date: '2026-12-11'}
+  - id: s.xiwang-ni-xihuan
+    use: say
+    kind: formula
+    segments:
+      - {text: 希望, ref: w.xiwang, pinyin: xīwàng}
+      - {text: 你, ref: w.ni, pinyin: nǐ}
+      - {text: 喜欢, ref: w.xihuan, pinyin: xǐhuan}
+      - {text: 。}
+    translation: {es: Espero que te guste., en: I hope you like it.}
+    source: {origin: inbox, batch: 023-2026-12-11-lo-basico-de-cada-dia, file: nota-2026-12-11-lo-basico-de-cada-dia.md, date: '2026-12-11'}
+  - id: s.wo-touteng
+    use: say
+    kind: formula
+    segments:
+      - {text: 我, ref: w.wo, pinyin: wǒ}
+      - {text: 头疼, ref: w.touteng, pinyin: tóuténg}
+      - {text: 。}
+    translation: {es: Me duele la cabeza., en: I've got a headache.}
+    source: {origin: inbox, batch: 023-2026-12-11-lo-basico-de-cada-dia, file: nota-2026-12-11-lo-basico-de-cada-dia.md, date: '2026-12-11'}
+  - id: s.wo-ganmao-le
+    use: say
+    kind: formula
+    segments:
+      - {text: 我, ref: w.wo, pinyin: wǒ}
+      - {text: 感冒, ref: w.ganmao, pinyin: gǎnmào}
+      - {text: 了, ref: w.le, pinyin: le}
+      - {text: 。}
+    translation: {es: Estoy resfriado., en: I've caught a cold.}
+    source: {origin: inbox, batch: 023-2026-12-11-lo-basico-de-cada-dia, file: nota-2026-12-11-lo-basico-de-cada-dia.md, date: '2026-12-11'}

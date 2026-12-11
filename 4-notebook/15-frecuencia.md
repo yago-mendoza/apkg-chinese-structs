@@ -15,6 +15,8 @@
 - ✅🃏 平时 píngshí [pʰiŋ˧˥ ʂɨ˧˥] · normalmente, de ordinario · _sustantivo_ · 平时 mira a lo habitual, a las circunstancias normales: 我平时在家工作 «normalmente trabajo en casa». · 平 «llano» + 时 «tiempo»: el tiempo llano, sin sobresaltos: lo de diario.
 - ✅🃏 一般 yìbān [i˥˩ pan˥] · normal, regular · _adjetivo_ · Para dar una opinión tibia: 我觉得一般 «me parece normalito». Más suave que 不太好 «no muy bien». · 一般 es «de un mismo tipo»: lo normal. Baja y se queda plano, como una opinión sin entusiasmo: 我觉得一般. · 💡 一般 yìbān y 一边 yìbiān se distinguen por bān y biān. 一般 habla de costumbre, «normalmente»; 一边…一边… de dos cosas a la vez. Caben juntos: 我一般一边吃饭，一边看电视 «normalmente como mientras veo la tele». Como valoración, 我觉得一般 es «me parece normalito».
 - ✅🃏 很少 hěn shǎo [xən˧˩˧ ʂɑʊ˧˩˧] · pocas veces, casi nunca · _expresión_ · Palabra a palabra: 很 + 少 «poco». Delante del verbo dice cuántas veces: 我很少喝酒 «casi nunca bebo». Delante de un nombre es «poco»: 很少人. · Dos terceros tonos seguidos: el primero sube (hén shǎo), como quien casi lo hace pero no. · 很少 son pocas veces; «nunca» es 从来不 cónglái bù, de lo que no haces (我从来不喝酒), y 从来没…过, de lo que no has hecho en la vida (我从来没去过中国).
+- ✅🃏 前天 qiántiān [tɕʰjɛn˧˥ tʰjɛn˥] · anteayer · _sustantivo_ · La serie de los días: 前天 «anteayer», 昨天 «ayer», 今天 «hoy», 明天 «mañana», 后天 «pasado mañana». · El día 天 de antes 前 del de antes: anteayer.
+- ✅🃏 后天 hòutiān [xoʊ˥˩ tʰjɛn˥] · pasado mañana · _sustantivo_ · 后天见！ «¡hasta pasado mañana!», como 明天见. · El día 天 de después 后: pasado mañana.
 
 ## Cuántas veces: 很少, 有时候, 常常 y 总是
 
@@ -40,3 +42,9 @@ Casi las mismas sílabas: 一般 «normal» baja y queda plano; 一半 «la mita
 - ✅🃏 平时我喝水。 · píngshí wǒ hē shuǐ · Normalmente bebo agua.
 - ✅🃏 我经常做饭。 · wǒ jīngcháng zuò fàn · Cocino a menudo.
 - ✅ 我一般一边吃饭，一边看电视。 · wǒ yìbān yìbiān chīfàn yìbiān kàn diànshì · Normalmente como mientras veo la tele.
+- ✅🃏 几点见？ · jǐ diǎn jiàn · ¿A qué hora quedamos?
+- ✅🃏 你几点睡觉？ · nǐ jǐ diǎn shuìjiào · ¿A qué hora te acuestas?
+- ✅🃏 我一般十一点睡觉。 · wǒ yìbān shí yī diǎn shuìjiào · Normalmente me acuesto a las once.
+- ✅🃏 我前天很忙。 · wǒ qiántiān hěn máng · Anteayer estuve muy liado.
+- ✅🃏 后天见！ · hòutiān jiàn · ¡Hasta pasado mañana!
+- ✅🃏 一会见！ · yíhuì jiàn · ¡Hasta luego, nos vemos en un rato!
