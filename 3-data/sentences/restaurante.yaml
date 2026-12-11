@@ -1043,3 +1043,46 @@ sentences:
       - {text: ！}
     translation: {es: ¡La comida de aquí está buenísima!, en: The food here is amazing!}
     source: {origin: inbox, batch: 023-2026-12-11-lo-basico-de-cada-dia, file: nota-2026-12-11-lo-basico-de-cada-dia.md, date: '2026-12-11'}
+  - id: s.women-keyi-diancai-le-ma
+    use: say
+    kind: formula
+    segments:
+      - {text: 我们, ref: w.women, pinyin: wǒmen}
+      - {text: 可以, ref: w.keyi, pinyin: kěyǐ}
+      - {text: 点菜, ref: e.diancai, pinyin: diǎn cài}
+      - {text: 了, ref: w.le, pinyin: le}
+      - {text: 吗, ref: w.ma, pinyin: ma}
+      - {text: ？}
+    translation: {es: '¿Podemos pedir ya?', en: 'Can we order now?'}
+    source: {origin: inbox, batch: 024-2026-12-11-lo-basico-por-temas, file: nota-2026-12-11-lo-basico-por-temas.md, date: '2026-12-11'}
+  - id: s.weidao-zenmeyang
+    use: say
+    kind: formula
+    segments:
+      - {text: 味道, ref: w.weidao, pinyin: wèidao}
+      - {text: 怎么样, ref: w.zenmeyang, pinyin: zěnmeyàng}
+      - {text: ？}
+    translation: {es: '¿Qué tal sabe?', en: 'How does it taste?'}
+    source: {origin: inbox, batch: 024-2026-12-11-lo-basico-por-temas, file: nota-2026-12-11-lo-basico-por-temas.md, date: '2026-12-11'}
+  - id: s.zhege-tai-tian-le
+    use: say
+    kind: formula
+    segments:
+      - {text: 这, ref: w.zhe, pinyin: zhè}
+      - {text: 个, ref: w.ge, pinyin: ge}
+      - {text: 太, ref: w.tai, pinyin: tài}
+      - {text: 甜, ref: w.tian.sweet, pinyin: tián}
+      - {text: 了, ref: w.le, pinyin: le}
+      - {text: 。}
+    translation: {es: Esto está demasiado dulce., en: This is too sweet.}
+    source: {origin: inbox, batch: 024-2026-12-11-lo-basico-por-temas, file: nota-2026-12-11-lo-basico-por-temas.md, date: '2026-12-11'}
+  - id: s.ni-changchang
+    use: say
+    kind: formula
+    segments:
+      - {text: 你, ref: w.ni, pinyin: nǐ}
+      - {text: 尝, ref: w.chang.taste, pinyin: cháng}
+      - {text: 尝, ref: w.chang.taste, pinyin: chang, sandhi: 'cháng → chang, átono al doblarse'}
+      - {text: ！}
+    translation: {es: ¡Pruébalo!, en: Have a taste!}
+    source: {origin: inbox, batch: 024-2026-12-11-lo-basico-por-temas, file: nota-2026-12-11-lo-basico-por-temas.md, date: '2026-12-11'}

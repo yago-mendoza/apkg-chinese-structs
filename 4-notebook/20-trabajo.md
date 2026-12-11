@@ -50,6 +50,9 @@
 - ✅🃏 休假 xiūjià [ɕjoʊ˥ tɕja˥˩] · estar de vacaciones, disfrutar del permiso · _verbo_ · 请假 es pedir el permiso; 休假, disfrutarlo: 他在休假 «está de vacaciones». 放假 es la fiesta que os dan a todos. · 休 «descansar» (una persona 亻 apoyada en un árbol 木) + 假 jià «vacaciones»: descansar en tus vacaciones.
 - ✅🃏 加班 jiābān [tɕja˥ pan˥] · hacer horas extra · _verbo_ · 加 «añadir» + 班 «turno»: le añades un turno al trabajo. Como 上班 y 下班, con el mismo 班.
 - ✅🃏 练 liàn [ljɛn˥˩] · practicar · _verbo_ · 练中文 «practicar chino», 练口语 «practicar la conversación». 练习 dice lo mismo y también es «ejercicio». · El hilo 纟 que se trabaja una y otra vez: practicar.
+- ✅🃏 容易 róngyì [ʐʊŋ˧˥ i˥˩] · fácil · _adjetivo_ · 💡 Primero lo que comparten: 容易 y 简单 son «fácil». El matiz: 容易 es que cuesta poco hacerlo (中文不容易); 简单, que es sencillo, sin complicación (很简单的菜). · Cabe 容 con facilidad 易.
+- ✅🃏 简单 jiǎndān [tɕjɛn˧˩˧ tan˥] · sencillo, simple · _adjetivo_ · 这个很简单 «esto es muy sencillo». Lo contrario, 复杂 «complicado». · Un solo 单 trozo de bambú escrito 简: sencillo.
+- ✅🃏 生词 shēngcí [ʂɤŋ˥ tsʰɯ˧˥] · palabra nueva (de vocabulario) · _sustantivo_ · Las palabras nuevas de una lección: 今天有很多生词 «hoy hay muchas palabras nuevas». · Una palabra 词 aún cruda 生: la que no conoces.
 
 ## 学 xué y 学习 xuéxí: aprender y estudiar
 
@@ -135,3 +138,6 @@ Descansar, pedir el permiso, disfrutarlo y tener fiesta: quién decide que no tr
 - ✅🃏 我今天要加班。 · wǒ jīntiān yào jiābān · Hoy tengo que hacer horas extra.
 - ✅ 他在休假。 · tā zài xiūjià · Está de vacaciones.
 - ✅🃏 我想跟你练中文。 · wǒ xiǎng gēn nǐ liàn Zhōngwén · Quiero practicar chino contigo.
+- ✅🃏 中文不容易。 · Zhōngwén bù róngyì · El chino no es fácil.
+- ✅🃏 这个很简单。 · zhè ge hěn jiǎndān · Esto es muy sencillo.
+- ✅🃏 今天有很多生词。 · jīntiān yǒu hěn duō shēngcí · Hoy hay muchas palabras nuevas.

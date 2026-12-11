@@ -25,6 +25,23 @@
 - ✅🃏 出差 chūchāi [ʈʂʰu˥ ʈʂʰaɪ˥] · viajar por trabajo · _verbo_ · 我是来出差的 «he venido por trabajo». 他出差了 «está de viaje de trabajo». · Salir 出 con un encargo 差: el viaje de trabajo.
 - ✅🃏 火车站 huǒchēzhàn [xwɔ˧˩˧ ʈʂʰɤ˥ ʈʂan˥˩] · estación de tren · _sustantivo_ · Palabra a palabra: 火车 «tren» + 站 «estación». Igual 地铁站 «estación de metro» y 公交车站 «parada de autobús». · La parada 站 del tren 火车, el coche de fuego de antes.
 - ✅🃏 药店 yàodiàn [jɑʊ˥˩ tjɛn˥˩] · farmacia · _sustantivo_ · 药店在哪里？ «¿dónde hay una farmacia?». 药 es la medicina: 吃药 «tomar la medicina». · La tienda 店 de las medicinas 药, que eran hierbas 艹.
+- ✅🃏 出租车 chūzūchē [ʈʂʰu˥ tsu˥ ʈʂʰɤ˥] · taxi · _sustantivo_ · 坐出租车 es ir en taxi; 打车 es cogerlo, también por una aplicación. · El coche 车 que se da 出 en alquiler 租: el taxi.
+- ✅🃏 公交车 gōngjiāochē [kʊŋ˥ tɕjɑʊ˥ ʈʂʰɤ˥] · autobús (urbano) · _sustantivo_ · Se va en él con 坐: 坐公交车 «ir en autobús». La parada es 公交车站 o 车站. · El coche 车 público 公 que comunica 交 la ciudad.
+- ✅🃏 自行车 zìxíngchē [tsɯ˥˩ ɕiŋ˧˥ ʈʂʰɤ˥] · bicicleta · _sustantivo_ · Se monta con 骑: 骑自行车 «ir en bici». Al hablar, también 单车. · El coche 车 que va 行 por sí mismo 自: la bici, que mueves tú.
+- ✅🃏 地铁站 dìtiězhàn [ti˥˩ tʰjɛ˧˩˧ ʈʂan˥˩] · estación de metro · _sustantivo_ · Palabra a palabra: 地铁 «metro» + 站 «estación». Igual 火车站. · La parada 站 del metro 地铁.
+- ✅🃏 护照 hùzhào [xu˥˩ ʈʂɑʊ˥˩] · pasaporte · _sustantivo_ · 请出示护照 «enseñe el pasaporte», en la frontera y en el hotel. 你带护照了吗？ «¿llevas el pasaporte?». · La foto 照 que te protege 护 fuera de casa.
+- ✅🃏 行李 xíngli [ɕiŋ˧˥ li] · equipaje, maletas · _sustantivo_ · 我的行李呢？ «¿y mi equipaje?». Aquí 行 se lee xíng. · Lo que llevas 李 al ir de viaje 行.
+- ✅🃏 出发 chūfā [ʈʂʰu˥ fa˥] · salir, partir (de viaje) · _verbo_ · Para el viaje o la excursión: 我们几点出发？ «¿a qué hora salimos?». De casa, 出门. · Salir 出 disparado 发: ponerse en camino.
+- ✅🃏 迟到 chídào [ʈʂʰɨ˧˥ tɑʊ˥˩] · llegar tarde · _verbo_ · 对不起，我迟到了 «perdón, llego tarde». Con 了, porque ya ha pasado. · Llegar 到 con retraso 迟.
+- ✅🃏 堵车 dǔchē [tu˧˩˧ ʈʂʰɤ˥] · atasco; haber atasco · _verbo_ · 路上堵车 «hay atasco». Excusa de cada día: 堵车了，我晚一点到. · Los coches 车 tapados 堵: el atasco.
+- ✅🃏 往 wǎng [wɑŋ˧˩˧] · hacia · _preposición_ · Para indicar el camino, delante de la dirección: 往前走 «sigue recto», 往右走 «a la derecha». · 彳 es el paso: avanzar hacia algo.
+- ✅🃏 路口 lùkǒu [lu˥˩ kʰoʊ˧˩˧] · cruce (de calles) · _sustantivo_ · Para indicar: 在路口往右走 «en el cruce, a la derecha». 十字路口 es el cruce en cruz. · La boca 口 donde se abre otro camino 路: el cruce.
+- ✅🃏 马路 mǎlù [ma˧˩˧ lu˥˩] · la calle, la calzada · _sustantivo_ · Es la calzada por donde pasan los coches: 过马路 «cruzar la calle». · El camino 路 de los caballos 马: la calle de los coches de antes.
+- ✅🃏 对面 duìmiàn [tweɪ˥˩ mjɛn˥˩] · enfrente · _sustantivo_ · 银行在超市对面 «el banco está enfrente del súper». Va detrás del sitio de referencia. · La cara 面 que tienes delante 对: enfrente.
+- ✅🃏 银行 yínháng [in˧˥ xɑŋ˧˥] · banco (el del dinero) · _sustantivo_ · Palabra a palabra: 银 «plata» + 行 háng «casa de comercio». Aquí 行 se lee háng. · La casa 行 de la plata 银: el banco.
+- ✅🃏 公园 gōngyuán [kʊŋ˥ ɥœn˧˥] · parque · _sustantivo_ · 我们去公园散步吧 «vamos a pasear al parque». · El jardín 园 de todos 公.
+- ✅🃏 城市 chéngshì [ʈʂʰɤŋ˧˥ ʂɨ˥˩] · ciudad · _sustantivo_ · 我很喜欢这个城市 «me encanta esta ciudad». 城 son las murallas y 市 el mercado: la ciudad de antes. · Las murallas 城 y el mercado 市: la ciudad.
+- ✅🃏 图书馆 túshūguǎn [tʰu˧˥ ʂu˥ kwan˧˩˧] · biblioteca · _sustantivo_ · Palabra a palabra: 图书 [HSK 6] «libros» + 馆 «edificio, sala». Igual 饭馆 «restaurante», 咖啡馆 «cafetería». · La sala 馆 donde se guardan los libros 书.
 
 ## 东, 南, 西 y 北
 
@@ -88,3 +105,19 @@ Solo los separa el tono: se distinguen de oído por cómo sube o baja la voz.
 - ✅🃏 可以帮我拍照吗？ · kěyǐ bāng wǒ pāizhào ma · ¿Me puedes hacer una foto?
 - ✅🃏 你想去哪里？ · nǐ xiǎng qù nǎlǐ · ¿Adónde quieres ir?
 - ✅🃏 药店在哪里？ · yàodiàn zài nǎlǐ · ¿Dónde hay una farmacia?
+- ✅🃏 我们坐出租车吧。 · wǒmen zuò chūzūchē ba · Vamos en taxi.
+- ✅🃏 我坐公交车去。 · wǒ zuò gōngjiāochē qù · Voy en autobús.
+- ✅🃏 我骑自行车去上班。 · wǒ qí zìxíngchē qù shàngbān · Voy a trabajar en bici.
+- ✅🃏 我在地铁站等你。 · wǒ zài dìtiězhàn děng nǐ · Te espero en la estación de metro.
+- ✅🃏 你带护照了吗？ · nǐ dài hùzhào le ma · ¿Llevas el pasaporte?
+- ✅🃏 我的行李呢？ · wǒ de xíngli ne · ¿Y mi equipaje?
+- ✅🃏 我们几点出发？ · wǒmen jǐ diǎn chūfā · ¿A qué hora salimos?
+- ✅🃏 对不起，我迟到了。 · duìbuqǐ wǒ chídào le · Perdón, llego tarde.
+- ✅🃏 路上堵车。 · lùshang dǔchē · Hay atasco.
+- ✅🃏 一直往前走。 · yìzhí wǎng qián zǒu · Sigue todo recto.
+- ✅🃏 在路口往右走。 · zài lùkǒu wǎng yòu zǒu · En el cruce, a la derecha.
+- ✅🃏 马路上车很多。 · mǎlù shang chē hěn duō · Hay muchos coches en la calle.
+- ✅🃏 银行在超市对面。 · yínháng zài chāoshì duìmiàn · El banco está enfrente del súper.
+- ✅🃏 我们去公园吧。 · wǒmen qù gōngyuán ba · Vamos al parque.
+- ✅🃏 我很喜欢这个城市。 · wǒ hěn xǐhuan zhè ge chéngshì · Me encanta esta ciudad.
+- ✅🃏 我在图书馆学习。 · wǒ zài túshūguǎn xuéxí · Estudio en la biblioteca.

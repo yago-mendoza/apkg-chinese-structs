@@ -1113,3 +1113,79 @@ exercises:
     prompt: {text: 'Dilo en chino, en voz alta: «¿Qué me recomiendas?»'}
     answer: {meaning: '¿Qué me recomiendas?'}
     comments: []
+  - id: x.dictation.guangjie
+    added: 2026-12-11
+    lang: es
+    type: listen
+    targets: [e.guangjie]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: guang4 jie1, hanzi: 逛街, pinyin: guàng jiē, meaning: 'ir de tiendas, pasear por la calle'}
+    comments: []
+  - id: x.produce.guangjie
+    added: 2026-12-11
+    lang: es
+    type: produce
+    targets: [e.guangjie]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «ir de tiendas, pasear por la calle»? Escribe el pinyin.'}
+    answer: {typed: guang4 jie1, hanzi: 逛街, pinyin: guàng jiē, meaning: 'ir de tiendas, pasear por la calle'}
+    comments: []
+  - id: x.read.guangjie
+    added: 2026-12-11
+    lang: es
+    type: read
+    targets: [e.guangjie]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 逛街}
+    answer: {hanzi: 逛街, pinyin: guàng jiē, meaning: 'ir de tiendas, pasear por la calle'}
+    comments: []
+  - id: x.dictation.ge.song
+    added: 2026-12-11
+    lang: es
+    type: listen
+    targets: [w.ge.song]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: ge1, hanzi: 歌, pinyin: gē, meaning: canción}
+    comments: []
+  - id: x.produce.ge.song
+    added: 2026-12-11
+    lang: es
+    type: produce
+    targets: [w.ge.song]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «canción»? Escribe el pinyin.'}
+    answer: {typed: ge1, hanzi: 歌, pinyin: gē, meaning: canción}
+    comments: []
+  - id: x.read.ge.song
+    added: 2026-12-11
+    lang: es
+    type: read
+    targets: [w.ge.song]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 歌}
+    answer: {hanzi: 歌, pinyin: gē, meaning: canción}
+    comments: []
+  - id: x.produce.women-qu-guangjie-ba
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.women-qu-guangjie-ba
+    targets: [s.women-qu-guangjie-ba]
+    context: [w.women, w.qu, e.guangjie, w.ba.particle]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Vamos de tiendas.»'}
+    answer: {meaning: Vamos de tiendas.}
+    comments: []
+  - id: x.produce.wo-xihuan-ting-zhongwen-ge
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.wo-xihuan-ting-zhongwen-ge
+    targets: [s.wo-xihuan-ting-zhongwen-ge]
+    context: [w.wo, w.xihuan, w.ting, w.zhongwen, w.ge.song]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Me gusta escuchar canciones en chino.»'}
+    answer: {meaning: Me gusta escuchar canciones en chino.}
+    comments: []

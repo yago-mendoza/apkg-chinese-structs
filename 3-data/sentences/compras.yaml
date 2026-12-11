@@ -1342,3 +1342,71 @@ sentences:
       - {text: ？}
     translation: {es: '¿Puedo pagar con WeChat?', en: 'Can I pay with WeChat?'}
     source: {origin: inbox, batch: 023-2026-12-11-lo-basico-de-cada-dia, file: nota-2026-12-11-lo-basico-de-cada-dia.md, date: '2026-12-11'}
+  - id: s.xianzai-dazhe-ma
+    use: say
+    kind: formula
+    segments:
+      - {text: 现在, ref: w.xianzai, pinyin: xiànzài}
+      - {text: 打折, ref: w.dazhe, pinyin: dǎzhé}
+      - {text: 吗, ref: w.ma, pinyin: ma}
+      - {text: ？}
+    translation: {es: '¿Ahora hay rebajas?', en: 'Is there a sale on now?'}
+    source: {origin: inbox, batch: 024-2026-12-11-lo-basico-por-temas, file: nota-2026-12-11-lo-basico-por-temas.md, date: '2026-12-11'}
+  - id: s.yao-daizi-ma
+    use: hear
+    kind: formula
+    segments:
+      - {text: 要, ref: w.yao, pinyin: yào}
+      - {text: 袋子, ref: w.daizi, pinyin: dàizi}
+      - {text: 吗, ref: w.ma, pinyin: ma}
+      - {text: ？}
+    translation: {es: '¿Quiere bolsa?', en: 'Do you need a bag?'}
+    source: {origin: inbox, batch: 024-2026-12-11-lo-basico-por-temas, file: nota-2026-12-11-lo-basico-por-temas.md, date: '2026-12-11'}
+  - id: s.bu-yao-daizi-xiexie
+    use: say
+    kind: formula
+    segments:
+      - {text: 不, ref: w.bu, pinyin: bú, sandhi: true}
+      - {text: 要, ref: w.yao, pinyin: yào}
+      - {text: 袋子, ref: w.daizi, pinyin: dàizi}
+      - {text: ，}
+      - {text: 谢谢, ref: e.xiexie, pinyin: xièxie}
+      - {text: 。}
+    translation: {es: 'Sin bolsa, gracias.', en: 'No bag, thanks.'}
+    source: {origin: inbox, batch: 024-2026-12-11-lo-basico-por-temas, file: nota-2026-12-11-lo-basico-por-temas.md, date: '2026-12-11'}
+  - id: s.wo-de-kuaidi-dao-le
+    use: say
+    kind: formula
+    segments:
+      - {text: 我, ref: w.wo, pinyin: wǒ}
+      - {text: 的, ref: w.de, pinyin: de}
+      - {text: 快递, ref: w.kuaidi, pinyin: kuàidì}
+      - {text: 到, ref: w.dao.reach, pinyin: dào}
+      - {text: 了, ref: w.le, pinyin: le}
+      - {text: 。}
+    translation: {es: Ha llegado mi paquete., en: My parcel has arrived.}
+    source: {origin: inbox, batch: 024-2026-12-11-lo-basico-por-temas, file: nota-2026-12-11-lo-basico-por-temas.md, date: '2026-12-11'}
+  - id: s.kuzi-tai-chang-le
+    use: say
+    kind: formula
+    segments:
+      - {text: 裤子, ref: w.kuzi, pinyin: kùzi}
+      - {text: 太, ref: w.tai, pinyin: tài}
+      - {text: 长, ref: w.chang, pinyin: cháng}
+      - {text: 了, ref: w.le, pinyin: le}
+      - {text: 。}
+    translation: {es: Los pantalones me quedan largos., en: The trousers are too long.}
+    source: {origin: inbox, batch: 024-2026-12-11-lo-basico-por-temas, file: nota-2026-12-11-lo-basico-por-temas.md, date: '2026-12-11'}
+  - id: s.waimian-leng-chuan-waitao-ba
+    use: say
+    kind: formula
+    segments:
+      - {text: 外面, ref: w.waimian, pinyin: wàimiàn}
+      - {text: 冷, ref: w.leng, pinyin: lěng}
+      - {text: ，}
+      - {text: 穿, ref: w.chuan.wear, pinyin: chuān}
+      - {text: 外套, ref: w.waitao, pinyin: wàitào}
+      - {text: 吧, ref: w.ba.particle, pinyin: ba}
+      - {text: 。}
+    translation: {es: 'Fuera hace frío, ponte el abrigo.', en: 'It''s cold out, put your coat on.'}
+    source: {origin: inbox, batch: 024-2026-12-11-lo-basico-por-temas, file: nota-2026-12-11-lo-basico-por-temas.md, date: '2026-12-11'}

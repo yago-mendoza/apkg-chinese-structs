@@ -171,8 +171,6 @@ entries:
     hanzi: 帅哥
     pinyin: shuàigē
     meaning: {es: '(para llamar a un camarero joven) ¡oye!, ¡perdona!', en: (to call a young man serving) hey}
-    level: 4
-    level_reason: no está en la lista; va con 美女, que es HSK 4
     source: {origin: class, batch: 017-2026-11-11-pedir-en-el-restaurante, file: hoja de clase 2026-11-09, date: '2026-11-09'}
     comments:
       - {by: yago, date: '2026-11-11', kind: teacher, private: false, text: 'Anotado en clase con 美女: para llamar al camarero.'}
@@ -305,3 +303,58 @@ entries:
     - {ref: w.dao.pour, cue: '亻 a la izquierda: 倒水'}
     source: {origin: inbox, batch: 020-2026-12-01-quedar-servir-y-matices, file: wa-2026-11-27-1224.md, date: '2026-11-27'}
     comments: []
+  - id: e.diancai
+    use: say
+    role: content
+    kind: expression
+    hanzi: 点菜
+    pinyin: diǎn cài
+    level: 1
+    level_reason: no está en la lista; 点 y 菜 son HSK 1 y se dice en todo restaurante
+    meaning: {es: pedir (la comida), en: to order food}
+    source: {origin: inbox, batch: 024-2026-12-11-lo-basico-por-temas, file: nota-2026-12-11-lo-basico-por-temas.md, date: '2026-12-11'}
+    comments:
+      - {by: agent, date: '2026-12-11', kind: linguistic, private: false, text: 'Palabra a palabra: 点 «señalar, elegir» + 菜
+          «plato»: pedir. 我们可以点菜了吗？ «¿podemos pedir ya?».'}
+      - {by: agent, date: '2026-12-11', kind: mnemonic, private: false, aim: meaning, text: 'Señalar 点 el plato 菜 en la carta:
+          pedir.'}
+  - id: w.weidao
+    use: say
+    role: content
+    kind: word
+    hanzi: 味道
+    pinyin: wèidao
+    accept_pinyin_mismatch: '道 es átono en 味道: wèidao'
+    meaning: {es: sabor, en: 'taste, flavour'}
+    source: {origin: inbox, batch: 024-2026-12-11-lo-basico-por-temas, file: nota-2026-12-11-lo-basico-por-temas.md, date: '2026-12-11'}
+    comments:
+      - {by: agent, date: '2026-12-11', kind: usage, private: false, text: '味道怎么样？ «¿qué tal sabe?», 味道很好 «está muy rico».'}
+      - {by: agent, date: '2026-12-11', kind: mnemonic, private: false, aim: shape, text: 'La boca 口 de 味 que prueba: el sabor.'}
+  - id: w.tian.sweet
+    use: say
+    role: content
+    kind: word
+    hanzi: 甜
+    pinyin: tián
+    alike_seen: [w.tian]
+    meaning: {es: dulce, en: sweet}
+    source: {origin: inbox, batch: 024-2026-12-11-lo-basico-por-temas, file: nota-2026-12-11-lo-basico-por-temas.md, date: '2026-12-11'}
+    comments:
+      - {by: agent, date: '2026-12-11', kind: usage, private: false, text: '太甜了 «está demasiado dulce». Los otros sabores: 咸
+          «salado», 酸 «ácido», 苦 «amargo», 辣 «picante».'}
+      - {by: agent, date: '2026-12-11', kind: mnemonic, private: false, aim: shape, text: 'La lengua 舌 junto a lo dulce 甘: lo
+          que sabe dulce.'}
+  - id: w.chang.taste
+    use: say
+    role: content
+    kind: word
+    hanzi: 尝
+    pinyin: cháng
+    alike_seen: [w.chang, w.chang.often, w.chang.sing]
+    meaning: {es: probar (comida), en: 'to taste, to try'}
+    source: {origin: inbox, batch: 024-2026-12-11-lo-basico-por-temas, file: nota-2026-12-11-lo-basico-por-temas.md, date: '2026-12-11'}
+    comments:
+      - {by: agent, date: '2026-12-11', kind: usage, private: false, text: 'Doblado y con gusto: 你尝尝 «pruébalo». Para probar
+          otras cosas, 试.'}
+      - {by: agent, date: '2026-12-11', kind: mnemonic, private: false, aim: meaning, text: 'Cháng sube, como quien prueba con
+          curiosidad.'}

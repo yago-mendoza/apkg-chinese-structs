@@ -2166,3 +2166,41 @@ exercises:
     prompt: {text: 'Dilo en chino, en voz alta: «¿Qué cenas?»'}
     answer: {meaning: '¿Qué cenas?'}
     comments: []
+  - id: x.dictation.qingcai
+    added: 2026-12-11
+    lang: es
+    type: listen
+    targets: [w.qingcai]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: qing1 cai4, hanzi: 青菜, pinyin: qīngcài, meaning: verdura (de hoja)}
+    comments: []
+  - id: x.produce.qingcai
+    added: 2026-12-11
+    lang: es
+    type: produce
+    targets: [w.qingcai]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «verdura (de hoja)»? Escribe el pinyin.'}
+    answer: {typed: qing1 cai4, hanzi: 青菜, pinyin: qīngcài, meaning: verdura (de hoja)}
+    comments: []
+  - id: x.read.qingcai
+    added: 2026-12-11
+    lang: es
+    type: read
+    targets: [w.qingcai]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 青菜}
+    answer: {hanzi: 青菜, pinyin: qīngcài, meaning: verdura (de hoja)}
+    comments: []
+  - id: x.produce.wo-xiang-chi-qingcai
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.wo-xiang-chi-qingcai
+    targets: [s.wo-xiang-chi-qingcai]
+    context: [w.wo, w.xiang, w.chi, w.qingcai]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Me apetece verdura.»'}
+    answer: {meaning: Me apetece verdura.}
+    comments: []

@@ -897,3 +897,213 @@ exercises:
     prompt: {text: 'Dilo en chino, en voz alta: «¡Ya llegó la primavera!»'}
     answer: {meaning: ¡Ya llegó la primavera!}
     comments: []
+  - id: x.dictation.nuanhuo
+    added: 2026-12-11
+    lang: es
+    type: listen
+    targets: [w.nuanhuo]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: nuan3 huo5, hanzi: 暖和, pinyin: nuǎnhuo, meaning: 'templado, agradable (de temperatura)'}
+    comments: []
+  - id: x.produce.nuanhuo
+    added: 2026-12-11
+    lang: es
+    type: produce
+    targets: [w.nuanhuo]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «templado, agradable (de temperatura)»? Escribe el pinyin.'}
+    answer: {typed: nuan3 huo5, hanzi: 暖和, pinyin: nuǎnhuo, meaning: 'templado, agradable (de temperatura)'}
+    comments: []
+  - id: x.read.nuanhuo
+    added: 2026-12-11
+    lang: es
+    type: read
+    targets: [w.nuanhuo]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 暖和}
+    answer: {hanzi: 暖和, pinyin: nuǎnhuo, meaning: 'templado, agradable (de temperatura)'}
+    comments: []
+  - id: x.tones.nuanhuo
+    added: 2026-12-11
+    lang: es
+    type: tones
+    targets: [w.nuanhuo]
+    skills: [tones, pinyin]
+    refs: [p.neutral-tone]
+    prompt: {text: 'Escribe el tono de cada sílaba (1–4, 5 = neutro).', hanzi: 暖和, pinyin: nuan huo}
+    answer: {typed: '35', hanzi: 暖和, pinyin: nuǎnhuo, meaning: 'templado, agradable (de temperatura)'}
+    comments: []
+  - id: x.dictation.liangkuai
+    added: 2026-12-11
+    lang: es
+    type: listen
+    targets: [w.liangkuai]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: liang2 kuai5, hanzi: 凉快, pinyin: liángkuai, meaning: 'fresquito, agradable (de fresco)'}
+    comments: []
+  - id: x.produce.liangkuai
+    added: 2026-12-11
+    lang: es
+    type: produce
+    targets: [w.liangkuai]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «fresquito, agradable (de fresco)»? Escribe el pinyin.'}
+    answer: {typed: liang2 kuai5, hanzi: 凉快, pinyin: liángkuai, meaning: 'fresquito, agradable (de fresco)'}
+    comments: []
+  - id: x.read.liangkuai
+    added: 2026-12-11
+    lang: es
+    type: read
+    targets: [w.liangkuai]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 凉快}
+    answer: {hanzi: 凉快, pinyin: liángkuai, meaning: 'fresquito, agradable (de fresco)'}
+    comments: []
+  - id: x.tones.liangkuai
+    added: 2026-12-11
+    lang: es
+    type: tones
+    targets: [w.liangkuai]
+    skills: [tones, pinyin]
+    refs: [p.neutral-tone]
+    prompt: {text: 'Escribe el tono de cada sílaba (1–4, 5 = neutro).', hanzi: 凉快, pinyin: liang kuai}
+    answer: {typed: '25', hanzi: 凉快, pinyin: liángkuai, meaning: 'fresquito, agradable (de fresco)'}
+    comments: []
+  - id: x.dictation.taiyang
+    added: 2026-12-11
+    lang: es
+    type: listen
+    targets: [w.taiyang]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: tai4 yang2, hanzi: 太阳, pinyin: tàiyáng, meaning: sol}
+    comments: []
+  - id: x.produce.taiyang
+    added: 2026-12-11
+    lang: es
+    type: produce
+    targets: [w.taiyang]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «sol»? Escribe el pinyin.'}
+    answer: {typed: tai4 yang2, hanzi: 太阳, pinyin: tàiyáng, meaning: sol}
+    comments: []
+  - id: x.read.taiyang
+    added: 2026-12-11
+    lang: es
+    type: read
+    targets: [w.taiyang]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 太阳}
+    answer: {hanzi: 太阳, pinyin: tàiyáng, meaning: sol}
+    comments: []
+  - id: x.dictation.yintian
+    added: 2026-12-11
+    lang: es
+    type: listen
+    targets: [w.yintian]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: yin1 tian1, hanzi: 阴天, pinyin: yīntiān, meaning: día nublado}
+    comments: []
+  - id: x.produce.yintian
+    added: 2026-12-11
+    lang: es
+    type: produce
+    targets: [w.yintian]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «día nublado»? Escribe el pinyin.'}
+    answer: {typed: yin1 tian1, hanzi: 阴天, pinyin: yīntiān, meaning: día nublado}
+    comments: []
+  - id: x.read.yintian
+    added: 2026-12-11
+    lang: es
+    type: read
+    targets: [w.yintian]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 阴天}
+    answer: {hanzi: 阴天, pinyin: yīntiān, meaning: día nublado}
+    comments: []
+  - id: x.dictation.du.degree
+    added: 2026-12-11
+    lang: es
+    type: listen
+    targets: [w.du.degree]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: du4, hanzi: 度, pinyin: dù, meaning: grado (de temperatura)}
+    comments: []
+  - id: x.produce.du.degree
+    added: 2026-12-11
+    lang: es
+    type: produce
+    targets: [w.du.degree]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «grado (de temperatura)»? Escribe el pinyin.'}
+    answer: {typed: du4, hanzi: 度, pinyin: dù, meaning: grado (de temperatura)}
+    comments: []
+  - id: x.read.du.degree
+    added: 2026-12-11
+    lang: es
+    type: read
+    targets: [w.du.degree]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 度}
+    answer: {hanzi: 度, pinyin: dù, meaning: grado (de temperatura)}
+    comments: []
+  - id: x.produce.jintian-hen-nuanhuo
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.jintian-hen-nuanhuo
+    targets: [s.jintian-hen-nuanhuo]
+    context: [w.jintian, w.hen, w.nuanhuo]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Hoy hace buena temperatura.»'}
+    answer: {meaning: Hoy hace buena temperatura.}
+    comments: []
+  - id: x.produce.wanshang-hen-liangkuai
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.wanshang-hen-liangkuai
+    targets: [s.wanshang-hen-liangkuai]
+    context: [w.wanshang, w.hen, w.liangkuai]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Por la noche se está fresquito.»'}
+    answer: {meaning: Por la noche se está fresquito.}
+    comments: []
+  - id: x.produce.jintian-taiyang-hen-da
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.jintian-taiyang-hen-da
+    targets: [s.jintian-taiyang-hen-da]
+    context: [w.jintian, w.taiyang, w.hen, w.da]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Hoy pega fuerte el sol.»'}
+    answer: {meaning: Hoy pega fuerte el sol.}
+    comments: []
+  - id: x.produce.jintian-shi-yintian
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.jintian-shi-yintian
+    targets: [s.jintian-shi-yintian]
+    context: [w.jintian, w.shi, w.yintian]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Hoy está nublado.»'}
+    answer: {meaning: Hoy está nublado.}
+    comments: []
+  - id: x.produce.jintian-sanshi-du
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.jintian-sanshi-du
+    targets: [s.jintian-sanshi-du]
+    context: [w.jintian, w.num.san, w.num.shi, w.du.degree]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Hoy estamos a treinta grados.»'}
+    answer: {meaning: Hoy estamos a treinta grados.}
+    comments: []

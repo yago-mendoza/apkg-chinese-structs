@@ -49,6 +49,15 @@
 - ✅🃏 上网 shàngwǎng [ʂɑŋ˥˩ wɑŋ˧˩˧] · conectarse a internet · _verbo_ · 这里能上网吗？ «¿aquí hay internet?». 网 es la red: 网上 «en internet». · Subir 上 a la red 网: conectarse.
 - ✅🃏 密码 mìmǎ [mi˥˩ ma˧˩˧] · contraseña · _sustantivo_ · WiFi的密码是多少？ «¿cuál es la contraseña del wifi?». Se pregunta con 多少 porque suele ser un número. · El código 码 secreto 密.
 - ✅🃏 充电 chōngdiàn [ʈʂʰʊŋ˥ tjɛn˥˩] · cargar (el móvil) · _verbo_ · 我要充电 «tengo que cargar el móvil». Sin batería: 手机没电了. · Llenar 充 de electricidad 电: el móvil enchufado.
+- ✅🃏 出门 chūmén [ʈʂʰu˥ mən˧˥] · salir (de casa) · _verbo_ · Es salir de casa para hacer algo: 我现在出门 «salgo ahora». Para salir de un sitio cualquiera, 出去. · Salir 出 por la puerta 门: ya estás fuera.
+- ✅🃏 洗衣服 xǐ yīfu [ɕi˧˩˧ i˥ fu] · lavar la ropa, poner la lavadora · _expresión_ · Palabra a palabra: 洗 «lavar» + 衣服 «ropa». Igual se forman 洗手 «lavarse las manos» y 洗澡 «ducharse». · Lavar 洗 la ropa 衣服: el agua 氵 de 洗 ya lo dice.
+- ✅🃏 刷牙 shuāyá [ʂwa˥ ja˧˥] · lavarse los dientes · _verbo_ · Palabra a palabra: 刷 «cepillar» + 牙 «diente». Va con la rutina: 起床, 刷牙, 洗澡. · 刷 lleva el cuchillo 刂 que raspa; 牙 es el colmillo: cepillar los dientes.
+- ✅🃏 醒 xǐng [ɕiŋ˧˩˧] · despertarse · _verbo_ · 醒 es abrir los ojos; 起床, salir de la cama. 你醒了吗？ «¿estás despierto?». · El 酉 de la izquierda es una jarra de vino: despertarse cuando se pasa la borrachera. Xǐng baja y sube, como los ojos que se abren.
+- ✅🃏 钥匙 yàoshi [jɑʊ˥˩ ʂɨ] · llave · _sustantivo_ · 我的钥匙呢？ «¿y mis llaves?», 我忘带钥匙了 «me he dejado las llaves». · El metal 钅 que abre: la llave.
+- ✅🃏 灯 dēng [tɤŋ˥] · luz, lámpara · _sustantivo_ · 开灯 «encender la luz», 关灯 «apagarla». · El fuego 火 que alumbra: la lámpara.
+- ✅🃏 楼上 lóushàng [loʊ˧˥ ʂɑŋ˥˩] · arriba, el piso de arriba · _sustantivo_ · 楼上 y 楼下 son el piso de arriba y el de abajo: 他住在楼上 «vive arriba». · Encima 上 del edificio 楼: arriba.
+- ✅🃏 楼下 lóuxià [loʊ˧˥ ɕja˥˩] · abajo, el piso de abajo · _sustantivo_ · 我在楼下等你 «te espero abajo», en la puerta del edificio. · Debajo 下 del edificio 楼: abajo.
+- ✅🃏 脏 zāng [tsɑŋ˥] · sucio · _adjetivo_ · 太脏了 «qué sucio». Lo contrario, 干净 «limpio». · El 月 de la izquierda es carne: lo que se pone sucio enseguida.
 
 ## 住 y 猪
 
@@ -130,3 +139,14 @@ Delante del nombre, 上 es moverse hacia él; detrás, sin tono, es el sitio enc
 - ✅🃏 这里能上网吗？ · zhèlǐ néng shàngwǎng ma · ¿Aquí hay internet?
 - ✅🃏 密码是多少？ · mìmǎ shì duōshao · ¿Cuál es la contraseña?
 - ✅🃏 这里可以充电吗？ · zhèlǐ kěyǐ chōngdiàn ma · ¿Puedo cargar el móvil aquí?
+- ✅🃏 我今天在家。 · wǒ jīntiān zài jiā · Hoy estoy en casa.
+- ✅🃏 我现在出门。 · wǒ xiànzài chūmén · Salgo ahora.
+- ✅🃏 我在洗衣服。 · wǒ zài xǐ yīfu · Estoy poniendo la lavadora.
+- ✅🃏 我去刷牙。 · wǒ qù shuāyá · Voy a lavarme los dientes.
+- ✅🃏 吃饭前要洗手。 · chīfàn qián yào xǐ shǒu · Antes de comer hay que lavarse las manos.
+- ✅🃏 你醒了吗？ · nǐ xǐng le ma · ¿Estás despierto?
+- ✅🃏 我的钥匙呢？ · wǒ de yàoshi ne · ¿Y mis llaves?
+- ✅🃏 请开灯。 · qǐng kāi dēng · Enciende la luz, por favor.
+- ✅🃏 我在楼下等你。 · wǒ zài lóuxià děng nǐ · Te espero abajo.
+- ✅🃏 他住在楼上。 · tā zhù zài lóushàng · Vive arriba.
+- ✅🃏 这件衣服脏了。 · zhè jiàn yīfu zāng le · Esta ropa está sucia.

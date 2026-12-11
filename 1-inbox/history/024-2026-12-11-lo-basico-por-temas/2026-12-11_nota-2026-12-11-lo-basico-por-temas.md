@@ -1,0 +1,5 @@
+2026-12-11 — Continúa el pedido del lote 023 (ver `1-inbox/history/023-2026-12-11-lo-basico-de-cada-dia/`; ahí está su frase completa), en palabras de Yago: «¿no puedes meterlo ya de lote ahora, junto a lo nuevo? o hacer dos lotes seguidos si queda muy grande… pero meter las cosas basiquillas».
+
+Lo que queda del análisis de huecos (sesión principal, 2026-12-11), para este lote:
+- Por temas, lo que faltaba de los cursos A1 y A2: la hora y los días (白天, 今晚, 天天), la rutina y la casa (在家, 出门, 洗衣服, 刷牙, 醒, 钥匙, 灯, 楼上, 楼下, 脏), el tiempo (暖和, 凉快, 太阳, 阴天, 度), la comida (点菜, 味道, 甜, 尝, 青菜), las compras y la ropa (打折, 袋子, 快递, 裤子, 外套), el cuerpo y la salud (困, 发烧, 药, 头, 牙), los sentimientos (难过, 害怕, 无聊, 讨厌), moverse por la ciudad (出租车, 公交车, 自行车, 地铁站, 护照, 行李, 出发, 迟到, 堵车, 往, 路口, 马路, 对面, 银行, 公园, 城市, 图书馆), el estudio (容易, 简单, 生词), el ocio (逛街, 歌) y los conectores del habla (不对, 可是, 而且, 就是).
+- Lo demás de la lista (ropa y colores para decir, más cuerpo, familia, teléfono, adjetivos y las palabras frecuentes del habla) queda para un lote posterior.

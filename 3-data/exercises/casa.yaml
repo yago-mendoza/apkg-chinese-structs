@@ -1647,3 +1647,396 @@ exercises:
     prompt: {text: 'Dilo en chino, en voz alta: «¿Puedo cargar el móvil aquí?»'}
     answer: {meaning: '¿Puedo cargar el móvil aquí?'}
     comments: []
+  - id: x.dictation.chumen
+    added: 2026-12-11
+    lang: es
+    type: listen
+    targets: [w.chumen]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: chu1 men2, hanzi: 出门, pinyin: chūmén, meaning: salir (de casa)}
+    comments: []
+  - id: x.produce.chumen
+    added: 2026-12-11
+    lang: es
+    type: produce
+    targets: [w.chumen]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «salir (de casa)»? Escribe el pinyin.'}
+    answer: {typed: chu1 men2, hanzi: 出门, pinyin: chūmén, meaning: salir (de casa)}
+    comments: []
+  - id: x.read.chumen
+    added: 2026-12-11
+    lang: es
+    type: read
+    targets: [w.chumen]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 出门}
+    answer: {hanzi: 出门, pinyin: chūmén, meaning: salir (de casa)}
+    comments: []
+  - id: x.dictation.xiyifu
+    added: 2026-12-11
+    lang: es
+    type: listen
+    targets: [e.xiyifu]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: xi3 yi1 fu5, hanzi: 洗衣服, pinyin: xǐ yīfu, meaning: 'lavar la ropa, poner la lavadora'}
+    comments: []
+  - id: x.produce.xiyifu
+    added: 2026-12-11
+    lang: es
+    type: produce
+    targets: [e.xiyifu]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «lavar la ropa, poner la lavadora»? Escribe el pinyin.'}
+    answer: {typed: xi3 yi1 fu5, hanzi: 洗衣服, pinyin: xǐ yīfu, meaning: 'lavar la ropa, poner la lavadora'}
+    comments: []
+  - id: x.read.xiyifu
+    added: 2026-12-11
+    lang: es
+    type: read
+    targets: [e.xiyifu]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 洗衣服}
+    answer: {hanzi: 洗衣服, pinyin: xǐ yīfu, meaning: 'lavar la ropa, poner la lavadora'}
+    comments: []
+  - id: x.tones.xiyifu
+    added: 2026-12-11
+    lang: es
+    type: tones
+    targets: [e.xiyifu]
+    skills: [tones, pinyin]
+    refs: [p.neutral-tone]
+    prompt: {text: 'Escribe el tono de cada sílaba (1–4, 5 = neutro).', hanzi: 洗衣服, pinyin: xi yi fu}
+    answer: {typed: '315', hanzi: 洗衣服, pinyin: xǐ yīfu, meaning: 'lavar la ropa, poner la lavadora'}
+    comments: []
+  - id: x.dictation.shuaya
+    added: 2026-12-11
+    lang: es
+    type: listen
+    targets: [w.shuaya]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: shua1 ya2, hanzi: 刷牙, pinyin: shuāyá, meaning: lavarse los dientes}
+    comments: []
+  - id: x.produce.shuaya
+    added: 2026-12-11
+    lang: es
+    type: produce
+    targets: [w.shuaya]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «lavarse los dientes»? Escribe el pinyin.'}
+    answer: {typed: shua1 ya2, hanzi: 刷牙, pinyin: shuāyá, meaning: lavarse los dientes}
+    comments: []
+  - id: x.read.shuaya
+    added: 2026-12-11
+    lang: es
+    type: read
+    targets: [w.shuaya]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 刷牙}
+    answer: {hanzi: 刷牙, pinyin: shuāyá, meaning: lavarse los dientes}
+    comments: []
+  - id: x.dictation.xing.wake
+    added: 2026-12-11
+    lang: es
+    type: listen
+    targets: [w.xing.wake]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: xing3, hanzi: 醒, pinyin: xǐng, meaning: despertarse}
+    comments: []
+  - id: x.produce.xing.wake
+    added: 2026-12-11
+    lang: es
+    type: produce
+    targets: [w.xing.wake]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «despertarse»? Escribe el pinyin.'}
+    answer: {typed: xing3, hanzi: 醒, pinyin: xǐng, meaning: despertarse}
+    comments: []
+  - id: x.read.xing.wake
+    added: 2026-12-11
+    lang: es
+    type: read
+    targets: [w.xing.wake]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 醒}
+    answer: {hanzi: 醒, pinyin: xǐng, meaning: despertarse}
+    comments: []
+  - id: x.dictation.yaoshi
+    added: 2026-12-11
+    lang: es
+    type: listen
+    targets: [w.yaoshi]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: yao4 shi5, hanzi: 钥匙, pinyin: yàoshi, meaning: llave}
+    comments: []
+  - id: x.produce.yaoshi
+    added: 2026-12-11
+    lang: es
+    type: produce
+    targets: [w.yaoshi]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «llave»? Escribe el pinyin.'}
+    answer: {typed: yao4 shi5, hanzi: 钥匙, pinyin: yàoshi, meaning: llave}
+    comments: []
+  - id: x.read.yaoshi
+    added: 2026-12-11
+    lang: es
+    type: read
+    targets: [w.yaoshi]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 钥匙}
+    answer: {hanzi: 钥匙, pinyin: yàoshi, meaning: llave}
+    comments: []
+  - id: x.tones.yaoshi
+    added: 2026-12-11
+    lang: es
+    type: tones
+    targets: [w.yaoshi]
+    skills: [tones, pinyin]
+    refs: [p.neutral-tone]
+    prompt: {text: 'Escribe el tono de cada sílaba (1–4, 5 = neutro).', hanzi: 钥匙, pinyin: yao shi}
+    answer: {typed: '45', hanzi: 钥匙, pinyin: yàoshi, meaning: llave}
+    comments: []
+  - id: x.dictation.deng.lamp
+    added: 2026-12-11
+    lang: es
+    type: listen
+    targets: [w.deng.lamp]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: deng1, hanzi: 灯, pinyin: dēng, meaning: 'luz, lámpara'}
+    comments: []
+  - id: x.produce.deng.lamp
+    added: 2026-12-11
+    lang: es
+    type: produce
+    targets: [w.deng.lamp]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «luz, lámpara»? Escribe el pinyin.'}
+    answer: {typed: deng1, hanzi: 灯, pinyin: dēng, meaning: 'luz, lámpara'}
+    comments: []
+  - id: x.read.deng.lamp
+    added: 2026-12-11
+    lang: es
+    type: read
+    targets: [w.deng.lamp]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 灯}
+    answer: {hanzi: 灯, pinyin: dēng, meaning: 'luz, lámpara'}
+    comments: []
+  - id: x.dictation.loushang
+    added: 2026-12-11
+    lang: es
+    type: listen
+    targets: [w.loushang]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: lou2 shang4, hanzi: 楼上, pinyin: lóushàng, meaning: 'arriba, el piso de arriba'}
+    comments: []
+  - id: x.produce.loushang
+    added: 2026-12-11
+    lang: es
+    type: produce
+    targets: [w.loushang]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «arriba, el piso de arriba»? Escribe el pinyin.'}
+    answer: {typed: lou2 shang4, hanzi: 楼上, pinyin: lóushàng, meaning: 'arriba, el piso de arriba'}
+    comments: []
+  - id: x.read.loushang
+    added: 2026-12-11
+    lang: es
+    type: read
+    targets: [w.loushang]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 楼上}
+    answer: {hanzi: 楼上, pinyin: lóushàng, meaning: 'arriba, el piso de arriba'}
+    comments: []
+  - id: x.dictation.louxia
+    added: 2026-12-11
+    lang: es
+    type: listen
+    targets: [w.louxia]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: lou2 xia4, hanzi: 楼下, pinyin: lóuxià, meaning: 'abajo, el piso de abajo'}
+    comments: []
+  - id: x.produce.louxia
+    added: 2026-12-11
+    lang: es
+    type: produce
+    targets: [w.louxia]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «abajo, el piso de abajo»? Escribe el pinyin.'}
+    answer: {typed: lou2 xia4, hanzi: 楼下, pinyin: lóuxià, meaning: 'abajo, el piso de abajo'}
+    comments: []
+  - id: x.read.louxia
+    added: 2026-12-11
+    lang: es
+    type: read
+    targets: [w.louxia]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 楼下}
+    answer: {hanzi: 楼下, pinyin: lóuxià, meaning: 'abajo, el piso de abajo'}
+    comments: []
+  - id: x.dictation.zang
+    added: 2026-12-11
+    lang: es
+    type: listen
+    targets: [w.zang]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: zang1, hanzi: 脏, pinyin: zāng, meaning: sucio}
+    comments: []
+  - id: x.produce.zang
+    added: 2026-12-11
+    lang: es
+    type: produce
+    targets: [w.zang]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «sucio»? Escribe el pinyin.'}
+    answer: {typed: zang1, hanzi: 脏, pinyin: zāng, meaning: sucio}
+    comments: []
+  - id: x.read.zang
+    added: 2026-12-11
+    lang: es
+    type: read
+    targets: [w.zang]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 脏}
+    answer: {hanzi: 脏, pinyin: zāng, meaning: sucio}
+    comments: []
+  - id: x.produce.wo-jintian-zai-jia
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.wo-jintian-zai-jia
+    targets: [s.wo-jintian-zai-jia]
+    context: [w.wo, w.jintian, w.zai.at, w.jia]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Hoy estoy en casa.»'}
+    answer: {meaning: Hoy estoy en casa.}
+    comments: []
+  - id: x.produce.wo-xianzai-chumen
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.wo-xianzai-chumen
+    targets: [s.wo-xianzai-chumen]
+    context: [w.wo, w.xianzai, w.chumen]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Salgo ahora.»'}
+    answer: {meaning: Salgo ahora.}
+    comments: []
+  - id: x.produce.wo-zai-xi-yifu
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.wo-zai-xi-yifu
+    targets: [s.wo-zai-xi-yifu]
+    context: [w.wo, w.zai.progressive, e.xiyifu]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Estoy poniendo la lavadora.»'}
+    answer: {meaning: Estoy poniendo la lavadora.}
+    comments: []
+  - id: x.produce.wo-qu-shuaya
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.wo-qu-shuaya
+    targets: [s.wo-qu-shuaya]
+    context: [w.wo, w.qu, w.shuaya]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Voy a lavarme los dientes.»'}
+    answer: {meaning: Voy a lavarme los dientes.}
+    comments: []
+  - id: x.produce.chifan-qian-yao-xi-shou
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.chifan-qian-yao-xi-shou
+    targets: [s.chifan-qian-yao-xi-shou]
+    context: [w.chifan, w.qian.before, w.yao, w.xi.wash, w.shou.hand]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Antes de comer hay que lavarse las manos.»'}
+    answer: {meaning: Antes de comer hay que lavarse las manos.}
+    comments: []
+  - id: x.produce.ni-xing-le-ma
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.ni-xing-le-ma
+    targets: [s.ni-xing-le-ma]
+    context: [w.ni, w.xing.wake, w.le, w.ma]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «¿Estás despierto?»'}
+    answer: {meaning: '¿Estás despierto?'}
+    comments: []
+  - id: x.produce.wo-de-yaoshi-ne
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.wo-de-yaoshi-ne
+    targets: [s.wo-de-yaoshi-ne]
+    context: [w.wo, w.de, w.yaoshi, w.ne]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «¿Y mis llaves?»'}
+    answer: {meaning: '¿Y mis llaves?'}
+    comments: []
+  - id: x.produce.qing-kai-deng
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.qing-kai-deng
+    targets: [s.qing-kai-deng]
+    context: [w.qing, w.kai, w.deng.lamp]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Enciende la luz, por favor.»'}
+    answer: {meaning: 'Enciende la luz, por favor.'}
+    comments: []
+  - id: x.produce.wo-zai-louxia-deng-ni
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.wo-zai-louxia-deng-ni
+    targets: [s.wo-zai-louxia-deng-ni]
+    context: [w.wo, w.zai.at, w.louxia, w.deng, w.ni]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Te espero abajo.»'}
+    answer: {meaning: Te espero abajo.}
+    comments: []
+  - id: x.produce.ta-zhu-zai-loushang
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.ta-zhu-zai-loushang
+    targets: [s.ta-zhu-zai-loushang]
+    context: [w.ta.he, w.zhu.live, w.zai.at, w.loushang]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Vive arriba.»'}
+    answer: {meaning: Vive arriba.}
+    comments: []
+  - id: x.produce.zhe-jian-yifu-zang-le
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.zhe-jian-yifu-zang-le
+    targets: [s.zhe-jian-yifu-zang-le]
+    context: [w.zhe, w.jian.cl, w.yifu, w.zang, w.le]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Esta ropa está sucia.»'}
+    answer: {meaning: Esta ropa está sucia.}
+    comments: []
+  - id: x.charsound.yi-4
+    added: 2026-12-11
+    lang: es
+    type: charsound
+    targets: [w.yifu, e.xiyifu]
+    skills: [reading, pinyin, tones]
+    prompt: {text: '¿Cómo suena este hanzi? Escribe la sílaba con su tono.', hanzi: 衣}
+    answer: {typed: yi1, hanzi: 衣, pinyin: yī, meaning: 'Sale en 衣服 yīfu «ropa», 洗衣服 xǐ yīfu «lavar la ropa, poner la lavadora».'}
+    comments: []

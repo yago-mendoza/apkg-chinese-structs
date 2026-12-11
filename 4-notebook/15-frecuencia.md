@@ -17,6 +17,9 @@
 - ✅🃏 很少 hěn shǎo [xən˧˩˧ ʂɑʊ˧˩˧] · pocas veces, casi nunca · _expresión_ · Palabra a palabra: 很 + 少 «poco». Delante del verbo dice cuántas veces: 我很少喝酒 «casi nunca bebo». Delante de un nombre es «poco»: 很少人. · Dos terceros tonos seguidos: el primero sube (hén shǎo), como quien casi lo hace pero no. · 很少 son pocas veces; «nunca» es 从来不 cónglái bù, de lo que no haces (我从来不喝酒), y 从来没…过, de lo que no has hecho en la vida (我从来没去过中国).
 - ✅🃏 前天 qiántiān [tɕʰjɛn˧˥ tʰjɛn˥] · anteayer · _sustantivo_ · La serie de los días: 前天 «anteayer», 昨天 «ayer», 今天 «hoy», 明天 «mañana», 后天 «pasado mañana». · El día 天 de antes 前 del de antes: anteayer.
 - ✅🃏 后天 hòutiān [xoʊ˥˩ tʰjɛn˥] · pasado mañana · _sustantivo_ · 后天见！ «¡hasta pasado mañana!», como 明天见. · El día 天 de después 后: pasado mañana.
+- ✅🃏 白天 báitiān [paɪ˧˥ tʰjɛn˥] · de día, durante el día · _sustantivo_ · Frente a 晚上 «por la noche»: 我白天工作，晚上学习 «de día trabajo y por la noche estudio». · El día 天 blanco 白, con luz: de día.
+- ✅🃏 今晚 jīnwǎn [tɕin˥ wan˧˩˧] · esta noche · _expresión_ · Palabra a palabra: 今 «hoy, este» + 晚 «noche»: la forma corta y muy hablada de 今天晚上. · La noche 晚 de hoy 今: esta noche.
+- ✅🃏 天天 tiāntiān [tʰjɛn˥ tʰjɛn˥] · todos los días · _adverbio_ · Más de hablar que 每天: 我天天喝咖啡 «tomo café todos los días». · Día 天 tras día 天: todos los días.
 
 ## Cuántas veces: 很少, 有时候, 常常 y 总是
 
@@ -48,3 +51,6 @@ Casi las mismas sílabas: 一般 «normal» baja y queda plano; 一半 «la mita
 - ✅🃏 我前天很忙。 · wǒ qiántiān hěn máng · Anteayer estuve muy liado.
 - ✅🃏 后天见！ · hòutiān jiàn · ¡Hasta pasado mañana!
 - ✅🃏 一会见！ · yíhuì jiàn · ¡Hasta luego, nos vemos en un rato!
+- ✅🃏 我白天工作，晚上学习。 · wǒ báitiān gōngzuò wǎnshang xuéxí · De día trabajo y por la noche estudio.
+- ✅🃏 今晚你有空吗？ · jīnwǎn nǐ yǒu kòng ma · ¿Tienes tiempo esta noche?
+- ✅🃏 我天天喝咖啡。 · wǒ tiāntiān hē kāfēi · Tomo café todos los días.

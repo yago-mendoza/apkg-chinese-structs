@@ -1743,3 +1743,137 @@ exercises:
     answer: {typed: wang3, hanzi: 网, pinyin: wǎng, meaning: 'Sale en 网上 wǎngshàng «en internet», 上网 shàngwǎng «conectarse a
         internet».'}
     comments: []
+  - id: x.nuance.rongyi-jiandan
+    added: '2026-12-11'
+    lang: es
+    type: nuance
+    targets: [w.rongyi, w.jiandan]
+    skills: [comprehension, discrimination]
+    prompt: {text: '中文不容易 y 这个菜很简单: ¿por qué no se cambian?'}
+    answer: {short: '容易: cuesta poco hacerlo · 简单: es sencillo, sin complicación', meaning: 'Los dos son «fácil». 容易 mira el
+        esfuerzo; 简单, cómo es la cosa: un plato sencillo es 简单, aunque no sea 容易 hacerlo bien.'}
+    comments: []
+  - id: x.dictation.rongyi
+    added: 2026-12-11
+    lang: es
+    type: listen
+    targets: [w.rongyi]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: rong2 yi4, hanzi: 容易, pinyin: róngyì, meaning: fácil}
+    comments: []
+  - id: x.produce.rongyi
+    added: 2026-12-11
+    lang: es
+    type: produce
+    targets: [w.rongyi]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «fácil»? Escribe el pinyin.'}
+    answer: {typed: rong2 yi4, hanzi: 容易, pinyin: róngyì, meaning: fácil}
+    comments: []
+  - id: x.read.rongyi
+    added: 2026-12-11
+    lang: es
+    type: read
+    targets: [w.rongyi]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 容易}
+    answer: {hanzi: 容易, pinyin: róngyì, meaning: fácil}
+    comments: []
+  - id: x.dictation.jiandan
+    added: 2026-12-11
+    lang: es
+    type: listen
+    targets: [w.jiandan]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: jian3 dan1, hanzi: 简单, pinyin: jiǎndān, meaning: 'sencillo, simple'}
+    comments: []
+  - id: x.produce.jiandan
+    added: 2026-12-11
+    lang: es
+    type: produce
+    targets: [w.jiandan]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «sencillo, simple»? Escribe el pinyin.'}
+    answer: {typed: jian3 dan1, hanzi: 简单, pinyin: jiǎndān, meaning: 'sencillo, simple'}
+    comments: []
+  - id: x.read.jiandan
+    added: 2026-12-11
+    lang: es
+    type: read
+    targets: [w.jiandan]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 简单}
+    answer: {hanzi: 简单, pinyin: jiǎndān, meaning: 'sencillo, simple'}
+    comments: []
+  - id: x.dictation.shengci
+    added: 2026-12-11
+    lang: es
+    type: listen
+    targets: [w.shengci]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: sheng1 ci2, hanzi: 生词, pinyin: shēngcí, meaning: palabra nueva (de vocabulario)}
+    comments: []
+  - id: x.produce.shengci
+    added: 2026-12-11
+    lang: es
+    type: produce
+    targets: [w.shengci]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «palabra nueva (de vocabulario)»? Escribe el pinyin.'}
+    answer: {typed: sheng1 ci2, hanzi: 生词, pinyin: shēngcí, meaning: palabra nueva (de vocabulario)}
+    comments: []
+  - id: x.read.shengci
+    added: 2026-12-11
+    lang: es
+    type: read
+    targets: [w.shengci]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 生词}
+    answer: {hanzi: 生词, pinyin: shēngcí, meaning: palabra nueva (de vocabulario)}
+    comments: []
+  - id: x.produce.zhongwen-bu-rongyi
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.zhongwen-bu-rongyi
+    targets: [s.zhongwen-bu-rongyi]
+    context: [w.zhongwen, w.bu, w.rongyi]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «El chino no es fácil.»'}
+    answer: {meaning: El chino no es fácil.}
+    comments: []
+  - id: x.produce.zhege-hen-jiandan
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.zhege-hen-jiandan
+    targets: [s.zhege-hen-jiandan]
+    context: [w.zhe, w.ge, w.hen, w.jiandan]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Esto es muy sencillo.»'}
+    answer: {meaning: Esto es muy sencillo.}
+    comments: []
+  - id: x.produce.jintian-you-hen-duo-shengci
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.jintian-you-hen-duo-shengci
+    targets: [s.jintian-you-hen-duo-shengci]
+    context: [w.jintian, w.you.have, w.hen, w.duo, w.shengci]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Hoy hay muchas palabras nuevas.»'}
+    answer: {meaning: Hoy hay muchas palabras nuevas.}
+    comments: []
+  - id: x.charsound.yuan-3
+    added: 2026-12-11
+    lang: es
+    type: charsound
+    targets: [w.xiaoyuan, w.gongyuan]
+    skills: [reading, pinyin, tones]
+    prompt: {text: '¿Cómo suena este hanzi? Escribe la sílaba con su tono.', hanzi: 园}
+    answer: {typed: yuan2, hanzi: 园, pinyin: yuán, meaning: 'Sale en 校园 xiàoyuán «campus (de una escuela o universidad)», 公园
+        gōngyuán «parque».'}
+    comments: []

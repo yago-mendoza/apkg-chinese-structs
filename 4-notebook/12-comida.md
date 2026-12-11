@@ -60,6 +60,7 @@
 - ✅🃏 午饭 wǔfàn [u˧˩˧ fan˥˩] · comida (al mediodía) · _sustantivo_ · La comida 饭 del mediodía 午, el de 中午: a la hora de comer. Wǔ se hunde como el sol que pega a plomo.
 - ✅🃏 晚饭 wǎnfàn [wan˧˩˧ fan˥˩] · cena · _sustantivo_ · La comida 饭 de la noche 晚, el de 晚上: la cena.
 - ✅🃏 面包 miànbāo [mjɛn˥˩ pɑʊ˥] · pan · _sustantivo_ · Palabra a palabra: 面 «harina» + 包 «bollo, envuelto»: un bollo de harina. Es el pan de horno, el de las panaderías. · Harina 面 envuelta 包 en una bolsa: el pan recién comprado.
+- ✅🃏 青菜 qīngcài [tɕʰiŋ˥ tsʰaɪ˥˩] · verdura (de hoja) · _sustantivo_ · Las verduras verdes que se saltean: 我想吃青菜 «me apetece verdura». 蔬菜 es más general y de escribir. · El plato 菜 de color verde 青.
 
 ## 喝 hē y 和 hé
 
@@ -179,3 +180,4 @@ Se parecen en la cruz central con trazos a los lados. 来 lleva encima un trazo 
 - ✅🃏 我早饭吃面包。 · wǒ zǎofàn chī miànbāo · Para desayunar, como pan.
 - ✅🃏 我们一起吃午饭吧！ · wǒmen yìqǐ chī wǔfàn ba · ¡Comamos juntos!
 - ✅🃏 你晚饭吃什么？ · nǐ wǎnfàn chī shénme · ¿Qué cenas?
+- ✅🃏 我想吃青菜。 · wǒ xiǎng chī qīngcài · Me apetece verdura.

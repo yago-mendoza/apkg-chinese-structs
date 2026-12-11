@@ -301,3 +301,55 @@ sentences:
       - {text: ！}
     translation: {es: ¡Ya llegó la primavera!, en: Spring is here!}
     source: {origin: inbox, batch: 023-2026-12-11-lo-basico-de-cada-dia, file: nota-2026-12-11-lo-basico-de-cada-dia.md, date: '2026-12-11'}
+  - id: s.jintian-hen-nuanhuo
+    use: say
+    kind: formula
+    segments:
+      - {text: 今天, ref: w.jintian, pinyin: jīntiān}
+      - {text: 很, ref: w.hen, pinyin: hěn}
+      - {text: 暖和, ref: w.nuanhuo, pinyin: nuǎnhuo}
+      - {text: 。}
+    translation: {es: Hoy hace buena temperatura., en: It's nice and warm today.}
+    source: {origin: inbox, batch: 024-2026-12-11-lo-basico-por-temas, file: nota-2026-12-11-lo-basico-por-temas.md, date: '2026-12-11'}
+  - id: s.wanshang-hen-liangkuai
+    use: say
+    kind: formula
+    segments:
+      - {text: 晚上, ref: w.wanshang, pinyin: wǎnshang}
+      - {text: 很, ref: w.hen, pinyin: hěn}
+      - {text: 凉快, ref: w.liangkuai, pinyin: liángkuai}
+      - {text: 。}
+    translation: {es: Por la noche se está fresquito., en: It's nice and cool in the evening.}
+    source: {origin: inbox, batch: 024-2026-12-11-lo-basico-por-temas, file: nota-2026-12-11-lo-basico-por-temas.md, date: '2026-12-11'}
+  - id: s.jintian-taiyang-hen-da
+    use: say
+    kind: formula
+    segments:
+      - {text: 今天, ref: w.jintian, pinyin: jīntiān}
+      - {text: 太阳, ref: w.taiyang, pinyin: tàiyáng}
+      - {text: 很, ref: w.hen, pinyin: hěn}
+      - {text: 大, ref: w.da, pinyin: dà}
+      - {text: 。}
+    translation: {es: Hoy pega fuerte el sol., en: The sun is strong today.}
+    source: {origin: inbox, batch: 024-2026-12-11-lo-basico-por-temas, file: nota-2026-12-11-lo-basico-por-temas.md, date: '2026-12-11'}
+  - id: s.jintian-shi-yintian
+    use: say
+    kind: formula
+    segments:
+      - {text: 今天, ref: w.jintian, pinyin: jīntiān}
+      - {text: 是, ref: w.shi, pinyin: shì}
+      - {text: 阴天, ref: w.yintian, pinyin: yīntiān}
+      - {text: 。}
+    translation: {es: Hoy está nublado., en: It's cloudy today.}
+    source: {origin: inbox, batch: 024-2026-12-11-lo-basico-por-temas, file: nota-2026-12-11-lo-basico-por-temas.md, date: '2026-12-11'}
+  - id: s.jintian-sanshi-du
+    use: say
+    kind: formula
+    segments:
+      - {text: 今天, ref: w.jintian, pinyin: jīntiān}
+      - {text: 三, ref: w.num.san, pinyin: sān}
+      - {text: 十, ref: w.num.shi, pinyin: shí}
+      - {text: 度, ref: w.du.degree, pinyin: dù}
+      - {text: 。}
+    translation: {es: Hoy estamos a treinta grados., en: It's thirty degrees today.}
+    source: {origin: inbox, batch: 024-2026-12-11-lo-basico-por-temas, file: nota-2026-12-11-lo-basico-por-temas.md, date: '2026-12-11'}

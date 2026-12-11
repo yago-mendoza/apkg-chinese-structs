@@ -1424,3 +1424,134 @@ exercises:
     prompt: {text: 'Escribe el tono de cada sílaba (1–4, 5 = neutro).', hanzi: 行了, pinyin: xing le}
     answer: {typed: '25', hanzi: 行了, pinyin: xíng le, meaning: 'vale, ya está; basta'}
     comments: []
+  - id: x.nuance.keshi-danshi
+    added: '2026-12-11'
+    lang: es
+    type: nuance
+    targets: [w.keshi]
+    context: [w.danshi]
+    skills: [comprehension, discrimination]
+    prompt: {text: '我想去，可是没时间 y 我想去，但是没时间: ¿qué cambia?'}
+    answer: {short: 'Casi nada: 可是 es más de hablar.', meaning: Los dos son «pero» y aquí se cambian. 可是 suena más hablado;
+        但是 sirve igual al hablar y por escrito.}
+    comments: []
+  - id: x.dictation.keshi
+    added: 2026-12-11
+    lang: es
+    type: listen
+    targets: [w.keshi]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: ke3 shi4, hanzi: 可是, pinyin: kěshì, meaning: pero}
+    comments: []
+  - id: x.cloze.keshi
+    added: 2026-12-11
+    lang: es
+    type: cloze
+    sentence: s.wo-xiang-qu-keshi-mei-shijian
+    gap: w.keshi
+    targets: [w.keshi]
+    context: [w.wo, w.xiang, w.qu, w.mei, w.shijian]
+    skills: [production, pinyin]
+    prompt: {text: 'Completa en pinyin: «Quiero ir, pero no tengo tiempo.»'}
+    answer: {typed: ke3 shi4, hanzi: 可是, pinyin: kěshì, meaning: pero}
+    comments: []
+  - id: x.read.keshi
+    added: 2026-12-11
+    lang: es
+    type: read
+    targets: [w.keshi]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 可是}
+    answer: {hanzi: 可是, pinyin: kěshì, meaning: pero}
+    comments: []
+  - id: x.dictation.erqie
+    added: 2026-12-11
+    lang: es
+    type: listen
+    targets: [w.erqie]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: er2 qie3, hanzi: 而且, pinyin: érqiě, meaning: y además}
+    comments: []
+  - id: x.cloze.erqie
+    added: 2026-12-11
+    lang: es
+    type: cloze
+    sentence: s.zheli-hen-pianyi-erqie-hen-haochi
+    gap: w.erqie
+    targets: [w.erqie]
+    context: [w.zheli, w.hen, w.pianyi, w.haochi]
+    skills: [production, pinyin]
+    prompt: {text: 'Completa en pinyin: «Aquí es barato y además está rico.»'}
+    answer: {typed: er2 qie3, hanzi: 而且, pinyin: érqiě, meaning: y además}
+    comments: []
+  - id: x.read.erqie
+    added: 2026-12-11
+    lang: es
+    type: read
+    targets: [w.erqie]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 而且}
+    answer: {hanzi: 而且, pinyin: érqiě, meaning: y además}
+    comments: []
+  - id: x.dictation.jiushi
+    added: 2026-12-11
+    lang: es
+    type: listen
+    targets: [w.jiushi]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: jiu4 shi4, hanzi: 就是, pinyin: jiùshì, meaning: 'eso es, exacto; es que'}
+    comments: []
+  - id: x.produce.jiushi
+    added: 2026-12-11
+    lang: es
+    type: produce
+    targets: [w.jiushi]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «eso es, exacto; es que»? Escribe el pinyin.'}
+    answer: {typed: jiu4 shi4, hanzi: 就是, pinyin: jiùshì, meaning: 'eso es, exacto; es que'}
+    comments: []
+  - id: x.read.jiushi
+    added: 2026-12-11
+    lang: es
+    type: read
+    targets: [w.jiushi]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 就是}
+    answer: {hanzi: 就是, pinyin: jiùshì, meaning: 'eso es, exacto; es que'}
+    comments: []
+  - id: x.produce.wo-xiang-qu-keshi-mei-shijian
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.wo-xiang-qu-keshi-mei-shijian
+    targets: [s.wo-xiang-qu-keshi-mei-shijian]
+    context: [w.wo, w.xiang, w.qu, w.keshi, w.mei, w.shijian]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Quiero ir, pero no tengo tiempo.»'}
+    answer: {meaning: 'Quiero ir, pero no tengo tiempo.'}
+    comments: []
+  - id: x.produce.zheli-hen-pianyi-erqie-hen-haochi
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.zheli-hen-pianyi-erqie-hen-haochi
+    targets: [s.zheli-hen-pianyi-erqie-hen-haochi]
+    context: [w.zheli, w.hen, w.pianyi, w.erqie, w.haochi]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Aquí es barato y además está rico.»'}
+    answer: {meaning: Aquí es barato y además está rico.}
+    comments: []
+  - id: x.produce.hen-hao-jiushi-youdian-gui
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.hen-hao-jiushi-youdian-gui
+    targets: [s.hen-hao-jiushi-youdian-gui]
+    context: [w.hen, w.hao, w.jiushi, w.youdian, w.gui]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Está bien, solo que es un poco caro.»'}
+    answer: {meaning: 'Está bien, solo que es un poco caro.'}
+    comments: []

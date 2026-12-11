@@ -39,6 +39,7 @@
 - ✅🃏 没想到 méi xiǎngdào [meɪ˧˥ ɕjɑŋ˧˩˧ tɑʊ˥˩] · no me esperaba, quién iba a decir · _expresión_ · Palabra a palabra: 没 «no» + 想到 «llegar a pensar»: no se me había ocurrido. 没想到这么好吃！ «¡no me esperaba que estuviera tan bueno!». · No 没 llegó 到 a pasarte por la cabeza 想: la sorpresa.
 - ✅🃏 怪不得 guàibude [kwaɪ˥˩ pu tɤ] · con razón, ya decía yo · _adverbio_ · Cuando algo por fin se explica: 怪不得你的中文这么好！ «¡con razón hablas tan bien chino!». · No se puede 不得 culpar 怪: ahora todo tiene sentido.
 - ✅🃏 差不多 chàbuduō [ʈʂʰa˥˩ pu twɔ˥] · casi, más o menos igual · _expresión_ · 跟西班牙差不多 «es más o menos como en España», 差不多了 «ya casi está». Lo contrario, 不一样. · La diferencia 差 no 不 es mucha 多: casi igual.
+- ✅🃏 不对 bú duì [pu˧˥ tweɪ˥˩] · no es así, no está bien · _adjetivo_ · Corrige: 不对，不是这个 «no, no es este». Más suave: 好像不对 «me parece que no». · No 不 correcto 对: «no, así no».
 
 ## 话 huà y 花 huā
 
@@ -156,3 +157,4 @@ Delante del verbo, de menos a más: 他可能来 «puede que venga», 他会来 
 - ✅🃏 跟西班牙不一样。 · gēn Xībānyá bù yíyàng · Es distinto que en España.
 - ✅🃏 跟西班牙差不多。 · gēn Xībānyá chàbuduō · Es más o menos como en España.
 - ✅🃏 我不太明白。 · wǒ bú tài míngbai · No acabo de entenderlo.
+- ✅🃏 不对，不是这个。 · bú duì bú shì zhè ge · No, no es este.

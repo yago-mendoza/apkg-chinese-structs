@@ -33,6 +33,8 @@
 - ✅🃏 散步 sànbù [san˥˩ pu˥˩] · pasear, dar un paseo · _verbo_ · 走走 zǒuzou, «andar un poco», es 走 repetido: 你想跟我一起走走吗？ «¿damos una vuelta?». · Es verbo y objeto, 散 + 步 «paso»: se dice 去散步 «ir a pasear», y después de cenar, 晚饭以后散步. · Soltar 散 los pasos 步, sin rumbo: un paseo. Sàn y bù caen los dos, paso a paso.
 - ✅🃏 参加 cānjiā [tsʰan˥ tɕja˥] · ir a, participar en, apuntarse · _verbo_ · Para eventos y actividades: 参加聚会 [HSK 4] «ir a una fiesta», 你参加吗？ «¿te apuntas?». · Sumarse 加 a lo que hacen los demás: participar.
 - ✅🃏 推荐 tuījiàn [tʰweɪ˥ tɕjɛn˥˩] · recomendar · _verbo_ · 你有什么推荐的吗？ «¿qué me recomiendas?», en un restaurante o en una ciudad nueva. · Empujar 推 algo hacia delante para que otro lo pruebe: recomendarlo.
+- ✅🃏 逛街 guàng jiē [kwɑŋ˥˩ tɕjɛ˥] · ir de tiendas, pasear por la calle · _expresión_ · Palabra a palabra: 逛 «pasear sin prisa» + 街 «calle»: ir de tiendas o de paseo por el centro. · Pasear 逛 por la calle 街, mirando escaparates.
+- ✅🃏 歌 gē [kɤ˥] · canción · _sustantivo_ · 唱歌 «cantar», 听歌 «escuchar canciones». Se cuentan con 首: 一首歌. · 哥 da el sonido, gē; 欠 es una boca abierta: alguien que canta.
 
 ## 玩 wán y 完 wán
 
@@ -79,3 +81,5 @@ A la derecha se parecen mucho; la mitad izquierda dice cuál es.
 - ✅🃏 我最喜欢的是游泳。 · wǒ zuì xǐhuan de shì yóuyǒng · Lo que más me gusta es nadar.
 - ✅🃏 你参加吗？ · nǐ cānjiā ma · ¿Te apuntas?
 - ✅🃏 你有什么推荐的吗？ · nǐ yǒu shénme tuījiàn de ma · ¿Qué me recomiendas?
+- ✅🃏 我们去逛街吧。 · wǒmen qù guàng jiē ba · Vamos de tiendas.
+- ✅🃏 我喜欢听中文歌。 · wǒ xǐhuan tīng Zhōngwén gē · Me gusta escuchar canciones en chino.

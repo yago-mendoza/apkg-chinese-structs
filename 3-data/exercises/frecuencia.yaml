@@ -601,3 +601,137 @@ exercises:
     prompt: {text: 'Dilo en chino, en voz alta: «¡Hasta luego, nos vemos en un rato!»'}
     answer: {meaning: '¡Hasta luego, nos vemos en un rato!'}
     comments: []
+  - id: x.dictation.baitian
+    added: 2026-12-11
+    lang: es
+    type: listen
+    targets: [w.baitian]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: bai2 tian1, hanzi: 白天, pinyin: báitiān, meaning: 'de día, durante el día'}
+    comments: []
+  - id: x.produce.baitian
+    added: 2026-12-11
+    lang: es
+    type: produce
+    targets: [w.baitian]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «de día, durante el día»? Escribe el pinyin.'}
+    answer: {typed: bai2 tian1, hanzi: 白天, pinyin: báitiān, meaning: 'de día, durante el día'}
+    comments: []
+  - id: x.read.baitian
+    added: 2026-12-11
+    lang: es
+    type: read
+    targets: [w.baitian]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 白天}
+    answer: {hanzi: 白天, pinyin: báitiān, meaning: 'de día, durante el día'}
+    comments: []
+  - id: x.tones.baitian
+    added: 2026-12-11
+    lang: es
+    type: tones
+    targets: [w.baitian]
+    skills: [tones, pinyin]
+    refs: []
+    prompt: {text: 'Escucha y escribe el tono de cada sílaba (1–4, 5 = neutro).', audio: true}
+    answer: {typed: '21', hanzi: 白天, pinyin: báitiān, meaning: 'de día, durante el día'}
+    comments: []
+  - id: x.dictation.jinwan
+    added: 2026-12-11
+    lang: es
+    type: listen
+    targets: [e.jinwan]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: jin1 wan3, hanzi: 今晚, pinyin: jīnwǎn, meaning: esta noche}
+    comments: []
+  - id: x.produce.jinwan
+    added: 2026-12-11
+    lang: es
+    type: produce
+    targets: [e.jinwan]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «esta noche»? Escribe el pinyin.'}
+    answer: {typed: jin1 wan3, hanzi: 今晚, pinyin: jīnwǎn, meaning: esta noche}
+    comments: []
+  - id: x.read.jinwan
+    added: 2026-12-11
+    lang: es
+    type: read
+    targets: [e.jinwan]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 今晚}
+    answer: {hanzi: 今晚, pinyin: jīnwǎn, meaning: esta noche}
+    comments: []
+  - id: x.tones.jinwan
+    added: 2026-12-11
+    lang: es
+    type: tones
+    targets: [e.jinwan]
+    skills: [tones, pinyin]
+    refs: []
+    prompt: {text: 'Escucha y escribe el tono de cada sílaba (1–4, 5 = neutro).', audio: true}
+    answer: {typed: '13', hanzi: 今晚, pinyin: jīnwǎn, meaning: esta noche}
+    comments: []
+  - id: x.dictation.tiantian
+    added: 2026-12-11
+    lang: es
+    type: listen
+    targets: [w.tiantian]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: tian1 tian1, hanzi: 天天, pinyin: tiāntiān, meaning: todos los días}
+    comments: []
+  - id: x.produce.tiantian
+    added: 2026-12-11
+    lang: es
+    type: produce
+    targets: [w.tiantian]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «todos los días»? Escribe el pinyin.'}
+    answer: {typed: tian1 tian1, hanzi: 天天, pinyin: tiāntiān, meaning: todos los días}
+    comments: []
+  - id: x.read.tiantian
+    added: 2026-12-11
+    lang: es
+    type: read
+    targets: [w.tiantian]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 天天}
+    answer: {hanzi: 天天, pinyin: tiāntiān, meaning: todos los días}
+    comments: []
+  - id: x.produce.wo-baitian-gongzuo-wanshang-xuexi
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.wo-baitian-gongzuo-wanshang-xuexi
+    targets: [s.wo-baitian-gongzuo-wanshang-xuexi]
+    context: [w.wo, w.baitian, w.gongzuo, w.wanshang, w.xuexi]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «De día trabajo y por la noche estudio.»'}
+    answer: {meaning: De día trabajo y por la noche estudio.}
+    comments: []
+  - id: x.produce.jinwan-ni-you-kong-ma
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.jinwan-ni-you-kong-ma
+    targets: [s.jinwan-ni-you-kong-ma]
+    context: [e.jinwan, w.ni, e.youkong, w.ma]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «¿Tienes tiempo esta noche?»'}
+    answer: {meaning: '¿Tienes tiempo esta noche?'}
+    comments: []
+  - id: x.produce.wo-tiantian-he-kafei
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.wo-tiantian-he-kafei
+    targets: [s.wo-tiantian-he-kafei]
+    context: [w.wo, w.tiantian, w.he.drink, w.kafei]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Tomo café todos los días.»'}
+    answer: {meaning: Tomo café todos los días.}
+    comments: []
