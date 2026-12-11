@@ -1276,8 +1276,9 @@ def load_theory():
 # ---------------------------------------------------------------- ajustes del flujo
 #
 # settings/pipeline.json: cada norma del flujo de un lote como un ajuste (la fuente única de la página de ajustes y de
-# las instrucciones del agente). docs/norms.md la refleja en tablas. El código aún no lee los valores: `check` solo
-# comprueba que el archivo está bien formado y que coincide con docs/norms.md.
+# las instrucciones del agente). docs/norms.md la refleja en tablas. El código lee los valores del orden de las nuevas
+# y `back-by-card-kind` (`setting`); de los demás, `check` solo comprueba que el archivo está bien formado y que
+# coincide con docs/norms.md.
 
 SETTINGS = ROOT / "settings" / "pipeline.json"
 NORMS_DOC = ROOT / "docs" / "norms.md"
@@ -4057,9 +4058,23 @@ def report(errors, warnings):
 
 
 def cmd_check(require_audio):
-    errors, warnings = validate(*load(), require_audio=require_audio)
+    entries, sentences, exercises = load()
+    errors, warnings = validate(entries, sentences, exercises, require_audio=require_audio)
+    warnings += everyday_order_check(entries, sentences, exercises)
     report(errors, warnings)
     return 1 if errors else 0
+
+
+def everyday_order_check(entries, sentences, exercises):
+    """Los avisos de «lo cotidiano primero» (`everyday_order_warnings`) sobre el orden que pondría `push`: con la
+    última foto del progreso (`private/progress/`, solo en local), las que siguen nuevas y lo ya visto; sin ella, todo
+    el mazo como nuevo. Fuera de `validate`, porque calcular el orden entero lleva unos segundos."""
+    snaps = sorted(PROGRESS_DIR.glob("*-*.json")) if PROGRESS_DIR.is_dir() else []
+    snap = json.loads(snaps[-1].read_text(encoding="utf-8")) if snaps else None
+    pending = {c["ex"] for c in snap["cards"].values() if c.get("type") == 0 and c.get("ex")} if snap else None
+    met = met_items(entries, sentences, exercises, studied_in(snap)) if snap and MET_FIRST_ORDER else None
+    order = new_card_order(entries, sentences, exercises, pending, met=met)
+    return everyday_order_warnings(entries, sentences, exercises, order)
 
 
 # ---------------------------------------------------------------- audio
@@ -4240,6 +4255,16 @@ hr#answer { border: 0; border-top: 1px solid var(--line); max-width: 30em; margi
 .ch-memory { flex-basis: 100%; font-size: 14px; font-style: italic; color: var(--muted); }
 .ch-also { flex-basis: 100%; font-size: 13px; color: var(--muted); }
 .note--example { text-align: center; }
+/* La ficha de una palabra (`back-by-card-kind`): un resumen, abierto, con el filo del color de sus caracteres. */
+.note--ficha { border-left: 3px solid #7a6a2f; }
+.fc-row { padding: 3px 0; }
+.fc-row + .fc-row { border-top: 1px solid var(--line); }
+.fc-k { font-size: 11px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--muted);
+        margin-right: 6px; text-decoration: none; }
+.fc-ch + .fc-ch { margin-left: 2px; }
+.fc-mnem { font-style: italic; }
+.fc-mnem .fc-k { color: #2f8a4e; font-style: normal; }
+.fc-mnem--mine .by { color: #2f8a4e; opacity: 1; }
 /* Mnemotecnias en verde; las suyas (`by: yago`), en un panel de un verde más hondo, de la misma familia, con «tuya»
    (2026-12-02, como en la web: `--mine-wash` y `--mine-line` del cuaderno). */
 .note--mnemonic { border: 1px dashed rgba(47,138,78,.45); background: rgba(47,138,78,.075); }
@@ -5096,8 +5121,12 @@ def card_fields(ex, eby, sby, manifest, media_files, exercises=None):
     # En lectura/producción el audio va tras revelar; en escucha ya sonó en el anverso.
     answer_audio = sound(spoken, manifest, media_files) if spoken and not prompt.get("audio") else ""
 
-    notes = []
-    add = lambda rank, html_note, kind=None: notes.append((rank, len(notes), html_note, kind))
+    notes, tags = [], {}
+
+    def add(rank, html_note, kind=None, tag=None):
+        # `tag`: de dónde sale el panel, para elegir los de cada clase de tarjeta (`back-by-card-kind`, `BACK_KEEP`).
+        tags[len(notes)] = tag or ("answer" if rank < HELP_RANK else "other")
+        notes.append((rank, len(notes), html_note, kind))
     # Todo hanzi de un panel, con su pinyin detrás (`pinyin-in-panels`): con la lectura de las entradas de la tarjeta
     # para sus polífonos, y sin repetir la de lo que el panel ya muestra con su pinyin (`known`).
     reading = {eby[t]["hanzi"]: eby[t]["pinyin"] for t in ex.get("targets", [])
@@ -5106,7 +5135,7 @@ def card_fields(ex, eby, sby, manifest, media_files, exercises=None):
     if alts:
         add(8.5, "<h4>Otras formas de decirlo</h4>" + "".join(
             f'<div class="example">{render_sentence(sby[sid])}{sentence_tr(sby[sid], lang)}'
-            f'{sound(sentence_text(sby[sid]), manifest, media_files)}</div>' for sid in alts), "alts")
+            f'{sound(sentence_text(sby[sid]), manifest, media_files)}</div>' for sid in alts), "alts", "alts")
     if ex.get("explanation"):
         add(0, f"<h4>Explicación</h4>{px(ex['explanation'])}")
     if why:                                      # el porqué del matiz, una frase por línea, justo bajo la respuesta
@@ -5185,32 +5214,33 @@ def card_fields(ex, eby, sby, manifest, media_files, exercises=None):
         # (`no-line-diagrams`): la franja, la escala y el eje se quedan en los datos; el tramo o el valor, en la pista.
         rank, kind = ((1.5, "group") if g is group else (9, "confusable") if g.get("basis") in CONFUSABLE_BASES
                       else (8.6, "family"))
-        add(rank, f"<h4>{esc(g.get('title'))}</h4>{px(g.get('explanation'), in_rows)}{rows}", kind)
+        add(rank, f"<h4>{esc(g.get('title'))}</h4>{px(g.get('explanation'), in_rows)}{rows}", kind,
+            "answer" if g is group else "group")
         boxed |= {m["ref"] for m in members}
     nc_rows = no_confundir_rows(ex, eby, sby, loaded_exercises(eby) if exercises is None else exercises,
                                 skip=boxed, card_lv=card_lv)
     if nc_rows:
-        add(9, no_confundir_html(nc_rows, eby, lang, px), "confusable")
+        add(9, no_confundir_html(nc_rows, eby, lang, px), "confusable", "nc")
     for tid in note_targets:
         t = eby.get(tid, {})
         st = char_status(t)
         if st == "componente":
-            add(8, f"<h4>Qué es</h4>{esc(status_text(t))}")
+            add(8, f"<h4>Qué es</h4>{esc(status_text(t))}", tag="status")
         elif standalone(t) in ("no", "rare"):
             words = "、".join(w["hanzi"] for w in free_words_containing(t, list(eby.values())))
             label = "Casi no se usa solo" if standalone(t) == "rare" else "No se usa solo"
-            add(8, f"<h4>{label}</h4>Ligada: aparece en {esc(words)}.")
+            add(8, f"<h4>{label}</h4>Ligada: aparece en {esc(words)}.", tag="status")
         elif st == "palabra" and t.get("kind") == "character":
-            add(8, f"<h4>Qué es</h4>{STATUS_TEXT[st]}")
+            add(8, f"<h4>Qué es</h4>{STATUS_TEXT[st]}", tag="status")
         # Un componente no es una palabra: aquí, cuál es la palabra de verdad para decir eso.
         if t.get("real_word"):
-            add(8, f"<h4>Para decirlo</h4>{real_word_html(t['real_word'])}")
+            add(8, f"<h4>Para decirlo</h4>{real_word_html(t['real_word'])}", tag="status")
         # Un hanzi solo: sus otros sentidos. Lo que suena igual no se lista (review 013): ya lo separa su tarjeta de
         # contraste de sonido.
         if len(t.get("hanzi") or "") == 1 and t.get("kind") in ("word", "character"):
             _, senses = sound_and_senses(t, list(eby.values()), eby, sby)
             if senses:
-                add(8, "<h4>Otros sentidos</h4>" + "".join(f"<div>{esc(line)}</div>" for line in senses))
+                add(8, "<h4>Otros sentidos</h4>" + "".join(f"<div>{esc(line)}</div>" for line in senses), tag="status")
     # La teoría de pronunciación (reglas de las entradas p., trampas del pinyin) no sale en las tarjetas: el que
     # aprende la estudia aparte (lote 010). Las tarjetas de pronunciación son de oído: parejas, dictados y tonos.
     # La categoría de la palabra que se responde, en pequeño bajo el significado.
@@ -5238,7 +5268,7 @@ def card_fields(ex, eby, sby, manifest, media_files, exercises=None):
     # se añade después.
     lesson_html = lesson_panel(ex, eby, sby, lang)
     if lesson_html:
-        add(HELP_RANK, lesson_html, "lesson")
+        add(HELP_RANK, lesson_html, "lesson", "lesson")
     # Sus caracteres: de qué está hecho cada hanzi de la palabra que se responde (tipo, qué pieza da el significado y
     # cuál el sonido), de 3-data/hanzi.yaml y sources/hanzi. Solo en tarjetas de palabras, nunca en las de frases.
     shown_hz = (prompt.get("hanzi") if ex["type"] == "charsound"            # el hanzi suelto, no su primera palabra
@@ -5253,11 +5283,12 @@ def card_fields(ex, eby, sby, manifest, media_files, exercises=None):
                                  own_origin=own("character"),
                                  reading=ans.get("pinyin") if ex["type"] == "charsound" else first.get("pinyin"))
     if chars_html:
-        add(6, f"<h4>{'Por qué se escribe así' if len(shown_hz or '') == 1 else 'Sus caracteres'}</h4>{chars_html}", "chars")
+        add(6, f"<h4>{'Por qué se escribe así' if len(shown_hz or '') == 1 else 'Sus caracteres'}</h4>{chars_html}", "chars",
+            "chars")
     # Conexión con otros hanzi del mazo: un recuadro como mucho, el del primer objetivo (docs/goal.md).
     con = connection_for(first, list(eby.values())) if not sent else None
     if con and con.get("text"):
-        add(7, f"<h4>Conexión · {CONNECTION_KINDS.get(con.get('kind'), '')}</h4>{px(con['text'])}")
+        add(7, f"<h4>Conexión · {CONNECTION_KINDS.get(con.get('kind'), '')}</h4>{px(con['text'])}", tag="connection")
     # Comentarios: solo los marcados private: false (del ejercicio y de sus objetivos).
     comments = list(ex.get("comments", []))
     for tid in note_targets:
@@ -5290,7 +5321,7 @@ def card_fields(ex, eby, sby, manifest, media_files, exercises=None):
         title = f"Uso y significado · {hz}" if hz else "Uso y significado"
         bys = {by for _, by in texts}
         add(rank["linguistic"], f"<h4>{esc(title)}{by_mark(bys.pop()) if len(bys) == 1 else ''}</h4>"
-            + "".join(f"<p>{px(t)}</p>" for t, _ in texts), "linguistic")
+            + "".join(f"<p>{px(t)}</p>" for t, _ in texts), "linguistic", "word-notes" if hz else "own")
     # «Por qué se escribe así» es otra forma de recordarlo: si la entrada ya tiene su mnemotecnia, manda la
     # mnemotecnia y el análisis del carácter no sale en la tarjeta (review 013); en el cuaderno se queda.
     with_mnemonic = {word_of.get(id(c)) for c in comments if c.get("kind") == "mnemonic" and c.get("private", True) is False}
@@ -5301,19 +5332,35 @@ def card_fields(ex, eby, sby, manifest, media_files, exercises=None):
             continue
         if c.get("private", True) is False and id(c) not in ptheory:
             head = labels.get(c.get("kind"), "Comentario")
+            # Lo que es de la tarjeta misma (`comments` del ejercicio) frente a lo de sus palabras: una frase lleva lo
+            # suyo y no lo de sus palabras (`back-by-card-kind`).
+            tag = "own" if id(c) not in word_of else c.get("kind") if c.get("kind") in ("mnemonic", "character") \
+                else "word-notes"
             if c.get("kind") == "mnemonic":
                 hz = word_of.get(id(c)) or ans.get("hanzi") or ""
                 head = mnemonic_title(c, hz)
                 if hz:   # al museo de mnemotecnias de la web (`mnemonic-museum-link`)
-                    add(rank["mnemonic"], museum_note(head, px(c.get("text")), hz, c.get("by")), mnemonic_kind(c))
+                    add(rank["mnemonic"], museum_note(head, px(c.get("text")), hz, c.get("by")), mnemonic_kind(c), tag)
                     continue
-                add(rank["mnemonic"], f"<h4>{esc(head)}{by_mark(c.get('by'))}</h4>{px(c.get('text'))}", mnemonic_kind(c))
+                add(rank["mnemonic"], f"<h4>{esc(head)}{by_mark(c.get('by'))}</h4>{px(c.get('text'))}", mnemonic_kind(c),
+                    tag)
                 continue
-            add(rank.get(c.get("kind"), 3.5), f"<h4>{esc(head)}{by_mark(c.get('by'))}</h4>{px(c.get('text'))}")
+            add(rank.get(c.get("kind"), 3.5), f"<h4>{esc(head)}{by_mark(c.get('by'))}</h4>{px(c.get('text'))}", tag=tag)
     # Las mnemotecnias de las palabras que salen en la tarjeta sin ser su objetivo (review 011: «tus mnemotecnias,
     # en todas partes»): en una frase, las de sus palabras; en una palabra, las de sus caracteres.
     for hz, py, text, c in spread:
-        add(3.15, museum_note(mnemonic_title(c, hz, py), px(text), hz, c.get("by")), mnemonic_kind(c))
+        add(3.15, museum_note(mnemonic_title(c, hz, py), px(text), hz, c.get("by")), mnemonic_kind(c), "spread")
+    # El reverso según la clase de tarjeta (`back-by-card-kind`, YAGO 2026-12-11: «no custom panels»): la de una
+    # palabra, su ficha resumida en lugar de sus mnemotecnias, sus caracteres y la conexión; la de una lección o una
+    # frase, sin nada prestado de sus palabras. Solo cambia el contenido del reverso: mismo GUID, mismo progreso.
+    kind_of_back = back_kind(ex, eby, sby) if back_by_kind() else None
+    if kind_of_back == "word":
+        ficha = word_ficha(first, eby, sby, card_lv, lang, px)
+        if ficha:
+            add(FICHA_RANK, ficha, "ficha", "ficha")
+    if kind_of_back:
+        keep = BACK_KEEP[kind_of_back]
+        notes = [n for n in notes if tags[n[1]] in keep]
 
     typed = ans.get("typed", "")
     # Lo esperado para comparar lo escrito: tecleadas y frases para decir (en estas, escribir es opcional).
@@ -5347,6 +5394,116 @@ def card_fields(ex, eby, sby, manifest, media_files, exercises=None):
 
 
 HELP_RANK = 2.9   # desde aquí, la ayuda (Para entender, En clase, mnemotecnias, notas…); antes, la respuesta y su contraste
+FICHA_RANK = 2.95  # la ficha de una palabra: la primera de la ayuda que se ve abierta, justo bajo los ejemplos
+
+# El reverso según la clase de tarjeta (interruptor `back-by-card-kind`, YAGO 2026-12-11: «no custom panels»). Lo que
+# responde (la respuesta, su explicación, el contraste de la propia tarjeta, los ejemplos) y «Otras formas de decirlo»
+# van siempre; bajo la línea, cada clase lleva lo suyo, de dónde sale cada panel (`tag` de `card_fields`):
+# - una tarjeta de lección (calco, matiz, construir, comprensión): solo el enlace a su lección;
+# - una de frase (también un hueco): su propia explicación (`comments` del ejercicio) y, como mucho, su lección; nada
+#   de sus palabras (ni mnemotecnias, ni notas, ni caracteres, ni grupos);
+# - una de palabra: su ficha (`word_ficha`) y sus propias notas (En clase, Uso real, Para entender, Uso y
+#   significado, Cómo suena), su estatus y sus otros sentidos, su familia y «No confundir»; sin la lección, sin
+#   mnemotecnias sueltas (la suya va en la ficha), sin las de sus caracteres, sin «Sus caracteres» ni «Conexión».
+# Las demás (sonido de un hanzi suelto, pronunciación) siguen como siempre.
+BACK_KEEP = {
+    "lesson": {"answer", "alts", "lesson"},
+    "sentence": {"answer", "alts", "own", "lesson"},
+    "word": {"answer", "alts", "own", "word-notes", "status", "group", "nc", "ficha"},
+}
+FICHA_KINDS = ("word", "expression", "character", "component")
+
+
+def back_by_kind():
+    """El interruptor `back-by-card-kind`, de settings/pipeline.json."""
+    return bool(setting("back-by-card-kind", True))
+
+
+def back_kind(ex, eby, sby):
+    """La clase de una tarjeta para su reverso: «lesson» (LESSON_CARD_TYPES), «sentence» (practica una frase: la
+    suya, `sentence`, o una frase como objetivo), «word» (una palabra, expresión, carácter o componente) o None (el
+    sonido de un hanzi suelto, una pareja para oír, la pronunciación)."""
+    t = ex.get("type")
+    if t in LESSON_CARD_TYPES:
+        return "lesson"
+    if t == "charsound" or ex.get("pair"):
+        return None
+    first = (ex.get("targets") or [None])[0]
+    if ex.get("sentence") in sby or first in sby:
+        return "sentence"
+    return "word" if (eby.get(first) or {}).get("kind") in FICHA_KINDS else None
+
+
+def ficha_partner(e, eby, sby, max_level):
+    """Otra palabra corriente del mazo que comparte un carácter con `e` (视力 → 电视): de las que llevan alguno de sus
+    hanzi, sin ser ella ni uno de sus caracteres sueltos, de nivel no superior al de la tarjeta, la más frecuente
+    (`word_zipf`). None si no hay."""
+    hz, levels = e.get("hanzi") or "", hsk_levels()
+    chars = set(HAN_CHARS.findall(hz))
+    best = None
+    for w in eby.values():
+        whz = w.get("hanzi") or ""
+        if (w.get("kind") not in ("word", "expression") or w.get("use") == "drop" or whz == hz or len(whz) < 2
+                or not chars & set(whz)):
+            continue
+        lv = level_of(w["id"], eby, sby, levels)
+        if max_level and (lv or 99) > max_level:
+            continue
+        rank = (word_zipf(whz, lv), -(lv or 9), whz)
+        if best is None or rank > best[0]:
+            best = (rank, w)
+    return best[1] if best else None
+
+
+def word_ficha(e, eby, sby, max_level, lang="es", px=None):
+    """La ficha resumida de una palabra para su tarjeta (`back-by-card-kind`): qué significa, qué significa cada uno
+    de sus caracteres, su mnemotecnia (la suya, o la imagen de su único carácter) y otra palabra corriente que comparte
+    un carácter, con el enlace a su ficha entera en el cuaderno web. «» si no es una palabra."""
+    if not e or e.get("kind") not in FICHA_KINDS or not e.get("hanzi"):
+        return ""
+    px = px or esc
+    hz, py = e["hanzi"], e.get("pinyin") or ""
+    rows = []
+    meaning = (e.get("meaning") or {}).get(lang) or (e.get("meaning") or {}).get("es") or ""
+    if meaning:
+        rows.append(f'<div class="fc-row"><span class="fc-k">Significa</span> {esc(meaning)}</div>')
+    notes, _ = load_hanzi_notes()
+    han = HAN_CHARS.findall(hz)
+    syl = syllable_tones(hz, py) if py else None
+    chars = []
+    for ch in dict.fromkeys(han):
+        gloss = ((notes.get(ch) or {}).get("gloss") or {}).get(lang, "")
+        cpy = ""
+        if syl and len(syl) == len(han):
+            bare, tone = syl[han.index(ch)]
+            cpy = numeric_to_marked(f"{bare}{tone}") if tone in (1, 2, 3, 4) else bare
+        if gloss or len(han) > 1:
+            chars.append(f'<span class="fc-ch"><b>{esc(ch)}</b>' + "".join(f" {esc(x)}" for x in (cpy, gloss) if x)
+                         + "</span>")
+    if chars:
+        rows.append('<div class="fc-row"><span class="fc-k">' + ("Su carácter" if len(han) == 1 else "Sus caracteres")
+                    + "</span> " + " · ".join(chars) + "</div>")
+    mine = [c for c in e.get("comments", []) if c.get("kind") == "mnemonic" and c.get("private", True) is False]
+    mine.sort(key=lambda c: c.get("by") != "yago")
+    url = esc(museum_link(hz))
+    if mine:
+        c = mine[0]
+        head = MNEMONIC_AIM.get(c.get("aim"), "Para recordarlo")
+        rows.append(f'<div class="fc-row fc-mnem{" fc-mnem--mine" if c.get("by") == "yago" else ""}">'
+                    f'<a class="fc-k" href="{url}">{esc(head)}</a> {px(c.get("text") or "")}{by_mark(c.get("by"))}</div>')
+    elif len(han) == 1 and ((notes.get(han[0]) or {}).get("memory") or {}).get(lang):
+        n = notes[han[0]]
+        rows.append(f'<div class="fc-row fc-mnem{" fc-mnem--mine" if n.get("memory_by") == "yago" else ""}">'
+                    f'<a class="fc-k" href="{url}">Para recordarlo</a> {px(n["memory"][lang])}{by_mark(n.get("memory_by"))}</div>')
+    other = ficha_partner(e, eby, sby, max_level)
+    if other:
+        gl = (other.get("meaning") or {}).get(lang) or ""
+        rows.append(f'<div class="fc-row"><span class="fc-k">También</span> <b>{esc(other["hanzi"])}</b>'
+                    + "".join(f" {esc(x)}" for x in (other.get("pinyin"), gl) if x) + "</div>")
+    if not rows:
+        return ""
+    return (f"<h4>Ficha · {esc(hz)} {esc(py)}</h4>" + "".join(rows)
+            + f'<p class="note-more"><a href="{esc(notebook_link(e["id"]))}">Ver la ficha</a></p>')
 
 
 # El reverso con píldoras (`card-pills`, YAGO 2026-12-05: «panelecitos delgados, con el link»; «me gusta lo de pills…
@@ -5533,7 +5690,7 @@ NOTE_KIND = (("ejemplo", "example"), ("mnemotecnia", "mnemonic"), ("en clase", "
              ("para no confundirlo", "confusable"), ("el carácter", "character"),
              ("casi no se usa solo", "status"), ("uso real", "usage"), ("uso y significado", "linguistic"),
              ("apunte", "note"), ("otros sentidos", "status"), ("para decirlo", "status"),
-             ("otras formas de decirlo", "alts"), ("para entender", "tip"))
+             ("otras formas de decirlo", "alts"), ("para entender", "tip"), ("ficha", "ficha"))
 
 
 CHAR_TYPE_ES = {"pictographic": "pictograma", "ideographic": "ideograma", "pictophonetic": "fonético-semántico"}
@@ -6757,7 +6914,6 @@ def find_anki():
     return next((c for c in candidates if c and os.path.exists(c)), None)
 
 
-STAGE_LAG = 1
 STAGE = {"read": 0, "contrast": 1, "components": 1, "nuance": 1, "listen": 2, "tones": 3,
          "produce": 4, "derive": 4, "cloze": 4, "speak": 5, "pattern": 5, "comprehension": 5, "charsound": 3,
          "compose": 5}
@@ -6765,74 +6921,271 @@ STAGE_GAP = 40     # posiciones (las nuevas de un día, STUDY_PACE) entre un pas
 
 
 def new_card_order(entries, sentences, exercises, pending=None, met=None):
-    """Posición de cada ejercicio entre las nuevas. Primero lo de clase, sea del nivel que sea (`class_date`), por
-    dos colas a la vez (`class_queues`), y a su lado lo ya visto (`met`, de `met_items`: con `MET_FIRST_ORDER`, de
-    cada 10 nuevas del principio, `MET_SHARE` de las tarjetas cuyos objetivos ya vio en tarjetas estudiadas, nivel a
-    nivel); después, el resto por nivel del HSK (lo básico antes). Dentro de cada bloque,
-    siempre mezclado por tipo (YAGO, 2026-10-10: «el mazo siempre debe estar mezclado»): las tarjetas forman cuatro
-    colas (oír, decir, leer, otros; `skill_of`) y se van tomando de la que va más retrasada en proporción a su tamaño,
-    así que cualquier tramo trae de todas. Cada cola va en su orden: primero lo que se va a decir, luego lo que se va a
-    oír y al final lo que solo se reconoce, y por tema. Y un paso de una entrada (leer, oír, tonos, decir) no sale
-    hasta `STAGE_GAP` posiciones después del anterior de esa misma entrada: Anki solo separa hermanas de una misma
-    nota, y aquí cada tarjeta es una nota. Con `pending` (los ids que siguen nuevos en Anki), se ordenan solo esas: un
-    paso ya estudiado no hace esperar a nadie."""
+    """Posición de cada ejercicio entre las nuevas (interruptor `everyday-first`, «lo cotidiano primero»). Cada
+    tarjeta lleva una puntuación (`order_scores`): lo que sirve en la charla de todos los días, lo frecuente al hablar,
+    lo básico del HSK, lo que ya se lee con hanzi conocidos y, con más peso, lo de clase (y sus notas, por
+    `source-order`); una palabra de clase muy rara pierde casi todo ese peso, pero nunca todo, así que sale después de
+    lo cotidiano y antes que algo igual de raro que no es de clase. Se ordena por puntuación en tramos de
+    `ORDER_BAND` tarjetas, cada tramo mezclado por tipo (YAGO, 2026-10-10: «el mazo siempre debe estar mezclado»;
+    `interleave_streams`): cualquier tramo trae de oír, decir, leer y lo demás, y los pasos de una entrada (leer,
+    oír, tonos, decir) salen separados `STAGE_GAP` posiciones. A su lado, lo ya visto (`met`, de `met_items`: con
+    `MET_FIRST_ORDER`, `MET_SHARE` de cada 10 nuevas, en su propio orden por puntuación). Y lo que una tarjeta enseña
+    escrito sale antes que ella (`context_first`). Con `pending` (los ids que siguen nuevos en Anki), se ordenan solo
+    esas, y los hanzi de las demás cuentan como ya conocidos."""
+    known = set()
     if pending is not None:
+        known = known_hanzi(entries, sentences, [x for x in exercises if x["id"] not in pending])
         exercises = [x for x in exercises if x["id"] in pending]
     theme_idx = {t["id"]: i for i, t in enumerate(load_themes())}
     items = {it["id"]: (theme_idx.get(it.get("theme"), 99), n) for n, it in enumerate(entries + sentences)}
-    eby, sby, levels = {e["id"]: e for e in entries}, {x["id"]: x for x in sentences}, hsk_levels()
-
-    def tier(ex):
-        it = eby.get((ex.get("targets") or [None])[0]) or sby.get((ex.get("targets") or [None])[0]) or {}
-        mods = use_modalities(it)
-        return 0 if "say" in mods else 1 if "hear" in mods else 2
+    eby, sby = {e["id"]: e for e in entries}, {x["id"]: x for x in sentences}
+    score = order_scores(entries, sentences, exercises, known)
+    first = lambda ex: (ex.get("targets") or [None])[0]
 
     def key(ex):
-        th, n = items.get((ex.get("targets") or [None])[0], (99, 0))
-        stage = STAGE.get(ex.get("type"), 1)
-        return (tier(ex), th + STAGE_LAG * stage, th, n, stage, ex["id"])
+        th, n = items.get(first(ex), (99, 0))
+        return (-score[ex["id"]], first(ex) or "", STAGE.get(ex.get("type"), 1), th, n, ex["id"])
 
-    # Lo de clase, antes que nada y sea del nivel que sea (YAGO, review 010), cada clase mezclada como el resto.
-    # Las clases salen por dos colas a la vez (lote 012): la reciente, de la clase más nueva hacia atrás, para que lo
-    # de esta semana salga enseguida y sus clases juntas; y la atrasada, de la más antigua hacia delante, para que lo
-    # antiguo avance siempre aunque entre más de lo que se estudia. De cada 10, `CLASS_RECENT_SHARE` de la reciente;
-    # se encuentran en el medio. Después, lo demás, nivel a nivel.
-    dates = {ex["id"]: class_date(ex, eby, sby) for ex in exercises}
-    days = sorted({d for d in dates.values() if d})
     # El contexto que se ve, antes que la tarjeta (lote 013): dentro de cada tramo, al mezclar; entre tramos, al final.
     pw = prompt_words_finder(entries)
     needs = {ex["id"]: shown_context(ex, pw) for ex in exercises}
-    block = {d: interleave_streams([ex for ex in exercises if dates[ex["id"]] == d], key, needs=needs) for d in days}
-    merged = class_queues([block[d] for d in reversed(days)], [block[d] for d in days])
-    # Lo ya visto, junto a lo de clase (YAGO, 2026-12-04): una tarjeta cuyos objetivos ya salieron en tarjetas que
-    # estudió (de objetivo, de contexto o de ejemplo, o como palabra de una frase que vio) sale en la parte delantera,
-    # `MET_SHARE` de cada 10 y nivel a nivel; lo de clase se queda con el resto y sigue en su orden.
-    met_ids = {ex["id"] for ex in exercises if MET_FIRST_ORDER and met and not dates[ex["id"]]
-            and ex.get("targets") and all(t in met for t in ex["targets"])}
+    # Lo ya visto (YAGO, 2026-12-04): una tarjeta cuyos objetivos ya salieron en tarjetas que estudió (de objetivo, de
+    # contexto o de ejemplo, o como palabra de una frase que vio) va en su propia cola, `MET_SHARE` de cada 10; lo de
+    # clase no, porque ya lleva su peso.
+    met_ids = {ex["id"] for ex in exercises if MET_FIRST_ORDER and met and not class_date(ex, eby, sby)
+               and ex.get("targets") and all(t in met for t in ex["targets"])}
+    order = order_bands([ex for ex in exercises if ex["id"] not in met_ids], key, needs)
     if met_ids:
-        early = {}
-        for ex in exercises:
-            if ex["id"] in met_ids:
-                early.setdefault(exercise_level(ex, eby, sby, levels), []).append(ex)
-        met_order = [x for lv in sorted(early, key=lambda v: (v is None, v or 0))
-                     for x in interleave_streams(early[lv], key, needs=needs)]
-        merged = class_queues([merged], [met_order], share=1 - MET_SHARE)
-    # Y otra pasada de mezcla por tipo sobre el bloque entero, respetando dentro de cada tipo el orden de las colas:
-    # al juntar dos principios de clase no se amontonan las de oír.
-    at, xby = {x: n for n, x in enumerate(merged)}, {ex["id"]: ex for ex in exercises}
-    order = interleave_streams([xby[x] for x in merged], lambda ex: at[ex["id"]], needs=needs)
-    by_level = {}
-    for ex in exercises:
-        if not dates[ex["id"]] and ex["id"] not in met_ids:
-            by_level.setdefault(exercise_level(ex, eby, sby, levels), []).append(ex)
-    # Dentro de cada nivel, por fuente (`source-order`, YAGO, 2026-11-30): primero lo que salió de sus notas, sus
-    # reviews o la clase, y después lo que añadió el agente para cubrir huecos (`gaps`, `attic`).
-    for lv in sorted(by_level, key=lambda v: (v is None, v or 0)):
-        rank = lambda ex: source_rank(ex, eby, sby)
-        for r in sorted({rank(ex) for ex in by_level[lv]}):
-            order += interleave_streams([ex for ex in by_level[lv] if rank(ex) == r], key, needs=needs)
-    order = context_first(order, xby, needs)
+        order = class_queues([order], [order_bands([ex for ex in exercises if ex["id"] in met_ids], key, needs)],
+                             share=1 - MET_SHARE)
+        # Al juntar las dos colas pueden juntarse tarjetas de un mismo tipo: otra mezcla, tramo a tramo, respetando
+        # dentro de cada tipo el orden de las colas.
+        at, xby = {x: n for n, x in enumerate(order)}, {ex["id"]: ex for ex in exercises}
+        band = order_band()
+        order = [x for i in range(0, len(order), band)
+                 for x in interleave_streams([xby[y] for y in order[i:i + band]], lambda ex: at[ex["id"]], needs=needs)]
+    order = context_first(order, {ex["id"]: ex for ex in exercises}, needs)
     return {ex_id: pos for pos, ex_id in enumerate(order)}
+
+
+def order_band():
+    """Tarjetas por tramo del orden: cinco días de estudio (`STUDY_PACE`), lo bastante para que los pasos de una
+    entrada quepan separados `STAGE_GAP` dentro del suyo."""
+    return 5 * STUDY_PACE
+
+
+def order_bands(cards, key, needs):
+    """Ids de `cards` por `key` (puntuación primero), en tramos de `order_band()` tarjetas; las de un mismo objetivo,
+    siempre en el mismo tramo; cada tramo mezclado por tipo (`interleave_streams`)."""
+    ranked = sorted(cards, key=key)
+    out, band, size = [], [], order_band()
+    for i, ex in enumerate(ranked):
+        band.append(ex)
+        nxt = ranked[i + 1] if i + 1 < len(ranked) else None
+        if nxt is None or (len(band) >= size and (nxt.get("targets") or [None])[0] != (ex.get("targets") or [None])[0]):
+            out += interleave_streams(band, key, needs=needs)
+            band = []
+    return out
+
+
+# ---------------------------------------------------------------- lo cotidiano primero
+#
+# Las señales del orden de las nuevas (`everyday-first`), cada una de 0 a 1, y sus pesos en settings/pipeline.json
+# (`order-weight-*`, `order-odd-*`, `order-class-recency`): el código no fija ningún peso.
+
+EVERYDAY = ROOT / "settings" / "everyday.json"
+FREQ_FILE = ROOT / "sources" / "wordfreq" / "zh-zipf.tsv"
+FREQ_RARE, FREQ_COMMON = 2.5, 5.5     # Zipf: por debajo, rara (0); por encima, de todos los días (1)
+# Lo que no está en FREQ_FILE (entró después de generarlo): la mediana de su nivel del HSK en la lista (None, fuera).
+FREQ_BY_LEVEL = {1: 5.0, 2: 4.8, 3: 4.8, 4: 4.4, 5: 4.4, 6: 4.2, 7: 3.8, None: 3.5}
+CLASS_AGE_DAYS = 60   # en tantos días tras la clase más reciente, lo de una clase pierde toda su `order-class-recency`
+_ORDER_DATA = {}
+
+
+def setting(sid, default=None):
+    """El valor vigente de un ajuste de settings/pipeline.json, o `default` si no está. Se lee una vez."""
+    if "settings" not in _ORDER_DATA:
+        _ORDER_DATA["settings"] = {s["id"]: s.get("value") for s in load_settings().get("settings") or []}
+    v = _ORDER_DATA["settings"].get(sid)
+    return default if v is None else v
+
+
+def order_weights():
+    """Los pesos del orden de las nuevas, de settings/pipeline.json."""
+    return {"everyday": float(setting("order-weight-everyday", 1.0)),
+            "frequency": float(setting("order-weight-frequency", 1.0)),
+            "hsk": float(setting("order-weight-hsk", 1.0)),
+            "hanzi": float(setting("order-weight-hanzi", 0.5)),
+            "source": float(setting("order-weight-source", 0.4)),
+            "odd_keep": float(setting("order-odd-class-keep", 0.25)),
+            "odd_below": float(setting("order-odd-below", 0.5)),
+            "common_above": float(setting("order-common-above", 0.65)),
+            "recency": float(setting("order-class-recency", 0.2)),
+            "on": bool(setting("everyday-first", True))}
+
+
+def everyday_table():
+    """settings/everyday.json: cuánto sirve cada tema y cada función en la charla de todos los días."""
+    if "everyday" not in _ORDER_DATA:
+        _ORDER_DATA["everyday"] = json.loads(EVERYDAY.read_text(encoding="utf-8")) if EVERYDAY.exists() else {}
+    return _ORDER_DATA["everyday"]
+
+
+def zipf_table():
+    """hanzi → frecuencia Zipf de sources/wordfreq/zh-zipf.tsv (vacío si no está)."""
+    if "zipf" not in _ORDER_DATA:
+        out = {}
+        if FREQ_FILE.exists():
+            for line in FREQ_FILE.read_text(encoding="utf-8").splitlines():
+                parts = line.split("\t")
+                if len(parts) == 2 and not line.startswith("#") and parts[1] != "zipf":
+                    out[parts[0]] = float(parts[1])
+        _ORDER_DATA["zipf"] = out
+    return _ORDER_DATA["zipf"]
+
+
+def word_zipf(hanzi, level=None):
+    """La frecuencia Zipf de una palabra: la de FREQ_FILE o, si no está, la típica de su nivel (FREQ_BY_LEVEL)."""
+    got = zipf_table().get(hanzi or "")
+    return got if got is not None else FREQ_BY_LEVEL.get(level, FREQ_BY_LEVEL[None])
+
+
+def known_hanzi(entries, sentences, studied):
+    """Los hanzi de lo que ya tiene estudiado: los de los objetivos de las tarjetas `studied` (entradas y frases)."""
+    eby, sby = {e["id"]: e for e in entries}, {s["id"]: s for s in sentences}
+    out = set()
+    for ex in studied:
+        for t in ex.get("targets", []):
+            text = (eby.get(t) or {}).get("hanzi") or (sentence_text(sby[t]) if t in sby else "")
+            out.update(HAN_CHARS.findall(text or ""))
+    return out
+
+
+HAN_CHARS = re.compile(r"[\u3400-\u9fff]")
+
+
+def item_signals(item_id, eby, sby, levels, known=frozenset()):
+    """Las señales de una entrada o frase para el orden, cada una de 0 a 1: `everyday` (su tema y su función al
+    hablar, por su `use`), `frequency` (la de la palabra; en una frase, la de su palabra más rara), `hsk` (lo básico,
+    1) y `hanzi` (la parte de sus hanzi que ya conoce; sin nada estudiado, 0 para todo); además, su Zipf y su nivel.
+    La fuente va aparte (`item_source`)."""
+    table = everyday_table()
+    it = eby.get(item_id) or sby.get(item_id) or {}
+    is_sentence = item_id in sby
+    level = level_of(item_id, eby, sby, levels) if it else None
+    daily = (table.get("themes") or {}).get(it.get("theme"), table.get("default", 0.5))
+    fn = table.get("functions") or {}
+    if is_sentence and it.get("kind") == "formula":
+        daily = max(daily, fn.get("formula", daily))
+    elif not is_sentence:
+        daily = max(daily, fn.get(it.get("kind"), 0), fn.get(pos_of(it) or "", 0))
+    mods = use_modalities(it)
+    daily *= (table.get("uses") or {}).get("say" if "say" in mods else "hear" if "hear" in mods else "read", 1.0)
+    if is_sentence:
+        words = [eby[g["ref"]] for g in it.get("segments", []) if g.get("ref") in eby
+                 and eby[g["ref"]].get("kind") in ("word", "expression")]
+        zs = [word_zipf(w.get("hanzi"), level_of(w["id"], eby, sby, levels)) for w in words]
+        z = min(zs) if zs else word_zipf(sentence_text(it), level)
+        text = sentence_text(it)
+    elif it.get("kind") in ("word", "expression", "character", "component"):
+        z, text = word_zipf(it.get("hanzi"), level), it.get("hanzi") or ""
+    else:                                        # estructuras, grupos, pronunciación: por su nivel
+        z, text = FREQ_BY_LEVEL.get(level, FREQ_BY_LEVEL[None]), ""
+    chars = set(HAN_CHARS.findall(text))
+    return {"everyday": max(0.0, min(1.0, daily)),
+            "frequency": max(0.0, min(1.0, (z - FREQ_RARE) / (FREQ_COMMON - FREQ_RARE))),
+            "hsk": (7 - level) / 6 if level else 0.5,
+            "hanzi": len(chars & known) / len(chars) if chars and known else 0.0,
+            "zipf": z, "level": level}
+
+
+def item_source(item_id, eby, sby, newest_class=None, w=None):
+    """La fuente de una entrada o frase como señal de 0 a 1, por `source-order` (la primera, 1; la última, 0); lo de
+    clase pierde hasta `order-class-recency` según los días desde la clase más reciente (`newest_class`)."""
+    w = w or order_weights()
+    it = eby.get(item_id) or sby.get(item_id) or {}
+    src = it.get("source") or {}
+    order = list(setting("source-order", SOURCE_ORDER))
+    kind = source_kind(it)
+    rank = order.index(kind) if kind in order else len(order) - 1
+    value = 1 - rank / max(1, len(order) - 1)
+    if kind == "class" and newest_class:
+        day = str(src.get("with_class") or src.get("date") or "")[:10]
+        try:
+            age = (datetime.date.fromisoformat(newest_class) - datetime.date.fromisoformat(day)).days
+        except ValueError:
+            age = 0
+        value -= w["recency"] * max(0.0, min(1.0, age / CLASS_AGE_DAYS))
+    return value
+
+
+def commonness(sig, w):
+    """Lo común que es algo, de 0 a 1: su uso diario, su frecuencia y su nivel, con sus pesos (sin la fuente ni los
+    hanzi conocidos)."""
+    total = w["everyday"] + w["frequency"] + w["hsk"]
+    return (w["everyday"] * sig["everyday"] + w["frequency"] * sig["frequency"] + w["hsk"] * sig["hsk"]) / (total or 1)
+
+
+def item_score(sig, source, w):
+    """La puntuación de una entrada o frase: su utilidad (las cuatro señales con sus pesos) más el peso de su fuente.
+    Lo raro (`commonness` por debajo de `order-odd-below`) conserva solo `order-odd-class-keep` de ese peso; lo común
+    (por encima de `order-common-above`), entero; en medio, en proporción."""
+    total = w["everyday"] + w["frequency"] + w["hsk"] + w["hanzi"]
+    useful = (w["everyday"] * sig["everyday"] + w["frequency"] * sig["frequency"] + w["hsk"] * sig["hsk"]
+              + w["hanzi"] * sig["hanzi"]) / (total or 1)
+    k, lo, hi = commonness(sig, w), w["odd_below"], w["common_above"]
+    ramp = 1.0 if k >= hi else 0.0 if k <= lo or hi <= lo else (k - lo) / (hi - lo)
+    keep = w["odd_keep"] + (1 - w["odd_keep"]) * ramp
+    return useful + w["source"] * source * keep
+
+
+def order_scores(entries, sentences, exercises, known=frozenset()):
+    """{ejercicio: puntuación} para el orden de las nuevas: la de su objetivo menos útil (una tarjeta no sale antes que
+    lo que pregunta). Con `everyday-first` apagado, solo la fuente y el nivel, como antes de la norma."""
+    eby, sby, levels, w = {e["id"]: e for e in entries}, {s["id"]: s for s in sentences}, hsk_levels(), order_weights()
+    dates = [str((it.get("source") or {}).get("date") or "")[:10] for it in entries + sentences
+             if (it.get("source") or {}).get("origin") in CLASS_ORIGINS]
+    newest = max((d for d in dates if re.match(r"\d{4}-\d\d-\d\d$", d)), default=None)
+    cache, out = {}, {}
+    for ex in exercises:
+        vals = []
+        for t in ex.get("targets") or []:
+            if t not in cache:
+                sig = item_signals(t, eby, sby, levels, known)
+                src = item_source(t, eby, sby, newest, w)
+                cache[t] = item_score(sig, src, w) if w["on"] else src + sig["hsk"]
+            vals.append(cache[t])
+        out[ex["id"]] = min(vals) if vals else 0.0
+    return out
+
+
+def everyday_order_warnings(entries, sentences, exercises, order, limit=None, most=5):
+    """Avisos de «lo cotidiano primero»: en las próximas `limit` nuevas (`UPCOMING_NEW`), una palabra rara (poco
+    frecuente y poco cotidiana: `commonness` por debajo de `order-odd-below`) que sale mientras palabras cotidianas
+    (`order-common-above` o más) de un nivel inferior siguen esperando detrás (堂姐 antes que 早饭). Como mucho `most`."""
+    limit = UPCOMING_NEW if limit is None else limit
+    eby, sby, levels, w = {e["id"]: e for e in entries}, {s["id"]: s for s in sentences}, hsk_levels(), order_weights()
+    first = {}
+    for ex in exercises:
+        if ex["id"] in order:
+            for t in ex.get("targets") or []:
+                if (eby.get(t) or {}).get("kind") in ("word", "expression"):
+                    first[t] = min(first.get(t, 10 ** 9), order[ex["id"]])
+    sig = {t: item_signals(t, eby, sby, levels) for t in first}
+    rare = sorted((p, t) for t, p in first.items() if p < limit and commonness(sig[t], w) < w["odd_below"])
+    basics = [(p, t) for t, p in first.items() if commonness(sig[t], w) >= w["common_above"]]
+    out = []
+    for p, t in rare:
+        lv = sig[t]["level"] or 7
+        late = sorted((q, b) for q, b in basics if q > p and (sig[b]["level"] or 7) < lv)
+        if late:
+            names = "、".join(f"{eby[b]['hanzi']} ({q + 1})" for q, b in late[:4])
+            out.append(f"lo cotidiano primero: {eby[t]['hanzi']} {eby[t].get('pinyin', '')}, rara, sale la {p + 1}.ª "
+                       f"de las nuevas, antes que {len(late)} palabra(s) cotidiana(s) de nivel inferior que aún "
+                       f"esperan: {names}")
+        if len(out) >= most:
+            break
+    return out
 
 
 def prompt_words_finder(entries):
@@ -6913,29 +7266,26 @@ def context_first(order, xby, needs=None):
     return out
 
 
-# El orden de las fuentes entre las nuevas (`source-order`): lo de clase va aparte, delante (`class_date`); aquí,
-# el resto. «own-notes» es lo que entró por sus notas o sus reviews; «agent», lo que el agente añadió por su cuenta.
+# Las fuentes de lo que entra (`source-order`), una señal del orden de las nuevas (`item_source`): «class» es lo de
+# clase, «own-notes» lo que entró por sus notas o sus reviews, «agent» lo que el agente añadió por su cuenta.
 SOURCE_ORDER = ["class", "own-notes", "agent"]
 SOURCE_OF_ORIGIN = {"class": "class", "class-audio": "class", "inbox": "own-notes", "review": "own-notes",
                     "gaps": "agent", "attic": "agent"}
 
 
-def source_rank(ex, eby, sby):
-    """Puesto de la fuente del objetivo de `ex` en `SOURCE_ORDER` (sin origen conocido: con sus notas)."""
-    t = (ex.get("targets") or [None])[0]
-    origin = ((eby.get(t) or sby.get(t) or {}).get("source") or {}).get("origin")
-    src = SOURCE_OF_ORIGIN.get(origin, "own-notes")
-    return SOURCE_ORDER.index(src) if src in SOURCE_ORDER else len(SOURCE_ORDER)
+def source_kind(item):
+    """La fuente de una entrada o frase (SOURCE_ORDER): de clase si su origen es de clase o va ligada a una clase
+    (`with_class`); sin origen conocido, con sus notas."""
+    src = item.get("source") or {}
+    if src.get("origin") in CLASS_ORIGINS or src.get("with_class"):
+        return "class"
+    return SOURCE_OF_ORIGIN.get(src.get("origin"), "own-notes")
 
 
-CLASS_RECENT_SHARE = 0.7   # de cada 10 nuevas de clase, 7 de la cola reciente y 3 de la atrasada (YAGO, lote 012)
-
-
-def class_queues(recent, backlog, share=None):
-    """Junta las dos colas de clase. `recent` y `backlog` son las mismas clases (listas de ids ya mezcladas),
-    de la más nueva a la más antigua y al revés. En cada posición sale la cola que va por debajo de su parte
-    (`share` para la reciente, el resto para la atrasada), saltando lo que la otra ya sacó; acaban encontrándose."""
-    share = CLASS_RECENT_SHARE if share is None else share
+def class_queues(recent, backlog, share):
+    """Junta dos colas (listas de bloques de ids ya mezclados) en una: en cada posición sale la que va por debajo de
+    su parte (`share` para la primera, el resto para la segunda), saltando lo que la otra ya sacó. Lo usa lo ya visto
+    (`met-first-order`), que sale junto a lo demás en su parte."""
     a = [x for blk in recent for x in blk]
     b = [x for blk in backlog for x in blk]
     out, seen, i, j, na, nb = [], set(), 0, 0, 0, 0
@@ -6961,7 +7311,7 @@ CLASS_ORIGINS = {"class", "class-audio"}   # source.origin de lo que viene de cl
 
 def class_date(ex, eby, sby):
     """Fecha de la clase de la que sale una tarjeta (la más antigua de sus objetivos de clase), o None si ninguno
-    viene de clase. Lo de clase sale primero en Anki, en el orden de las clases."""
+    viene de clase."""
     found = [str((it.get("source") or {}).get("date") or (it.get("source") or {}).get("batch", "")[4:14])
              for t in ex.get("targets", []) if (it := eby.get(t) or sby.get(t))
              and (it.get("source") or {}).get("origin") in CLASS_ORIGINS]
