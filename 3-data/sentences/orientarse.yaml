@@ -367,3 +367,191 @@ sentences:
       - {text: ？}
     translation: {es: '¿Dónde hay una farmacia?', en: 'Where''s a pharmacy?'}
     source: {origin: inbox, batch: 023-2026-12-11-lo-basico-de-cada-dia, file: nota-2026-12-11-lo-basico-de-cada-dia.md, date: '2026-12-11'}
+  - id: s.women-zuo-chuzuche-ba
+    use: say
+    kind: formula
+    segments:
+      - {text: 我们, ref: w.women, pinyin: wǒmen}
+      - {text: 坐, ref: w.zuo.sit, pinyin: zuò}
+      - {text: 出租车, ref: w.chuzuche, pinyin: chūzūchē}
+      - {text: 吧, ref: w.ba.particle, pinyin: ba}
+      - {text: 。}
+    translation: {es: Vamos en taxi., en: Let's take a taxi.}
+    source: {origin: inbox, batch: 024-2026-12-11-lo-basico-por-temas, file: nota-2026-12-11-lo-basico-por-temas.md, date: '2026-12-11'}
+  - id: s.wo-zuo-gongjiaoche-qu
+    use: say
+    kind: formula
+    segments:
+      - {text: 我, ref: w.wo, pinyin: wǒ}
+      - {text: 坐, ref: w.zuo.sit, pinyin: zuò}
+      - {text: 公交车, ref: w.gongjiaoche, pinyin: gōngjiāochē}
+      - {text: 去, ref: w.qu, pinyin: qù}
+      - {text: 。}
+    translation: {es: Voy en autobús., en: I'm going by bus.}
+    source: {origin: inbox, batch: 024-2026-12-11-lo-basico-por-temas, file: nota-2026-12-11-lo-basico-por-temas.md, date: '2026-12-11'}
+  - id: s.wo-qi-zixingche-qu-shangban
+    use: say
+    kind: example
+    useful: true
+    useful_reason: se dice tal cual al contar cómo vas a trabajar
+    segments:
+      - {text: 我, ref: w.wo, pinyin: wǒ}
+      - {text: 骑, ref: w.qi.ride, pinyin: qí}
+      - {text: 自行车, ref: w.zixingche, pinyin: zìxíngchē}
+      - {text: 去, ref: w.qu, pinyin: qù}
+      - {text: 上班, ref: w.shangban, pinyin: shàngbān}
+      - {text: 。}
+    translation: {es: Voy a trabajar en bici., en: I cycle to work.}
+    source: {origin: inbox, batch: 024-2026-12-11-lo-basico-por-temas, file: nota-2026-12-11-lo-basico-por-temas.md, date: '2026-12-11'}
+  - id: s.wo-zai-ditiezhan-deng-ni
+    use: say
+    kind: formula
+    segments:
+      - {text: 我, ref: w.wo, pinyin: wǒ}
+      - {text: 在, ref: w.zai.at, pinyin: zài}
+      - {text: 地铁站, ref: w.ditiezhan, pinyin: dìtiězhàn}
+      - {text: 等, ref: w.deng, pinyin: děng}
+      - {text: 你, ref: w.ni, pinyin: nǐ}
+      - {text: 。}
+    translation: {es: Te espero en la estación de metro., en: I'll wait for you at the metro station.}
+    source: {origin: inbox, batch: 024-2026-12-11-lo-basico-por-temas, file: nota-2026-12-11-lo-basico-por-temas.md, date: '2026-12-11'}
+  - id: s.ni-dai-huzhao-le-ma
+    use: say
+    kind: formula
+    segments:
+      - {text: 你, ref: w.ni, pinyin: nǐ}
+      - {text: 带, ref: w.dai.take, pinyin: dài}
+      - {text: 护照, ref: w.huzhao, pinyin: hùzhào}
+      - {text: 了, ref: w.le, pinyin: le}
+      - {text: 吗, ref: w.ma, pinyin: ma}
+      - {text: ？}
+    translation: {es: '¿Llevas el pasaporte?', en: 'Have you got your passport?'}
+    source: {origin: inbox, batch: 024-2026-12-11-lo-basico-por-temas, file: nota-2026-12-11-lo-basico-por-temas.md, date: '2026-12-11'}
+  - id: s.wo-de-xingli-ne
+    use: say
+    kind: formula
+    segments:
+      - {text: 我, ref: w.wo, pinyin: wǒ}
+      - {text: 的, ref: w.de, pinyin: de}
+      - {text: 行李, ref: w.xingli, pinyin: xíngli}
+      - {text: 呢, ref: w.ne, pinyin: ne}
+      - {text: ？}
+    translation: {es: '¿Y mi equipaje?', en: 'Where''s my luggage?'}
+    source: {origin: inbox, batch: 024-2026-12-11-lo-basico-por-temas, file: nota-2026-12-11-lo-basico-por-temas.md, date: '2026-12-11'}
+  - id: s.women-ji-dian-chufa
+    use: say
+    kind: formula
+    segments:
+      - {text: 我们, ref: w.women, pinyin: wǒmen}
+      - {text: 几, ref: w.ji, pinyin: jǐ}
+      - {text: 点, ref: w.dian.oclock, pinyin: diǎn}
+      - {text: 出发, ref: w.chufa, pinyin: chūfā}
+      - {text: ？}
+    translation: {es: '¿A qué hora salimos?', en: 'What time do we set off?'}
+    source: {origin: inbox, batch: 024-2026-12-11-lo-basico-por-temas, file: nota-2026-12-11-lo-basico-por-temas.md, date: '2026-12-11'}
+  - id: s.duibuqi-wo-chidao-le
+    use: say
+    kind: formula
+    segments:
+      - {text: 对不起, ref: w.duibuqi, pinyin: duìbuqǐ}
+      - {text: ，}
+      - {text: 我, ref: w.wo, pinyin: wǒ}
+      - {text: 迟到, ref: w.chidao, pinyin: chídào}
+      - {text: 了, ref: w.le, pinyin: le}
+      - {text: 。}
+    translation: {es: 'Perdón, llego tarde.', en: 'Sorry, I''m late.'}
+    source: {origin: inbox, batch: 024-2026-12-11-lo-basico-por-temas, file: nota-2026-12-11-lo-basico-por-temas.md, date: '2026-12-11'}
+  - id: s.lushang-duche
+    use: say
+    kind: formula
+    segments:
+      - {text: 路上, ref: w.lushang, pinyin: lùshang}
+      - {text: 堵车, ref: w.duche, pinyin: dǔchē}
+      - {text: 。}
+    translation: {es: Hay atasco., en: There's a traffic jam.}
+    source: {origin: inbox, batch: 024-2026-12-11-lo-basico-por-temas, file: nota-2026-12-11-lo-basico-por-temas.md, date: '2026-12-11'}
+  - id: s.yizhi-wang-qian-zou
+    use: say
+    kind: formula
+    segments:
+      - {text: 一直, ref: w.yizhi, pinyin: yìzhí}
+      - {text: 往, ref: w.wang, pinyin: wǎng}
+      - {text: 前, ref: w.qian.before, pinyin: qián}
+      - {text: 走, ref: w.zou, pinyin: zǒu}
+      - {text: 。}
+    translation: {es: Sigue todo recto., en: Go straight ahead.}
+    source: {origin: inbox, batch: 024-2026-12-11-lo-basico-por-temas, file: nota-2026-12-11-lo-basico-por-temas.md, date: '2026-12-11'}
+  - id: s.zai-lukou-wang-you-zou
+    use: say
+    kind: formula
+    segments:
+      - {text: 在, ref: w.zai.at, pinyin: zài}
+      - {text: 路口, ref: w.lukou, pinyin: lùkǒu}
+      - {text: 往, ref: w.wang, pinyin: wǎng}
+      - {text: 右, ref: w.you.right, pinyin: yòu}
+      - {text: 走, ref: w.zou, pinyin: zǒu}
+      - {text: 。}
+    translation: {es: 'En el cruce, a la derecha.', en: Turn right at the intersection.}
+    source: {origin: inbox, batch: 024-2026-12-11-lo-basico-por-temas, file: nota-2026-12-11-lo-basico-por-temas.md, date: '2026-12-11'}
+  - id: s.malu-shang-che-hen-duo
+    use: say
+    kind: example
+    useful: true
+    useful_reason: se dice tal cual al avisar del tráfico
+    segments:
+      - {text: 马路, ref: w.malu, pinyin: mǎlù}
+      - {text: 上, ref: w.shang.on, pinyin: shang, sandhi: '上 es átono detrás del sitio: mǎlù shang'}
+      - {text: 车, ref: w.che, pinyin: chē}
+      - {text: 很, ref: w.hen, pinyin: hěn}
+      - {text: 多, ref: w.duo, pinyin: duō}
+      - {text: 。}
+    translation: {es: Hay muchos coches en la calle., en: There are lots of cars on the road.}
+    source: {origin: inbox, batch: 024-2026-12-11-lo-basico-por-temas, file: nota-2026-12-11-lo-basico-por-temas.md, date: '2026-12-11'}
+  - id: s.yinhang-zai-chaoshi-duimian
+    use: say
+    kind: formula
+    segments:
+      - {text: 银行, ref: w.yinhang, pinyin: yínháng}
+      - {text: 在, ref: w.zai.at, pinyin: zài}
+      - {text: 超市, ref: w.chaoshi, pinyin: chāoshì}
+      - {text: 对面, ref: w.duimian, pinyin: duìmiàn}
+      - {text: 。}
+    translation: {es: El banco está enfrente del súper., en: The bank is opposite the supermarket.}
+    source: {origin: inbox, batch: 024-2026-12-11-lo-basico-por-temas, file: nota-2026-12-11-lo-basico-por-temas.md, date: '2026-12-11'}
+  - id: s.women-qu-gongyuan-ba
+    use: say
+    kind: formula
+    segments:
+      - {text: 我们, ref: w.women, pinyin: wǒmen}
+      - {text: 去, ref: w.qu, pinyin: qù}
+      - {text: 公园, ref: w.gongyuan, pinyin: gōngyuán}
+      - {text: 吧, ref: w.ba.particle, pinyin: ba}
+      - {text: 。}
+    translation: {es: Vamos al parque., en: Let's go to the park.}
+    source: {origin: inbox, batch: 024-2026-12-11-lo-basico-por-temas, file: nota-2026-12-11-lo-basico-por-temas.md, date: '2026-12-11'}
+  - id: s.wo-hen-xihuan-zhege-chengshi
+    use: say
+    kind: formula
+    segments:
+      - {text: 我, ref: w.wo, pinyin: wǒ}
+      - {text: 很, ref: w.hen, pinyin: hěn}
+      - {text: 喜欢, ref: w.xihuan, pinyin: xǐhuan}
+      - {text: 这, ref: w.zhe, pinyin: zhè}
+      - {text: 个, ref: w.ge, pinyin: ge}
+      - {text: 城市, ref: w.chengshi, pinyin: chéngshì}
+      - {text: 。}
+    translation: {es: Me encanta esta ciudad., en: I really like this city.}
+    source: {origin: inbox, batch: 024-2026-12-11-lo-basico-por-temas, file: nota-2026-12-11-lo-basico-por-temas.md, date: '2026-12-11'}
+  - id: s.wo-zai-tushuguan-xuexi
+    use: say
+    kind: example
+    useful: true
+    useful_reason: se dice tal cual al contar dónde estudias
+    segments:
+      - {text: 我, ref: w.wo, pinyin: wǒ}
+      - {text: 在, ref: w.zai.at, pinyin: zài}
+      - {text: 图书馆, ref: w.tushuguan, pinyin: túshūguǎn}
+      - {text: 学习, ref: w.xuexi, pinyin: xuéxí}
+      - {text: 。}
+    translation: {es: Estudio en la biblioteca., en: I study at the library.}
+    source: {origin: inbox, batch: 024-2026-12-11-lo-basico-por-temas, file: nota-2026-12-11-lo-basico-por-temas.md, date: '2026-12-11'}

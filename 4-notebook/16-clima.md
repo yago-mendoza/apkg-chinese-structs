@@ -24,6 +24,11 @@
 - ✅🃏 夏天 xiàtiān [ɕja˥˩ tʰjɛn˥] · verano · _sustantivo_ · Las cuatro estaciones van igual: 春 primavera, 夏 verano, 秋 otoño, 冬 invierno, más 天 «día, tiempo». · El tiempo 天 del verano: xià cae a plomo, como el sol de agosto.
 - ✅🃏 秋天 qiūtiān [tɕʰjoʊ˥ tʰjɛn˥] · otoño · _sustantivo_ · Las cuatro estaciones van igual: 春 primavera, 夏 verano, 秋 otoño, 冬 invierno, más 天 «día, tiempo». 秋 lleva el cereal 禾 y el fuego 火: la cosecha y las hojas rojas. · El cereal 禾 junto al fuego 火: el otoño de la cosecha.
 - ✅🃏 冬天 dōngtiān [tʊŋ˥ tʰjɛn˥] · invierno · _sustantivo_ · Las cuatro estaciones van igual: 春 primavera, 夏 verano, 秋 otoño, 冬 invierno, más 天 «día, tiempo». Los dos puntos de abajo de 冬 son el hielo. · Los dos trazos de hielo bajo 冬: el invierno.
+- ✅🃏 暖和 nuǎnhuo [nwan˧˩˧ xwɔ] · templado, agradable (de temperatura) · _adjetivo_ · Un calor que se agradece: 今天很暖和 «hoy hace buena temperatura». 热 ya es calor de más. · El sol 日 de 暖 que calienta sin quemar.
+- ✅🃏 凉快 liángkuai [ljɑŋ˧˥ kʰwaɪ] · fresquito, agradable (de fresco) · _adjetivo_ · Un fresco que se agradece: 晚上很凉快 «por la noche se está fresquito». 冷 ya es frío de más. · El hielo 冫 de 凉 que alivia el calor.
+- ✅🃏 太阳 tàiyáng [tʰaɪ˥˩ jɑŋ˧˥] · sol · _sustantivo_ · 今天太阳很大 «hoy pega el sol». · Lo más 太 luminoso 阳: el sol.
+- ✅🃏 阴天 yīntiān [in˥ tʰjɛn˥] · día nublado · _sustantivo_ · 今天是阴天 «hoy está nublado». Lo contrario, 晴天 «día soleado». · El día 天 a la sombra 阴: sin sol, nublado.
+- ✅🃏 度 dù [tu˥˩] · grado (de temperatura) · _clasificador_ · Va detrás del número: 今天三十度 «hoy estamos a treinta grados». Bajo cero, 零下五度. · Dù cae, como el mercurio del termómetro.
 
 ## 热 rè y 日 rì
 
@@ -40,6 +45,15 @@ Las cuatro se forman igual, la estación + 天.
 - 夏天 xiàtiān · 夏: la del calor
 - 秋天 qiūtiān · 秋: la de la cosecha
 - 冬天 dōngtiān · 冬: la del hielo
+
+## Del calor al frío: 热, 暖和, 凉快, 冷
+
+Los cuatro dicen qué temperatura hace. Dos se agradecen, 暖和 y 凉快; los otros dos sobran, 热 y 冷.
+
+- 热 rè · de más
+- 暖和 nuǎnhuo · agradable, tirando a calor
+- 凉快 liángkuai · agradable, tirando a fresco
+- 冷 lěng · de más
 
 ## Frases
 
@@ -68,3 +82,8 @@ Las cuatro se forman igual, la estación + 天.
 - ✅🃏 马德里的夏天很热。 · Mǎdélǐ de xiàtiān hěn rè · En Madrid el verano es muy caluroso.
 - ✅🃏 北京的冬天很冷。 · Běijīng de dōngtiān hěn lěng · En Pekín el invierno es muy frío.
 - ✅🃏 春天来了！ · chūntiān lái le · ¡Ya llegó la primavera!
+- ✅🃏 今天很暖和。 · jīntiān hěn nuǎnhuo · Hoy hace buena temperatura.
+- ✅🃏 晚上很凉快。 · wǎnshang hěn liángkuai · Por la noche se está fresquito.
+- ✅🃏 今天太阳很大。 · jīntiān tàiyáng hěn dà · Hoy pega fuerte el sol.
+- ✅🃏 今天是阴天。 · jīntiān shì yīntiān · Hoy está nublado.
+- ✅🃏 今天三十度。 · jīntiān sān shí dù · Hoy estamos a treinta grados.

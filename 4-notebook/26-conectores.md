@@ -33,6 +33,9 @@
 - ✅🃏 还有呢 hái yǒu ne [xaɪ˧˥ joʊ˧˩˧ nɤ] · ¿y qué más? · _expresión_ · Palabra a palabra: 还有 «además hay» + 呢, que devuelve la pregunta: «¿y qué más?». La profesora la usa para que sigas hablando. · 还有 «hay más» y 呢 que tira del hilo: la profesora te pide un poco más.
 - ✅🃏 行吧 xíng ba [ɕiŋ˧˥ pa] · bueno, vale (aceptando sin ganas) · _expresión_ · Palabra a palabra: 行 «vale» + 吧, que aquí cede: «bueno, vale». Aceptas, pero sin muchas ganas. · 💡 Primero lo que comparten: 好吧 y 行吧 dicen «bueno, vale» a regañadientes, y casi siempre se cambian. El matiz: 好吧 da la conformidad; 行吧 dice que eso te sirve. Si una amiga cancela hoy y propone mañana: 行吧，明天见. · Un pulgar arriba, 行, pero con un suspiro al final, 吧: «bueno… vale».
 - ✅🃏 行了 xíng le [ɕiŋ˧˥ lɤ] · vale, ya está; basta · _expresión_ · Palabra a palabra: 行 «vale» + 了, que marca el cambio: «ya vale, ya está». Da algo por terminado. · Dicho con prisa, y sobre todo doblado, 行了行了, corta: «vale, vale, basta ya». 行了，别说了 «vale ya, no sigas». · El pulgar arriba, 行, y el 了 que cierra la puerta: ya está, no hace falta más.
+- ✅🃏 可是 kěshì [kʰɤ˧˩˧ ʂɨ˥˩] · pero · _conjunción_ · 💡 Primero lo que comparten: 可是 y 但是 son «pero» y casi siempre se cambian. El matiz: 可是 es más de hablar; 但是 sirve igual al hablar y por escrito. · Puede 可 ser 是… pero.
+- ✅🃏 而且 érqiě [ɑɻ˧˥ tɕʰjɛ˧˩˧] · y además · _conjunción_ · Suma una razón más: 这里很便宜，而且很好吃 «aquí es barato y además está rico». Con 不但 delante: 不但…而且…. · Y 而 encima 且: además.
+- ✅🃏 就是 jiùshì [tɕjoʊ˥˩ ʂɨ˥˩] · eso es, exacto; es que · _verbo_ · Solo, da la razón: 就是！ «¡eso es!». Delante de una frase, pone una pega: 很好，就是有点贵 «está bien, solo que es un poco caro». · Justo 就 eso es 是: ¡exacto!
 
 ## 八 bā, 爸 bà y 吧 ba
 
@@ -128,3 +131,6 @@ Acaban igual, en shi; el primero opone, el segundo dice que algo no cambia.
 - ✅ 那我们就明天见吧。 · nà wǒmen jiù míngtiān jiàn ba · Pues nos vemos mañana.
 - ✅ 还有呢？ · hái yǒu ne · ¿Y qué más?
 - ✅🃏 除了咖啡，我什么都不喝。 · chúle kāfēi wǒ shénme dōu bù hē · No bebo nada más que café.
+- ✅🃏 我想去，可是没时间。 · wǒ xiǎng qù kěshì méi shíjiān · Quiero ir, pero no tengo tiempo.
+- ✅🃏 这里很便宜，而且很好吃。 · zhèlǐ hěn piányi érqiě hěn hǎochī · Aquí es barato y además está rico.
+- ✅🃏 很好，就是有点贵。 · hěn hǎo jiùshì yǒudiǎn guì · Está bien, solo que es un poco caro.

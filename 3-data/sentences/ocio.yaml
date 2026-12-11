@@ -275,3 +275,28 @@ sentences:
       - {text: ？}
     translation: {es: '¿Qué me recomiendas?', en: 'What would you recommend?'}
     source: {origin: inbox, batch: 023-2026-12-11-lo-basico-de-cada-dia, file: nota-2026-12-11-lo-basico-de-cada-dia.md, date: '2026-12-11'}
+  - id: s.women-qu-guangjie-ba
+    use: say
+    kind: formula
+    segments:
+      - {text: 我们, ref: w.women, pinyin: wǒmen}
+      - {text: 去, ref: w.qu, pinyin: qù}
+      - {text: 逛街, ref: e.guangjie, pinyin: guàng jiē}
+      - {text: 吧, ref: w.ba.particle, pinyin: ba}
+      - {text: 。}
+    translation: {es: Vamos de tiendas., en: Let's go shopping.}
+    source: {origin: inbox, batch: 024-2026-12-11-lo-basico-por-temas, file: nota-2026-12-11-lo-basico-por-temas.md, date: '2026-12-11'}
+  - id: s.wo-xihuan-ting-zhongwen-ge
+    use: say
+    kind: example
+    useful: true
+    useful_reason: se dice tal cual al hablar de gustos
+    segments:
+      - {text: 我, ref: w.wo, pinyin: wǒ}
+      - {text: 喜欢, ref: w.xihuan, pinyin: xǐhuan}
+      - {text: 听, ref: w.ting, pinyin: tīng}
+      - {text: 中文, ref: w.zhongwen, pinyin: Zhōngwén}
+      - {text: 歌, ref: w.ge.song, pinyin: gē}
+      - {text: 。}
+    translation: {es: Me gusta escuchar canciones en chino., en: I like listening to Chinese songs.}
+    source: {origin: inbox, batch: 024-2026-12-11-lo-basico-por-temas, file: nota-2026-12-11-lo-basico-por-temas.md, date: '2026-12-11'}

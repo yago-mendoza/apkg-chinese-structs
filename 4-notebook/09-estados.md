@@ -22,6 +22,15 @@
 - ✅🃏 希望 xīwàng [ɕi˥ wɑŋ˥˩] · esperar, desear; esperanza · _verbo_ · Desear que algo pase: 希望你喜欢 «espero que te guste». Para esperar a alguien, 等. · Mirar 望 a lo lejos lo que todavía es raro 希: tener esperanza.
 - ✅🃏 头疼 tóuténg [tʰoʊ˧˥ tʰɤŋ˧˥] · dolor de cabeza; tener dolor de cabeza · _adjetivo_ · 我头疼 «me duele la cabeza». Igual se forma 肚子疼 «me duele la tripa». · La cabeza 头 que duele 疼.
 - ✅🃏 感冒 gǎnmào [kan˧˩˧ mɑʊ˥˩] · resfriado; resfriarse · _verbo_ · 我感冒了 «estoy resfriado». Es nombre y verbo a la vez. · Sentir 感 que algo te sale 冒 por la nariz: el resfriado.
+- ✅🃏 困 kùn [kʰwən˥˩] · tener sueño · _verbo_ · 困 es tener sueño; 累 lèi, estar cansado. Al final del día, las dos: 我又累又困. · Un árbol 木 encerrado en un cuadro 囗, sin poder moverse: así te quedas con sueño.
+- ✅🃏 发烧 fāshāo [fa˥ ʂɑʊ˥] · tener fiebre · _verbo_ · Palabra a palabra: 发 «echar fuera» + 烧 «quemar»: el cuerpo que arde. 我发烧了 «tengo fiebre». · Echar 发 fuego 烧 por la frente: la fiebre.
+- ✅🃏 药 yào [jɑʊ˥˩] · medicina, medicamento · _sustantivo_ · La medicina se «come»: 吃药 «tomar la medicina». 药店 es la farmacia. · La hierba 艹 que cura: las medicinas eran plantas.
+- ✅🃏 头 tóu [tʰoʊ˧˥] · cabeza · _sustantivo_ · 我头疼 «me duele la cabeza». Detrás de otras palabras es átono y casi vacío: 里头, 石头 [HSK 3]. · Dos gotas de sudor sobre 大, una persona: lo de arriba, la cabeza.
+- ✅🃏 牙 yá [ja˧˥] · diente · _sustantivo_ · 牙疼 «dolor de muelas», 刷牙 «lavarse los dientes», 牙医 «dentista». · El dibujo de un colmillo.
+- ✅🃏 难过 nánguò [nan˧˥ kwɔ˥˩] · triste, apenado · _adjetivo_ · 别难过 «no estés triste». 不舒服 es encontrarse mal del cuerpo; 难过, del ánimo. · Difícil 难 de pasar 过: un mal trago.
+- ✅🃏 害怕 hàipà [xaɪ˥˩ pʰa˥˩] · tener miedo · _verbo_ · 💡 Primero lo que comparten: 怕 y 害怕 son tener miedo. El matiz: 怕 suele llevar detrás lo que asusta o lo que temes que pase (我怕狗, 我怕迟到); 害怕 habla más del miedo en sí: 我很害怕 «tengo mucho miedo». · El daño 害 que da miedo 怕.
+- ✅🃏 无聊 wúliáo [u˧˥ ljɑʊ˧˥] · aburrido; aburrirse · _adjetivo_ · Sirve para ti y para la cosa: 我很无聊 «me aburro», 这个电影很无聊 «esta peli es un rollo». · Sin 无 nada de qué charlar 聊: aburrido.
+- ✅🃏 讨厌 tǎoyàn [tʰɑʊ˧˩˧ jɛn˥˩] · odiar, no soportar; pesado · _verbo_ · 我讨厌下雨 «odio la lluvia». Dicho a alguien, medio en broma: 讨厌！ «¡qué pesado!». · Pedir 讨 lo que ya te harta 厌.
 
 ## Contento, feliz, a gusto
 
@@ -57,3 +66,12 @@ Los cuatro dicen que algo está bien; cambia cuánto, de menos a más. 还 rebaj
 - ✅🃏 希望你喜欢。 · xīwàng nǐ xǐhuan · Espero que te guste.
 - ✅🃏 我头疼。 · wǒ tóuténg · Me duele la cabeza.
 - ✅🃏 我感冒了。 · wǒ gǎnmào le · Estoy resfriado.
+- ✅🃏 我困了。 · wǒ kùn le · Tengo sueño.
+- ✅🃏 我发烧了。 · wǒ fāshāo le · Tengo fiebre.
+- ✅🃏 你吃药了吗？ · nǐ chī yào le ma · ¿Te has tomado la medicina?
+- ✅🃏 我头有点疼。 · wǒ tóu yǒudiǎn téng · Me duele un poco la cabeza.
+- ✅🃏 我牙疼。 · wǒ yá téng · Me duele una muela.
+- ✅🃏 别难过。 · bié nánguò · No estés triste.
+- ✅🃏 我很害怕。 · wǒ hěn hàipà · Tengo mucho miedo.
+- ✅🃏 我好无聊啊！ · wǒ hǎo wúliáo a · ¡Qué aburrimiento!
+- ✅🃏 我讨厌下雨。 · wǒ tǎoyàn xiàyǔ · Odio la lluvia.

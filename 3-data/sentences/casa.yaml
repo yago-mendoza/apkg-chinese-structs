@@ -480,3 +480,127 @@ sentences:
       - {text: ？}
     translation: {es: '¿Puedo cargar el móvil aquí?', en: 'Can I charge my phone here?'}
     source: {origin: inbox, batch: 023-2026-12-11-lo-basico-de-cada-dia, file: nota-2026-12-11-lo-basico-de-cada-dia.md, date: '2026-12-11'}
+  - id: s.wo-jintian-zai-jia
+    use: say
+    kind: formula
+    segments:
+      - {text: 我, ref: w.wo, pinyin: wǒ}
+      - {text: 今天, ref: w.jintian, pinyin: jīntiān}
+      - {text: 在, ref: w.zai.at, pinyin: zài}
+      - {text: 家, ref: w.jia, pinyin: jiā}
+      - {text: 。}
+    translation: {es: Hoy estoy en casa., en: I'm at home today.}
+    source: {origin: inbox, batch: 024-2026-12-11-lo-basico-por-temas, file: nota-2026-12-11-lo-basico-por-temas.md, date: '2026-12-11'}
+  - id: s.wo-xianzai-chumen
+    use: say
+    kind: formula
+    segments:
+      - {text: 我, ref: w.wo, pinyin: wǒ}
+      - {text: 现在, ref: w.xianzai, pinyin: xiànzài}
+      - {text: 出门, ref: w.chumen, pinyin: chūmén}
+      - {text: 。}
+    translation: {es: Salgo ahora., en: I'm heading out now.}
+    source: {origin: inbox, batch: 024-2026-12-11-lo-basico-por-temas, file: nota-2026-12-11-lo-basico-por-temas.md, date: '2026-12-11'}
+  - id: s.wo-zai-xi-yifu
+    use: say
+    kind: formula
+    segments:
+      - {text: 我, ref: w.wo, pinyin: wǒ}
+      - {text: 在, ref: w.zai.progressive, pinyin: zài}
+      - {text: 洗衣服, ref: e.xiyifu, pinyin: xǐ yīfu}
+      - {text: 。}
+    translation: {es: Estoy poniendo la lavadora., en: I'm doing the laundry.}
+    source: {origin: inbox, batch: 024-2026-12-11-lo-basico-por-temas, file: nota-2026-12-11-lo-basico-por-temas.md, date: '2026-12-11'}
+  - id: s.wo-qu-shuaya
+    use: say
+    kind: formula
+    segments:
+      - {text: 我, ref: w.wo, pinyin: wǒ}
+      - {text: 去, ref: w.qu, pinyin: qù}
+      - {text: 刷牙, ref: w.shuaya, pinyin: shuāyá}
+      - {text: 。}
+    translation: {es: Voy a lavarme los dientes., en: I'm going to brush my teeth.}
+    source: {origin: inbox, batch: 024-2026-12-11-lo-basico-por-temas, file: nota-2026-12-11-lo-basico-por-temas.md, date: '2026-12-11'}
+  - id: s.chifan-qian-yao-xi-shou
+    use: say
+    kind: example
+    useful: true
+    useful_reason: se dice tal cual a los niños o en la cocina
+    segments:
+      - {text: 吃饭, ref: w.chifan, pinyin: chīfàn}
+      - {text: 前, ref: w.qian.before, pinyin: qián}
+      - {text: 要, ref: w.yao, pinyin: yào}
+      - {text: 洗, ref: w.xi.wash, pinyin: xǐ}
+      - {text: 手, ref: w.shou.hand, pinyin: shǒu}
+      - {text: 。}
+    translation: {es: Antes de comer hay que lavarse las manos., en: Wash your hands before eating.}
+    source: {origin: inbox, batch: 024-2026-12-11-lo-basico-por-temas, file: nota-2026-12-11-lo-basico-por-temas.md, date: '2026-12-11'}
+  - id: s.ni-xing-le-ma
+    use: say
+    kind: formula
+    segments:
+      - {text: 你, ref: w.ni, pinyin: nǐ}
+      - {text: 醒, ref: w.xing.wake, pinyin: xǐng}
+      - {text: 了, ref: w.le, pinyin: le}
+      - {text: 吗, ref: w.ma, pinyin: ma}
+      - {text: ？}
+    translation: {es: '¿Estás despierto?', en: 'Are you awake?'}
+    source: {origin: inbox, batch: 024-2026-12-11-lo-basico-por-temas, file: nota-2026-12-11-lo-basico-por-temas.md, date: '2026-12-11'}
+  - id: s.wo-de-yaoshi-ne
+    use: say
+    kind: formula
+    segments:
+      - {text: 我, ref: w.wo, pinyin: wǒ}
+      - {text: 的, ref: w.de, pinyin: de}
+      - {text: 钥匙, ref: w.yaoshi, pinyin: yàoshi}
+      - {text: 呢, ref: w.ne, pinyin: ne}
+      - {text: ？}
+    translation: {es: '¿Y mis llaves?', en: 'Where are my keys?'}
+    source: {origin: inbox, batch: 024-2026-12-11-lo-basico-por-temas, file: nota-2026-12-11-lo-basico-por-temas.md, date: '2026-12-11'}
+  - id: s.qing-kai-deng
+    use: say
+    kind: formula
+    segments:
+      - {text: 请, ref: w.qing, pinyin: qǐng}
+      - {text: 开, ref: w.kai, pinyin: kāi}
+      - {text: 灯, ref: w.deng.lamp, pinyin: dēng}
+      - {text: 。}
+    translation: {es: 'Enciende la luz, por favor.', en: Please turn on the light.}
+    source: {origin: inbox, batch: 024-2026-12-11-lo-basico-por-temas, file: nota-2026-12-11-lo-basico-por-temas.md, date: '2026-12-11'}
+  - id: s.wo-zai-louxia-deng-ni
+    use: say
+    kind: formula
+    segments:
+      - {text: 我, ref: w.wo, pinyin: wǒ}
+      - {text: 在, ref: w.zai.at, pinyin: zài}
+      - {text: 楼下, ref: w.louxia, pinyin: lóuxià}
+      - {text: 等, ref: w.deng, pinyin: děng}
+      - {text: 你, ref: w.ni, pinyin: nǐ}
+      - {text: 。}
+    translation: {es: Te espero abajo., en: I'll wait for you downstairs.}
+    source: {origin: inbox, batch: 024-2026-12-11-lo-basico-por-temas, file: nota-2026-12-11-lo-basico-por-temas.md, date: '2026-12-11'}
+  - id: s.ta-zhu-zai-loushang
+    use: say
+    kind: example
+    useful: true
+    useful_reason: se dice tal cual al hablar de los vecinos
+    segments:
+      - {text: 他, ref: w.ta.he, pinyin: tā}
+      - {text: 住, ref: w.zhu.live, pinyin: zhù}
+      - {text: 在, ref: w.zai.at, pinyin: zài}
+      - {text: 楼上, ref: w.loushang, pinyin: lóushàng}
+      - {text: 。}
+    translation: {es: Vive arriba., en: He lives upstairs.}
+    source: {origin: inbox, batch: 024-2026-12-11-lo-basico-por-temas, file: nota-2026-12-11-lo-basico-por-temas.md, date: '2026-12-11'}
+  - id: s.zhe-jian-yifu-zang-le
+    use: say
+    kind: formula
+    segments:
+      - {text: 这, ref: w.zhe, pinyin: zhè}
+      - {text: 件, ref: w.jian.cl, pinyin: jiàn}
+      - {text: 衣服, ref: w.yifu, pinyin: yīfu}
+      - {text: 脏, ref: w.zang, pinyin: zāng}
+      - {text: 了, ref: w.le, pinyin: le}
+      - {text: 。}
+    translation: {es: Esta ropa está sucia., en: These clothes are dirty.}
+    source: {origin: inbox, batch: 024-2026-12-11-lo-basico-por-temas, file: nota-2026-12-11-lo-basico-por-temas.md, date: '2026-12-11'}

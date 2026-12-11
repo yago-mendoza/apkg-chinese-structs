@@ -2289,3 +2289,51 @@ exercises:
     prompt: {text: 'Dilo en chino, en voz alta: «Es más o menos como en España.»'}
     answer: {meaning: Es más o menos como en España.}
     comments: []
+  - id: x.dictation.budui
+    added: 2026-12-11
+    lang: es
+    type: listen
+    targets: [w.budui]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: bu2 dui4, hanzi: 不对, pinyin: bú duì, meaning: 'no es así, no está bien'}
+    comments: []
+  - id: x.produce.budui
+    added: 2026-12-11
+    lang: es
+    type: produce
+    targets: [w.budui]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «no es así, no está bien»? Escribe el pinyin.'}
+    answer: {typed: bu2 dui4, hanzi: 不对, pinyin: bú duì, meaning: 'no es así, no está bien'}
+    comments: []
+  - id: x.read.budui
+    added: 2026-12-11
+    lang: es
+    type: read
+    targets: [w.budui]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 不对}
+    answer: {hanzi: 不对, pinyin: bú duì, meaning: 'no es así, no está bien'}
+    comments: []
+  - id: x.tones.budui
+    added: 2026-12-11
+    lang: es
+    type: tones
+    targets: [w.budui]
+    skills: [tones, pinyin]
+    refs: []
+    prompt: {text: 'Escribe el tono de cada sílaba (1–4, 5 = neutro).', hanzi: 不对, pinyin: bu dui}
+    answer: {typed: '24', hanzi: 不对, pinyin: bú duì, meaning: 'no es así, no está bien'}
+    comments: []
+  - id: x.produce.budui-bu-shi-zhege
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.budui-bu-shi-zhege
+    targets: [s.budui-bu-shi-zhege]
+    context: [w.budui, w.bu, w.shi, w.zhe, w.ge]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «No, no es este.»'}
+    answer: {meaning: 'No, no es este.'}
+    comments: []

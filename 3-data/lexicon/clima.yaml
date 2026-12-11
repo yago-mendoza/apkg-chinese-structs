@@ -262,3 +262,78 @@ entries:
       - {ref: w.dongtian, cue: '冬: la del hielo'}
     source: {origin: inbox, batch: 023-2026-12-11-lo-basico-de-cada-dia, file: nota-2026-12-11-lo-basico-de-cada-dia.md, date: '2026-12-11'}
     comments: []
+  - id: w.nuanhuo
+    use: say
+    role: content
+    kind: word
+    hanzi: 暖和
+    pinyin: nuǎnhuo
+    accept_pinyin_mismatch: '和 es átono en 暖和: nuǎnhuo'
+    meaning: {es: 'templado, agradable (de temperatura)', en: warm}
+    source: {origin: inbox, batch: 024-2026-12-11-lo-basico-por-temas, file: nota-2026-12-11-lo-basico-por-temas.md, date: '2026-12-11'}
+    comments:
+      - {by: agent, date: '2026-12-11', kind: usage, private: false, text: 'Un calor que se agradece: 今天很暖和 «hoy hace buena
+          temperatura». 热 ya es calor de más.'}
+      - {by: agent, date: '2026-12-11', kind: mnemonic, private: false, aim: shape, text: El sol 日 de 暖 que calienta sin quemar.}
+  - id: w.liangkuai
+    use: say
+    role: content
+    kind: word
+    hanzi: 凉快
+    pinyin: liángkuai
+    accept_pinyin_mismatch: '快 es átono en 凉快: liángkuai'
+    meaning: {es: 'fresquito, agradable (de fresco)', en: 'cool, pleasantly cool'}
+    source: {origin: inbox, batch: 024-2026-12-11-lo-basico-por-temas, file: nota-2026-12-11-lo-basico-por-temas.md, date: '2026-12-11'}
+    comments:
+      - {by: agent, date: '2026-12-11', kind: usage, private: false, text: 'Un fresco que se agradece: 晚上很凉快 «por la noche se
+          está fresquito». 冷 ya es frío de más.'}
+      - {by: agent, date: '2026-12-11', kind: mnemonic, private: false, aim: shape, text: El hielo 冫 de 凉 que alivia el calor.}
+  - id: g.temperature
+    kind: group
+    basis: set
+    title: 'Del calor al frío: 热, 暖和, 凉快, 冷'
+    explanation: Los cuatro dicen qué temperatura hace. Dos se agradecen, 暖和 y 凉快; los otros dos sobran, 热 y 冷.
+    members:
+      - {ref: w.re, cue: de más}
+      - {ref: w.nuanhuo, cue: 'agradable, tirando a calor'}
+      - {ref: w.liangkuai, cue: 'agradable, tirando a fresco'}
+      - {ref: w.leng, cue: de más}
+    source: {origin: inbox, batch: 024-2026-12-11-lo-basico-por-temas, file: nota-2026-12-11-lo-basico-por-temas.md, date: '2026-12-11'}
+    comments: []
+  - id: w.taiyang
+    use: say
+    role: content
+    kind: word
+    hanzi: 太阳
+    pinyin: tàiyáng
+    meaning: {es: sol, en: sun}
+    source: {origin: inbox, batch: 024-2026-12-11-lo-basico-por-temas, file: nota-2026-12-11-lo-basico-por-temas.md, date: '2026-12-11'}
+    comments:
+      - {by: agent, date: '2026-12-11', kind: usage, private: false, text: 今天太阳很大 «hoy pega el sol».}
+      - {by: agent, date: '2026-12-11', kind: mnemonic, private: false, aim: meaning, text: 'Lo más 太 luminoso 阳: el sol.'}
+  - id: w.yintian
+    use: say
+    role: content
+    kind: word
+    hanzi: 阴天
+    pinyin: yīntiān
+    meaning: {es: día nublado, en: cloudy day}
+    source: {origin: inbox, batch: 024-2026-12-11-lo-basico-por-temas, file: nota-2026-12-11-lo-basico-por-temas.md, date: '2026-12-11'}
+    comments:
+      - {by: agent, date: '2026-12-11', kind: usage, private: false, text: '今天是阴天 «hoy está nublado». Lo contrario, 晴天 «día
+          soleado».'}
+      - {by: agent, date: '2026-12-11', kind: mnemonic, private: false, aim: meaning, text: 'El día 天 a la sombra 阴: sin sol,
+          nublado.'}
+  - id: w.du.degree
+    use: say
+    role: content
+    kind: word
+    hanzi: 度
+    pinyin: dù
+    alike_seen: [w.du]
+    meaning: {es: grado (de temperatura), en: degree}
+    source: {origin: inbox, batch: 024-2026-12-11-lo-basico-por-temas, file: nota-2026-12-11-lo-basico-por-temas.md, date: '2026-12-11'}
+    comments:
+      - {by: agent, date: '2026-12-11', kind: usage, private: false, text: 'Va detrás del número: 今天三十度 «hoy estamos a treinta
+          grados». Bajo cero, 零下五度.'}
+      - {by: agent, date: '2026-12-11', kind: mnemonic, private: false, aim: meaning, text: 'Dù cae, como el mercurio del termómetro.'}

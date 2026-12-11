@@ -1555,3 +1555,184 @@ exercises:
     prompt: {text: 'Dilo en chino, en voz alta: «¡La comida de aquí está buenísima!»'}
     answer: {meaning: ¡La comida de aquí está buenísima!}
     comments: []
+  - id: x.dictation.diancai
+    added: 2026-12-11
+    lang: es
+    type: listen
+    targets: [e.diancai]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: dian3 cai4, hanzi: 点菜, pinyin: diǎn cài, meaning: pedir (la comida)}
+    comments: []
+  - id: x.produce.diancai
+    added: 2026-12-11
+    lang: es
+    type: produce
+    targets: [e.diancai]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «pedir (la comida)»? Escribe el pinyin.'}
+    answer: {typed: dian3 cai4, hanzi: 点菜, pinyin: diǎn cài, meaning: pedir (la comida)}
+    comments: []
+  - id: x.read.diancai
+    added: 2026-12-11
+    lang: es
+    type: read
+    targets: [e.diancai]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 点菜}
+    answer: {hanzi: 点菜, pinyin: diǎn cài, meaning: pedir (la comida)}
+    comments: []
+  - id: x.tones.diancai
+    added: 2026-12-11
+    lang: es
+    type: tones
+    targets: [e.diancai]
+    skills: [tones, pinyin]
+    refs: []
+    prompt: {text: 'Escucha y escribe el tono de cada sílaba (1–4, 5 = neutro).', audio: true}
+    answer: {typed: '34', hanzi: 点菜, pinyin: diǎn cài, meaning: pedir (la comida)}
+    comments: []
+  - id: x.dictation.weidao
+    added: 2026-12-11
+    lang: es
+    type: listen
+    targets: [w.weidao]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: wei4 dao5, hanzi: 味道, pinyin: wèidao, meaning: sabor}
+    comments: []
+  - id: x.produce.weidao
+    added: 2026-12-11
+    lang: es
+    type: produce
+    targets: [w.weidao]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «sabor»? Escribe el pinyin.'}
+    answer: {typed: wei4 dao5, hanzi: 味道, pinyin: wèidao, meaning: sabor}
+    comments: []
+  - id: x.read.weidao
+    added: 2026-12-11
+    lang: es
+    type: read
+    targets: [w.weidao]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 味道}
+    answer: {hanzi: 味道, pinyin: wèidao, meaning: sabor}
+    comments: []
+  - id: x.tones.weidao
+    added: 2026-12-11
+    lang: es
+    type: tones
+    targets: [w.weidao]
+    skills: [tones, pinyin]
+    refs: [p.neutral-tone]
+    prompt: {text: 'Escribe el tono de cada sílaba (1–4, 5 = neutro).', hanzi: 味道, pinyin: wei dao}
+    answer: {typed: '45', hanzi: 味道, pinyin: wèidao, meaning: sabor}
+    comments: []
+  - id: x.dictation.tian.sweet
+    added: 2026-12-11
+    lang: es
+    type: listen
+    targets: [w.tian.sweet]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: tian2, hanzi: 甜, pinyin: tián, meaning: dulce}
+    comments: []
+  - id: x.produce.tian.sweet
+    added: 2026-12-11
+    lang: es
+    type: produce
+    targets: [w.tian.sweet]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «dulce»? Escribe el pinyin.'}
+    answer: {typed: tian2, hanzi: 甜, pinyin: tián, meaning: dulce}
+    comments: []
+  - id: x.read.tian.sweet
+    added: 2026-12-11
+    lang: es
+    type: read
+    targets: [w.tian.sweet]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 甜}
+    answer: {hanzi: 甜, pinyin: tián, meaning: dulce}
+    comments: []
+  - id: x.dictation.chang.taste
+    added: 2026-12-11
+    lang: es
+    type: listen
+    targets: [w.chang.taste]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: chang2, hanzi: 尝, pinyin: cháng, meaning: probar (comida)}
+    comments: []
+  - id: x.produce.chang.taste
+    added: 2026-12-11
+    lang: es
+    type: produce
+    targets: [w.chang.taste]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «probar (comida)»? Escribe el pinyin.'}
+    answer: {typed: chang2, hanzi: 尝, pinyin: cháng, meaning: probar (comida)}
+    comments: []
+  - id: x.read.chang.taste
+    added: 2026-12-11
+    lang: es
+    type: read
+    targets: [w.chang.taste]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 尝}
+    answer: {hanzi: 尝, pinyin: cháng, meaning: probar (comida)}
+    comments: []
+  - id: x.produce.women-keyi-diancai-le-ma
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.women-keyi-diancai-le-ma
+    targets: [s.women-keyi-diancai-le-ma]
+    context: [w.women, w.keyi, e.diancai, w.le, w.ma]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «¿Podemos pedir ya?»'}
+    answer: {meaning: '¿Podemos pedir ya?'}
+    comments: []
+  - id: x.produce.weidao-zenmeyang
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.weidao-zenmeyang
+    targets: [s.weidao-zenmeyang]
+    context: [w.weidao, w.zenmeyang]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «¿Qué tal sabe?»'}
+    answer: {meaning: '¿Qué tal sabe?'}
+    comments: []
+  - id: x.produce.zhege-tai-tian-le
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.zhege-tai-tian-le
+    targets: [s.zhege-tai-tian-le]
+    context: [w.zhe, w.ge, w.tai, w.tian.sweet, w.le]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Esto está demasiado dulce.»'}
+    answer: {meaning: Esto está demasiado dulce.}
+    comments: []
+  - id: x.produce.ni-changchang
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.ni-changchang
+    targets: [s.ni-changchang]
+    context: [w.ni, w.chang.taste]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «¡Pruébalo!»'}
+    answer: {meaning: ¡Pruébalo!}
+    comments: []
+  - id: x.charsound.shua
+    added: 2026-12-11
+    lang: es
+    type: charsound
+    targets: [w.shuaka, w.shuaya]
+    skills: [reading, pinyin, tones]
+    prompt: {text: '¿Cómo suena este hanzi? Escribe la sílaba con su tono.', hanzi: 刷}
+    answer: {typed: shua1, hanzi: 刷, pinyin: shuā, meaning: 'Sale en 刷卡 shuākǎ «pagar con tarjeta», 刷牙 shuāyá «lavarse los dientes».'}
+    comments: []

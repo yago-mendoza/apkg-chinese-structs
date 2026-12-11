@@ -18,6 +18,7 @@ Lo que creemos que ayuda a aprender a quien estudia con este mazo, cómo se comp
 - **Lote 016 (2026-11-06)**: aún sin medir: `stats` no separa lo de clase del resto. El review 016 propone que lo haga.
 - **Regla**: `docs/goal.md`, «Qué entra y qué sale primero».
 - **Lote 012 (2026-10-19)**: lo de clase sale por dos colas, la reciente (7 de cada 10) y la atrasada (3 de cada 10). Se mide igual, y además si lo de la semana le sale antes de la clase siguiente y si la cola de clase baja.
+- **Lote 024 (2026-12-11)**: sigue sin medir por separado. Y tiene un coste que ya se ve: lo de clase (1413 nuevas, unos 35 días) va delante de todo, y lo básico de cada día del lote 023 queda detrás (la mitad de sus 420 tarjetas, a unos 98 días). El orden, para una sesión de trabajo.
 
 ### 🧪 Menos tarjetas de oír, y más difíciles, no le quitan oído
 
@@ -26,6 +27,7 @@ Lo que creemos que ayuda a aprender a quien estudia con este mazo, cómo se comp
 - **Lote 016 (2026-11-06)**: oír falla un 6 % (21 de 336), muy por debajo del 24 % del lote 010. El review pregunta si se le hacen fáciles.
 - **Regla**: `docs/goal.md`, «Las de oír, retos».
 - **Lote 012 (2026-10-19)**: fuera de lo de clase, las frases que se practican para decir ya no llevan tarjeta de oír (231 menos).
+- **Lote 024 (2026-12-11)**: oír falla un 5 % (14 de 275), estable desde el lote 016 (6 %). Sigue en prueba: el dato dice que no se pierde oído, pero no si las de oír se han vuelto fáciles.
 
 ### 🧪 Construir (palabras y escena, con modelos detrás) enseña a hilar frases
 
@@ -40,6 +42,7 @@ Lo que creemos que ayuda a aprender a quien estudia con este mazo, cómo se comp
 - **Lote 012 (2026-10-19)**: entran cinco parejas que solo separa el tono (还 / 嗨, 鱼 / 雨, 晚 / 完 / 万, 没 / 每, 六 / 留) y los contrastes que pidió (吧 / 呢, 休息 / 学习, 青 / 请, 讠 / 辶, 喝 / 渴, 真的 / 正在).
 - **Lote 016 (2026-11-06)**: los contrastes fallan un 5 % (4 de 87). Entran nueve grupos más de lo que solo separa el tono o suena igual (姓 / 行, 懂 / 动, 茶 / 差, los tres gōng, los tres de…).
 - **Regla**: `docs/goal.md`, «Lo que se confunde, contrastado sin rodeos».
+- **Lote 024 (2026-12-11)**: los contrastes fallan un 5 % (4 de 73) y los matices un 6 % (3 de 51), estables desde el lote 016.
 
 ### 🧪 Sus propias mnemotecnias, en todas partes, le ayudan a recordar
 
@@ -65,6 +68,7 @@ Lo que creemos que ayuda a aprender a quien estudia con este mazo, cómo se comp
 - **Desde**: 2026-12-04, fuera de lote. **De dónde**: el dueño se nota muy por delante del mazo; de 866 palabras, 722 tenían todas sus tarjetas nuevas y 251 de ellas ya le habían salido en tarjetas estudiadas. «Te juro que a partir de hoy me pongo a hacer 40 al día».
 - **Cómo se mide**: en `stats`, el «Otra vez» de las primeras tarjetas de lo ya visto frente al de las demás nuevas (debería ser más bajo), y si dice que el mazo ya no va por detrás de lo que sabe.
 - **Regla**: `docs/goal.md`, «Qué entra y qué sale primero».
+- **Lote 024 (2026-12-11)**: 561 palabras y frases ya vistas salen junto a lo de clase; su «Otra vez» frente al de las demás nuevas aún no se separa en `stats`.
 
 ## Confirmadas
 

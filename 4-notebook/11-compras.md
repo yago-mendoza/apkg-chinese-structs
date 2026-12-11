@@ -55,6 +55,11 @@
 - ✅🃏 收 shōu [ʂoʊ˥] · recibir, aceptar; recoger · _verbo_ · En tiendas: 我们不收现金 «no aceptamos efectivo». 收到 es «recibir» algo que te mandan. · La mano 攵 que recoge lo que le llega: recibir.
 - ✅🃏 现金 xiànjīn [ɕjɛn˥˩ tɕin˥] · efectivo, dinero en metálico · _sustantivo_ · 可以付现金吗？ «¿puedo pagar en efectivo?». Con tarjeta es 刷卡, y con el móvil, 微信 o 支付宝. · El oro 金 que tienes ahora 现, en la mano: el efectivo.
 - ✅🃏 寄 jì [tɕi˥˩] · enviar (por correo) · _verbo_ · Para paquetes y cartas: 我要寄这个 «quiero enviar esto». Un mensaje se 发. · Bajo el techo 宀 de otro: lo que dejas a su cuidado para que llegue.
+- ✅🃏 打折 dǎzhé [ta˧˩˧ ʈʂɤ˧˥] · hacer descuento, estar rebajado · _verbo_ · Los descuentos se cuentan al revés: 打八折 es pagar el 80 %, un 20 % de rebaja. 现在打折吗？ «¿ahora hay rebajas?». · Romper 折 un trozo del precio: el descuento.
+- ✅🃏 袋子 dàizi [taɪ˥˩ tsɯ] · bolsa · _sustantivo_ · En la caja: 要袋子吗？ «¿quiere bolsa?»; 不要袋子 «sin bolsa». · La tela 衣 de abajo: una bolsa de tela.
+- ✅🃏 快递 kuàidì [kʰwaɪ˥˩ ti˥˩] · paquete, mensajería · _verbo_ · Es el paquete y el servicio: 我的快递到了 «ha llegado mi paquete». · Entregar 递 rápido 快: el mensajero.
+- ✅🃏 裤子 kùzi [kʰu˥˩ tsɯ] · pantalones · _sustantivo_ · Se cuentan con 条: 一条裤子 «unos pantalones». · La ropa 衤 con su 库 kù, que da el sonido.
+- ✅🃏 外套 wàitào [waɪ˥˩ tʰɑʊ˥˩] · abrigo, chaqueta · _sustantivo_ · 穿外套 «ponerse el abrigo»: 外面冷，穿外套吧. · La funda 套 de fuera 外: el abrigo.
 
 ## Querer, necesitar, gustar, amar
 
@@ -228,3 +233,9 @@ De menos a más fuerza: apetecer, querer, querer tener, necesitar.
 - ✅🃏 可以付现金吗？ · kěyǐ fù xiànjīn ma · ¿Puedo pagar en efectivo?
 - ✅🃏 我要寄这个。 · wǒ yào jì zhè ge · Quiero enviar esto.
 - ✅🃏 可以用微信吗？ · kěyǐ yòng Wēixìn ma · ¿Puedo pagar con WeChat?
+- ✅🃏 现在打折吗？ · xiànzài dǎzhé ma · ¿Ahora hay rebajas?
+- ✅🃏 要袋子吗？ · yào dàizi ma · ¿Quiere bolsa?
+- ✅🃏 不要袋子，谢谢。 · bú yào dàizi xièxie · Sin bolsa, gracias.
+- ✅🃏 我的快递到了。 · wǒ de kuàidì dào le · Ha llegado mi paquete.
+- ✅🃏 裤子太长了。 · kùzi tài cháng le · Los pantalones me quedan largos.
+- ✅🃏 外面冷，穿外套吧。 · wàimiàn lěng chuān wàitào ba · Fuera hace frío, ponte el abrigo.

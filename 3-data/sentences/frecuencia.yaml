@@ -137,3 +137,42 @@ sentences:
       - {text: ！}
     translation: {es: '¡Hasta luego, nos vemos en un rato!', en: See you in a bit!}
     source: {origin: inbox, batch: 023-2026-12-11-lo-basico-de-cada-dia, file: nota-2026-12-11-lo-basico-de-cada-dia.md, date: '2026-12-11'}
+  - id: s.wo-baitian-gongzuo-wanshang-xuexi
+    use: say
+    kind: example
+    useful: true
+    useful_reason: se dice tal cual al contar la rutina
+    segments:
+      - {text: 我, ref: w.wo, pinyin: wǒ}
+      - {text: 白天, ref: w.baitian, pinyin: báitiān}
+      - {text: 工作, ref: w.gongzuo, pinyin: gōngzuò}
+      - {text: ，}
+      - {text: 晚上, ref: w.wanshang, pinyin: wǎnshang}
+      - {text: 学习, ref: w.xuexi, pinyin: xuéxí}
+      - {text: 。}
+    translation: {es: De día trabajo y por la noche estudio., en: I work during the day and study at night.}
+    source: {origin: inbox, batch: 024-2026-12-11-lo-basico-por-temas, file: nota-2026-12-11-lo-basico-por-temas.md, date: '2026-12-11'}
+  - id: s.jinwan-ni-you-kong-ma
+    use: say
+    kind: formula
+    segments:
+      - {text: 今晚, ref: e.jinwan, pinyin: jīnwǎn}
+      - {text: 你, ref: w.ni, pinyin: nǐ}
+      - {text: 有空, ref: e.youkong, pinyin: yǒu kòng}
+      - {text: 吗, ref: w.ma, pinyin: ma}
+      - {text: ？}
+    translation: {es: '¿Tienes tiempo esta noche?', en: 'Are you free tonight?'}
+    source: {origin: inbox, batch: 024-2026-12-11-lo-basico-por-temas, file: nota-2026-12-11-lo-basico-por-temas.md, date: '2026-12-11'}
+  - id: s.wo-tiantian-he-kafei
+    use: say
+    kind: example
+    useful: true
+    useful_reason: se dice tal cual al hablar de costumbres
+    segments:
+      - {text: 我, ref: w.wo, pinyin: wǒ}
+      - {text: 天天, ref: w.tiantian, pinyin: tiāntiān}
+      - {text: 喝, ref: w.he.drink, pinyin: hē}
+      - {text: 咖啡, ref: w.kafei, pinyin: kāfēi}
+      - {text: 。}
+    translation: {es: Tomo café todos los días., en: I drink coffee every day.}
+    source: {origin: inbox, batch: 024-2026-12-11-lo-basico-por-temas, file: nota-2026-12-11-lo-basico-por-temas.md, date: '2026-12-11'}

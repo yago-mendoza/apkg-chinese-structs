@@ -24,6 +24,10 @@
 - ✅🃏 碗 wǎn [wan˧˩˧] · cuenco, bol (clasificador: 一碗) · _clasificador_ · 一碗面条 «un cuenco de fideos», 一碗米饭 «un bol de arroz». 碗 es el recipiente de la comida; para platos servidos, 份. · 石 «piedra» a un lado y, al otro, una curva bajo techo: un cuenco hondo y curvo.
 - ✅🃏 盘 pán [pʰan˧˥] · plato de (clasificador: 一盘饺子) · _clasificador_ · Abajo, 皿, un recipiente; encima, 舟, una barca: un plato llano y ancho como una barca. · 杯, 碗 y 盘 cuentan lo que cabe dentro: 一盘饺子 «un plato de jiaozi». 个 cuenta piezas: 一个饺子.
 - ✅🃏 倒 dào [tɑʊ˥˩] · echar, servir (un líquido) · _verbo_ · Una persona 亻 junto a 到 «llegar»: llega con la jarra y te echa el agua. · Suena igual que 到 «llegar»: 给我倒点水 «échame un poco de agua» frente a 我到了 «ya he llegado».
+- ✅🃏 点菜 diǎn cài [tjɛn˧˩˧ tsʰaɪ˥˩] · pedir (la comida) · _expresión_ · Palabra a palabra: 点 «señalar, elegir» + 菜 «plato»: pedir. 我们可以点菜了吗？ «¿podemos pedir ya?». · Señalar 点 el plato 菜 en la carta: pedir.
+- ✅🃏 味道 wèidao [weɪ˥˩ tɑʊ] · sabor · _sustantivo_ · 味道怎么样？ «¿qué tal sabe?», 味道很好 «está muy rico». · La boca 口 de 味 que prueba: el sabor.
+- ✅🃏 甜 tián [tʰjɛn˧˥] · dulce · _adjetivo_ · 太甜了 «está demasiado dulce». Los otros sabores: 咸 «salado», 酸 «ácido», 苦 «amargo», 辣 «picante». · La lengua 舌 junto a lo dulce 甘: lo que sabe dulce.
+- ✅🃏 尝 cháng [ʈʂʰɑŋ˧˥] · probar (comida) · _verbo_ · Doblado y con gusto: 你尝尝 «pruébalo». Para probar otras cosas, 试. · Cháng sube, como quien prueba con curiosidad.
 
 ## 分 fēn y 份 fèn
 
@@ -136,3 +140,7 @@ Suenan igual, dào: 到 «llegar» lleva 至 a la izquierda; 倒 «echar», una 
 - ✅🃏 请给我一杯水。 · qǐng gěi wǒ yì bēi shuǐ · Deme un vaso de agua, por favor.
 - ✅🃏 这个菜有猪肉的吗？ · zhè ge cài yǒu zhūròu de ma · ¿Este plato lo hay con cerdo?
 - ✅🃏 这里的菜太好吃了！ · zhèlǐ de cài tài hǎochī le · ¡La comida de aquí está buenísima!
+- ✅🃏 我们可以点菜了吗？ · wǒmen kěyǐ diǎn cài le ma · ¿Podemos pedir ya?
+- ✅🃏 味道怎么样？ · wèidao zěnmeyàng · ¿Qué tal sabe?
+- ✅🃏 这个太甜了。 · zhè ge tài tián le · Esto está demasiado dulce.
+- ✅🃏 你尝尝！ · nǐ cháng chang · ¡Pruébalo!

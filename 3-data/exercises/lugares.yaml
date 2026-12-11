@@ -2343,3 +2343,39 @@ exercises:
     prompt: {text: 'Dilo en chino, en voz alta: «Vamos en taxi.»'}
     answer: {meaning: Vamos en taxi.}
     comments: []
+  - id: x.charsound.tu
+    added: 2026-12-11
+    lang: es
+    type: charsound
+    targets: [w.ditu, w.tushuguan]
+    skills: [reading, pinyin, tones]
+    prompt: {text: '¿Cómo suena este hanzi? Escribe la sílaba con su tono.', hanzi: 图}
+    answer: {typed: tu2, hanzi: 图, pinyin: tú, meaning: 'Sale en 地图 dìtú «mapa», 图书馆 túshūguǎn «biblioteca».'}
+    comments: []
+  - id: x.charsound.cheng
+    added: 2026-12-11
+    lang: es
+    type: charsound
+    targets: [w.changcheng, w.chengshi]
+    skills: [reading, pinyin, tones]
+    prompt: {text: '¿Cómo suena este hanzi? Escribe la sílaba con su tono.', hanzi: 城}
+    answer: {typed: cheng2, hanzi: 城, pinyin: chéng, meaning: 'Sale en 长城 Chángchéng «la Gran Muralla», 城市 chéngshì «ciudad».'}
+    comments: []
+  - id: x.charsound.shi-8
+    added: 2026-12-11
+    lang: es
+    type: charsound
+    targets: [w.chaoshi, w.chengshi]
+    skills: [reading, pinyin, tones]
+    prompt: {text: '¿Cómo suena este hanzi? Escribe la sílaba con su tono.', hanzi: 市}
+    answer: {typed: shi4, hanzi: 市, pinyin: shì, meaning: 'Sale en 超市 chāoshì «supermercado», 城市 chéngshì «ciudad».'}
+    comments: []
+  - id: x.charsound.tie
+    added: 2026-12-11
+    lang: es
+    type: charsound
+    targets: [w.ditie, w.ditiezhan]
+    skills: [reading, pinyin, tones]
+    prompt: {text: '¿Cómo suena este hanzi? Escribe la sílaba con su tono.', hanzi: 铁}
+    answer: {typed: tie3, hanzi: 铁, pinyin: tiě, meaning: 'Sale en 地铁 dìtiě «metro», 地铁站 dìtiězhàn «estación de metro».'}
+    comments: []

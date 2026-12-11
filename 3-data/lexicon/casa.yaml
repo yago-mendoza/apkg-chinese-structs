@@ -588,3 +588,119 @@ entries:
       - {by: agent, date: '2026-12-11', kind: usage, private: false, text: '我要充电 «tengo que cargar el móvil». Sin batería: 手机没电了.'}
       - {by: agent, date: '2026-12-11', kind: mnemonic, private: false, aim: meaning, text: 'Llenar 充 de electricidad 电: el
           móvil enchufado.'}
+  - id: w.chumen
+    use: say
+    role: content
+    kind: word
+    hanzi: 出门
+    pinyin: chūmén
+    meaning: {es: salir (de casa), en: to go out}
+    source: {origin: inbox, batch: 024-2026-12-11-lo-basico-por-temas, file: nota-2026-12-11-lo-basico-por-temas.md, date: '2026-12-11'}
+    comments:
+      - {by: agent, date: '2026-12-11', kind: usage, private: false, text: 'Es salir de casa para hacer algo: 我现在出门 «salgo ahora».
+          Para salir de un sitio cualquiera, 出去.'}
+      - {by: agent, date: '2026-12-11', kind: mnemonic, private: false, aim: meaning, text: 'Salir 出 por la puerta 门: ya estás
+          fuera.'}
+  - id: e.xiyifu
+    use: say
+    role: content
+    kind: expression
+    hanzi: 洗衣服
+    pinyin: xǐ yīfu
+    accept_pinyin_mismatch: '服 es átono en 衣服: yīfu'
+    level: 1
+    level_reason: no está en la lista; 洗 y 衣服 son HSK 1
+    meaning: {es: 'lavar la ropa, poner la lavadora', en: to do the laundry}
+    source: {origin: inbox, batch: 024-2026-12-11-lo-basico-por-temas, file: nota-2026-12-11-lo-basico-por-temas.md, date: '2026-12-11'}
+    comments:
+      - {by: agent, date: '2026-12-11', kind: linguistic, private: false, text: 'Palabra a palabra: 洗 «lavar» + 衣服 «ropa». Igual
+          se forman 洗手 «lavarse las manos» y 洗澡 «ducharse».'}
+      - {by: agent, date: '2026-12-11', kind: mnemonic, private: false, aim: meaning, text: 'Lavar 洗 la ropa 衣服: el agua 氵 de
+          洗 ya lo dice.'}
+  - id: w.shuaya
+    use: say
+    role: content
+    kind: word
+    hanzi: 刷牙
+    pinyin: shuāyá
+    meaning: {es: lavarse los dientes, en: to brush your teeth}
+    source: {origin: inbox, batch: 024-2026-12-11-lo-basico-por-temas, file: nota-2026-12-11-lo-basico-por-temas.md, date: '2026-12-11'}
+    comments:
+      - {by: agent, date: '2026-12-11', kind: linguistic, private: false, text: 'Palabra a palabra: 刷 «cepillar» + 牙 «diente».
+          Va con la rutina: 起床, 刷牙, 洗澡.'}
+      - {by: agent, date: '2026-12-11', kind: mnemonic, private: false, aim: shape, text: '刷 lleva el cuchillo 刂 que raspa;
+          牙 es el colmillo: cepillar los dientes.'}
+  - id: w.xing.wake
+    use: say
+    role: content
+    kind: word
+    hanzi: 醒
+    pinyin: xǐng
+    alike_seen: [w.xing.ok, w.xing, w.xing.star]
+    meaning: {es: despertarse, en: to wake up}
+    source: {origin: inbox, batch: 024-2026-12-11-lo-basico-por-temas, file: nota-2026-12-11-lo-basico-por-temas.md, date: '2026-12-11'}
+    comments:
+      - {by: agent, date: '2026-12-11', kind: usage, private: false, text: '醒 es abrir los ojos; 起床, salir de la cama. 你醒了吗？
+          «¿estás despierto?».'}
+      - {by: agent, date: '2026-12-11', kind: mnemonic, private: false, aim: shape, text: 'El 酉 de la izquierda es una jarra
+          de vino: despertarse cuando se pasa la borrachera. Xǐng baja y sube, como los ojos que se abren.'}
+  - id: w.yaoshi
+    use: say
+    role: content
+    kind: word
+    hanzi: 钥匙
+    pinyin: yàoshi
+    use_reason: 'las llaves se buscan y se olvidan cada día: 我的钥匙呢？'
+    meaning: {es: llave, en: key}
+    source: {origin: inbox, batch: 024-2026-12-11-lo-basico-por-temas, file: nota-2026-12-11-lo-basico-por-temas.md, date: '2026-12-11'}
+    comments:
+      - {by: agent, date: '2026-12-11', kind: usage, private: false, text: '我的钥匙呢？ «¿y mis llaves?», 我忘带钥匙了 «me he dejado las
+          llaves».'}
+      - {by: agent, date: '2026-12-11', kind: mnemonic, private: false, aim: shape, text: 'El metal 钅 que abre: la llave.'}
+  - id: w.deng.lamp
+    use: say
+    role: content
+    kind: word
+    hanzi: 灯
+    pinyin: dēng
+    alike_seen: [w.deng]
+    meaning: {es: 'luz, lámpara', en: 'light, lamp'}
+    source: {origin: inbox, batch: 024-2026-12-11-lo-basico-por-temas, file: nota-2026-12-11-lo-basico-por-temas.md, date: '2026-12-11'}
+    comments:
+      - {by: agent, date: '2026-12-11', kind: usage, private: false, text: '开灯 «encender la luz», 关灯 «apagarla».'}
+      - {by: agent, date: '2026-12-11', kind: mnemonic, private: false, aim: shape, text: 'El fuego 火 que alumbra: la lámpara.'}
+  - id: w.loushang
+    use: say
+    role: content
+    kind: word
+    hanzi: 楼上
+    pinyin: lóushàng
+    meaning: {es: 'arriba, el piso de arriba', en: upstairs}
+    source: {origin: inbox, batch: 024-2026-12-11-lo-basico-por-temas, file: nota-2026-12-11-lo-basico-por-temas.md, date: '2026-12-11'}
+    comments:
+      - {by: agent, date: '2026-12-11', kind: usage, private: false, text: '楼上 y 楼下 son el piso de arriba y el de abajo: 他住在楼上
+          «vive arriba».'}
+      - {by: agent, date: '2026-12-11', kind: mnemonic, private: false, aim: meaning, text: 'Encima 上 del edificio 楼: arriba.'}
+  - id: w.louxia
+    use: say
+    role: content
+    kind: word
+    hanzi: 楼下
+    pinyin: lóuxià
+    meaning: {es: 'abajo, el piso de abajo', en: downstairs}
+    source: {origin: inbox, batch: 024-2026-12-11-lo-basico-por-temas, file: nota-2026-12-11-lo-basico-por-temas.md, date: '2026-12-11'}
+    comments:
+      - {by: agent, date: '2026-12-11', kind: usage, private: false, text: '我在楼下等你 «te espero abajo», en la puerta del edificio.'}
+      - {by: agent, date: '2026-12-11', kind: mnemonic, private: false, aim: meaning, text: 'Debajo 下 del edificio 楼: abajo.'}
+  - id: w.zang
+    use: say
+    role: content
+    kind: word
+    hanzi: 脏
+    pinyin: zāng
+    meaning: {es: sucio, en: dirty}
+    source: {origin: inbox, batch: 024-2026-12-11-lo-basico-por-temas, file: nota-2026-12-11-lo-basico-por-temas.md, date: '2026-12-11'}
+    comments:
+      - {by: agent, date: '2026-12-11', kind: usage, private: false, text: '太脏了 «qué sucio». Lo contrario, 干净 «limpio».'}
+      - {by: agent, date: '2026-12-11', kind: mnemonic, private: false, aim: shape, text: 'El 月 de la izquierda es carne: lo
+          que se pone sucio enseguida.'}

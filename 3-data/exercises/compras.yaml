@@ -2855,3 +2855,224 @@ exercises:
     prompt: {text: 'Dilo en chino, en voz alta: «¿Puedo pagar en efectivo?»'}
     answer: {meaning: '¿Puedo pagar en efectivo?'}
     comments: []
+  - id: x.dictation.dazhe
+    added: 2026-12-11
+    lang: es
+    type: listen
+    targets: [w.dazhe]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: da3 zhe2, hanzi: 打折, pinyin: dǎzhé, meaning: 'hacer descuento, estar rebajado'}
+    comments: []
+  - id: x.produce.dazhe
+    added: 2026-12-11
+    lang: es
+    type: produce
+    targets: [w.dazhe]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «hacer descuento, estar rebajado»? Escribe el pinyin.'}
+    answer: {typed: da3 zhe2, hanzi: 打折, pinyin: dǎzhé, meaning: 'hacer descuento, estar rebajado'}
+    comments: []
+  - id: x.read.dazhe
+    added: 2026-12-11
+    lang: es
+    type: read
+    targets: [w.dazhe]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 打折}
+    answer: {hanzi: 打折, pinyin: dǎzhé, meaning: 'hacer descuento, estar rebajado'}
+    comments: []
+  - id: x.dictation.daizi
+    added: 2026-12-11
+    lang: es
+    type: listen
+    targets: [w.daizi]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: dai4 zi5, hanzi: 袋子, pinyin: dàizi, meaning: bolsa}
+    comments: []
+  - id: x.produce.daizi
+    added: 2026-12-11
+    lang: es
+    type: produce
+    targets: [w.daizi]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «bolsa»? Escribe el pinyin.'}
+    answer: {typed: dai4 zi5, hanzi: 袋子, pinyin: dàizi, meaning: bolsa}
+    comments: []
+  - id: x.read.daizi
+    added: 2026-12-11
+    lang: es
+    type: read
+    targets: [w.daizi]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 袋子}
+    answer: {hanzi: 袋子, pinyin: dàizi, meaning: bolsa}
+    comments: []
+  - id: x.tones.daizi
+    added: 2026-12-11
+    lang: es
+    type: tones
+    targets: [w.daizi]
+    skills: [tones, pinyin]
+    refs: [p.neutral-tone]
+    prompt: {text: 'Escribe el tono de cada sílaba (1–4, 5 = neutro).', hanzi: 袋子, pinyin: dai zi}
+    answer: {typed: '45', hanzi: 袋子, pinyin: dàizi, meaning: bolsa}
+    comments: []
+  - id: x.dictation.kuaidi
+    added: 2026-12-11
+    lang: es
+    type: listen
+    targets: [w.kuaidi]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: kuai4 di4, hanzi: 快递, pinyin: kuàidì, meaning: 'paquete, mensajería'}
+    comments: []
+  - id: x.produce.kuaidi
+    added: 2026-12-11
+    lang: es
+    type: produce
+    targets: [w.kuaidi]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «paquete, mensajería»? Escribe el pinyin.'}
+    answer: {typed: kuai4 di4, hanzi: 快递, pinyin: kuàidì, meaning: 'paquete, mensajería'}
+    comments: []
+  - id: x.read.kuaidi
+    added: 2026-12-11
+    lang: es
+    type: read
+    targets: [w.kuaidi]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 快递}
+    answer: {hanzi: 快递, pinyin: kuàidì, meaning: 'paquete, mensajería'}
+    comments: []
+  - id: x.dictation.kuzi
+    added: 2026-12-11
+    lang: es
+    type: listen
+    targets: [w.kuzi]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: ku4 zi5, hanzi: 裤子, pinyin: kùzi, meaning: pantalones}
+    comments: []
+  - id: x.produce.kuzi
+    added: 2026-12-11
+    lang: es
+    type: produce
+    targets: [w.kuzi]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «pantalones»? Escribe el pinyin.'}
+    answer: {typed: ku4 zi5, hanzi: 裤子, pinyin: kùzi, meaning: pantalones}
+    comments: []
+  - id: x.read.kuzi
+    added: 2026-12-11
+    lang: es
+    type: read
+    targets: [w.kuzi]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 裤子}
+    answer: {hanzi: 裤子, pinyin: kùzi, meaning: pantalones}
+    comments: []
+  - id: x.tones.kuzi
+    added: 2026-12-11
+    lang: es
+    type: tones
+    targets: [w.kuzi]
+    skills: [tones, pinyin]
+    refs: [p.neutral-tone]
+    prompt: {text: 'Escribe el tono de cada sílaba (1–4, 5 = neutro).', hanzi: 裤子, pinyin: ku zi}
+    answer: {typed: '45', hanzi: 裤子, pinyin: kùzi, meaning: pantalones}
+    comments: []
+  - id: x.dictation.waitao
+    added: 2026-12-11
+    lang: es
+    type: listen
+    targets: [w.waitao]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: wai4 tao4, hanzi: 外套, pinyin: wàitào, meaning: 'abrigo, chaqueta'}
+    comments: []
+  - id: x.produce.waitao
+    added: 2026-12-11
+    lang: es
+    type: produce
+    targets: [w.waitao]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «abrigo, chaqueta»? Escribe el pinyin.'}
+    answer: {typed: wai4 tao4, hanzi: 外套, pinyin: wàitào, meaning: 'abrigo, chaqueta'}
+    comments: []
+  - id: x.read.waitao
+    added: 2026-12-11
+    lang: es
+    type: read
+    targets: [w.waitao]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 外套}
+    answer: {hanzi: 外套, pinyin: wàitào, meaning: 'abrigo, chaqueta'}
+    comments: []
+  - id: x.produce.xianzai-dazhe-ma
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.xianzai-dazhe-ma
+    targets: [s.xianzai-dazhe-ma]
+    context: [w.xianzai, w.dazhe, w.ma]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «¿Ahora hay rebajas?»'}
+    answer: {meaning: '¿Ahora hay rebajas?'}
+    comments: []
+  - id: x.listen.yao-daizi-ma
+    added: 2026-12-11
+    lang: es
+    type: listen
+    sentence: s.yao-daizi-ma
+    targets: [s.yao-daizi-ma]
+    context: [w.yao, w.daizi, w.ma]
+    skills: [listening, comprehension]
+    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
+    answer: {meaning: '¿Quiere bolsa?'}
+    comments: []
+  - id: x.produce.bu-yao-daizi-xiexie
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.bu-yao-daizi-xiexie
+    targets: [s.bu-yao-daizi-xiexie]
+    context: [w.bu, w.yao, w.daizi, e.xiexie]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Sin bolsa, gracias.»'}
+    answer: {meaning: 'Sin bolsa, gracias.'}
+    comments: []
+  - id: x.produce.wo-de-kuaidi-dao-le
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.wo-de-kuaidi-dao-le
+    targets: [s.wo-de-kuaidi-dao-le]
+    context: [w.wo, w.de, w.kuaidi, w.dao.reach, w.le]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Ha llegado mi paquete.»'}
+    answer: {meaning: Ha llegado mi paquete.}
+    comments: []
+  - id: x.produce.kuzi-tai-chang-le
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.kuzi-tai-chang-le
+    targets: [s.kuzi-tai-chang-le]
+    context: [w.kuzi, w.tai, w.chang, w.le]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Los pantalones me quedan largos.»'}
+    answer: {meaning: Los pantalones me quedan largos.}
+    comments: []
+  - id: x.produce.waimian-leng-chuan-waitao-ba
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.waimian-leng-chuan-waitao-ba
+    targets: [s.waimian-leng-chuan-waitao-ba]
+    context: [w.waimian, w.leng, w.chuan.wear, w.waitao, w.ba.particle]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Fuera hace frío, ponte el abrigo.»'}
+    answer: {meaning: 'Fuera hace frío, ponte el abrigo.'}
+    comments: []
