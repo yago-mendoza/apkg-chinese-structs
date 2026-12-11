@@ -1,0 +1,45 @@
+{
+ "about": "Cuánto sirve cada cosa en la conversación de todos los días, de 0 a 1: una de las señales del orden de las nuevas (`everyday-first`, docs/design.md, «Anki»). Cuenta el tema en que vive (`themes`) y, por encima, la función que cumple al hablar (`functions`): una fórmula que se dice tal cual, una expresión hecha, una palabra de pregunta o un pronombre sirven en cualquier charla. Lo que se va a decir sirve más que lo que solo se oye o se lee (`uses`, que multiplica). Un tema que no está aquí vale `default`. Cuánto pesa esta señal frente a las otras, en settings/pipeline.json (`order-weight-everyday`).",
+ "default": 0.5,
+ "themes": {
+  "saludos": 1.0,
+  "cortesia": 1.0,
+  "entender": 1.0,
+  "personas": 1.0,
+  "estados": 1.0,
+  "verbos": 1.0,
+  "presentarse": 0.9,
+  "comida": 0.9,
+  "restaurante": 0.9,
+  "compras": 0.9,
+  "tiempo": 0.9,
+  "numeros": 0.9,
+  "frecuencia": 0.8,
+  "lugares": 0.8,
+  "orientarse": 0.8,
+  "conectores": 0.8,
+  "estructuras": 0.8,
+  "familia": 0.7,
+  "describir": 0.7,
+  "clima": 0.7,
+  "casa": 0.7,
+  "cosas": 0.6,
+  "ocio": 0.6,
+  "sonidos": 0.6,
+  "trabajo": 0.5,
+  "colores": 0.5,
+  "animales": 0.3,
+  "escritura": 0.2
+ },
+ "uses": {
+  "say": 1.0,
+  "hear": 0.85,
+  "read": 0.7
+ },
+ "functions": {
+  "formula": 1.0,
+  "expression": 0.9,
+  "interrogativo": 1.0,
+  "pronombre": 1.0
+ }
+}
