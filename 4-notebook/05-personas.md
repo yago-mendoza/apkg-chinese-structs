@@ -62,6 +62,7 @@
 - ✅🃏 男士 nánshì [nan˧˥ ʂɨ˥˩] · caballero (formal) · _sustantivo_ · Pareja de 女士: un hombre 男 con trato de 士. En los aseos: 男士 y 女士.
 - ✅🃏 看医生 kàn yīshēng [kʰan˥˩ i˥ ʂɤŋ˥] · ir al médico · _expresión_ · Palabra a palabra: 看 «ver» + 医生 «médico». 我得去看医生 «tengo que ir al médico»; 我得去医院 dice el sitio, el hospital. · Vas a que el médico te vea, y lo dices al revés: tú «ves» al médico.
 - ✅🃏 好朋友 hǎo péngyou [xɑʊ˧˩˧ pʰɤŋ˧˥ joʊ] · buen amigo, amigo íntimo · _expresión_ · Palabra a palabra: 好 «bueno» + 朋友 «amigo», sin 的. 最好的朋友 «el mejor amigo» sí lo lleva: 最好 ya es una descripción entera. · En clase, 最好的朋友 con ilusión en el 最: zuì sube la voz, como el que presume de su mejor amigo.
+- ✅🃏 热情 rèqíng [ʐɤ˥˩ tɕʰiŋ˧˥] · cálido, acogedor, entusiasta · _adjetivo_ · De la gente que te recibe con ganas: 这里的人很热情. Con 热 «calor» y 情 «sentimiento». · Sentimientos 情 con calor 热: gente cálida.
 
 ## 都 dōu y 大家 dàjiā: «todos»
 

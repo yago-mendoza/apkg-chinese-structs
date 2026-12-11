@@ -745,3 +745,155 @@ exercises:
     prompt: {text: 'Dilo en chino, en voz alta: «¡Qué frío!»'}
     answer: {meaning: ¡Qué frío!}
     comments: []
+  - id: x.dictation.chuntian
+    added: 2026-12-11
+    lang: es
+    type: listen
+    targets: [w.chuntian]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: chun1 tian1, hanzi: 春天, pinyin: chūntiān, meaning: primavera}
+    comments: []
+  - id: x.produce.chuntian
+    added: 2026-12-11
+    lang: es
+    type: produce
+    targets: [w.chuntian]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «primavera»? Escribe el pinyin.'}
+    answer: {typed: chun1 tian1, hanzi: 春天, pinyin: chūntiān, meaning: primavera}
+    comments: []
+  - id: x.read.chuntian
+    added: 2026-12-11
+    lang: es
+    type: read
+    targets: [w.chuntian]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 春天}
+    answer: {hanzi: 春天, pinyin: chūntiān, meaning: primavera}
+    comments: []
+  - id: x.dictation.xiatian
+    added: 2026-12-11
+    lang: es
+    type: listen
+    targets: [w.xiatian]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: xia4 tian1, hanzi: 夏天, pinyin: xiàtiān, meaning: verano}
+    comments: []
+  - id: x.produce.xiatian
+    added: 2026-12-11
+    lang: es
+    type: produce
+    targets: [w.xiatian]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «verano»? Escribe el pinyin.'}
+    answer: {typed: xia4 tian1, hanzi: 夏天, pinyin: xiàtiān, meaning: verano}
+    comments: []
+  - id: x.read.xiatian
+    added: 2026-12-11
+    lang: es
+    type: read
+    targets: [w.xiatian]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 夏天}
+    answer: {hanzi: 夏天, pinyin: xiàtiān, meaning: verano}
+    comments: []
+  - id: x.dictation.qiutian
+    added: 2026-12-11
+    lang: es
+    type: listen
+    targets: [w.qiutian]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: qiu1 tian1, hanzi: 秋天, pinyin: qiūtiān, meaning: otoño}
+    comments: []
+  - id: x.produce.qiutian
+    added: 2026-12-11
+    lang: es
+    type: produce
+    targets: [w.qiutian]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «otoño»? Escribe el pinyin.'}
+    answer: {typed: qiu1 tian1, hanzi: 秋天, pinyin: qiūtiān, meaning: otoño}
+    comments: []
+  - id: x.read.qiutian
+    added: 2026-12-11
+    lang: es
+    type: read
+    targets: [w.qiutian]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 秋天}
+    answer: {hanzi: 秋天, pinyin: qiūtiān, meaning: otoño}
+    comments: []
+  - id: x.dictation.dongtian
+    added: 2026-12-11
+    lang: es
+    type: listen
+    targets: [w.dongtian]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: dong1 tian1, hanzi: 冬天, pinyin: dōngtiān, meaning: invierno}
+    comments: []
+  - id: x.produce.dongtian
+    added: 2026-12-11
+    lang: es
+    type: produce
+    targets: [w.dongtian]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «invierno»? Escribe el pinyin.'}
+    answer: {typed: dong1 tian1, hanzi: 冬天, pinyin: dōngtiān, meaning: invierno}
+    comments: []
+  - id: x.read.dongtian
+    added: 2026-12-11
+    lang: es
+    type: read
+    targets: [w.dongtian]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 冬天}
+    answer: {hanzi: 冬天, pinyin: dōngtiān, meaning: invierno}
+    comments: []
+  - id: x.produce.wo-zui-xihuan-qiutian
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.wo-zui-xihuan-qiutian
+    targets: [s.wo-zui-xihuan-qiutian]
+    context: [w.wo, w.zui, w.xihuan, w.qiutian]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Lo que más me gusta es el otoño.»'}
+    answer: {meaning: Lo que más me gusta es el otoño.}
+    comments: []
+  - id: x.produce.madeli-de-xiatian-hen-re
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.madeli-de-xiatian-hen-re
+    targets: [s.madeli-de-xiatian-hen-re]
+    context: [w.madeli, w.de, w.xiatian, w.hen, w.re]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «En Madrid el verano es muy caluroso.»'}
+    answer: {meaning: En Madrid el verano es muy caluroso.}
+    comments: []
+  - id: x.produce.beijing-de-dongtian-hen-leng
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.beijing-de-dongtian-hen-leng
+    targets: [s.beijing-de-dongtian-hen-leng]
+    context: [w.beijing, w.de, w.dongtian, w.hen, w.leng]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «En Pekín el invierno es muy frío.»'}
+    answer: {meaning: En Pekín el invierno es muy frío.}
+    comments: []
+  - id: x.produce.chuntian-lai-le
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.chuntian-lai-le
+    targets: [s.chuntian-lai-le]
+    context: [w.chuntian, w.lai, w.le]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «¡Ya llegó la primavera!»'}
+    answer: {meaning: ¡Ya llegó la primavera!}
+    comments: []

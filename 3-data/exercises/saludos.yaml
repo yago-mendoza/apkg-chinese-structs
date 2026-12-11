@@ -2761,3 +2761,63 @@ exercises:
         bien!}
     answer: {hanzi: 谢谢，还得学呢。, pinyin: xièxie hái děi xué ne, meaning: Gracias; aún me queda mucho por aprender.}
     comments: []
+  - id: x.dictation.suibian
+    added: 2026-12-11
+    lang: es
+    type: listen
+    targets: [w.suibian]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: sui2 bian4, hanzi: 随便, pinyin: suíbiàn, meaning: 'como quieras, lo que sea; sin cumplidos'}
+    comments: []
+  - id: x.produce.suibian
+    added: 2026-12-11
+    lang: es
+    type: produce
+    targets: [w.suibian]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «como quieras, lo que sea; sin cumplidos»? Escribe el pinyin.'}
+    answer: {typed: sui2 bian4, hanzi: 随便, pinyin: suíbiàn, meaning: 'como quieras, lo que sea; sin cumplidos'}
+    comments: []
+  - id: x.read.suibian
+    added: 2026-12-11
+    lang: es
+    type: read
+    targets: [w.suibian]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 随便}
+    answer: {hanzi: 随便, pinyin: suíbiàn, meaning: 'como quieras, lo que sea; sin cumplidos'}
+    comments: []
+  - id: x.produce.qing-jin
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.qing-jin
+    targets: [s.qing-jin]
+    context: [w.qing, w.jin]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «¡Pasa, pasa!»'}
+    answer: {meaning: '¡Pasa, pasa!'}
+    comments: []
+  - id: x.produce.suibian-zuo
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.suibian-zuo
+    targets: [s.suibian-zuo]
+    context: [w.suibian, w.zuo.sit]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «¡Siéntate donde quieras!»'}
+    answer: {meaning: ¡Siéntate donde quieras!}
+    comments: []
+  - id: x.produce.daole-gaosu-wo
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.daole-gaosu-wo
+    targets: [s.daole-gaosu-wo]
+    context: [w.dao.reach, w.le, w.gaosu, w.wo]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Avísame cuando llegues.»'}
+    answer: {meaning: Avísame cuando llegues.}
+    comments: []

@@ -4111,3 +4111,62 @@ exercises:
     prompt: {text: 'Dilo en chino, en voz alta: «Gracias; aún me queda mucho por aprender.»'}
     answer: {meaning: Gracias; aún me queda mucho por aprender.}
     comments: []
+  - id: x.produce.he-dian-shenme
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.he-dian-shenme
+    targets: [s.he-dian-shenme]
+    context: [w.he.drink, w.dian.bit, w.shenme]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «¿Qué te pongo de beber?»'}
+    answer: {meaning: '¿Qué te pongo de beber?'}
+    comments: []
+  - id: x.dictation.keqi
+    added: 2026-12-11
+    lang: es
+    type: listen
+    targets: [w.keqi]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: ke4 qi5, hanzi: 客气, pinyin: kèqi, meaning: 'cumplido, ceremonia; educado'}
+    comments: []
+  - id: x.produce.keqi
+    added: 2026-12-11
+    lang: es
+    type: produce
+    targets: [w.keqi]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «cumplido, ceremonia; educado»? Escribe el pinyin.'}
+    answer: {typed: ke4 qi5, hanzi: 客气, pinyin: kèqi, meaning: 'cumplido, ceremonia; educado'}
+    comments: []
+  - id: x.read.keqi
+    added: 2026-12-11
+    lang: es
+    type: read
+    targets: [w.keqi]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 客气}
+    answer: {hanzi: 客气, pinyin: kèqi, meaning: 'cumplido, ceremonia; educado'}
+    comments: []
+  - id: x.tones.keqi
+    added: 2026-12-11
+    lang: es
+    type: tones
+    targets: [w.keqi]
+    skills: [tones, pinyin]
+    refs: [p.neutral-tone]
+    prompt: {text: 'Escribe el tono de cada sílaba (1–4, 5 = neutro).', hanzi: 客气, pinyin: ke qi}
+    answer: {typed: '45', hanzi: 客气, pinyin: kèqi, meaning: 'cumplido, ceremonia; educado'}
+    comments: []
+  - id: x.produce.bie-keqi
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.bie-keqi
+    targets: [s.bie-keqi]
+    context: [w.bie, w.keqi]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «¡Como en tu casa, no te cortes!»'}
+    answer: {meaning: '¡Como en tu casa, no te cortes!'}
+    comments: []

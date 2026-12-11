@@ -63,6 +63,7 @@
 - ✅🃏 哎呀 āiyā [aɪ˥ ja˥] · ¡ay!, ¡vaya! (sorpresa o fastidio) · _expresión_ · Dos bocas 口 que se quejan: āi alto, yā alto. ¡Ay, ay! · Palabra a palabra: 哎 «¡ay!» + 呀, la misma exclamación alargada; 呀 lleva 牙 (yá), que le da el sonido. · 哎呀 vale para casi todo lo que se suelta en voz alta: fastidio, 哎呀，我忘了！; quitar hierro, 哎呀，别担心！; queja, 哎呀，好贵啊！ «¡qué caro!».
 - ✅🃏 收到 shōudào [ʂoʊ˥ tɑʊ˥˩] · recibir (que algo te llegue) · _verbo_ · 收 «recoger» + 到 «llegar»: lo recoges y te llega. 到 detrás dice que se consiguió, como en 找到 «encontrar» y 看到 «ver». · 收到！ es el «recibido» de los mensajes: alto y plano, luego cae, como un visto. · 收到 vale para todo lo que te llega: un mensaje, un documento, unas instrucciones, una transferencia, un paquete. Para una explicación que has entendido, mejor 明白了 «entendido».
 - ✅🃏 不行 bù xíng [pu˥˩ ɕiŋ˧˥] · no vale, no puede ser; no funciona · _expresión_ · Palabra a palabra: 不 «no» + 行 «sirve»: «no sirve, no vale». Rechaza (今天不行 «hoy no puedo»), dice que algo no funciona (这个不行) y, con 了, que uno ya no puede más: 我不行了. · Solo, 不行 suena tajante. Con un motivo detrás (今天不行，明天吧) o rebajado a 不太行 «no va muy bien», se suaviza. · 行 es «ir», y lo que no va, 不行, «no va»: el pulgar que se da la vuelta y apunta abajo.
+- ✅🃏 客气 kèqi [kʰɤ˥˩ tɕʰi] · cumplido, ceremonia; educado · _adjetivo_ · 💡 Primero lo que comparten: 不客气 y 别客气 rechazan el cumplido. El matiz: 不客气 contesta a un gracias, «de nada»; 别客气 invita a no cortarse, «como en tu casa». · El aire 气 del invitado 客: tanta ceremonia.
 
 ## Formas de decir que sí
 
@@ -254,3 +255,5 @@ Los cuatro parten de la misma idea, 行 «sirve, vale»: hablan de si algo funci
 - ✅🃏 你真行！ · nǐ zhēn xíng · ¡Qué crack eres!
 - ✅🃏 都可以。 · dōu kěyǐ · Cualquiera me vale.
 - ✅🃏 谢谢，还得学呢。 · xièxie hái děi xué ne · Gracias; aún me queda mucho por aprender.
+- ✅🃏 别客气！ · bié kèqi · ¡Como en tu casa, no te cortes!
+- ✅🃏 喝点什么？ · hē diǎn shénme · ¿Qué te pongo de beber?

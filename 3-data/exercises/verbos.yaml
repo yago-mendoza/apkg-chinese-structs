@@ -1,0 +1,1731 @@
+# Ejercicios · Verbos de cada día. Esquema: 3-data/README.md
+
+exercises:
+  - id: x.nuance.yudao-pengdao
+    added: '2026-12-11'
+    lang: es
+    type: nuance
+    targets: [w.yudao, w.pengdao]
+    skills: [comprehension, discrimination]
+    prompt: {text: '我遇到了一个问题 y 我在超市碰到他了: ¿podrías cambiar el verbo en las dos?'}
+    answer: {short: 'Con personas, sí; con un problema, 遇到.', meaning: Los dos son toparse con algo sin buscarlo. Con personas
+        se cambian sin problema. Con problemas y situaciones se dice 遇到; 碰到 es más de hablar y de encuentros por casualidad.}
+    comments: []
+  - id: x.nuance.yiwei-juede
+    added: '2026-12-11'
+    lang: es
+    type: nuance
+    targets: [w.yiwei]
+    context: [w.juede]
+    skills: [comprehension, discrimination]
+    prompt: {text: '我以为他是老师 y 我觉得他是老师: ¿en cuál ya sabes que no lo es?'}
+    answer: {short: '我以为他是老师: creías que lo era, y no.', meaning: Las dos dicen lo que piensas. 以为 suele contar una idea que
+        resultó equivocada; 觉得 da tu opinión de ahora.}
+    comments: []
+  - id: x.dictation.tang.lie
+    added: 2026-12-11
+    lang: es
+    type: listen
+    targets: [w.tang.lie]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: tang3, hanzi: 躺, pinyin: tǎng, meaning: 'tumbarse, estar tumbado'}
+    comments: []
+  - id: x.produce.tang.lie
+    added: 2026-12-11
+    lang: es
+    type: produce
+    targets: [w.tang.lie]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «tumbarse, estar tumbado»? Escribe el pinyin.'}
+    answer: {typed: tang3, hanzi: 躺, pinyin: tǎng, meaning: 'tumbarse, estar tumbado'}
+    comments: []
+  - id: x.read.tang.lie
+    added: 2026-12-11
+    lang: es
+    type: read
+    targets: [w.tang.lie]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 躺}
+    answer: {hanzi: 躺, pinyin: tǎng, meaning: 'tumbarse, estar tumbado'}
+    comments: []
+  - id: x.dictation.jie.lend
+    added: 2026-12-11
+    lang: es
+    type: listen
+    targets: [w.jie.lend]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: jie4, hanzi: 借, pinyin: jiè, meaning: prestar; pedir prestado}
+    comments: []
+  - id: x.produce.jie.lend
+    added: 2026-12-11
+    lang: es
+    type: produce
+    targets: [w.jie.lend]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «prestar; pedir prestado»? Escribe el pinyin.'}
+    answer: {typed: jie4, hanzi: 借, pinyin: jiè, meaning: prestar; pedir prestado}
+    comments: []
+  - id: x.read.jie.lend
+    added: 2026-12-11
+    lang: es
+    type: read
+    targets: [w.jie.lend]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 借}
+    answer: {hanzi: 借, pinyin: jiè, meaning: prestar; pedir prestado}
+    comments: []
+  - id: x.dictation.jiang
+    added: 2026-12-11
+    lang: es
+    type: listen
+    targets: [w.jiang]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: jiang3, hanzi: 讲, pinyin: jiǎng, meaning: 'hablar, contar, explicar'}
+    comments: []
+  - id: x.produce.jiang
+    added: 2026-12-11
+    lang: es
+    type: produce
+    targets: [w.jiang]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «hablar, contar, explicar»? Escribe el pinyin.'}
+    answer: {typed: jiang3, hanzi: 讲, pinyin: jiǎng, meaning: 'hablar, contar, explicar'}
+    comments: []
+  - id: x.read.jiang
+    added: 2026-12-11
+    lang: es
+    type: read
+    targets: [w.jiang]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 讲}
+    answer: {hanzi: 讲, pinyin: jiǎng, meaning: 'hablar, contar, explicar'}
+    comments: []
+  - id: x.dictation.jieshu
+    added: 2026-12-11
+    lang: es
+    type: listen
+    targets: [w.jieshu]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: jie2 shu4, hanzi: 结束, pinyin: jiéshù, meaning: 'terminar, acabar (algo que dura)'}
+    comments: []
+  - id: x.produce.jieshu
+    added: 2026-12-11
+    lang: es
+    type: produce
+    targets: [w.jieshu]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «terminar, acabar (algo que dura)»? Escribe el pinyin.'}
+    answer: {typed: jie2 shu4, hanzi: 结束, pinyin: jiéshù, meaning: 'terminar, acabar (algo que dura)'}
+    comments: []
+  - id: x.read.jieshu
+    added: 2026-12-11
+    lang: es
+    type: read
+    targets: [w.jieshu]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 结束}
+    answer: {hanzi: 结束, pinyin: jiéshù, meaning: 'terminar, acabar (algo que dura)'}
+    comments: []
+  - id: x.dictation.ban.move
+    added: 2026-12-11
+    lang: es
+    type: listen
+    targets: [w.ban.move]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: ban1, hanzi: 搬, pinyin: bān, meaning: llevar (algo pesado); mudarse}
+    comments: []
+  - id: x.produce.ban.move
+    added: 2026-12-11
+    lang: es
+    type: produce
+    targets: [w.ban.move]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «llevar (algo pesado); mudarse»? Escribe el pinyin.'}
+    answer: {typed: ban1, hanzi: 搬, pinyin: bān, meaning: llevar (algo pesado); mudarse}
+    comments: []
+  - id: x.read.ban.move
+    added: 2026-12-11
+    lang: es
+    type: read
+    targets: [w.ban.move]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 搬}
+    answer: {hanzi: 搬, pinyin: bān, meaning: llevar (algo pesado); mudarse}
+    comments: []
+  - id: x.dictation.xiu
+    added: 2026-12-11
+    lang: es
+    type: listen
+    targets: [w.xiu]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: xiu1, hanzi: 修, pinyin: xiū, meaning: 'arreglar, reparar'}
+    comments: []
+  - id: x.produce.xiu
+    added: 2026-12-11
+    lang: es
+    type: produce
+    targets: [w.xiu]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «arreglar, reparar»? Escribe el pinyin.'}
+    answer: {typed: xiu1, hanzi: 修, pinyin: xiū, meaning: 'arreglar, reparar'}
+    comments: []
+  - id: x.read.xiu
+    added: 2026-12-11
+    lang: es
+    type: read
+    targets: [w.xiu]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 修}
+    answer: {hanzi: 修, pinyin: xiū, meaning: 'arreglar, reparar'}
+    comments: []
+  - id: x.dictation.jiao.make
+    added: 2026-12-11
+    lang: es
+    type: listen
+    targets: [w.jiao.make]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: jiao1, hanzi: 交, pinyin: jiāo, meaning: entregar; hacer (amigos)}
+    comments: []
+  - id: x.produce.jiao.make
+    added: 2026-12-11
+    lang: es
+    type: produce
+    targets: [w.jiao.make]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «entregar; hacer (amigos)»? Escribe el pinyin.'}
+    answer: {typed: jiao1, hanzi: 交, pinyin: jiāo, meaning: entregar; hacer (amigos)}
+    comments: []
+  - id: x.read.jiao.make
+    added: 2026-12-11
+    lang: es
+    type: read
+    targets: [w.jiao.make]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 交}
+    answer: {hanzi: 交, pinyin: jiāo, meaning: entregar; hacer (amigos)}
+    comments: []
+  - id: x.dictation.fa.send
+    added: 2026-12-11
+    lang: es
+    type: listen
+    targets: [w.fa.send]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: fa1, hanzi: 发, pinyin: fā, meaning: 'enviar, mandar (un mensaje)'}
+    comments: []
+  - id: x.produce.fa.send
+    added: 2026-12-11
+    lang: es
+    type: produce
+    targets: [w.fa.send]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «enviar, mandar (un mensaje)»? Escribe el pinyin.'}
+    answer: {typed: fa1, hanzi: 发, pinyin: fā, meaning: 'enviar, mandar (un mensaje)'}
+    comments: []
+  - id: x.read.fa.send
+    added: 2026-12-11
+    lang: es
+    type: read
+    targets: [w.fa.send]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 发}
+    answer: {hanzi: 发, pinyin: fā, meaning: 'enviar, mandar (un mensaje)'}
+    comments: []
+  - id: x.dictation.xuan
+    added: 2026-12-11
+    lang: es
+    type: listen
+    targets: [w.xuan]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: xuan3, hanzi: 选, pinyin: xuǎn, meaning: elegir}
+    comments: []
+  - id: x.produce.xuan
+    added: 2026-12-11
+    lang: es
+    type: produce
+    targets: [w.xuan]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «elegir»? Escribe el pinyin.'}
+    answer: {typed: xuan3, hanzi: 选, pinyin: xuǎn, meaning: elegir}
+    comments: []
+  - id: x.read.xuan
+    added: 2026-12-11
+    lang: es
+    type: read
+    targets: [w.xuan]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 选}
+    answer: {hanzi: 选, pinyin: xuǎn, meaning: elegir}
+    comments: []
+  - id: x.dictation.tiao
+    added: 2026-12-11
+    lang: es
+    type: listen
+    targets: [w.tiao]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: tiao4, hanzi: 跳, pinyin: tiào, meaning: saltar}
+    comments: []
+  - id: x.produce.tiao
+    added: 2026-12-11
+    lang: es
+    type: produce
+    targets: [w.tiao]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «saltar»? Escribe el pinyin.'}
+    answer: {typed: tiao4, hanzi: 跳, pinyin: tiào, meaning: saltar}
+    comments: []
+  - id: x.read.tiao
+    added: 2026-12-11
+    lang: es
+    type: read
+    targets: [w.tiao]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 跳}
+    answer: {hanzi: 跳, pinyin: tiào, meaning: saltar}
+    comments: []
+  - id: x.dictation.yudao
+    added: 2026-12-11
+    lang: es
+    type: listen
+    targets: [w.yudao]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: yu4 dao4, hanzi: 遇到, pinyin: yùdào, meaning: encontrarse con (algo o alguien); toparse con}
+    comments: []
+  - id: x.produce.yudao
+    added: 2026-12-11
+    lang: es
+    type: produce
+    targets: [w.yudao]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «encontrarse con (algo o alguien); toparse con»? Escribe el pinyin.'}
+    answer: {typed: yu4 dao4, hanzi: 遇到, pinyin: yùdào, meaning: encontrarse con (algo o alguien); toparse con}
+    comments: []
+  - id: x.read.yudao
+    added: 2026-12-11
+    lang: es
+    type: read
+    targets: [w.yudao]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 遇到}
+    answer: {hanzi: 遇到, pinyin: yùdào, meaning: encontrarse con (algo o alguien); toparse con}
+    comments: []
+  - id: x.dictation.pengdao
+    added: 2026-12-11
+    lang: es
+    type: listen
+    targets: [w.pengdao]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: peng4 dao4, hanzi: 碰到, pinyin: pèngdào, meaning: 'encontrarse (por casualidad), toparse con'}
+    comments: []
+  - id: x.produce.pengdao
+    added: 2026-12-11
+    lang: es
+    type: produce
+    targets: [w.pengdao]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «encontrarse (por casualidad), toparse con»? Escribe el pinyin.'}
+    answer: {typed: peng4 dao4, hanzi: 碰到, pinyin: pèngdào, meaning: 'encontrarse (por casualidad), toparse con'}
+    comments: []
+  - id: x.read.pengdao
+    added: 2026-12-11
+    lang: es
+    type: read
+    targets: [w.pengdao]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 碰到}
+    answer: {hanzi: 碰到, pinyin: pèngdào, meaning: 'encontrarse (por casualidad), toparse con'}
+    comments: []
+  - id: x.dictation.bian.change
+    added: 2026-12-11
+    lang: es
+    type: listen
+    targets: [w.bian.change]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: bian4, hanzi: 变, pinyin: biàn, meaning: 'cambiar, volverse'}
+    comments: []
+  - id: x.produce.bian.change
+    added: 2026-12-11
+    lang: es
+    type: produce
+    targets: [w.bian.change]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «cambiar, volverse»? Escribe el pinyin.'}
+    answer: {typed: bian4, hanzi: 变, pinyin: biàn, meaning: 'cambiar, volverse'}
+    comments: []
+  - id: x.read.bian.change
+    added: 2026-12-11
+    lang: es
+    type: read
+    targets: [w.bian.change]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 变}
+    answer: {hanzi: 变, pinyin: biàn, meaning: 'cambiar, volverse'}
+    comments: []
+  - id: x.dictation.cheng
+    added: 2026-12-11
+    lang: es
+    type: listen
+    targets: [w.cheng]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: cheng2, hanzi: 成, pinyin: chéng, meaning: 'convertirse en, llegar a ser'}
+    comments: []
+  - id: x.produce.cheng
+    added: 2026-12-11
+    lang: es
+    type: produce
+    targets: [w.cheng]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «convertirse en, llegar a ser»? Escribe el pinyin.'}
+    answer: {typed: cheng2, hanzi: 成, pinyin: chéng, meaning: 'convertirse en, llegar a ser'}
+    comments: []
+  - id: x.read.cheng
+    added: 2026-12-11
+    lang: es
+    type: read
+    targets: [w.cheng]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 成}
+    answer: {hanzi: 成, pinyin: chéng, meaning: 'convertirse en, llegar a ser'}
+    comments: []
+  - id: x.dictation.dang
+    added: 2026-12-11
+    lang: es
+    type: listen
+    targets: [w.dang]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: dang1, hanzi: 当, pinyin: dāng, meaning: 'ser, hacer de, trabajar de'}
+    comments: []
+  - id: x.produce.dang
+    added: 2026-12-11
+    lang: es
+    type: produce
+    targets: [w.dang]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «ser, hacer de, trabajar de»? Escribe el pinyin.'}
+    answer: {typed: dang1, hanzi: 当, pinyin: dāng, meaning: 'ser, hacer de, trabajar de'}
+    comments: []
+  - id: x.read.dang
+    added: 2026-12-11
+    lang: es
+    type: read
+    targets: [w.dang]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 当}
+    answer: {hanzi: 当, pinyin: dāng, meaning: 'ser, hacer de, trabajar de'}
+    comments: []
+  - id: x.dictation.suan
+    added: 2026-12-11
+    lang: es
+    type: listen
+    targets: [w.suan]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: suan4, hanzi: 算, pinyin: suàn, meaning: 'contar, calcular; dejarlo'}
+    comments: []
+  - id: x.produce.suan
+    added: 2026-12-11
+    lang: es
+    type: produce
+    targets: [w.suan]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «contar, calcular; dejarlo»? Escribe el pinyin.'}
+    answer: {typed: suan4, hanzi: 算, pinyin: suàn, meaning: 'contar, calcular; dejarlo'}
+    comments: []
+  - id: x.read.suan
+    added: 2026-12-11
+    lang: es
+    type: read
+    targets: [w.suan]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 算}
+    answer: {hanzi: 算, pinyin: suàn, meaning: 'contar, calcular; dejarlo'}
+    comments: []
+  - id: x.dictation.guan.manage
+    added: 2026-12-11
+    lang: es
+    type: listen
+    targets: [w.guan.manage]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: guan3, hanzi: 管, pinyin: guǎn, meaning: ocuparse de; meterse en}
+    comments: []
+  - id: x.produce.guan.manage
+    added: 2026-12-11
+    lang: es
+    type: produce
+    targets: [w.guan.manage]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «ocuparse de; meterse en»? Escribe el pinyin.'}
+    answer: {typed: guan3, hanzi: 管, pinyin: guǎn, meaning: ocuparse de; meterse en}
+    comments: []
+  - id: x.read.guan.manage
+    added: 2026-12-11
+    lang: es
+    type: read
+    targets: [w.guan.manage]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 管}
+    answer: {hanzi: 管, pinyin: guǎn, meaning: ocuparse de; meterse en}
+    comments: []
+  - id: x.dictation.gao.do
+    added: 2026-12-11
+    lang: es
+    type: listen
+    targets: [w.gao.do]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: gao3, hanzi: 搞, pinyin: gǎo, meaning: 'hacer, montar (al hablar)'}
+    comments: []
+  - id: x.produce.gao.do
+    added: 2026-12-11
+    lang: es
+    type: produce
+    targets: [w.gao.do]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «hacer, montar (al hablar)»? Escribe el pinyin.'}
+    answer: {typed: gao3, hanzi: 搞, pinyin: gǎo, meaning: 'hacer, montar (al hablar)'}
+    comments: []
+  - id: x.read.gao.do
+    added: 2026-12-11
+    lang: es
+    type: read
+    targets: [w.gao.do]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 搞}
+    answer: {hanzi: 搞, pinyin: gǎo, meaning: 'hacer, montar (al hablar)'}
+    comments: []
+  - id: x.dictation.nong
+    added: 2026-12-11
+    lang: es
+    type: listen
+    targets: [w.nong]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: nong4, hanzi: 弄, pinyin: nòng, meaning: 'hacer, apañar, toquetear (al hablar)'}
+    comments: []
+  - id: x.produce.nong
+    added: 2026-12-11
+    lang: es
+    type: produce
+    targets: [w.nong]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «hacer, apañar, toquetear (al hablar)»? Escribe el pinyin.'}
+    answer: {typed: nong4, hanzi: 弄, pinyin: nòng, meaning: 'hacer, apañar, toquetear (al hablar)'}
+    comments: []
+  - id: x.read.nong
+    added: 2026-12-11
+    lang: es
+    type: read
+    targets: [w.nong]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 弄}
+    answer: {hanzi: 弄, pinyin: nòng, meaning: 'hacer, apañar, toquetear (al hablar)'}
+    comments: []
+  - id: x.dictation.diao
+    added: 2026-12-11
+    lang: es
+    type: listen
+    targets: [w.diao]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: diao4, hanzi: 掉, pinyin: diào, meaning: caerse; perder (de encima)}
+    comments: []
+  - id: x.produce.diao
+    added: 2026-12-11
+    lang: es
+    type: produce
+    targets: [w.diao]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «caerse; perder (de encima)»? Escribe el pinyin.'}
+    answer: {typed: diao4, hanzi: 掉, pinyin: diào, meaning: caerse; perder (de encima)}
+    comments: []
+  - id: x.read.diao
+    added: 2026-12-11
+    lang: es
+    type: read
+    targets: [w.diao]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 掉}
+    answer: {hanzi: 掉, pinyin: diào, meaning: caerse; perder (de encima)}
+    comments: []
+  - id: x.dictation.diu
+    added: 2026-12-11
+    lang: es
+    type: listen
+    targets: [w.diu]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: diu1, hanzi: 丢, pinyin: diū, meaning: perder (algo)}
+    comments: []
+  - id: x.produce.diu
+    added: 2026-12-11
+    lang: es
+    type: produce
+    targets: [w.diu]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «perder (algo)»? Escribe el pinyin.'}
+    answer: {typed: diu1, hanzi: 丢, pinyin: diū, meaning: perder (algo)}
+    comments: []
+  - id: x.read.diu
+    added: 2026-12-11
+    lang: es
+    type: read
+    targets: [w.diu]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 丢}
+    answer: {hanzi: 丢, pinyin: diū, meaning: perder (algo)}
+    comments: []
+  - id: x.dictation.tingshuo
+    added: 2026-12-11
+    lang: es
+    type: listen
+    targets: [w.tingshuo]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: ting1 shuo1, hanzi: 听说, pinyin: tīngshuō, meaning: 'he oído que, dicen que'}
+    comments: []
+  - id: x.produce.tingshuo
+    added: 2026-12-11
+    lang: es
+    type: produce
+    targets: [w.tingshuo]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «he oído que, dicen que»? Escribe el pinyin.'}
+    answer: {typed: ting1 shuo1, hanzi: 听说, pinyin: tīngshuō, meaning: 'he oído que, dicen que'}
+    comments: []
+  - id: x.read.tingshuo
+    added: 2026-12-11
+    lang: es
+    type: read
+    targets: [w.tingshuo]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 听说}
+    answer: {hanzi: 听说, pinyin: tīngshuō, meaning: 'he oído que, dicen que'}
+    comments: []
+  - id: x.dictation.yiwei
+    added: 2026-12-11
+    lang: es
+    type: listen
+    targets: [w.yiwei]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: yi3 wei2, hanzi: 以为, pinyin: yǐwéi, meaning: creía que (y no era así)}
+    comments: []
+  - id: x.produce.yiwei
+    added: 2026-12-11
+    lang: es
+    type: produce
+    targets: [w.yiwei]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «creía que (y no era así)»? Escribe el pinyin.'}
+    answer: {typed: yi3 wei2, hanzi: 以为, pinyin: yǐwéi, meaning: creía que (y no era así)}
+    comments: []
+  - id: x.read.yiwei
+    added: 2026-12-11
+    lang: es
+    type: read
+    targets: [w.yiwei]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 以为}
+    answer: {hanzi: 以为, pinyin: yǐwéi, meaning: creía que (y no era así)}
+    comments: []
+  - id: x.dictation.faxian
+    added: 2026-12-11
+    lang: es
+    type: listen
+    targets: [w.faxian]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: fa1 xian4, hanzi: 发现, pinyin: fāxiàn, meaning: 'descubrir, darse cuenta de'}
+    comments: []
+  - id: x.produce.faxian
+    added: 2026-12-11
+    lang: es
+    type: produce
+    targets: [w.faxian]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «descubrir, darse cuenta de»? Escribe el pinyin.'}
+    answer: {typed: fa1 xian4, hanzi: 发现, pinyin: fāxiàn, meaning: 'descubrir, darse cuenta de'}
+    comments: []
+  - id: x.read.faxian
+    added: 2026-12-11
+    lang: es
+    type: read
+    targets: [w.faxian]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 发现}
+    answer: {hanzi: 发现, pinyin: fāxiàn, meaning: 'descubrir, darse cuenta de'}
+    comments: []
+  - id: x.dictation.tingdong
+    added: 2026-12-11
+    lang: es
+    type: listen
+    targets: [w.tingdong]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: ting1 dong3, hanzi: 听懂, pinyin: tīngdǒng, meaning: entender (lo que se oye)}
+    comments: []
+  - id: x.produce.tingdong
+    added: 2026-12-11
+    lang: es
+    type: produce
+    targets: [w.tingdong]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «entender (lo que se oye)»? Escribe el pinyin.'}
+    answer: {typed: ting1 dong3, hanzi: 听懂, pinyin: tīngdǒng, meaning: entender (lo que se oye)}
+    comments: []
+  - id: x.read.tingdong
+    added: 2026-12-11
+    lang: es
+    type: read
+    targets: [w.tingdong]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 听懂}
+    answer: {hanzi: 听懂, pinyin: tīngdǒng, meaning: entender (lo que se oye)}
+    comments: []
+  - id: x.dictation.kandong
+    added: 2026-12-11
+    lang: es
+    type: listen
+    targets: [w.kandong]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: kan4 dong3, hanzi: 看懂, pinyin: kàndǒng, meaning: entender (lo que se lee o se ve)}
+    comments: []
+  - id: x.produce.kandong
+    added: 2026-12-11
+    lang: es
+    type: produce
+    targets: [w.kandong]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «entender (lo que se lee o se ve)»? Escribe el pinyin.'}
+    answer: {typed: kan4 dong3, hanzi: 看懂, pinyin: kàndǒng, meaning: entender (lo que se lee o se ve)}
+    comments: []
+  - id: x.read.kandong
+    added: 2026-12-11
+    lang: es
+    type: read
+    targets: [w.kandong]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 看懂}
+    answer: {hanzi: 看懂, pinyin: kàndǒng, meaning: entender (lo que se lee o se ve)}
+    comments: []
+  - id: x.dictation.maidao
+    added: 2026-12-11
+    lang: es
+    type: listen
+    targets: [w.maidao]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: mai3 dao4, hanzi: 买到, pinyin: mǎidào, meaning: conseguir comprar}
+    comments: []
+  - id: x.produce.maidao
+    added: 2026-12-11
+    lang: es
+    type: produce
+    targets: [w.maidao]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «conseguir comprar»? Escribe el pinyin.'}
+    answer: {typed: mai3 dao4, hanzi: 买到, pinyin: mǎidào, meaning: conseguir comprar}
+    comments: []
+  - id: x.read.maidao
+    added: 2026-12-11
+    lang: es
+    type: read
+    targets: [w.maidao]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 买到}
+    answer: {hanzi: 买到, pinyin: mǎidào, meaning: conseguir comprar}
+    comments: []
+  - id: x.dictation.zuowan
+    added: 2026-12-11
+    lang: es
+    type: listen
+    targets: [w.zuowan]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: zuo4 wan2, hanzi: 做完, pinyin: zuòwán, meaning: terminar (de hacer)}
+    comments: []
+  - id: x.produce.zuowan
+    added: 2026-12-11
+    lang: es
+    type: produce
+    targets: [w.zuowan]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «terminar (de hacer)»? Escribe el pinyin.'}
+    answer: {typed: zuo4 wan2, hanzi: 做完, pinyin: zuòwán, meaning: terminar (de hacer)}
+    comments: []
+  - id: x.read.zuowan
+    added: 2026-12-11
+    lang: es
+    type: read
+    targets: [w.zuowan]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 做完}
+    answer: {hanzi: 做完, pinyin: zuòwán, meaning: terminar (de hacer)}
+    comments: []
+  - id: x.dictation.chiwan
+    added: 2026-12-11
+    lang: es
+    type: listen
+    targets: [w.chiwan]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: chi1 wan2, hanzi: 吃完, pinyin: chīwán, meaning: 'terminar de comer, acabarse (la comida)'}
+    comments: []
+  - id: x.produce.chiwan
+    added: 2026-12-11
+    lang: es
+    type: produce
+    targets: [w.chiwan]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «terminar de comer, acabarse (la comida)»? Escribe el pinyin.'}
+    answer: {typed: chi1 wan2, hanzi: 吃完, pinyin: chīwán, meaning: 'terminar de comer, acabarse (la comida)'}
+    comments: []
+  - id: x.read.chiwan
+    added: 2026-12-11
+    lang: es
+    type: read
+    targets: [w.chiwan]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 吃完}
+    answer: {hanzi: 吃完, pinyin: chīwán, meaning: 'terminar de comer, acabarse (la comida)'}
+    comments: []
+  - id: x.tones.chiwan
+    added: 2026-12-11
+    lang: es
+    type: tones
+    targets: [w.chiwan]
+    skills: [tones, pinyin]
+    refs: []
+    prompt: {text: 'Escucha y escribe el tono de cada sílaba (1–4, 5 = neutro).', audio: true}
+    answer: {typed: '12', hanzi: 吃完, pinyin: chīwán, meaning: 'terminar de comer, acabarse (la comida)'}
+    comments: []
+  - id: x.dictation.xiewan
+    added: 2026-12-11
+    lang: es
+    type: listen
+    targets: [w.xiewan]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: xie3 wan2, hanzi: 写完, pinyin: xiěwán, meaning: terminar de escribir}
+    comments: []
+  - id: x.produce.xiewan
+    added: 2026-12-11
+    lang: es
+    type: produce
+    targets: [w.xiewan]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «terminar de escribir»? Escribe el pinyin.'}
+    answer: {typed: xie3 wan2, hanzi: 写完, pinyin: xiěwán, meaning: terminar de escribir}
+    comments: []
+  - id: x.read.xiewan
+    added: 2026-12-11
+    lang: es
+    type: read
+    targets: [w.xiewan]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 写完}
+    answer: {hanzi: 写完, pinyin: xiěwán, meaning: terminar de escribir}
+    comments: []
+  - id: x.dictation.xuehui
+    added: 2026-12-11
+    lang: es
+    type: listen
+    targets: [w.xuehui]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: xue2 hui4, hanzi: 学会, pinyin: xuéhuì, meaning: 'aprender (a hacer algo), conseguir aprenderlo'}
+    comments: []
+  - id: x.produce.xuehui
+    added: 2026-12-11
+    lang: es
+    type: produce
+    targets: [w.xuehui]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «aprender (a hacer algo), conseguir aprenderlo»? Escribe el pinyin.'}
+    answer: {typed: xue2 hui4, hanzi: 学会, pinyin: xuéhuì, meaning: 'aprender (a hacer algo), conseguir aprenderlo'}
+    comments: []
+  - id: x.read.xuehui
+    added: 2026-12-11
+    lang: es
+    type: read
+    targets: [w.xuehui]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 学会}
+    answer: {hanzi: 学会, pinyin: xuéhuì, meaning: 'aprender (a hacer algo), conseguir aprenderlo'}
+    comments: []
+  - id: x.dictation.guanshang
+    added: 2026-12-11
+    lang: es
+    type: listen
+    targets: [w.guanshang]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: guan1 shang5, hanzi: 关上, pinyin: guānshang, meaning: cerrar (del todo)}
+    comments: []
+  - id: x.produce.guanshang
+    added: 2026-12-11
+    lang: es
+    type: produce
+    targets: [w.guanshang]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «cerrar (del todo)»? Escribe el pinyin.'}
+    answer: {typed: guan1 shang5, hanzi: 关上, pinyin: guānshang, meaning: cerrar (del todo)}
+    comments: []
+  - id: x.read.guanshang
+    added: 2026-12-11
+    lang: es
+    type: read
+    targets: [w.guanshang]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 关上}
+    answer: {hanzi: 关上, pinyin: guānshang, meaning: cerrar (del todo)}
+    comments: []
+  - id: x.tones.guanshang
+    added: 2026-12-11
+    lang: es
+    type: tones
+    targets: [w.guanshang]
+    skills: [tones, pinyin]
+    refs: [p.neutral-tone]
+    prompt: {text: 'Escribe el tono de cada sílaba (1–4, 5 = neutro).', hanzi: 关上, pinyin: guan shang}
+    answer: {typed: '15', hanzi: 关上, pinyin: guānshang, meaning: cerrar (del todo)}
+    comments: []
+  - id: x.dictation.shanglai
+    added: 2026-12-11
+    lang: es
+    type: listen
+    targets: [w.shanglai]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: shang4 lai5, hanzi: 上来, pinyin: shànglai, meaning: subir (hacia aquí)}
+    comments: []
+  - id: x.produce.shanglai
+    added: 2026-12-11
+    lang: es
+    type: produce
+    targets: [w.shanglai]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «subir (hacia aquí)»? Escribe el pinyin.'}
+    answer: {typed: shang4 lai5, hanzi: 上来, pinyin: shànglai, meaning: subir (hacia aquí)}
+    comments: []
+  - id: x.read.shanglai
+    added: 2026-12-11
+    lang: es
+    type: read
+    targets: [w.shanglai]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 上来}
+    answer: {hanzi: 上来, pinyin: shànglai, meaning: subir (hacia aquí)}
+    comments: []
+  - id: x.tones.shanglai
+    added: 2026-12-11
+    lang: es
+    type: tones
+    targets: [w.shanglai]
+    skills: [tones, pinyin]
+    refs: [p.neutral-tone]
+    prompt: {text: 'Escribe el tono de cada sílaba (1–4, 5 = neutro).', hanzi: 上来, pinyin: shang lai}
+    answer: {typed: '45', hanzi: 上来, pinyin: shànglai, meaning: subir (hacia aquí)}
+    comments: []
+  - id: x.dictation.xialai
+    added: 2026-12-11
+    lang: es
+    type: listen
+    targets: [w.xialai]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: xia4 lai5, hanzi: 下来, pinyin: xiàlai, meaning: bajar (hacia aquí)}
+    comments: []
+  - id: x.produce.xialai
+    added: 2026-12-11
+    lang: es
+    type: produce
+    targets: [w.xialai]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «bajar (hacia aquí)»? Escribe el pinyin.'}
+    answer: {typed: xia4 lai5, hanzi: 下来, pinyin: xiàlai, meaning: bajar (hacia aquí)}
+    comments: []
+  - id: x.read.xialai
+    added: 2026-12-11
+    lang: es
+    type: read
+    targets: [w.xialai]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 下来}
+    answer: {hanzi: 下来, pinyin: xiàlai, meaning: bajar (hacia aquí)}
+    comments: []
+  - id: x.tones.xialai
+    added: 2026-12-11
+    lang: es
+    type: tones
+    targets: [w.xialai]
+    skills: [tones, pinyin]
+    refs: [p.neutral-tone]
+    prompt: {text: 'Escribe el tono de cada sílaba (1–4, 5 = neutro).', hanzi: 下来, pinyin: xia lai}
+    answer: {typed: '45', hanzi: 下来, pinyin: xiàlai, meaning: bajar (hacia aquí)}
+    comments: []
+  - id: x.dictation.guolai
+    added: 2026-12-11
+    lang: es
+    type: listen
+    targets: [w.guolai]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: guo4 lai5, hanzi: 过来, pinyin: guòlai, meaning: venir (hasta aquí)}
+    comments: []
+  - id: x.produce.guolai
+    added: 2026-12-11
+    lang: es
+    type: produce
+    targets: [w.guolai]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «venir (hasta aquí)»? Escribe el pinyin.'}
+    answer: {typed: guo4 lai5, hanzi: 过来, pinyin: guòlai, meaning: venir (hasta aquí)}
+    comments: []
+  - id: x.read.guolai
+    added: 2026-12-11
+    lang: es
+    type: read
+    targets: [w.guolai]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 过来}
+    answer: {hanzi: 过来, pinyin: guòlai, meaning: venir (hasta aquí)}
+    comments: []
+  - id: x.tones.guolai
+    added: 2026-12-11
+    lang: es
+    type: tones
+    targets: [w.guolai]
+    skills: [tones, pinyin]
+    refs: [p.neutral-tone]
+    prompt: {text: 'Escribe el tono de cada sílaba (1–4, 5 = neutro).', hanzi: 过来, pinyin: guo lai}
+    answer: {typed: '45', hanzi: 过来, pinyin: guòlai, meaning: venir (hasta aquí)}
+    comments: []
+  - id: x.dictation.guoqu
+    added: 2026-12-11
+    lang: es
+    type: listen
+    targets: [w.guoqu]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: guo4 qu5, hanzi: 过去, pinyin: guòqu, meaning: 'ir (hasta allí), pasar al otro lado'}
+    comments: []
+  - id: x.produce.guoqu
+    added: 2026-12-11
+    lang: es
+    type: produce
+    targets: [w.guoqu]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «ir (hasta allí), pasar al otro lado»? Escribe el pinyin.'}
+    answer: {typed: guo4 qu5, hanzi: 过去, pinyin: guòqu, meaning: 'ir (hasta allí), pasar al otro lado'}
+    comments: []
+  - id: x.read.guoqu
+    added: 2026-12-11
+    lang: es
+    type: read
+    targets: [w.guoqu]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 过去}
+    answer: {hanzi: 过去, pinyin: guòqu, meaning: 'ir (hasta allí), pasar al otro lado'}
+    comments: []
+  - id: x.tones.guoqu
+    added: 2026-12-11
+    lang: es
+    type: tones
+    targets: [w.guoqu]
+    skills: [tones, pinyin]
+    refs: [p.neutral-tone]
+    prompt: {text: 'Escribe el tono de cada sílaba (1–4, 5 = neutro).', hanzi: 过去, pinyin: guo qu}
+    answer: {typed: '45', hanzi: 过去, pinyin: guòqu, meaning: 'ir (hasta allí), pasar al otro lado'}
+    comments: []
+  - id: x.dictation.dailai
+    added: 2026-12-11
+    lang: es
+    type: listen
+    targets: [w.dailai]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: dai4 lai5, hanzi: 带来, pinyin: dàilai, meaning: traer}
+    comments: []
+  - id: x.produce.dailai
+    added: 2026-12-11
+    lang: es
+    type: produce
+    targets: [w.dailai]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «traer»? Escribe el pinyin.'}
+    answer: {typed: dai4 lai5, hanzi: 带来, pinyin: dàilai, meaning: traer}
+    comments: []
+  - id: x.read.dailai
+    added: 2026-12-11
+    lang: es
+    type: read
+    targets: [w.dailai]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 带来}
+    answer: {hanzi: 带来, pinyin: dàilai, meaning: traer}
+    comments: []
+  - id: x.tones.dailai
+    added: 2026-12-11
+    lang: es
+    type: tones
+    targets: [w.dailai]
+    skills: [tones, pinyin]
+    refs: [p.neutral-tone]
+    prompt: {text: 'Escribe el tono de cada sílaba (1–4, 5 = neutro).', hanzi: 带来, pinyin: dai lai}
+    answer: {typed: '45', hanzi: 带来, pinyin: dàilai, meaning: traer}
+    comments: []
+  - id: x.dictation.zuoxia
+    added: 2026-12-11
+    lang: es
+    type: listen
+    targets: [w.zuoxia]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: zuo4 xia5, hanzi: 坐下, pinyin: zuòxia, meaning: sentarse}
+    comments: []
+  - id: x.produce.zuoxia
+    added: 2026-12-11
+    lang: es
+    type: produce
+    targets: [w.zuoxia]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «sentarse»? Escribe el pinyin.'}
+    answer: {typed: zuo4 xia5, hanzi: 坐下, pinyin: zuòxia, meaning: sentarse}
+    comments: []
+  - id: x.read.zuoxia
+    added: 2026-12-11
+    lang: es
+    type: read
+    targets: [w.zuoxia]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 坐下}
+    answer: {hanzi: 坐下, pinyin: zuòxia, meaning: sentarse}
+    comments: []
+  - id: x.tones.zuoxia
+    added: 2026-12-11
+    lang: es
+    type: tones
+    targets: [w.zuoxia]
+    skills: [tones, pinyin]
+    refs: [p.neutral-tone]
+    prompt: {text: 'Escribe el tono de cada sílaba (1–4, 5 = neutro).', hanzi: 坐下, pinyin: zuo xia}
+    answer: {typed: '45', hanzi: 坐下, pinyin: zuòxia, meaning: sentarse}
+    comments: []
+  - id: x.produce.keyi-jie-wo-yong-yixia-ma
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.keyi-jie-wo-yong-yixia-ma
+    targets: [s.keyi-jie-wo-yong-yixia-ma]
+    context: [w.keyi, w.jie.lend, w.wo, w.yong, w.yixia, w.ma]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «¿Me lo prestas un momento?»'}
+    answer: {meaning: '¿Me lo prestas un momento?'}
+    comments: []
+  - id: x.produce.ni-keyi-jiang-man-yidian-ma
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.ni-keyi-jiang-man-yidian-ma
+    targets: [s.ni-keyi-jiang-man-yidian-ma]
+    context: [w.ni, w.keyi, w.jiang, w.man, w.yidian, w.ma]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «¿Puedes hablar un poco más despacio?»'}
+    answer: {meaning: '¿Puedes hablar un poco más despacio?'}
+    comments: []
+  - id: x.produce.shenme-shihou-jieshu
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.shenme-shihou-jieshu
+    targets: [s.shenme-shihou-jieshu]
+    context: [e.shenmeshihou, w.jieshu]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «¿Cuándo termina?»'}
+    answer: {meaning: '¿Cuándo termina?'}
+    comments: []
+  - id: x.produce.bang-wo-ban-yixia
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.bang-wo-ban-yixia
+    targets: [s.bang-wo-ban-yixia]
+    context: [w.bang, w.wo, w.ban.move, w.yixia, w.ba.particle]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Ayúdame a moverlo, ¿vale?»'}
+    answer: {meaning: 'Ayúdame a moverlo, ¿vale?'}
+    comments: []
+  - id: x.produce.wo-yao-qu-xiu-shouji
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.wo-yao-qu-xiu-shouji
+    targets: [s.wo-yao-qu-xiu-shouji]
+    context: [w.wo, w.yao, w.qu, w.xiu, w.shouji]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Tengo que ir a arreglar el móvil.»'}
+    answer: {meaning: Tengo que ir a arreglar el móvil.}
+    comments: []
+  - id: x.produce.wo-xiang-jiao-zhongguo-pengyou
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.wo-xiang-jiao-zhongguo-pengyou
+    targets: [s.wo-xiang-jiao-zhongguo-pengyou]
+    context: [w.wo, w.xiang, w.jiao.make, w.zhongguo, w.pengyou]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Quiero hacer amigos chinos.»'}
+    answer: {meaning: Quiero hacer amigos chinos.}
+    comments: []
+  - id: x.produce.wo-gei-ni-fa-weixin
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.wo-gei-ni-fa-weixin
+    targets: [s.wo-gei-ni-fa-weixin]
+    context: [w.wo, w.gei.to, w.ni, w.fa.send, w.weixin]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Te mando un WeChat.»'}
+    answer: {meaning: Te mando un WeChat.}
+    comments: []
+  - id: x.produce.ni-xuan-ba
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.ni-xuan-ba
+    targets: [s.ni-xuan-ba]
+    context: [w.ni, w.xuan, w.ba.particle]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Elige tú.»'}
+    answer: {meaning: Elige tú.}
+    comments: []
+  - id: x.produce.ta-tiao-de-hen-gao
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.ta-tiao-de-hen-gao
+    targets: [s.ta-tiao-de-hen-gao]
+    context: [w.ta.he, w.tiao, w.de.complement, w.hen, w.gao]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Salta muy alto.»'}
+    answer: {meaning: Salta muy alto.}
+    comments: []
+  - id: x.produce.wo-yudao-le-yi-ge-wenti
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.wo-yudao-le-yi-ge-wenti
+    targets: [s.wo-yudao-le-yi-ge-wenti]
+    context: [w.wo, w.yudao, w.le, w.num.yi, w.ge, w.wenti]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Me he encontrado con un problema.»'}
+    answer: {meaning: Me he encontrado con un problema.}
+    comments: []
+  - id: x.produce.wo-zuotian-zai-chaoshi-pengdao-ta-le
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.wo-zuotian-zai-chaoshi-pengdao-ta-le
+    targets: [s.wo-zuotian-zai-chaoshi-pengdao-ta-le]
+    context: [w.wo, w.zuotian, w.zai.at, w.chaoshi, w.pengdao, w.ta.he, w.le]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Ayer me lo encontré en el súper.»'}
+    answer: {meaning: Ayer me lo encontré en el súper.}
+    comments: []
+  - id: x.produce.tianqi-bian-leng-le
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.tianqi-bian-leng-le
+    targets: [s.tianqi-bian-leng-le]
+    context: [w.tianqi, w.bian.change, w.leng, w.le]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Ha empezado a hacer frío.»'}
+    answer: {meaning: Ha empezado a hacer frío.}
+    comments: []
+  - id: x.produce.women-cheng-le-hao-pengyou
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.women-cheng-le-hao-pengyou
+    targets: [s.women-cheng-le-hao-pengyou]
+    context: [w.women, w.cheng, w.le, w.hao, w.pengyou]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Nos hicimos buenos amigos.»'}
+    answer: {meaning: Nos hicimos buenos amigos.}
+    comments: []
+  - id: x.produce.wo-xiang-dang-laoshi
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.wo-xiang-dang-laoshi
+    targets: [s.wo-xiang-dang-laoshi]
+    context: [w.wo, w.xiang, w.dang, w.laoshi]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Quiero ser profe.»'}
+    answer: {meaning: Quiero ser profe.}
+    comments: []
+  - id: x.produce.suan-le
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.suan-le
+    targets: [s.suan-le]
+    context: [w.suan, w.le]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «¡Déjalo, olvídalo!»'}
+    answer: {meaning: '¡Déjalo, olvídalo!'}
+    comments: []
+  - id: x.produce.bie-guan-wo
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.bie-guan-wo
+    targets: [s.bie-guan-wo]
+    context: [w.bie, w.guan.manage, w.wo]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Déjame, no te metas.»'}
+    answer: {meaning: 'Déjame, no te metas.'}
+    comments: []
+  - id: x.produce.ni-zai-gao-shenme
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.ni-zai-gao-shenme
+    targets: [s.ni-zai-gao-shenme]
+    context: [w.ni, w.zai.progressive, w.gao.do, w.shenme]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «¿Qué estás tramando?»'}
+    answer: {meaning: '¿Qué estás tramando?'}
+    comments: []
+  - id: x.produce.ni-bang-wo-nong-yixia-zhege
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.ni-bang-wo-nong-yixia-zhege
+    targets: [s.ni-bang-wo-nong-yixia-zhege]
+    context: [w.ni, w.bang, w.wo, w.nong, w.yixia, w.zhe, w.ge]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Ayúdame un momento con esto.»'}
+    answer: {meaning: Ayúdame un momento con esto.}
+    comments: []
+  - id: x.produce.ni-de-dongxi-diao-le
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.ni-de-dongxi-diao-le
+    targets: [s.ni-de-dongxi-diao-le]
+    context: [w.ni, w.de, w.dongxi, w.diao, w.le]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Se te ha caído algo.»'}
+    answer: {meaning: Se te ha caído algo.}
+    comments: []
+  - id: x.produce.wo-de-shouji-diu-le
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.wo-de-shouji-diu-le
+    targets: [s.wo-de-shouji-diu-le]
+    context: [w.wo, w.de, w.shouji, w.diu, w.le]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «He perdido el móvil.»'}
+    answer: {meaning: He perdido el móvil.}
+    comments: []
+  - id: x.produce.tingshuo-ni-yao-qu-zhongguo
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.tingshuo-ni-yao-qu-zhongguo
+    targets: [s.tingshuo-ni-yao-qu-zhongguo]
+    context: [w.tingshuo, w.ni, w.yao, w.qu, w.zhongguo]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «¿He oído que te vas a China?»'}
+    answer: {meaning: '¿He oído que te vas a China?'}
+    comments: []
+  - id: x.produce.wo-yiwei-ni-shi-zhongguoren
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.wo-yiwei-ni-shi-zhongguoren
+    targets: [s.wo-yiwei-ni-shi-zhongguoren]
+    context: [w.wo, w.yiwei, w.ni, w.shi, w.zhongguo, w.ren]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Creía que eras chino.»'}
+    answer: {meaning: Creía que eras chino.}
+    comments: []
+  - id: x.produce.wo-faxian-zheli-de-ren-hen-reqing
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.wo-faxian-zheli-de-ren-hen-reqing
+    targets: [s.wo-faxian-zheli-de-ren-hen-reqing]
+    context: [w.wo, w.faxian, w.zheli, w.de, w.ren, w.hen, w.reqing]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «He visto que aquí la gente es muy cálida.»'}
+    answer: {meaning: He visto que aquí la gente es muy cálida.}
+    comments: []
+  - id: x.produce.wo-ting-dong-le
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.wo-ting-dong-le
+    targets: [s.wo-ting-dong-le]
+    context: [w.wo, w.tingdong, w.le]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Lo he entendido.»'}
+    answer: {meaning: Lo he entendido.}
+    comments: []
+  - id: x.produce.wo-maidao-piao-le
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.wo-maidao-piao-le
+    targets: [s.wo-maidao-piao-le]
+    context: [w.wo, w.maidao, w.piao, w.le]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «¡He conseguido las entradas!»'}
+    answer: {meaning: ¡He conseguido las entradas!}
+    comments: []
+  - id: x.produce.ni-zuowan-le-ma
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.ni-zuowan-le-ma
+    targets: [s.ni-zuowan-le-ma]
+    context: [w.ni, w.zuowan, w.le, w.ma]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «¿Has terminado?»'}
+    answer: {meaning: '¿Has terminado?'}
+    comments: []
+  - id: x.produce.ni-chiwan-le-ma
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.ni-chiwan-le-ma
+    targets: [s.ni-chiwan-le-ma]
+    context: [w.ni, w.chiwan, w.le, w.ma]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «¿Has terminado de comer?»'}
+    answer: {meaning: '¿Has terminado de comer?'}
+    comments: []
+  - id: x.produce.zuoye-xiewan-le-ma
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.zuoye-xiewan-le-ma
+    targets: [s.zuoye-xiewan-le-ma]
+    context: [w.zuoye, w.xiewan, w.le, w.ma]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «¿Has terminado los deberes?»'}
+    answer: {meaning: '¿Has terminado los deberes?'}
+    comments: []
+  - id: x.produce.wo-xuehui-le
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.wo-xuehui-le
+    targets: [s.wo-xuehui-le]
+    context: [w.wo, w.xuehui, w.le]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «¡Ya sé hacerlo!»'}
+    answer: {meaning: ¡Ya sé hacerlo!}
+    comments: []
+  - id: x.produce.qing-guanshang-men
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.qing-guanshang-men
+    targets: [s.qing-guanshang-men]
+    context: [w.qing, w.guanshang, w.men]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Cierra la puerta, por favor.»'}
+    answer: {meaning: 'Cierra la puerta, por favor.'}
+    comments: []
+  - id: x.produce.ni-shanglai-ba
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.ni-shanglai-ba
+    targets: [s.ni-shanglai-ba]
+    context: [w.ni, w.shanglai, w.ba.particle]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Sube.»'}
+    answer: {meaning: Sube.}
+    comments: []
+  - id: x.produce.ni-xialai-ba
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.ni-xialai-ba
+    targets: [s.ni-xialai-ba]
+    context: [w.ni, w.xialai, w.ba.particle]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Baja.»'}
+    answer: {meaning: Baja.}
+    comments: []
+  - id: x.produce.ni-guolai-yixia
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.ni-guolai-yixia
+    targets: [s.ni-guolai-yixia]
+    context: [w.ni, w.guolai, w.yixia]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Ven un momento.»'}
+    answer: {meaning: Ven un momento.}
+    comments: []
+  - id: x.produce.wo-guoqu-zhao-ni
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.wo-guoqu-zhao-ni
+    targets: [s.wo-guoqu-zhao-ni]
+    context: [w.wo, w.guoqu, w.zhao, w.ni]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Voy para allá a buscarte.»'}
+    answer: {meaning: Voy para allá a buscarte.}
+    comments: []
+  - id: x.produce.wo-gei-ni-dailai-le-yidian-dongxi
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.wo-gei-ni-dailai-le-yidian-dongxi
+    targets: [s.wo-gei-ni-dailai-le-yidian-dongxi]
+    context: [w.wo, w.gei.to, w.ni, w.dailai, w.le, w.yidian, w.dongxi]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Te he traído una cosita.»'}
+    answer: {meaning: Te he traído una cosita.}
+    comments: []
+  - id: x.produce.qing-zuoxia
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.qing-zuoxia
+    targets: [s.qing-zuoxia]
+    context: [w.qing, w.zuoxia]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Siéntate, por favor.»'}
+    answer: {meaning: 'Siéntate, por favor.'}
+    comments: []
+  - id: x.dictation.you.swim
+    added: 2026-12-11
+    lang: es
+    type: listen
+    targets: [w.you.swim]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: you2, hanzi: 游, pinyin: yóu, meaning: 'nadar (suelto, con un final detrás: 游过去)'}
+    comments: []
+  - id: x.produce.you.swim
+    added: 2026-12-11
+    lang: es
+    type: produce
+    targets: [w.you.swim]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «nadar (suelto, con un final detrás: 游过去)»? Escribe el pinyin.'}
+    answer: {typed: you2, hanzi: 游, pinyin: yóu, meaning: 'nadar (suelto, con un final detrás: 游过去)'}
+    comments: []
+  - id: x.read.you.swim
+    added: 2026-12-11
+    lang: es
+    type: read
+    targets: [w.you.swim]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 游}
+    answer: {hanzi: 游, pinyin: yóu, meaning: 'nadar (suelto, con un final detrás: 游过去)'}
+    comments: []
+  - id: x.dictation.qi.up
+    added: 2026-12-11
+    lang: es
+    type: listen
+    targets: [w.qi.up]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: qi3, hanzi: 起, pinyin: qǐ, meaning: 'levantarse (de la cama, al hablar)'}
+    comments: []
+  - id: x.produce.qi.up
+    added: 2026-12-11
+    lang: es
+    type: produce
+    targets: [w.qi.up]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «levantarse (de la cama, al hablar)»? Escribe el pinyin.'}
+    answer: {typed: qi3, hanzi: 起, pinyin: qǐ, meaning: 'levantarse (de la cama, al hablar)'}
+    comments: []
+  - id: x.read.qi.up
+    added: 2026-12-11
+    lang: es
+    type: read
+    targets: [w.qi.up]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 起}
+    answer: {hanzi: 起, pinyin: qǐ, meaning: 'levantarse (de la cama, al hablar)'}
+    comments: []
+  - id: x.dictation.nachulai
+    added: 2026-12-11
+    lang: es
+    type: listen
+    targets: [w.nachulai]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: na2 chu5 lai5, hanzi: 拿出来, pinyin: ná chulai, meaning: sacar}
+    comments: []
+  - id: x.produce.nachulai
+    added: 2026-12-11
+    lang: es
+    type: produce
+    targets: [w.nachulai]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «sacar»? Escribe el pinyin.'}
+    answer: {typed: na2 chu5 lai5, hanzi: 拿出来, pinyin: ná chulai, meaning: sacar}
+    comments: []
+  - id: x.read.nachulai
+    added: 2026-12-11
+    lang: es
+    type: read
+    targets: [w.nachulai]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 拿出来}
+    answer: {hanzi: 拿出来, pinyin: ná chulai, meaning: sacar}
+    comments: []
+  - id: x.tones.nachulai
+    added: 2026-12-11
+    lang: es
+    type: tones
+    targets: [w.nachulai]
+    skills: [tones, pinyin]
+    refs: [p.neutral-tone]
+    prompt: {text: 'Escribe el tono de cada sílaba (1–4, 5 = neutro).', hanzi: 拿出来, pinyin: na chu lai}
+    answer: {typed: '255', hanzi: 拿出来, pinyin: ná chulai, meaning: sacar}
+    comments: []
+  - id: x.dictation.zhanqilai
+    added: 2026-12-11
+    lang: es
+    type: listen
+    targets: [w.zhanqilai]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: zhan4 qi5 lai5, hanzi: 站起来, pinyin: zhàn qilai, meaning: ponerse de pie}
+    comments: []
+  - id: x.produce.zhanqilai
+    added: 2026-12-11
+    lang: es
+    type: produce
+    targets: [w.zhanqilai]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «ponerse de pie»? Escribe el pinyin.'}
+    answer: {typed: zhan4 qi5 lai5, hanzi: 站起来, pinyin: zhàn qilai, meaning: ponerse de pie}
+    comments: []
+  - id: x.read.zhanqilai
+    added: 2026-12-11
+    lang: es
+    type: read
+    targets: [w.zhanqilai]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 站起来}
+    answer: {hanzi: 站起来, pinyin: zhàn qilai, meaning: ponerse de pie}
+    comments: []
+  - id: x.tones.zhanqilai
+    added: 2026-12-11
+    lang: es
+    type: tones
+    targets: [w.zhanqilai]
+    skills: [tones, pinyin]
+    refs: [p.neutral-tone]
+    prompt: {text: 'Escribe el tono de cada sílaba (1–4, 5 = neutro).', hanzi: 站起来, pinyin: zhan qi lai}
+    answer: {typed: '455', hanzi: 站起来, pinyin: zhàn qilai, meaning: ponerse de pie}
+    comments: []
+  - id: x.produce.ni-neng-you-guoqu-ma
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.ni-neng-you-guoqu-ma
+    targets: [s.ni-neng-you-guoqu-ma]
+    context: [w.ni, w.neng, w.you.swim, w.guoqu, w.ma]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «¿Puedes llegar nadando hasta allí?»'}
+    answer: {meaning: '¿Puedes llegar nadando hasta allí?'}
+    comments: []
+  - id: x.produce.ni-ji-dian-qi
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.ni-ji-dian-qi
+    targets: [s.ni-ji-dian-qi]
+    context: [w.ni, w.ji, w.dian.oclock, w.qi.up]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «¿A qué hora te levantas?»'}
+    answer: {meaning: '¿A qué hora te levantas?'}
+    comments: []
+  - id: x.produce.wo-kan-bu-dong-zhege-zi
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.wo-kan-bu-dong-zhege-zi
+    targets: [s.wo-kan-bu-dong-zhege-zi]
+    context: [w.wo, w.kan, w.bu, w.dong, w.zhe, w.ge, w.zi.char]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «No entiendo este carácter.»'}
+    answer: {meaning: No entiendo este carácter.}
+    comments: []
+  - id: x.listen.qing-na-chulai
+    added: 2026-12-11
+    lang: es
+    type: listen
+    sentence: s.qing-na-chulai
+    targets: [s.qing-na-chulai]
+    context: [w.qing, w.nachulai]
+    skills: [listening, comprehension]
+    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
+    answer: {meaning: 'Sáquelo, por favor.'}
+    comments: []
+  - id: x.produce.ta-zhan-qilai-le
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.ta-zhan-qilai-le
+    targets: [s.ta-zhan-qilai-le]
+    context: [w.ta.he, w.zhanqilai, w.le]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Se puso de pie.»'}
+    answer: {meaning: Se puso de pie.}
+    comments: []
+  - id: x.produce.wo-xiang-tang-yihui
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.wo-xiang-tang-yihui
+    targets: [s.wo-xiang-tang-yihui]
+    context: [w.wo, w.xiang, w.tang.lie, w.yihui]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Quiero tumbarme un rato.»'}
+    answer: {meaning: Quiero tumbarme un rato.}
+    comments: []
+  - id: x.produce.ni-kandong-le-ma
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.ni-kandong-le-ma
+    targets: [s.ni-kandong-le-ma]
+    context: [w.ni, w.kandong, w.le, w.ma]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «¿Lo has entendido? (lo que has leído)»'}
+    answer: {meaning: '¿Lo has entendido? (lo que has leído)'}
+    comments: []

@@ -1695,3 +1695,51 @@ exercises:
     prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 休假}
     answer: {hanzi: 休假, pinyin: xiūjià, meaning: 'estar de vacaciones, disfrutar del permiso'}
     comments: []
+  - id: x.dictation.lian.practise
+    added: 2026-12-11
+    lang: es
+    type: listen
+    targets: [w.lian.practise]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: lian4, hanzi: 练, pinyin: liàn, meaning: practicar}
+    comments: []
+  - id: x.produce.lian.practise
+    added: 2026-12-11
+    lang: es
+    type: produce
+    targets: [w.lian.practise]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «practicar»? Escribe el pinyin.'}
+    answer: {typed: lian4, hanzi: 练, pinyin: liàn, meaning: practicar}
+    comments: []
+  - id: x.read.lian.practise
+    added: 2026-12-11
+    lang: es
+    type: read
+    targets: [w.lian.practise]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 练}
+    answer: {hanzi: 练, pinyin: liàn, meaning: practicar}
+    comments: []
+  - id: x.produce.wo-xiang-gen-ni-lian-zhongwen
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.wo-xiang-gen-ni-lian-zhongwen
+    targets: [s.wo-xiang-gen-ni-lian-zhongwen]
+    context: [w.wo, w.xiang, w.gen, w.ni, w.lian.practise, w.zhongwen]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Quiero practicar chino contigo.»'}
+    answer: {meaning: Quiero practicar chino contigo.}
+    comments: []
+  - id: x.charsound.wang
+    added: 2026-12-11
+    lang: es
+    type: charsound
+    targets: [w.wangshang, w.shangwang]
+    skills: [reading, pinyin, tones]
+    prompt: {text: '¿Cómo suena este hanzi? Escribe la sílaba con su tono.', hanzi: 网}
+    answer: {typed: wang3, hanzi: 网, pinyin: wǎng, meaning: 'Sale en 网上 wǎngshàng «en internet», 上网 shàngwǎng «conectarse a
+        internet».'}
+    comments: []

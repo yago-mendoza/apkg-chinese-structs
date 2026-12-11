@@ -31,6 +31,8 @@
 - ✅🃏 好玩 hǎowán [xɑʊ˧˩˧ wan˧˥] · divertido · _adjetivo_ · Como 好吃 y 好喝: 好 + verbo, «bueno de…». 好玩 es «bueno para jugar»: divertido. · Bueno 好 para jugar 玩: divertido. Hǎo baja y sube, wán sube contenta.
 - ✅🃏 好听 hǎotīng [xɑʊ˧˩˧ tʰiŋ˥] · bonito (de oír), que suena bien · _adjetivo_ · Como 好吃 y 好看: 好 delante del verbo, «bueno de oír». 你的名字很好听 «tu nombre suena muy bonito». · Bueno 好 de escuchar 听: una canción que suena bien.
 - ✅🃏 散步 sànbù [san˥˩ pu˥˩] · pasear, dar un paseo · _verbo_ · 走走 zǒuzou, «andar un poco», es 走 repetido: 你想跟我一起走走吗？ «¿damos una vuelta?». · Es verbo y objeto, 散 + 步 «paso»: se dice 去散步 «ir a pasear», y después de cenar, 晚饭以后散步. · Soltar 散 los pasos 步, sin rumbo: un paseo. Sàn y bù caen los dos, paso a paso.
+- ✅🃏 参加 cānjiā [tsʰan˥ tɕja˥] · ir a, participar en, apuntarse · _verbo_ · Para eventos y actividades: 参加聚会 [HSK 4] «ir a una fiesta», 你参加吗？ «¿te apuntas?». · Sumarse 加 a lo que hacen los demás: participar.
+- ✅🃏 推荐 tuījiàn [tʰweɪ˥ tɕjɛn˥˩] · recomendar · _verbo_ · 你有什么推荐的吗？ «¿qué me recomiendas?», en un restaurante o en una ciudad nueva. · Empujar 推 algo hacia delante para que otro lo pruebe: recomendarlo.
 
 ## 玩 wán y 完 wán
 
@@ -75,3 +77,5 @@ A la derecha se parecen mucho; la mitad izquierda dice cuál es.
 - ✅🃏 好玩吗？ · hǎowán ma · ¿Fue divertido?
 - ✅🃏 我可能去游泳。 · wǒ kěnéng qù yóuyǒng · Puede que vaya a nadar.
 - ✅🃏 我最喜欢的是游泳。 · wǒ zuì xǐhuan de shì yóuyǒng · Lo que más me gusta es nadar.
+- ✅🃏 你参加吗？ · nǐ cānjiā ma · ¿Te apuntas?
+- ✅🃏 你有什么推荐的吗？ · nǐ yǒu shénme tuījiàn de ma · ¿Qué me recomiendas?

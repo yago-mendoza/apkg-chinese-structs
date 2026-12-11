@@ -481,3 +481,123 @@ exercises:
     answer: {short: '很少: pocas veces. 一般: lo normal cuando pasa. 平时: tu día a día.', meaning: '«Rara vez bebo alcohol. Cuando bebo, por lo general, cerveza. En mi día a día, agua.» 很少 cuenta veces; 一般 dice qué es lo normal dentro de esas veces; 平时 mira a los días corrientes.'}
     comments:
     - {by: yago, date: '2026-12-05', kind: note, private: false, text: 'Frase suya para contrastar los tres.', original: '我很少喝酒。喝酒的时候，我（一般）喝啤酒。平时我喝水。 […] PERFECTA PARA CONTRASTAR'}
+  - id: x.dictation.qiantian
+    added: 2026-12-11
+    lang: es
+    type: listen
+    targets: [w.qiantian]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: qian2 tian1, hanzi: 前天, pinyin: qiántiān, meaning: anteayer}
+    comments: []
+  - id: x.produce.qiantian
+    added: 2026-12-11
+    lang: es
+    type: produce
+    targets: [w.qiantian]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «anteayer»? Escribe el pinyin.'}
+    answer: {typed: qian2 tian1, hanzi: 前天, pinyin: qiántiān, meaning: anteayer}
+    comments: []
+  - id: x.read.qiantian
+    added: 2026-12-11
+    lang: es
+    type: read
+    targets: [w.qiantian]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 前天}
+    answer: {hanzi: 前天, pinyin: qiántiān, meaning: anteayer}
+    comments: []
+  - id: x.dictation.houtian
+    added: 2026-12-11
+    lang: es
+    type: listen
+    targets: [w.houtian]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: hou4 tian1, hanzi: 后天, pinyin: hòutiān, meaning: pasado mañana}
+    comments: []
+  - id: x.produce.houtian
+    added: 2026-12-11
+    lang: es
+    type: produce
+    targets: [w.houtian]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «pasado mañana»? Escribe el pinyin.'}
+    answer: {typed: hou4 tian1, hanzi: 后天, pinyin: hòutiān, meaning: pasado mañana}
+    comments: []
+  - id: x.read.houtian
+    added: 2026-12-11
+    lang: es
+    type: read
+    targets: [w.houtian]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 后天}
+    answer: {hanzi: 后天, pinyin: hòutiān, meaning: pasado mañana}
+    comments: []
+  - id: x.produce.ji-dian-jian
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.ji-dian-jian
+    targets: [s.ji-dian-jian]
+    context: [w.ji, w.dian.oclock, w.jian]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «¿A qué hora quedamos?»'}
+    answer: {meaning: '¿A qué hora quedamos?'}
+    comments: []
+  - id: x.produce.ni-ji-dian-shuijiao
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.ni-ji-dian-shuijiao
+    targets: [s.ni-ji-dian-shuijiao]
+    context: [w.ni, w.ji, w.dian.oclock, w.shuijiao]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «¿A qué hora te acuestas?»'}
+    answer: {meaning: '¿A qué hora te acuestas?'}
+    comments: []
+  - id: x.produce.wo-yiban-shiyi-dian-shuijiao
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.wo-yiban-shiyi-dian-shuijiao
+    targets: [s.wo-yiban-shiyi-dian-shuijiao]
+    context: [w.wo, w.yiban.ordinary, w.num.shi, w.num.yi, w.dian.oclock, w.shuijiao]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Normalmente me acuesto a las once.»'}
+    answer: {meaning: Normalmente me acuesto a las once.}
+    comments: []
+  - id: x.produce.wo-qiantian-hen-mang
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.wo-qiantian-hen-mang
+    targets: [s.wo-qiantian-hen-mang]
+    context: [w.wo, w.qiantian, w.hen, w.mang]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Anteayer estuve muy liado.»'}
+    answer: {meaning: Anteayer estuve muy liado.}
+    comments: []
+  - id: x.produce.houtian-jian
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.houtian-jian
+    targets: [s.houtian-jian]
+    context: [w.houtian, w.jian]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «¡Hasta pasado mañana!»'}
+    answer: {meaning: ¡Hasta pasado mañana!}
+    comments: []
+  - id: x.produce.yihui-jian
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.yihui-jian
+    targets: [s.yihui-jian]
+    context: [w.yihui, w.jian]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «¡Hasta luego, nos vemos en un rato!»'}
+    answer: {meaning: '¡Hasta luego, nos vemos en un rato!'}
+    comments: []

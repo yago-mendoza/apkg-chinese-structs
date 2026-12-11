@@ -1495,3 +1495,155 @@ exercises:
     prompt: {text: 'Dilo en chino, en voz alta: «Me voy a la cama a dormir.»'}
     answer: {meaning: Me voy a la cama a dormir.}
     comments: []
+  - id: x.dictation.shenghuo
+    added: 2026-12-11
+    lang: es
+    type: listen
+    targets: [w.shenghuo]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: sheng1 huo2, hanzi: 生活, pinyin: shēnghuó, meaning: vida (la de cada día); vivir}
+    comments: []
+  - id: x.produce.shenghuo
+    added: 2026-12-11
+    lang: es
+    type: produce
+    targets: [w.shenghuo]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «vida (la de cada día); vivir»? Escribe el pinyin.'}
+    answer: {typed: sheng1 huo2, hanzi: 生活, pinyin: shēnghuó, meaning: vida (la de cada día); vivir}
+    comments: []
+  - id: x.read.shenghuo
+    added: 2026-12-11
+    lang: es
+    type: read
+    targets: [w.shenghuo]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 生活}
+    answer: {hanzi: 生活, pinyin: shēnghuó, meaning: vida (la de cada día); vivir}
+    comments: []
+  - id: x.dictation.shangwang
+    added: 2026-12-11
+    lang: es
+    type: listen
+    targets: [w.shangwang]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: shang4 wang3, hanzi: 上网, pinyin: shàngwǎng, meaning: conectarse a internet}
+    comments: []
+  - id: x.produce.shangwang
+    added: 2026-12-11
+    lang: es
+    type: produce
+    targets: [w.shangwang]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «conectarse a internet»? Escribe el pinyin.'}
+    answer: {typed: shang4 wang3, hanzi: 上网, pinyin: shàngwǎng, meaning: conectarse a internet}
+    comments: []
+  - id: x.read.shangwang
+    added: 2026-12-11
+    lang: es
+    type: read
+    targets: [w.shangwang]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 上网}
+    answer: {hanzi: 上网, pinyin: shàngwǎng, meaning: conectarse a internet}
+    comments: []
+  - id: x.dictation.mima
+    added: 2026-12-11
+    lang: es
+    type: listen
+    targets: [w.mima]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: mi4 ma3, hanzi: 密码, pinyin: mìmǎ, meaning: contraseña}
+    comments: []
+  - id: x.produce.mima
+    added: 2026-12-11
+    lang: es
+    type: produce
+    targets: [w.mima]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «contraseña»? Escribe el pinyin.'}
+    answer: {typed: mi4 ma3, hanzi: 密码, pinyin: mìmǎ, meaning: contraseña}
+    comments: []
+  - id: x.read.mima
+    added: 2026-12-11
+    lang: es
+    type: read
+    targets: [w.mima]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 密码}
+    answer: {hanzi: 密码, pinyin: mìmǎ, meaning: contraseña}
+    comments: []
+  - id: x.dictation.chongdian
+    added: 2026-12-11
+    lang: es
+    type: listen
+    targets: [w.chongdian]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: chong1 dian4, hanzi: 充电, pinyin: chōngdiàn, meaning: cargar (el móvil)}
+    comments: []
+  - id: x.produce.chongdian
+    added: 2026-12-11
+    lang: es
+    type: produce
+    targets: [w.chongdian]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «cargar (el móvil)»? Escribe el pinyin.'}
+    answer: {typed: chong1 dian4, hanzi: 充电, pinyin: chōngdiàn, meaning: cargar (el móvil)}
+    comments: []
+  - id: x.read.chongdian
+    added: 2026-12-11
+    lang: es
+    type: read
+    targets: [w.chongdian]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 充电}
+    answer: {hanzi: 充电, pinyin: chōngdiàn, meaning: cargar (el móvil)}
+    comments: []
+  - id: x.produce.wo-xihuan-zheli-de-shenghuo
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.wo-xihuan-zheli-de-shenghuo
+    targets: [s.wo-xihuan-zheli-de-shenghuo]
+    context: [w.wo, w.xihuan, w.zheli, w.de, w.shenghuo]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Me gusta la vida de aquí.»'}
+    answer: {meaning: Me gusta la vida de aquí.}
+    comments: []
+  - id: x.produce.zheli-neng-shangwang-ma
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.zheli-neng-shangwang-ma
+    targets: [s.zheli-neng-shangwang-ma]
+    context: [w.zheli, w.neng, w.shangwang, w.ma]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «¿Aquí hay internet?»'}
+    answer: {meaning: '¿Aquí hay internet?'}
+    comments: []
+  - id: x.produce.mima-shi-duoshao
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.mima-shi-duoshao
+    targets: [s.mima-shi-duoshao]
+    context: [w.mima, w.shi, w.duoshao]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «¿Cuál es la contraseña?»'}
+    answer: {meaning: '¿Cuál es la contraseña?'}
+    comments: []
+  - id: x.produce.zheli-keyi-chongdian-ma
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.zheli-keyi-chongdian-ma
+    targets: [s.zheli-keyi-chongdian-ma]
+    context: [w.zheli, w.keyi, w.chongdian, w.ma]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «¿Puedo cargar el móvil aquí?»'}
+    answer: {meaning: '¿Puedo cargar el móvil aquí?'}
+    comments: []

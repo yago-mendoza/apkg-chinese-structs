@@ -167,3 +167,203 @@ sentences:
     translation: {es: A la izquierda., en: On the left.}
     source: {origin: gaps, batch: 022-2026-12-11-valorar-aceptar-y-matices, file: 'propuesta del agente: HSK 1 por frecuencia
         (vida diaria)', date: '2026-12-11'}
+  - id: s.wo-qu-jichang-jie-ni
+    use: say
+    kind: formula
+    segments:
+      - {text: 我, ref: w.wo, pinyin: wǒ}
+      - {text: 去, ref: w.qu, pinyin: qù}
+      - {text: 机场, ref: w.jichang, pinyin: jīchǎng}
+      - {text: 接, ref: w.jie.pickup, pinyin: jiē}
+      - {text: 你, ref: w.ni, pinyin: nǐ}
+      - {text: 。}
+    translation: {es: Te voy a buscar al aeropuerto., en: I'll pick you up at the airport.}
+    source: {origin: inbox, batch: 023-2026-12-11-lo-basico-de-cada-dia, file: nota-2026-12-11-lo-basico-de-cada-dia.md, date: '2026-12-11'}
+  - id: s.wo-dai-ni-qu-zhuanzhuan
+    use: say
+    kind: formula
+    segments:
+      - {text: 我, ref: w.wo, pinyin: wǒ}
+      - {text: 带, ref: w.dai.take, pinyin: dài}
+      - {text: 你, ref: w.ni, pinyin: nǐ}
+      - {text: 去, ref: w.qu, pinyin: qù}
+      - {text: 转, ref: w.zhuan.stroll, pinyin: zhuàn}
+      - {text: 转, ref: w.zhuan.stroll, pinyin: zhuan, sandhi: 'zhuàn → zhuan, átono al doblarse'}
+      - {text: 。}
+    translation: {es: Te llevo a dar una vuelta., en: I'll show you around.}
+    source: {origin: inbox, batch: 023-2026-12-11-lo-basico-de-cada-dia, file: nota-2026-12-11-lo-basico-de-cada-dia.md, date: '2026-12-11'}
+  - id: s.qing-zai-zheli-ting-yixia
+    use: say
+    kind: formula
+    segments:
+      - {text: 请, ref: w.qing, pinyin: qǐng}
+      - {text: 在, ref: w.zai.at, pinyin: zài}
+      - {text: 这里, ref: w.zheli, pinyin: zhèlǐ}
+      - {text: 停, ref: w.ting.stop, pinyin: tíng}
+      - {text: 一下, ref: w.yixia, pinyin: yíxià}
+      - {text: 。}
+    translation: {es: 'Pare aquí, por favor.', en: Please stop here.}
+    source: {origin: inbox, batch: 023-2026-12-11-lo-basico-de-cada-dia, file: nota-2026-12-11-lo-basico-de-cada-dia.md, date: '2026-12-11'}
+  - id: s.wo-yao-zai-zheli-dai-yi-ge-xingqi
+    use: say
+    kind: formula
+    segments:
+      - {text: 我, ref: w.wo, pinyin: wǒ}
+      - {text: 要, ref: w.yao, pinyin: yào}
+      - {text: 在, ref: w.zai.at, pinyin: zài}
+      - {text: 这里, ref: w.zheli, pinyin: zhèlǐ}
+      - {text: 待, ref: w.dai.stay, pinyin: dāi}
+      - {text: 一, ref: w.num.yi, pinyin: yí, sandhi: true}
+      - {text: 个, ref: w.ge, pinyin: ge}
+      - {text: 星期, ref: w.xingqi, pinyin: xīngqī}
+      - {text: 。}
+    translation: {es: Me quedo aquí una semana., en: I'm staying here for a week.}
+    source: {origin: inbox, batch: 023-2026-12-11-lo-basico-de-cada-dia, file: nota-2026-12-11-lo-basico-de-cada-dia.md, date: '2026-12-11'}
+  - id: s.wo-milu-le
+    use: say
+    kind: formula
+    segments:
+      - {text: 我, ref: w.wo, pinyin: wǒ}
+      - {text: 迷路, ref: w.milu, pinyin: mílù}
+      - {text: 了, ref: w.le, pinyin: le}
+      - {text: 。}
+    translation: {es: Me he perdido., en: I'm lost.}
+    source: {origin: inbox, batch: 023-2026-12-11-lo-basico-de-cada-dia, file: nota-2026-12-11-lo-basico-de-cada-dia.md, date: '2026-12-11'}
+  - id: s.wo-zuotian-gang-dao-beijing
+    use: say
+    kind: formula
+    segments:
+      - {text: 我, ref: w.wo, pinyin: wǒ}
+      - {text: 昨天, ref: w.zuotian, pinyin: zuótiān}
+      - {text: 刚, ref: w.gang, pinyin: gāng}
+      - {text: 到, ref: w.dao.reach, pinyin: dào}
+      - {text: 北京, ref: w.beijing, pinyin: Běijīng}
+      - {text: 。}
+    translation: {es: Llegué ayer a Pekín., en: I only got to Beijing yesterday.}
+    source: {origin: inbox, batch: 023-2026-12-11-lo-basico-de-cada-dia, file: nota-2026-12-11-lo-basico-de-cada-dia.md, date: '2026-12-11'}
+  - id: s.zhe-shi-wo-diyici-lai-zhongguo
+    use: say
+    kind: formula
+    segments:
+      - {text: 这, ref: w.zhe, pinyin: zhè}
+      - {text: 是, ref: w.shi, pinyin: shì}
+      - {text: 我, ref: w.wo, pinyin: wǒ}
+      - {text: 第一次, ref: w.diyici, pinyin: dì-yī cì}
+      - {text: 来, ref: w.lai, pinyin: lái}
+      - {text: 中国, ref: w.zhongguo, pinyin: Zhōngguó}
+      - {text: 。}
+    translation: {es: Es la primera vez que vengo a China., en: This is my first time in China.}
+    source: {origin: inbox, batch: 023-2026-12-11-lo-basico-de-cada-dia, file: nota-2026-12-11-lo-basico-de-cada-dia.md, date: '2026-12-11'}
+  - id: s.wo-shi-lai-lvyou-de
+    use: say
+    kind: formula
+    segments:
+      - {text: 我, ref: w.wo, pinyin: wǒ}
+      - {text: 是, ref: w.shi, pinyin: shì}
+      - {text: 来, ref: w.lai, pinyin: lái}
+      - {text: 旅游, ref: w.lvyou, pinyin: lǚyóu}
+      - {text: 的, ref: w.de, pinyin: de}
+      - {text: 。}
+    translation: {es: He venido de turismo., en: I'm here on holiday.}
+    source: {origin: inbox, batch: 023-2026-12-11-lo-basico-de-cada-dia, file: nota-2026-12-11-lo-basico-de-cada-dia.md, date: '2026-12-11'}
+  - id: s.wo-shi-lai-chuchai-de
+    use: say
+    kind: formula
+    segments:
+      - {text: 我, ref: w.wo, pinyin: wǒ}
+      - {text: 是, ref: w.shi, pinyin: shì}
+      - {text: 来, ref: w.lai, pinyin: lái}
+      - {text: 出差, ref: w.chuchai, pinyin: chūchāi}
+      - {text: 的, ref: w.de, pinyin: de}
+      - {text: 。}
+    translation: {es: He venido por trabajo., en: I'm here on business.}
+    source: {origin: inbox, batch: 023-2026-12-11-lo-basico-de-cada-dia, file: nota-2026-12-11-lo-basico-de-cada-dia.md, date: '2026-12-11'}
+  - id: s.zheli-you-shenme-haowan-de-difang
+    use: say
+    kind: formula
+    segments:
+      - {text: 这里, ref: w.zheli, pinyin: zhèlǐ}
+      - {text: 有, ref: w.you.have, pinyin: yǒu}
+      - {text: 什么, ref: w.shenme, pinyin: shénme}
+      - {text: 好玩, ref: w.haowan, pinyin: hǎowán}
+      - {text: 的, ref: w.de, pinyin: de}
+      - {text: 地方, ref: w.difang, pinyin: dìfang}
+      - {text: ？}
+    translation: {es: '¿Qué sitios chulos hay por aquí?', en: 'What fun places are there around here?'}
+    source: {origin: inbox, batch: 023-2026-12-11-lo-basico-de-cada-dia, file: nota-2026-12-11-lo-basico-de-cada-dia.md, date: '2026-12-11'}
+  - id: s.fujin-you-chaoshi-ma
+    use: say
+    kind: formula
+    segments:
+      - {text: 附近, ref: w.fujin, pinyin: fùjìn}
+      - {text: 有, ref: w.you.have, pinyin: yǒu}
+      - {text: 超市, ref: w.chaoshi, pinyin: chāoshì}
+      - {text: 吗, ref: w.ma, pinyin: ma}
+      - {text: ？}
+    translation: {es: '¿Hay algún súper cerca?', en: 'Is there a supermarket nearby?'}
+    source: {origin: inbox, batch: 023-2026-12-11-lo-basico-de-cada-dia, file: nota-2026-12-11-lo-basico-de-cada-dia.md, date: '2026-12-11'}
+  - id: s.qu-huochezhan-zenme-zou
+    use: say
+    kind: formula
+    segments:
+      - {text: 去, ref: w.qu, pinyin: qù}
+      - {text: 火车站, ref: w.huochezhan, pinyin: huǒchēzhàn}
+      - {text: 怎么, ref: w.zenme, pinyin: zěnme}
+      - {text: 走, ref: w.zou, pinyin: zǒu}
+      - {text: ？}
+    translation: {es: '¿Cómo se va a la estación de tren?', en: 'How do I get to the train station?'}
+    source: {origin: inbox, batch: 023-2026-12-11-lo-basico-de-cada-dia, file: nota-2026-12-11-lo-basico-de-cada-dia.md, date: '2026-12-11'}
+  - id: s.yuan-bu-yuan
+    use: say
+    kind: formula
+    segments:
+      - {text: 远, ref: w.yuan.far, pinyin: yuǎn}
+      - {text: 不, ref: w.bu, pinyin: bu, sandhi: true}
+      - {text: 远, ref: w.yuan.far, pinyin: yuǎn}
+      - {text: ？}
+    translation: {es: '¿Está lejos?', en: 'Is it far?'}
+    source: {origin: inbox, batch: 023-2026-12-11-lo-basico-de-cada-dia, file: nota-2026-12-11-lo-basico-de-cada-dia.md, date: '2026-12-11'}
+  - id: s.yao-duo-chang-shijian
+    use: say
+    kind: formula
+    segments:
+      - {text: 要, ref: w.yao, pinyin: yào}
+      - {text: 多, ref: w.duo, pinyin: duō}
+      - {text: 长, ref: w.chang, pinyin: cháng}
+      - {text: 时间, ref: w.shijian, pinyin: shíjiān}
+      - {text: ？}
+    translation: {es: '¿Cuánto se tarda?', en: 'How long does it take?'}
+    source: {origin: inbox, batch: 023-2026-12-11-lo-basico-de-cada-dia, file: nota-2026-12-11-lo-basico-de-cada-dia.md, date: '2026-12-11'}
+  - id: s.keyi-bang-wo-paizhao-ma
+    use: say
+    kind: formula
+    segments:
+      - {text: 可以, ref: w.keyi, pinyin: kěyǐ}
+      - {text: 帮, ref: w.bang, pinyin: bāng}
+      - {text: 我, ref: w.wo, pinyin: wǒ}
+      - {text: 拍照, ref: w.paizhao, pinyin: pāizhào}
+      - {text: 吗, ref: w.ma, pinyin: ma}
+      - {text: ？}
+    translation: {es: '¿Me puedes hacer una foto?', en: 'Could you take a photo of me?'}
+    source: {origin: inbox, batch: 023-2026-12-11-lo-basico-de-cada-dia, file: nota-2026-12-11-lo-basico-de-cada-dia.md, date: '2026-12-11'}
+  - id: s.ni-xiang-qu-nali
+    use: say
+    kind: formula
+    segments:
+      - {text: 你, ref: w.ni, pinyin: nǐ}
+      - {text: 想, ref: w.xiang, pinyin: xiǎng}
+      - {text: 去, ref: w.qu, pinyin: qù}
+      - {text: 哪里, ref: w.nali, pinyin: nǎlǐ}
+      - {text: ？}
+    translation: {es: '¿Adónde quieres ir?', en: 'Where would you like to go?'}
+    source: {origin: inbox, batch: 023-2026-12-11-lo-basico-de-cada-dia, file: nota-2026-12-11-lo-basico-de-cada-dia.md, date: '2026-12-11'}
+  - id: s.yaodian-zai-nali
+    use: say
+    kind: formula
+    segments:
+      - {text: 药店, ref: w.yaodian, pinyin: yàodiàn}
+      - {text: 在, ref: w.zai.at, pinyin: zài}
+      - {text: 哪里, ref: w.nali, pinyin: nǎlǐ}
+      - {text: ？}
+    translation: {es: '¿Dónde hay una farmacia?', en: 'Where''s a pharmacy?'}
+    source: {origin: inbox, batch: 023-2026-12-11-lo-basico-de-cada-dia, file: nota-2026-12-11-lo-basico-de-cada-dia.md, date: '2026-12-11'}

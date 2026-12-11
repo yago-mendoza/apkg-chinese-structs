@@ -445,3 +445,289 @@ exercises:
     prompt: {text: 'Escribe el tono de cada sílaba (1–4, 5 = neutro).', hanzi: 还不错, pinyin: hai bu cuo}
     answer: {typed: '224', hanzi: 还不错, pinyin: hái búcuò, meaning: está bastante bien}
     comments: []
+  - id: x.nuance.pa-danxin
+    added: '2026-12-11'
+    lang: es
+    type: nuance
+    targets: [w.pa, w.danxin]
+    skills: [comprehension, discrimination]
+    prompt: {text: '别怕 y 别担心: ¿a quién le dices cada uno?'}
+    answer: {short: '别怕: a quien tiene miedo · 别担心: a quien está preocupado', meaning: 'Los dos calman a alguien ante algo malo.
+        别怕 «no tengas miedo» es para el susto o el miedo de ahora; 别担心 «no te preocupes», para lo que le da vueltas a la cabeza.'}
+    comments: []
+  - id: x.dictation.danxin
+    added: 2026-12-11
+    lang: es
+    type: listen
+    targets: [w.danxin]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: dan1 xin1, hanzi: 担心, pinyin: dānxīn, meaning: preocuparse}
+    comments: []
+  - id: x.produce.danxin
+    added: 2026-12-11
+    lang: es
+    type: produce
+    targets: [w.danxin]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «preocuparse»? Escribe el pinyin.'}
+    answer: {typed: dan1 xin1, hanzi: 担心, pinyin: dānxīn, meaning: preocuparse}
+    comments: []
+  - id: x.read.danxin
+    added: 2026-12-11
+    lang: es
+    type: read
+    targets: [w.danxin]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 担心}
+    answer: {hanzi: 担心, pinyin: dānxīn, meaning: preocuparse}
+    comments: []
+  - id: x.dictation.pa
+    added: 2026-12-11
+    lang: es
+    type: listen
+    targets: [w.pa]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: pa4, hanzi: 怕, pinyin: pà, meaning: 'tener miedo, temer'}
+    comments: []
+  - id: x.produce.pa
+    added: 2026-12-11
+    lang: es
+    type: produce
+    targets: [w.pa]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «tener miedo, temer»? Escribe el pinyin.'}
+    answer: {typed: pa4, hanzi: 怕, pinyin: pà, meaning: 'tener miedo, temer'}
+    comments: []
+  - id: x.read.pa
+    added: 2026-12-11
+    lang: es
+    type: read
+    targets: [w.pa]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 怕}
+    answer: {hanzi: 怕, pinyin: pà, meaning: 'tener miedo, temer'}
+    comments: []
+  - id: x.dictation.ku
+    added: 2026-12-11
+    lang: es
+    type: listen
+    targets: [w.ku]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: ku1, hanzi: 哭, pinyin: kū, meaning: llorar}
+    comments: []
+  - id: x.produce.ku
+    added: 2026-12-11
+    lang: es
+    type: produce
+    targets: [w.ku]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «llorar»? Escribe el pinyin.'}
+    answer: {typed: ku1, hanzi: 哭, pinyin: kū, meaning: llorar}
+    comments: []
+  - id: x.read.ku
+    added: 2026-12-11
+    lang: es
+    type: read
+    targets: [w.ku]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 哭}
+    answer: {hanzi: 哭, pinyin: kū, meaning: llorar}
+    comments: []
+  - id: x.dictation.xiangxin
+    added: 2026-12-11
+    lang: es
+    type: listen
+    targets: [w.xiangxin]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: xiang1 xin4, hanzi: 相信, pinyin: xiāngxìn, meaning: 'creer (a alguien), confiar en'}
+    comments: []
+  - id: x.produce.xiangxin
+    added: 2026-12-11
+    lang: es
+    type: produce
+    targets: [w.xiangxin]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «creer (a alguien), confiar en»? Escribe el pinyin.'}
+    answer: {typed: xiang1 xin4, hanzi: 相信, pinyin: xiāngxìn, meaning: 'creer (a alguien), confiar en'}
+    comments: []
+  - id: x.read.xiangxin
+    added: 2026-12-11
+    lang: es
+    type: read
+    targets: [w.xiangxin]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 相信}
+    answer: {hanzi: 相信, pinyin: xiāngxìn, meaning: 'creer (a alguien), confiar en'}
+    comments: []
+  - id: x.dictation.xiwang
+    added: 2026-12-11
+    lang: es
+    type: listen
+    targets: [w.xiwang]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: xi1 wang4, hanzi: 希望, pinyin: xīwàng, meaning: 'esperar, desear; esperanza'}
+    comments: []
+  - id: x.produce.xiwang
+    added: 2026-12-11
+    lang: es
+    type: produce
+    targets: [w.xiwang]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «esperar, desear; esperanza»? Escribe el pinyin.'}
+    answer: {typed: xi1 wang4, hanzi: 希望, pinyin: xīwàng, meaning: 'esperar, desear; esperanza'}
+    comments: []
+  - id: x.read.xiwang
+    added: 2026-12-11
+    lang: es
+    type: read
+    targets: [w.xiwang]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 希望}
+    answer: {hanzi: 希望, pinyin: xīwàng, meaning: 'esperar, desear; esperanza'}
+    comments: []
+  - id: x.dictation.touteng
+    added: 2026-12-11
+    lang: es
+    type: listen
+    targets: [w.touteng]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: tou2 teng2, hanzi: 头疼, pinyin: tóuténg, meaning: dolor de cabeza; tener dolor de cabeza}
+    comments: []
+  - id: x.produce.touteng
+    added: 2026-12-11
+    lang: es
+    type: produce
+    targets: [w.touteng]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «dolor de cabeza; tener dolor de cabeza»? Escribe el pinyin.'}
+    answer: {typed: tou2 teng2, hanzi: 头疼, pinyin: tóuténg, meaning: dolor de cabeza; tener dolor de cabeza}
+    comments: []
+  - id: x.read.touteng
+    added: 2026-12-11
+    lang: es
+    type: read
+    targets: [w.touteng]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 头疼}
+    answer: {hanzi: 头疼, pinyin: tóuténg, meaning: dolor de cabeza; tener dolor de cabeza}
+    comments: []
+  - id: x.dictation.ganmao
+    added: 2026-12-11
+    lang: es
+    type: listen
+    targets: [w.ganmao]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: gan3 mao4, hanzi: 感冒, pinyin: gǎnmào, meaning: resfriado; resfriarse}
+    comments: []
+  - id: x.produce.ganmao
+    added: 2026-12-11
+    lang: es
+    type: produce
+    targets: [w.ganmao]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «resfriado; resfriarse»? Escribe el pinyin.'}
+    answer: {typed: gan3 mao4, hanzi: 感冒, pinyin: gǎnmào, meaning: resfriado; resfriarse}
+    comments: []
+  - id: x.read.ganmao
+    added: 2026-12-11
+    lang: es
+    type: read
+    targets: [w.ganmao]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 感冒}
+    answer: {hanzi: 感冒, pinyin: gǎnmào, meaning: resfriado; resfriarse}
+    comments: []
+  - id: x.produce.bie-danxin
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.bie-danxin
+    targets: [s.bie-danxin]
+    context: [w.bie, w.danxin]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «No te preocupes.»'}
+    answer: {meaning: No te preocupes.}
+    comments: []
+  - id: x.produce.bie-pa
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.bie-pa
+    targets: [s.bie-pa]
+    context: [w.bie, w.pa]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «¡No tengas miedo!»'}
+    answer: {meaning: ¡No tengas miedo!}
+    comments: []
+  - id: x.produce.bie-ku-le
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.bie-ku-le
+    targets: [s.bie-ku-le]
+    context: [w.bie, w.ku, w.le]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «No llores más.»'}
+    answer: {meaning: No llores más.}
+    comments: []
+  - id: x.produce.wo-xiangxin-ni
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.wo-xiangxin-ni
+    targets: [s.wo-xiangxin-ni]
+    context: [w.wo, w.xiangxin, w.ni]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Te creo.»'}
+    answer: {meaning: Te creo.}
+    comments: []
+  - id: x.produce.xiwang-ni-xihuan
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.xiwang-ni-xihuan
+    targets: [s.xiwang-ni-xihuan]
+    context: [w.xiwang, w.ni, w.xihuan]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Espero que te guste.»'}
+    answer: {meaning: Espero que te guste.}
+    comments: []
+  - id: x.produce.wo-touteng
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.wo-touteng
+    targets: [s.wo-touteng]
+    context: [w.wo, w.touteng]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Me duele la cabeza.»'}
+    answer: {meaning: Me duele la cabeza.}
+    comments: []
+  - id: x.produce.wo-ganmao-le
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.wo-ganmao-le
+    targets: [s.wo-ganmao-le]
+    context: [w.wo, w.ganmao, w.le]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Estoy resfriado.»'}
+    answer: {meaning: Estoy resfriado.}
+    comments: []
+  - id: x.charsound.xiang-2
+    added: 2026-12-11
+    lang: es
+    type: charsound
+    targets: [w.xiangxin, w.shuxiang]
+    skills: [reading, pinyin, tones]
+    prompt: {text: '¿Cómo suena este hanzi? Escribe la sílaba con su tono.', hanzi: 相}
+    answer: {typed: xiang1, hanzi: 相, pinyin: xiāng, meaning: 'Sale en 相信 xiāngxìn «creer (a alguien), confiar en», 属相 shǔxiang
+        «signo del zodiaco chino».'}
+    comments: []
