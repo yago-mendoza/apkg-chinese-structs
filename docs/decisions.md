@@ -780,3 +780,25 @@ Aplica a todo el libro la forma de «Las lecciones parten de una pregunta» (arr
 - **Lo que queda abierto**, en `gaps` o como aviso de `check`: 比较 en el mapa de grado, una frase con 不都, una con 吃多了, 着 y 地 con pocas frases; `l.scene-hobbies` sin trampa; `l.place-after-verb`, `l.time-off`, `l.scene-weekend` y `l.chule` sin tarjeta especial que las practique.
 
 Vive en: `3-data/lessons.yaml`, `3-data/lexicon/cortesia.yaml` (`g.can`) y `docs/design.md` («Lecciones»).
+
+### 2026-12-11 · Lo cotidiano primero: el orden de las nuevas, por puntuación
+
+YAGO: que lo que sale primero sea lo que le sirve en la charla de todos los días, y no un 堂姐 de clase mientras 早饭 espera al final; lo de clase, con más peso, pero una palabra de clase muy rara, algo después y aun así antes que otra igual de rara de fuera: «es encontrar el ajuste».
+
+- **Una puntuación en vez de bloques** (interruptor nuevo `everyday-first`). Sustituye a las dos colas de clase (`CLASS_RECENT_SHARE`, decisión del lote 012) y al «después, el resto nivel a nivel»: cada nueva suma lo cotidiano (tema y función al hablar, `settings/everyday.json`), la frecuencia hablada (wordfreq), lo básico del HSK, los hanzi que ya conoce y su fuente; la de una tarjeta es la de su objetivo más débil. Lo de clase conserva todo su peso si es común, y una parte (`order-odd-class-keep`) si es raro. Se ordena por puntuación en tramos de cinco días, mezclados por dentro como siempre; lo que se ve en el anverso sigue saliendo antes, y lo ya visto, 3 de cada 10.
+- **Los pesos, en `settings/pipeline.json`** (`order-weight-*`, `order-odd-*`, `order-common-above`, `order-class-recency`), que el código lee por primera vez (`setting`, `order_weights`). Elegidos simulando el orden con la última foto del progreso: en las primeras 600, dos tercios siguen siendo de clase; 堂姐 sale detrás de 早饭 y 睡觉. Descartado: constantes en el código.
+- **La frecuencia, congelada en `sources/wordfreq/`** (`zh-zipf.tsv`, de wordfreq 3.1.1, que genera `tools/word_frequency.py`), no en `3-data/` ni en los ajustes: es material de fuera con licencia CC BY-SA 4.0. La tabla de temas va en `settings/everyday.json` y no en `3-data/themes.yaml`, porque es un ajuste de orden, no un dato del tema.
+- **El aviso**: `check` dice si en las próximas 400 nuevas sale algo raro mientras esperan básicos cotidianos de un nivel más bajo (`everyday_order_warnings`).
+- Sigue igual: `source-order` (ahora reparte el peso de fuente), `met-first-order` y `MET_SHARE`, `context-before-card`, `interleave-by-skill`, `stage-gap`. `class-first-order` conserva su id con el título «Lo de clase, con más peso».
+
+Vive en: `docs/goal.md` («Qué entra y qué sale primero»), `docs/design.md` («Anki», «Orden de nuevas»), `docs/norms.md`, `settings/pipeline.json`, `settings/everyday.json`, `sources/wordfreq/`, `anki.py` (`new_card_order`, `order_scores`), pruebas `EverydayFirst`.
+
+### 2026-12-11 · El reverso según la clase de tarjeta
+
+YAGO pidió que cada tarjeta lleve lo que le toca, sin paneles de relleno: «no custom panels»; y aprobó cambiar el código del mazo para ello («lo de cambiar el código de mazo me parece bien»).
+
+- **Tres clases** (interruptor nuevo `back-by-card-kind`). La tarjeta de una lección (calco, matiz, construir, comprensión) lleva bajo la línea solo el enlace a su lección. La de una palabra lleva su ficha resumida (qué significa, sus caracteres con lo que significan, su mnemotecnia, otra palabra corriente que comparte un carácter y el enlace a la ficha entera) y sus propias notas, sin la lección, sin las mnemotecnias de sus caracteres ni «Sus caracteres» ni «Conexión». La de una frase no lleva nada de sus palabras (se acaba el «Para recordar 我» en las frases): su propia explicación y, como mucho, su lección.
+- **Sustituye a «Ningún reverso vacío»** (2026-11-30): `min-help-panels` pasa de 2 a 0, y `spread_mnemonics` solo actúa con el interruptor apagado. Los ids no cambian.
+- Solo cambia el contenido del reverso: mismo GUID, mismo progreso; lo verá en Anki en el siguiente `push`.
+
+Vive en: `docs/design.md` («Tarjetas»: «El reverso según la clase de tarjeta», «Pastillas»; «Lecciones»), `docs/goal.md` («El reverso, de más a menos importante»), `docs/norms.md`, `settings/pipeline.json`, `anki.py` (`back_kind`, `BACK_KEEP`, `word_ficha`), pruebas `BackByCardKind`.
