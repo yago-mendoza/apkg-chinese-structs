@@ -1070,20 +1070,21 @@ class Batch011(unittest.TestCase):
         cls.xby = {x["id"]: x for x in cls.exercises}
 
     def test_class_comes_first_whatever_the_level(self):
-        # Desde «lo cotidiano primero» (2026-12-11) lo de clase pesa más, pero no lo adelanta todo: 猜 (HSK 5, de clase)
-        # ya no sale antes que 做 (HSK 1, de lo más frecuente), aunque sí antes que lo de su nivel que no es de clase, y
-        # la parte delantera sigue siendo de clase.
+        # Desde «lo cotidiano primero» (2026-12-11) lo de clase tiene su parte de las posiciones (`order-class-share`,
+        # casi la mitad), sea del nivel que sea: 猜 (HSK 5, de clase) sale antes que lo de su nivel que no es de clase,
+        # aunque ya no antes que todo lo básico.
         import statistics
         order = anki.new_card_order(self.entries, self.sentences, self.exercises)
-        levels = anki.hsk_levels()
         first = lambda x: (x.get("targets") or [None])[0]
         cai = min(order[x["id"]] for x in self.exercises if first(x) == "w.cai.guess")
-        level5 = [order[x["id"]] for x in self.exercises if first(x) and not anki.class_date(x, self.eby, self.sby)
-                  and anki.level_of(first(x), self.eby, self.sby, levels) == 5]
-        self.assertLess(cai, statistics.median(level5))
+        score = anki.order_scores(self.entries, self.sentences, self.exercises)
+        mine = max(score[x["id"]] for x in self.exercises if first(x) == "w.cai.guess")
+        alike = [order[x["id"]] for x in self.exercises if not anki.class_date(x, self.eby, self.sby)
+                 and abs(score[x["id"]] - mine) < 0.05]                 # lo igual de útil que no es de clase
+        self.assertLess(cai, statistics.median(alike))
         cards = sorted(self.exercises, key=lambda x: order[x["id"]])
         head = [bool(anki.class_date(x, self.eby, self.sby)) for x in cards[:300]]
-        self.assertGreater(sum(head) / len(head), 0.6)
+        self.assertAlmostEqual(sum(head) / len(head), anki.class_share(), delta=0.12)   # casi la mitad
         # Y la clase más reciente, de las primeras.
         newest = max(d for d in (anki.class_date(x, self.eby, self.sby) for x in self.exercises) if d)
         self.assertLess(min(order[x["id"]] for x in self.exercises
@@ -1162,7 +1163,7 @@ class MetFirst(unittest.TestCase):
             self.assertEqual(self.order(met), before)
 
     def test_met_share_leaves_class_in_front(self):
-        # Muchas de clase y muchas ya vistas: en la parte delantera, de cada 10, unas 3 de lo ya visto.
+        # Muchas de clase y muchas ya vistas: lo de clase, su parte; lo ya visto, lo demás.
         entries = [dict(e) for e in self.entries]
         exercises = []
         for n in range(20):
@@ -1175,7 +1176,9 @@ class MetFirst(unittest.TestCase):
         order = anki.new_card_order(entries, self.sentences, exercises, met=met)
         first = sorted(order, key=order.get)[:20]
         share = sum(x.startswith("x.read.m") for x in first) / len(first)
-        self.assertAlmostEqual(share, anki.MET_SHARE, delta=0.1)
+        # Lo ya visto toma `MET_SHARE` de lo que no es de clase; aquí no hay nada más fuera de clase: toda esa parte.
+        self.assertAlmostEqual(share, 1 - anki.class_share(), delta=0.1)
+        self.assertTrue(any(x.startswith("x.read.c") for x in first[:3]))
 
 
 class ToneColors(unittest.TestCase):

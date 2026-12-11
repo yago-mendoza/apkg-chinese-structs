@@ -124,7 +124,10 @@ class EverydayFirst(unittest.TestCase):
                         word("w.jintian", "今天", "jīntiān", "tiempo", "class"),
                         word("w.shui", "水", "shuǐ", "comida", "class"),
                         # La misma palabra rara, sin ser de clase: «igual de rara».
-                        word("w.tangjie-agent", "堂姐", "tángjiě", "familia", "gaps")]
+                        word("w.tangjie-agent", "堂姐", "tángjiě", "familia", "gaps"),
+                        # Y lo demás corriente que no es de clase, que en el mazo es mucho más que lo de clase.
+                        word("w.chi", "吃", "chī", "comida", "inbox"), word("w.he", "喝", "hē", "comida", "inbox"),
+                        word("w.mai", "买", "mǎi", "compras", "inbox"), word("w.kan", "看", "kàn", "verbos", "inbox")]
         self.exercises = [read(e["id"]) for e in self.entries]
 
     def scores(self):
@@ -165,8 +168,8 @@ class EverydayFirst(unittest.TestCase):
         ranked = sorted(order, key=order.get)
         head = sum(map(is_class, ranked[:300])) / 300
         overall = sum(map(is_class, ranked)) / len(ranked)
-        self.assertGreater(head, 0.6)
-        self.assertGreater(head, overall + 0.2)
+        self.assertAlmostEqual(head, anki.class_share(), delta=0.12)   # casi la mitad (`order-class-share`)
+        self.assertGreater(head, overall)
 
     def test_weights_come_from_the_settings_file(self):
         self.assertEqual(anki.order_weights()["source"], anki.setting("order-weight-source"))
@@ -180,6 +183,17 @@ class EverydayFirst(unittest.TestCase):
         with mock.patch.object(anki, "order_weights", lambda: off):
             sc = self.scores()
         self.assertGreater(sc["w.tangjie"], sc["w.zaofan"])
+
+    def test_everyday_basics_and_functions_come_first_outside_class(self):
+        # Lo básico de cada día (`basics`, `core_words` en settings/everyday.json) delante de lo demás que no es de
+        # clase, aunque wordfreq o la lista del HSK lo pongan bajo.
+        entries = [word("w.zaofan", "早饭", "zǎofàn", "comida", "gaps"),
+                   word("w.jingli", "经理", "jīnglǐ", "trabajo", "inbox"),
+                   word("w.touteng", "头疼", "tóuténg", "estados", "inbox")]
+        entries[2]["source"]["batch"] = "023-2026-12-11-lo-basico-de-cada-dia"
+        sc = anki.order_scores(entries, [], [read(e["id"]) for e in entries])
+        self.assertGreater(sc["x.read.w.zaofan"], sc["x.read.w.jingli"])
+        self.assertGreater(sc["x.read.w.touteng"], sc["x.read.w.jingli"])
 
     def test_check_warns_of_a_rare_word_before_lower_level_basics(self):
         order = {"x.read.w.tangjie": 0, "x.read.w.zaofan": 1, "x.read.w.shuijiao": 2}
