@@ -295,10 +295,30 @@ class Provenance(unittest.TestCase):
 
 
 class Panels(LessonsCase):
-    def fields(self, xid):
+    """Los paneles de lección y de mnemotecnia. Con `back-by-card-kind` (2026-12-11) la tarjeta de una palabra ya no
+    lleva la lección ni las mnemotecnias sueltas (lleva su ficha): estas pruebas miran los paneles con el interruptor
+    apagado, salvo `by_kind=True`."""
+
+    def fields(self, xid, by_kind=False):
         eby, sby = {e["id"]: e for e in ENTRIES}, {s["id"]: s for s in SENTENCES}
         ex = next(x for x in EXERCISES if x["id"] == xid)
-        return anki.strip_notebook_links(anki.strip_tone_spans(anki.card_fields(ex, eby, sby, {}, set())["notes"]))
+        with mock.patch.object(anki, "back_by_kind", lambda: by_kind):
+            notes = anki.card_fields(ex, eby, sby, {}, set())["notes"]
+        return anki.strip_notebook_links(anki.strip_tone_spans(notes))
+
+    def test_by_card_kind_the_lesson_goes_to_lesson_cards_not_word_cards(self):
+        self.assertNotIn("pill--lesson", self.fields("x.read.hen", by_kind=True))
+        self.assertIn("note--ficha", self.fields("x.read.hen", by_kind=True))
+        self.assertIn("leccion=l.adjective-is-verb", self.fields("x.calque.hen-adj", by_kind=True))
+
+    def test_by_card_kind_the_ficha_keeps_the_mnemonic_aim_and_author(self):
+        shape, meaning = self.fields("x.read.shi", by_kind=True), self.fields("x.read.ma.horse", by_kind=True)
+        self.assertNotIn("note--mnemonic", shape)
+        self.assertIn("Para recordar la forma", shape)
+        self.assertIn(anki.MUSEUM_URL + "%E6%98%AF", shape)
+        self.assertIn("Para recordar el significado", meaning)
+        self.assertIn("fc-mnem--mine", meaning)
+        self.assertIn('<span class="by by--yago">tuya</span>', meaning)
 
     def test_card_with_a_lesson_gets_one_panel_with_its_link(self):
         # Con `card-pills` (2026-12-05), la lección es una pastilla que enlaza a la web, con su título en la etiqueta.
