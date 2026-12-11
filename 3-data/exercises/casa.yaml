@@ -603,7 +603,7 @@ exercises:
     targets: [w.guan]
     skills: [listening, pinyin, tones]
     prompt: {text: Escucha y escribe el pinyin., audio: true}
-    answer: {typed: guan1, hanzi: 关, pinyin: guān, meaning: cerrar; apagar}
+    answer: {typed: guan1, hanzi: 关, pinyin: guān, meaning: 'cerrar (también la luz o un aparato: apagarlo)'}
     comments: []
   - id: x.read.guan
     added: 2026-10-11
@@ -612,7 +612,7 @@ exercises:
     targets: [w.guan]
     skills: [reading, pinyin]
     prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 关}
-    answer: {hanzi: 关, pinyin: guān, meaning: cerrar; apagar}
+    answer: {hanzi: 关, pinyin: guān, meaning: 'cerrar (también la luz o un aparato: apagarlo)'}
     comments: []
   - id: x.dictation.zhuozi
     added: 2026-10-16
@@ -971,7 +971,7 @@ exercises:
     targets: [w.lou]
     skills: [listening, pinyin, tones]
     prompt: {text: Escucha y escribe el pinyin., audio: true}
-    answer: {typed: lou2, hanzi: 楼, pinyin: lóu, meaning: 'edificio; planta, piso'}
+    answer: {typed: lou2, hanzi: 楼, pinyin: lóu, meaning: 'planta, piso (de un edificio)'}
     comments: []
   - id: x.produce.lou
     added: 2026-10-31
@@ -979,8 +979,8 @@ exercises:
     type: produce
     targets: [w.lou]
     skills: [production, pinyin]
-    prompt: {text: '¿Cómo se dice «edificio; planta, piso»? Escribe el pinyin.'}
-    answer: {typed: lou2, hanzi: 楼, pinyin: lóu, meaning: 'edificio; planta, piso'}
+    prompt: {text: '¿Cómo se dice «planta, piso (de un edificio)»? Escribe el pinyin.'}
+    answer: {typed: lou2, hanzi: 楼, pinyin: lóu, meaning: 'planta, piso (de un edificio)'}
     comments: []
   - id: x.read.lou
     added: 2026-10-31
@@ -989,7 +989,7 @@ exercises:
     targets: [w.lou]
     skills: [reading, pinyin]
     prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 楼}
-    answer: {hanzi: 楼, pinyin: lóu, meaning: 'edificio; planta, piso'}
+    answer: {hanzi: 楼, pinyin: lóu, meaning: 'planta, piso (de un edificio)'}
     comments: []
   - id: x.contrast.xi.wash
     added: 2026-10-31
@@ -1317,7 +1317,7 @@ exercises:
     type: produce
     sentence: s.wo-dao-jia-zai-kan
     targets: [s.wo-dao-jia-zai-kan]
-    context: [w.wo, w.dao.reach, w.jia, w.zai.again, w.kan]
+    context: [w.wo, w.dao.reach, w.jia, w.zai.then, w.kan]
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «Lo miro cuando llegue a casa.»'}
     answer: {meaning: Lo miro cuando llegue a casa.}
@@ -1490,7 +1490,7 @@ exercises:
     type: produce
     sentence: s.wo-yao-shangchuang-shuijiao-le
     targets: [s.wo-yao-shangchuang-shuijiao-le]
-    context: [w.wo, w.yao, w.shangchuang, w.shuijiao, w.le]
+    context: [w.wo, w.yao.will, w.shangchuang, w.shuijiao, w.le]
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «Me voy a la cama a dormir.»'}
     answer: {meaning: Me voy a la cama a dormir.}
@@ -1960,7 +1960,7 @@ exercises:
     type: produce
     sentence: s.chifan-qian-yao-xi-shou
     targets: [s.chifan-qian-yao-xi-shou]
-    context: [w.chifan, w.qian.before, w.yao, w.xi.wash, w.shou.hand]
+    context: [w.chifan, w.qian.before, w.yao.must, w.xi.wash, w.shou.hand]
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «Antes de comer hay que lavarse las manos.»'}
     answer: {meaning: Antes de comer hay que lavarse las manos.}

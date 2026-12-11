@@ -4,7 +4,8 @@
 
 ## Vocabulario
 
-- ✅🃏 问题 wèntí [wən˥˩ tʰi˧˥] · pregunta; problema · _sustantivo_ · Palabra a palabra: 问 «preguntar» + 题 «tema, ejercicio». · 题 lleva 是 a la izquierda, que le daba el sonido (hoy ya no se parece: tí), y 页 «página» a la derecha. · 💡 问题 es «pregunta» y también «problema»: 我有一个问题 «tengo una pregunta», 没问题 «sin problema», 好问题 «¡buena pregunta!». · Lo que preguntas 问 sobre un tema 题: una pregunta; y si no tiene respuesta, un problema.
+- ✅🃏 问题 wèntí [wən˥˩ tʰi˧˥] · pregunta · _sustantivo_ · 💡 问题 es «pregunta»: 我有一个问题 «tengo una pregunta», 好问题 «¡buena pregunta!». · Palabra a palabra: 问 «preguntar» + 题 «tema, ejercicio». · 题 lleva 是 a la izquierda, que le daba el sonido (hoy ya no se parece: tí), y 页 «página» a la derecha. · Lo que preguntas 问 sobre un tema 题: una pregunta.
+- ✅ 问题 wèntí [wən˥˩ tʰi˧˥] · problema · _sustantivo_ · 💡 El mismo 问题 de «pregunta», aquí «problema»: 我遇到了一个问题 «me he encontrado con un problema», 没问题 «sin problema».
 - ✅🃏 懂 dǒng [tʊŋ˧˩˧] · entender, comprender · _verbo_ · Solo es verbo: 我懂了 «ya lo entiendo»; 听不懂 «no lo entiendo (al oírlo)». 明白 es lo mismo, y además puede ser adjetivo, «claro»: 很明白 «muy claro». · 懂: el corazón 忄, de pie a la izquierda, y 董 dǒng, que da el sonido: entender de corazón. 喜 de 喜欢 no lleva nada a su izquierda. · Con 得 (de) en medio, sí se puede: 我听得懂 wǒ tīngdedǒng «soy capaz de entenderlo». Con 不, no: 我听不懂. Y 没听懂 es que esta vez no lo entendiste.
 - ✅🃏 意思 yìsi [i˥˩ sɯ] · significado, sentido · _sustantivo_ · 这个是什么意思？ «¿qué significa esto?». Es el mismo 意思 de 不好意思, literalmente «no es buena intención». · 意: una voz 音 que sale del corazón 心: una intención. 思: un campo 田 de ideas cultivado en el corazón 心: pensar. · 什么意思？ «¿qué significa?»; 我的意思是… «lo que quiero decir es…». · 你是什么意思？ puede sonar desafiante; sin tensión, 你是说…？ «¿quieres decir que…?». · 意 y 思 casi nunca van solos. · Para corregirte al hablar: 不对 «no, espera», 其实 qíshí [HSK 3] «en realidad», 应该说 «mejor dicho», 我的意思是… «lo que quiero decir es…». Mientras piensas, 呃 è, «eh…».
 - ✅🃏 清楚 qīngchu [tɕʰiŋ˥ ʈʂʰu] · claro, nítido (que se ve o se oye bien) · _adjetivo_ · 我没听清楚 «no lo he oído bien»: el problema es el sonido, no entenderlo. 清 lleva 青 qīng, que le da el sonido, como a 请 qǐng. · Detrás del verbo, 清楚 dice que algo se percibe bien: 听清楚 «oír bien», 看清楚 «ver bien», 说清楚 «explicar bien». · 💡 Oírlo y no entenderlo: 听不懂. No oír nada: 听不见. · Agua limpia 清 donde se ve el fondo: claro. Qīng, alto y nítido; chu, flojo.
@@ -35,7 +36,7 @@
 - ✅🃏 英语 Yīngyǔ [iŋ˥ y˧˩˧] · inglés (el idioma) · _nombre propio_ · 英语 y 英文 son los dos «inglés»; 英语 es la lengua que se habla, 英文 sobre todo la escrita, pero en la charla se cruzan. · El 英 de 英国 «Inglaterra» y 语 «lengua» (讠, la palabra): la lengua de Inglaterra.
 - ✅🃏 是不是 shì bu shì [ʂɨ˥˩ pu ʂɨ˥˩] · ¿no?, ¿verdad que…? · _verbo_ · Pregunta sí o no con 是 y 不是: 你是不是累了？ «estás cansado, ¿no?». Delante del verbo pregunta por todo lo que sigue. · Sí 是, no 不是: la pregunta pone las dos respuestas sobre la mesa.
 - ✅🃏 听见 tīngjiàn [tʰiŋ˥ tɕjɛn˥˩] · oír (que llega el sonido) · _verbo_ · 听 es escuchar; 见 dice que llega: 听见 «oír». 没听见 «no lo he oído», 听不见 «no se oye». · Escuchar 听 y que se vea 见 el resultado: el sonido te llega.
-- ✅🃏 原来 yuánlái [ɥœn˧˥ laɪ˧˥] · así que (era eso); al principio · _adverbio_ · Para cuando por fin entiendes algo: 原来是这样！ «¡ah, así que era eso!». También es «al principio, antes»: 原来我住在这里. · Lo que venía 来 desde el origen 原: así que era eso desde el principio.
+- ✅🃏 原来 yuánlái [ɥœn˧˥ laɪ˧˥] · así que (era eso) · _adverbio_ · Para cuando por fin entiendes algo: 原来是这样！ «¡ah, así que era eso!». · Lo que venía 来 desde el origen 原: así que era eso desde el principio.
 - ✅🃏 没想到 méi xiǎngdào [meɪ˧˥ ɕjɑŋ˧˩˧ tɑʊ˥˩] · no me esperaba, quién iba a decir · _expresión_ · Palabra a palabra: 没 «no» + 想到 «llegar a pensar»: no se me había ocurrido. 没想到这么好吃！ «¡no me esperaba que estuviera tan bueno!». · No 没 llegó 到 a pasarte por la cabeza 想: la sorpresa.
 - ✅🃏 怪不得 guàibude [kwaɪ˥˩ pu tɤ] · con razón, ya decía yo · _adverbio_ · Cuando algo por fin se explica: 怪不得你的中文这么好！ «¡con razón hablas tan bien chino!». · No se puede 不得 culpar 怪: ahora todo tiene sentido.
 - ✅🃏 差不多 chàbuduō [ʈʂʰa˥˩ pu twɔ˥] · casi, más o menos igual · _expresión_ · 跟西班牙差不多 «es más o menos como en España», 差不多了 «ya casi está». Lo contrario, 不一样. · La diferencia 差 no 不 es mucha 多: casi igual.
@@ -87,7 +88,7 @@ Delante del verbo, de menos a más: 他可能来 «puede que venga», 他会来 
 - ✅🃏 我没听明白。 · wǒ méi tīng míngbai · No lo he entendido (al oírlo).
 - ✅🃏 我要睡觉了，但是我还想跟你聊天。 · wǒ yào shuìjiào le dànshì wǒ hái xiǎng gēn nǐ liáotiān · Me voy a dormir, pero aún me apetece seguir charlando contigo.
 - ✅🃏 别说话！ · bié shuōhuà · ¡No hables! (¡Calla!)
-- ✅🃏 有问题吗？ · yǒu wèntí ma · ¿Hay algún problema? (¿alguna pregunta?)
+- ✅🃏 有问题吗？ · yǒu wèntí ma · ¿Alguna pregunta?
 - ✅🃏 请告诉我。 · qǐng gàosu wǒ · Dímelo, por favor.
 - ✅🃏 我忘记了。 · wǒ wàngjì le · Se me ha olvidado.
 - ✅🃏 我明白了。 · wǒ míngbai le · Ya lo entiendo.

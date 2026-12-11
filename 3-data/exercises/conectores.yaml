@@ -301,8 +301,8 @@ exercises:
     group: g.zai-zai
     targets: [w.zai.again]
     skills: [reading, discrimination]
-    prompt: {text: '¿Cuál es zài, «otra vez, de nuevo; luego, después»?'}
-    answer: {hanzi: 再, pinyin: zài, meaning: 'otra vez, de nuevo; luego, después'}
+    prompt: {text: '¿Cuál es zài, «otra vez, de nuevo»?'}
+    answer: {hanzi: 再, pinyin: zài, meaning: 'otra vez, de nuevo'}
     comments: []
   - id: x.dictation.zai.again
     added: 2026-10-05
@@ -311,7 +311,7 @@ exercises:
     targets: [w.zai.again]
     skills: [listening, pinyin, tones]
     prompt: {text: Escucha y escribe el pinyin., audio: true}
-    answer: {typed: zai4, hanzi: 再, pinyin: zài, meaning: 'otra vez, de nuevo; luego, después'}
+    answer: {typed: zai4, hanzi: 再, pinyin: zài, meaning: 'otra vez, de nuevo'}
     comments: []
   - id: x.cloze.zai.again
     added: 2026-10-05
@@ -323,7 +323,7 @@ exercises:
     context: [w.wo, w.mingtian, w.lai]
     skills: [production, pinyin]
     prompt: {text: 'Completa en pinyin: «Vuelvo mañana.»'}
-    answer: {typed: zai4, hanzi: 再, pinyin: zài, meaning: 'otra vez, de nuevo; luego, después'}
+    answer: {typed: zai4, hanzi: 再, pinyin: zài, meaning: 'otra vez, de nuevo'}
     comments: []
   - id: x.read.zai.again
     added: 2026-10-05
@@ -332,7 +332,7 @@ exercises:
     targets: [w.zai.again]
     skills: [reading, pinyin]
     prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 再}
-    answer: {hanzi: 再, pinyin: zài, meaning: 'otra vez, de nuevo; luego, después'}
+    answer: {hanzi: 再, pinyin: zài, meaning: 'otra vez, de nuevo'}
     comments: []
   - id: x.produce.wo-mingtian-zai-lai
     added: 2026-10-05
@@ -556,7 +556,7 @@ exercises:
     targets: [w.haiyou]
     skills: [listening, pinyin, tones]
     prompt: {text: Escucha y escribe el pinyin., audio: true}
-    answer: {typed: hai2 you3, hanzi: 还有, pinyin: háiyǒu, meaning: y además; todavía hay}
+    answer: {typed: hai2 you3, hanzi: 还有, pinyin: háiyǒu, meaning: 'todavía hay, queda (más)'}
     comments: []
   - id: x.read.haiyou
     added: 2026-10-19
@@ -565,7 +565,7 @@ exercises:
     targets: [w.haiyou]
     skills: [reading, pinyin]
     prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 还有}
-    answer: {hanzi: 还有, pinyin: háiyǒu, meaning: y además; todavía hay}
+    answer: {hanzi: 还有, pinyin: háiyǒu, meaning: 'todavía hay, queda (más)'}
     comments: []
   - id: x.tones.haiyou
     added: 2026-10-19
@@ -575,7 +575,7 @@ exercises:
     skills: [tones, pinyin]
     refs: []
     prompt: {text: 'Escucha y escribe el tono de cada sílaba (1–4, 5 = neutro).', audio: true}
-    answer: {typed: '23', hanzi: 还有, pinyin: háiyǒu, meaning: y además; todavía hay}
+    answer: {typed: '23', hanzi: 还有, pinyin: háiyǒu, meaning: 'todavía hay, queda (más)'}
     comments: []
   - id: x.cloze.zuihao
     added: 2026-10-19
@@ -599,7 +599,7 @@ exercises:
     context: [w.ma]
     skills: [production, pinyin]
     prompt: {text: 'Completa en pinyin: «¿Queda más? (¿hay más?)»'}
-    answer: {typed: hai2 you3, hanzi: 还有, pinyin: háiyǒu, meaning: y además; todavía hay}
+    answer: {typed: hai2 you3, hanzi: 还有, pinyin: háiyǒu, meaning: 'todavía hay, queda (más)'}
     comments: []
   - id: x.nuance.mingtian-lai-zai-lai
     added: '2026-10-23'
@@ -861,7 +861,7 @@ exercises:
     targets: [e.duile]
     skills: [listening, pinyin, tones]
     prompt: {text: Escucha y escribe el pinyin., audio: true}
-    answer: {typed: dui4 le5, hanzi: 对了, pinyin: duì le, meaning: 'por cierto; ¡ah, ya!'}
+    answer: {typed: dui4 le5, hanzi: 对了, pinyin: duì le, meaning: 'por cierto'}
     comments: []
   - id: x.produce.duile
     added: 2026-11-06
@@ -869,8 +869,8 @@ exercises:
     type: produce
     targets: [e.duile]
     skills: [production, pinyin]
-    prompt: {text: '¿Cómo se dice «por cierto; ¡ah, ya!»? Escribe el pinyin.'}
-    answer: {typed: dui4 le5, hanzi: 对了, pinyin: duì le, meaning: 'por cierto; ¡ah, ya!'}
+    prompt: {text: '¿Cómo se dice «por cierto»? Escribe el pinyin.'}
+    answer: {typed: dui4 le5, hanzi: 对了, pinyin: duì le, meaning: 'por cierto'}
     comments: []
   - id: x.read.duile
     added: 2026-11-06
@@ -879,7 +879,7 @@ exercises:
     targets: [e.duile]
     skills: [reading, pinyin]
     prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 对了}
-    answer: {hanzi: 对了, pinyin: duì le, meaning: 'por cierto; ¡ah, ya!'}
+    answer: {hanzi: 对了, pinyin: duì le, meaning: 'por cierto'}
     comments: []
   - id: x.tones.duile
     added: 2026-11-06
@@ -889,7 +889,7 @@ exercises:
     skills: [tones, pinyin]
     refs: [p.neutral-tone]
     prompt: {text: 'Escribe el tono de cada sílaba (1–4, 5 = neutro).', hanzi: 对了, pinyin: dui le}
-    answer: {typed: '45', hanzi: 对了, pinyin: duì le, meaning: 'por cierto; ¡ah, ya!'}
+    answer: {typed: '45', hanzi: 对了, pinyin: duì le, meaning: 'por cierto'}
     comments: []
   - id: x.produce.ranhou-ne
     added: 2026-11-06
@@ -1012,7 +1012,7 @@ exercises:
     targets: [w.cai.only]
     skills: [listening, tones, discrimination]
     prompt: {text: 'Escucha: ¿cuál de estas es?', audio: true}
-    answer: {hanzi: 才, pinyin: cái, meaning: no… hasta (más tarde de lo esperado); solo (menos de lo esperado)}
+    answer: {hanzi: 才, pinyin: cái, meaning: no… hasta (más tarde de lo esperado)}
     comments: []
   - id: x.dictation.cai.only
     added: 2026-11-23
@@ -1021,7 +1021,7 @@ exercises:
     targets: [w.cai.only]
     skills: [listening, pinyin, tones]
     prompt: {text: Escucha y escribe el pinyin., audio: true}
-    answer: {typed: cai2, hanzi: 才, pinyin: cái, meaning: no… hasta (más tarde de lo esperado); solo (menos de lo esperado)}
+    answer: {typed: cai2, hanzi: 才, pinyin: cái, meaning: no… hasta (más tarde de lo esperado)}
     comments: []
   - id: x.read.cai.only
     added: 2026-11-23
@@ -1030,7 +1030,7 @@ exercises:
     targets: [w.cai.only]
     skills: [reading, pinyin]
     prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 才}
-    answer: {hanzi: 才, pinyin: cái, meaning: no… hasta (más tarde de lo esperado); solo (menos de lo esperado)}
+    answer: {hanzi: 才, pinyin: cái, meaning: no… hasta (más tarde de lo esperado)}
     comments: []
   - id: x.dictation.chule
     added: 2026-11-24
@@ -1039,7 +1039,7 @@ exercises:
     targets: [w.chule]
     skills: [listening, pinyin, tones]
     prompt: {text: Escucha y escribe el pinyin., audio: true}
-    answer: {typed: chu2 le5, hanzi: 除了, pinyin: chúle, meaning: excepto; además de}
+    answer: {typed: chu2 le5, hanzi: 除了, pinyin: chúle, meaning: 'excepto, menos'}
     comments: []
   - id: x.cloze.chule
     added: 2026-11-24
@@ -1051,7 +1051,7 @@ exercises:
     context: [w.kafei, w.wo, w.shenme, w.dou, w.he.drink]
     skills: [production, pinyin]
     prompt: {text: 'Completa en pinyin: «Bebo de todo menos café.»'}
-    answer: {typed: chu2 le5, hanzi: 除了, pinyin: chúle, meaning: excepto; además de}
+    answer: {typed: chu2 le5, hanzi: 除了, pinyin: chúle, meaning: 'excepto, menos'}
     comments: []
   - id: x.read.chule
     added: 2026-11-24
@@ -1060,7 +1060,7 @@ exercises:
     targets: [w.chule]
     skills: [reading, pinyin]
     prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 除了}
-    answer: {hanzi: 除了, pinyin: chúle, meaning: excepto; además de}
+    answer: {hanzi: 除了, pinyin: chúle, meaning: 'excepto, menos'}
     comments: []
   - id: x.tones.chule
     added: 2026-11-24
@@ -1070,7 +1070,7 @@ exercises:
     skills: [tones, pinyin]
     refs: [p.neutral-tone]
     prompt: {text: 'Escribe el tono de cada sílaba (1–4, 5 = neutro).', hanzi: 除了, pinyin: chu le}
-    answer: {typed: '25', hanzi: 除了, pinyin: chúle, meaning: excepto; además de}
+    answer: {typed: '25', hanzi: 除了, pinyin: chúle, meaning: 'excepto, menos'}
     comments: []
   - id: x.cloze.zhi.only
     added: 2026-11-24
@@ -1282,7 +1282,7 @@ exercises:
     targets: [w.haishi, w.hai.still]
     skills: [comprehension, discrimination]
     prompt: {text: '我还是想去 y 我还想去: ¿qué cambia?'}
-    answer: {short: '还是想去: aun así quiero ir. 还想去: todavía quiero ir, o también quiero ir.', meaning: '还是 pesa lo que había en contra y decide igual: 下雨了，我还是想去. 还 sigue o suma: 我还想去 «aún tengo ganas» o «quiero ir también allí».'}
+    answer: {short: '还是想去: aun así quiero ir. 还想去: todavía quiero ir.', meaning: '还是 pesa lo que había en contra y decide igual: 下雨了，我还是想去. 还 dice que las ganas siguen: 我还想去 «aún tengo ganas».'}
     comments: []
   - id: x.dictation.haiyoune
     added: 2026-12-04
@@ -1502,7 +1502,7 @@ exercises:
     targets: [w.jiushi]
     skills: [listening, pinyin, tones]
     prompt: {text: Escucha y escribe el pinyin., audio: true}
-    answer: {typed: jiu4 shi4, hanzi: 就是, pinyin: jiùshì, meaning: 'eso es, exacto; es que'}
+    answer: {typed: jiu4 shi4, hanzi: 就是, pinyin: jiùshì, meaning: 'solo que, es que'}
     comments: []
   - id: x.produce.jiushi
     added: 2026-12-11
@@ -1510,8 +1510,8 @@ exercises:
     type: produce
     targets: [w.jiushi]
     skills: [production, pinyin]
-    prompt: {text: '¿Cómo se dice «eso es, exacto; es que»? Escribe el pinyin.'}
-    answer: {typed: jiu4 shi4, hanzi: 就是, pinyin: jiùshì, meaning: 'eso es, exacto; es que'}
+    prompt: {text: '¿Cómo se dice «solo que, es que»? Escribe el pinyin.'}
+    answer: {typed: jiu4 shi4, hanzi: 就是, pinyin: jiùshì, meaning: 'solo que, es que'}
     comments: []
   - id: x.read.jiushi
     added: 2026-12-11
@@ -1520,7 +1520,7 @@ exercises:
     targets: [w.jiushi]
     skills: [reading, pinyin]
     prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 就是}
-    answer: {hanzi: 就是, pinyin: jiùshì, meaning: 'eso es, exacto; es que'}
+    answer: {hanzi: 就是, pinyin: jiùshì, meaning: 'solo que, es que'}
     comments: []
   - id: x.produce.wo-xiang-qu-keshi-mei-shijian
     added: 2026-12-11

@@ -55,7 +55,7 @@ sentences:
     useful_reason: se dice tal cual cuando el móvil se estropea
     segments:
       - {text: 我, ref: w.wo, pinyin: wǒ}
-      - {text: 要, ref: w.yao, pinyin: yào}
+      - {text: 要, ref: w.yao.must, pinyin: yào}
       - {text: 去, ref: w.qu, pinyin: qù}
       - {text: 修, ref: w.xiu, pinyin: xiū}
       - {text: 手机, ref: w.shouji, pinyin: shǒujī}
@@ -146,7 +146,7 @@ sentences:
       - {text: 了, ref: w.le, pinyin: le}
       - {text: 一, ref: w.num.yi, pinyin: yí, sandhi: true}
       - {text: 个, ref: w.ge, pinyin: ge}
-      - {text: 问题, ref: w.wenti, pinyin: wèntí}
+      - {text: 问题, ref: w.wenti.problem, pinyin: wèntí}
       - {text: 。}
     translation: {es: Me he encontrado con un problema., en: I've run into a problem.}
     source: {origin: inbox, batch: 023-2026-12-11-lo-basico-de-cada-dia, file: nota-2026-12-11-lo-basico-de-cada-dia.md, date: '2026-12-11'}
@@ -208,8 +208,7 @@ sentences:
     use: say
     kind: formula
     segments:
-      - {text: 算, ref: w.suan, pinyin: suàn}
-      - {text: 了, ref: w.le, pinyin: le}
+      - {text: 算了, ref: e.suanle, pinyin: suàn le}
       - {text: ！}
     translation: {es: '¡Déjalo, olvídalo!', en: Forget it!}
     source: {origin: inbox, batch: 023-2026-12-11-lo-basico-de-cada-dia, file: nota-2026-12-11-lo-basico-de-cada-dia.md, date: '2026-12-11'}
@@ -278,7 +277,7 @@ sentences:
     segments:
       - {text: 听说, ref: w.tingshuo, pinyin: tīngshuō}
       - {text: 你, ref: w.ni, pinyin: nǐ}
-      - {text: 要, ref: w.yao, pinyin: yào}
+      - {text: 要, ref: w.yao.will, pinyin: yào}
       - {text: 去, ref: w.qu, pinyin: qù}
       - {text: 中国, ref: w.zhongguo, pinyin: Zhōngguó}
       - {text: ？}

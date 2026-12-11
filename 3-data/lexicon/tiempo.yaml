@@ -250,7 +250,7 @@ entries:
     source: {origin: inbox, batch: 007-2026-10-07-fechas-ordinales-y-clasificadores, file: review-006-2026-10-06-edad-numeros-y-familia.md, date: '2026-10-07'}
     comments:
       - {by: agent, kind: linguistic, private: false, date: '2026-10-11', text: 'No es «星期七»: el domingo es el día 天 de la semana. Por escrito, 星期日.'}
-      - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, aim: meaning, text: '星期 «semana» + 天 «día, cielo»: el día del cielo, el único sin número.'}
+      - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, aim: meaning, text: '星期 «semana» + 天 «día»: el día a secas, el único sin número.'}
   - id: w.shengri
     use: say
     role: content
@@ -268,7 +268,7 @@ entries:
     kind: word
     hanzi: 日
     pinyin: 'rì'
-    meaning: {es: 'día (en fechas escritas); sol', en: 'day (written dates); sun'}
+    meaning: {es: 'día (en fechas escritas)', en: 'day (in written dates)'}
     source: {origin: inbox, batch: 007-2026-10-07-fechas-ordinales-y-clasificadores, file: review-006-2026-10-06-edad-numeros-y-familia.md, date: '2026-10-07'}
     comments:
       - {by: agent, kind: linguistic, private: false, date: '2026-10-07', text: 'Por escrito, 10月8日; al hablar, 十月八号.'}
@@ -608,12 +608,23 @@ entries:
     kind: word
     hanzi: 一直
     pinyin: yìzhí
-    meaning: {es: 'todo el rato, sin parar; todo recto', en: 'all along, continuously; straight on'}
+    meaning: {es: 'todo el rato, sin parar', en: 'all along, continuously'}
     source: {origin: attic, batch: 010-2026-10-11-construir-numeros-y-movimiento, file: review-009-2026-10-10-situaciones-huecos-y-contrastes.md, date: '2026-10-11', rescued: 021-2026-12-04-quedar-series-y-paneles}
     comments:
       - {by: yago, date: '2026-12-05', kind: linguistic, private: false, text: '一直 es sin parar a lo largo de un tramo: 我一直在学中文 «llevo todo este tiempo estudiando chino». 总是 es lo que se repite cada vez; 常常, a menudo; 每天, cada día.', original: '常常 Frecuentemente / 每天 Todos los días / 总是 Siempre, habitualmente / 一直 Continuamente, sin dejar de hacerlo. […] No significa necesariamente estudiar las 24 horas del día, sino mantener la actividad a lo largo de un período.'}
-      - {by: agent, date: '2026-12-05', kind: linguistic, private: false, text: 'Viene de 直 zhí «recto» [HSK 3]: 一直走 «sigue todo recto», en las indicaciones de una calle.'}
       - {by: yago, date: '2026-12-05', kind: mnemonic, private: false, text: '一 «uno» + 直 «recto»: una única línea recta que sigue en el tiempo.', aim: meaning, text_en: '一 "one" + 直 "straight": a single straight line that carries on through time.', original: '一直 (yìzhí) contiene 一 (yī, uno) y 直 (zhí, recto). Mnemotecnia: una única línea recta que continúa en el tiempo.'}
+  - id: w.yizhi.straight
+    use: context
+    use_reason: 'otro sentido de 一直, que ya tiene sus tarjetas: por ahora se practica en sus frases; su tarjeta propia, cuando el primero ya se sepa (one-meaning-per-card)'
+    role: function
+    kind: word
+    hanzi: 一直
+    pinyin: yìzhí
+    meaning: {es: 'todo recto', en: 'straight on'}
+    relations: [w.yizhi]
+    source: {origin: attic, batch: 010-2026-10-11-construir-numeros-y-movimiento, file: review-009-2026-10-10-situaciones-huecos-y-contrastes.md, date: '2026-10-11', rescued: 021-2026-12-04-quedar-series-y-paneles}
+    comments:
+      - {by: agent, date: '2026-12-05', kind: linguistic, private: false, text: 'Viene de 直 zhí «recto» [HSK 3]: 一直走 «sigue todo recto», en las indicaciones de una calle.'}
   - id: w.yihui
     use: say
     role: content
@@ -739,11 +750,11 @@ entries:
     kind: word
     hanzi: 后
     pinyin: hòu
-    meaning: {en: after; behind, es: después (de); detrás}
+    meaning: {es: 'después (de)', en: 'after'}
     source: {batch: 015-2026-10-31-volver-a-casa-y-para-entender, date: '2026-10-31', file: 'propuesta del agente: HSK 1 por frecuencia', origin: gaps}
     comments:
       - {by: agent, date: '2026-10-31', kind: linguistic, private: false, text: 'Detrás de un tiempo: 三天后 «dentro de tres días», 吃饭后 «después de comer». Con 以 delante es la palabra suelta: 以后 «después».'}
-      - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, aim: meaning, text: '后 cae, como lo que se queda detrás de ti: detrás, después. 三天后 «dentro de tres días».'}
+      - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, aim: meaning, text: '后 cae, como lo que queda atrás: después. 三天后 «dentro de tres días».'}
   - id: w.qilai
     use: say
     role: content

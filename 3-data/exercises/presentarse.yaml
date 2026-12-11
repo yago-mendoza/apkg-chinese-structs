@@ -1072,7 +1072,7 @@ exercises:
     targets: [w.hui.can]
     skills: [listening, pinyin, tones]
     prompt: {text: Escucha y escribe el pinyin., audio: true}
-    answer: {typed: hui4, hanzi: 会, pinyin: huì, meaning: saber (hacer algo); ir a (predicción)}
+    answer: {typed: hui4, hanzi: 会, pinyin: huì, meaning: saber (hacer algo)}
     comments: []
   - id: x.produce.hui.can
     added: 2026-10-01
@@ -1081,7 +1081,7 @@ exercises:
     targets: [w.hui.can]
     skills: [production, pinyin]
     prompt: {text: '¿Cómo se dice «saber hacer algo», como en «sé nadar» o «sé hablar chino»? Escribe el pinyin.'}
-    answer: {typed: hui4, hanzi: 会, pinyin: huì, meaning: saber (hacer algo); ir a (predicción)}
+    answer: {typed: hui4, hanzi: 会, pinyin: huì, meaning: saber (hacer algo)}
     comments: []
   - id: x.read.hui.can
     added: 2026-10-01
@@ -1090,7 +1090,7 @@ exercises:
     targets: [w.hui.can]
     skills: [reading, pinyin]
     prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 会}
-    answer: {hanzi: 会, pinyin: huì, meaning: saber (hacer algo); ir a (predicción)}
+    answer: {hanzi: 会, pinyin: huì, meaning: saber (hacer algo)}
     comments: []
   - id: x.dictation.xuexi
     added: 2026-10-01
@@ -1748,17 +1748,6 @@ exercises:
     answer: {typed: chu1, hanzi: 出, pinyin: chū, meaning: 'Sale en 出生 chūshēng «nacer», 出去 chūqu «salir (hacia fuera)».'}
     comments:
       - {by: agent, kind: tip, private: false, date: '2026-12-01', text: '出 es «salir»: 出生, salir al mundo; 出去, salir afuera.'}
-  - id: x.charsound.jue
-    added: 2026-10-06
-    lang: es
-    type: charsound
-    targets: [w.juede, w.shuijiao]
-    skills: [reading, pinyin, tones]
-    prompt: {text: '¿Cómo suena este hanzi? Tiene más de una lectura: dilas.', hanzi: 觉}
-    answer: {hanzi: 觉, pinyin: jué / jiào, meaning: 'Sale en 觉得 juéde «creer, parecerle a uno», 睡觉 shuìjiào «dormir, irse a
-        dormir».'}
-    comments:
-      - {by: agent, kind: tip, private: false, date: '2026-12-01', text: '觉 tiene dos lecturas: jué en 觉得 «creer» y jiào en 睡觉 «dormir».'}
   - id: x.comprehension.wo-de-ziwojieshao
     added: 2026-10-07
     lang: es
@@ -1891,7 +1880,7 @@ exercises:
     targets: [w.hui.can]
     skills: [listening, tones, discrimination]
     prompt: {text: 'Escucha: ¿cuál de estas es?', audio: true}
-    answer: {hanzi: 会, pinyin: huì, meaning: saber (hacer algo); ir a (predicción)}
+    answer: {hanzi: 会, pinyin: huì, meaning: saber (hacer algo)}
     comments: []
   - id: x.dictation.wang.surname
     added: 2026-10-10

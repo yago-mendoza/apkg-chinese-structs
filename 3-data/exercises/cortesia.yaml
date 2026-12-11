@@ -1600,7 +1600,7 @@ exercises:
     type: listen
     sentence: s.ni-yao-xiaoxin
     targets: [s.ni-yao-xiaoxin]
-    context: [w.ni, w.yao, w.xiaoxin]
+    context: [w.ni, w.yao.must, w.xiaoxin]
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: Tienes que tener cuidado.}
@@ -1766,7 +1766,7 @@ exercises:
     targets: [e.meiwenti, w.wenti]
     skills: [reading, pinyin, tones]
     prompt: {text: '¿Cómo suena este hanzi? Escribe la sílaba con su tono.', hanzi: 题}
-    answer: {typed: ti2, hanzi: 题, pinyin: tí, meaning: 'Sale en 没问题 méi wèntí «sin problema», 问题 wèntí «pregunta; problema».'}
+    answer: {typed: ti2, hanzi: 题, pinyin: tí, meaning: 'Sale en 没问题 méi wèntí «sin problema», 问题 wèntí «pregunta».'}
     comments: []
   - id: x.listen.duibuqi-nimen-chifan-le-ma
     added: 2026-10-11
@@ -1832,19 +1832,19 @@ exercises:
     targets: [w.yinggai]
     skills: [listening, pinyin, tones]
     prompt: {text: Escucha y escribe el pinyin., audio: true}
-    answer: {typed: ying1 gai1, hanzi: 应该, pinyin: yīnggāi, meaning: deber (lo que toca hacer); seguramente}
+    answer: {typed: ying1 gai1, hanzi: 应该, pinyin: yīnggāi, meaning: deber (lo que toca hacer)}
     comments: []
   - id: x.cloze.yinggai
     added: 2026-10-19
     lang: es
     type: cloze
     sentence: s.yinggai-shi
-    gap: w.yinggai
-    targets: [w.yinggai]
+    gap: w.yinggai.probably
+    targets: [w.yinggai.probably]
     context: [w.shi]
     skills: [production, pinyin]
     prompt: {text: 'Completa en pinyin: «Seguramente sí.»'}
-    answer: {typed: ying1 gai1, hanzi: 应该, pinyin: yīnggāi, meaning: deber (lo que toca hacer); seguramente}
+    answer: {typed: ying1 gai1, hanzi: 应该, pinyin: yīnggāi, meaning: deber (lo que toca hacer)}
     comments: []
   - id: x.read.yinggai
     added: 2026-10-19
@@ -1853,7 +1853,7 @@ exercises:
     targets: [w.yinggai]
     skills: [reading, pinyin]
     prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 应该}
-    answer: {hanzi: 应该, pinyin: yīnggāi, meaning: deber (lo que toca hacer); seguramente}
+    answer: {hanzi: 应该, pinyin: yīnggāi, meaning: deber (lo que toca hacer)}
     comments: []
   - id: x.produce.yinggai-shi
     added: 2026-10-19
@@ -1861,7 +1861,7 @@ exercises:
     type: produce
     sentence: s.yinggai-shi
     targets: [s.yinggai-shi]
-    context: [w.yinggai, w.shi]
+    context: [w.yinggai.probably, w.shi]
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «Seguramente sí.»'}
     answer: {meaning: Seguramente sí.}
@@ -2177,7 +2177,7 @@ exercises:
     context: [w.lai, w.le]
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
-    answer: {meaning: '¡Ya voy, ya voy! (o ¡ahí viene!)'}
+    answer: {meaning: '¡Ya voy, ya voy!'}
     comments:
       - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '来了 dicho dos veces es «¡ya voy!» cuando te llaman: 来 es ir hacia quien habla.'}
   - id: x.produce.feichang-hao
@@ -3276,16 +3276,6 @@ exercises:
     answer: {meaning: ¡Eres un crack!}
     comments:
       - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '太…了 con 厉害 es un elogio: «¡eres un crack!», no «demasiado».'}
-  - id: x.charsound.jia
-    added: 2026-11-24
-    lang: es
-    type: charsound
-    targets: [e.zhendejiade, w.qingjia]
-    skills: [reading, pinyin, tones]
-    prompt: {text: '¿Cómo suena este hanzi? Tiene más de una lectura: dilas.', hanzi: 假}
-    answer: {hanzi: 假, pinyin: jiǎ / jià, meaning: 'Sale en 真的假的 zhēn de jiǎ de «¿en serio?, ¿va en serio?», 请假 qǐngjià «pedir
-        el día libre, pedir permiso».'}
-    comments: []
   - id: x.cloze.yinggai.hejiu
     added: '2026-12-01'
     lang: es
@@ -3748,7 +3738,7 @@ exercises:
     type: produce
     sentence: s.ni-yao-xiaoxin
     targets: [s.ni-yao-xiaoxin]
-    context: [w.ni, w.yao, w.xiaoxin]
+    context: [w.ni, w.yao.must, w.xiaoxin]
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «Tienes que tener cuidado.»'}
     answer: {meaning: Tienes que tener cuidado.}
@@ -3783,8 +3773,8 @@ exercises:
     targets: [s.lai-le-lai-le]
     context: [w.lai, w.le]
     skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «¡Ya voy, ya voy! (o ¡ahí viene!)»'}
-    answer: {meaning: '¡Ya voy, ya voy! (o ¡ahí viene!)'}
+    prompt: {text: 'Dilo en chino, en voz alta: «¡Ya voy, ya voy!»'}
+    answer: {meaning: '¡Ya voy, ya voy!'}
     comments: []
   - id: x.produce.qing-gei-wo-kan-yixia
     added: 2026-12-11

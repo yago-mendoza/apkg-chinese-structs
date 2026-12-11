@@ -172,7 +172,7 @@ exercises:
     targets: [w.zou]
     skills: [listening, pinyin, tones]
     prompt: {text: Escucha y escribe el pinyin., audio: true}
-    answer: {typed: zou3, hanzi: 走, pinyin: zǒu, meaning: irse; andar}
+    answer: {typed: zou3, hanzi: 走, pinyin: zǒu, meaning: 'irse, marcharse'}
     comments: []
   - id: x.produce.zou
     added: 2026-09-29
@@ -180,8 +180,8 @@ exercises:
     type: produce
     targets: [w.zou]
     skills: [production, pinyin]
-    prompt: {text: '¿Cómo se dice «irse; andar»? Escribe el pinyin.'}
-    answer: {typed: zou3, hanzi: 走, pinyin: zǒu, meaning: irse; andar}
+    prompt: {text: '¿Cómo se dice «irse, marcharse»? Escribe el pinyin.'}
+    answer: {typed: zou3, hanzi: 走, pinyin: zǒu, meaning: 'irse, marcharse'}
     comments: []
   - id: x.read.zou
     added: 2026-09-29
@@ -190,7 +190,7 @@ exercises:
     targets: [w.zou]
     skills: [reading, pinyin]
     prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 走}
-    answer: {hanzi: 走, pinyin: zǒu, meaning: irse; andar}
+    answer: {hanzi: 走, pinyin: zǒu, meaning: 'irse, marcharse'}
     comments: []
   - id: x.dictation.le
     added: 2026-09-29
@@ -425,7 +425,7 @@ exercises:
     type: listen
     sentence: s.wo-yao-gongzuo
     targets: [s.wo-yao-gongzuo]
-    context: [w.wo, w.yao, w.gongzuo]
+    context: [w.wo, w.yao.must, w.gongzuo]
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: Tengo que trabajar.}
@@ -1716,7 +1716,7 @@ exercises:
     targets: [w.zou]
     skills: [listening, tones, discrimination]
     prompt: {text: 'Escucha: ¿cuál de estas es?', audio: true}
-    answer: {hanzi: 走, pinyin: zǒu, meaning: irse; andar}
+    answer: {hanzi: 走, pinyin: zǒu, meaning: 'irse, marcharse'}
     comments: []
   - id: x.dictation.zenmeban
     added: 2026-10-11
@@ -2061,7 +2061,7 @@ exercises:
     targets: [w.kai]
     skills: [listening, pinyin, tones]
     prompt: {text: Escucha y escribe el pinyin., audio: true}
-    answer: {typed: kai1, hanzi: 开, pinyin: kāi, meaning: abrir; encender; conducir (开车)}
+    answer: {typed: kai1, hanzi: 开, pinyin: kāi, meaning: 'abrir (también la luz o un aparato: encenderlo)'}
     comments: []
   - id: x.produce.kai
     added: 2026-10-19
@@ -2069,8 +2069,8 @@ exercises:
     type: produce
     targets: [w.kai]
     skills: [production, pinyin]
-    prompt: {text: '¿Cómo se dice «abrir; encender; conducir (开车)»? Escribe el pinyin.'}
-    answer: {typed: kai1, hanzi: 开, pinyin: kāi, meaning: abrir; encender; conducir (开车)}
+    prompt: {text: '¿Cómo se dice «abrir (también la luz o un aparato: encenderlo)»? Escribe el pinyin.'}
+    answer: {typed: kai1, hanzi: 开, pinyin: kāi, meaning: 'abrir (también la luz o un aparato: encenderlo)'}
     comments: []
   - id: x.read.kai
     added: 2026-10-19
@@ -2079,7 +2079,7 @@ exercises:
     targets: [w.kai]
     skills: [reading, pinyin]
     prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 开}
-    answer: {hanzi: 开, pinyin: kāi, meaning: abrir; encender; conducir (开车)}
+    answer: {hanzi: 开, pinyin: kāi, meaning: 'abrir (también la luz o un aparato: encenderlo)'}
     comments: []
   - id: x.dictation.bixu
     added: 2026-10-19
@@ -2297,8 +2297,8 @@ exercises:
     group: g.kai-jin
     targets: [w.kai]
     skills: [reading, discrimination]
-    prompt: {text: '¿Cuál es kāi, «abrir; encender; conducir (开车)»?'}
-    answer: {hanzi: 开, pinyin: kāi, meaning: abrir; encender; conducir (开车)}
+    prompt: {text: '¿Cuál es kāi, «abrir (también la luz o un aparato: encenderlo)»?'}
+    answer: {hanzi: 开, pinyin: kāi, meaning: 'abrir (también la luz o un aparato: encenderlo)'}
     comments: []
   - id: x.contrast.qu.take
     added: 2026-10-23
@@ -2362,7 +2362,7 @@ exercises:
     targets: [w.dakai]
     skills: [listening, pinyin, tones]
     prompt: {text: Escucha y escribe el pinyin., audio: true}
-    answer: {typed: da3 kai1, hanzi: 打开, pinyin: dǎkāi, meaning: abrir (algo); encender}
+    answer: {typed: da3 kai1, hanzi: 打开, pinyin: dǎkāi, meaning: 'abrir (también un aparato: encenderlo)'}
     comments: []
   - id: x.produce.dakai
     added: 2026-10-23
@@ -2370,8 +2370,8 @@ exercises:
     type: produce
     targets: [w.dakai]
     skills: [production, pinyin]
-    prompt: {text: '¿Cómo se dice «abrir (algo); encender»? Escribe el pinyin.'}
-    answer: {typed: da3 kai1, hanzi: 打开, pinyin: dǎkāi, meaning: abrir (algo); encender}
+    prompt: {text: '¿Cómo se dice «abrir (también un aparato: encenderlo)»? Escribe el pinyin.'}
+    answer: {typed: da3 kai1, hanzi: 打开, pinyin: dǎkāi, meaning: 'abrir (también un aparato: encenderlo)'}
     comments: []
   - id: x.read.dakai
     added: 2026-10-23
@@ -2380,7 +2380,7 @@ exercises:
     targets: [w.dakai]
     skills: [reading, pinyin]
     prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 打开}
-    answer: {hanzi: 打开, pinyin: dǎkāi, meaning: abrir (algo); encender}
+    answer: {hanzi: 打开, pinyin: dǎkāi, meaning: 'abrir (también un aparato: encenderlo)'}
     comments: []
   - id: x.tones.dakai
     added: 2026-10-23
@@ -2390,7 +2390,7 @@ exercises:
     skills: [tones, pinyin]
     refs: []
     prompt: {text: 'Escucha y escribe el tono de cada sílaba (1–4, 5 = neutro).', audio: true}
-    answer: {typed: '31', hanzi: 打开, pinyin: dǎkāi, meaning: abrir (algo); encender}
+    answer: {typed: '31', hanzi: 打开, pinyin: dǎkāi, meaning: 'abrir (también un aparato: encenderlo)'}
     comments: []
   - id: x.dictation.zhaodao
     added: 2026-10-23
@@ -2453,7 +2453,7 @@ exercises:
     targets: [w.song.give]
     skills: [listening, pinyin, tones]
     prompt: {text: Escucha y escribe el pinyin., audio: true}
-    answer: {typed: song4, hanzi: 送, pinyin: sòng, meaning: regalar; llevar (a alguien)}
+    answer: {typed: song4, hanzi: 送, pinyin: sòng, meaning: regalar}
     comments: []
   - id: x.produce.song.give
     added: 2026-10-23
@@ -2461,8 +2461,8 @@ exercises:
     type: produce
     targets: [w.song.give]
     skills: [production, pinyin]
-    prompt: {text: '¿Cómo se dice «regalar; llevar (a alguien)»? Escribe el pinyin.'}
-    answer: {typed: song4, hanzi: 送, pinyin: sòng, meaning: regalar; llevar (a alguien)}
+    prompt: {text: '¿Cómo se dice «regalar»? Escribe el pinyin.'}
+    answer: {typed: song4, hanzi: 送, pinyin: sòng, meaning: regalar}
     comments: []
   - id: x.read.song.give
     added: 2026-10-23
@@ -2471,7 +2471,7 @@ exercises:
     targets: [w.song.give]
     skills: [reading, pinyin]
     prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 送}
-    answer: {hanzi: 送, pinyin: sòng, meaning: regalar; llevar (a alguien)}
+    answer: {hanzi: 送, pinyin: sòng, meaning: regalar}
     comments: []
   - id: x.dictation.shang.on
     added: 2026-10-23
@@ -2521,7 +2521,7 @@ exercises:
     type: produce
     sentence: s.wo-jintian-yao-kaihui
     targets: [s.wo-jintian-yao-kaihui]
-    context: [w.wo, w.jintian, w.yao, w.kaihui]
+    context: [w.wo, w.jintian, w.yao.must, w.kaihui]
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «Hoy tengo reunión.»'}
     answer: {meaning: Hoy tengo reunión.}
@@ -3035,7 +3035,7 @@ exercises:
     type: produce
     sentence: s.wo-yao-gongzuo
     targets: [s.wo-yao-gongzuo]
-    context: [w.wo, w.yao, w.gongzuo]
+    context: [w.wo, w.yao.must, w.gongzuo]
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «Tengo que trabajar.»'}
     answer: {meaning: Tengo que trabajar.}

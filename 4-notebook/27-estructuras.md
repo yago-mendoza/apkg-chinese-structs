@@ -49,7 +49,7 @@ Los tres son de, átonos, y unen piezas distintas: 的 lo que describe con lo de
 - ✅🃏 `虽然 + {Frase} + 但是 + {Frase}` · Aunque…, …: en chino se dicen las dos partes, 虽然 y 但是. · 虽然很累，但是我很高兴。
 - ✅🃏 `{S} + 又 + {Adj} + 又 + {Adj}` · Dos cualidades a la vez: 又 + adjetivo + 又 + adjetivo. · 她又高又漂亮。
 - ✅🃏 `{S} + 一边 + {V} + 一边 + {V}` · Dos acciones a la vez: 一边 + verbo + 一边 + verbo. · 他一边吃一边说。 / 我一边吃饭，一边看手机。
-- ✅🃏 `{S} + 会 + {V}` · Saber hacer algo aprendido (y también predecir: 明天会下雨). · 我会说中文。 / 明天会下雨。
+- ✅🃏 `{S} + 会 + {V}` · Saber hacer algo aprendido. · 我会说中文。 / 我会游泳。
 - ✅🃏 `别 + {V}` · Pedir que alguien no haga algo: 别 delante del verbo. · 别看我！
 - ✅🃏 `{S} + {V} + {N} + {V} + {N}` · Acciones en cadena, en el orden en que pasan: primero el medio, luego la meta. · 我坐飞机去中国。
 - ✅🃏 `{S} + 是 + 不 + 是 + {N}？` · Pregunta de sí o no sin 吗: 是, 不 y 是 otra vez; el 不 del medio se dice átono. · 他是不是成龙？

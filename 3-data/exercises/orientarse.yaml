@@ -733,7 +733,7 @@ exercises:
     type: produce
     sentence: s.wo-yao-zai-zheli-dai-yi-ge-xingqi
     targets: [s.wo-yao-zai-zheli-dai-yi-ge-xingqi]
-    context: [w.wo, w.yao, w.zai.at, w.zheli, w.dai.stay, w.num.yi, w.ge, w.xingqi]
+    context: [w.wo, w.yao.will, w.zai.at, w.zheli, w.dai.stay, w.num.yi, w.ge, w.xingqi]
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «Me quedo aquí una semana.»'}
     answer: {meaning: Me quedo aquí una semana.}
@@ -821,7 +821,7 @@ exercises:
     type: produce
     sentence: s.qu-huochezhan-zenme-zou
     targets: [s.qu-huochezhan-zenme-zou]
-    context: [w.qu, w.huochezhan, w.zenme, w.zou]
+    context: [w.qu, w.huochezhan, w.zenme, w.zou.walk]
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «¿Cómo se va a la estación de tren?»'}
     answer: {meaning: '¿Cómo se va a la estación de tren?'}
@@ -832,7 +832,7 @@ exercises:
     type: produce
     sentence: s.yao-duo-chang-shijian
     targets: [s.yao-duo-chang-shijian]
-    context: [w.yao, w.duo, w.chang, w.shijian]
+    context: [w.yao.must, w.duo, w.chang, w.shijian]
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «¿Cuánto se tarda?»'}
     answer: {meaning: '¿Cuánto se tarda?'}
@@ -1161,7 +1161,7 @@ exercises:
     sentence: s.yizhi-wang-qian-zou
     gap: w.wang
     targets: [w.wang]
-    context: [w.yizhi, w.qian.before, w.zou]
+    context: [w.yizhi.straight, w.qian.before, w.zou.walk]
     skills: [production, pinyin]
     prompt: {text: 'Completa en pinyin: «Sigue todo recto.»'}
     answer: {typed: wang3, hanzi: 往, pinyin: wǎng, meaning: hacia}
@@ -1469,7 +1469,7 @@ exercises:
     type: produce
     sentence: s.yizhi-wang-qian-zou
     targets: [s.yizhi-wang-qian-zou]
-    context: [w.yizhi, w.wang, w.qian.before, w.zou]
+    context: [w.yizhi.straight, w.wang, w.qian.before, w.zou.walk]
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «Sigue todo recto.»'}
     answer: {meaning: Sigue todo recto.}
@@ -1480,7 +1480,7 @@ exercises:
     type: produce
     sentence: s.zai-lukou-wang-you-zou
     targets: [s.zai-lukou-wang-you-zou]
-    context: [w.zai.at, w.lukou, w.wang, w.you.right, w.zou]
+    context: [w.zai.at, w.lukou, w.wang, w.you.right, w.zou.walk]
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «En el cruce, a la derecha.»'}
     answer: {meaning: 'En el cruce, a la derecha.'}

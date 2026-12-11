@@ -490,8 +490,8 @@ entries:
     level_reason: 走 y 吧 son HSK 1; propuesta de todos los días
     source: {origin: inbox, batch: 009-2026-10-10-situaciones-huecos-y-contrastes, file: review-008-2026-10-08-pedir-ayuda-lugares-y-finales.md, date: '2026-10-09'}
     comments:
-      - {by: agent, kind: linguistic, private: false, date: '2026-10-09', text: 'Palabra a palabra: 走 «irse, andar» + 吧, que lo propone: «vámonos».'}
-      - {by: agent, aim: meaning, date: '2026-12-01', kind: mnemonic, private: false, text: '走 «andar» + 吧, que lo propone: ¡andando! El «venga, vámonos» de quien se levanta de la silla.'}
+      - {by: agent, kind: linguistic, private: false, date: '2026-10-09', text: 'Palabra a palabra: 走 «irse» + 吧, que lo propone: «vámonos».'}
+      - {by: agent, aim: meaning, date: '2026-12-01', kind: mnemonic, private: false, text: '走 «irse» + 吧, que lo propone: ¡andando! El «venga, vámonos» de quien se levanta de la silla.'}
   - id: e.wodecuo
     use: say
     role: content
@@ -551,12 +551,24 @@ entries:
     kind: word
     hanzi: 应该
     pinyin: yīnggāi
-    meaning: {es: deber (lo que toca hacer); seguramente, en: should; probably}
+    meaning: {es: 'deber (lo que toca hacer)', en: 'should'}
     source: {origin: review, batch: 012-2026-10-19-querer-poder-y-matices, file: review-011-2026-10-16-clase-primero-edad-y-opiniones.md, date: '2026-10-19'}
     comments:
-      - {by: agent, kind: linguistic, private: false, date: '2026-10-19', text: 'Dos usos: lo que toca, 你应该休息 «deberías descansar»; y lo que se cree, 应该是 «seguramente sí». Para una obligación de verdad, 得 děi.'}
+      - {by: agent, kind: linguistic, private: false, date: '2026-10-19', text: 'Lo que toca hacer: 你应该休息 «deberías descansar». Para una obligación de verdad, 得 děi.'}
       - {by: agent, kind: character, private: false, date: '2026-10-19', text: '该 gāi y 孩 hái llevan 亥 hài, que les da el sonido: -ai en los tres.'}
       - {by: agent, aim: meaning, date: '2026-12-01', kind: mnemonic, private: false, text: 'Yīnggāi, dos sílabas altas y planas, como un dedo firme que señala: «deberías», «es lo que toca».'}
+  - id: w.yinggai.probably
+    use: [say]
+    use_reason: 'otro sentido de 应该, que ya se lee y se oye: se practica en su hueco (x.cloze.yinggai) y en sus frases (one-meaning-per-card)'
+    role: function
+    kind: word
+    hanzi: 应该
+    pinyin: yīnggāi
+    meaning: {es: 'seguramente (lo que se cree)', en: 'probably'}
+    relations: [w.yinggai]
+    source: {origin: review, batch: 012-2026-10-19-querer-poder-y-matices, file: review-011-2026-10-16-clase-primero-edad-y-opiniones.md, date: '2026-10-19'}
+    comments:
+      - {by: agent, date: '2026-12-11', kind: linguistic, private: false, text: 'Lo que se cree, sin estar seguro: 应该是 «seguramente sí».'}
   - id: w.buyong
     use: say
     role: function

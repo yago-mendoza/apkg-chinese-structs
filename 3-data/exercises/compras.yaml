@@ -7,7 +7,7 @@ exercises:
     targets: [w.xiang]
     skills: [reading, pinyin, tones]
     prompt: {text: 'Léelo en voz alta y escribe el pinyin; recuerda el significado.', hanzi: 想}
-    answer: {typed: xiang3, hanzi: 想, pinyin: xiǎng, meaning: querer o tener pensado (hacer algo); pensar}
+    answer: {typed: xiang3, hanzi: 想, pinyin: xiǎng, meaning: 'querer, tener ganas de (hacer algo)'}
     reveal: [s.wo-xiang-qu-shangdian]
     lang: es
     comments: []
@@ -57,7 +57,7 @@ exercises:
     targets: [w.xiang]
     skills: [listening, pinyin, tones]
     prompt: {text: Escucha y escribe el pinyin., audio: true}
-    answer: {typed: xiang3, hanzi: 想, pinyin: xiǎng, meaning: querer o tener pensado (hacer algo); pensar}
+    answer: {typed: xiang3, hanzi: 想, pinyin: xiǎng, meaning: 'querer, tener ganas de (hacer algo)'}
     lang: es
     comments: []
   - id: x.listen.qu
@@ -119,8 +119,8 @@ exercises:
     type: produce
     targets: [w.xiang]
     skills: [production, pinyin]
-    prompt: {text: '¿Cómo se dice «querer o tener pensado (hacer algo); pensar»? Escribe el pinyin.'}
-    answer: {typed: xiang3, hanzi: 想, pinyin: xiǎng, meaning: querer o tener pensado (hacer algo); pensar}
+    prompt: {text: '¿Cómo se dice «querer, tener ganas de (hacer algo)»? Escribe el pinyin.'}
+    answer: {typed: xiang3, hanzi: 想, pinyin: xiǎng, meaning: 'querer, tener ganas de (hacer algo)'}
     lang: es
     comments: []
   - id: x.cloze.zai.at
@@ -242,7 +242,7 @@ exercises:
     targets: [w.yao]
     skills: [listening, pinyin, tones]
     prompt: {text: Escucha y escribe el pinyin., audio: true}
-    answer: {typed: yao4, hanzi: 要, pinyin: yào, meaning: querer (algo); hacer falta}
+    answer: {typed: yao4, hanzi: 要, pinyin: yào, meaning: querer (algo)}
     comments: []
   - id: x.produce.yao
     added: 2026-09-29
@@ -250,8 +250,8 @@ exercises:
     type: produce
     targets: [w.yao]
     skills: [production, pinyin]
-    prompt: {text: '¿Cómo se dice «querer (algo); hacer falta»? Escribe el pinyin.'}
-    answer: {typed: yao4, hanzi: 要, pinyin: yào, meaning: querer (algo); hacer falta}
+    prompt: {text: '¿Cómo se dice «querer (algo)»? Escribe el pinyin.'}
+    answer: {typed: yao4, hanzi: 要, pinyin: yào, meaning: querer (algo)}
     comments: []
   - id: x.read.yao
     added: 2026-09-29
@@ -260,7 +260,7 @@ exercises:
     targets: [w.yao]
     skills: [reading, pinyin]
     prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 要}
-    answer: {hanzi: 要, pinyin: yào, meaning: querer (algo); hacer falta}
+    answer: {hanzi: 要, pinyin: yào, meaning: querer (algo)}
     comments: []
   - id: x.dictation.xuyao
     added: 2026-09-29
@@ -707,7 +707,7 @@ exercises:
     targets: [w.yao]
     skills: [listening, tones, discrimination]
     prompt: {text: 'Escucha: ¿cuál de estas es?', audio: true}
-    answer: {hanzi: 要, pinyin: yào, meaning: querer (algo); hacer falta}
+    answer: {hanzi: 要, pinyin: yào, meaning: querer (algo)}
     comments: []
   - id: x.nuance.zai-uses
     added: 2026-10-01
@@ -1413,7 +1413,7 @@ exercises:
     type: produce
     sentence: s.wo-xiang-ni
     targets: [s.wo-xiang-ni]
-    context: [w.wo, w.xiang, w.ni]
+    context: [w.wo, w.xiang.miss, w.ni]
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «Te echo de menos.»'}
     answer: {meaning: Te echo de menos.}
@@ -1436,7 +1436,7 @@ exercises:
     type: produce
     sentence: s.wo-zai-xiang
     targets: [s.wo-zai-xiang]
-    context: [w.wo, w.zai.progressive, w.xiang]
+    context: [w.wo, w.zai.progressive, w.xiang.think]
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «Estoy pensando.»'}
     answer: {meaning: Estoy pensando.}
@@ -1966,8 +1966,8 @@ exercises:
     lang: es
     type: cloze
     sentence: s.wo-mingtian-yao-shangban
-    gap: w.yao
-    targets: [w.yao]
+    gap: w.yao.must
+    targets: [w.yao.must]
     context: [w.wo, w.mingtian, w.shangban]
     skills: [production, pinyin]
     prompt: {text: '¿想 o 要? Completa en pinyin: «Mañana tengo que ir a trabajar.»'}
@@ -2456,15 +2456,6 @@ exercises:
     prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 方便}
     answer: {hanzi: 方便, pinyin: fāngbiàn, meaning: 'cómodo, práctico'}
     comments: []
-  - id: x.charsound.pian
-    added: 2026-12-04
-    lang: es
-    type: charsound
-    targets: [w.pianyi, w.fangbian]
-    skills: [reading, pinyin, tones]
-    prompt: {text: '¿Cómo suena este hanzi? Tiene más de una lectura: dilas.', hanzi: 便}
-    answer: {hanzi: 便, pinyin: pián / biàn, meaning: 'Sale en 便宜 piányi «barato», 方便 fāngbiàn «cómodo, práctico».'}
-    comments: []
   - id: x.tones.shangchang
     added: 2026-12-04
     lang: es
@@ -2666,7 +2657,7 @@ exercises:
     targets: [w.shou.receive]
     skills: [listening, pinyin, tones]
     prompt: {text: Escucha y escribe el pinyin., audio: true}
-    answer: {typed: shou1, hanzi: 收, pinyin: shōu, meaning: 'recibir, aceptar; recoger'}
+    answer: {typed: shou1, hanzi: 收, pinyin: shōu, meaning: 'aceptar, recibir'}
     comments: []
   - id: x.produce.shou.receive
     added: 2026-12-11
@@ -2674,8 +2665,8 @@ exercises:
     type: produce
     targets: [w.shou.receive]
     skills: [production, pinyin]
-    prompt: {text: '¿Cómo se dice «recibir, aceptar; recoger»? Escribe el pinyin.'}
-    answer: {typed: shou1, hanzi: 收, pinyin: shōu, meaning: 'recibir, aceptar; recoger'}
+    prompt: {text: '¿Cómo se dice «aceptar, recibir»? Escribe el pinyin.'}
+    answer: {typed: shou1, hanzi: 收, pinyin: shōu, meaning: 'aceptar, recibir'}
     comments: []
   - id: x.read.shou.receive
     added: 2026-12-11
@@ -2684,7 +2675,7 @@ exercises:
     targets: [w.shou.receive]
     skills: [reading, pinyin]
     prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 收}
-    answer: {hanzi: 收, pinyin: shōu, meaning: 'recibir, aceptar; recoger'}
+    answer: {hanzi: 收, pinyin: shōu, meaning: 'aceptar, recibir'}
     comments: []
   - id: x.dictation.xianjin
     added: 2026-12-11

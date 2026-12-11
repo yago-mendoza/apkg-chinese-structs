@@ -16,12 +16,13 @@
 - ✅🃏 笨 bèn [pən˥˩] · torpe, tonto · _adjetivo_ · 竹 «bambú» sobre 本 «raíz»: una raíz de bambú no sirve para nada, torpe.
 - ✅🃏 可爱 kě'ài [kʰɤ˧˩˧ aɪ˥˩] · mono, adorable · _adjetivo_ · Suena como «kawaii» dicho con la boca dormida. · El parecido con «kawaii» es solo de sonido: no comparten origen.
 - ✅🃏 幽默 yōumò [joʊ˥ mwɔ˥˩] · gracioso, con sentido del humor · _adjetivo_ · Préstamo fonético del inglés «humour». · mò es corto y cae con fuerza. · Yōumò imita «humour»: la voz plana del chiste y el golpe final, mò.
-- ✅🃏 白 bái [paɪ˧˥] · blanco; también un apellido · _adjetivo_ · El sol 日 con un rayo encima: la luz blanca del alba, que sube, bái. · 我的手机是白的 «mi móvil es blanco». El color es 白色. También es un apellido.
+- ✅🃏 白 bái [paɪ˧˥] · blanco · _adjetivo_ · El sol 日 con un rayo encima: la luz blanca del alba, que sube, bái. · 我的手机是白的 «mi móvil es blanco». El color es 白色.
 - ✅🃏 黑 hēi [xeɪ˥] · negro · _adjetivo_ · 黑白 hēibái «blanco y negro» [HSK 7], literalmente las dos palabras juntas. · Una ventana tiznada sobre el fuego 灬: hollín negro, hēi, plano como la noche cerrada.
 - ✅🃏 短 duǎn [twan˧˩˧] · corto (de longitud o de tiempo) · _adjetivo_ · 矮 ǎi es bajo de estatura (personas, edificios); 短, corto de longitud o de tiempo. · Una flecha 矢 junto a una judía 豆, las dos cortas; la voz se hunde y se corta, duǎn.
 - ✅🃏 大 dà [ta˥˩] · grande · _adjetivo_ · Es una persona con los brazos abiertos: el gesto de «así de grande». · Alguien abre brazos y piernas: «¡así de grande!», con la voz que cae como un golpe, dà.
 - ✅🃏 太 tài [tʰaɪ˥˩] · demasiado; muy (en 太好了) · _adverbio_ · Grande 大 y un punto de más: demasiado. Cae de golpe, tài, como en 太好了. · 太 + adjetivo + 了 exclama: 太好了！ «¡genial!», 太漂亮了！ «¡qué bonito!». En una queja, «demasiado»: 这个杯子太小了.
-- ✅🃏 天 tiān [tʰjɛn˥] · día; cielo · _sustantivo_ · Aparece en 明天 míngtiān «mañana» y 天气 tiānqì «el tiempo». · Una raya sobre la cabeza de una persona 大: el cielo, alto y plano, tiān.
+- ✅🃏 天 tiān [tʰjɛn˥] · día · _sustantivo_ · Aparece en 明天 míngtiān «mañana» y 天气 tiānqì «el tiempo». · Una raya sobre la cabeza de una persona 大: el sol que le pasa por encima, un día entero. Tiān, alto y plano.
+- ✅ 天 tiān [tʰjɛn˥] · cielo · _clasificador_ · El mismo 天 de «día», aquí el cielo: 天黑了 «se ha hecho de noche», literalmente «el cielo se ha oscurecido».
 - ✅🃏 腿 tuǐ [tʰweɪ˧˩˧] · pierna · _sustantivo_ · 月 a la izquierda es «carne» (partes del cuerpo), como en 胖. 你的腿好长啊！ es un piropo. · El mismo 月 «carne» está en 脸 «cara» [HSK 2], 脚 «pie» [HSK 2] y 脑 «cerebro», el de 电脑 «ordenador». · Carne ⺼ que da pasos atrás 退: la pierna. La voz baja y sube, tuǐ, como al dar un paso.
 - ✅🃏 长 cháng · largo · _adjetivo_ · Leído zhǎng es otro sentido, «crecer» [HSK 2]. Aquí, cháng: 好长 «qué largo». · Pelo largo que cae suelto: largo. La voz sube y se estira, cháng.
 - ✅🃏 比 bǐ [pi˧˩˧] · que (para comparar) · _preposición_ · A 比 B + adjetivo, sin 很: 他比我高 «es más alto que yo». · Dos personas 匕 en fila, espalda con espalda, para ver quién es más alta: bǐ.

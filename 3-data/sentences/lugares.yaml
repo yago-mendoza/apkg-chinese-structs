@@ -72,7 +72,7 @@ sentences:
     kind: example
     segments:
       - {text: 我, ref: w.wo, pinyin: wǒ}
-      - {text: 会, ref: w.hui.can, pinyin: huì}
+      - {text: 会, ref: w.hui.will, pinyin: huì}
       - {text: 回, ref: w.hui.return, pinyin: huí}
       - {text: 家, ref: w.jia, pinyin: jiā}
       - {text: 。}
@@ -83,7 +83,7 @@ sentences:
     kind: example
     segments:
       - {text: 我, ref: w.wo, pinyin: wǒ}
-      - {text: 会, ref: w.hui.can, pinyin: huì}
+      - {text: 会, ref: w.hui.will, pinyin: huì}
       - {text: 回来, ref: w.huilai, pinyin: huílai}
       - {text: 。}
     translation: {es: Volveré., en: I'll be back.}
@@ -164,7 +164,7 @@ sentences:
     kind: formula
     segments:
       - {text: 这边, ref: w.zhebian, pinyin: zhèbiān}
-      - {text: 走, ref: w.zou, pinyin: zǒu}
+      - {text: 走, ref: w.zou.walk, pinyin: zǒu}
       - {text: ！}
     translation: {es: ¡Por aquí!, en: This way!}
     source: {origin: inbox, batch: 010-2026-10-11-construir-numeros-y-movimiento, file: review-009-2026-10-10-situaciones-huecos-y-contrastes.md, date: '2026-10-11'}
@@ -178,7 +178,7 @@ sentences:
       - {text: 你, ref: w.ni, pinyin: nǐ}
       - {text: 跟, ref: w.gen, pinyin: gēn}
       - {text: 我, ref: w.wo, pinyin: wǒ}
-      - {text: 走, ref: w.zou, pinyin: zǒu}
+      - {text: 走, ref: w.zou.walk, pinyin: zǒu}
       - {text: 吧, ref: w.ba.particle, pinyin: ba}
       - {text: 。}
     translation: {es: 'Está por aquí, ven conmigo.', en: 'It''s this way, come with me.'}
@@ -540,7 +540,7 @@ sentences:
     segments:
       - {pinyin: jīntiān, ref: w.jintian, text: 今天}
       - {pinyin: bú, ref: w.bu, sandhi: true, text: 不}
-      - {pinyin: yào, ref: w.yao, text: 要}
+      - {pinyin: yào, ref: w.yao.must, text: 要}
       - {pinyin: chūqu, ref: w.chuqu, text: 出去}
       - {text: 。}
     translation: {en: Don't go out today., es: Hoy no salgas.}

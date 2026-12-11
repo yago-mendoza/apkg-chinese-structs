@@ -90,13 +90,11 @@ entries:
     kind: word
     hanzi: 交
     pinyin: jiāo
-    meaning: {es: entregar; hacer (amigos), en: to hand in; to make (friends)}
+    meaning: {es: 'hacer (amigos)', en: 'to make (friends)'}
     source: {origin: inbox, batch: 023-2026-12-11-lo-basico-de-cada-dia, file: nota-2026-12-11-lo-basico-de-cada-dia.md, date: '2026-12-11'}
     comments:
-      - {by: agent, date: '2026-12-11', kind: usage, private: false, text: 'Dos usos de cada día: 交朋友 «hacer amigos» y 交作业 «entregar
-          los deberes».'}
-      - {by: agent, date: '2026-12-11', kind: mnemonic, private: false, aim: shape, text: 'Dos piernas que se cruzan: intercambiar,
-          entregar algo de mano a mano.'}
+      - {by: agent, date: '2026-12-11', kind: usage, private: false, text: '交朋友 «hacer amigos»: 我想交中国朋友 «quiero hacer amigos chinos».'}
+      - {by: agent, date: '2026-12-11', kind: mnemonic, private: false, aim: shape, text: 'Dos piernas que se cruzan: dos que se encuentran y se hacen amigos.'}
   - id: w.fa.send
     use: say
     role: content
@@ -238,13 +236,25 @@ entries:
     kind: word
     hanzi: 算
     pinyin: suàn
-    meaning: {es: 'contar, calcular; dejarlo', en: to calculate; to count as}
+    meaning: {es: 'contar, calcular', en: 'to calculate, to count'}
     source: {origin: inbox, batch: 023-2026-12-11-lo-basico-de-cada-dia, file: nota-2026-12-11-lo-basico-de-cada-dia.md, date: '2026-12-11'}
     comments:
-      - {by: agent, date: '2026-12-11', kind: usage, private: false, text: '算了 es «déjalo, olvídalo», de las frases más dichas.
-          算 solo cuenta o calcula: 我算一下 «déjame calcularlo».'}
+      - {by: agent, date: '2026-12-11', kind: usage, private: false, text: '算 cuenta o calcula: 我算一下 «déjame calcularlo».'}
       - {by: agent, date: '2026-12-11', kind: mnemonic, private: false, aim: shape, text: 'El bambú ⺮ de arriba: las varillas
           del ábaco con que se contaba.'}
+  - id: e.suanle
+    use: context
+    use_reason: 'expresión de 算 que se practica entera en su frase, 算了！ (one-meaning-per-card: 算 solo es «contar, calcular»)'
+    role: content
+    kind: expression
+    hanzi: 算了
+    pinyin: suàn le
+    meaning: {es: '¡déjalo!, olvídalo', en: 'forget it!'}
+    relations: [w.suan]
+    source: {origin: inbox, batch: 023-2026-12-11-lo-basico-de-cada-dia, file: nota-2026-12-11-lo-basico-de-cada-dia.md, date: '2026-12-11'}
+    comments:
+      - {by: agent, date: '2026-12-11', kind: usage, private: false, text: '算了 es «déjalo, olvídalo», de las frases más dichas.'}
+      - {by: agent, date: '2026-12-11', kind: linguistic, private: false, text: 'Palabra a palabra: 算 «contar» + 了: «que cuente así», y no se habla más.'}
   - id: w.guan.manage
     alike_seen: [w.guan]
     use: say

@@ -2431,7 +2431,7 @@ exercises:
     type: listen
     sentence: s.wo-hen-xiang-nimen
     targets: [s.wo-hen-xiang-nimen]
-    context: [w.wo, w.hen, w.xiang, w.nimen]
+    context: [w.wo, w.hen, w.xiang.miss, w.nimen]
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: Os echo mucho de menos.}
@@ -2443,7 +2443,7 @@ exercises:
     type: produce
     sentence: s.wo-hen-xiang-nimen
     targets: [s.wo-hen-xiang-nimen]
-    context: [w.wo, w.hen, w.xiang, w.nimen]
+    context: [w.wo, w.hen, w.xiang.miss, w.nimen]
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «Os echo mucho de menos.»'}
     answer: {meaning: Os echo mucho de menos.}
@@ -2455,7 +2455,7 @@ exercises:
     type: produce
     sentence: s.hai-you-wo
     targets: [s.hai-you-wo]
-    context: [w.haiyou, w.wo]
+    context: [w.haiyou.also, w.wo]
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «¡Y yo también!»'}
     answer: {meaning: ¡Y yo también!}

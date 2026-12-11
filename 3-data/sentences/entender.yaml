@@ -134,8 +134,8 @@ sentences:
     kind: formula
     segments:
       - {text: 我, ref: w.wo, pinyin: wǒ}
-      - {text: 想, ref: w.xiang, pinyin: xiǎng}
-      - {text: 想, ref: w.xiang, pinyin: xiang, sandhi: true}
+      - {text: 想, ref: w.xiang.think, pinyin: xiǎng}
+      - {text: 想, ref: w.xiang.think, pinyin: xiang, sandhi: true}
       - {text: 。}
     translation: {es: Déjame pensar., en: Let me think.}
     source: {origin: inbox, batch: 010-2026-10-11-construir-numeros-y-movimiento, file: review-009-2026-10-10-situaciones-huecos-y-contrastes.md, date: '2026-10-11'}
@@ -233,7 +233,7 @@ sentences:
     kind: example
     segments:
       - {text: 我, ref: w.wo, pinyin: 'wǒ'}
-      - {text: 要, ref: w.yao, pinyin: 'yào'}
+      - {text: 要, ref: w.yao.will, pinyin: 'yào'}
       - {text: 睡觉, ref: w.shuijiao, pinyin: 'shuìjiào'}
       - {text: 了, ref: w.le, pinyin: 'le'}
       - {text: ，}
@@ -264,7 +264,7 @@ sentences:
       - {text: 问题, ref: w.wenti, pinyin: 'wèntí'}
       - {text: 吗, ref: w.ma, pinyin: 'ma'}
       - {text: ？}
-    translation: {es: '¿Hay algún problema? (¿alguna pregunta?)', en: 'Any problems? (Any questions?)'}
+    translation: {es: '¿Alguna pregunta?', en: 'Any questions?'}
     source: {origin: review, batch: 012-2026-10-19-querer-poder-y-matices, file: 'review-011-2026-10-16-clase-primero-edad-y-opiniones.md', date: '2026-10-19'}
   - id: s.qing-gaosu-wo
     use: say
@@ -313,7 +313,7 @@ sentences:
     segments:
       - {text: 让, ref: w.rang, pinyin: 'ràng'}
       - {text: 我, ref: w.wo, pinyin: 'wǒ'}
-      - {text: 想, ref: w.xiang, pinyin: 'xiǎng'}
+      - {text: 想, ref: w.xiang.think, pinyin: 'xiǎng'}
       - {text: 一下, ref: w.yixia, pinyin: 'yíxià', sandhi: true}
       - {text: 。}
     translation: {es: 'Déjame pensarlo un momento.', en: 'Let me think for a moment.'}
@@ -755,8 +755,8 @@ sentences:
     segments:
       - {pinyin: 'ràng', ref: w.rang, text: 让}
       - {pinyin: 'wǒ', ref: w.wo, text: 我}
-      - {pinyin: 'xiǎng', ref: w.xiang, text: 想}
-      - {pinyin: 'xiǎng', ref: w.xiang, text: 想}
+      - {pinyin: 'xiǎng', ref: w.xiang.think, text: 想}
+      - {pinyin: 'xiǎng', ref: w.xiang.think, text: 想}
       - {text: 。}
     translation: {en: 'Let me think.', es: 'Déjame pensarlo.'}
     source: {origin: inbox, batch: 018-2026-11-23-paneles-y-contrastes, file: 'chat 2026-11-23', date: '2026-11-23'}
@@ -805,7 +805,7 @@ sentences:
     kind: formula
     segments:
       - {pinyin: 'bú', ref: w.bu, text: 不, sandhi: true}
-      - {pinyin: 'yào', ref: w.yao, text: 要}
+      - {pinyin: 'yào', ref: w.yao.must, text: 要}
       - {pinyin: 'zhèyàng', ref: w.zheyang, text: 这样}
       - {text: ！}
     translation: {en: 'Don''t do that!', es: '¡Así no!'}
@@ -933,8 +933,8 @@ sentences:
       - {text: ，}
       - {text: 让, ref: w.rang, pinyin: ràng}
       - {text: 我, ref: w.wo, pinyin: wǒ}
-      - {text: 想, ref: w.xiang, pinyin: xiǎng}
-      - {text: 想, ref: w.xiang, pinyin: xiang, sandhi: true}
+      - {text: 想, ref: w.xiang.think, pinyin: xiǎng}
+      - {text: 想, ref: w.xiang.think, pinyin: xiang, sandhi: true}
       - {text: 。}
     translation: {es: 'A ver, déjame pensar.', en: 'Let me see, let me think.'}
     source: {origin: inbox, batch: 021-2026-12-04-quedar-series-y-paneles, file: wa-2026-12-04-0046.md, date: '2026-12-04'}

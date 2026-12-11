@@ -179,7 +179,7 @@ Los dos llevan 纟 a la izquierda; los separa la derecha.
 - ✅🃏 叔叔、阿姨好！ · shūshu āyí hǎo · ¡Hola, señores!
 - ✅🃏 明天见！ · míngtiān jiàn · ¡Hasta mañana!
 - ✅🃏 我走了。 · wǒ zǒu le · Me voy.
-- ✅🃏 我要走了。 · wǒ yào zǒu le · Ya me voy (me tengo que ir).
+- ✅🃏 我要走了。 · wǒ yào zǒu le · Ya me voy.
 - ✅🃏 我要回去了。 · wǒ yào huíqu le · Tengo que volver.
 - ✅🃏 王先生，您好！ · Wáng xiānsheng nín hǎo · ¡Hola, señor Wang!
 - ✅🃏 恭喜你！ · gōngxǐ nǐ · ¡Felicidades!

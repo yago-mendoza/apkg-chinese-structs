@@ -43,7 +43,7 @@ sentences:
     segments:
       - {text: 我, ref: w.wo, pinyin: 'wǒ'}
       - {text: 明天, ref: w.mingtian, pinyin: 'míngtiān'}
-      - {text: 要, ref: w.yao, pinyin: 'yào'}
+      - {text: 要, ref: w.yao.must, pinyin: 'yào'}
       - {text: 上班, ref: w.shangban, pinyin: 'shàngbān'}
       - {text: 。}
     translation: {es: 'Mañana tengo que ir a trabajar.', en: 'I have to go to work tomorrow.'}
@@ -107,7 +107,7 @@ sentences:
     useful_reason: 'Se dice tal cual antes de una reunión o de salir.'
     segments:
       - {text: 我, ref: w.wo, pinyin: 'wǒ'}
-      - {text: 要, ref: w.yao, pinyin: 'yào'}
+      - {text: 要, ref: w.yao.must, pinyin: 'yào'}
       - {text: 准备, ref: w.zhunbei, pinyin: 'zhǔnbèi'}
       - {text: 一下, ref: w.yixia, pinyin: 'yíxià', sandhi: true}
       - {text: 。}
@@ -259,7 +259,7 @@ sentences:
     kind: formula
     segments:
       - {pinyin: wǒ, ref: w.wo, text: 我}
-      - {pinyin: huì, ref: w.hui.can, text: 会}
+      - {pinyin: huì, ref: w.hui.will, text: 会}
       - {pinyin: chǔlǐ, ref: w.chuli, text: 处理}
       - {pinyin: de, ref: w.de, text: 的}
       - {text: 。}
@@ -605,7 +605,7 @@ sentences:
       - {text: 明天, ref: w.mingtian, pinyin: míngtiān}
       - {text: 我, ref: w.wo, pinyin: wǒ}
       - {text: 又, ref: w.you.repeat, pinyin: yòu}
-      - {text: 要, ref: w.yao, pinyin: yào}
+      - {text: 要, ref: w.yao.will, pinyin: yào}
       - {text: 上班, ref: w.shangban, pinyin: shàngbān}
       - {text: 了, ref: w.le, pinyin: le}
       - {text: 。}
@@ -630,7 +630,7 @@ sentences:
     segments:
       - {text: 我, ref: w.wo, pinyin: wǒ}
       - {text: 今天, ref: w.jintian, pinyin: jīntiān}
-      - {text: 要, ref: w.yao, pinyin: yào}
+      - {text: 要, ref: w.yao.must, pinyin: yào}
       - {text: 加班, ref: w.jiaban, pinyin: jiābān}
       - {text: 。}
     translation: {es: 'Hoy tengo que hacer horas extra.', en: 'I have to work overtime today.'}

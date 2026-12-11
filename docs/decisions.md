@@ -805,3 +805,15 @@ YAGO pidió que cada tarjeta lleve lo que le toca, sin paneles de relleno: «no 
 - Solo cambia el contenido del reverso: mismo GUID, mismo progreso; lo verá en Anki en el siguiente `push`.
 
 Vive en: `docs/design.md` («Tarjetas»: «El reverso según la clase de tarjeta», «Pastillas»; «Lecciones»), `docs/goal.md` («El reverso, de más a menos importante»), `docs/norms.md`, `settings/pipeline.json`, `anki.py` (`back_kind`, `BACK_KEEP`, `word_ficha`), pruebas `BackByCardKind`.
+
+### 2026-12-11 · Una forma, un sentido
+
+YAGO, ante la tarjeta de 便 que pedía «pián / biàn» a la vez: «quita esa card y cualquier card que introduzca algo nuevo liándola ya de base, metiéndome dos significados distintos en una sola card». Ante dos cosas nuevas juntas no se fija ninguna: cada una tapa a la otra al recordar, y la tarjeta se puntúa a medias.
+
+- **Norma nueva** (interruptor `one-meaning-per-card`): cada tarjeta enseña una lectura y un sentido. El segundo sentido de una palabra va en su propia entrada (`use: context` mientras se practica en frases; su tarjeta propia, cuando el primero ya se sepa) o en una tarjeta de contraste entre dos cosas ya aprendidas. Varias palabras españolas para una sola idea china (开 «abrir», también la luz) siguen siendo un sentido.
+- **Fuera las cuatro tarjetas «¿cómo suena este hanzi?» de dos lecturas** (`x.charsound.pian`, `.jia`, `.jue`, `.le`). `char_sound_picks` ya no propone un hanzi de dos lecturas y `check` da error si una respuesta dice «a / b». Se quita el panel «Otros sentidos» del reverso.
+- **Glosas de carácter por lectura**: `hanzi.yaml` lleva `gloss` para la lectura principal y `readings` para las otras (便 pián «barato», solo en 便宜); la ficha de 方便 ya no dice «barato». La web conserva todas.
+- **Entradas acotadas a un sentido**, con el otro en entrada aparte: 想 (pensar, echar de menos), 要 (tener que, ir a), 再 (luego), 还有 (y además), 除了 (además de), 应该 (seguramente), 走 (andar), 问题 (problema), 一直 (todo recto), 天 (cielo), 打 (llamar), 算了. Las frases apuntan a la entrada de su sentido; `x.cloze.yao.must` y `x.cloze.yinggai` pasan a ser las tarjetas de su sentido con el mismo ID. Se recortan a un sentido las glosas y notas de otras 23 (开, 关, 才, 就是, 原来, 白, 只, 差, 送, 菜, 楼…) y las traducciones dobles («¡Ya voy! (o ¡ahí viene!)»).
+- Descartado: dejar «pián / biàn» con una pista; partir en dos todas las palabras de dos traducciones españolas (sería multiplicar tarjetas para un mismo sentido).
+
+Vive en: `docs/goal.md` («Una forma, un sentido»), `docs/design.md` («Datos», «Comentarios», «Tarjetas»), `docs/norms.md`, `settings/pipeline.json`, `3-data/README.md`, `anki.py` (`char_sound_picks`, `char_gloss`, `word_ficha`, validación), prueba `test_one_meaning_per_card`.

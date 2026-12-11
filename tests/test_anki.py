@@ -503,14 +503,28 @@ class Repository(unittest.TestCase):
                                          require_audio=False)
         self.assertTrue(any("real_word" in e for e in errors))
 
-    def test_same_sound_and_other_senses(self):
-        entries, sentences, _ = anki.load()
+    def test_one_meaning_per_card(self):
+        # YAGO, 2026-12-11: una tarjeta que enseña algo nuevo da una sola forma con un solo sentido (`one-meaning-per-card`).
+        entries, sentences, exercises = anki.load()
         eby, sby = {e["id"]: e for e in entries}, {s["id"]: s for s in sentences}
-        same, senses = anki.sound_and_senses(eby["w.shi"], entries, eby, sby)
-        self.assertTrue(any(line.startswith("十 shí") for line in same))    # shì / shí: misma sílaba, otro tono
-        zai = next(e for e in entries if e.get("hanzi") == "在" and e.get("use") != "context")
-        _, senses = anki.sound_and_senses(zai, entries, eby, sby)
-        self.assertTrue(any(line.startswith("在 ") for line in senses))     # 在 «estar en» y 在 de progresivo
+        picks = anki.char_sound_picks(entries)
+        self.assertNotIn("便", picks)                        # pián en 便宜, biàn en 方便: suelto pediría las dos
+        self.assertTrue(all(len(v["readings"]) == 1 for v in picks.values()))
+        bad = {"id": "x.charsound.t", "type": "charsound", "targets": ["w.pianyi"], "prompt": {"hanzi": "便"},
+               "answer": {"hanzi": "便", "pinyin": "pián / biàn", "meaning": "Sale en 便宜."}}
+        errors, _ = anki.validate(entries, sentences, exercises + [bad], require_audio=False)
+        self.assertTrue(any("x.charsound.t" in e and "varias lecturas" in e for e in errors))
+        # La ficha de una palabra da cada carácter en la lectura con que sale, con su glosa de esa lectura.
+        notes, _ = anki.load_hanzi_notes()
+        self.assertEqual(anki.char_gloss(notes["便"], "pián"), notes["便"]["readings"]["pián"]["es"])
+        self.assertNotIn("pián", anki.char_gloss(notes["便"], "biàn"))
+        ficha = anki.word_ficha(eby["w.fangbian"], eby, sby, 9)
+        self.assertNotIn("barato", ficha)
+        # Un solo hanzi: ni «Otros sentidos» ni la glosa del carácter, que traerían los demás sentidos.
+        x = next(x for x in exercises if x["type"] == "read" and x["targets"] == ["w.zai.at"])
+        f = plain(anki.card_fields(x, eby, sby, {}, set()))
+        self.assertNotIn("Otros sentidos", f["back"] + f.get("notes", ""))
+        self.assertNotIn("Su carácter", anki.word_ficha(eby["w.zai.at"], eby, sby, 9))
 
     def test_theory_says_one_character_one_sound_with_exceptions(self):
         terms = {t["id"]: t for t in anki.load_theory()}

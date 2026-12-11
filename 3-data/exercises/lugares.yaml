@@ -537,7 +537,7 @@ exercises:
     sentence: s.wo-hui-hui-jia
     gap: w.hui.return
     targets: [w.hui.return]
-    context: [w.wo, w.hui.can, w.jia]
+    context: [w.wo, w.hui.will, w.jia]
     skills: [production, pinyin]
     prompt: {text: '¿huì o huí? «Volveré a casa.»'}
     answer: {typed: hui2, hanzi: 回, pinyin: huí, meaning: '回 huí, sube: volver. El 会 huì de delante, que cae, dice que pasará.'}
@@ -681,7 +681,7 @@ exercises:
     lang: es
     type: compose
     targets: [s.xishoujian-zai-nabian, s.zhebian-zou, s.zai-zhebian-ni-gen-wo-zou-ba]
-    words: [w.xishoujian, w.zai.at, w.nabian, w.zhebian, w.zou]
+    words: [w.xishoujian, w.zai.at, w.nabian, w.zhebian, w.zou.walk]
     skills: [production, speaking]
     prompt: {text: Construye. Es el primer día de un compañero nuevo en la oficina y te pregunta dónde está el baño. Indícaselo con estas palabras o con otras.}
     answer: {meaning: '这边 y 那边: «por aquí» y «por allí».'}
@@ -693,7 +693,7 @@ exercises:
     sentence: s.wo-yao-huiqu-le
     gap: w.huiqu
     targets: [w.huiqu]
-    context: [w.wo, w.yao, w.le]
+    context: [w.wo, w.yao.must, w.le]
     skills: [production, pinyin]
     prompt: {text: '¿回来 o 回去? «Tengo que volver.» (a casa, lejos de aquí)'}
     answer: {typed: hui2 qu, hanzi: 回去, pinyin: huíqu, meaning: '回去: volver alejándose de quien habla.'}
@@ -863,7 +863,7 @@ exercises:
     type: listen
     sentence: s.zhebian-zou
     targets: [s.zhebian-zou]
-    context: [w.zhebian, w.zou]
+    context: [w.zhebian, w.zou.walk]
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: ¡Por aquí!}
@@ -875,7 +875,7 @@ exercises:
     type: listen
     sentence: s.zai-zhebian-ni-gen-wo-zou-ba
     targets: [s.zai-zhebian-ni-gen-wo-zou-ba]
-    context: [w.zai.at, w.zhebian, w.ni, w.gen, w.wo, w.zou, w.ba.particle]
+    context: [w.zai.at, w.zhebian, w.ni, w.gen, w.wo, w.zou.walk, w.ba.particle]
     skills: [listening, comprehension]
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: 'Está por aquí, ven conmigo.'}
@@ -948,7 +948,7 @@ exercises:
     targets: [w.liu]
     skills: [listening, tones, discrimination]
     prompt: {text: 'Escucha: ¿cuál de estas es?', audio: true}
-    answer: {hanzi: 留, pinyin: liú, meaning: quedarse; dejar (algo para alguien)}
+    answer: {hanzi: 留, pinyin: liú, meaning: quedarse}
     comments: []
   - id: x.dictation.liu
     added: 2026-10-19
@@ -957,7 +957,7 @@ exercises:
     targets: [w.liu]
     skills: [listening, pinyin, tones]
     prompt: {text: Escucha y escribe el pinyin., audio: true}
-    answer: {typed: liu2, hanzi: 留, pinyin: liú, meaning: quedarse; dejar (algo para alguien)}
+    answer: {typed: liu2, hanzi: 留, pinyin: liú, meaning: quedarse}
     comments: []
   - id: x.read.liu
     added: 2026-10-19
@@ -966,7 +966,7 @@ exercises:
     targets: [w.liu]
     skills: [reading, pinyin]
     prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 留}
-    answer: {hanzi: 留, pinyin: liú, meaning: quedarse; dejar (algo para alguien)}
+    answer: {hanzi: 留, pinyin: liú, meaning: quedarse}
     comments: []
   - id: x.dictation.difang
     added: 2026-10-19
@@ -2198,7 +2198,7 @@ exercises:
     type: produce
     sentence: s.zhebian-zou
     targets: [s.zhebian-zou]
-    context: [w.zhebian, w.zou]
+    context: [w.zhebian, w.zou.walk]
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «¡Por aquí!»'}
     answer: {meaning: ¡Por aquí!}
@@ -2209,7 +2209,7 @@ exercises:
     type: produce
     sentence: s.zai-zhebian-ni-gen-wo-zou-ba
     targets: [s.zai-zhebian-ni-gen-wo-zou-ba]
-    context: [w.zai.at, w.zhebian, w.ni, w.gen, w.wo, w.zou, w.ba.particle]
+    context: [w.zai.at, w.zhebian, w.ni, w.gen, w.wo, w.zou.walk, w.ba.particle]
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «Está por aquí, ven conmigo.»'}
     answer: {meaning: 'Está por aquí, ven conmigo.'}

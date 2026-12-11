@@ -716,7 +716,7 @@ exercises:
     targets: [w.ri.day]
     skills: [listening, pinyin, tones]
     prompt: {text: Escucha y escribe el pinyin., audio: true}
-    answer: {typed: ri4, hanzi: 日, pinyin: rì, meaning: día (en fechas escritas); sol}
+    answer: {typed: ri4, hanzi: 日, pinyin: rì, meaning: día (en fechas escritas)}
     comments: []
   - id: x.read.ri.day
     added: 2026-10-07
@@ -725,7 +725,7 @@ exercises:
     targets: [w.ri.day]
     skills: [reading, pinyin]
     prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 日}
-    answer: {hanzi: 日, pinyin: rì, meaning: día (en fechas escritas); sol}
+    answer: {hanzi: 日, pinyin: rì, meaning: día (en fechas escritas)}
     comments: []
   - id: x.produce.jintian-ji-yue-ji-hao
     added: 2026-10-07
@@ -776,7 +776,7 @@ exercises:
     targets: [w.ri.day]
     skills: [listening, tones, discrimination]
     prompt: {text: 'Escucha: ¿cuál de estas es?', audio: true}
-    answer: {hanzi: 日, pinyin: rì, meaning: día (en fechas escritas); sol}
+    answer: {hanzi: 日, pinyin: rì, meaning: día (en fechas escritas)}
     comments: []
   - id: x.dictation.shihou
     added: 2026-10-08
@@ -1673,7 +1673,7 @@ exercises:
     type: produce
     sentence: s.wo-yao-shuijiao-le
     targets: [s.wo-yao-shuijiao-le]
-    context: [w.wo, w.yao, w.shuijiao, w.le]
+    context: [w.wo, w.yao.will, w.shuijiao, w.le]
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «Me voy a dormir.»'}
     answer: {meaning: Me voy a dormir.}
@@ -2004,10 +2004,10 @@ exercises:
     lang: es
     type: compose
     targets: [s.wo-cong-jiu-dian-gongzuo-dao-wu-dian, s.wo-mingtian-yao-shangban]
-    words: [w.cong, w.dao.reach, w.yao, w.shangban, w.xiaban]
+    words: [w.cong, w.dao.reach, w.yao.must, w.shangban, w.xiaban]
     skills: [production, speaking]
     prompt: {text: 'Construye. Un compañero nuevo te pregunta por tu horario en la oficina. Cuéntaselo, con estas palabras o con otras.'}
-    answer: {meaning: '从 + la hora delante del verbo y 到 + la hora detrás: 从九点工作到五点. 要 también es «tener que».'}
+    answer: {meaning: '从 + la hora delante del verbo y 到 + la hora detrás: 从九点工作到五点. 要 + verbo: «tener que».'}
     comments: []
   - id: x.comprehension.mei-dian
     added: '2026-10-26'
@@ -2115,7 +2115,7 @@ exercises:
     targets: [w.hou.after]
     skills: [listening, pinyin, tones]
     prompt: {text: Escucha y escribe el pinyin., audio: true}
-    answer: {typed: hou4, hanzi: 后, pinyin: hòu, meaning: después (de); detrás}
+    answer: {typed: hou4, hanzi: 后, pinyin: hòu, meaning: después (de)}
     comments: []
   - id: x.produce.hou.after
     added: 2026-10-31
@@ -2123,8 +2123,8 @@ exercises:
     type: produce
     targets: [w.hou.after]
     skills: [production, pinyin]
-    prompt: {text: '¿Cómo se dice «después (de); detrás»? Escribe el pinyin.'}
-    answer: {typed: hou4, hanzi: 后, pinyin: hòu, meaning: después (de); detrás}
+    prompt: {text: '¿Cómo se dice «después (de)»? Escribe el pinyin.'}
+    answer: {typed: hou4, hanzi: 后, pinyin: hòu, meaning: después (de)}
     comments: []
   - id: x.read.hou.after
     added: 2026-10-31
@@ -2133,7 +2133,7 @@ exercises:
     targets: [w.hou.after]
     skills: [reading, pinyin]
     prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 后}
-    answer: {hanzi: 后, pinyin: hòu, meaning: después (de); detrás}
+    answer: {hanzi: 后, pinyin: hòu, meaning: después (de)}
     comments: []
   - id: x.dictation.qilai
     added: 2026-10-31
@@ -2242,7 +2242,7 @@ exercises:
     type: produce
     sentence: s.wo-yao-hui-jia-le
     targets: [s.wo-yao-hui-jia-le]
-    context: [w.wo, w.yao, w.huijia, w.le]
+    context: [w.wo, w.yao.will, w.huijia, w.le]
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «Me voy ya a casa.»'}
     answer: {meaning: Me voy ya a casa.}
@@ -2355,7 +2355,7 @@ exercises:
     targets: [w.hou.after]
     skills: [listening, tones, discrimination]
     prompt: {text: 'Escucha: ¿cuál de estas es?', audio: true}
-    answer: {hanzi: 后, pinyin: hòu, meaning: después (de); detrás}
+    answer: {hanzi: 后, pinyin: hòu, meaning: después (de)}
     comments: []
   - id: x.contrast.shui.sleep
     added: 2026-10-31
@@ -2466,7 +2466,7 @@ exercises:
     type: produce
     sentence: s.ni-jintian-yao-zuo-shenme
     targets: [s.ni-jintian-yao-zuo-shenme]
-    context: [w.ni, w.jintian, w.yao, w.zuo.do, w.shenme]
+    context: [w.ni, w.jintian, w.yao.will, w.zuo.do, w.shenme]
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «¿Qué vas a hacer hoy?»'}
     answer: {meaning: '¿Qué vas a hacer hoy?'}
@@ -2874,7 +2874,7 @@ exercises:
     targets: [w.yizhi]
     skills: [listening, pinyin, tones]
     prompt: {text: Escucha y escribe el pinyin., audio: true}
-    answer: {typed: yi4 zhi2, hanzi: 一直, pinyin: yìzhí, meaning: 'todo el rato, sin parar; todo recto'}
+    answer: {typed: yi4 zhi2, hanzi: 一直, pinyin: yìzhí, meaning: 'todo el rato, sin parar'}
     comments: []
   - id: x.cloze.yizhi
     added: 2026-12-05
@@ -2886,7 +2886,7 @@ exercises:
     context: [w.wo, w.zai.progressive, w.xue, w.zhongwen]
     skills: [production, pinyin]
     prompt: {text: 'Completa en pinyin: «Llevo todo este tiempo estudiando chino.»'}
-    answer: {typed: yi4 zhi2, hanzi: 一直, pinyin: yìzhí, meaning: 'todo el rato, sin parar; todo recto'}
+    answer: {typed: yi4 zhi2, hanzi: 一直, pinyin: yìzhí, meaning: 'todo el rato, sin parar'}
     comments: []
   - id: x.read.yizhi
     added: 2026-12-05
@@ -2895,7 +2895,7 @@ exercises:
     targets: [w.yizhi]
     skills: [reading, pinyin]
     prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 一直}
-    answer: {hanzi: 一直, pinyin: yìzhí, meaning: 'todo el rato, sin parar; todo recto'}
+    answer: {hanzi: 一直, pinyin: yìzhí, meaning: 'todo el rato, sin parar'}
     comments: []
   - id: x.tones.yizhi
     added: 2026-12-05
@@ -2905,7 +2905,7 @@ exercises:
     skills: [tones, pinyin]
     refs: []
     prompt: {text: 'Escribe el tono de cada sílaba (1–4, 5 = neutro).', hanzi: 一直, pinyin: yi zhi}
-    answer: {typed: '42', hanzi: 一直, pinyin: yìzhí, meaning: 'todo el rato, sin parar; todo recto'}
+    answer: {typed: '42', hanzi: 一直, pinyin: yìzhí, meaning: 'todo el rato, sin parar'}
     comments: []
   - id: x.dictation.yihui
     added: 2026-12-05

@@ -894,11 +894,13 @@ CHAR_SOUND_MIN_WORDS = 2   # un hanzi sin palabra propia en el mazo que sale en 
 def char_sound_picks(entries):
     """Hanzi sueltos para asociar con su sílaba (YAGO, 2026-10-06): los que salen en CHAR_SOUND_MIN_WORDS o más palabras
     del mazo para oír o decir y no son ya palabra propia (好 tiene su tarjeta; 学, de 学生 y 学习, no). Crece solo con el
-    mazo. {hanzi: {"words": [ids], "readings": [pinyin de cita, sin repetir]}}."""
+    mazo. {hanzi: {"words": [ids], "readings": [pinyin de cita, sin repetir]}}. Un hanzi que el mazo lee de dos maneras
+    (便 pián en 便宜, biàn en 方便) no la tiene: suelto pediría las dos lecturas a la vez, y cada una se aprende en sus
+    palabras (`one-meaning-per-card`, YAGO 2026-12-11)."""
     from pypinyin import Style, pinyin as py
     own = {e["hanzi"] for e in entries if e.get("hanzi") and len(e["hanzi"]) == 1 and use_modalities(e)
            and e.get("kind") in ("word", "expression", "character")}
-    found = {}
+    found, byid = {}, {e["id"]: e.get("hanzi") for e in entries}
     for e in entries:
         if e.get("kind") not in ("word", "expression") or not use_modalities(e) & {"hear", "say"}:
             continue
@@ -915,11 +917,12 @@ def char_sound_picks(entries):
             same = [c for c in cands if next((UNMARK[x][1] for x in c if x in UNMARK), 5) == tone]
             reading = (same or cands)[0] if tone != 5 and ch not in "不一" else cands[0]
             item = found.setdefault(ch, {"words": [], "readings": []})
-            if e["id"] not in item["words"]:
+            # Dos sentidos de una palabra (应该 «deber» y «seguramente») son una sola palabra para el hanzi.
+            if e["id"] not in item["words"] and e["hanzi"] not in {byid[w] for w in item["words"]}:
                 item["words"].append(e["id"])
             if reading not in item["readings"]:
                 item["readings"].append(reading)
-    return {ch: v for ch, v in found.items() if len(v["words"]) >= CHAR_SOUND_MIN_WORDS}
+    return {ch: v for ch, v in found.items() if len(v["words"]) >= CHAR_SOUND_MIN_WORDS and len(v["readings"]) == 1}
 
 
 def tone_pair_picks(entries):
@@ -2216,15 +2219,11 @@ def scaffold_exercises(entries, sentences, exercises, today):
             continue
         words = [eby_all[w] for w in info["words"]]
         seen = "Sale en " + ", ".join(f"{w['hanzi']} {w['pinyin']} «{(w.get('meaning') or {}).get('es', '')}»" for w in words[:4]) + "."
-        one = len(info["readings"]) == 1
-        answer = {"hanzi": ch, "pinyin": " / ".join(info["readings"]), "meaning": seen}
-        if one:
-            answer = {"typed": to_numeric(ch, info["readings"][0])} | answer
-        made.append(make(f"x.charsound.{strip_tones(info['readings'][0])}", words[0].get("theme"), type="charsound",
+        reading = info["readings"][0]                      # una sola: char_sound_picks deja fuera los de dos lecturas
+        made.append(make(f"x.charsound.{strip_tones(reading)}", words[0].get("theme"), type="charsound",
                          targets=info["words"], skills=["reading", "pinyin", "tones"],
-                         prompt={"text": "¿Cómo suena este hanzi? Escribe la sílaba con su tono." if one else
-                                 "¿Cómo suena este hanzi? Tiene más de una lectura: dilas.", "hanzi": ch},
-                         answer=answer))
+                         prompt={"text": "¿Cómo suena este hanzi? Escribe la sílaba con su tono.", "hanzi": ch},
+                         answer={"typed": to_numeric(ch, reading), "hanzi": ch, "pinyin": reading, "meaning": seen}))
     return made, manual
 
 
@@ -3902,9 +3901,11 @@ def validate(entries, sentences, exercises, require_audio=True):
                 errors.append(f"{xid}: lo que te dicen (said) no es una frase ni una palabra del mazo: falta said_es")
             if HAN.search((ex.get("prompt") or {}).get("text") or ""):
                 warnings.append(f"{xid}: con said, el chino va en el bocadillo, no en la consigna")
+        if " / " in str(ans.get("pinyin") or ""):
+            # Una tarjeta enseña una lectura: dos a la vez (便 pián / biàn) emborronan las dos (YAGO, 2026-12-11).
+            errors.append(f"{xid}: la respuesta da varias lecturas ({ans['pinyin']}): una tarjeta, una lectura "
+                          "(`one-meaning-per-card`)")
         w = pinyin_warning(ans.get("hanzi"), ans.get("pinyin"))
-        if ex.get("type") == "charsound" and " / " in (ans.get("pinyin") or ""):   # varias lecturas, una por una
-            w = next((pinyin_warning(ans["hanzi"], r) for r in ans["pinyin"].split(" / ") if pinyin_warning(ans["hanzi"], r)), None)
         accepted = ex.get("accept_pinyin_mismatch") or any(
             e.get("accept_pinyin_mismatch") and e.get("hanzi") == ans.get("hanzi") for e in entries)
         if w and not accepted:
@@ -4024,6 +4025,11 @@ def validate(entries, sentences, exercises, require_audio=True):
                                 "tiene imagen para recordarlo (`memory`)")
             if "—" in json.dumps(n, ensure_ascii=False):
                 errors.append(f"hanzi.yaml: {ch} lleva una raya (—); usar coma, dos puntos o paréntesis")
+            readings = n.get("readings")
+            if readings is not None and (not isinstance(readings, dict) or not all(
+                    isinstance(r, str) and HAN_CHARS.search(r) is None and isinstance(g, dict) and g.get("es")
+                    for r, g in readings.items())):
+                errors.append(f"hanzi.yaml: {ch}: `readings` es {{pinyin: {{es, en}}}}, una glosa por cada otra lectura")
     # Una lectura fijada en pinyin SAPI («dei 3»: sílaba sin tilde y tono 1-5, una por hanzi); otra forma (děi, dei3)
     # haría que Azure rechace el audio a medio generar.
     for e in entries:
@@ -5235,12 +5241,8 @@ def card_fields(ex, eby, sby, manifest, media_files, exercises=None):
         # Un componente no es una palabra: aquí, cuál es la palabra de verdad para decir eso.
         if t.get("real_word"):
             add(8, f"<h4>Para decirlo</h4>{real_word_html(t['real_word'])}", tag="status")
-        # Un hanzi solo: sus otros sentidos. Lo que suena igual no se lista (review 013): ya lo separa su tarjeta de
-        # contraste de sonido.
-        if len(t.get("hanzi") or "") == 1 and t.get("kind") in ("word", "character"):
-            _, senses = sound_and_senses(t, list(eby.values()), eby, sby)
-            if senses:
-                add(8, "<h4>Otros sentidos</h4>" + "".join(f"<div>{esc(line)}</div>" for line in senses), tag="status")
+        # Los otros sentidos del mismo hanzi no salen: la tarjeta de un sentido enseña solo ese (`one-meaning-per-card`,
+        # YAGO 2026-12-11); cada sentido tiene su entrada y sus tarjetas, y el cuaderno los junta.
     # La teoría de pronunciación (reglas de las entradas p., trampas del pinyin) no sale en las tarjetas: el que
     # aprende la estudia aparte (lote 010). Las tarjetas de pronunciación son de oído: parejas, dictados y tonos.
     # La categoría de la palabra que se responde, en pequeño bajo el significado.
@@ -5455,6 +5457,25 @@ def ficha_partner(e, eby, sby, max_level):
     return best[1] if best else None
 
 
+def char_gloss(note, reading=None, lang="es"):
+    """La glosa de un carácter en la lectura con que sale: la de `readings` si esa lectura tiene la suya (便 pián
+    «barato», en 便宜), si no la de `gloss`, que es la de su lectura principal. Así la tarjeta de 便宜 no enseña 便
+    biàn, ni la de 方便 enseña 便 pián (`one-meaning-per-card`)."""
+    note = note or {}
+    other = (note.get("readings") or {}).get(reading or "") if reading else None
+    return ((other or note.get("gloss") or {}).get(lang)) or ""
+
+
+def merged_gloss(note):
+    """Para el cuaderno web, que enseña el carácter entero: la glosa principal y, detrás, la de cada otra lectura del
+    mazo («cómodo, práctico; pián: barato (en 便宜)»)."""
+    gloss, readings = dict(note.get("gloss") or {}), note.get("readings") or {}
+    for r, g in readings.items():
+        for lang, text in (g or {}).items():
+            gloss[lang] = f"{gloss.get(lang, '')}; {r}: {text}".lstrip("; ")
+    return gloss or None
+
+
 def word_ficha(e, eby, sby, max_level, lang="es", px=None):
     """La ficha resumida de una palabra para su tarjeta (`back-by-card-kind`): qué significa, qué significa cada uno
     de sus caracteres, su mnemotecnia (la suya, o la imagen de su único carácter) y otra palabra corriente que comparte
@@ -5471,12 +5492,13 @@ def word_ficha(e, eby, sby, max_level, lang="es", px=None):
     han = HAN_CHARS.findall(hz)
     syl = syllable_tones(hz, py) if py else None
     chars = []
-    for ch in dict.fromkeys(han):
-        gloss = ((notes.get(ch) or {}).get("gloss") or {}).get(lang, "")
+    # Un solo hanzi: «Significa» ya dice su sentido, y la glosa del carácter traería los demás (`one-meaning-per-card`).
+    for ch in (dict.fromkeys(han) if len(han) > 1 else ()):
         cpy = ""
         if syl and len(syl) == len(han):
             bare, tone = syl[han.index(ch)]
             cpy = numeric_to_marked(f"{bare}{tone}") if tone in (1, 2, 3, 4) else bare
+        gloss = char_gloss(notes.get(ch), cpy, lang)
         if gloss or len(han) > 1:
             chars.append(f'<span class="fc-ch"><b>{esc(ch)}</b>' + "".join(f" {esc(x)}" for x in (cpy, gloss) if x)
                          + "</span>")
@@ -5705,37 +5727,6 @@ def real_word_html(rw):
     return head + f"<div>{esc((rw.get('es') or ''))}</div>"
 
 
-def sound_and_senses(t, entries, eby, sby):
-    """Para un hanzi solo: (mismo sonido, otros sentidos). Mismo sonido: los demás caracteres de una sílaba del mazo
-    que se leen igual, primero con el mismo tono y luego con otro. Otros sentidos: las demás entradas del mismo hanzi.
-    Nada de un nivel superior al de la tarjeta."""
-    levels = hsk_levels()
-    mine = level_of(t["id"], eby, sby, levels)
-    if not mine:                               # sin nivel no se puede asegurar que nada sea de uno superior
-        return [], []
-    py = compact(t.get("pinyin") or "")
-    plain = strip_tones(py)
-    same_tone, other_tone, senses, seen = [], [], [], set()
-    for e in entries:
-        hz = e.get("hanzi") or ""
-        if (len(hz) != 1 or e.get("kind") not in ("word", "character") or e.get("use") == "drop"
-                or (level_of(e["id"], eby, sby, levels) or 99) > mine or e["id"] == t["id"]):
-            continue
-        epy = compact(e.get("pinyin") or "")
-        meaning = (e.get("meaning") or {}).get("es", "")
-        if hz == t["hanzi"]:
-            senses.append(f"{hz} {e.get('pinyin', '')}: {meaning}")
-        elif not py or not epy:                # sin pinyin no hay sonido que comparar
-            continue
-        elif hz not in seen and epy == py:
-            same_tone.append(f"{hz} {e.get('pinyin', '')}: {meaning}")
-            seen.add(hz)
-        elif hz not in seen and strip_tones(epy) == plain:
-            other_tone.append(f"{hz} {e.get('pinyin', '')}: {meaning}")
-            seen.add(hz)
-    return (same_tone + other_tone)[:6], senses[:4]
-
-
 HARD_ORIGIN = re.compile(r"prestad|préstamo|por (?:el|su) sonido|solo sustituye|no hay historia|Sin historia")
 
 
@@ -5835,7 +5826,7 @@ def character_lines(hanzi, lang="es", entries=None, max_level=None, own_memory=(
             why = why[:1].upper() + why[1:]
         more = also_in(ch, hanzi, entries, max_level)
         chpy = py_of.get(ch) or ((db.get(ch) or {}).get("pinyin") or [""])[0]
-        lines.append(f'<div class="ch-row"><b class="ch-hz">{esc(ch)}</b><span class="ch-py">{esc(chpy)}</span><span class="ch-gl">{esc((n.get("gloss") or {}).get(lang, ""))}</span>'
+        lines.append(f'<div class="ch-row"><b class="ch-hz">{esc(ch)}</b><span class="ch-py">{esc(chpy)}</span><span class="ch-gl">{esc(char_gloss(n, py_of.get(ch), lang))}</span>'
                      + (f'<span class="ch-kind">{kind}</span>' if kind else "")
                      + (f'<span class="ch-formula">{" · ".join(formula)}</span>' if formula else "")
                      + (f'<span class="ch-why">{esc(why)}</span>' if why else "")
@@ -6228,7 +6219,7 @@ def export_characters(entries, levels):
         phon_reading = et.get("phonetic_pinyin") or (((db.get(phon) or {}).get("pinyin") or [None])[0] if phon else None)
         out[ch] = {
             "pinyin": reading,
-            "gloss": note.get("gloss") or (home or {}).get("meaning"),
+            "gloss": merged_gloss(note) or (home or {}).get("meaning"),
             "type": et.get("type"),
             "decomposition": d.get("decomposition"),
             # Las piezas de la forma de hoy; la del sonido o la del significado que no se ven tal cual en ella (el 門 de 关,

@@ -191,7 +191,7 @@ exercises:
     targets: [w.jiao.make]
     skills: [listening, pinyin, tones]
     prompt: {text: Escucha y escribe el pinyin., audio: true}
-    answer: {typed: jiao1, hanzi: 交, pinyin: jiāo, meaning: entregar; hacer (amigos)}
+    answer: {typed: jiao1, hanzi: 交, pinyin: jiāo, meaning: hacer (amigos)}
     comments: []
   - id: x.produce.jiao.make
     added: 2026-12-11
@@ -199,8 +199,8 @@ exercises:
     type: produce
     targets: [w.jiao.make]
     skills: [production, pinyin]
-    prompt: {text: '¿Cómo se dice «entregar; hacer (amigos)»? Escribe el pinyin.'}
-    answer: {typed: jiao1, hanzi: 交, pinyin: jiāo, meaning: entregar; hacer (amigos)}
+    prompt: {text: '¿Cómo se dice «hacer (amigos)»? Escribe el pinyin.'}
+    answer: {typed: jiao1, hanzi: 交, pinyin: jiāo, meaning: hacer (amigos)}
     comments: []
   - id: x.read.jiao.make
     added: 2026-12-11
@@ -209,7 +209,7 @@ exercises:
     targets: [w.jiao.make]
     skills: [reading, pinyin]
     prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 交}
-    answer: {hanzi: 交, pinyin: jiāo, meaning: entregar; hacer (amigos)}
+    answer: {hanzi: 交, pinyin: jiāo, meaning: hacer (amigos)}
     comments: []
   - id: x.dictation.fa.send
     added: 2026-12-11
@@ -434,7 +434,7 @@ exercises:
     targets: [w.suan]
     skills: [listening, pinyin, tones]
     prompt: {text: Escucha y escribe el pinyin., audio: true}
-    answer: {typed: suan4, hanzi: 算, pinyin: suàn, meaning: 'contar, calcular; dejarlo'}
+    answer: {typed: suan4, hanzi: 算, pinyin: suàn, meaning: 'contar, calcular'}
     comments: []
   - id: x.produce.suan
     added: 2026-12-11
@@ -442,8 +442,8 @@ exercises:
     type: produce
     targets: [w.suan]
     skills: [production, pinyin]
-    prompt: {text: '¿Cómo se dice «contar, calcular; dejarlo»? Escribe el pinyin.'}
-    answer: {typed: suan4, hanzi: 算, pinyin: suàn, meaning: 'contar, calcular; dejarlo'}
+    prompt: {text: '¿Cómo se dice «contar, calcular»? Escribe el pinyin.'}
+    answer: {typed: suan4, hanzi: 算, pinyin: suàn, meaning: 'contar, calcular'}
     comments: []
   - id: x.read.suan
     added: 2026-12-11
@@ -452,7 +452,7 @@ exercises:
     targets: [w.suan]
     skills: [reading, pinyin]
     prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 算}
-    answer: {hanzi: 算, pinyin: suàn, meaning: 'contar, calcular; dejarlo'}
+    answer: {hanzi: 算, pinyin: suàn, meaning: 'contar, calcular'}
     comments: []
   - id: x.dictation.guan.manage
     added: 2026-12-11
@@ -1178,7 +1178,7 @@ exercises:
     type: produce
     sentence: s.wo-yao-qu-xiu-shouji
     targets: [s.wo-yao-qu-xiu-shouji]
-    context: [w.wo, w.yao, w.qu, w.xiu, w.shouji]
+    context: [w.wo, w.yao.must, w.qu, w.xiu, w.shouji]
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «Tengo que ir a arreglar el móvil.»'}
     answer: {meaning: Tengo que ir a arreglar el móvil.}
@@ -1233,7 +1233,7 @@ exercises:
     type: produce
     sentence: s.wo-yudao-le-yi-ge-wenti
     targets: [s.wo-yudao-le-yi-ge-wenti]
-    context: [w.wo, w.yudao, w.le, w.num.yi, w.ge, w.wenti]
+    context: [w.wo, w.yudao, w.le, w.num.yi, w.ge, w.wenti.problem]
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «Me he encontrado con un problema.»'}
     answer: {meaning: Me he encontrado con un problema.}
@@ -1288,7 +1288,7 @@ exercises:
     type: produce
     sentence: s.suan-le
     targets: [s.suan-le]
-    context: [w.suan, w.le]
+    context: [e.suanle]
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «¡Déjalo, olvídalo!»'}
     answer: {meaning: '¡Déjalo, olvídalo!'}
@@ -1354,7 +1354,7 @@ exercises:
     type: produce
     sentence: s.tingshuo-ni-yao-qu-zhongguo
     targets: [s.tingshuo-ni-yao-qu-zhongguo]
-    context: [w.tingshuo, w.ni, w.yao, w.qu, w.zhongguo]
+    context: [w.tingshuo, w.ni, w.yao.will, w.qu, w.zhongguo]
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «¿He oído que te vas a China?»'}
     answer: {meaning: '¿He oído que te vas a China?'}

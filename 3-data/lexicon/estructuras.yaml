@@ -190,7 +190,7 @@ entries:
     contrast: {right: s.wo-xiang-mai-dongxi, wrong: '我有想买东西。', why: {es: '«Tengo ganas de…»: las ganas son 想 solo, sin 有.', en: '"I have the wish to...": the wish is just 想, no 有.'}}
     source: {origin: review, batch: 002-2026-09-29-clima-apellidos-y-caracteres, date: '2026-09-29'}
     comments:
-      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '想 + verbo es tener ganas de hacer algo. 想 + persona es echarla de menos.'}
+      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '想 + verbo es tener ganas de hacer algo: 我想买东西.'}
   - id: st.yao-n
     kind: structure
     use: say
@@ -359,8 +359,8 @@ entries:
     use: say
     pattern: '{S} + 会 + {V}'
     refs: [w.hui.can]
-    meaning: {es: 'Saber hacer algo aprendido (y también predecir: 明天会下雨).', en: 'Knowing how to do something learned (also predicting).'}
-    examples: [s.wo-hui-shuo-zhongwen, s.mingtian-hui-xiayu]
+    meaning: {es: 'Saber hacer algo aprendido.', en: 'Knowing how to do something learned.'}
+    examples: [s.wo-hui-shuo-zhongwen, s.wo-hui-youyong]
     contrast: {right: s.wo-hui-shuo-zhongwen, wrong: '我知道说中文。', why: {es: '«Sé hablar chino»: saber hacer algo es 会. 知道 es saber un dato.', en: '"I can speak Chinese": a skill is 会; 知道 is knowing a fact.'}}
     source: {origin: inbox, batch: 003-2026-10-01-comer-dinero-y-contrastes, file: sin-fecha_pegado-en-el-chat-2.md, date: '2026-10-01'}
     comments:
@@ -534,7 +534,7 @@ entries:
     kind: structure
     use: say
     pattern: '{S} + 要 + {V} + 了'
-    refs: [w.yao, w.le]
+    refs: [w.yao.will, w.le]
     meaning: {en: 'Something is about to happen: 要 before the verb, 了 at the end.', es: 'Algo está a punto de pasar: 要 delante del verbo y 了 al final.'}
     examples: [s.wo-yao-hui-jia-le, s.wo-yao-zou-le]
     contrast: {right: s.wo-yao-hui-jia-le, why: {en: '"I am going to go back" is not 去: 去 is going somewhere. What is about to happen is 要…了.', es: '«Voy a volver» no se dice con 去: 去 es ir a un sitio. Lo que está a punto de pasar es 要…了.'}, wrong: 我去回家。}

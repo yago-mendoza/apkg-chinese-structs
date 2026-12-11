@@ -103,11 +103,23 @@ entries:
     kind: word
     hanzi: 走
     pinyin: zǒu
-    meaning: {es: irse; andar, en: to leave; to walk}
+    meaning: {es: 'irse, marcharse', en: 'to leave'}
     source: {origin: inbox, batch: 002-2026-09-29-clima-apellidos-y-caracteres, file: mixto_29_y_hoy la de hace 2 dias.md, date: '2026-09-27'}
     comments:
-      - {by: yago, kind: linguistic, private: false, date: '2026-10-11', text: '走 es irse o andar, sin decir adónde: 我走了 «me voy». Para ir a un sitio, 去: 我去商店. Y no es 坐 zuò «sentarse».', original: 'no coufndir zou con zuo, irse con sentarse!!!!'}
+      - {by: yago, kind: linguistic, private: false, date: '2026-10-11', text: '走 es irse, sin decir adónde: 我走了 «me voy». Para ir a un sitio, 去: 我去商店. Y no es 坐 zuò «sentarse».', original: 'no coufndir zou con zuo, irse con sentarse!!!!'}
       - {by: yago, aim: shape, kind: mnemonic, private: false, date: '2026-10-19', text_en: "走 looks like 是, but on top, instead of the sun 日, someone swings their arms 土 as they walk.", text: '走 se parece a 是, pero arriba, en vez del sol 日, alguien balancea los brazos 土 al andar.', original: 'Primero me gusta la mnemotenciande alguien siendo (de parece a eso shì) pero arriba balancea brazos en vez de poner un sol.'}
+  - id: w.zou.walk
+    use: context
+    use_reason: 'otro sentido de 走, que ya tiene sus tarjetas: por ahora se practica en sus frases; su tarjeta propia, cuando el primero ya se sepa (one-meaning-per-card)'
+    role: content
+    kind: word
+    hanzi: 走
+    pinyin: zǒu
+    meaning: {es: 'ir (por un camino), andar', en: 'to go (along a way), to walk'}
+    relations: [w.zou]
+    source: {origin: inbox, batch: 002-2026-09-29-clima-apellidos-y-caracteres, file: mixto_29_y_hoy la de hace 2 dias.md, date: '2026-09-27'}
+    comments:
+      - {by: agent, date: '2026-12-11', kind: linguistic, private: false, text: 'Para cómo se va por la calle: 一直往前走 «sigue todo recto», 去火车站怎么走？ «¿cómo se va a la estación?», 这边走 «por aquí».'}
   - id: w.le
     use: say
     role: function
@@ -679,12 +691,12 @@ entries:
     kind: word
     hanzi: 开
     pinyin: kāi
-    meaning: {es: abrir; encender; conducir (开车), en: to open; to turn on; to drive}
+    meaning: {es: 'abrir (también la luz o un aparato: encenderlo)', en: 'to open (also a light or a device: to switch it on)'}
     source: {origin: inbox, batch: 012-2026-10-19-querer-poder-y-matices, file: 'material de una clase de prueba', date: '2026-10-19'}
     comments:
-      - {by: agent, kind: linguistic, private: false, date: '2026-10-19', text: 'Poner algo en marcha: 开门 «abrir la puerta», 开车 «conducir», 开会 «tener una reunión». Lo contrario, 关 guān «cerrar, apagar» [HSK 1].'}
+      - {by: agent, kind: linguistic, private: false, date: '2026-10-19', text: '开门 «abrir la puerta»; 开灯 «encender la luz»: en chino la luz se abre. Lo contrario, 关 guān [HSK 1].'}
       - {by: yago, aim: shape, kind: mnemonic, private: false, date: '2026-10-22', text_en: "开: a stick figure setting off, with its little left leg bent: to start.", text: '开: un monigote que echa a andar, con la piernecita de la izquierda doblada: empezar.', original: 'es una cosa como una steridco antropoformo que enpeiza a acer slgo, por la piernecita de la izquierda que la tiene como dobladilla'}
-      - {by: agent, kind: linguistic, private: false, date: '2026-10-22', text: '开 es abrir, no entrar: 开门 «abrir la puerta», 进门 «entrar por la puerta». También 开始 «empezar», 打开 «abrir (algo)» y 离开 «marcharse».'}
+      - {by: agent, kind: linguistic, private: false, date: '2026-10-22', text: '开 es abrir, no entrar: 开门 «abrir la puerta», 进门 «entrar por la puerta».'}
   - id: w.bixu
     use: say
     role: function
@@ -768,7 +780,7 @@ entries:
     kind: word
     hanzi: 打开
     pinyin: dǎkāi
-    meaning: {es: 'abrir (algo); encender', en: 'to open; to switch on'}
+    meaning: {es: 'abrir (también un aparato: encenderlo)', en: 'to open (also a device: to switch it on)'}
     source: {origin: review, batch: 013-2026-10-23-pagar-opinar-y-contrastes, file: review-012-2026-10-19-querer-poder-y-matices.md, date: '2026-10-22'}
     comments:
       - {by: agent, kind: linguistic, private: false, date: '2026-10-23', text: 'Palabra a palabra: 打 «golpear, hacer» + 开 «abrir». 打开门 «abrir la puerta», 打开电脑 «encender el ordenador».'}
@@ -803,11 +815,11 @@ entries:
     kind: word
     hanzi: 送
     pinyin: sòng
-    meaning: {es: 'regalar; llevar (a alguien)', en: 'to give (as a gift); to take (someone)'}
+    meaning: {es: 'regalar', en: 'to give (as a gift)'}
     source: {origin: gaps, batch: 013-2026-10-23-pagar-opinar-y-contrastes, file: 'propuesta del agente: HSK 1 por frecuencia', date: '2026-10-23'}
     comments:
-      - {by: agent, kind: linguistic, private: false, date: '2026-10-23', text: '我送你一本书 «te regalo un libro». 我送你回家 «te llevo a casa».'}
-      - {by: agent, aim: shape, date: '2026-12-01', kind: mnemonic, private: false, text: 'Por el camino 辶, alguien 关 te acompaña y te despide con la mano, o te trae un regalo. Sòng cae, como el paquete que te deja en las manos.'}
+      - {by: agent, kind: linguistic, private: false, date: '2026-10-23', text: '我送你一本书 «te regalo un libro».'}
+      - {by: agent, aim: shape, date: '2026-12-01', kind: mnemonic, private: false, text: 'Por el camino 辶, alguien 关 te trae un regalo. Sòng cae, como el paquete que te deja en las manos.'}
   - id: w.shang.on
     use: say
     role: function

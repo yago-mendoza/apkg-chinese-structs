@@ -211,7 +211,7 @@ sentences:
     kind: formula
     segments:
       - {text: 你, ref: w.ni, pinyin: nǐ}
-      - {text: 要, ref: w.yao, pinyin: yào}
+      - {text: 要, ref: w.yao.must, pinyin: yào}
       - {text: 小心, ref: w.xiaoxin, pinyin: xiǎoxīn}
       - {text: 。}
     translation: {es: Tienes que tener cuidado., en: You must be careful.}
@@ -302,7 +302,7 @@ sentences:
     use: say
     kind: formula
     segments:
-      - {text: 应该, ref: w.yinggai, pinyin: 'yīnggāi'}
+      - {text: 应该, ref: w.yinggai.probably, pinyin: 'yīnggāi'}
       - {text: 是, ref: w.shi, pinyin: 'shì'}
       - {text: 。}
     translation: {es: 'Seguramente sí.', en: 'Probably.'}
@@ -509,7 +509,7 @@ sentences:
       - {text: 来, ref: w.lai, pinyin: lái}
       - {text: 了, ref: w.le, pinyin: le}
       - {text: ！}
-    translation: {es: '¡Ya voy, ya voy! (o ¡ahí viene!)', en: 'Coming, coming!'}
+    translation: {es: '¡Ya voy, ya voy!', en: 'Coming, coming!'}
     source: {origin: inbox, batch: 003-2026-10-01-comer-dinero-y-contrastes, file: sin-fecha_pegado-en-el-chat-2.md, date: '2026-10-01'}
   - id: s.feichang-hao
     use: say

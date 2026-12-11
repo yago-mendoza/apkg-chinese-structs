@@ -476,7 +476,7 @@ exercises:
     type: produce
     sentence: s.wo-mingtian-yao-shangban
     targets: [s.wo-mingtian-yao-shangban]
-    context: [w.wo, w.mingtian, w.yao, w.shangban]
+    context: [w.wo, w.mingtian, w.yao.must, w.shangban]
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «Mañana tengo que ir a trabajar.»'}
     answer: {meaning: Mañana tengo que ir a trabajar.}
@@ -512,7 +512,7 @@ exercises:
     type: produce
     sentence: s.wo-yao-zhunbei-yixia
     targets: [s.wo-yao-zhunbei-yixia]
-    context: [w.wo, w.yao, w.zhunbei, w.yixia]
+    context: [w.wo, w.yao.must, w.zhunbei, w.yixia]
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «Tengo que prepararme un momento.»'}
     answer: {meaning: Tengo que prepararme un momento.}
@@ -780,7 +780,7 @@ exercises:
     type: produce
     sentence: s.wo-hui-chuli-de
     targets: [s.wo-hui-chuli-de]
-    context: [w.wo, w.hui.can, w.chuli, w.de]
+    context: [w.wo, w.hui.will, w.chuli, w.de]
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «Descuida, me encargo yo.»'}
     answer: {meaning: 'Descuida, me encargo yo.'}
@@ -821,7 +821,7 @@ exercises:
     targets: [w.ji.note]
     skills: [listening, pinyin, tones]
     prompt: {text: Escucha y escribe el pinyin., audio: true}
-    answer: {typed: ji4, hanzi: 记, pinyin: jì, meaning: 'apuntar, anotar; recordar'}
+    answer: {typed: ji4, hanzi: 记, pinyin: jì, meaning: 'apuntar, anotar'}
     comments: []
   - id: x.produce.ji.note
     added: 2026-11-06
@@ -829,8 +829,8 @@ exercises:
     type: produce
     targets: [w.ji.note]
     skills: [production, pinyin]
-    prompt: {text: '¿Cómo se dice «apuntar, anotar; recordar»? Escribe el pinyin.'}
-    answer: {typed: ji4, hanzi: 记, pinyin: jì, meaning: 'apuntar, anotar; recordar'}
+    prompt: {text: '¿Cómo se dice «apuntar, anotar»? Escribe el pinyin.'}
+    answer: {typed: ji4, hanzi: 记, pinyin: jì, meaning: 'apuntar, anotar'}
     comments: []
   - id: x.read.ji.note
     added: 2026-11-06
@@ -839,7 +839,7 @@ exercises:
     targets: [w.ji.note]
     skills: [reading, pinyin]
     prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 记}
-    answer: {hanzi: 记, pinyin: jì, meaning: 'apuntar, anotar; recordar'}
+    answer: {hanzi: 记, pinyin: jì, meaning: 'apuntar, anotar'}
     comments: []
   - id: x.dictation.ke.class
     added: 2026-11-06
@@ -1105,7 +1105,7 @@ exercises:
     targets: [w.ji.note]
     skills: [listening, tones, discrimination]
     prompt: {text: 'Escucha: ¿cuál de estas es?', audio: true}
-    answer: {hanzi: 记, pinyin: jì, meaning: 'apuntar, anotar; recordar'}
+    answer: {hanzi: 记, pinyin: jì, meaning: 'apuntar, anotar'}
     comments: []
   - id: x.contrast.ke.class
     added: 2026-11-06
@@ -1649,7 +1649,7 @@ exercises:
     type: produce
     sentence: s.mingtian-wo-you-yao-shangban-le
     targets: [s.mingtian-wo-you-yao-shangban-le]
-    context: [w.mingtian, w.wo, w.you.repeat, w.yao, w.shangban, w.le]
+    context: [w.mingtian, w.wo, w.you.repeat, w.yao.will, w.shangban, w.le]
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «Mañana otra vez a trabajar.»'}
     answer: {meaning: Mañana otra vez a trabajar.}
@@ -1672,7 +1672,7 @@ exercises:
     type: produce
     sentence: s.wo-jintian-yao-jiaban
     targets: [s.wo-jintian-yao-jiaban]
-    context: [w.wo, w.jintian, w.yao, w.jiaban]
+    context: [w.wo, w.jintian, w.yao.must, w.jiaban]
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «Hoy tengo que hacer horas extra.»'}
     answer: {meaning: Hoy tengo que hacer horas extra.}

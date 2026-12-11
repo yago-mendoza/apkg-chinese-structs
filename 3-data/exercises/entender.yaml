@@ -18,7 +18,7 @@ exercises:
     targets: [w.wenti]
     skills: [listening, pinyin, tones]
     prompt: {text: Escucha y escribe el pinyin., audio: true}
-    answer: {typed: wen4 ti2, hanzi: 问题, pinyin: wèntí, meaning: pregunta; problema}
+    answer: {typed: wen4 ti2, hanzi: 问题, pinyin: wèntí, meaning: pregunta}
     comments: []
   - id: x.produce.wenti
     added: 2026-10-11
@@ -26,8 +26,8 @@ exercises:
     type: produce
     targets: [w.wenti]
     skills: [production, pinyin]
-    prompt: {text: '¿Cómo se dice «pregunta; problema»? Escribe el pinyin.'}
-    answer: {typed: wen4 ti2, hanzi: 问题, pinyin: wèntí, meaning: pregunta; problema}
+    prompt: {text: '¿Cómo se dice «pregunta»? Escribe el pinyin.'}
+    answer: {typed: wen4 ti2, hanzi: 问题, pinyin: wèntí, meaning: pregunta}
     comments: []
   - id: x.read.wenti
     added: 2026-10-11
@@ -36,7 +36,7 @@ exercises:
     targets: [w.wenti]
     skills: [reading, pinyin]
     prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 问题}
-    answer: {hanzi: 问题, pinyin: wèntí, meaning: pregunta; problema}
+    answer: {hanzi: 问题, pinyin: wèntí, meaning: pregunta}
     comments: []
   - id: x.dictation.dong
     added: 2026-10-11
@@ -395,7 +395,7 @@ exercises:
     type: produce
     sentence: s.wo-xiangxiang
     targets: [s.wo-xiangxiang]
-    context: [w.wo, w.xiang]
+    context: [w.wo, w.xiang.think]
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «Déjame pensar.»'}
     answer: {meaning: Déjame pensar.}
@@ -528,8 +528,8 @@ exercises:
     targets: [s.you-wenti-ma]
     context: [w.you.have, w.wenti, w.ma]
     skills: [production, speaking]
-    prompt: {text: 'Dilo en chino, en voz alta: «¿Hay algún problema? (¿alguna pregunta?)»'}
-    answer: {meaning: '¿Hay algún problema? (¿alguna pregunta?)'}
+    prompt: {text: 'Dilo en chino, en voz alta: «¿Alguna pregunta?»'}
+    answer: {meaning: '¿Alguna pregunta?'}
     comments:
       - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 'Vale para «¿alguna pregunta?» y para «¿algún problema?».'}
       - {by: agent, date: '2026-12-01', kind: linguistic, private: false, text: 'Sin sujeto: 有 solo es «hay».'}
@@ -692,7 +692,7 @@ exercises:
     type: produce
     sentence: s.rang-wo-xiang-yixia
     targets: [s.rang-wo-xiang-yixia]
-    context: [w.rang, w.wo, w.xiang, w.yixia]
+    context: [w.rang, w.wo, w.xiang.think, w.yixia]
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «Déjame pensarlo un momento.»'}
     answer: {meaning: Déjame pensarlo un momento.}
@@ -1508,7 +1508,7 @@ exercises:
     type: produce
     sentence: s.rang-wo-xiangxiang
     targets: [s.rang-wo-xiangxiang]
-    context: [w.rang, w.wo, w.xiang]
+    context: [w.rang, w.wo, w.xiang.think]
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «Déjame pensarlo.»'}
     answer: {meaning: Déjame pensarlo.}
@@ -1560,7 +1560,7 @@ exercises:
     type: produce
     sentence: s.bu-yao-zheyang
     targets: [s.bu-yao-zheyang]
-    context: [w.bu, w.yao, w.zheyang]
+    context: [w.bu, w.yao.must, w.zheyang]
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «¡Así no!»'}
     answer: {meaning: ¡Así no!}
@@ -1801,7 +1801,7 @@ exercises:
     type: produce
     sentence: s.wo-kankan-rang-wo-xiangxiang
     targets: [s.wo-kankan-rang-wo-xiangxiang]
-    context: [w.wo, w.kankan, w.rang, w.xiang]
+    context: [w.wo, w.kankan, w.rang, w.xiang.think]
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «A ver, déjame pensar.»'}
     answer: {meaning: 'A ver, déjame pensar.'}
@@ -2072,7 +2072,7 @@ exercises:
     targets: [w.yuanlai]
     skills: [listening, pinyin, tones]
     prompt: {text: Escucha y escribe el pinyin., audio: true}
-    answer: {typed: yuan2 lai2, hanzi: 原来, pinyin: yuánlái, meaning: así que (era eso); al principio}
+    answer: {typed: yuan2 lai2, hanzi: 原来, pinyin: yuánlái, meaning: así que (era eso)}
     comments: []
   - id: x.produce.yuanlai
     added: 2026-12-11
@@ -2080,8 +2080,8 @@ exercises:
     type: produce
     targets: [w.yuanlai]
     skills: [production, pinyin]
-    prompt: {text: '¿Cómo se dice «así que (era eso); al principio»? Escribe el pinyin.'}
-    answer: {typed: yuan2 lai2, hanzi: 原来, pinyin: yuánlái, meaning: así que (era eso); al principio}
+    prompt: {text: '¿Cómo se dice «así que (era eso)»? Escribe el pinyin.'}
+    answer: {typed: yuan2 lai2, hanzi: 原来, pinyin: yuánlái, meaning: así que (era eso)}
     comments: []
   - id: x.read.yuanlai
     added: 2026-12-11
@@ -2090,7 +2090,7 @@ exercises:
     targets: [w.yuanlai]
     skills: [reading, pinyin]
     prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 原来}
-    answer: {hanzi: 原来, pinyin: yuánlái, meaning: así que (era eso); al principio}
+    answer: {hanzi: 原来, pinyin: yuánlái, meaning: así que (era eso)}
     comments: []
   - id: x.dictation.meixiangdao
     added: 2026-12-11
@@ -2181,7 +2181,7 @@ exercises:
     targets: [w.yuanlai, w.yuanyin]
     skills: [reading, pinyin, tones]
     prompt: {text: '¿Cómo suena este hanzi? Escribe la sílaba con su tono.', hanzi: 原}
-    answer: {typed: yuan2, hanzi: 原, pinyin: yuán, meaning: 'Sale en 原来 yuánlái «así que (era eso); al principio», 原因 yuányīn
+    answer: {typed: yuan2, hanzi: 原, pinyin: yuán, meaning: 'Sale en 原来 yuánlái «así que (era eso)», 原因 yuányīn
         «causa, motivo».'}
     comments: []
   - id: x.charsound.gan

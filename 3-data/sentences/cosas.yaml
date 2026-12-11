@@ -86,7 +86,7 @@ sentences:
     listen_reason: 'ya tenía su tarjeta de oír; se queda junto a la nueva de decir (useful-say)'
     segments:
       - {text: 我, ref: w.wo, pinyin: wǒ}
-      - {text: 要, ref: w.yao, pinyin: yào}
+      - {text: 要, ref: w.yao.must, pinyin: yào}
       - {text: 工作, ref: w.gongzuo, pinyin: gōngzuò}
       - {text: 。}
     translation: {es: 'Tengo que trabajar.', en: 'I have to work.'}
@@ -539,7 +539,7 @@ sentences:
     use: hear
     kind: example
     segments:
-      - {text: 天, ref: w.tian, pinyin: tiān}
+      - {text: 天, ref: w.tian.sky, pinyin: tiān}
       - {text: 黑, ref: w.hei, pinyin: hēi}
       - {text: 了, ref: w.le, pinyin: le}
       - {text: 。}
@@ -844,7 +844,7 @@ sentences:
     segments:
       - {text: 我, ref: w.wo, pinyin: 'wǒ'}
       - {text: 今天, ref: w.jintian, pinyin: 'jīntiān'}
-      - {text: 要, ref: w.yao, pinyin: 'yào'}
+      - {text: 要, ref: w.yao.must, pinyin: 'yào'}
       - {text: 开会, ref: w.kaihui, pinyin: 'kāihuì'}
       - {text: 。}
     translation: {es: 'Hoy tengo reunión.', en: 'I have to attend a meeting today.'}
@@ -1212,7 +1212,7 @@ sentences:
       - {text: 想, ref: w.xiang, pinyin: xiǎng}
       - {text: 去, ref: w.qu, pinyin: qù}
       - {text: 。}
-    translation: {es: 'Todavía quiero ir (o: también quiero ir).', en: 'I still want to go (or: I want to go too).'}
+    translation: {es: 'Todavía quiero ir.', en: 'I still want to go.'}
     source: {origin: inbox, batch: 021-2026-12-04-quedar-series-y-paneles, file: wa-2026-12-04-0046.md, date: '2026-12-04'}
   - id: s.wo-mei-kandao-ni
     use: say

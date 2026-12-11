@@ -36,11 +36,12 @@
 - ✅🃏 解释 jiěshì [tɕjɛ˧˩˧ ʂɨ˥˩] · explicar · _verbo_ · 你可以解释一下吗？ «¿me lo puedes explicar?»: para clase y para el trabajo. · 解 es un cuchillo 刀 que separa el cuerno 角 de la vaca 牛: explicar es desmontar algo pieza a pieza.
 - ✅🃏 翻译 fānyì [fan˥ i˥˩] · traducir; traductor · _verbo_ · 帮我翻译一下 «tradúcemelo, por favor». · 翻 lleva alas 羽: las palabras vuelan de un idioma a otro. 译 lleva la palabra 讠: traducir.
 - ✅🃏 没错 méi cuò [meɪ˧˥ tsʰwɔ˥˩] · ¡exacto!, eso es · _expresión_ · Palabra a palabra: 没 «no hay» + 错 «error»: «no hay error», ¡exacto! · 没 «no hay» + 错 «error»: ni un fallo. Lo sueltas cuando el otro da en el clavo: ¡exacto!
-- ✅🃏 走吧 zǒu ba [tsoʊ˧˩˧ pa] · ¡vamos!, vámonos · _expresión_ · Palabra a palabra: 走 «irse, andar» + 吧, que lo propone: «vámonos». · 走 «andar» + 吧, que lo propone: ¡andando! El «venga, vámonos» de quien se levanta de la silla.
+- ✅🃏 走吧 zǒu ba [tsoʊ˧˩˧ pa] · ¡vamos!, vámonos · _expresión_ · Palabra a palabra: 走 «irse» + 吧, que lo propone: «vámonos». · 走 «irse» + 吧, que lo propone: ¡andando! El «venga, vámonos» de quien se levanta de la silla.
 - ✅🃏 我的错 wǒ de cuò [wɔ˧˩˧ tɤ tsʰwɔ˥˩] · es culpa mía · _expresión_ · 我的错 «culpa mía» asume la culpa; 我错了 «me he equivocado» reconoce un error. · Palabra a palabra: 我的 «mi» + 错 «error»: «mi error», que es como se dice «culpa mía» en chino. · «Mi error»: levantas la mano y te señalas a ti mismo. Es culpa mía.
 - ✅🃏 稍等 shāo děng [ʂɑʊ˥ tɤŋ˧˩˧] · un momento (espere) · _expresión_ · Más cortés que 等一下: lo dice el que atiende. 请稍等 «espere un momento, por favor». · Palabra a palabra: 稍 «un poco» + 等 «esperar»: «espere un poco». · 等 lleva el bambú 竹 arriba: esperar un poco 稍, lo que tarda en crecer un brote. Lo dice quien te atiende.
 - ✅🃏 不用谢 bú yòng xiè [pu˧˥ jʊŋ˥˩ ɕjɛ˥˩] · de nada (no hace falta dar las gracias) · _expresión_ · Palabra a palabra: 不用 «no hace falta» + 谢 «agradecer». Responde a 谢谢, como 不客气. · 不用 «no hace falta» + 谢 «dar las gracias»: no hace falta que me las des.
-- ✅🃏 应该 yīnggāi [iŋ˥ kaɪ˥] · deber (lo que toca hacer); seguramente · _verbo_ · Dos usos: lo que toca, 你应该休息 «deberías descansar»; y lo que se cree, 应该是 «seguramente sí». Para una obligación de verdad, 得 děi. · 该 gāi y 孩 hái llevan 亥 hài, que les da el sonido: -ai en los tres. · Yīnggāi, dos sílabas altas y planas, como un dedo firme que señala: «deberías», «es lo que toca».
+- ✅🃏 应该 yīnggāi [iŋ˥ kaɪ˥] · deber (lo que toca hacer) · _verbo_ · Lo que toca hacer: 你应该休息 «deberías descansar». Para una obligación de verdad, 得 děi. · 该 gāi y 孩 hái llevan 亥 hài, que les da el sonido: -ai en los tres. · Yīnggāi, dos sílabas altas y planas, como un dedo firme que señala: «deberías», «es lo que toca».
+- ✅🃏 应该 yīnggāi [iŋ˥ kaɪ˥] · seguramente (lo que se cree) · _verbo_ · Lo que se cree, sin estar seguro: 应该是 «seguramente sí».
 - ✅🃏 不用 búyòng [pu˧˥ jʊŋ˥˩] · no hace falta · _adverbio_ · 不用谢 «de nada» (no hace falta dar las gracias); 不用了 «no, gracias, no hace falta». · 不 «no» + 用 «usar»: no hay que usarlo, no hace falta.
 - ✅🃏 没什么 méi shénme [meɪ˧˥ ʂən˧˥ mɤ] · no es nada; no pasa nada · _expresión_ · Palabra a palabra: 没 «no hay» + 什么 «nada»: «no hay nada». Ante un 谢谢 o una pregunta preocupada. · 没 «no hay» + 什么 «qué»: no hay de qué, nada que agradecer ni que temer.
 - ✅🃏 同意 tóngyì [tʰʊŋ˧˥ i˥˩] · estar de acuerdo · _verbo_ · 我同意 «estoy de acuerdo», 我不同意 «no estoy de acuerdo», 你同意吗？ «¿estás de acuerdo?». Para contestar rápido también valen 对 y 好的. · 同 «mismo» + 意 «idea»: tenemos la misma idea, así que estamos de acuerdo.
@@ -188,7 +189,7 @@ Los cuatro parten de la misma idea, 行 «sirve, vale»: hablan de si algo funci
 - ✅🃏 我错了。 · wǒ cuò le · Me he equivocado.
 - ✅🃏 你进来吧。 · nǐ jìn lái ba · Pasa, entra.
 - ✅🃏 可以坐这里吗？ · kěyǐ zuò zhèlǐ ma · ¿Puedo sentarme aquí?
-- ✅🃏 来了，来了！ · lái le lái le · ¡Ya voy, ya voy! (o ¡ahí viene!)
+- ✅🃏 来了，来了！ · lái le lái le · ¡Ya voy, ya voy!
 - ✅🃏 非常好！ · fēicháng hǎo · ¡Muy bien!
 - ✅🃏 请进来。 · qǐng jìnlái · Pasa, por favor (entra aquí).
 - ✅🃏 我知道。 · wǒ zhīdao · Ya lo sé.

@@ -933,6 +933,24 @@
    "rule": "design «Tarjetas»; goal «Una respuesta que se puede puntuar»"
   },
   {
+   "id": "one-meaning-per-card",
+   "group": "card-types",
+   "title": "Una forma, un sentido",
+   "explain": "Una tarjeta que enseña algo nuevo da una sola forma con una lectura y un sentido: nunca dos lecturas (便 pián / biàn) ni dos sentidos distintos en la misma respuesta. El segundo, después, en su propia entrada y su propia tarjeta.",
+   "type": "toggle",
+   "default": true,
+   "value": true,
+   "promptFragment": {
+    "true": "Una tarjeta que enseña algo nuevo enseña una forma con una lectura y un sentido. Varias palabras en español para un mismo sentido valen (tener, haber); dos sentidos que no se deducen uno del otro, no. El sentido que más usa el mazo se queda en la entrada que ya tiene tarjetas, y su glosa, sus notas, sus ejemplos y su mnemotecnia hablan solo de él; el otro va a una entrada propia (`use: context` con `use_reason`), las frases que lo usan apuntan a ella, y gana tarjeta propia cuando el primero ya se sabe, o entra en un contraste de dos cosas ya aprendidas. Ninguna respuesta da dos lecturas («a / b»); un hanzi que el mazo lee de dos maneras no tiene tarjeta de «¿cómo suena?»; en hanzi.yaml, `gloss` es la de la lectura principal y `readings` la de cada otra. Ninguna traducción da dos lecturas de una frase.",
+    "false": "Una tarjeta puede presentar a la vez varias lecturas o varios sentidos de lo que enseña."
+   },
+   "enforcedBy": "`check` (error si una respuesta da varias lecturas, «a / b»); `char_sound_picks` (sin tarjeta de sonido para un hanzi de dos lecturas); `char_gloss` y `word_ficha` (la glosa del carácter en su lectura; sin fila de carácter ni «Otros sentidos» en un solo hanzi); separar los sentidos, criterio del agente",
+   "deterministic": false,
+   "step": "3, 7",
+   "rule": "goal «Cómo se practican las frases» (una forma, un sentido); design «Datos» (una entrada por sentido y lectura)",
+   "answer": "YAGO, 2026-12-11: «lo del pian bian quita esa card y cualquier card que introduzca algo nuevo liándola ya de base, metiéndome dos significados distintos en una sola card» (docs/decisions.md)"
+  },
+  {
    "id": "listen-only-challenges",
    "group": "card-types",
    "title": "Oír, solo si es un reto",

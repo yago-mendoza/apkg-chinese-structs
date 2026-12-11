@@ -1362,17 +1362,6 @@ exercises:
     prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 恭喜}
     answer: {hanzi: 恭喜, pinyin: gōngxǐ, meaning: ¡enhorabuena!}
     comments: []
-  - id: x.charsound.le
-    added: 2026-10-08
-    lang: es
-    type: charsound
-    targets: [w.kuaile, e.shengrikuaile, w.kele, w.yinyue]
-    skills: [reading, pinyin, tones]
-    prompt: {text: '¿Cómo suena este hanzi? Tiene más de una lectura: dilas.', hanzi: 乐}
-    answer: {hanzi: 乐, pinyin: lè / yuè, meaning: 'Sale en 快乐 kuàilè «feliz, alegre», 生日快乐 shēngrì kuàilè «¡feliz cumpleaños!»,
-        可乐 kělè «refresco de cola», 音乐 yīnyuè «música».'}
-    comments:
-      - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '乐 tiene dos lecturas: lè «alegre» en 快乐 y 可乐; yuè «música» en 音乐.'}
   - id: x.charsound.xi-3
     added: 2026-10-08
     lang: es
@@ -1955,7 +1944,7 @@ exercises:
     type: produce
     sentence: s.wo-yao-zou-le
     targets: [s.wo-yao-zou-le]
-    context: [w.wo, w.yao, w.zou, w.le]
+    context: [w.wo, w.yao.will, w.zou, w.le]
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «Me tengo que ir.»'}
     answer: {meaning: Me tengo que ir.}
@@ -1967,7 +1956,7 @@ exercises:
     type: produce
     sentence: s.wo-yao-huiqu-le
     targets: [s.wo-yao-huiqu-le]
-    context: [w.wo, w.yao, w.huiqu, w.le]
+    context: [w.wo, w.yao.must, w.huiqu, w.le]
     skills: [production, speaking]
     prompt: {text: 'Dilo en chino, en voz alta: «Tengo que volver.»'}
     answer: {meaning: Tengo que volver.}

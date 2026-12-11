@@ -7,15 +7,40 @@ entries:
     kind: word
     hanzi: 想
     pinyin: xiǎng
-    meaning: {es: querer o tener pensado (hacer algo); pensar, en: to want to; to think}
+    meaning: {es: 'querer, tener ganas de (hacer algo)', en: 'to want to, to feel like (doing)'}
+    relations: [w.xiang.think, w.xiang.miss]
+    source: {origin: class, batch: 001-2026-09-25-primeras-clases, file: sin-fecha_hojas-01-06.txt, date: '2026-09-21'}
+    comments:
+      - {by: agent, date: '2026-10-31', kind: tip, private: false, text: '想 con un verbo detrás son ganas: 我想去中国 «quiero ir a China». Si ya está decidido, 打算: 我打算明年去中国.'}
+      - {by: agent, aim: shape, date: '2026-12-01', kind: mnemonic, private: false, text: '想: un árbol 木 y un ojo 目 sobre el corazón 心: miras el árbol y el corazón se va hacia él: lo deseas. Xiǎng se hunde y sube, como un suspiro soñador.'}
+      - {by: agent, date: '2026-12-04', kind: teacher, private: false, text: 'En clase: 想 + verbo, «tener ganas»: 我想学中文.'}
+  - id: w.xiang.think
+    use: context
+    use_reason: 'otro sentido de 想, que ya tiene sus tarjetas: por ahora se practica en sus frases; su tarjeta propia, cuando el primero ya se sepa (one-meaning-per-card)'
+    role: content
+    kind: word
+    hanzi: 想
+    pinyin: xiǎng
+    meaning: {es: 'pensar', en: 'to think'}
+    relations: [w.xiang]
     source: {origin: class, batch: 001-2026-09-25-primeras-clases, file: sin-fecha_hojas-01-06.txt, date: '2026-09-21'}
     comments:
       - {by: yago, kind: note, private: false, date: 2026-09-25, text: 'Dos sentidos: «pensar» y «querer, tener ganas de».', original: think / desire}
       - {by: yago, kind: linguistic, private: false, date: '2026-10-26', text: '我想想 «déjame pensar»: el verbo repetido es «un momento, un poco», como 看看 «echar un vistazo».', original: 'Wo xiang xiang me encanta como dejame pensar jajajaja auqnue seria mas algo ssi como @pienso..  pensando..." no?'}
-      - {by: agent, date: '2026-10-31', kind: tip, private: false, text: '想, tres usos: con un verbo, ganas (我想去); solo, pensar (我在想); con una persona, echarla de menos (我想你). Si ya está decidido, 打算: 我打算明年去中国.'}
-      - {by: agent, aim: shape, date: '2026-12-01', kind: mnemonic, private: false, text: '想: un árbol 木 y un ojo 目 sobre el corazón 心: miras el árbol y el corazón se va lejos; piensas y deseas. Xiǎng se hunde y sube, como un suspiro soñador.'}
-      - {by: agent, date: '2026-12-04', kind: teacher, private: false, text: 'En clase: 想 + persona es «echar de menos»: 我很想你们. 想 + verbo, «tener ganas»: 我想学中文.'}
       - {by: yago, date: '2026-12-05', kind: linguistic, private: false, text: '我想 + una frase entera es «creo que»: 我想他在中国 «creo que está en China». Con un verbo, ganas: 我想去中国.', original: '我想 can also mean I think, rather than I want. 我想去中国。 — I want to go to China. 我想他在中国。 — I think he''s in China.'}
+      - {by: agent, date: '2026-12-11', kind: tip, private: false, text: '想 solo, sin verbo detrás, es pensar: 我在想 «estoy pensando», 让我想想 «déjame pensarlo». Con un verbo detrás son ganas: 我想去.'}
+  - id: w.xiang.miss
+    use: context
+    use_reason: 'otro sentido de 想, que ya tiene sus tarjetas: por ahora se practica en sus frases; su tarjeta propia, cuando el primero ya se sepa (one-meaning-per-card)'
+    role: content
+    kind: word
+    hanzi: 想
+    pinyin: xiǎng
+    meaning: {es: 'echar de menos (a alguien)', en: 'to miss (someone)'}
+    relations: [w.xiang]
+    source: {origin: class, batch: 001-2026-09-25-primeras-clases, file: sin-fecha_hojas-01-06.txt, date: '2026-09-21'}
+    comments:
+      - {by: agent, date: '2026-12-11', kind: teacher, private: false, text: 'En clase: 想 + persona es «echar de menos»: 我很想你们.'}
   - id: w.qu
     use: say
     role: content
@@ -111,17 +136,41 @@ entries:
     kind: word
     hanzi: 要
     pinyin: yào
-    meaning: {es: querer (algo); hacer falta, en: to want; to need}
+    meaning: {es: 'querer (algo)', en: 'to want (something)'}
+    relations: [w.yao.must, w.yao.will]
     source: {origin: inbox, batch: 002-2026-09-29-clima-apellidos-y-caracteres, file: mixto_29_y_hoy la de hace 2 dias.md, date: '2026-09-27'}
     comments:
       - {by: yago, aim: shape, kind: mnemonic, private: false, date: '2026-09-27', text_en: "Hands holding a woman by the waist: to want.", text: 'Unas manos que sujetan a una mujer por la cintura: desear.', original: originalmente unas manos sujetaban a una mujer por la cintura; de ahí pasó a idea de desear / querer.}
       - {by: agent, kind: character, private: false, date: '2026-10-01', text: 'El carácter antiguo dibujaba una figura con las manos en la cintura: 要 era «cintura», que después pasó a escribirse 腰 yāo [HSK 4].'}
-      - {by: agent, kind: linguistic, private: false, date: '2026-10-01', text: 'Además de «querer», 要 es «tener que» (我要工作 «tengo que trabajar») y «estar a punto de» (要下雨了 «va a llover»).'}
       - {by: yago, kind: note, private: false, date: '2026-10-01', text: 'Se niega distinto que 有: 不要 «no quiero», 没有 «no tengo».', original: 'Queerer yào Y tener yôu Ponlos cerca de slguns forma que contrasten porwue los lio peinso siempre wue son los dos _O_ you you'}
-      - {by: agent, kind: linguistic, private: false, date: '2026-10-23', text: 'En 重要 zhòngyào «importante», 要 aporta «esencial»; suelto no tiene ese sentido.'}
-      - {by: agent, kind: linguistic, private: false, date: '2026-10-23', text: 'Con un nombre es «necesitar, llevar»: 这要时间 «esto lleva tiempo».'}
-      - {by: agent, date: '2026-11-23', kind: tip, private: false, text: 'La idea de 要: algo decidido que empuja a hacerse. Lo quieres: 我要咖啡. Lo debes: 你要小心. Está a punto: 要下雨了. 想 es solo tener ganas.'}
+      - {by: agent, date: '2026-11-23', kind: tip, private: false, text: '要 + una cosa es pedirla o quererla: 我要咖啡 «quiero un café». Para las ganas de hacer algo, 想: 我想喝咖啡.'}
     accept_cards: los huecos de 要 frente a 想, 想要, 需要, 不要 y 有 practican la confusión que señaló en el review 008
+  - id: w.yao.must
+    use: [say]
+    use_reason: 'otro sentido de 要, que ya se lee y se oye: se practica en su hueco (x.cloze.yao.must) y en sus frases (one-meaning-per-card)'
+    role: function
+    kind: word
+    hanzi: 要
+    pinyin: yào
+    meaning: {es: 'tener que, hacer falta', en: 'to have to, to need'}
+    alike_seen: [w.yao.one]
+    relations: [w.yao]
+    source: {origin: inbox, batch: 002-2026-09-29-clima-apellidos-y-caracteres, file: mixto_29_y_hoy la de hace 2 dias.md, date: '2026-09-27'}
+    comments:
+      - {by: agent, kind: linguistic, private: false, date: '2026-10-23', text: 'Con un nombre es «necesitar, llevar»: 这要时间 «esto lleva tiempo».'}
+      - {by: agent, date: '2026-12-11', kind: linguistic, private: false, text: '要 + verbo, cuando toca hacerlo: 我要工作 «tengo que trabajar», 你要小心 «ten cuidado». Con 不 delante, que no se haga: 不要这样 «¡así no!».'}
+  - id: w.yao.will
+    use: context
+    use_reason: 'otro sentido de 要, que ya tiene sus tarjetas: por ahora se practica en sus frases; su tarjeta propia, cuando el primero ya se sepa (one-meaning-per-card)'
+    role: function
+    kind: word
+    hanzi: 要
+    pinyin: yào
+    meaning: {es: 'ir a (lo que está a punto de pasar)', en: 'to be going to'}
+    relations: [w.yao]
+    source: {origin: inbox, batch: 002-2026-09-29-clima-apellidos-y-caracteres, file: mixto_29_y_hoy la de hace 2 dias.md, date: '2026-09-27'}
+    comments:
+      - {by: agent, date: '2026-12-11', kind: linguistic, private: false, text: '要 + verbo para lo que va a pasar pronto, a menudo con 了 al final: 要下雨了 «va a llover», 我要睡觉了 «me voy a dormir».'}
   - id: w.xuyao
     use: hear
     role: content
@@ -693,7 +742,7 @@ entries:
     kind: word
     hanzi: 收
     pinyin: shōu
-    meaning: {es: 'recibir, aceptar; recoger', en: 'to receive, to accept'}
+    meaning: {es: 'aceptar, recibir', en: 'to accept, to receive'}
     source: {origin: inbox, batch: 023-2026-12-11-lo-basico-de-cada-dia, file: nota-2026-12-11-lo-basico-de-cada-dia.md, date: '2026-12-11'}
     comments:
       - {by: agent, date: '2026-12-11', kind: usage, private: false, text: 'En tiendas: 我们不收现金 «no aceptamos efectivo». 收到 es

@@ -44,7 +44,7 @@
 - 🟡🃏 恭 gōng · respetuoso · Arriba, 共 gòng da el sonido a 恭 gōng (el de 一共); abajo, ⺗, el corazón: el respeto.
 - 🟡🃏 外 wài · fuera (en 外面, 外国, 外语)
 - 🟡🃏 果 guǒ · fruto (en 水果, 苹果)
-- 🟡🃏 现 xiàn · actual, presente; aparecer (en 现在) · 王 a la izquierda es 玉 «jade» (la piedra preciosa), no «rey»; a la derecha, 见 jiàn «ver». El brillo del jade que se deja ver: lo que aparece, lo presente.
+- 🟡🃏 现 xiàn · actual, presente · 王 a la izquierda es 玉 «jade» (la piedra preciosa), no «rey»; a la derecha, 见 jiàn «ver». El brillo del jade que se deja ver: lo que aparece, lo presente.
 
 ## 生, 牛 y 午
 

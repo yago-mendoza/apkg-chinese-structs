@@ -7,13 +7,25 @@ entries:
     kind: word
     hanzi: 问题
     pinyin: wèntí
-    meaning: {es: pregunta; problema, en: question; problem}
+    meaning: {es: 'pregunta', en: 'question'}
     source: {origin: inbox, batch: 010-2026-10-11-construir-numeros-y-movimiento, file: review-009-2026-10-10-situaciones-huecos-y-contrastes.md, date: '2026-10-11'}
     comments:
+      - {by: agent, date: '2026-12-11', kind: tip, private: false, text: '问题 es «pregunta»: 我有一个问题 «tengo una pregunta», 好问题 «¡buena pregunta!».'}
       - {by: agent, kind: linguistic, private: false, date: '2026-10-11', text: 'Palabra a palabra: 问 «preguntar» + 题 «tema, ejercicio».'}
       - {by: yago, kind: character, private: false, date: '2026-10-11', text: '题 lleva 是 a la izquierda, que le daba el sonido (hoy ya no se parece: tí), y 页 «página» a la derecha.', original: EN MEI WENTI EL 'tí' es shì hanzi + yè hanzi (pagína de libro o clasificador)}
-      - {by: agent, date: '2026-11-06', kind: tip, private: false, text: '问题 es «pregunta» y también «problema»: 我有一个问题 «tengo una pregunta», 没问题 «sin problema», 好问题 «¡buena pregunta!».'}
-      - {by: agent, date: '2026-12-01', kind: mnemonic, aim: meaning, private: false, text: 'Lo que preguntas 问 sobre un tema 题: una pregunta; y si no tiene respuesta, un problema.'}
+      - {by: agent, date: '2026-12-01', kind: mnemonic, aim: meaning, private: false, text: 'Lo que preguntas 问 sobre un tema 题: una pregunta.'}
+  - id: w.wenti.problem
+    use: context
+    use_reason: 'otro sentido de 问题, que ya tiene sus tarjetas: por ahora se practica en sus frases; su tarjeta propia, cuando el primero ya se sepa (one-meaning-per-card)'
+    role: content
+    kind: word
+    hanzi: 问题
+    pinyin: wèntí
+    meaning: {es: 'problema', en: 'problem'}
+    relations: [w.wenti]
+    source: {origin: inbox, batch: 010-2026-10-11-construir-numeros-y-movimiento, file: review-009-2026-10-10-situaciones-huecos-y-contrastes.md, date: '2026-10-11'}
+    comments:
+      - {by: agent, date: '2026-12-11', kind: tip, private: false, text: 'El mismo 问题 de «pregunta», aquí «problema»: 我遇到了一个问题 «me he encontrado con un problema», 没问题 «sin problema».'}
   - id: w.dong
     use: say
     role: content
@@ -430,11 +442,11 @@ entries:
     kind: word
     hanzi: 原来
     pinyin: yuánlái
-    meaning: {es: así que (era eso); al principio, en: so it turns out; originally}
+    meaning: {es: 'así que (era eso)', en: 'so it turns out'}
     source: {origin: inbox, batch: 023-2026-12-11-lo-basico-de-cada-dia, file: nota-2026-12-11-lo-basico-de-cada-dia.md, date: '2026-12-11'}
     comments:
       - {by: agent, date: '2026-12-11', kind: usage, private: false, text: 'Para cuando por fin entiendes algo: 原来是这样！ «¡ah,
-          así que era eso!». También es «al principio, antes»: 原来我住在这里.'}
+          así que era eso!».'}
       - {by: agent, date: '2026-12-11', kind: mnemonic, private: false, aim: meaning, text: 'Lo que venía 来 desde el origen
           原: así que era eso desde el principio.'}
   - id: e.meixiangdao

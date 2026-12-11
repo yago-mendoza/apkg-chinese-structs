@@ -112,7 +112,7 @@ entries:
     kind: word
     hanzi: 再
     pinyin: zài
-    meaning: {es: 'otra vez, de nuevo; luego, después', en: 'again; then'}
+    meaning: {es: 'otra vez, de nuevo', en: 'again'}
     accept_cards: 'el matiz 明天来 / 明天再来 que pidió en el review 012'
     relations: [w.zaijian, e.zaishuoyibian]
     source: {origin: inbox, batch: 005-2026-10-05-saludos-y-sonidos, file: 2026-10-05_pegado-en-el-chat.md, date: '2026-10-05'}
@@ -120,6 +120,18 @@ entries:
       - {by: agent, kind: linguistic, private: false, date: '2026-10-05', text: 'Es el 再 de 再见 «adiós», literalmente «volver a ver», y de 再说一遍 «dilo otra vez». Va delante del verbo y habla de algo que aún no ha pasado: 我明天再来 «vuelvo mañana».'}
       - {by: agent, date: '2026-10-31', kind: tip, private: false, text: '在 zài es estar: 我在学习. 再 zài es volver a hacerlo, algo aún pendiente: 我明天再学习. 又 yòu constata que algo se repite: 他又来了, y también lo que volverá sin remedio, 明天我又要上班了. El 再 de 再见 y de 再说一遍 es el mismo.'}
       - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, aim: shape, text: 'Dos rayas arriba, como un 2: otra vez, una segunda. Zài cae decidido: «¡otra!».'}
+  - id: w.zai.then
+    use: context
+    use_reason: 'otro sentido de 再, que ya tiene sus tarjetas: por ahora se practica en sus frases; su tarjeta propia, cuando el primero ya se sepa (one-meaning-per-card)'
+    role: function
+    kind: word
+    hanzi: 再
+    pinyin: zài
+    meaning: {es: 'luego, después (primero una cosa, luego otra)', en: 'then, afterwards'}
+    relations: [w.zai.again]
+    source: {origin: inbox, batch: 005-2026-10-05-saludos-y-sonidos, file: 2026-10-05_pegado-en-el-chat.md, date: '2026-10-05'}
+    comments:
+      - {by: agent, date: '2026-12-11', kind: linguistic, private: false, text: 'Va delante del segundo verbo y lo deja para después: 先洗手，再吃饭 «primero lávate las manos y luego a comer»; 我到家再看 «lo miro cuando llegue a casa».'}
   - id: g.zai-zai
     kind: group
     basis: homophone
@@ -219,11 +231,23 @@ entries:
     kind: word
     hanzi: 还有
     pinyin: háiyǒu
-    meaning: {es: 'y además; todavía hay', en: 'also; there is still'}
+    meaning: {es: 'todavía hay, queda (más)', en: 'there is still (more)'}
     source: {origin: gaps, batch: 012-2026-10-19-querer-poder-y-matices, file: 'propuesta del agente: HSK 1 por frecuencia', date: '2026-10-19'}
     comments:
-      - {by: agent, kind: linguistic, private: false, date: '2026-10-19', text: 'Para añadir algo: 还有，我明天不来 «y otra cosa: mañana no vengo». En una tienda, 还有吗？ «¿queda más?».'}
-      - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, aim: meaning, text: 'Todavía 还 hay 有: queda más, y además… Hái sube, como el dedo que se levanta para añadir algo.'}
+      - {by: agent, date: '2026-12-11', kind: linguistic, private: false, text: 'En una tienda, 还有吗？ «¿queda más?»; y 还有什么？ «¿qué más?».'}
+      - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, aim: meaning, text: 'Todavía 还 hay 有: queda más. Hái sube, como la mano que pide otro.'}
+  - id: w.haiyou.also
+    use: context
+    use_reason: 'otro sentido de 还有, que ya tiene sus tarjetas: por ahora se practica en sus frases; su tarjeta propia, cuando el primero ya se sepa (one-meaning-per-card)'
+    role: function
+    kind: word
+    hanzi: 还有
+    pinyin: háiyǒu
+    meaning: {es: 'y además, y también', en: 'and also'}
+    relations: [w.haiyou]
+    source: {origin: gaps, batch: 012-2026-10-19-querer-poder-y-matices, file: 'propuesta del agente: HSK 1 por frecuencia', date: '2026-10-19'}
+    comments:
+      - {by: agent, kind: linguistic, private: false, date: '2026-10-19', text: 'Para añadir algo: 还有，我明天不来 «y otra cosa: mañana no vengo».'}
   - id: w.huozhe
     use: say
     role: function
@@ -311,7 +335,7 @@ entries:
     kind: expression
     hanzi: 对了
     pinyin: duì le
-    meaning: {es: 'por cierto; ¡ah, ya!', en: by the way}
+    meaning: {es: 'por cierto', en: 'by the way'}
     level: 1
     level_reason: muy de conversación; 对 y 了 son HSK 1
     source: {origin: review, batch: 016-2026-11-06-improvisar-y-la-clase-del-6, file: review-015-2026-10-31-volver-a-casa-y-para-entender.md, date: '2026-11-06'}
@@ -338,25 +362,36 @@ entries:
     kind: word
     hanzi: 才
     pinyin: cái
-    meaning: {es: 'no… hasta (más tarde de lo esperado); solo (menos de lo esperado)', en: 'not until; only'}
+    meaning: {es: 'no… hasta (más tarde de lo esperado)', en: 'not until'}
     connection: {kind: sound, with: [在], text: '才 está dentro de 在 zài y antiguamente le daba el sonido; hoy ya no se parecen (cái, zài).'}
     source: {origin: inbox, batch: 018-2026-11-23-paneles-y-contrastes, file: 'chat 2026-11-23', date: '2026-11-23'}
     comments:
-      - {by: agent, date: '2026-11-23', kind: tip, private: false, text: '才 dice que algo llega tarde o se queda corto. 他十点才来 «no viene hasta las diez». 我才二十岁 «solo tengo veinte años». Lo contrario de 就, que es pronto o directo.'}
-      - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, aim: shape, text: 'Un brote que acaba de salir: llega tarde y es poquito. Cái sube despacio, como quien llega a las tantas.'}
+      - {by: agent, date: '2026-11-23', kind: tip, private: false, text: '才 dice que algo llega más tarde de lo esperado: 他十点才来 «no viene hasta las diez». Lo contrario de 就, que es pronto.'}
+      - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, aim: shape, text: 'Un brote que acaba de salir: llega tarde. Cái sube despacio, como quien llega a las tantas.'}
   - id: w.chule
     use: say
     role: function
     kind: word
     hanzi: 除了
     pinyin: chúle
-    meaning: {es: excepto; además de, en: except; besides}
+    meaning: {es: 'excepto, menos', en: 'except'}
     source: {origin: class, batch: 019-2026-11-24-charla-cotidiana-y-reacciones, file: wa-2026-11-24-0000.md (curso reconstruido pp. 3-12), date: '2026-11-24'}
     comments:
-    - {by: agent, date: '2026-11-24', kind: tip, private: false, text: '除了 cambia de sentido según lo que sigue: con 都 excluye —除了咖啡，我什么都喝 «bebo de todo menos café»—; con 还 añade —除了中文，我还学英语 «además de chino, estudio inglés».'}
+    - {by: agent, date: '2026-11-24', kind: tip, private: false, text: 'Con 都 detrás, 除了 deja fuera: 除了咖啡，我什么都喝 «bebo de todo menos café»; 除了他，大家都来了 «han venido todos menos él».'}
     - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, text: '除 «quitar» + 了: quitando esto. 除了咖啡，我什么都喝 «quitando el café, bebo de todo».', aim: meaning}
-    - {by: agent, date: '2026-12-04', kind: tip, private: false, text: '除了 con 还 o 也 suma, «además de»: 除了咖啡，我还喝茶. Con 都 resta, «todos menos»: 除了他，大家都来了.'}
     - {by: yago, date: '2026-12-05', kind: linguistic, private: false, text: 'Con una palabra de pregunta, 都不 cierra del todo: 除了咖啡，我什么都不喝 «no bebo nada más que café»; 除了你，我谁都不认识 «no conozco a nadie más que a ti».', original: '除了你，我谁都不喜欢。 No me gusta nadie excepto tú. 除了咖啡，我什么都不喝。 No bebo nada excepto café.'}
+  - id: w.chule.besides
+    use: context
+    use_reason: 'otro sentido de 除了, que ya tiene sus tarjetas: por ahora se practica en sus frases; su tarjeta propia, cuando el primero ya se sepa (one-meaning-per-card)'
+    role: function
+    kind: word
+    hanzi: 除了
+    pinyin: chúle
+    meaning: {es: 'además de', en: 'besides'}
+    relations: [w.chule]
+    source: {origin: class, batch: 019-2026-11-24-charla-cotidiana-y-reacciones, file: wa-2026-11-24-0000.md (curso reconstruido pp. 3-12), date: '2026-11-24'}
+    comments:
+      - {by: agent, date: '2026-12-04', kind: tip, private: false, text: '除了 con 还 o 也 detrás suma, «además de»: 除了咖啡，我还喝茶 «además de café, bebo té».'}
   - id: w.zhi.only
     use: [say]
     use_reason: la lectura y el sonido de 只 ya los cubre 只 zhī (clasificador); este sentido, adverbio, se practica en hueco
@@ -463,9 +498,8 @@ entries:
     kind: word
     hanzi: 就是
     pinyin: jiùshì
-    meaning: {es: 'eso es, exacto; es que', en: exactly; it's just that}
+    meaning: {es: 'solo que, es que', en: 'it''s just that'}
     source: {origin: inbox, batch: 024-2026-12-11-lo-basico-por-temas, file: nota-2026-12-11-lo-basico-por-temas.md, date: '2026-12-11'}
     comments:
-      - {by: agent, date: '2026-12-11', kind: usage, private: false, text: 'Solo, da la razón: 就是！ «¡eso es!». Delante de una
-          frase, pone una pega: 很好，就是有点贵 «está bien, solo que es un poco caro».'}
-      - {by: agent, date: '2026-12-11', kind: mnemonic, private: false, aim: meaning, text: 'Justo 就 eso es 是: ¡exacto!'}
+      - {by: agent, date: '2026-12-11', kind: usage, private: false, text: 'Delante de una frase, pone una pega: 很好，就是有点贵 «está bien, solo que es un poco caro».'}
+      - {by: agent, date: '2026-12-11', kind: mnemonic, private: false, aim: meaning, text: 'Justo 就 es 是 eso lo que falla: «solo que».'}

@@ -151,11 +151,11 @@ entries:
     kind: word
     hanzi: 白
     pinyin: bái
-    meaning: {es: blanco; también un apellido, en: white; also a surname}
+    meaning: {es: 'blanco', en: 'white'}
     source: {origin: class, batch: 002-2026-09-29-clima-apellidos-y-caracteres, file: mixto_29_y_hoy la de hace 2 dias.md, date: '2026-09-29'}
     comments:
       - {by: agent, date: '2026-12-01', kind: mnemonic, aim: shape, private: false, text: 'El sol 日 con un rayo encima: la luz blanca del alba, que sube, bái.'}
-      - {by: agent, date: '2026-12-01', kind: usage, private: false, text: '我的手机是白的 «mi móvil es blanco». El color es 白色. También es un apellido.'}
+      - {by: agent, date: '2026-12-01', kind: usage, private: false, text: '我的手机是白的 «mi móvil es blanco». El color es 白色.'}
   - id: w.hei
     use: hear
     role: content
@@ -208,11 +208,23 @@ entries:
     pos_reason: '«día; cielo»; la lista lo da antes como clasificador'
     hanzi: 天
     pinyin: tiān
-    meaning: {es: día; cielo, en: day; sky}
+    meaning: {es: 'día', en: 'day'}
     source: {origin: inbox, batch: 002-2026-09-29-clima-apellidos-y-caracteres, file: mixto_29_y_hoy la de hace 2 dias.md, date: '2026-09-27'}
     comments:
       - {by: agent, kind: linguistic, private: false, date: '2026-09-27', text: Aparece en 明天 míngtiān «mañana» y 天气 tiānqì «el tiempo».}
-      - {by: agent, date: '2026-12-01', kind: mnemonic, aim: shape, private: false, text: 'Una raya sobre la cabeza de una persona 大: el cielo, alto y plano, tiān.'}
+      - {by: agent, date: '2026-12-01', kind: mnemonic, aim: shape, private: false, text: 'Una raya sobre la cabeza de una persona 大: el sol que le pasa por encima, un día entero. Tiān, alto y plano.'}
+  - id: w.tian.sky
+    use: context
+    use_reason: 'otro sentido de 天, que ya tiene sus tarjetas: por ahora se practica en sus frases; su tarjeta propia, cuando el primero ya se sepa (one-meaning-per-card)'
+    role: content
+    kind: word
+    hanzi: 天
+    pinyin: tiān
+    meaning: {es: 'cielo', en: 'sky'}
+    relations: [w.tian]
+    source: {origin: inbox, batch: 002-2026-09-29-clima-apellidos-y-caracteres, file: mixto_29_y_hoy la de hace 2 dias.md, date: '2026-09-27'}
+    comments:
+      - {by: agent, date: '2026-12-11', kind: linguistic, private: false, text: 'El mismo 天 de «día», aquí el cielo: 天黑了 «se ha hecho de noche», literalmente «el cielo se ha oscurecido».'}
   - id: g.da-tai-tian
     kind: group
     basis: visual
