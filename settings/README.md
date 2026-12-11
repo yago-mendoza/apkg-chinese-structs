@@ -9,4 +9,6 @@ Los ajustes del flujo de un lote, legibles por máquina. `pipeline.json` es la f
 - `enforcedBy`: qué lo aplica, el símbolo de `anki.py` o «criterio del agente»; «pendiente» o «sin aplicar» si el código aún no lo hace. `deterministic`: `true` si el código lo aplica siempre igual, `false` si depende del criterio del agente.
 - `answer`: de dónde sale su valor, si lo fijó una respuesta del dueño.
 
-Cambiar un valor aquí es cambiar la norma: se cambia también su documento y su fila de `docs/norms.md`, con su entrada en `docs/decisions.md`. Hoy el código no lee los valores de este archivo (salvo `check`, que lo valida); el agente sí, al armar el lote.
+Cambiar un valor aquí es cambiar la norma: se cambia también su documento y su fila de `docs/norms.md`, con su entrada en `docs/decisions.md`. El código lee hoy los valores del orden de las nuevas (`everyday-first` y sus pesos) y `back-by-card-kind` (`setting` en `anki.py`, una vez por ejecución); los demás, solo `check`, que lo valida, y el agente, al armar el lote.
+
+`everyday.json`: lo útil para la charla de todos los días que pesa en el orden de las nuevas (`everyday-first`): un peso de 0 a 1 por tema (`themes`, los ids de `3-data/themes.yaml`), un multiplicador por `use` (`uses`: lo que se dice pesa más que lo que solo se lee) y un mínimo por función al hablar (`functions`: fórmulas, interrogativos, pronombres). Un tema que falta vale `default`.
