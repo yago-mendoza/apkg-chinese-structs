@@ -47,6 +47,7 @@
 - ✅🃏 毛 máo [mɑʊ˧˥] · diez céntimos (de yuan), al hablar · _clasificador_ · Al hablar del dinero: 块 «yuan» y 毛 «diez céntimos». 三块五毛 «tres con cincuenta». Escrito, 元 y 角. · Una pluma 毛 que no pesa nada: la moneda más pequeña, diez céntimos. Máo sube, ligera como la pluma.
 - ✅🃏 够 gòu [koʊ˥˩] · bastar, haber suficiente · _verbo_ · 钱不够 «no llega el dinero», 时间不够 «no da tiempo». 够了！ es «¡ya basta!»; para «ya tengo suficiente» en la mesa, 我吃饱了. · 够: 多 «mucho» y, al lado, 句, que da el sonido: con «mucho» ya hay bastante. Gòu cae seco: ¡basta!
 - ✅🃏 方便 fāngbiàn [fɑŋ˥ pjɛn˥˩] · cómodo, práctico · _verbo_ · Para cosas y para planes: 很方便 «es muy práctico»; 你方便吗？ «¿te va bien (ahora)?». · Un camino cuadrado 方 que lo hace fácil 便: práctico. Fāng plano, biàn cae: «¡listo!».
+- ✅🃏 钱包 qiánbāo [tɕʰjɛn˧˥ pɑʊ˥] · cartera, monedero · _sustantivo_ · Palabra a palabra: 钱 «dinero» + 包 «bolsa»: la bolsa del dinero. Con 包 se hacen más bolsas: 书包 «mochila del colegio». · Dinero 钱 dentro de una bolsa 包: la cartera.
 
 ## Querer, necesitar, gustar, amar
 
@@ -211,3 +212,4 @@ De menos a más fuerza: apetecer, querer, querer tener, necesitar.
 - ✅🃏 那些书多少钱？ · nàxiē shū duōshao qián · ¿Cuánto cuestan esos libros?
 - ✅🃏 这件衣服很合适。 · zhè jiàn yīfu hěn héshì · Esta ropa va bien.
 - ✅🃏 这件衣服很适合你。 · zhè jiàn yīfu hěn shìhé nǐ · Esta ropa te queda muy bien.
+- ✅🃏 我的钱包呢？ · wǒ de qiánbāo ne · ¿Dónde está mi cartera?

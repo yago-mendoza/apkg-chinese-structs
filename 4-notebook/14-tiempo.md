@@ -292,3 +292,4 @@ La hora del reloj frente a cuánto dura algo.
 - ✅🃏 我在等你。 · wǒ zài děng nǐ · Te estoy esperando.
 - ✅🃏 这个周末有什么计划？ · zhè ge zhōumò yǒu shénme jìhuà · ¿Qué planes tienes este fin de semana?
 - ✅🃏 这个周末有安排吗？ · zhè ge zhōumò yǒu ānpái ma · ¿Tienes algo este fin de semana?
+- ✅🃏 还早呢！ · hái zǎo ne · ¡Si todavía es pronto!

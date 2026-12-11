@@ -187,7 +187,7 @@ sentences:
     translation: {es: 'Se ha enfadado.', en: 'He got angry.'}
     source: {origin: inbox, batch: 003-2026-10-01-comer-dinero-y-contrastes, file: sin-fecha_pegado-en-el-chat-2.md, date: '2026-10-01'}
   - id: s.hao-teng
-    use: hear
+    use: say
     kind: formula
     segments:
       - {text: 好, ref: w.hao, pinyin: hǎo}
@@ -652,7 +652,7 @@ sentences:
     translation: {es: 'Cierra la puerta, por favor.', en: Please close the door.}
     source: {origin: inbox, batch: 010-2026-10-11-construir-numeros-y-movimiento, file: review-009-2026-10-10-situaciones-huecos-y-contrastes.md, date: '2026-10-11'}
   - id: s.wo-kan-yixia
-    use: hear
+    use: say
     kind: formula
     segments:
       - {text: 我, ref: w.wo, pinyin: wǒ}
@@ -1227,3 +1227,26 @@ sentences:
       - {text: 。}
     translation: {es: 'No te he visto.', en: 'I didn''t see you.'}
     source: {origin: inbox, batch: 021-2026-12-04-quedar-series-y-paneles, file: wa-2026-12-03-1520.md, date: '2026-12-03'}
+  - id: s.duibuqi-wo-mei-tingjian
+    use: say
+    kind: formula
+    segments:
+      - {text: 对不起, ref: w.duibuqi, pinyin: duìbuqǐ}
+      - {text: ，}
+      - {text: 我, ref: w.wo, pinyin: wǒ}
+      - {text: 没, ref: w.mei, pinyin: méi}
+      - {text: 听见, ref: w.tingjian, pinyin: tīngjiàn}
+      - {text: 。}
+    translation: {es: 'Perdona, no lo he oído.', en: 'Sorry, I didn''t hear that.'}
+    source: {origin: inbox, batch: 022-2026-12-11-valorar-aceptar-y-matices, file: wa-2026-12-08-1829.md, date: '2026-12-08'}
+  - id: s.women-qu-sanbu-ba
+    use: say
+    kind: formula
+    segments:
+      - {text: 我们, ref: w.women, pinyin: wǒmen}
+      - {text: 去, ref: w.qu, pinyin: qù}
+      - {text: 散步, ref: w.sanbu, pinyin: sànbù}
+      - {text: 吧, ref: w.ba.particle, pinyin: ba}
+      - {text: ！}
+    translation: {es: ¡Vamos a dar un paseo!, en: Let's go for a walk!}
+    source: {origin: attic, batch: 022-2026-12-11-valorar-aceptar-y-matices, file: 'desván: despierta con 晚饭', date: '2026-12-11'}

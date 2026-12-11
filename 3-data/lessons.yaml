@@ -1668,7 +1668,7 @@ lessons:
 - id: l.number-building
   unit: u.sets
   section: u.sets.numbers
-  order: 12
+  order: 13
   title:
     es: Números que se leen como se escriben
     en: Numbers read the way they are written
@@ -1747,7 +1747,7 @@ lessons:
 - id: l.approximate
   unit: u.sets
   section: u.sets.numbers
-  order: 13
+  order: 14
   title:
     es: 'Más o menos: 左右 y 大概'
     en: 'More or less: 左右 and 大概'
@@ -2522,6 +2522,10 @@ lessons:
       añade una coincidencia con otra persona. 还 añade algo más a lo tuyo: 我要饺子，还要汤 «quiero jiaozi, y también sopa».'
     - 'Con 比 sirve para reforzar: 今天比昨天还冷 «hoy hace aún más frío que ayer». Y en la respuesta 我还好 «voy tirando» dice que tu
       estado sigue siendo aceptable, sin más; 还行 «no está mal» funciona igual.'
+    - 'Con una valoración, 还 rebaja: es «dentro de lo que cabe». 还好, 还行 y 还可以 dicen «no está mal», y 还不错 «está bastante bien»,
+      sin que antes estuviera bien. Al principio de la frase, 还好 es alivio: 还好没事 «menos mal que no ha pasado nada». Y con
+      呢 al final recuerda que algo sigue pendiente: 还早呢！ «¡si todavía es pronto!», 谢谢，还得学呢 «gracias; aún me queda mucho por
+      aprender».'
     en:
     - 还 (hái) always looks back at what was there before and says that something continues or is added. From that single idea
       come "still", "also", "another" and "even more", which in English are different words.
@@ -2533,6 +2537,10 @@ lessons:
       as well".'
     - 'With 比 it intensifies: 今天比昨天还冷 "today is even colder than yesterday". And in the reply 我还好 "I''m getting by" it says
       your state is still acceptable, nothing more; 还行 "not bad" works the same way.'
+    - 'With a rating, 还 tones down: it means «all things considered». 还好, 还行 and 还可以 say «not bad», and 还不错 «pretty good»,
+      without implying it was good before. At the start of a sentence, 还好 is relief: 还好没事 «luckily nothing happened». And
+      with 呢 at the end it reminds you that something is still pending: 还早呢！ «it''s still early!», 谢谢，还得学呢 «thanks; I''ve
+      still got a lot to learn».'
   key:
   - w.hai.still
   - w.hai.also
@@ -2546,11 +2554,16 @@ lessons:
   - s.wo-hai-xiang-qu
   - s.wo-hai-hao
   - s.hai-xing
+  - s.hai-hao-mei-shi
+  - s.hai-zao-ne
+  - s.xiexie-hai-dei-xue-ne
   entries:
   - w.hai.still
   - w.hai.also
   - w.haishi
   - w.ye
+  - e.haihao
+  - e.haibucuo
   source: tip de 还; matices x.nuance.hai-still-also, hai-zai-ye, hai-haishi, haishi-hai-shi, haishi-still-or; tema recurrente
     (也, 一样 y 还)
 - id: l.jiu-cai
@@ -6297,6 +6310,8 @@ lessons:
       每 měi «cada» suele llevar 都 delante del verbo, 我每天都学习中文 «estudio chino todos los días, sin falta».'
     - '都 va siempre detrás de lo que resume y delante del verbo: 我什么都吃, nunca 我都什么吃. Ese orden es todo lo que separa la pregunta
       你吃什么？ «¿qué vas a comer?» de la respuesta 我什么都吃 «como de todo».'
+    - 'La pieza vale con cualquier palabra de pregunta: 谁都可以来 «puede venir cualquiera», 我哪里都不想去 «no quiero ir a ninguna parte».
+      Y con 不是 delante, lo que se niega es el «todo»: 你不是什么都想吃 «no es que quieras comer de todo».'
     en:
     - '什么 shénme is "what", but with 都 after it, it stops asking and takes in everything: 我什么都吃 "I eat anything". No question
       is needed around it, and 什么都行 is simply "whatever, I don''t mind".'
@@ -6307,6 +6322,8 @@ lessons:
       "each" usually takes 都 before the verb, 我每天都学习中文 "I study Chinese every day, without fail".'
     - '都 always goes after what it sums up and before the verb: 我什么都吃, never 我都什么吃. That order is all that separates the question
       你吃什么？ "what will you eat?" from the answer 我什么都吃 "I eat anything".'
+    - 'The piece works with any question word: 谁都可以来 «anyone can come», 我哪里都不想去 «I don''t want to go anywhere». And with 不是
+      in front, what gets denied is the «everything»: 你不是什么都想吃 «it''s not that you want to eat everything».'
   key:
   - w.dou
   - w.shenme
@@ -6318,11 +6335,14 @@ lessons:
   - s.shui-huozhe-cha-dou-keyi
   - s.wo-mei-tian-dou-xuexi-zhongwen
   - s.ni-chi-shenme
+  - s.shei-dou-keyi-lai
+  - s.wo-nali-dou-bu-xiang-qu
   entries:
   - w.huozhe
   - w.mei.each
   - w.shei
   - w.bu
+  - w.nali
   source: 'Yago: «el 都 en positivo y negativo (都不)» (encargo); catálogo 1.9 «Palabra interrogativa + 都 (什么都, 都行)» (pidió card;
     lotes 012, 014, 018, 020, 021): «Recordsr siempre bien bien el shenme dou vs el shenme» (014:655); 1.9 «每次…都» (021).'
 - id: l.dou-ye-negation
@@ -7481,6 +7501,10 @@ lessons:
     - 'Cuando la respuesta depende, la prudente es 不一定 (bù yídìng) «no necesariamente». Lo normal es colocar todas estas palabras
       detrás del sujeto y delante del verbo, como en 我可能去 o 我一定来; también 可能 y 肯定 pueden abrir la frase: 可能他不来了 «puede que
       ya no venga».'
+    - 'El sitio de 不 lo cambia todo. 他不一定来 «no es seguro que venga» duda de la certeza; 他可能不来 «puede que no venga» apuesta
+      por el no; 他不可能来 «es imposible que venga» lo descarta. Si no sabes si alguien vendrá, lo natural es 他不一定来，所以你不用等他 «puede
+      que no venga, así que no hace falta que lo esperes». Un 的 al final afirma lo dicho ante el otro, sin subir la certeza:
+      他会来的 «vendrá, ya verás».'
     en:
     - 'In front of the verb, a single word says how much you bet on what you are saying, and together they form a scale. At
       the bottom is 可能 kěnéng "maybe": 我可能去游泳 "I might go swimming", or 可能是这样 "maybe it''s like that".'
@@ -7490,6 +7514,10 @@ lessons:
       definitely go with you". 肯定 kěndìng "surely" is for a strong guess: 你肯定累了 "you must be tired".'
     - 'When the answer depends, the careful one is 不一定 (bù yídìng) "not necessarily". They usually go after the subject and
       before the verb, as in 我可能去 or 我一定来; 可能 and 肯定 can also open the sentence: 可能他不来了 "maybe he isn''t coming after all".'
+    - 'Where 不 goes changes everything. 他不一定来 «it''s not certain he''ll come» doubts the certainty; 他可能不来 «he may not come»
+      bets on no; 他不可能来 «he can''t possibly come» rules it out. If you don''t know whether someone will come, the natural
+      thing is 他不一定来，所以你不用等他 «he may not come, so you don''t need to wait for him». A final 的 asserts what you say to the
+      listener, without raising the certainty: 他会来的 «he''ll come, you''ll see».'
   key:
   - w.keneng
   - w.yiding
@@ -7502,6 +7530,8 @@ lessons:
   - s.wo-yiding-gen-ni-yiqi-qu
   - s.ni-kending-lei-le
   - s.bu-yiding
+  - s.ta-bu-yiding-lai-suoyi-ni-buyong-deng-ta
+  - s.ta-hui-lai-de
   entries:
   - w.keneng
   - w.yinggai
@@ -7509,14 +7539,80 @@ lessons:
   - w.yiding
   - w.kending
   - w.yexu
+  - w.de
   groups:
   - g.certainty
   source: 'catálogo 1.12: «Certeza: 一定 / 肯定 / 可能 / 应该», lotes 014, 015, 018, 021, pidió card; clase del 3 de diciembre, notas
     a mano: 我可能去游泳, 我还不一定知道 (021/1520)'
+- id: l.rating-scale
+  unit: u.sets
+  section: u.sets.scales
+  order: 12
+  title:
+    es: 'Valorar algo: de 不行 a 太好了'
+    en: 'Rating something: from 不行 to 太好了'
+  one_line:
+    es: Para decir qué te parece algo hay una escala, y casi todas sus piezas son 好, 行 o 不错 con algo delante que sube o baja.
+    en: To say what you think of something there is a scale, and almost all its pieces are 好, 行 or 不错 with something in front
+      that raises or lowers them.
+  body:
+    es:
+    - 'Para decir qué te parece algo, el chino toma 好 hǎo, 行 xíng o 不错 bú cuò y les pone delante algo que sube o baja. Primero
+      lo que comparten: todas contestan a 怎么样？ «¿qué tal?». Luego cada una ocupa su sitio, de peor a mejor, en una escala
+      orientativa que la entonación puede mover.'
+    - 'Abajo está 不行 «no vale». 不太 bú tài lo suaviza, 不太行 «no va muy bien», y es la forma cortés de decir que algo no gusta:
+      我不太喜欢 «no me gusta mucho». 不太 no lleva 了.'
+    - 'En medio manda 还 hái, que aquí es «dentro de lo que cabe». 还行, 还好 y 还可以 dicen casi lo mismo, «no está mal», sin entusiasmo;
+      还不错 sube un poco, «está bastante bien». Con 吧 detrás, la valoración se encoge todavía más: 还好吧 «bueno… no está mal».'
+    - 'Arriba, 挺 tǐng es «bastante» y suele cerrar con 的: 挺好的 «está bastante bien», muy de hablar y ya un elogio claro, como
+      cuando te dicen 你的中文说得挺好的！. Después vienen 很好 «muy bien» y 非常好 «buenísimo», y en lo más alto 太好了 «¡genial!», que exclama:
+      太 casi siempre lleva 了 al final.'
+    - 'Dos parejas engañan. 不太一样 «no del todo igual» rebaja, mientras que 太不一样了 «¡qué diferentes!» exclama: el orden de 不
+      y 太 lo cambia todo. Y 还好 al principio de la frase ya no valora nada: 还好没事 «menos mal que no ha pasado nada».'
+    en:
+    - 'To say what you think of something, Chinese takes 好 hǎo, 行 xíng or 不错 bú cuò and puts something in front that raises
+      or lowers them. First what they share: they all answer 怎么样？ «how is it?». Then each takes its place, from worst to best,
+      on a rough scale that intonation can shift.'
+    - 'At the bottom is 不行 «no good». 不太 bú tài softens it, 不太行 «not so good», and it is the polite way of saying you don''t
+      like something: 我不太喜欢 «I don''t like it much». 不太 takes no 了.'
+    - 'In the middle 还 hái rules, which here means «all things considered». 还行, 还好 and 还可以 say almost the same, «not bad»,
+      without enthusiasm; 还不错 goes a little higher, «pretty good». With 吧 after it, the rating shrinks further: 还好吧 «well…
+      it''s OK».'
+    - 'Higher up, 挺 tǐng means «quite» and usually closes with 的: 挺好的 «it''s pretty good», very spoken and already clear praise,
+      as when you are told 你的中文说得挺好的！. Then come 很好 «very good» and 非常好 «excellent», and at the top 太好了 «great!», which exclaims:
+      太 almost always takes 了 at the end.'
+    - 'Two pairs are tricky. 不太一样 «not quite the same» tones down, while 太不一样了 «so different!» exclaims: the order of 不 and
+      太 changes everything. And 还好 at the start of a sentence no longer rates anything: 还好没事 «luckily nothing happened».'
+  key:
+  - w.ting.quite
+  - e.haihao
+  - e.butai
+  examples:
+  - s.bu-tai-xing
+  - s.wo-bu-tai-xihuan
+  - s.hai-xing
+  - s.hai-hao-ba
+  - s.ting-hao-de
+  - s.ni-de-zhongwen-shuo-de-ting-hao-de
+  - s.hai-hao-mei-shi
+  entries:
+  - e.buxing
+  - e.haibucuo
+  - e.taihaole
+  - w.hen
+  - w.feichang
+  - w.tai
+  - w.hai.still
+  - w.bucuo
+  groups:
+  - g.rating
+  - g.intensity
+  source: 'Yago, lote 022: la familia de 行 y sus vecinos (wa-2026-12-06-0310, wa-2026-12-07-0055, wa-2026-12-09-0245); «APROBACIÓN
+    VS ELOGIAR EL COCHE ES LO PERFECTO PARA RECORDAR» (07-0055)'
 - id: l.weights
   unit: u.sets
   section: u.sets.numbers
-  order: 14
+  order: 15
   title:
     es: 'Los pesos, de menor a mayor: 克, 两, 斤, 公斤'
     en: 'Weights, from smallest to largest: 克, 两, 斤, 公斤'
@@ -7566,7 +7662,7 @@ lessons:
 - id: l.number-labels
   unit: u.sets
   section: u.sets.numbers
-  order: 15
+  order: 16
   title:
     es: 'Números que nombran: teléfonos, puestos y partes'
     en: 'Numbers that name: phones, ranks and parts'
@@ -8017,6 +8113,8 @@ lessons:
       «creo que no», y si no quieres comprometerte, 不一定 «depende» deja la puerta abierta.'
     - 'A veces el sí y el no caben en la misma frase, y es la manera más amable de decir que hoy no: 对，我想请你喝咖啡，但是今天不行了 «sí,
       quiero invitarte a un café, pero hoy ya no puedo».'
+    - 'Aceptar sin ganas también tiene su forma: 好吧 y 行吧 «bueno, vale» ceden, y 都行吧 «me vale cualquiera» se rinde ante tantas
+      opciones. Para animar, en cambio, el 的 final reafirma: 你可以的！ «¡que sí, que puedes!».'
     en:
     - 'The Chinese yes has degrees. It runs from 嗯 "mm-hm", which just keeps you company, to 没错 "exactly!", which confirms
       with force; in between sit 对 "that is right" and 对啊 "of course!", as in 对啊，太冷了！ "yeah, it''s so cold!". Even a small
@@ -8030,6 +8128,8 @@ lessons:
       "I don''t think so", and if you would rather not commit, 不一定 "it depends" leaves the door open.'
     - 'Sometimes the yes and the no fit in the same sentence, and it is the kindest way to say not today: 对，我想请你喝咖啡，但是今天不行了
       "yes, I want to buy you a coffee, but today I can''t any more".'
+    - 'Accepting reluctantly has its own form too: 好吧 and 行吧 «fine, OK» give in, and 都行吧 «any of them will do» surrenders
+      to too many options. To encourage someone, on the other hand, a final 的 reaffirms: 你可以的！ «you can do it!».'
   key:
   - w.dui
   - w.buyong
@@ -8042,6 +8142,8 @@ lessons:
   - s.wo-bu-tai-xihuan
   - s.wo-juede-bu-shi
   - s.wo-xiang-qing-ni-he-kafei-danshi-jintian-bu-xing
+  - s.xing-ba-mingtian-jian
+  - s.ni-keyi-de
   entries:
   - w.en
   - w.dui
@@ -8051,6 +8153,8 @@ lessons:
   - w.xing.ok
   - e.meiwenti
   - w.buyong
+  - e.xingba
+  - e.haoba
   groups:
   - g.yes-forms
   - g.agree
@@ -9459,6 +9563,75 @@ lessons:
   - g.must
   source: 'catálogo 1.11, 得 (dé / de / děi) (014, 015, 021, MAYÚS: «OJO el "de" este es uno de los mas raros porqe puede ser
     dei pero tambien el "de" ese que define», 014:669); 1.20, un hanzi, dos lecturas'
+- id: l.xing-uses
+  unit: u.uses
+  section: u.uses.words
+  order: 14
+  title:
+    es: '行: sirve, vale y ya no puedo más'
+    en: '行: it works, OK and I can''t go on'
+  one_line:
+    es: 行 dice que algo sirve; de ahí salen el «vale», el «no puede ser», el «bueno, vale» y el «basta».
+    en: 行 says something works; from there come «OK», «no way», «fine, then» and «enough».
+  body:
+    es:
+    - '行 xíng dice que algo sirve, que funciona o que es viable, y todas sus respuestas salen de ahí. Solo, es un «vale» rápido:
+      行，没问题 «vale, sin problema». Para preguntar si algo vale se pone al final, 这样行吗？ «¿así vale?», o con las dos respuestas
+      a la vista: 我不知道这样行不行 «no sé si así vale».'
+    - 'Con 不 delante rechaza: 不行 bù xíng «no puede ser, no vale». Solo suena tajante, y por eso suele llevar al lado un motivo
+      o una propuesta: 今天不行，明天吧 «hoy no puedo; mañana, ¿vale?». Con 了 detrás habla de uno mismo: 我不行了 «ya no puedo más», cuando
+      estás agotado.'
+    - 'Las partículas le dan el tono. 行吧 xíng ba acepta con un suspiro, «bueno, vale», igual que 好吧; 行了 xíng le da algo por
+      terminado, y dicho con prisa corta: 行了，别说了 «vale ya, no sigas». Con 也 y 都 elige entre opciones: 也行 «esa también vale»,
+      都行 «me vale cualquiera». En una tienda donde ya te han enseñado cuatro camisetas, todo junto: 也行，都行吧 «esta también vale;
+      me da igual cuál».'
+    - 'De una persona, 行 es «capaz»: 你真行！ «¡qué crack!», que también se dice con ironía cuando alguien la ha liado. Frente
+      a 不错 bú cuò, la diferencia es de postura. Si te enseñan un coche, 行 le da el visto bueno y 不错 lo elogia; 还行 lo aprueba
+      sin entusiasmo.'
+    - 'Lo que 行 no hace es ir delante de otro verbo. Para pedir permiso se usa 可以 kěyǐ: 我可以进去吗？ «¿puedo entrar?». Con 行 la
+      pregunta se da la vuelta y 行 va al final, 我进去行吗？. Como respuesta corta, en cambio, 行 y 可以 se cambian casi siempre.'
+    en:
+    - '行 xíng says that something works, does the job or is feasible, and all its replies come from there. On its own it is
+      a quick «OK»: 行，没问题 «OK, no problem». To ask whether something works it goes at the end, 这样行吗？ «is this OK?», or with
+      both answers in view: 我不知道这样行不行 «I don''t know if this works».'
+    - 'With 不 in front it refuses: 不行 bù xíng «no way, that won''t do». Alone it sounds blunt, so it usually comes with a
+      reason or a proposal: 今天不行，明天吧 «not today; tomorrow, OK?». With 了 after it, it speaks about yourself: 我不行了 «I can''t
+      go on», when you are worn out.'
+    - 'Particles give it its tone. 行吧 xíng ba accepts with a sigh, «fine, OK», just like 好吧; 行了 xíng le declares something
+      done, and said in a hurry it cuts in: 行了，别说了 «that''s enough, stop». With 也 and 都 it chooses between options: 也行 «that
+      one''s fine too», 都行 «any of them will do». In a shop where you have already been shown four T-shirts, all of it together:
+      也行，都行吧 «this one''s fine too; I don''t mind which».'
+    - 'Of a person, 行 means «capable»: 你真行！ «you''re amazing!», which is also said ironically when someone has messed up.
+      Against 不错 bú cuò, the difference is one of stance. If you are shown a car, 行 gives it the nod and 不错 praises it; 还行
+      approves without enthusiasm.'
+    - 'What 行 does not do is stand before another verb. To ask for permission you use 可以 kěyǐ: 我可以进去吗？ «may I come in?». With
+      行 the question turns round and 行 goes at the end, 我进去行吗？. As a short reply, though, 行 and 可以 are almost always interchangeable.'
+  key:
+  - w.xing.ok
+  examples:
+  - s.zheyang-xing-ma
+  - s.wo-bu-zhidao-zheyang-xing-bu-xing
+  - s.jintian-bu-xing-mingtian-ba
+  - s.wo-bu-xing-le
+  - s.xing-ba-mingtian-jian
+  - s.xing-le-bie-shuo-le
+  - s.ye-xing-dou-xing-ba
+  - s.dou-xing
+  - s.ni-zhen-xing
+  entries:
+  - e.buxing
+  - e.xingba
+  - e.xingle
+  - w.keyi
+  - w.bucuo
+  - w.ye
+  - w.dou
+  - e.haoba
+  groups:
+  - g.xing-forms
+  - g.agree
+  source: 'Yago, lote 022: la familia de 行 y sus vecinos (wa-2026-12-06-0310, wa-2026-12-07-0055, wa-2026-12-09-0245); «APROBACIÓN
+    VS ELOGIAR EL COCHE ES LO PERFECTO PARA RECORDAR» (07-0055)'
 gaps:
 - key: 把
   coverage: none

@@ -210,7 +210,7 @@ sentences:
     translation: {es: '¿Cuál quieres?', en: 'Which one do you want?'}
     source: {origin: inbox, batch: 008-2026-10-08-pedir-ayuda-lugares-y-finales, file: review-007-2026-10-07-fechas-ordinales-y-clasificadores.md, date: '2026-10-08'}
   - id: s.hao-gui
-    use: hear
+    use: say
     kind: formula
     segments:
       - {text: 好, ref: w.hao, pinyin: hǎo}
@@ -264,7 +264,7 @@ sentences:
     translation: {es: Tengo que comprar zapatos., en: I have to buy shoes.}
     source: {origin: inbox, batch: 010-2026-10-11-construir-numeros-y-movimiento, file: review-009-2026-10-10-situaciones-huecos-y-contrastes.md, date: '2026-10-11'}
   - id: s.wo-yao-nage
-    use: hear
+    use: say
     kind: formula
     segments:
       - {text: 我, ref: w.wo, pinyin: wǒ}
@@ -286,7 +286,7 @@ sentences:
     translation: {es: '¿Puede dejarlo en menos?', en: 'Can you lower it a bit?'}
     source: {origin: inbox, batch: 010-2026-10-11-construir-numeros-y-movimiento, file: review-009-2026-10-10-situaciones-huecos-y-contrastes.md, date: '2026-10-11'}
   - id: s.tai-gui-le-shao-yidian-ba
-    use: hear
+    use: say
     kind: formula
     segments:
       - {text: 太, ref: w.tai, pinyin: tài}
@@ -462,7 +462,7 @@ sentences:
     translation: {es: 'Estoy pensando.', en: 'I''m thinking.'}
     source: {origin: review, batch: 012-2026-10-19-querer-poder-y-matices, file: 'review-011-2026-10-16-clase-primero-edad-y-opiniones.md', date: '2026-10-19'}
   - id: s.wo-quanbu-dou-yao
-    use: hear
+    use: say
     kind: formula
     segments:
       - {text: 我, ref: w.wo, pinyin: 'wǒ'}
@@ -590,7 +590,7 @@ sentences:
     translation: {es: '¿Puedo probármelo?', en: 'Can I try it on?'}
     source: {origin: inbox, batch: 008-2026-10-08-pedir-ayuda-lugares-y-finales, file: review-007-2026-10-07-fechas-ordinales-y-clasificadores.md, date: '2026-10-08'}
   - id: s.wo-neng-shi-yixia-ma
-    use: hear
+    use: say
     kind: formula
     segments:
       - {text: 我, ref: w.wo, pinyin: wǒ}
@@ -1237,3 +1237,15 @@ sentences:
       - {text: 。}
     translation: {es: 'Esta ropa te queda muy bien.', en: 'These clothes really suit you.'}
     source: {origin: inbox, batch: 021-2026-12-04-quedar-series-y-paneles, file: wa-2026-12-04-0046.md, date: '2026-12-04'}
+  - id: s.wo-de-qianbao-ne
+    use: say
+    kind: formula
+    segments:
+      - {text: 我, ref: w.wo, pinyin: wǒ}
+      - {text: 的, ref: w.de, pinyin: de}
+      - {text: 钱包, ref: w.qianbao, pinyin: qiánbāo}
+      - {text: 呢, ref: w.ne, pinyin: ne}
+      - {text: ？}
+    translation: {es: '¿Dónde está mi cartera?', en: 'Where''s my wallet?'}
+    source: {origin: gaps, batch: 022-2026-12-11-valorar-aceptar-y-matices, file: 'propuesta del agente: HSK 1 por frecuencia
+        (vida diaria)', date: '2026-12-11'}

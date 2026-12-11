@@ -15,7 +15,7 @@
 - ✅🃏 呢 ne [nɤ] · ¿y…? (devuelve la pregunta) · _partícula_ · Una boca 口 ve a alguien sentado 匕 bajo un techo 尸 (juntos, 尼) y le devuelve la pregunta: «¿y tú?».
 - ✅🃏 也 yě [jɛ˧˩˧] · también · _adverbio_ · 也 parece una serpiente enroscada que se suma a la fila: «yo también». Yě baja y vuelve a subir, como su curva.
 - ✅🃏 都 dōu [toʊ˥] · todos, ambos (adverbio) · _adverbio_ · 都: 者 «los que» junto a 阝, la muralla de una ciudad: todos los de la ciudad, sin excepción. Dōu, alto y plano, como la campana que los llama a todos. · 💡 都 lo incluye todo, hasta el extremo. Todos: 我们都来了. Hasta los niños: 孩子都知道. Ya, de tan tarde: 都十二点了 «ya son las doce».
-- ✅🃏 的 de [tɤ] · de (posesión: 我的 = mi) · _partícula_ · No tiene una sola traducción: 我的 «mío», 这是我的 «es mío», 真的 «de verdad». Une lo que describe con lo descrito. · Como los otros «conejitos» (对, 时, 狗), 的 lleva una pieza a cada lado; aquí, un palito encima las une, como 的 une al dueño con lo suyo: 我的书.
+- ✅🃏 的 de [tɤ] · de (posesión: 我的 = mi) · _partícula_ · No tiene una sola traducción: 我的 «mío», 这是我的 «es mío», 真的 «de verdad». Une lo que describe con lo descrito. · Como los otros «conejitos» (对, 时, 狗), 的 lleva una pieza a cada lado; aquí, un palito encima las une, como 的 une al dueño con lo suyo: 我的书. · Al final de la frase, 的 reafirma ante el otro: 你可以的！ «¡que sí, que puedes!», 他会来的 «vendrá, ya verás», 没事的 «no pasa nada, tranquilo». 一定 dice lo seguro que estás; 的, que lo afirmas con convicción: 你一定可以的.
 - ✅🃏 叫 jiào [tɕjɑʊ˥˩] · llamarse · _verbo_ · 叫: una boca 口 que grita junto a una cuerda enredada 丩: te llaman a voces por tu nombre. Jiào cae, como un grito. · Para confirmar si alguien es una persona se pregunta 你是张丽吗？, no 你叫张丽吗？.
 - ✅🃏 什么 shénme [ʂən˧˥ mɤ] · qué · _interrogativo_ · 什: una persona 亻 junto a un diez 十: diez personas preguntando a la vez «¿qué?». Shén sube, como la voz que pregunta. · 什么 va donde iría la respuesta, sin cambiar el orden: 他叫什么名字？ o 他的名字是什么？ (la primera es la más corriente).
 - ✅🃏 名字 míngzi [miŋ˧˥ tsɯ] · nombre · _sustantivo_ · 名: de noche 夕 no se ve a nadie, así que abres la boca 口 y dices tu nombre. 字: un niño 子 bajo el techo 宀, aprendiendo a escribirlo.
@@ -250,3 +250,4 @@ Misma sílaba, distinto tono.
 - ✅🃏 你觉得中国怎么样？ · nǐ juéde Zhōngguó zěnmeyàng · ¿Qué te parece China?
 - ✅🃏 你来北京多久了？ · nǐ lái Běijīng duōjiǔ le · ¿Cuánto llevas en Pekín?
 - ✅🃏 你以后想住在中国吗？ · nǐ yǐhòu xiǎng zhù zài Zhōngguó ma · ¿Te gustaría vivir en China más adelante?
+- ✅🃏 你是说你家还是我家？ · nǐ shì shuō nǐ jiā háishi wǒ jiā · ¿Quieres decir tu casa o la mía?

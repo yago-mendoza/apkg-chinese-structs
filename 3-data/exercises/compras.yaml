@@ -2475,3 +2475,96 @@ exercises:
     prompt: {text: 'Escucha y escribe el tono de cada sílaba (1–4, 5 = neutro).', audio: true}
     answer: {typed: '13', hanzi: 商场, pinyin: shāngchǎng, meaning: centro comercial}
     comments: []
+  - id: x.produce.hao-gui
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.hao-gui
+    targets: [s.hao-gui]
+    context: [w.hao, w.gui]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «¡Qué caro!»'}
+    answer: {meaning: ¡Qué caro!}
+    comments: []
+  - id: x.produce.wo-yao-nage
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.wo-yao-nage
+    targets: [s.wo-yao-nage]
+    context: [w.wo, w.yao, w.na.that, w.ge]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Quiero ese.»'}
+    answer: {meaning: Quiero ese.}
+    comments: []
+  - id: x.produce.tai-gui-le-shao-yidian-ba
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.tai-gui-le-shao-yidian-ba
+    targets: [s.tai-gui-le-shao-yidian-ba]
+    context: [w.tai, w.gui, w.le, w.shao, w.yidian, w.ba.particle]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Es demasiado caro, ¡déjelo en menos!»'}
+    answer: {meaning: 'Es demasiado caro, ¡déjelo en menos!'}
+    comments: []
+  - id: x.produce.wo-quanbu-dou-yao
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.wo-quanbu-dou-yao
+    targets: [s.wo-quanbu-dou-yao]
+    context: [w.wo, w.quanbu, w.dou, w.yao]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Me lo llevo todo.»'}
+    answer: {meaning: Me lo llevo todo.}
+    comments: []
+  - id: x.produce.wo-neng-shi-yixia-ma
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.wo-neng-shi-yixia-ma
+    targets: [s.wo-neng-shi-yixia-ma]
+    context: [w.wo, w.neng, w.shi.try, w.yixia, w.ma]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «¿Puedo probármelo?»'}
+    answer: {meaning: '¿Puedo probármelo?'}
+    comments: []
+  - id: x.dictation.qianbao
+    added: 2026-12-11
+    lang: es
+    type: listen
+    targets: [w.qianbao]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: qian2 bao1, hanzi: 钱包, pinyin: qiánbāo, meaning: 'cartera, monedero'}
+    comments: []
+  - id: x.produce.qianbao
+    added: 2026-12-11
+    lang: es
+    type: produce
+    targets: [w.qianbao]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «cartera, monedero»? Escribe el pinyin.'}
+    answer: {typed: qian2 bao1, hanzi: 钱包, pinyin: qiánbāo, meaning: 'cartera, monedero'}
+    comments: []
+  - id: x.read.qianbao
+    added: 2026-12-11
+    lang: es
+    type: read
+    targets: [w.qianbao]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 钱包}
+    answer: {hanzi: 钱包, pinyin: qiánbāo, meaning: 'cartera, monedero'}
+    comments: []
+  - id: x.produce.wo-de-qianbao-ne
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.wo-de-qianbao-ne
+    targets: [s.wo-de-qianbao-ne]
+    context: [w.wo, w.de, w.qianbao, w.ne]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «¿Dónde está mi cartera?»'}
+    answer: {meaning: '¿Dónde está mi cartera?'}
+    comments: []

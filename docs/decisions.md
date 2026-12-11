@@ -749,3 +749,12 @@ YAGO, tras leerlas publicadas: «si las explicaciones pudieran ser un poco más 
 - **La portada de lecciones, una matriz.** Cada estantería es un panel con su animal bien visible y todas sus lecciones a la vista, por apartados; la cabecera de cada lección va en un panel relleno y la explicación empieza debajo.
 
 Vive en: `docs/design.md` («Lección», «Lecciones»), `3-data/lessons.yaml` y, en la web, el cuaderno (`glossed`, `pinyinAfter`, `showShelves`).
+
+### 2026-12-11 · Primero lo parecido, luego el matiz; las fórmulas que dirías, para decir
+
+YAGO, en el encargo del lote 022: «Empieza por lo parecido, luego matiza»; y en su nota del 9 de diciembre, sobre las tarjetas de traducción: «todas las 'formula' tienen card de traduccion? […] porque necesitan card de traducción todas».
+
+- **Primero lo parecido** (`alike-then-nuance`). Lo que se parece se presenta junto y se explica primero por lo que comparte, como modelo mental, y después por lo que separa a cada uno. Se aplica a la explicación de los grupos, a la respuesta larga de los matices, a los «Para entender» y a las lecciones. Es criterio del agente: ningún código lo comprueba. El lote 022 lo estrena con la familia de 行 (grupos `g.xing-forms` y `g.rating`, lecciones `l.xing-uses` y `l.rating-scale`).
+- **Las fórmulas que dirías, para decir** (amplía `useful-say`). Toda fórmula o expresión corta que él diría pasa a `use: say` y gana su tarjeta de español a chino; `hear` queda solo para lo que dice otro (el camarero, el anfitrión). En el lote 022: 40 frases y 6 expresiones de `hear` a `say` (好冷！, 我开玩笑的！, 对啊, 不用谢, 哎呀, 马马虎虎, 大家好, 下午好…), y tarjeta de producir a mano para 对吧, 什么时候, 您好, 你们好 y 老师好, que solo tenían la de deducir. Se quedan en `hear` las que dicen otros (请慢用, 慢走, 你们想好了吗？, 他多大年纪了？) y las cuatro frases que son su expresión tal cual (小心！, 生日快乐！, 太好了！, 还有呢？), que se dicen en la tarjeta de la entrada.
+
+Vive en: `docs/goal.md` («Cómo se practican las frases»: «Primero lo parecido, luego el matiz», «Tarjetas para las fórmulas»), `docs/norms.md`, `settings/pipeline.json`.

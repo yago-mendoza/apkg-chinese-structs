@@ -267,6 +267,7 @@ entries:
     comments:
     - {by: agent, date: '2026-12-04', kind: usage, private: false, text: '打视频电话 o, más corto, 打视频: hacer una videollamada. Con 给 + persona delante: 她给妈妈打视频 «hace una videollamada a su madre».'}
     - {by: agent, date: '2026-12-04', kind: mnemonic, private: false, text: '视 «mirar» + 频 «frecuencia»: lo que miras por las ondas. Shì y pín: cae y sube, como la imagen que se corta y vuelve.', aim: meaning}
+    - {by: yago, date: '2026-12-11', kind: mnemonic, private: false, aim: shape, text: 'En 频 veo un tipo y, detrás, como un cuadro de cosas: una secuencia que se repite siempre, tocando los cables. Los cables me dan la idea de frecuencia.', text_en: 'In 频 I see a guy and, behind him, a kind of panel: a sequence that keeps repeating, touching the wires. The wires give me the idea of frequency.', original: Me imagino una frecuencia porque veo un tipo y detrás como un cuadro de cosas entonces para mí repetición de secuencia que siempre tiene que repetir y tocar los cables. Lo demás los cables me transmiten la idea de frecuencia}
   - id: w.yundong
     use: say
     role: content
@@ -318,3 +319,43 @@ entries:
     comments:
     - {by: agent, date: '2026-12-04', kind: linguistic, private: false, text: 'Como 好吃 y 好喝: 好 + verbo, «bueno de…». 好玩 es «bueno para jugar»: divertido.'}
     - {by: agent, date: '2026-12-04', kind: mnemonic, private: false, text: 'Bueno 好 para jugar 玩: divertido. Hǎo baja y sube, wán sube contenta.', aim: meaning}
+  - id: g.ti-tang
+    kind: group
+    basis: visual
+    title: '踢 y 汤: la misma mitad derecha'
+    explanation: A la derecha se parecen mucho; la mitad izquierda dice cuál es.
+    members:
+      - {ref: w.ti, cue: 'a la izquierda, el pie 足'}
+      - {ref: w.tang, cue: 'a la izquierda, el agua 氵'}
+    source: {origin: inbox, batch: 022-2026-12-11-valorar-aceptar-y-matices, file: wa-2026-12-07-0055.md, date: '2026-12-07'}
+    comments: []
+  - id: w.haoting
+    use: say
+    role: content
+    kind: word
+    hanzi: 好听
+    pinyin: hǎotīng
+    meaning: {es: 'bonito (de oír), que suena bien', en: pleasant to hear}
+    source: {origin: gaps, batch: 022-2026-12-11-valorar-aceptar-y-matices, file: 'propuesta del agente: HSK 1 por frecuencia
+        (vida diaria)', date: '2026-12-11'}
+    comments:
+      - {by: agent, date: '2026-12-11', kind: linguistic, private: false, text: 'Como 好吃 y 好看: 好 delante del verbo, «bueno de
+          oír». 你的名字很好听 «tu nombre suena muy bonito».'}
+      - {by: agent, date: '2026-12-11', kind: mnemonic, private: false, aim: meaning, text: 'Bueno 好 de escuchar 听: una canción
+          que suena bien.'}
+  - id: w.sanbu
+    use: say
+    role: content
+    kind: word
+    hanzi: 散步
+    pinyin: sànbù
+    meaning: {es: 'pasear, dar un paseo', en: to take a walk}
+    source: {origin: attic, batch: 008-2026-10-08-pedir-ayuda-lugares-y-finales, file: review-007-2026-10-07-fechas-ordinales-y-clasificadores.md,
+      date: '2026-10-08', rescued: 022-2026-12-11-valorar-aceptar-y-matices}
+    comments:
+      - {by: agent, date: '2026-12-11', kind: note, private: false, text: '走走 zǒuzou, «andar un poco», es 走 repetido: 你想跟我一起走走吗？
+          «¿damos una vuelta?».'}
+      - {by: agent, date: '2026-12-11', kind: usage, private: false, text: 'Es verbo y objeto, 散 + 步 «paso»: se dice 去散步 «ir
+          a pasear», y después de cenar, 晚饭以后散步.'}
+      - {by: agent, date: '2026-12-11', kind: mnemonic, aim: meaning, private: false, text: 'Soltar 散 los pasos 步, sin rumbo:
+          un paseo. Sàn y bù caen los dos, paso a paso.'}

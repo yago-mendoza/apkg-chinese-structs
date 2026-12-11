@@ -61,6 +61,8 @@
 - ✅🃏 老地方 lǎo dìfang [lɑʊ˧˩˧ ti˥˩ fɑŋ] · el sitio de siempre · _expresión_ · Palabra a palabra: 老 «viejo, de siempre» + 地方 «sitio»: el sitio de siempre. El mismo 老 de 老朋友 «amigo de toda la vida». · Al quedar basta con decirlo: 老地方？ «¿en el sitio de siempre?», o 老地方见！ «¡nos vemos donde siempre!». · 老 «viejo» + 地方 «sitio»: el sitio viejo, el de siempre, como un viejo amigo.
 - ✅🃏 厕所 cèsuǒ [tsʰɤ˥˩ swɔ˧˩˧] · baño, retrete (el directo, el de la calle) · _sustantivo_ · 厕所 es la palabra directa, la de los carteles de la calle (公厕); para preguntar, 洗手间 suena más educado. · Bajo el tejadillo 厂, un cuartito con su puerta 所: el sitio al que vas solo.
 - ✅🃏 卫生间 wèishēngjiān [weɪ˥˩ ʂɤŋ˥ tɕjɛn˥] · baño, aseo (el neutro: casas, hoteles, oficinas) · _sustantivo_ · Es lo que se lee en casas, hoteles y oficinas; 洗手间, en restaurantes y centros comerciales. · 卫生 «higiene» + 间 «sala»: la sala de la higiene.
+- ✅🃏 车站 chēzhàn [ʈʂʰɤ˥ ʈʂan˥˩] · estación de autobús o de tren · _sustantivo_ · Sirve para la de autobús y la de tren. La del metro, 地铁站; la de tren, más exacta, 火车站. · Donde el vehículo 车 se queda de pie 站: la parada.
+- ✅🃏 打车 dǎchē [ta˧˩˧ ʈʂʰɤ˥] · coger un taxi · _verbo_ · Hoy 打车 es pedir un coche, también por una aplicación: 我们打车去吧 «vamos en taxi». · Aquí 打 no es «golpear»: es el «hacer» de muchas palabras, como 打电话 «llamar por teléfono». · Le das un toque 打 al coche 车 para que pare: ¡taxi!
 
 ## Aquí, allí, ¿dónde?
 
@@ -169,3 +171,5 @@ Tres formas de decir «baño», de más fina a más directa.
 - ✅🃏 我买机票了。 · wǒ mǎi jīpiào le · Ya he comprado el billete de avión.
 - ✅🃏 我想去别的地方。 · wǒ xiǎng qù biéde dìfang · Quiero ir a otro sitio.
 - ✅🃏 你去过哪些国家？ · nǐ qù guo nǎxiē guójiā · ¿Qué países has visitado?
+- ✅🃏 车站在哪里？ · chēzhàn zài nǎlǐ · ¿Dónde está la estación?
+- ✅🃏 我们打车去吧。 · wǒmen dǎchē qù ba · Vamos en taxi.

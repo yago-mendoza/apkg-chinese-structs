@@ -952,3 +952,88 @@ exercises:
     prompt: {text: '¿Cómo suena este hanzi? Escribe la sílaba con su tono.', hanzi: 游}
     answer: {typed: you2, hanzi: 游, pinyin: yóu, meaning: 'Sale en 游泳 yóuyǒng «nadar», 旅游 lǚyóu «hacer turismo, viajar».'}
     comments: []
+  - id: x.contrast.ti
+    added: 2026-12-11
+    lang: es
+    type: contrast
+    group: g.ti-tang
+    targets: [w.ti]
+    skills: [reading, discrimination]
+    prompt: {text: '¿Cuál es tī, «dar una patada; jugar (al fútbol)»?'}
+    answer: {hanzi: 踢, pinyin: tī, meaning: dar una patada; jugar (al fútbol)}
+    comments: []
+  - id: x.produce.wo-zui-xihuan-de-shi-youyong
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.wo-zui-xihuan-de-shi-youyong
+    targets: [s.wo-zui-xihuan-de-shi-youyong]
+    context: [w.wo, w.zui, w.xihuan, w.de, w.shi, w.youyong]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Lo que más me gusta es nadar.»'}
+    answer: {meaning: Lo que más me gusta es nadar.}
+    comments: []
+  - id: x.dictation.sanbu
+    added: 2026-12-11
+    lang: es
+    type: listen
+    targets: [w.sanbu]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: san4 bu4, hanzi: 散步, pinyin: sànbù, meaning: 'pasear, dar un paseo'}
+    comments: []
+  - id: x.produce.sanbu
+    added: 2026-12-11
+    lang: es
+    type: produce
+    targets: [w.sanbu]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «pasear, dar un paseo»? Escribe el pinyin.'}
+    answer: {typed: san4 bu4, hanzi: 散步, pinyin: sànbù, meaning: 'pasear, dar un paseo'}
+    comments: []
+  - id: x.read.sanbu
+    added: 2026-12-11
+    lang: es
+    type: read
+    targets: [w.sanbu]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 散步}
+    answer: {hanzi: 散步, pinyin: sànbù, meaning: 'pasear, dar un paseo'}
+    comments: []
+  - id: x.charsound.bu
+    added: 2026-12-11
+    lang: es
+    type: charsound
+    targets: [w.paobu, w.sanbu]
+    skills: [reading, pinyin, tones]
+    prompt: {text: '¿Cómo suena este hanzi? Escribe la sílaba con su tono.', hanzi: 步}
+    answer: {typed: bu4, hanzi: 步, pinyin: bù, meaning: 'Sale en 跑步 pǎobù «correr (hacer deporte)», 散步 sànbù «pasear, dar un
+        paseo».'}
+    comments: []
+  - id: x.dictation.haoting
+    added: 2026-12-11
+    lang: es
+    type: listen
+    targets: [w.haoting]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: hao3 ting1, hanzi: 好听, pinyin: hǎotīng, meaning: 'bonito (de oír), que suena bien'}
+    comments: []
+  - id: x.produce.haoting
+    added: 2026-12-11
+    lang: es
+    type: produce
+    targets: [w.haoting]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «bonito (de oír), que suena bien»? Escribe el pinyin.'}
+    answer: {typed: hao3 ting1, hanzi: 好听, pinyin: hǎotīng, meaning: 'bonito (de oír), que suena bien'}
+    comments: []
+  - id: x.read.haoting
+    added: 2026-12-11
+    lang: es
+    type: read
+    targets: [w.haoting]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 好听}
+    answer: {hanzi: 好听, pinyin: hǎotīng, meaning: 'bonito (de oír), que suena bien'}
+    comments: []

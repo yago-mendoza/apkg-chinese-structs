@@ -2192,3 +2192,154 @@ exercises:
     prompt: {text: 'Dilo en chino, en voz alta: «¿Qué países has visitado?»'}
     answer: {meaning: '¿Qué países has visitado?'}
     comments: []
+  - id: x.produce.zhebian-zou
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.zhebian-zou
+    targets: [s.zhebian-zou]
+    context: [w.zhebian, w.zou]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «¡Por aquí!»'}
+    answer: {meaning: ¡Por aquí!}
+    comments: []
+  - id: x.produce.zai-zhebian-ni-gen-wo-zou-ba
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.zai-zhebian-ni-gen-wo-zou-ba
+    targets: [s.zai-zhebian-ni-gen-wo-zou-ba]
+    context: [w.zai.at, w.zhebian, w.ni, w.gen, w.wo, w.zou, w.ba.particle]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Está por aquí, ven conmigo.»'}
+    answer: {meaning: 'Está por aquí, ven conmigo.'}
+    comments: []
+  - id: x.produce.wo-zai-zheli-xiache
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.wo-zai-zheli-xiache
+    targets: [s.wo-zai-zheli-xiache]
+    context: [w.wo, w.zai.at, w.zheli, w.xiache]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Me bajo aquí.»'}
+    answer: {meaning: Me bajo aquí.}
+    comments: []
+  - id: x.produce.kuai-shangche
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.kuai-shangche
+    targets: [s.kuai-shangche]
+    context: [w.kuai.fast, w.shangche]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «¡Sube, rápido!»'}
+    answer: {meaning: '¡Sube, rápido!'}
+    comments: []
+  - id: x.produce.huanying-laidao-zhongguo
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.huanying-laidao-zhongguo
+    targets: [s.huanying-laidao-zhongguo]
+    context: [w.huanying, w.laidao, w.zhongguo]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «¡Bienvenido a China!»'}
+    answer: {meaning: ¡Bienvenido a China!}
+    comments: []
+  - id: x.dictation.chezhan
+    added: 2026-12-11
+    lang: es
+    type: listen
+    targets: [w.chezhan]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: che1 zhan4, hanzi: 车站, pinyin: chēzhàn, meaning: 'estación de autobús o de tren'}
+    comments: []
+  - id: x.produce.chezhan
+    added: 2026-12-11
+    lang: es
+    type: produce
+    targets: [w.chezhan]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «estación de autobús o de tren»? Escribe el pinyin.'}
+    answer: {typed: che1 zhan4, hanzi: 车站, pinyin: chēzhàn, meaning: 'estación de autobús o de tren'}
+    comments: []
+  - id: x.read.chezhan
+    added: 2026-12-11
+    lang: es
+    type: read
+    targets: [w.chezhan]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 车站}
+    answer: {hanzi: 车站, pinyin: chēzhàn, meaning: 'estación de autobús o de tren'}
+    comments: []
+  - id: x.tones.chezhan
+    added: 2026-12-11
+    lang: es
+    type: tones
+    targets: [w.chezhan]
+    skills: [tones, pinyin]
+    refs: []
+    prompt: {text: 'Escucha y escribe el tono de cada sílaba (1–4, 5 = neutro).', audio: true}
+    answer: {typed: '14', hanzi: 车站, pinyin: chēzhàn, meaning: 'estación de autobús o de tren'}
+    comments: []
+  - id: x.dictation.dache
+    added: 2026-12-11
+    lang: es
+    type: listen
+    targets: [w.dache]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: da3 che1, hanzi: 打车, pinyin: dǎchē, meaning: coger un taxi}
+    comments: []
+  - id: x.produce.dache
+    added: 2026-12-11
+    lang: es
+    type: produce
+    targets: [w.dache]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «coger un taxi»? Escribe el pinyin.'}
+    answer: {typed: da3 che1, hanzi: 打车, pinyin: dǎchē, meaning: coger un taxi}
+    comments: []
+  - id: x.read.dache
+    added: 2026-12-11
+    lang: es
+    type: read
+    targets: [w.dache]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 打车}
+    answer: {hanzi: 打车, pinyin: dǎchē, meaning: coger un taxi}
+    comments: []
+  - id: x.tones.dache
+    added: 2026-12-11
+    lang: es
+    type: tones
+    targets: [w.dache]
+    skills: [tones, pinyin]
+    refs: []
+    prompt: {text: 'Escucha y escribe el tono de cada sílaba (1–4, 5 = neutro).', audio: true}
+    answer: {typed: '31', hanzi: 打车, pinyin: dǎchē, meaning: coger un taxi}
+    comments: []
+  - id: x.produce.chezhan-zai-nali
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.chezhan-zai-nali
+    targets: [s.chezhan-zai-nali]
+    context: [w.chezhan, w.zai.at, w.nali]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «¿Dónde está la estación?»'}
+    answer: {meaning: '¿Dónde está la estación?'}
+    comments: []
+  - id: x.produce.women-dache-qu-ba
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.women-dache-qu-ba
+    targets: [s.women-dache-qu-ba]
+    context: [w.women, w.dache, w.qu, w.ba.particle]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Vamos en taxi.»'}
+    answer: {meaning: Vamos en taxi.}
+    comments: []

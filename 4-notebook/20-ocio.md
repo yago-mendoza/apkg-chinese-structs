@@ -24,11 +24,13 @@
 - ✅🃏 玩 wán [wan˧˥] · jugar; divertirse, salir por ahí · _verbo_ · No solo jugar: 我们出去玩吧 «salgamos a divertirnos», 去北京玩 «ir a Pekín de viaje», 好玩 «divertido». Y 玩手机 «estar con el móvil». · 王 a la izquierda es 玉 «jade», no «rey»: alguien jugando con piezas de jade. 元 yuán a la derecha da un sonido que ya no se parece. · Alguien juega con una pieza de jade 王 entre los dedos; 元 yuán le da el sonido. wán sube, como el ánimo al salir a divertirse.
 - ✅🃏 踢 tī [tʰi˥] · dar una patada; jugar (al fútbol) · _verbo_ · Al fútbol se «da patadas»: 踢足球. Al baloncesto o al tenis se «golpea con la mano»: 打篮球, 打网球. El chino no tiene un «jugar» único para los deportes. · 足 «pie» a la izquierda: con el pie. Por eso 踢足球 y no 打足球.
 - ✅🃏 健身房 jiànshēnfáng [tɕjɛn˥˩ ʂən˥ fɑŋ˧˥] · gimnasio · _sustantivo_ · 健身 «hacer ejercicio» + 房 «sala, cuarto»: el gimnasio. 我去健身房 «voy al gimnasio». · 健 «sano» + 身 «cuerpo» + 房 «sala»: la sala para tener el cuerpo sano.
-- ✅🃏 视频 shìpín [ʂɨ˥˩ pʰin˧˥] · vídeo; videollamada · _sustantivo_ · 打视频电话 o, más corto, 打视频: hacer una videollamada. Con 给 + persona delante: 她给妈妈打视频 «hace una videollamada a su madre». · 视 «mirar» + 频 «frecuencia»: lo que miras por las ondas. Shì y pín: cae y sube, como la imagen que se corta y vuelve.
+- ✅🃏 视频 shìpín [ʂɨ˥˩ pʰin˧˥] · vídeo; videollamada · _sustantivo_ · 打视频电话 o, más corto, 打视频: hacer una videollamada. Con 给 + persona delante: 她给妈妈打视频 «hace una videollamada a su madre». · 视 «mirar» + 频 «frecuencia»: lo que miras por las ondas. Shì y pín: cae y sube, como la imagen que se corta y vuelve. · En 频 veo un tipo y, detrás, como un cuadro de cosas: una secuencia que se repite siempre, tocando los cables. Los cables me dan la idea de frecuencia.
 - ✅🃏 运动 yùndòng [yn˥˩ tʊŋ˥˩] · deporte; hacer ejercicio · _verbo_ · Sirve de nombre y de verbo: 你喜欢什么运动？ «¿qué deporte te gusta?», 我每天运动 «hago ejercicio cada día». · 运 «mover, transportar» + 动 «moverse»: todo el cuerpo en marcha. Yùn y dòng caen los dos, como dos zancadas. · 运 lleva 云 (yún) «nube», que le da el sonido: yùn, solo cambia el tono.
 - ✅🃏 骑 qí [tɕʰi˧˥] · montar (a caballo, en bici) · _verbo_ · Para lo que se monta a horcajadas: 骑马 «montar a caballo», 骑自行车 «ir en bici». En coche no: 坐车, 开车. · Un caballo 马 (mǎ) a la izquierda: subirse encima. Qí sube, como quien monta de un salto. · 奇 (qí), a la derecha, da el sonido: igual en 骑 qí; en 椅 (yǐ) de 椅子 se quedó en «i».
 - ✅🃏 旅游 lǚyóu [ly˧˩˧ joʊ˧˥] · hacer turismo, viajar · _verbo_ · 旅游 es viajar por placer, de turismo; 旅行 es viajar en general. · 旅 «viaje» + 游 «nadar, pasear»: ir de viaje a pasear. Lǚ baja y sube, yóu sube: dos olas.
 - ✅🃏 好玩 hǎowán [xɑʊ˧˩˧ wan˧˥] · divertido · _adjetivo_ · Como 好吃 y 好喝: 好 + verbo, «bueno de…». 好玩 es «bueno para jugar»: divertido. · Bueno 好 para jugar 玩: divertido. Hǎo baja y sube, wán sube contenta.
+- ✅🃏 好听 hǎotīng [xɑʊ˧˩˧ tʰiŋ˥] · bonito (de oír), que suena bien · _adjetivo_ · Como 好吃 y 好看: 好 delante del verbo, «bueno de oír». 你的名字很好听 «tu nombre suena muy bonito». · Bueno 好 de escuchar 听: una canción que suena bien.
+- ✅🃏 散步 sànbù [san˥˩ pu˥˩] · pasear, dar un paseo · _verbo_ · 走走 zǒuzou, «andar un poco», es 走 repetido: 你想跟我一起走走吗？ «¿damos una vuelta?». · Es verbo y objeto, 散 + 步 «paso»: se dice 去散步 «ir a pasear», y después de cenar, 晚饭以后散步. · Soltar 散 los pasos 步, sin rumbo: un paseo. Sàn y bù caen los dos, paso a paso.
 
 ## 玩 wán y 完 wán
 
@@ -43,6 +45,13 @@ Las mismas sílabas con los tonos al revés: yǒuyòng «útil», yóuyǒng «na
 
 - 有用 yǒuyòng · baja y luego cae: 很有用
 - 游泳 yóuyǒng · sube y luego baja: 去游泳
+
+## 踢 y 汤: la misma mitad derecha
+
+A la derecha se parecen mucho; la mitad izquierda dice cuál es.
+
+- 踢 tī · a la izquierda, el pie 足
+- 汤 tāng · a la izquierda, el agua 氵
 
 ## Frases
 
@@ -65,3 +74,4 @@ Las mismas sílabas con los tonos al revés: yǒuyòng «útil», yóuyǒng «na
 - ✅🃏 你喜欢旅游吗？ · nǐ xǐhuan lǚyóu ma · ¿Te gusta viajar?
 - ✅🃏 好玩吗？ · hǎowán ma · ¿Fue divertido?
 - ✅🃏 我可能去游泳。 · wǒ kěnéng qù yóuyǒng · Puede que vaya a nadar.
+- ✅🃏 我最喜欢的是游泳。 · wǒ zuì xǐhuan de shì yóuyǒng · Lo que más me gusta es nadar.

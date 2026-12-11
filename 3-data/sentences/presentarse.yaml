@@ -239,7 +239,7 @@ sentences:
     translation: {es: Ya hemos llegado todos., en: Everyone is here.}
     source: {origin: inbox, batch: 002-2026-09-29-clima-apellidos-y-caracteres, file: mixto_29_y_hoy la de hace 2 dias.md, date: '2026-09-27'}
   - id: s.ta-de-mingzi-shi-shenme
-    use: hear
+    use: say
     kind: formula
     segments:
       - {text: 他, ref: w.ta.he, pinyin: tā}
@@ -770,7 +770,7 @@ sentences:
     translation: {es: 'David es estadounidense y es estudiante.', en: 'David is American; he''s a student.'}
     source: {origin: class, batch: 011-2026-10-16-clase-primero-edad-y-opiniones, file: 'audio de los deberes 2026-09-22', date: '2026-09-22'}
   - id: s.ta-shi-na-guo-ren
-    use: hear
+    use: say
     kind: formula
     segments:
       - {text: 她, ref: w.ta.she, pinyin: 'tā'}
@@ -1219,7 +1219,7 @@ sentences:
     translation: {es: 'Papá, mamá, os presento: es mi compañero de clase.', en: 'Dad, mum, let me introduce you: this is my classmate.'}
     source: {origin: class, batch: 013-2026-10-23-pagar-opinar-y-contrastes, file: 'diapositivas 2026-10-23', date: '2026-10-23'}
   - id: s.o-ni-shu-shenme
-    use: hear
+    use: say
     kind: formula
     segments:
       - {text: 哦, ref: w.o.interj, pinyin: 'ò'}
@@ -1743,3 +1743,20 @@ sentences:
       - {text: ？}
     translation: {es: '¿Te gustaría vivir en China más adelante?', en: 'Would you like to live in China later on?'}
     source: {origin: class, batch: 021-2026-12-04-quedar-series-y-paneles, file: 'wa-2026-12-03-1520.md (curso transcrito)', date: '2026-12-03'}
+  - id: s.ni-shi-shuo-ni-jia-haishi-wo-jia
+    use: say
+    kind: example
+    useful: true
+    useful_reason: se dice tal cual al quedar en casa de alguien
+    segments:
+      - {text: 你, ref: w.ni, pinyin: nǐ}
+      - {text: 是, ref: w.shi, pinyin: shì}
+      - {text: 说, ref: w.shuo, pinyin: shuō}
+      - {text: 你, ref: w.ni, pinyin: nǐ}
+      - {text: 家, ref: w.jia, pinyin: jiā}
+      - {text: 还是, ref: w.haishi, pinyin: háishi}
+      - {text: 我, ref: w.wo, pinyin: wǒ}
+      - {text: 家, ref: w.jia, pinyin: jiā}
+      - {text: ？}
+    translation: {es: '¿Quieres decir tu casa o la mía?', en: 'Do you mean your place or mine?'}
+    source: {origin: inbox, batch: 022-2026-12-11-valorar-aceptar-y-matices, file: wa-2026-12-10-0029.md, date: '2026-12-10'}

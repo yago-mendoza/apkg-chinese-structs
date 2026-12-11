@@ -48,14 +48,14 @@
 - ✅🃏 一切 yíqiè [i˧˥ tɕʰjɛ˥˩] · todo (en general, la situación) · _pronombre_ · Todo lo que pasa, en general: 一切都很好 «todo va bien». Para las cosas de un grupo concreto basta 都: 都对了 «todas están bien». · Uno 一 + cortar 切: cortado de una sola pieza, todo entero.
 - ✅🃏 一样 yíyàng [i˧˥ jɑŋ˥˩] · igual, lo mismo · _partícula_ · Palabra a palabra: 一 «uno» + 样 «forma»: «de una misma forma». 我们一样大 «tenemos la misma edad». · Una 一 sola forma 样: igual, lo mismo.
 - ✅🃏 重要 zhòngyào [ʈʂʊŋ˥˩ jɑʊ˥˩] · importante · _adjetivo_ · Palabra a palabra: 重 «pesado» + 要 «necesario»: lo que pesa. 这个很重要 «esto es muy importante». · Pesado 重 + necesario 要: lo que pesa en una decisión. Dos tonos que caen con peso.
-- ✅🃏 不错 búcuò [pu˧˥ tsʰwɔ˥˩] · nada mal, bastante bien · _adjetivo_ · Palabra a palabra: 不 «no» + 错 «equivocado»: «nada mal», que en chino es un elogio de verdad. 我觉得不错 «me parece bien». · No 不 equivocado 错: «nada mal», que en chino ya es un elogio.
+- ✅🃏 不错 búcuò [pu˧˥ tsʰwɔ˥˩] · nada mal, bastante bien · _adjetivo_ · Palabra a palabra: 不 «no» + 错 «equivocado»: «nada mal», que en chino es un elogio de verdad. 我觉得不错 «me parece bien». · No 不 equivocado 错: «nada mal», que en chino ya es un elogio. · 不错了 «ya está bastante bien»: para quitar hierro cuando alguien se exige demasiado. 都不错 «todos están bastante bien».
 - ✅🃏 有点 yǒudiǎn [joʊ˧˩˧ tjɛn˧˩˧] · un poco (algo negativo) · _adverbio_ · Va delante del adjetivo y casi siempre es una queja: 有点贵 «es un poco caro», 有点冷 «hace un poco de frío». Con 一点 detrás se compara: 贵一点 «un poco más caro». · Tener 有 un punto 点 de algo que no gusta: un poco caro, un poco frío.
 - ✅🃏 小 xiǎo [ɕjɑʊ˧˩˧] · pequeño · _adjetivo_ · Un gancho con una gotita a cada lado: pequeño. La voz se hunde, xiǎo, como quien se encoge. · Lo contrario es 大. 这个杯子太小了 «este vaso es demasiado pequeño».
 - ✅🃏 新 xīn [ɕin˥] · nuevo · _adjetivo_ · Un hacha 斤 que acaba de cortar el árbol: madera nueva, xīn, alta y limpia. · Delante del nombre va sin 的: 我的新电脑 «mi ordenador nuevo».
 - ✅🃏 老 lǎo [lɑʊ˧˩˧] · viejo, mayor · _adjetivo_ · Para cosas, sin problema: 这个电脑很老了. Para personas suena brusco: mejor 年纪大了 «ya es mayor». · Alguien encorvado con su bastón: viejo. La voz se dobla con él, lǎo.
 - ✅🃏 远 yuǎn [ɥœn˧˩˧] · lejos · _adjetivo_ · Lo contrario es 近 jìn «cerca»: 你家远吗？ «¿está lejos tu casa?» —不远，很近 «no, está cerca». · Un camino 辶 que lleva al principio 元 de todo: muy lejos. La voz se hunde en la distancia, yuǎn.
 - ✅🃏 坏 huài [xwaɪ˥˩] · malo; estropeado, roto · _adjetivo_ · Con 了, que algo se ha estropeado: 我的手机坏了 «se me ha roto el móvil». · Tierra 土 que no 不 sirve: mala. La voz cae, huài, como algo que se rompe.
-- ✅🃏 一定 yídìng [i˧˥ tiŋ˥˩] · seguro, sin falta · _adverbio_ · Delante del verbo: 我一定来 «vengo seguro». 你一定要来！ «¡tienes que venir sin falta!». · Bajo un techo 宀, todo está fijo en su sitio: 一定, «seguro, sin falta». · 不一定 «no necesariamente, depende»: la respuesta prudente. 他一定很累 «seguro que está cansado». · 💡 我一定来 es «vengo seguro». Para «me encargo yo»: 我来 + verbo (我来付钱 «pago yo») o, más tranquilizador, 我会处理的 «descuida, me encargo».
+- ✅🃏 一定 yídìng [i˧˥ tiŋ˥˩] · seguro, sin falta · _adverbio_ · Delante del verbo: 我一定来 «vengo seguro». 你一定要来！ «¡tienes que venir sin falta!». · Bajo un techo 宀, todo está fijo en su sitio: 一定, «seguro, sin falta». · 不一定 «no necesariamente, depende»: la respuesta prudente. 他一定很累 «seguro que está cansado». · 💡 我一定来 es «vengo seguro». Para «me encargo yo»: 我来 + verbo (我来付钱 «pago yo») o, más tranquilizador, 我会处理的 «descuida, me encargo». · 不一定 duda de la certeza: 他不一定来 «no es seguro que venga». 可能不 apuesta por el no, 他可能不来 «puede que no venga»; 不可能 lo descarta, 他不可能来 «es imposible».
 - ✅🃏 笑 xiào [ɕjɑʊ˥˩] · reír, sonreír · _verbo_ · Bajo el bambú ⺮, alguien 夭 doblado de risa: xiào, la carcajada que cae. · 笑 es reír y también sonreír. 小 xiǎo «pequeño» suena casi igual: los separa el tono.
 - ✅🃏 更 gèng [kɤŋ˥˩] · más (todavía) · _adverbio_ · 更 + adjetivo o verbo: «aún más». 更多 «más cantidad»: 我想学习更多知识 «quiero aprender más cosas». · Es 更 + 多, igual que 更好 es 更 + 好: 更贵 «más caro», 更多的人 «más gente». · Gèng cae de golpe: un escalón más. 更好 «aún mejor».
 - ✅🃏 有的 yǒude [joʊ˧˩˧ tɤ] · algunos, unos (… otros) · _pronombre_ · Casi siempre de dos en dos: 有的人喜欢茶，有的人喜欢咖啡 «a unos les gusta el té y a otros el café». · Los que tienen 有 algo 的: algunos sí y otros no.
@@ -183,6 +183,14 @@ El grado sube con una palabra delante del adjetivo, sin cambiarlo.
 - 更 gèng · 更 delante: 更好, frente a otro
 - 最 zuì · 最 delante: 最好, frente a todos
 
+## 笑, 等 y 笔: el bambú ⺮ arriba
+
+Los tres llevan arriba el bambú ⺮; lo que los separa es lo de debajo.
+
+- 笑 xiào · abajo, alguien doblado 夭
+- 等 děng · abajo, el templo 寺
+- 笔 bǐ · abajo, el pelo 毛 de la punta
+
 ## Frases
 
 - ✅🃏 他很高。 · tā hěn gāo · Él es alto.
@@ -294,3 +302,11 @@ El grado sube con una palabra delante del adjetivo, sin cambiarlo.
 - ✅🃏 我最近真的很忙。 · wǒ zuìjìn zhēnde hěn máng · Últimamente estoy muy ocupado, de verdad.
 - ✅🃏 你真忙！ · nǐ zhēn máng · ¡Qué ocupado estás!
 - ✅🃏 跟大家一样。 · gēn dàjiā yíyàng · Como todo el mundo.
+- ✅🃏 你的中文说得挺好的！ · nǐ de Zhōngwén shuō de tǐng hǎo de · ¡Hablas chino bastante bien!
+- ✅🃏 挺好的。 · tǐng hǎo de · Está bastante bien.
+- ✅🃏 不太行。 · bú tài xíng · No va muy bien.
+- ✅🃏 还好吧。 · hái hǎo ba · Bueno… no está mal.
+- ✅🃏 还好没事。 · hái hǎo méi shì · Menos mal que no ha pasado nada.
+- ✅🃏 他不一定来，所以你不用等他。 · tā bù yídìng lái suǒyǐ nǐ búyòng děng tā · Puede que no venga, así que no hace falta que lo esperes.
+- ✅🃏 他会来的。 · tā huì lái de · Vendrá, ya verás.
+- ✅🃏 你的名字很好听！ · nǐ de míngzi hěn hǎotīng · ¡Tu nombre suena muy bonito!

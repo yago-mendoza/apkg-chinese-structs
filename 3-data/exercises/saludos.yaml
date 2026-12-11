@@ -2658,3 +2658,106 @@ exercises:
     prompt: {text: 'Dilo en chino, en voz alta: «¿A ti también te gusta el té?»'}
     answer: {meaning: '¿A ti también te gusta el té?'}
     comments: []
+  - id: x.produce.xiawuhao
+    added: 2026-12-11
+    lang: es
+    type: produce
+    targets: [e.xiawuhao]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «buenas tardes»? Escribe el pinyin.'}
+    answer: {typed: xia4 wu3 hao3, hanzi: 下午好, pinyin: xiàwǔ hǎo, meaning: buenas tardes}
+    comments: []
+  - id: x.produce.chuqu-a
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.chuqu-a
+    targets: [s.chuqu-a]
+    context: [w.chuqu, w.a.particle]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «¿Sales?»'}
+    answer: {meaning: '¿Sales?'}
+    comments: []
+  - id: x.produce.ni-hai-zai-ma
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.ni-hai-zai-ma
+    targets: [s.ni-hai-zai-ma]
+    context: [w.ni, w.hai.still, w.zai.at, w.ma]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «¿Sigues ahí?»'}
+    answer: {meaning: '¿Sigues ahí?'}
+    comments: []
+  - id: x.produce.yiqie-dou-hen-hao
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.yiqie-dou-hen-hao
+    targets: [s.yiqie-dou-hen-hao]
+    context: [w.yiqie, w.dou, w.hen, w.hao]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Todo va bien.»'}
+    answer: {meaning: Todo va bien.}
+    comments: []
+  - id: x.produce.nimen-chifan-le-ma
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.nimen-chifan-le-ma
+    targets: [s.nimen-chifan-le-ma]
+    context: [w.nimen, w.chifan, w.le, w.ma]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «¿Ya habéis comido?»'}
+    answer: {meaning: '¿Ya habéis comido?'}
+    comments: []
+  - id: x.produce.wang-ayi-hao
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.wang-ayi-hao
+    targets: [s.wang-ayi-hao]
+    context: [w.wang.surname, w.ayi, w.hao]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «¡Hola, señora Wang!»'}
+    answer: {meaning: '¡Hola, señora Wang!'}
+    comments: []
+  - id: x.produce.ninhao
+    added: '2026-12-11'
+    lang: es
+    type: produce
+    targets: [e.ninhao]
+    skills: [production, pinyin]
+    prompt: {text: 'Saludas con respeto a una persona mayor: «hola». Escribe el pinyin.'}
+    answer: {typed: nin2 hao3, hanzi: 您好, pinyin: nín hǎo, meaning: hola (con respeto)}
+    comments: []
+  - id: x.produce.nimenhao
+    added: '2026-12-11'
+    lang: es
+    type: produce
+    targets: [e.nimenhao]
+    skills: [production, pinyin]
+    prompt: {text: 'Saludas a un grupo: «hola a todos». Escribe el pinyin.'}
+    answer: {typed: ni3 men5 hao3, hanzi: 你们好, pinyin: nǐmen hǎo, meaning: hola (a varios)}
+    comments: []
+  - id: x.produce.laoshihao
+    added: '2026-12-11'
+    lang: es
+    type: produce
+    targets: [e.laoshihao]
+    skills: [production, pinyin]
+    prompt: {text: Llegas a clase y saludas a la profesora. Escribe el pinyin.}
+    answer: {typed: lao3 shi1 hao3, hanzi: 老师好, pinyin: lǎoshī hǎo, meaning: '¡hola, profesora!'}
+    comments: []
+  - id: x.situation.xiexie-hai-dei-xue-ne
+    accept_pinyin_mismatch: '谢谢 lleva la segunda sílaba átona y 得 se lee děi, «tener que»'
+    added: '2026-12-11'
+    lang: es
+    type: speak
+    sentence: s.xiexie-hai-dei-xue-ne
+    targets: [w.hai.still, w.dei]
+    skills: [production, speaking]
+    prompt: {text: Situación. Te elogian el chino. Da las gracias con modestia., said: 你的中文说得挺好的！, said_es: ¡Hablas chino bastante
+        bien!}
+    answer: {hanzi: 谢谢，还得学呢。, pinyin: xièxie hái děi xué ne, meaning: Gracias; aún me queda mucho por aprender.}
+    comments: []

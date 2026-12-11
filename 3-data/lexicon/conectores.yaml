@@ -94,6 +94,7 @@ entries:
       - {by: agent, kind: linguistic, private: false, date: '2026-10-11', text: 'Propone (我们走吧 «vámonos»), suaviza una orden (你坐吧 «siéntate, anda») o supone (你累了吧？ «estarás cansado, ¿no?»).'}
       - {by: yago, aim: shape, kind: mnemonic, private: false, date: '2026-10-19', text_en: "A mouth 口 next to half a door 巴: \"come on, let's go\", while pushing it open to leave.", text: 'Una boca 口 junto a media puerta 巴: «venga, vámonos», mientras la empuja para salir.', original: 'Y luego al lao boca y media puerta del oeste (el ba) sabes? Esta mnemotecnia es buenisima.'}
       - {by: agent, date: '2026-10-31', kind: tip, private: false, text: '吧 propone o suaviza: 走吧 «vamos», 好吧 «vale». 呢 devuelve la pregunta: 你呢？ «¿y tú?». Al aceptar un plan, 好啊; 走吧 es «vámonos ya».'}
+      - {by: agent, date: '2026-12-11', kind: usage, private: false, text: '吧 también cede: 好吧 y 行吧 «bueno, vale», 都行吧 «me vale cualquiera». Y rebaja una valoración: 还好吧 «bueno… no está mal».'}
   - id: g.ba-ba
     kind: group
     basis: soundalike
@@ -397,3 +398,38 @@ entries:
     comments:
     - {by: agent, date: '2026-12-04', kind: linguistic, private: false, text: 'Palabra a palabra: 还有 «además hay» + 呢, que devuelve la pregunta: «¿y qué más?». La profesora la usa para que sigas hablando.'}
     - {by: agent, date: '2026-12-04', kind: mnemonic, private: false, text: '还有 «hay más» y 呢 que tira del hilo: la profesora te pide un poco más.', aim: meaning}
+  - id: e.xingba
+    use: say
+    role: content
+    kind: expression
+    hanzi: 行吧
+    pinyin: xíng ba
+    meaning: {es: 'bueno, vale (aceptando sin ganas)', en: 'fine, OK then (reluctantly)'}
+    level: 1
+    level_reason: 行 y 吧 son HSK 1; respuesta corriente al hablar, como 好吧.
+    source: {origin: inbox, batch: 022-2026-12-11-valorar-aceptar-y-matices, file: wa-2026-12-09-0245.md, date: '2026-12-09'}
+    comments:
+      - {by: agent, date: '2026-12-11', kind: linguistic, private: false, text: 'Palabra a palabra: 行 «vale» + 吧, que aquí cede:
+          «bueno, vale». Aceptas, pero sin muchas ganas.'}
+      - {by: agent, date: '2026-12-11', kind: tip, private: false, text: 'Primero lo que comparten: 好吧 y 行吧 dicen «bueno, vale»
+          a regañadientes, y casi siempre se cambian. El matiz: 好吧 da la conformidad; 行吧 dice que eso te sirve. Si una amiga
+          cancela hoy y propone mañana: 行吧，明天见.'}
+      - {by: agent, date: '2026-12-11', kind: mnemonic, private: false, aim: meaning, text: 'Un pulgar arriba, 行, pero con un
+          suspiro al final, 吧: «bueno… vale».'}
+  - id: e.xingle
+    use: hear
+    role: content
+    kind: expression
+    hanzi: 行了
+    pinyin: xíng le
+    meaning: {es: 'vale, ya está; basta', en: 'OK, that''ll do; that''s enough'}
+    level: 1
+    level_reason: 行 y 了 son HSK 1; se oye mucho al hablar.
+    source: {origin: inbox, batch: 022-2026-12-11-valorar-aceptar-y-matices, file: wa-2026-12-09-0245.md, date: '2026-12-09'}
+    comments:
+      - {by: agent, date: '2026-12-11', kind: linguistic, private: false, text: 'Palabra a palabra: 行 «vale» + 了, que marca
+          el cambio: «ya vale, ya está». Da algo por terminado.'}
+      - {by: agent, date: '2026-12-11', kind: usage, private: false, text: 'Dicho con prisa, y sobre todo doblado, 行了行了, corta:
+          «vale, vale, basta ya». 行了，别说了 «vale ya, no sigas».'}
+      - {by: agent, date: '2026-12-11', kind: mnemonic, private: false, aim: meaning, text: 'El pulgar arriba, 行, y el 了 que
+          cierra la puerta: ya está, no hace falta más.'}

@@ -2015,3 +2015,154 @@ exercises:
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: Me gustan los fideos porque son prácticos.}
     comments: []
+  - id: x.contrast.tang
+    added: 2026-12-11
+    lang: es
+    type: contrast
+    group: g.ti-tang
+    targets: [w.tang]
+    skills: [reading, discrimination]
+    prompt: {text: '¿Cuál es tāng, «sopa»?'}
+    answer: {hanzi: 汤, pinyin: tāng, meaning: sopa}
+    comments: []
+  - id: x.dictation.zaofan
+    added: 2026-12-11
+    lang: es
+    type: listen
+    targets: [w.zaofan]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: zao3 fan4, hanzi: 早饭, pinyin: zǎofàn, meaning: desayuno}
+    comments: []
+  - id: x.produce.zaofan
+    added: 2026-12-11
+    lang: es
+    type: produce
+    targets: [w.zaofan]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «desayuno»? Escribe el pinyin.'}
+    answer: {typed: zao3 fan4, hanzi: 早饭, pinyin: zǎofàn, meaning: desayuno}
+    comments: []
+  - id: x.read.zaofan
+    added: 2026-12-11
+    lang: es
+    type: read
+    targets: [w.zaofan]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 早饭}
+    answer: {hanzi: 早饭, pinyin: zǎofàn, meaning: desayuno}
+    comments: []
+  - id: x.dictation.wufan
+    added: 2026-12-11
+    lang: es
+    type: listen
+    targets: [w.wufan]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: wu3 fan4, hanzi: 午饭, pinyin: wǔfàn, meaning: comida (al mediodía)}
+    comments: []
+  - id: x.produce.wufan
+    added: 2026-12-11
+    lang: es
+    type: produce
+    targets: [w.wufan]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «comida (al mediodía)»? Escribe el pinyin.'}
+    answer: {typed: wu3 fan4, hanzi: 午饭, pinyin: wǔfàn, meaning: comida (al mediodía)}
+    comments: []
+  - id: x.read.wufan
+    added: 2026-12-11
+    lang: es
+    type: read
+    targets: [w.wufan]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 午饭}
+    answer: {hanzi: 午饭, pinyin: wǔfàn, meaning: comida (al mediodía)}
+    comments: []
+  - id: x.dictation.wanfan
+    added: 2026-12-11
+    lang: es
+    type: listen
+    targets: [w.wanfan]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: wan3 fan4, hanzi: 晚饭, pinyin: wǎnfàn, meaning: cena}
+    comments: []
+  - id: x.produce.wanfan
+    added: 2026-12-11
+    lang: es
+    type: produce
+    targets: [w.wanfan]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «cena»? Escribe el pinyin.'}
+    answer: {typed: wan3 fan4, hanzi: 晚饭, pinyin: wǎnfàn, meaning: cena}
+    comments: []
+  - id: x.read.wanfan
+    added: 2026-12-11
+    lang: es
+    type: read
+    targets: [w.wanfan]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 晚饭}
+    answer: {hanzi: 晚饭, pinyin: wǎnfàn, meaning: cena}
+    comments: []
+  - id: x.dictation.mianbao
+    added: 2026-12-11
+    lang: es
+    type: listen
+    targets: [w.mianbao]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: mian4 bao1, hanzi: 面包, pinyin: miànbāo, meaning: pan}
+    comments: []
+  - id: x.produce.mianbao
+    added: 2026-12-11
+    lang: es
+    type: produce
+    targets: [w.mianbao]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «pan»? Escribe el pinyin.'}
+    answer: {typed: mian4 bao1, hanzi: 面包, pinyin: miànbāo, meaning: pan}
+    comments: []
+  - id: x.read.mianbao
+    added: 2026-12-11
+    lang: es
+    type: read
+    targets: [w.mianbao]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 面包}
+    answer: {hanzi: 面包, pinyin: miànbāo, meaning: pan}
+    comments: []
+  - id: x.produce.wo-zaofan-chi-mianbao
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.wo-zaofan-chi-mianbao
+    targets: [s.wo-zaofan-chi-mianbao]
+    context: [w.wo, w.zaofan, w.chi, w.mianbao]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Para desayunar, como pan.»'}
+    answer: {meaning: 'Para desayunar, como pan.'}
+    comments: []
+  - id: x.produce.women-yiqi-chi-wufan-ba
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.women-yiqi-chi-wufan-ba
+    targets: [s.women-yiqi-chi-wufan-ba]
+    context: [w.women, w.yiqi, w.chi, w.wufan, w.ba.particle]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «¡Comamos juntos!»'}
+    answer: {meaning: ¡Comamos juntos!}
+    comments: []
+  - id: x.produce.ni-wanfan-chi-shenme
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.ni-wanfan-chi-shenme
+    targets: [s.ni-wanfan-chi-shenme]
+    context: [w.ni, w.wanfan, w.chi, w.shenme]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «¿Qué cenas?»'}
+    answer: {meaning: '¿Qué cenas?'}
+    comments: []
