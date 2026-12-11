@@ -976,10 +976,14 @@ class Batch009(unittest.TestCase):
         self.assertNotIn('class="vs-hz">帮助</b>', notes)                # 帮助 es de un nivel superior a 帮
 
     def test_back_goes_from_most_to_least_important(self):
-        notes = self.fields("x.read.dui")["notes"]
+        with mock.patch.object(anki, "back_by_kind", lambda: False):      # el reverso de antes (`back-by-card-kind`)
+            notes = self.fields("x.read.dui")["notes"]
         self.assertLess(notes.index("note--example"), notes.index("note--chars"))
         self.assertLess(notes.index("note--example"), notes.index("vs-row"))
         self.assertIn('class="ch-py">duì</span>', notes)                 # cada carácter, con su sílaba
+        notes = self.fields("x.read.dui")["notes"]                        # con el interruptor: la ficha, tras el ejemplo
+        self.assertLess(notes.index("note--example"), notes.index("note--ficha"))
+        self.assertLess(notes.index("note--ficha"), notes.index("vs-row"))
 
     def test_a_sense_can_fix_its_level(self):
         levels = anki.hsk_levels()
@@ -1066,39 +1070,25 @@ class Batch011(unittest.TestCase):
         cls.xby = {x["id"]: x for x in cls.exercises}
 
     def test_class_comes_first_whatever_the_level(self):
-        order = anki.new_card_order(self.entries, self.sentences, self.exercises)
-        cai = min(order[x["id"]] for x in self.exercises if x.get("targets", [None])[0] == "w.cai.guess")   # HSK 5, de clase
-        # 做, HSK 1 y no de clase (antes 给, que desde el 2026-12-04 sale en el anverso de 约 / 给, de clase, y por eso
-        # se adelanta: lo que una tarjeta de clase enseña escrito va antes).
-        zuo = min(order[x["id"]] for x in self.exercises if x.get("targets", [None])[0] == "w.zuo.do")
-        self.assertLess(cai, zuo)
-        dates = [anki.class_date(x, self.eby, self.sby) for x in sorted(self.exercises, key=lambda x: order[x["id"]])]
-        seen = [d for d in dates if d]
-        # El bloque de clase va delante, entero; dentro solo se cuela lo que una tarjeta de clase enseña escrito y
-        # aún no había salido (el contexto antes que la tarjeta, lote 013).
-        cards = sorted(self.exercises, key=lambda x: order[x["id"]])
-        pw = anki.prompt_words_finder(self.entries)
-        shown = {c for x in cards if anki.class_date(x, self.eby, self.sby) for c in anki.shown_context(x, pw)}
-        last = max(i for i, d in enumerate(dates) if d)
-        block = cards[:last + 1]
-        intruders = [x for x in block if not anki.class_date(x, self.eby, self.sby)]
-        self.assertTrue(all(set(x.get("targets", [])) & shown for x in intruders), [x["id"] for x in intruders][:5])
-        self.assertEqual([d for d in dates[:len(block)] if d], seen)
-        firsts = {}
-        for i, d in enumerate(seen):
-            firsts.setdefault(d, i)
-        # Dos colas (lote 012): el grueso de las clases recientes sale de la más nueva hacia atrás (por la mediana:
-        # una tarjeta suelta puede adelantarse al mezclar por tipo), y la más antigua sale enseguida, porque la cola
-        # atrasada avanza siempre.
+        # Desde «lo cotidiano primero» (2026-12-11) lo de clase tiene su parte de las posiciones (`order-class-share`,
+        # casi la mitad), sea del nivel que sea: 猜 (HSK 5, de clase) sale antes que lo de su nivel que no es de clase,
+        # aunque ya no antes que todo lo básico.
         import statistics
-        pos = {}
-        for i, d in enumerate(seen):
-            pos.setdefault(d, []).append(i)
-        recent = sorted(pos, reverse=True)
-        self.assertIn(recent[0], seen[:3])                         # la clase más nueva, de las primeras
-        medians = [statistics.median(pos[d]) for d in recent[:3]]
-        self.assertEqual(medians, sorted(medians))
-        self.assertLess(firsts[min(firsts)], 10)
+        order = anki.new_card_order(self.entries, self.sentences, self.exercises)
+        first = lambda x: (x.get("targets") or [None])[0]
+        cai = min(order[x["id"]] for x in self.exercises if first(x) == "w.cai.guess")
+        score = anki.order_scores(self.entries, self.sentences, self.exercises)
+        mine = max(score[x["id"]] for x in self.exercises if first(x) == "w.cai.guess")
+        alike = [order[x["id"]] for x in self.exercises if not anki.class_date(x, self.eby, self.sby)
+                 and abs(score[x["id"]] - mine) < 0.05]                 # lo igual de útil que no es de clase
+        self.assertLess(cai, statistics.median(alike))
+        cards = sorted(self.exercises, key=lambda x: order[x["id"]])
+        head = [bool(anki.class_date(x, self.eby, self.sby)) for x in cards[:300]]
+        self.assertAlmostEqual(sum(head) / len(head), anki.class_share(), delta=0.12)   # casi la mitad
+        # Y la clase más reciente, de las primeras.
+        newest = max(d for d in (anki.class_date(x, self.eby, self.sby) for x in self.exercises) if d)
+        self.assertLess(min(order[x["id"]] for x in self.exercises
+                            if anki.class_date(x, self.eby, self.sby) == newest), 50)
 
     def test_a_listening_card_is_a_challenge_not_a_formula(self):
         self.assertFalse(anki.listen_challenge(self.sby["s.haode-xiexie"], self.eby))      # 好的，谢谢！
@@ -1126,7 +1116,7 @@ class MetFirst(unittest.TestCase):
         word = lambda i, hz, lv, **kw: {"id": i, "kind": "word", "hanzi": hz, "level": lv, "use": "say", **kw}
         self.entries = [word("w.a", "甲甲", 1), word("w.seen", "乙乙", 2), word("w.ctx", "丙丙", 2),
                         word("w.plain", "丁丁", 1), word("w.other", "戊戊", 1),
-                        word("w.class", "己己", 5, source={"origin": "class", "date": "2026-12-01"})]
+                        word("w.class", "己己", 1, source={"origin": "class", "date": "2026-12-01"})]
         self.sentences = [{"id": "s.one", "use": "hear", "segments": [{"text": "甲甲", "ref": "w.a"},
                                                                       {"text": "乙乙", "ref": "w.seen"}]},
                           {"id": "s.far", "use": "hear", "segments": [{"text": "戊戊", "ref": "w.other"}]}]
@@ -1162,15 +1152,18 @@ class MetFirst(unittest.TestCase):
         met = anki.met_items(self.entries, self.sentences, self.exercises, {"x.read.a"})
         after = self.order(met)
         self.assertEqual(after["x.read.class"], 0)                          # lo de clase sigue abriendo la cola
-        for x in ("x.read.seen", "x.read.ctx", "x.listen.one"):
-            self.assertLess(after[x], after["x.read.plain"], x)
-            self.assertLess(after[x], after["x.listen.a"], x)               # lo que ya tiene estudiado no se adelanta
+        # Desde «lo cotidiano primero» (2026-12-11) no hay bloque de clase delante: lo ya visto toma su parte de la
+        # cola entera y se adelanta respecto de su puntuación, sin pasar necesariamente delante de todo lo demás.
+        seen = ("x.read.seen", "x.read.ctx", "x.listen.one")
+        for x in seen:
+            self.assertLessEqual(after[x], before[x], x)
+        self.assertLess(sum(after[x] for x in seen), sum(before[x] for x in seen))
         # Sin el interruptor, como antes.
         with mock.patch.object(anki, "MET_FIRST_ORDER", False):
             self.assertEqual(self.order(met), before)
 
     def test_met_share_leaves_class_in_front(self):
-        # Muchas de clase y muchas ya vistas: en la parte delantera, de cada 10, unas 3 de lo ya visto.
+        # Muchas de clase y muchas ya vistas: lo de clase, su parte; lo ya visto, lo demás.
         entries = [dict(e) for e in self.entries]
         exercises = []
         for n in range(20):
@@ -1183,7 +1176,9 @@ class MetFirst(unittest.TestCase):
         order = anki.new_card_order(entries, self.sentences, exercises, met=met)
         first = sorted(order, key=order.get)[:20]
         share = sum(x.startswith("x.read.m") for x in first) / len(first)
-        self.assertAlmostEqual(share, anki.MET_SHARE, delta=0.1)
+        # Lo ya visto toma `MET_SHARE` de lo que no es de clase; aquí no hay nada más fuera de clase: toda esa parte.
+        self.assertAlmostEqual(share, 1 - anki.class_share(), delta=0.1)
+        self.assertTrue(any(x.startswith("x.read.c") for x in first[:3]))
 
 
 class ToneColors(unittest.TestCase):
@@ -1362,11 +1357,12 @@ class MineInGreen(unittest.TestCase):
 
 
 class ClassQueues(unittest.TestCase):
-    """Lote 012: lo de clase sale por dos colas, la reciente y la atrasada, 7 de cada 10 de la reciente."""
+    """Dos colas que se reparten las posiciones (lote 012, lo de clase reciente y atrasado; desde el 2026-12-11, solo lo
+    ya visto frente a lo demás, `met-first-order`): aquí, 7 de cada 10 de la primera."""
 
     def test_neighbouring_classes_stay_close_and_old_ones_advance(self):
         days = [[f"d{d}.{i}" for i in range(100)] for d in range(6)]          # d0 la más antigua, d5 la más nueva
-        out = anki.class_queues(list(reversed(days)), days)
+        out = anki.class_queues(list(reversed(days)), days, share=0.7)
         self.assertEqual(sorted(out), sorted(x for d in days for x in d))     # todas, una sola vez
         pos = {x: n for n, x in enumerate(out)}
         first = lambda d: min(pos[x] for x in days[d])
@@ -1572,7 +1568,10 @@ class Lot014(unittest.TestCase):
     def test_back_panels_order_and_look(self):
         ex = {"id": "x.read.ma", "type": "read", "targets": ["w.ma"], "prompt": {"hanzi": "妈"},
               "answer": {"hanzi": "妈", "pinyin": "mā", "meaning": "mamá"}}
-        notes = anki.card_fields(ex, self.eby, self.sby, {}, set())["notes"]
+        notes = anki.card_fields(ex, self.eby, self.sby, {}, set())["notes"]   # con `back-by-card-kind`: su ficha
+        self.assertGreater(notes.index("note--confusable"), notes.index("note--ficha"))
+        with mock.patch.object(anki, "back_by_kind", lambda: False):          # el reverso de antes
+            notes = anki.card_fields(ex, self.eby, self.sby, {}, set())["notes"]
         self.assertNotIn("Mismo sonido", notes)
         self.assertIn("note--confusable", notes)                          # lo que se parece, al final
         self.assertGreater(notes.index("note--confusable"), max(notes.index("note--mnemonic"), 0))
@@ -1668,7 +1667,11 @@ class Lot015(unittest.TestCase):
     def test_tip_goes_first_under_the_line(self):
         ex = {"id": "x.read.sui", "type": "read", "targets": ["w.sui"], "prompt": {"text": "Lee", "hanzi": "岁"},
               "answer": {"hanzi": "岁", "pinyin": "suì", "meaning": "años"}}
-        notes = anki.card_fields(ex, self.eby, self.sby, {}, set())["notes"]
+        notes = anki.card_fields(ex, self.eby, self.sby, {}, set())["notes"]   # con `back-by-card-kind`: su ficha
+        self.assertLess(notes.index("note--ficha"), notes.index('class="pills'))
+        self.assertIn('note--tip', notes)
+        with mock.patch.object(anki, "back_by_kind", lambda: False):          # el reverso de antes
+            notes = anki.card_fields(ex, self.eby, self.sby, {}, set())["notes"]
         self.assertIn('note--tip', notes)
         self.assertIn("Para entender", notes)
         # Con `card-pills` (2026-12-05) la línea es la fila de pastillas: el ejemplo, encima; «Para entender», la primera.

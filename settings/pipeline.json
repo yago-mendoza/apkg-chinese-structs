@@ -1294,20 +1294,39 @@
   {
    "id": "min-help-panels",
    "group": "back",
-   "title": "Ningún reverso vacío",
-   "explain": "Toda tarjeta lleva al menos este número de paneles de ayuda bajo la línea.",
+   "title": "Paneles de ayuda: los de su clase de tarjeta",
+   "explain": "Ningún reverso se rellena con paneles prestados de otras palabras para llegar a un mínimo: cada clase de tarjeta lleva los suyos (`back-by-card-kind`). Con 0, no hay mínimo.",
    "type": "number",
-   "default": 2,
-   "value": 2,
+   "default": 0,
+   "value": 0,
    "unit": "paneles",
    "min": 0,
    "promptFragment": {
-    "*": "Toda tarjeta lleva al menos {value} paneles de ayuda bajo la línea; una frase sin propios muestra los de sus palabras más difíciles."
+    "*": "Mínimo de paneles de ayuda bajo la línea: {value}. Lo que lleva cada tarjeta lo fija su clase (`back-by-card-kind`): una frase no toma paneles de sus palabras."
    },
-   "enforcedBy": "parcial: `spread_mnemonics` (solo mnemotecnias de otras palabras, hasta `SPREAD_MAX`)",
-   "deterministic": false,
+   "enforcedBy": "`back_kind`, `BACK_KEEP` en `card_fields` (sin mínimo; `spread_mnemonics` solo con `back-by-card-kind` apagado)",
+   "deterministic": true,
    "step": "7",
-   "rule": "design «Tarjetas» (ningún reverso vacío)"
+   "rule": "design «Tarjetas» (ningún reverso vacío)",
+   "answer": "YAGO, 2026-12-11: «no custom panels» (docs/decisions.md)"
+  },
+  {
+   "id": "back-by-card-kind",
+   "group": "back",
+   "title": "El reverso según la clase de tarjeta",
+   "explain": "Tres clases, tres reversos. La de una lección (calco, matiz, construir, comprensión) lleva solo el enlace a su lección. La de una palabra lleva su ficha resumida: qué significa, qué significa cada carácter, su mnemotecnia y otra palabra corriente que comparte un carácter (视力 con 视, 力 y otra de 视). La de una frase no lleva mnemotecnias de sus palabras: como mucho, el enlace a su lección.",
+   "type": "toggle",
+   "default": true,
+   "value": true,
+   "promptFragment": {
+    "true": "El reverso depende de la clase de tarjeta, sin paneles a medida: la de una lección (calco, matiz, construir, comprensión) lleva bajo la respuesta solo el enlace a su lección; la de una palabra, su ficha (significado, el de cada carácter, su mnemotecnia y otra palabra corriente con uno de sus caracteres) más sus propias notas (En clase, Uso real, Para entender, No confundir, su familia); la de una frase (también un hueco), su propia explicación y, como mucho, el enlace a su lección, nunca mnemotecnias ni paneles de sus palabras. Lo que una frase necesita explicar va en la nota del ejercicio o en la lección.",
+    "false": "Cada tarjeta muestra todos los paneles que le tocan: la lección, las mnemotecnias propias y las de sus palabras o caracteres, los caracteres, la conexión y las notas."
+   },
+   "enforcedBy": "`back_kind`, `BACK_KEEP`, `word_ficha` en `card_fields`; pruebas `BackByCardKind` en tests/test_backs_and_order.py",
+   "deterministic": true,
+   "answer": "YAGO, 2026-12-11: «no custom panels» (docs/decisions.md)",
+   "step": "7",
+   "rule": "design «Tarjetas» (reverso por importancia)"
   },
   {
    "id": "no-line-diagrams",
@@ -1436,12 +1455,12 @@
    "id": "card-pills",
    "group": "back",
    "title": "Pastillas en el reverso",
-   "explain": "Bajo la respuesta se ve lo que hace falta siempre: el ejemplo, «Uso real», «En clase» y «Para decirlo». El resto va en pastillas con su color y su carácter (解 Para entender, 记 Para recordar, 字 Caracteres, 音 Cómo suena, 别 No confundir, 家 Su familia) que se abren en el sitio; la lección es una pastilla que enlaza a la web.",
+   "explain": "Bajo la respuesta se ve lo que hace falta siempre: el ejemplo, la ficha de la palabra, «Uso real», «En clase» y «Para decirlo». El resto va en pastillas con su color y su carácter (解 Para entender, 记 Para recordar, 字 Caracteres, 音 Cómo suena, 别 No confundir, 家 Su familia) que se abren en el sitio; la lección es una pastilla que enlaza a la web.",
    "type": "toggle",
    "default": true,
    "value": true,
    "promptFragment": {
-    "true": "El reverso enseña abierto el ejemplo, «Uso real», «En clase» y «Para decirlo»; los demás paneles se escriben igual y la tarjeta los muestra como pastillas que se abren en el sitio, con una pista corta en la etiqueta (el título de la lección, los hanzi de «No confundir», el nombre de la familia). Cada panel, de un solo tipo, para que caiga en su pastilla.",
+    "true": "El reverso enseña abierto el ejemplo, la ficha de la palabra, «Uso real», «En clase» y «Para decirlo»; los demás paneles se escriben igual y la tarjeta los muestra como pastillas que se abren en el sitio, con una pista corta en la etiqueta (el título de la lección, los hanzi de «No confundir», el nombre de la familia). Cada panel, de un solo tipo, para que caiga en su pastilla.",
     "false": "Todos los paneles abiertos, uno debajo de otro."
    },
    "enforcedBy": "`CARD_PILLS`, `PILLS`, `PILL_OF`, `pill_kind`, `pill_hint`, `pills_html`, `pill_row_in`, `notes_html`",
@@ -1740,12 +1759,12 @@
    "id": "lesson-panel",
    "group": "lessons",
    "title": "Panel «Lección» en el reverso",
-   "explain": "Una tarjeta que comparte algo con una lección lleva su título, su pregunta (o su idea, si la lección aún está en prosa) y el enlace a la lección entera en la web.",
+   "explain": "Una tarjeta de lección o de frase que comparte algo con una lección lleva su título, su pregunta (o su idea, si la lección aún está en prosa) y el enlace a la lección entera en la web; la de una palabra no (lleva su ficha, `back-by-card-kind`).",
    "type": "toggle",
    "default": true,
    "value": true,
    "promptFragment": {
-    "true": "El reverso de cada tarjeta lleva el panel «Lección» de la lección más concreta con la que comparte algo.",
+    "true": "El reverso de una tarjeta de lección o de frase lleva el enlace «Lección» a la lección más concreta con la que comparte algo; la de una palabra, no.",
     "false": "Sin panel de lección."
    },
    "enforcedBy": "`card_lesson` (sin `LESSON_PANEL_SKIP_UNITS`), `lesson_panel`, `card_fields` (`LESSON_URL`); prueba `Panels.test_sounds_unit_never_takes_the_panel`",
@@ -1828,16 +1847,16 @@
   {
    "id": "class-first-order",
    "group": "new-order",
-   "title": "Lo de clase primero, por dos colas",
-   "explain": "Lo de clase sale antes que todo (con lo ya visto a su lado, si está encendido), por dos colas: 7 de cada 10 de la clase más reciente hacia atrás, 3 de la más antigua hacia delante.",
+   "title": "Lo de clase, con más peso",
+   "explain": "Lo de clase tiene su propia parte de las nuevas (`order-class-share`, casi la mitad), sea del nivel que sea; dentro, por su puntuación, con lo de esta semana algo antes (`order-class-recency`) y lo muy raro de clase al final de lo suyo.",
    "type": "toggle",
    "default": true,
    "value": true,
    "promptFragment": {
-    "true": "Lo de clase sale primero, por dos colas (7 de cada 10 de la clase más reciente hacia atrás, 3 de la más antigua hacia delante).",
+    "true": "Lo de clase sale primero en general: suma el peso de clase (`order-weight-source`), algo menos cuanto más antigua la clase; lo muy raro de clase conserva solo una parte (`order-odd-class-keep`).",
     "false": "Lo de clase no tiene prioridad."
    },
-   "enforcedBy": "`class_queues`, `new_card_order`, `CLASS_RECENT_SHARE`; sin interruptor: siempre encendido",
+   "enforcedBy": "`class_share`, `class_queues`, `new_card_order`; sin interruptor propio: siempre encendido",
    "deterministic": true,
    "step": "10",
    "rule": "goal «Qué entra y qué sale primero»; design «Niveles»"
@@ -1846,13 +1865,13 @@
    "id": "met-first-order",
    "group": "new-order",
    "title": "Lo ya visto, junto a lo de clase",
-   "explain": "Lo que ya te salió en tarjetas que estudiaste (de objetivo, de contexto, de ejemplo o como palabra de una frase), sin haber estudiado aún una tarjeta suya, sale delante junto a lo de clase: 3 de cada 10 nuevas, nivel a nivel.",
+   "explain": "Lo que ya te salió en tarjetas que estudiaste (de objetivo, de contexto, de ejemplo o como palabra de una frase), sin haber estudiado aún una tarjeta suya, sale delante: 3 de cada 10 de las nuevas que no son de clase, en su orden por puntuación.",
    "type": "toggle",
    "default": true,
    "value": true,
    "promptFragment": {
-    "true": "Lo que ya salió en tarjetas estudiadas sin tener aún una tarjeta estudiada propia sale en la parte delantera junto a lo de clase (3 de cada 10 nuevas), nivel a nivel; lo calcula push con lo estudiado en Anki.",
-    "false": "Lo ya visto en tarjetas estudiadas no tiene prioridad: sale por su nivel."
+    "true": "Lo que ya salió en tarjetas estudiadas sin tener aún una tarjeta estudiada propia sale en su propia cola, 3 de cada 10 nuevas desde el principio, en su orden por puntuación (`everyday-first`); lo calcula push con lo estudiado en Anki.",
+    "false": "Lo ya visto en tarjetas estudiadas no tiene prioridad: sale por su puntuación."
    },
    "enforcedBy": "`studied_in`, `met_items`, `new_card_order`, `MET_FIRST_ORDER`, `MET_SHARE`",
    "deterministic": true,
@@ -1864,7 +1883,7 @@
    "id": "source-order",
    "group": "new-order",
    "title": "Qué sale antes: el orden de las fuentes",
-   "explain": "Arrastra para ordenar qué sale antes entre las nuevas. Es indicativo, no 100 % determinista: dentro de cada tramo manda el nivel, se mezclan las habilidades y una tarjeta nunca sale antes que lo que enseña.",
+   "explain": "Arrastra para ordenar el peso de cada fuente en el orden de las nuevas: la primera suma todo el peso de clase (`order-weight-source`), la segunda la mitad y la última nada. Es una señal entre otras (`everyday-first`): lo cotidiano y frecuente también pesa, se mezclan las habilidades y una tarjeta nunca sale antes que lo que enseña.",
    "type": "order",
    "default": [
     "class",
@@ -1894,13 +1913,226 @@
     }
    ],
    "promptFragment": {
-    "*": "Orden indicativo de las nuevas, por fuente: {items}. Cada tramo sale mezclado y, dentro, por nivel; no es estricto: lo que una tarjeta enseña sale antes que ella."
+    "*": "Peso de cada fuente en el orden de las nuevas, de más a menos: {items}. Es una señal entre otras (`everyday-first`); no es estricto: lo que una tarjeta enseña sale antes que ella."
    },
-   "enforcedBy": "`class_date` y `class_queues` (clase, delante); `SOURCE_ORDER`, `source_rank` en `new_card_order` (dentro de cada nivel, sus notas y reviews antes que lo que añade el agente: `gaps`, `attic`)",
+   "enforcedBy": "`SOURCE_ORDER`, `source_kind`, `item_source` en `order_scores` (`new_card_order`)",
    "deterministic": false,
    "answer": "respuestas a las 36 preguntas, 2026-11-30",
    "step": "10",
    "rule": "goal «Qué entra y qué sale primero»"
+  },
+  {
+   "id": "everyday-first",
+   "group": "new-order",
+   "title": "Lo cotidiano primero",
+   "explain": "Las nuevas salen por lo que te sirven: lo de la charla de todos los días (comer, dormir, la hora, la casa, moverse, la salud, presentarse; las funciones de conversación y lo básico que pediste, en settings/everyday.json), lo frecuente al hablar, lo básico del HSK 1 y 2 y lo que ya lees con hanzi que conoces. Lo de clase, casi la mitad de las posiciones; una palabra de clase muy rara («asuntos», «prima por parte de padre») sale al final de lo de clase, después de lo cotidiano y antes que otra igual de rara que no es de clase.",
+   "type": "toggle",
+   "default": true,
+   "value": true,
+   "promptFragment": {
+    "true": "Las nuevas salen por una puntuación que junta lo cotidiano (el tema y la función al hablar, settings/everyday.json), la frecuencia hablada (sources/wordfreq), el nivel del HSK, los hanzi que ya conoce y la fuente (lo de clase, más); lo muy raro de clase conserva solo parte de su peso de clase, así que sale tras lo cotidiano y antes que lo igual de raro que no es de clase. Al meter palabras, cuenta con que lo raro saldrá tarde; `check` avisa si algo raro sale antes que lo cotidiano de un nivel inferior.",
+    "false": "Las nuevas salen por la fuente y el nivel, sin mirar la frecuencia ni lo cotidiano."
+   },
+   "enforcedBy": "`order_scores`, `item_signals`, `item_score`, `class_share`, `new_card_order`; aviso en `check` (`everyday_order_warnings`)",
+   "deterministic": true,
+   "answer": "YAGO, 2026-12-11: «es encontrar el ajuste» (docs/decisions.md)",
+   "step": "10",
+   "rule": "goal «Qué entra y qué sale primero»; design «Anki»"
+  },
+  {
+   "id": "order-weight-everyday",
+   "group": "new-order",
+   "title": "Peso de lo cotidiano",
+   "explain": "Cuánto cuenta que algo sirva en la charla de todos los días: su tema (comer, dormir, la hora, la casa, moverse, la salud y presentarse, arriba), su función al hablar y lo que entró como lo básico (settings/everyday.json).",
+   "type": "number",
+   "default": 2.0,
+   "value": 2.0,
+   "unit": "peso",
+   "min": 0,
+   "promptFragment": {
+    "*": "En el orden de las nuevas, lo cotidiano pesa {value}."
+   },
+   "enforcedBy": "`order_weights`, `order_scores` en `new_card_order`",
+   "deterministic": true,
+   "answer": "YAGO, 2026-12-11: «es encontrar el ajuste» (docs/decisions.md)",
+   "step": "10",
+   "rule": "goal «Qué entra y qué sale primero»; design «Anki»"
+  },
+  {
+   "id": "order-weight-frequency",
+   "group": "new-order",
+   "title": "Peso de la frecuencia hablada",
+   "explain": "Cuánto cuenta lo frecuente que es la palabra al hablar (wordfreq); en una frase, su palabra más rara.",
+   "type": "number",
+   "default": 1.0,
+   "value": 1.0,
+   "unit": "peso",
+   "min": 0,
+   "promptFragment": {
+    "*": "En el orden de las nuevas, la frecuencia hablada pesa {value}."
+   },
+   "enforcedBy": "`order_weights`, `order_scores` en `new_card_order`",
+   "deterministic": true,
+   "answer": "YAGO, 2026-12-11: «es encontrar el ajuste» (docs/decisions.md)",
+   "step": "10",
+   "rule": "goal «Qué entra y qué sale primero»; design «Anki»"
+  },
+  {
+   "id": "order-weight-hsk",
+   "group": "new-order",
+   "title": "Peso del nivel del HSK",
+   "explain": "Cuánto cuenta que sea de un nivel básico del HSK (lo básico de cada nivel, en settings/everyday.json: el 1 y el 2, mucho más).",
+   "type": "number",
+   "default": 2.0,
+   "value": 2.0,
+   "unit": "peso",
+   "min": 0,
+   "promptFragment": {
+    "*": "En el orden de las nuevas, lo básico del HSK pesa {value}."
+   },
+   "enforcedBy": "`order_weights`, `order_scores` en `new_card_order`",
+   "deterministic": true,
+   "answer": "YAGO, 2026-12-11: «es encontrar el ajuste» (docs/decisions.md)",
+   "step": "10",
+   "rule": "goal «Qué entra y qué sale primero»; design «Anki»"
+  },
+  {
+   "id": "order-weight-hanzi",
+   "group": "new-order",
+   "title": "Peso de los hanzi que ya conoces",
+   "explain": "Cuánto cuenta que sus hanzi ya salgan en lo que has estudiado: lo que ya se lee entra barato.",
+   "type": "number",
+   "default": 0.5,
+   "value": 0.5,
+   "unit": "peso",
+   "min": 0,
+   "promptFragment": {
+    "*": "En el orden de las nuevas, los hanzi ya conocidos pesan {value}."
+   },
+   "enforcedBy": "`order_weights`, `order_scores` en `new_card_order`",
+   "deterministic": true,
+   "answer": "YAGO, 2026-12-11: «es encontrar el ajuste» (docs/decisions.md)",
+   "step": "10",
+   "rule": "goal «Qué entra y qué sale primero»; design «Anki»"
+  },
+  {
+   "id": "order-weight-source",
+   "group": "new-order",
+   "title": "Peso de la fuente",
+   "explain": "Cuánto se adelanta, a igual utilidad, lo de tus notas (la mitad, según `source-order`) sobre lo que añade el agente; lo de clase tiene además su propia parte de las posiciones (`order-class-share`).",
+   "type": "number",
+   "default": 0.05,
+   "value": 0.05,
+   "unit": "peso",
+   "min": 0,
+   "promptFragment": {
+    "*": "En el orden de las nuevas, a igual utilidad, tus notas suman la mitad de {value} y lo del agente, nada; lo de clase tiene su propia parte (`order-class-share`)."
+   },
+   "enforcedBy": "`order_weights`, `order_scores` en `new_card_order`",
+   "deterministic": true,
+   "answer": "YAGO, 2026-12-11: «es encontrar el ajuste» (docs/decisions.md)",
+   "step": "10",
+   "rule": "goal «Qué entra y qué sale primero»; design «Anki»"
+  },
+  {
+   "id": "order-class-share",
+   "group": "new-order",
+   "title": "Parte de lo de clase",
+   "explain": "La parte de las nuevas que es de clase mientras quede: en cada tramo, casi la mitad. Dentro, lo de clase va por su puntuación, así que lo muy raro de clase sale al final de lo suyo, después de lo cotidiano y antes que lo igual de raro que no es de clase.",
+   "type": "number",
+   "default": 0.45,
+   "value": 0.45,
+   "unit": "parte",
+   "min": 0,
+   "promptFragment": {
+    "*": "Lo de clase ocupa {value} de las posiciones de las nuevas mientras quede, en su orden por puntuación."
+   },
+   "enforcedBy": "`class_share`, `new_card_order` (`class_queues`)",
+   "deterministic": true,
+   "answer": "Ajuste del 2026-12-11: lo de clase, casi la mitad de las primeras 300 (docs/decisions.md)",
+   "step": "10",
+   "rule": "goal «Qué entra y qué sale primero»; design «Anki»",
+   "max": 1
+  },
+  {
+   "id": "order-odd-class-keep",
+   "group": "new-order",
+   "title": "Lo raro de clase conserva",
+   "explain": "La parte del peso de clase que conserva una palabra de clase muy rara: lo bastante para ir antes que otra igual de rara que no es de clase, no para adelantar a lo cotidiano.",
+   "type": "number",
+   "default": 0.25,
+   "value": 0.25,
+   "unit": "parte",
+   "min": 0,
+   "max": 1,
+   "promptFragment": {
+    "*": "Una palabra de clase muy rara conserva {value} de su peso de clase."
+   },
+   "enforcedBy": "`order_weights`, `order_scores` en `new_card_order`",
+   "deterministic": true,
+   "answer": "YAGO, 2026-12-11: «es encontrar el ajuste» (docs/decisions.md)",
+   "step": "10",
+   "rule": "goal «Qué entra y qué sale primero»; design «Anki»"
+  },
+  {
+   "id": "order-odd-below",
+   "group": "new-order",
+   "title": "Por debajo, raro",
+   "explain": "Lo común que es algo (lo cotidiano, la frecuencia y el nivel, de 0 a 1) por debajo de lo cual cuenta como raro.",
+   "type": "number",
+   "default": 0.5,
+   "value": 0.5,
+   "unit": "de 0 a 1",
+   "min": 0,
+   "max": 1,
+   "promptFragment": {
+    "*": "Por debajo de {value} de lo común, una palabra cuenta como rara."
+   },
+   "enforcedBy": "`order_weights`, `order_scores` en `new_card_order`",
+   "deterministic": true,
+   "answer": "YAGO, 2026-12-11: «es encontrar el ajuste» (docs/decisions.md)",
+   "step": "10",
+   "rule": "goal «Qué entra y qué sale primero»; design «Anki»"
+  },
+  {
+   "id": "order-common-above",
+   "group": "new-order",
+   "title": "Por encima, cotidiano",
+   "explain": "Lo común por encima de lo cual algo cuenta como cotidiano y lo de clase conserva todo su peso.",
+   "type": "number",
+   "default": 0.65,
+   "value": 0.65,
+   "unit": "de 0 a 1",
+   "min": 0,
+   "max": 1,
+   "promptFragment": {
+    "*": "Por encima de {value} de lo común, una palabra cuenta como cotidiana."
+   },
+   "enforcedBy": "`order_weights`, `order_scores` en `new_card_order`",
+   "deterministic": true,
+   "answer": "YAGO, 2026-12-11: «es encontrar el ajuste» (docs/decisions.md)",
+   "step": "10",
+   "rule": "goal «Qué entra y qué sale primero»; design «Anki»"
+  },
+  {
+   "id": "order-class-recency",
+   "group": "new-order",
+   "title": "Lo de clase antiguo, algo después",
+   "explain": "Cuánto peso de clase pierde lo de una clase antigua: nada lo de esta semana, esta cifra entera lo de hace dos meses o más, para que lo de esta semana no espere tras lo atrasado.",
+   "type": "number",
+   "default": 0.2,
+   "value": 0.2,
+   "unit": "peso",
+   "min": 0,
+   "max": 1,
+   "promptFragment": {
+    "*": "Lo de una clase de hace dos meses o más pierde {value} de su peso de clase; lo de esta semana, nada."
+   },
+   "enforcedBy": "`order_weights`, `order_scores` en `new_card_order`",
+   "deterministic": true,
+   "answer": "YAGO, 2026-12-11: «es encontrar el ajuste» (docs/decisions.md)",
+   "step": "10",
+   "rule": "goal «Qué entra y qué sale primero»; design «Anki»"
   },
   {
    "id": "linked-to-class",
@@ -1914,25 +2146,25 @@
     {
      "value": "recent-class",
      "label": "Sí, si la clase es reciente",
-     "effect": "De las dos últimas semanas, con ella; si no, por su nivel."
+     "effect": "De las dos últimas semanas, cuenta como de esa clase; si no, como tus notas."
     },
     {
      "value": "always",
      "label": "Siempre",
-     "effect": "Con su clase."
+     "effect": "Cuenta como de su clase."
     },
     {
      "value": "no",
      "label": "No",
-     "effect": "Por su nivel."
+     "effect": "Cuenta como tus notas."
     }
    ],
    "promptFragment": {
-    "recent-class": "Lo que el que aprende pregunta sobre una palabra de una clase de las dos últimas semanas sale con esa clase (`source.with_class`); si la clase es más antigua, va por su nivel.",
-    "always": "Lo que pregunta sobre una palabra de clase sale siempre con esa clase.",
-    "no": "Lo que pregunta sobre una palabra de clase va por su nivel."
+    "recent-class": "Lo que el que aprende pregunta sobre una palabra de una clase de las dos últimas semanas cuenta como de esa clase (`source.with_class`); si la clase es más antigua, va por su puntuación como sus notas.",
+    "always": "Lo que pregunta sobre una palabra de clase cuenta siempre como de esa clase.",
+    "no": "Lo que pregunta sobre una palabra de clase cuenta como sus notas."
    },
-   "enforcedBy": "source.with_class (class_queues); la elección, criterio",
+   "enforcedBy": "source.with_class (cuenta como clase en `source_kind`); la elección, criterio",
    "deterministic": false,
    "answer": "respuestas a las 36 preguntas, 2026-11-30",
    "step": "10",
