@@ -134,3 +134,4 @@ Suenan igual, dào: 到 «llegar» lleva 至 a la izquierda; 倒 «echar», una 
 - ✅ 你要别的吗？ · nǐ yào biéde ma · ¿Quieres otra cosa?
 - ✅🃏 下次我买单。 · xiàcì wǒ mǎidān · La próxima vez pago yo.
 - ✅🃏 请给我一杯水。 · qǐng gěi wǒ yì bēi shuǐ · Deme un vaso de agua, por favor.
+- ✅🃏 这个菜有猪肉的吗？ · zhè ge cài yǒu zhūròu de ma · ¿Este plato lo hay con cerdo?

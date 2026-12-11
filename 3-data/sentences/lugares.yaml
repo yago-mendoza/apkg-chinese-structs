@@ -160,7 +160,7 @@ sentences:
     translation: {es: El baño está por allí., en: The restroom is over there.}
     source: {origin: inbox, batch: 010-2026-10-11-construir-numeros-y-movimiento, file: review-009-2026-10-10-situaciones-huecos-y-contrastes.md, date: '2026-10-11'}
   - id: s.zhebian-zou
-    use: hear
+    use: say
     kind: formula
     segments:
       - {text: 这边, ref: w.zhebian, pinyin: zhèbiān}
@@ -169,7 +169,7 @@ sentences:
     translation: {es: ¡Por aquí!, en: This way!}
     source: {origin: inbox, batch: 010-2026-10-11-construir-numeros-y-movimiento, file: review-009-2026-10-10-situaciones-huecos-y-contrastes.md, date: '2026-10-11'}
   - id: s.zai-zhebian-ni-gen-wo-zou-ba
-    use: hear
+    use: say
     kind: formula
     segments:
       - {text: 在, ref: w.zai.at, pinyin: zài}
@@ -184,7 +184,7 @@ sentences:
     translation: {es: 'Está por aquí, ven conmigo.', en: 'It''s this way, come with me.'}
     source: {origin: inbox, batch: 010-2026-10-11-construir-numeros-y-movimiento, file: review-009-2026-10-10-situaciones-huecos-y-contrastes.md, date: '2026-10-11'}
   - id: s.wo-zai-zheli-xiache
-    use: hear
+    use: say
     kind: formula
     segments:
       - {text: 我, ref: w.wo, pinyin: wǒ}
@@ -309,7 +309,7 @@ sentences:
     translation: {es: '¿De dónde vienes?', en: 'Where do you come from?'}
     source: {origin: review, batch: 014-2026-10-26-duplicados-diagramas-y-recuadros, file: review-013-2026-10-23-pagar-opinar-y-contrastes.md, date: '2026-10-26'}
   - id: s.kuai-shangche
-    use: hear
+    use: say
     kind: formula
     segments:
       - {text: 快, ref: w.kuai.fast, pinyin: 'kuài'}
@@ -482,7 +482,7 @@ sentences:
     translation: {en: Tomorrow I'm flying to Beijing., es: Mañana vuelo a Pekín.}
     source: {origin: gaps, batch: 016-2026-11-06-improvisar-y-la-clase-del-6, file: 'propuesta del agente: HSK 1 por frecuencia', date: '2026-11-06'}
   - id: s.huanying-laidao-zhongguo
-    use: hear
+    use: say
     kind: formula
     segments:
       - {pinyin: huānyíng, ref: w.huanying, text: 欢迎}
@@ -692,3 +692,26 @@ sentences:
       - {text: ？}
     translation: {es: '¿Qué países has visitado?', en: 'Which countries have you been to?'}
     source: {origin: class, batch: 021-2026-12-04-quedar-series-y-paneles, file: wa-2026-12-03-1520.md (curso transcrito), date: '2026-12-03'}
+  - id: s.chezhan-zai-nali
+    use: say
+    kind: formula
+    segments:
+      - {text: 车站, ref: w.chezhan, pinyin: chēzhàn}
+      - {text: 在, ref: w.zai.at, pinyin: zài}
+      - {text: 哪里, ref: w.nali, pinyin: nǎlǐ}
+      - {text: ？}
+    translation: {es: '¿Dónde está la estación?', en: 'Where is the station?'}
+    source: {origin: gaps, batch: 022-2026-12-11-valorar-aceptar-y-matices, file: 'propuesta del agente: HSK 1 por frecuencia
+        (vida diaria)', date: '2026-12-11'}
+  - id: s.women-dache-qu-ba
+    use: say
+    kind: formula
+    segments:
+      - {text: 我们, ref: w.women, pinyin: wǒmen}
+      - {text: 打车, ref: w.dache, pinyin: dǎchē}
+      - {text: 去, ref: w.qu, pinyin: qù}
+      - {text: 吧, ref: w.ba.particle, pinyin: ba}
+      - {text: 。}
+    translation: {es: Vamos en taxi., en: Let's take a taxi.}
+    source: {origin: gaps, batch: 022-2026-12-11-valorar-aceptar-y-matices, file: 'propuesta del agente: HSK 1 por frecuencia
+        (vida diaria)', date: '2026-12-11'}

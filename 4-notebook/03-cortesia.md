@@ -13,7 +13,7 @@
 - ✅🃏 请坐 qǐng zuò [tɕʰiŋ˧˩˧ tswɔ˥˩] · siéntese, por favor · _expresión_ · Palabra a palabra: 请 «por favor» + 坐 «sentarse». · 坐 son dos personas 人 sentadas en el suelo 土: por favor 请, siéntese con nosotros.
 - ✅🃏 是的 shì de [ʂɨ˥˩ tɤ] · sí, eso es · _expresión_ · Palabra a palabra: 是 «ser» + 的: «así es». · 💡 是的 confirma que algo es así: si te preguntan «¿eres tú?» o «¿es tuyo?», 是的. 好的 acepta lo que te proponen o te piden: a «¿quedamos a las siete?», 好的. · Te preguntan «¿es así?» y contestas «es»: 是的. Shì cae firme, como un asentimiento con la cabeza.
 - ✅🃏 嗯 èn · mm, sí (asentimiento) · _interjección_ · Una boca 口 junto a un corazón 心 con alguien dentro: el «mm» de quien escucha sin decir nada; según el tono, sí, extrañeza o «me da igual». · Repetido, 嗯嗯 es el «ajá, ajá» de quien sigue la conversación; dicho seco, puede sonar a indiferencia.
-- ✅🃏 可以 kěyǐ [kʰɤ˧˩˧ i˧˩˧] · poder (está permitido); vale, sirve · _verbo_ · También sirve de «vale», como 好的. · 可 delante de un verbo lo vuelve «-able»: 可以 «se puede», 可爱 «mono, adorable», 可怕 kěpà «temible» [HSK 2]. · Pregunta y respuesta a la vez: 可以吗？ —可以。 «¿Se puede? —Sí». Según el contexto también valen 行 o 没问题. · Kěyǐ suena un poco a «can», «poder» en inglés. · 可以: 可 es un plato sobre una mesa que hay que retirar; 以, un camarero con una patilla larga y cara triste. El camarero ve el plato y pregunta: «¿Puedo retirarlo?». ¡Sí, puede! · 可 también parece el ojo de un sapo mágico que da cualidades a las cosas: 可爱, 可以.
+- ✅🃏 可以 kěyǐ [kʰɤ˧˩˧ i˧˩˧] · poder (está permitido); vale, sirve · _verbo_ · También sirve de «vale», como 好的. · 可 delante de un verbo lo vuelve «-able»: 可以 «se puede», 可爱 «mono, adorable», 可怕 kěpà «temible» [HSK 2]. · Pregunta y respuesta a la vez: 可以吗？ —可以。 «¿Se puede? —Sí». Según el contexto también valen 行 o 没问题. · Kěyǐ suena un poco a «can», «poder» en inglés. · 可以: 可 es un plato sobre una mesa que hay que retirar; 以, un camarero con una patilla larga y cara triste. El camarero ve el plato y pregunta: «¿Puedo retirarlo?». ¡Sí, puede! · 可 también parece el ojo de un sapo mágico que da cualidades a las cosas: 可爱, 可以. · Delante de un verbo, solo 可以: 我可以进去吗？ «¿puedo entrar?». Como respuesta corta se cambia por 行: 可以 / 行 «vale». Al hablar también elogia: 可以啊！ «¡nada mal!».
 - ✅🃏 不好意思 bù hǎoyìsi [pu˥˩ xɑʊ˧˩˧ i˥˩ sɯ] · perdona; qué vergüenza; me sabe mal · _expresión_ · Palabra a palabra: 不 «no» + 好意思 «tener cara para algo»: «no tengo cara», qué apuro. · Para una molestia pequeña: llegar tarde, pasar, interrumpir, pedir algo. Es muy cotidiano, también entre jóvenes, y no suena formal. · 不好意思 es «me da apuro»: «perdona» al molestar o pasar, y también «qué vergüenza». Más suave que 对不起, que es pedir perdón de verdad. · «No tengo buena cara para esto»: 不 + 好意思. Te pones colorado al molestar y lo dices con una sonrisa de apuro.
 - ✅🃏 对不起 duìbuqǐ [tweɪ˥˩ pu tɕʰi˧˩˧] · lo siento · _verbo_ · 对得起 es estar a la altura con alguien; 对不起, no estarlo: te he fallado, perdón. · 对不起 empieza por 对 «sí, correcto»: al pedir perdón juntas las manos, como quien afirma y reza. El que empieza por 不 «no», 不客气, es la mano que dice que no: «no hay de qué».
 - ✅🃏 没关系 méi guānxi [meɪ˧˥ kwan˥ ɕi] · no pasa nada · _expresión_ · La respuesta a 对不起 o a 不好意思: «no pasa nada». · Palabra a palabra: 没 «no hay» + 关系 [HSK 3] «relación»: no tiene que ver, no importa. Para quitar importancia a algo que ha pasado; para aceptar algo que te piden, 没问题. · Truco: «¡eso no tiene relación con nada importante!». · 关 «cerrar» y 系 «atar»: lo que está cerrado y atado a otra cosa tiene 关系, «relación». 关 sale solo en 关门 «cerrar la puerta».
@@ -44,9 +44,9 @@
 - ✅🃏 不用 búyòng [pu˧˥ jʊŋ˥˩] · no hace falta · _adverbio_ · 不用谢 «de nada» (no hace falta dar las gracias); 不用了 «no, gracias, no hace falta». · 不 «no» + 用 «usar»: no hay que usarlo, no hace falta.
 - ✅🃏 没什么 méi shénme [meɪ˧˥ ʂən˧˥ mɤ] · no es nada; no pasa nada · _expresión_ · Palabra a palabra: 没 «no hay» + 什么 «nada»: «no hay nada». Ante un 谢谢 o una pregunta preocupada. · 没 «no hay» + 什么 «qué»: no hay de qué, nada que agradecer ni que temer.
 - ✅🃏 同意 tóngyì [tʰʊŋ˧˥ i˥˩] · estar de acuerdo · _verbo_ · 我同意 «estoy de acuerdo», 我不同意 «no estoy de acuerdo», 你同意吗？ «¿estás de acuerdo?». Para contestar rápido también valen 对 y 好的. · 同 «mismo» + 意 «idea»: tenemos la misma idea, así que estamos de acuerdo.
-- ✅🃏 行 xíng [ɕiŋ˧˥] · vale, está bien; (algo) sirve · _verbo_ · 行！ «¡vale!», 行吗？ «¿te parece bien?», 都行 «cualquiera me vale», 不行 «no puede ser». · 行 dice que algo sirve; 可以, además, que hay permiso. Leído háng es otra palabra: 银行 [HSK 2] «banco». · 行 es un cruce de caminos, 彳 a un lado y 亍 al otro: si el camino sirve, 行, ¡adelante! Xíng sube, como un pulgar arriba. · 行 es «ir», y en español también algo «va»: 行 «va bien», 不行 «no va», 行吗？ «¿te va?».
+- ✅🃏 行 xíng [ɕiŋ˧˥] · vale, está bien; (algo) sirve · _verbo_ · 行！ «¡vale!», 行吗？ «¿te parece bien?», 都行 «cualquiera me vale», 不行 «no puede ser». · 行 dice que algo sirve; 可以, además, que hay permiso. Leído háng es otra palabra: 银行 [HSK 2] «banco». · 行 es un cruce de caminos, 彳 a un lado y 亍 al otro: si el camino sirve, 行, ¡adelante! Xíng sube, como un pulgar arriba. · 行 es «ir», y en español también algo «va»: 行 «va bien», 不行 «no va», 行吗？ «¿te va?». · 💡 Primero lo común: 行, 不错 y 还行 dicen que algo está bien. Luego el matiz: 行 lo aprueba, «vale, sirve»; 不错 lo elogia, «¡nada mal!»; 还行 lo aprueba sin entusiasmo. Si te enseñan un coche, 行 es el visto bueno y 不错, el elogio. · De una persona, 行 es «capaz»: 他很行 «es muy bueno en lo suyo», 你真行！ «¡qué crack!». 你真行 también se dice con ironía, cuando alguien la ha liado.
 - ✅🃏 是吗 shì ma [ʂɨ˥˩ ma] · ¿ah, sí? · _expresión_ · Para reaccionar a lo que te cuentan sin dudar de ello: 是吗？ «¿ah, sí?». 真的吗？ es más sorpresa: «¿de verdad?». · Palabra a palabra: 是 «ser, así es» + 吗, la pregunta: «¿es así?». · 是 «es así» + 吗: «¿es así?». Arqueas las cejas: ¿ah, sí?
-- ✅🃏 开玩笑 kāi wánxiào [kʰaɪ˥ wan˧˥ ɕjɑʊ˥˩] · bromear, gastar una broma · _verbo_ · 开玩笑的！ «¡es broma!», tras decir algo en serio que no lo era. 你开玩笑吧？ «¿estás de broma?». · 开 + 玩笑 «broma» es «gastar una broma», y se puede partir: 他开了个玩笑 «hizo una broma». Lo de cada día: 我开玩笑的！ «¡es broma!», 别开玩笑了！ «¡no bromees!». · 笑 es una cara bajo el bambú 竹 que se dobla de risa: abres 开 el juego 玩 y todos se ríen.
+- ✅🃏 开玩笑 kāi wánxiào [kʰaɪ˥ wan˧˥ ɕjɑʊ˥˩] · bromear, gastar una broma · _verbo_ · 开玩笑的！ «¡es broma!», tras decir algo en serio que no lo era. 你开玩笑吧？ «¿estás de broma?». · 开 + 玩笑 «broma» es «gastar una broma», y se puede partir: 他开了个玩笑 «hizo una broma». Lo de cada día: 我开玩笑的！ «¡es broma!», 别开玩笑了！ «¡no bromees!». · 笑 es una cara bajo el bambú 竹 que se dobla de risa: abres 开 el juego 玩 y todos se ríen. · 玩笑, «jugarrisa»: lo que se dice o se hace jugando 玩 para que alguien se ría 笑.
 - ✅🃏 放心 fàngxīn [fɑŋ˥˩ ɕin˥] · estar tranquilo, no preocuparse · _verbo_ · 放心吧 «tranquilo, no te preocupes»: 不辣，放心吧 «no pica, tranquilo». · 放 «soltar, dejar» + 心 «corazón»: dejar el corazón en paz. · 放 «soltar» + 心 «corazón»: suelta el corazón y déjalo tranquilo. No te preocupes.
 - ✅🃏 麻烦 máfan [ma˧˥ fan] · molestar (al pedir un favor); molestia · _adjetivo_ · 麻烦你 + lo que pides: 麻烦你帮我一下 «¿me echas una mano, por favor?». Al acabar, 麻烦你了 «perdona las molestias». 太麻烦了 «¡qué lío!». · 💡 Para llamar la atención, 不好意思; para preguntar algo, 请问; para pedir que te hagan algo, 麻烦你; si has hecho algo mal, 对不起. · 麻 son matas de cáñamo enredadas bajo un techo, y 烦 es fuego 火 en la cabeza 页: un lío que te calienta la cabeza.
 - ✅🃏 有道理 yǒu dàolǐ [joʊ˧˩˧ tɑʊ˥˩ li˧˩˧] · tiene sentido; tienes razón · _expresión_ · Palabra a palabra: 有 «tener» + 道理 «razón, lógica»: tiene lógica. 你说得有道理 «lo que dices tiene sentido». · 有 «tener» + 道理 «el camino de la razón»: lo que dices lleva a algún sitio. Asientes despacio: tiene sentido.
@@ -55,13 +55,14 @@
 - ✅🃏 太好了 tài hǎo le [tʰaɪ˥˩ xɑʊ˧˩˧ lɤ] · ¡qué bien!, ¡genial! · _expresión_ · Palabra a palabra: 太 «demasiado» + 好 «bien» + 了: «¡qué bien!». El patrón 太…了 marca el grado alto. · 太 «demasiado» + 好 «bien»: tan bien que se pasa. ¡Genial!
 - ✅🃏 我的天 wǒ de tiān [wɔ˧˩˧ tɤ tʰjɛn˥] · ¡madre mía!, ¡Dios mío! · _expresión_ · Palabra a palabra: 我的天 es «mi cielo», o sea «¡madre mía!». Reacción de sorpresa; también 我的天啊. · «¡Mi cielo!»: 我的 «mi» + 天 «cielo». Como nuestro «¡madre mía!».
 - ✅🃏 真的假的 zhēn de jiǎ de [ʈʂən˥ tɤ tɕja˧˩˧ tɤ] · ¿en serio?, ¿va en serio? · _expresión_ · Palabra a palabra: 真的 «de verdad» + 假的 «falso»: «¿verdad o mentira?», o sea «¿en serio?». Se suelta ante algo que sorprende. · «¿De verdad o de mentira?»: 真的 y 假的, las dos opciones a la vez, como 去不去.
-- ✅🃏 笑死我了 xiào sǐ wǒ le [ɕjɑʊ˥˩ sɯ˧˩˧ wɔ˧˩˧ lɤ] · ¡me muero de risa!, ¡me parto! · _expresión_ · Palabra a palabra: 笑 «reír» + 死 «morir» + 我了: «me mató de risa». 死 remata el grado, no es literal. · 笑 «reír» + 死 «morir»: me muero de risa, igual que en español.
-- ✅🃏 对吧 duì ba [tweɪ˥˩ pa] · ¿verdad?, ¿a que sí? (al final de la frase) · _expresión_ · Palabra a palabra: 对 «correcto» + 吧 «¿no?»: lo dices tú y esperas un sí. · 对吧 es el «¿verdad?» del final de la frase, cuando esperas un sí.
+- ✅🃏 笑死我了 xiào sǐ wǒ le [ɕjɑʊ˥˩ sɯ˧˩˧ wɔ˧˩˧ lɤ] · ¡me muero de risa!, ¡me parto! · _expresión_ · Palabra a palabra: 笑 «reír» + 死 «morir» + 我了: «me mató de risa». 死 remata el grado, no es literal. · 笑 «reír» + 死 «morir»: me muero de risa, igual que en español. · El molde sirve para más cosas: sensación + 死 + 我了 la lleva al extremo, como el «me muero de…» español. 累死我了 «estoy muerto de cansancio», 饿死我了 «me muero de hambre».
+- ✅🃏 对吧 duì ba [tweɪ˥˩ pa] · ¿verdad?, ¿a que sí? (al final de la frase) · _expresión_ · Palabra a palabra: 对 «correcto» + 吧 «¿no?»: lo dices tú y esperas un sí. · 对吧 es el «¿verdad?» del final de la frase, cuando esperas un sí. · 💡 Los dos preguntan por algo que acabas de oír. 对吧 busca que te den la razón: crees saberlo. 真的？ «¿en serio?» lo pone en duda: te sorprende. Compara 你是西班牙人，对吧？ «eres español, ¿verdad?» con 你是西班牙人？真的？ «¿eres español? ¿en serio?».
 - ✅🃏 对啊 duì a [tweɪ˥˩ a] · ¡claro!, ¡ya ves! (dando la razón con ganas) · _expresión_ · Palabra a palabra: 对 «correcto» + 啊, que pone las ganas: «¡que sí!». · 啊 abre la boca: es el «¡ya te digo!» con que das la razón.
 - ✅🃏 棒 bàng [pɑŋ˥˩] · ¡genial!, muy bueno (太棒了) · _adjetivo_ · 棒 es un palo firme: algo sólido, de fiar, ¡genial! Suena casi como 帮 «ayudar», pero cae. · Se oye sobre todo en 太棒了！ «¡genial!» y 你真棒 «¡eres genial!».
 - ✅🃏 喂 wèi [weɪ˥˩] · ¿diga?, ¡oye! (al teléfono, o para llamar a alguien) · _verbo_ · Al teléfono casi todos dicen wéi, subiendo, como una pregunta: 喂，你好！ Para llamar a alguien, wèi, cortante. · Una boca 口 que da de comer 畏: al teléfono, lo primero que sale de la boca. 喂 también es «dar de comer».
 - ✅🃏 哎呀 āiyā [aɪ˥ ja˥] · ¡ay!, ¡vaya! (sorpresa o fastidio) · _expresión_ · Dos bocas 口 que se quejan: āi alto, yā alto. ¡Ay, ay! · Palabra a palabra: 哎 «¡ay!» + 呀, la misma exclamación alargada; 呀 lleva 牙 (yá), que le da el sonido. · 哎呀 vale para casi todo lo que se suelta en voz alta: fastidio, 哎呀，我忘了！; quitar hierro, 哎呀，别担心！; queja, 哎呀，好贵啊！ «¡qué caro!».
-- ✅🃏 收到 shōudào [ʂoʊ˥ tɑʊ˥˩] · recibir (que algo te llegue) · _verbo_ · 收 «recoger» + 到 «llegar»: lo recoges y te llega. 到 detrás dice que se consiguió, como en 找到 «encontrar» y 看到 «ver». · 收到！ es el «recibido» de los mensajes: alto y plano, luego cae, como un visto.
+- ✅🃏 收到 shōudào [ʂoʊ˥ tɑʊ˥˩] · recibir (que algo te llegue) · _verbo_ · 收 «recoger» + 到 «llegar»: lo recoges y te llega. 到 detrás dice que se consiguió, como en 找到 «encontrar» y 看到 «ver». · 收到！ es el «recibido» de los mensajes: alto y plano, luego cae, como un visto. · 收到 vale para todo lo que te llega: un mensaje, un documento, unas instrucciones, una transferencia, un paquete. Para una explicación que has entendido, mejor 明白了 «entendido».
+- ✅🃏 不行 bù xíng [pu˥˩ ɕiŋ˧˥] · no vale, no puede ser; no funciona · _expresión_ · Palabra a palabra: 不 «no» + 行 «sirve»: «no sirve, no vale». Rechaza (今天不行 «hoy no puedo»), dice que algo no funciona (这个不行) y, con 了, que uno ya no puede más: 我不行了. · Solo, 不行 suena tajante. Con un motivo detrás (今天不行，明天吧) o rebajado a 不太行 «no va muy bien», se suaviza. · 行 es «ir», y lo que no va, 不行, «no va»: el pulgar que se da la vuelta y apunta abajo.
 
 ## Formas de decir que sí
 
@@ -130,6 +131,15 @@ De más suave a más fuerte: lo que conviene, lo que toca y lo que no tiene excu
 - 应该 yīnggāi · lo que conviene: 你应该多喝水
 - 得 děi · oral, toca hacerlo: 我得走了
 - 必须 bìxū · sin excusa, de norma o de ley: 你必须来
+
+## 行 y sus respuestas: 行, 不行, 行吧 y 行了
+
+Los cuatro parten de la misma idea, 行 «sirve, vale»: hablan de si algo funciona. Luego cada uno toma postura.
+
+- 行 xíng · lo apruebas: 行，就这样
+- 不行 bù xíng · lo rechazas; con 了, ya no puedes más
+- 行吧 xíng ba · aceptas, sin ganas
+- 行了 xíng le · lo das por acabado; con prisa, «basta»
 
 ## Frases
 
@@ -233,3 +243,14 @@ De más suave a más fuerte: lo que conviene, lo que toca y lo que no tiene excu
 - ✅🃏 我需要帮助。 · wǒ xūyào bāngzhù · Necesito ayuda.
 - ✅🃏 你做饭太有水平了！ · nǐ zuò fàn tài yǒu shuǐpíng le · ¡Qué nivel cocinando!
 - ✅🃏 好吧，走吧！ · hǎo ba zǒu ba · Vale, vamos.
+- ✅🃏 今天不行，明天吧。 · jīntiān bù xíng míngtiān ba · Hoy no puedo; mañana, ¿vale?
+- ✅🃏 我不行了。 · wǒ bù xíng le · Ya no puedo más.
+- ✅🃏 行了，别说了。 · xíng le bié shuō le · Vale ya, no sigas.
+- ✅🃏 这样行吗？ · zhèyàng xíng ma · ¿Así vale?
+- ✅🃏 也行，都行吧。 · yě xíng dōu xíng ba · Esta también vale; me vale cualquiera.
+- ✅🃏 行吧，明天见。 · xíng ba míngtiān jiàn · Bueno, vale; nos vemos mañana.
+- ✅🃏 你可以的！ · nǐ kěyǐ de · ¡Tú puedes!
+- ✅🃏 你一定可以的！ · nǐ yídìng kěyǐ de · ¡Seguro que puedes, ya verás!
+- ✅🃏 你真行！ · nǐ zhēn xíng · ¡Qué crack eres!
+- ✅🃏 都可以。 · dōu kěyǐ · Cualquiera me vale.
+- ✅🃏 谢谢，还得学呢。 · xièxie hái děi xué ne · Gracias; aún me queda mucho por aprender.

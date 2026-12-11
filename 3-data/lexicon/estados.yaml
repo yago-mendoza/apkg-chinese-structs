@@ -70,3 +70,112 @@ entries:
     comments:
     - {by: agent, date: '2026-12-04', kind: linguistic, private: false, text: '健 jiàn «sano» suena igual que 见 jiàn «ver», incluso el tono: solo los separa la palabra en que van (健康, 健身 frente a 看见, 再见).'}
     - {by: agent, date: '2026-12-04', kind: mnemonic, private: false, text: '健 lleva una persona 亻 que construye 建 su cuerpo: sana y fuerte.', aim: shape}
+  - id: w.kanbing
+    use: say
+    role: content
+    kind: word
+    hanzi: 看病
+    pinyin: kànbìng
+    meaning: {es: 'pasar consulta: ir al médico, o atender (el médico)', en: to see a doctor}
+    source: {origin: gaps, batch: 022-2026-12-11-valorar-aceptar-y-matices, file: 'propuesta del agente: HSK 1 por frecuencia
+        (vida diaria)', date: '2026-12-11'}
+    comments:
+      - {by: agent, date: '2026-12-11', kind: usage, private: false, text: 'Lo dice el paciente: 我要去看病 «tengo que ir al médico».
+          看医生 dice lo mismo.'}
+      - {by: agent, date: '2026-12-11', kind: mnemonic, private: false, aim: meaning, text: 'Que te miren 看 la enfermedad 病:
+          ir al médico.'}
+  - id: e.haihao
+    use: say
+    role: content
+    kind: expression
+    hanzi: 还好
+    pinyin: hái hǎo
+    meaning: {es: 'no está mal, bien (dentro de lo que cabe)', en: 'not bad, OK'}
+    level: 1
+    level_reason: 还 y 好 son HSK 1; respuesta muy corriente.
+    source: {origin: inbox, batch: 022-2026-12-11-valorar-aceptar-y-matices, file: wa-2026-12-09-0245.md, date: '2026-12-09'}
+    comments:
+      - {by: agent, date: '2026-12-11', kind: linguistic, private: false, text: 'Palabra a palabra: 还 «dentro de lo que cabe»
+          + 好 «bien»: bien, sin más. 我还好 «voy tirando»; de una película, 还好 «no está mal».'}
+      - {by: agent, date: '2026-12-11', kind: usage, private: false, text: 'Al principio de una frase es otra cosa: 还好 «menos
+          mal», 还好没事 «menos mal que no ha pasado nada».'}
+      - {by: agent, date: '2026-12-11', kind: mnemonic, private: false, aim: meaning, text: 'Aún 还 bien 好: sigue en pie, ni
+          más ni menos. Un «bien» con los hombros encogidos.'}
+  - id: e.haihao.lucky
+    use: context
+    use_reason: 'otro sentido de 还好, que ya se dice: se practica en su frase (还好没事)'
+    role: content
+    kind: expression
+    hanzi: 还好
+    pinyin: hái hǎo
+    meaning: {es: 'menos mal, por suerte', en: 'luckily, fortunately'}
+    level: 1
+    level_reason: 还 y 好 son HSK 1; se dice mucho al hablar.
+    relations: [e.haihao]
+    source: {origin: inbox, batch: 022-2026-12-11-valorar-aceptar-y-matices, file: wa-2026-12-09-0245.md, date: '2026-12-09'}
+    comments:
+      - {by: agent, date: '2026-12-11', kind: linguistic, private: false, text: 'Al empezar la frase, 还好 es alivio: 还好没事 «menos
+          mal que no ha pasado nada». Aquí no valora nada.'}
+      - {by: agent, date: '2026-12-11', kind: mnemonic, private: false, aim: meaning, text: 'Todavía 还 bien 好 después del susto:
+          ¡menos mal!'}
+  - id: e.haibucuo
+    use: say
+    role: content
+    kind: expression
+    hanzi: 还不错
+    pinyin: hái búcuò
+    meaning: {es: está bastante bien, en: 'pretty good, quite nice'}
+    level: 2
+    level_reason: 不错 es HSK 2 y 还 HSK 1; respuesta muy corriente.
+    source: {origin: inbox, batch: 022-2026-12-11-valorar-aceptar-y-matices, file: wa-2026-12-07-0055.md, date: '2026-12-07'}
+    comments:
+      - {by: agent, date: '2026-12-11', kind: linguistic, private: false, text: 'Palabra a palabra: 还 «dentro de lo que cabe»
+          + 不错 «nada mal»: «está bastante bien». 还 rebaja un poco el elogio de 不错, pero dice más que 还行.'}
+      - {by: agent, date: '2026-12-11', kind: mnemonic, private: false, aim: meaning, text: 'Todavía 还 sin errores 不错: lo miras
+          con lupa y no encuentras fallos. Bastante bien.'}
+  - id: w.ting.quite
+    use: say
+    role: function
+    kind: word
+    hanzi: 挺
+    pinyin: tǐng
+    alike_seen: [w.ting]
+    meaning: {es: 'bastante, muy (al hablar)', en: 'quite, rather (colloquial)'}
+    source: {origin: inbox, batch: 022-2026-12-11-valorar-aceptar-y-matices, file: wa-2026-12-07-0055.md, date: '2026-12-07'}
+    comments:
+      - {by: agent, date: '2026-12-11', kind: usage, private: false, text: '挺 es de la calle y suele cerrar con 的: 挺好的 «está
+          bastante bien», 挺不错的. Por escrito, 很.'}
+      - {by: agent, date: '2026-12-11', kind: linguistic, private: false, text: 'Va delante del adjetivo, como 很, y su grado
+          suele quedar un poco por debajo: 挺好 «bastante bien». Frente a 还好 «no está mal», 挺好 ya es un elogio claro.'}
+      - {by: agent, date: '2026-12-11', kind: mnemonic, private: false, aim: shape, text: '挺: una mano 扌 que endereza algo hasta
+          dejarlo bastante recto. Tǐng baja y vuelve a subir, como quien asiente: «bastante».'}
+  - id: e.butai
+    use: say
+    role: function
+    kind: word
+    hanzi: 不太
+    pinyin: bú tài
+    meaning: {es: 'no muy, no mucho', en: 'not very, not much'}
+    source: {origin: inbox, batch: 022-2026-12-11-valorar-aceptar-y-matices, file: wa-2026-12-07-0055.md, date: '2026-12-07'}
+    comments:
+      - {by: agent, date: '2026-12-11', kind: linguistic, private: false, text: 'Palabra a palabra: 不 «no» + 太 «demasiado»:
+          «no demasiado», o sea, «no muy». No lleva 了: 不太好, 我不太喜欢.'}
+      - {by: agent, date: '2026-12-11', kind: tip, private: false, text: 'Primero lo que comparten: 太 y 不太 hablan de grado.
+          Luego se separan: 太…了 exagera y exclama (太好了！ «¡genial!») y casi siempre cierra con 了; 不太 rebaja y es la forma cortés
+          del no (不太好 «no muy bien»), sin 了. Con 不 detrás de 太, lo negativo crece: 太不一样了 «¡qué diferente!», frente a 不太一样 «no
+          del todo igual».'}
+      - {by: agent, date: '2026-12-11', kind: mnemonic, private: false, aim: meaning, text: 'Un «no» 不 que frena al «demasiado»
+          太: se queda en «no muy». Bú sube y tài cae, como quien dice «bueno… no tanto».'}
+  - id: g.rating
+    kind: group
+    basis: set
+    title: 'Valorar algo: 还好, 还不错, 挺好的 y 太好了'
+    explanation: Los cuatro dicen que algo está bien; cambia cuánto, de menos a más. 还 rebaja, «dentro de lo que cabe»; 挺 ya
+      elogia; 太…了 exclama.
+    members:
+      - {ref: e.haihao, cue: dentro de lo que cabe; como 还行 y 还可以}
+      - {ref: e.haibucuo, cue: 'bastante bien, sin entusiasmo'}
+      - {ref: w.ting.quite, cue: '挺好的: un elogio claro'}
+      - {ref: e.taihaole, cue: 'exclama, con 了'}
+    source: {origin: inbox, batch: 022-2026-12-11-valorar-aceptar-y-matices, file: wa-2026-12-09-0245.md, date: '2026-12-09'}
+    comments: []

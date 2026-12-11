@@ -179,7 +179,7 @@ sentences:
     translation: {es: 'Una pregunta: ¿dónde está el baño?', en: 'Excuse me, where''s the restroom?'}
     source: {origin: inbox, batch: 010-2026-10-11-construir-numeros-y-movimiento, file: review-009-2026-10-10-situaciones-huecos-y-contrastes.md, date: '2026-10-11'}
   - id: s.neige-wo-xiang-wen-yixia
-    use: hear
+    use: say
     kind: formula
     segments:
       - {text: 那, ref: w.na.that, pinyin: nèi, sandhi: true}
@@ -343,7 +343,7 @@ sentences:
     translation: {es: '¿Te puedo preguntar algo?', en: 'May I ask you something?'}
     source: {origin: inbox, batch: 002-2026-09-29-clima-apellidos-y-caracteres, file: mixto_29_y_hoy la de hace 2 dias.md, date: '2026-09-27'}
   - id: s.qingwen-na-shi-shenme
-    use: hear
+    use: say
     kind: formula
     segments:
       - {text: 请问, ref: e.qingwen, pinyin: qǐngwèn}
@@ -973,3 +973,61 @@ sentences:
       - {text: 。}
     translation: {es: 'Te lo digo en inglés.', en: 'Let me say it in English.'}
     source: {origin: inbox, batch: 021-2026-12-04-quedar-series-y-paneles, file: wa-2026-12-04-0046.md, date: '2026-12-04'}
+  - id: s.wo-bu-zhidao-zheyang-xing-bu-xing
+    use: say
+    kind: example
+    useful: true
+    useful_reason: se dice tal cual al entregar algo o al proponer una solución
+    segments:
+      - {text: 我, ref: w.wo, pinyin: wǒ}
+      - {text: 不, ref: w.bu, pinyin: bù}
+      - {text: 知道, ref: w.zhidao, pinyin: zhīdao}
+      - {text: 这样, ref: w.zheyang, pinyin: zhèyàng}
+      - {text: 行, ref: w.xing.ok, pinyin: xíng}
+      - {text: 不, ref: w.bu, pinyin: bu, sandhi: true}
+      - {text: 行, ref: w.xing.ok, pinyin: xíng}
+      - {text: 。}
+    translation: {es: No sé si así vale., en: I don't know if this works.}
+    source: {origin: inbox, batch: 022-2026-12-11-valorar-aceptar-y-matices, file: wa-2026-12-09-0245.md, date: '2026-12-09'}
+  - id: s.shei-dou-keyi-lai
+    use: say
+    kind: example
+    useful: true
+    useful_reason: se dice tal cual al invitar a un grupo
+    segments:
+      - {text: 谁, ref: w.shei, pinyin: shéi}
+      - {text: 都, ref: w.dou, pinyin: dōu}
+      - {text: 可以, ref: w.keyi, pinyin: kěyǐ}
+      - {text: 来, ref: w.lai, pinyin: lái}
+      - {text: 。}
+    translation: {es: Puede venir cualquiera., en: Anyone can come.}
+    source: {origin: inbox, batch: 022-2026-12-11-valorar-aceptar-y-matices, file: wa-2026-12-05-1108.md, date: '2026-12-05'}
+  - id: s.wo-nali-dou-bu-xiang-qu
+    use: say
+    kind: example
+    useful: true
+    useful_reason: se dice tal cual cuando no te apetece salir
+    segments:
+      - {text: 我, ref: w.wo, pinyin: wǒ}
+      - {text: 哪里, ref: w.nali, pinyin: nǎlǐ}
+      - {text: 都, ref: w.dou, pinyin: dōu}
+      - {text: 不, ref: w.bu, pinyin: bù}
+      - {text: 想, ref: w.xiang, pinyin: xiǎng}
+      - {text: 去, ref: w.qu, pinyin: qù}
+      - {text: 。}
+    translation: {es: No quiero ir a ninguna parte., en: I don't want to go anywhere.}
+    source: {origin: inbox, batch: 022-2026-12-11-valorar-aceptar-y-matices, file: wa-2026-12-05-1108.md, date: '2026-12-05'}
+  - id: s.ni-shi-bu-shi-lei-le
+    use: say
+    kind: example
+    useful: true
+    useful_reason: se pregunta tal cual al ver a alguien cansado
+    segments:
+      - {text: 你, ref: w.ni, pinyin: nǐ}
+      - {text: 是不是, ref: w.shibushi, pinyin: shì bu shì}
+      - {text: 累, ref: w.lei, pinyin: lèi}
+      - {text: 了, ref: w.le, pinyin: le}
+      - {text: ？}
+    translation: {es: 'Estás cansado, ¿no?', en: 'You''re tired, aren''t you?'}
+    source: {origin: gaps, batch: 022-2026-12-11-valorar-aceptar-y-matices, file: 'propuesta del agente: HSK 1 por frecuencia
+        (vida diaria)', date: '2026-12-11'}

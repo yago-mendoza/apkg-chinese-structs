@@ -4,7 +4,7 @@
 
 ## Vocabulario
 
-- ✅🃏 喝 hē [xɤ˥] · beber · _verbo_ · Una boca 口 abierta a la izquierda; a la derecha, un sol 日 abrasador y debajo alguien encogido, muerto de sed: abre la boca para beber.
+- ✅🃏 喝 hē [xɤ˥] · beber · _verbo_ · Una boca 口 abierta a la izquierda; a la derecha, un sol 日 abrasador y debajo alguien encogido, muerto de sed: abre la boca para beber. · Hē es una boca que se abre para que entre el agua, la del de la cueva, que encima tiene una cisterna.
 - ✅🃏 水 shuǐ [ʂweɪ˧˩˧] · agua · _sustantivo_ · Un chorro en el centro y gotas que saltan a los lados: el agua cae y se hunde en el charco, como el tono, shuǐ. · Se cuenta por vasos: 我要一杯水 «quiero un vaso de agua». Como pieza a la izquierda es 氵, tres gotas.
 - ✅🃏 咖啡 kāfēi [kʰa˥ feɪ˥] · café · _sustantivo_ · Transcripción fonética de «coffee». · Kāfēi suena a «café», dicho con la voz alta y plana de quien aún no se ha despertado.
 - ✅🃏 巧克力 qiǎokèlì [tɕʰjɑʊ˧˩˧ kʰɤ˥˩ li˥˩] · chocolate · _sustantivo_ · Transcripción fonética de «chocolate». · Qiǎo-kè-lì imita «chocolate»; y 力 es «fuerza»: la energía que da una onza.
@@ -56,6 +56,10 @@
 - ✅🃏 酒 jiǔ [tɕjoʊ˧˩˧] · alcohol, bebida alcohólica · _sustantivo_ · 酒 es cualquier bebida con alcohol. 喝酒 «beber alcohol», 啤酒 «cerveza». En un bar: 你喝酒吗？ «¿bebes (alcohol)?». · 氵 es el agua; al lado, 酉 parece un vaso de cóctel con su sombrillita: 酒, alcohol.
 - ✅🃏 包子 bāozi [pɑʊ˥ tsɯ] · bollo relleno al vapor · _sustantivo_ · 包 «envolver» + 子: la masa que envuelve el relleno.
 - ✅🃏 羊肉 yángròu [jɑŋ˧˥ ʐoʊ˥˩] · cordero (carne) · _sustantivo_ · Como 牛肉 y 猪肉: el animal y luego 肉 «carne». 羊 es oveja o cabra. · El 羊 tiene cuernos arriba, dos 丷: la oveja. Yáng sube como un balido, y ròu cae en el plato.
+- ✅🃏 早饭 zǎofàn [tsɑʊ˧˩˧ fan˥˩] · desayuno · _sustantivo_ · Las tres comidas se dicen con 饭 «comida»: 早饭, 午饭 y 晚饭. Con 餐, 早餐 [HSK 2], es lo mismo, algo más formal: en menús y carteles. · La comida 饭 de temprano 早: el desayuno. Zǎo se hunde, como la cabeza que aún no quiere levantarse.
+- ✅🃏 午饭 wǔfàn [u˧˩˧ fan˥˩] · comida (al mediodía) · _sustantivo_ · La comida 饭 del mediodía 午, el de 中午: a la hora de comer. Wǔ se hunde como el sol que pega a plomo.
+- ✅🃏 晚饭 wǎnfàn [wan˧˩˧ fan˥˩] · cena · _sustantivo_ · La comida 饭 de la noche 晚, el de 晚上: la cena.
+- ✅🃏 面包 miànbāo [mjɛn˥˩ pɑʊ˥] · pan · _sustantivo_ · Palabra a palabra: 面 «harina» + 包 «bollo, envuelto»: un bollo de harina. Es el pan de horno, el de las panaderías. · Harina 面 envuelta 包 en una bolsa: el pan recién comprado.
 
 ## 喝 hē y 和 hé
 
@@ -172,3 +176,6 @@ Se parecen en la cruz central con trazos a los lados. 来 lleva encima un trazo 
 - ✅🃏 这是我自己做的。 · zhè shì wǒ zìjǐ zuò de · Lo he hecho yo mismo.
 - ✅🃏 我更喜欢羊肉。 · wǒ gèng xǐhuan yángròu · Prefiero el cordero.
 - ✅🃏 我喜欢面条，因为很方便。 · wǒ xǐhuan miàntiáo yīnwèi hěn fāngbiàn · Me gustan los fideos porque son prácticos.
+- ✅🃏 我早饭吃面包。 · wǒ zǎofàn chī miànbāo · Para desayunar, como pan.
+- ✅🃏 我们一起吃午饭吧！ · wǒmen yìqǐ chī wǔfàn ba · ¡Comamos juntos!
+- ✅🃏 你晚饭吃什么？ · nǐ wǎnfàn chī shénme · ¿Qué cenas?

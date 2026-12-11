@@ -193,3 +193,255 @@ exercises:
     prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 健康}
     answer: {hanzi: 健康, pinyin: jiànkāng, meaning: salud; sano}
     comments: []
+  - id: x.dictation.kanbing
+    added: 2026-12-11
+    lang: es
+    type: listen
+    targets: [w.kanbing]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: kan4 bing4, hanzi: 看病, pinyin: kànbìng, meaning: 'pasar consulta: ir al médico, o atender (el médico)'}
+    comments: []
+  - id: x.produce.kanbing
+    added: 2026-12-11
+    lang: es
+    type: produce
+    targets: [w.kanbing]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «pasar consulta: ir al médico, o atender (el médico)»? Escribe el pinyin.'}
+    answer: {typed: kan4 bing4, hanzi: 看病, pinyin: kànbìng, meaning: 'pasar consulta: ir al médico, o atender (el médico)'}
+    comments: []
+  - id: x.read.kanbing
+    added: 2026-12-11
+    lang: es
+    type: read
+    targets: [w.kanbing]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 看病}
+    answer: {hanzi: 看病, pinyin: kànbìng, meaning: 'pasar consulta: ir al médico, o atender (el médico)'}
+    comments: []
+  - id: x.produce.wo-yao-qu-kanbing
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.wo-yao-qu-kanbing
+    targets: [s.wo-yao-qu-kanbing]
+    context: [w.wo, w.yao, w.qu, w.kanbing]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Tengo que ir al médico.»'}
+    answer: {meaning: Tengo que ir al médico.}
+    comments: []
+  - id: x.nuance.haixing-haibucuo
+    added: '2026-12-11'
+    lang: es
+    type: nuance
+    targets: [e.haihao, e.haibucuo]
+    context: [w.hai.still]
+    skills: [comprehension, discrimination]
+    prompt: {text: 'Te preguntan por una película. 还好, 还行 y 还不错: ¿cuál dice más?'}
+    answer: {short: '还好 y 还行: no está mal · 还不错: bastante bien.', meaning: 'Los tres rebajan con 还, «dentro de lo que cabe».
+        还好 y 还行 casi se cambian: «no está mal», sin más. 还不错 sube un poco: «está bastante bien». La entonación pesa tanto como
+        la palabra.'}
+    comments: []
+  - id: x.nuance.butai-taibu
+    added: '2026-12-11'
+    lang: es
+    type: nuance
+    targets: [e.butai, w.tai]
+    context: [w.yiyang]
+    skills: [comprehension, discrimination]
+    prompt: {text: '不太一样 y 太不一样了: ¿qué cambia?'}
+    answer: {short: '不太: «no muy», sin 了 · 太不…了: «¡qué…!», con 了.', meaning: 'Los dos hablan de grado con 太. 不太一样 rebaja: «no
+        del todo igual», y no lleva 了. 太不一样了 exclama: «¡qué diferentes!»; 太…了 casi siempre cierra con 了, y el 不 de dentro hace
+        grande la diferencia.'}
+    comments: []
+  - id: x.situation.ting-hao-de
+    added: '2026-12-11'
+    lang: es
+    type: speak
+    sentence: s.ting-hao-de
+    targets: [w.ting.quite]
+    skills: [production, speaking]
+    prompt: {text: Situación. Te preguntan por el hotel y te gusta bastante. Contesta corto., said: 这个酒店怎么样？, said_es: '¿Qué
+        tal este hotel?'}
+    answer: {hanzi: 挺好的。, pinyin: tǐng hǎo de, meaning: Está bastante bien.}
+    comments: []
+  - id: x.situation.bu-tai-xing
+    added: '2026-12-11'
+    lang: es
+    type: speak
+    sentence: s.bu-tai-xing
+    targets: [e.butai]
+    skills: [production, speaking]
+    prompt: {text: 'Situación. Te preguntan por tu ordenador, que funciona regular tirando a mal. Contesta corto.', said: 你的电脑怎么样？,
+      said_es: '¿Qué tal tu ordenador?'}
+    answer: {hanzi: 不太行。, pinyin: bú tài xíng, meaning: No va muy bien.}
+    comments: []
+  - id: x.situation.hai-hao-ba
+    added: '2026-12-11'
+    lang: es
+    type: speak
+    sentence: s.hai-hao-ba
+    targets: [e.haihao]
+    skills: [production, speaking]
+    prompt: {text: Situación. Te preguntan por la película; no te convenció mucho. Contesta sin entusiasmo., said: 电影怎么样？, said_es: '¿Qué
+        tal la película?'}
+    answer: {hanzi: 还好吧。, pinyin: hái hǎo ba, meaning: Bueno… no está mal.}
+    comments: []
+  - id: x.situation.hai-hao-mei-shi
+    added: '2026-12-11'
+    lang: es
+    type: speak
+    sentence: s.hai-hao-mei-shi
+    targets: [e.haihao.lucky]
+    skills: [production, speaking]
+    prompt: {text: 'Situación. Se te cae el móvil al suelo y no se ha roto. ¿Qué dices, aliviado?'}
+    answer: {hanzi: 还好没事。, pinyin: hái hǎo méi shì, meaning: Menos mal que no ha pasado nada.}
+    comments: []
+  - id: x.cloze.ting.hao-de
+    added: '2026-12-11'
+    lang: es
+    type: cloze
+    sentence: s.ting-hao-de
+    gap: w.ting.quite
+    targets: [w.ting.quite]
+    skills: [production, discrimination]
+    prompt:
+      text: 'Elige. Te gusta bastante el hotel: ＿好的。 «Está bastante bien.»'
+      options: [挺, 太, 不太]
+    answer: {choice: a, hanzi: 挺, pinyin: tǐng, meaning: '挺…的: bastante, y ya es un elogio. 太好了 exclamaría; 不太好, «no muy bien».'}
+    comments: []
+  - id: x.cloze.butai.xing
+    added: '2026-12-11'
+    lang: es
+    type: cloze
+    sentence: s.bu-tai-xing
+    gap: e.butai
+    targets: [e.butai]
+    context: [w.xing.ok]
+    skills: [production, discrimination]
+    prompt:
+      text: Elige. 你的电脑怎么样？ — ＿行。 «No va muy bien.»
+      options: [不太, 太, 很]
+    answer: {choice: a, hanzi: 不太, pinyin: bú tài, meaning: '不太 rebaja: «no muy». Sin 了.'}
+    comments: []
+  - id: x.dictation.ting.quite
+    added: 2026-12-11
+    lang: es
+    type: listen
+    targets: [w.ting.quite]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: ting3, hanzi: 挺, pinyin: tǐng, meaning: 'bastante, muy (al hablar)'}
+    comments: []
+  - id: x.read.ting.quite
+    added: 2026-12-11
+    lang: es
+    type: read
+    targets: [w.ting.quite]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 挺}
+    answer: {hanzi: 挺, pinyin: tǐng, meaning: 'bastante, muy (al hablar)'}
+    comments: []
+  - id: x.dictation.butai
+    added: 2026-12-11
+    lang: es
+    type: listen
+    targets: [e.butai]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: bu2 tai4, hanzi: 不太, pinyin: bú tài, meaning: 'no muy, no mucho'}
+    comments: []
+  - id: x.read.butai
+    added: 2026-12-11
+    lang: es
+    type: read
+    targets: [e.butai]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 不太}
+    answer: {hanzi: 不太, pinyin: bú tài, meaning: 'no muy, no mucho'}
+    comments: []
+  - id: x.tones.butai
+    added: 2026-12-11
+    lang: es
+    type: tones
+    targets: [e.butai]
+    skills: [tones, pinyin]
+    refs: []
+    prompt: {text: 'Escribe el tono de cada sílaba (1–4, 5 = neutro).', hanzi: 不太, pinyin: bu tai}
+    answer: {typed: '24', hanzi: 不太, pinyin: bú tài, meaning: 'no muy, no mucho'}
+    comments: []
+  - id: x.dictation.haihao
+    added: 2026-12-11
+    lang: es
+    type: listen
+    targets: [e.haihao]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: hai2 hao3, hanzi: 还好, pinyin: hái hǎo, meaning: 'no está mal, bien (dentro de lo que cabe)'}
+    comments: []
+  - id: x.produce.haihao
+    added: 2026-12-11
+    lang: es
+    type: produce
+    targets: [e.haihao]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «no está mal, bien (dentro de lo que cabe)»? Escribe el pinyin.'}
+    answer: {typed: hai2 hao3, hanzi: 还好, pinyin: hái hǎo, meaning: 'no está mal, bien (dentro de lo que cabe)'}
+    comments: []
+  - id: x.read.haihao
+    added: 2026-12-11
+    lang: es
+    type: read
+    targets: [e.haihao]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 还好}
+    answer: {hanzi: 还好, pinyin: hái hǎo, meaning: 'no está mal, bien (dentro de lo que cabe)'}
+    comments: []
+  - id: x.tones.haihao
+    added: 2026-12-11
+    lang: es
+    type: tones
+    targets: [e.haihao]
+    skills: [tones, pinyin]
+    refs: []
+    prompt: {text: 'Escucha y escribe el tono de cada sílaba (1–4, 5 = neutro).', audio: true}
+    answer: {typed: '23', hanzi: 还好, pinyin: hái hǎo, meaning: 'no está mal, bien (dentro de lo que cabe)'}
+    comments: []
+  - id: x.dictation.haibucuo
+    added: 2026-12-11
+    lang: es
+    type: listen
+    targets: [e.haibucuo]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: hai2 bu2 cuo4, hanzi: 还不错, pinyin: hái búcuò, meaning: está bastante bien}
+    comments: []
+  - id: x.produce.haibucuo
+    added: 2026-12-11
+    lang: es
+    type: produce
+    targets: [e.haibucuo]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «está bastante bien»? Escribe el pinyin.'}
+    answer: {typed: hai2 bu2 cuo4, hanzi: 还不错, pinyin: hái búcuò, meaning: está bastante bien}
+    comments: []
+  - id: x.read.haibucuo
+    added: 2026-12-11
+    lang: es
+    type: read
+    targets: [e.haibucuo]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 还不错}
+    answer: {hanzi: 还不错, pinyin: hái búcuò, meaning: está bastante bien}
+    comments: []
+  - id: x.tones.haibucuo
+    added: 2026-12-11
+    lang: es
+    type: tones
+    targets: [e.haibucuo]
+    skills: [tones, pinyin]
+    refs: []
+    prompt: {text: 'Escribe el tono de cada sílaba (1–4, 5 = neutro).', hanzi: 还不错, pinyin: hai bu cuo}
+    answer: {typed: '224', hanzi: 还不错, pinyin: hái búcuò, meaning: está bastante bien}
+    comments: []

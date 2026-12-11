@@ -3691,3 +3691,423 @@ exercises:
     prompt: {text: '好的 y 好了: ¿qué cambia?'}
     answer: {short: '好的: «vale», asientes. 好了: ya está, ya estoy bien, ya basta.', meaning: '好的 contesta a una propuesta: 好的，明天见. 好了 dice que algo ha llegado a su punto: 我好了 «ya estoy bien», 饭好了 «la comida está lista».'}
     comments: []
+  - id: x.produce.buyongxie
+    added: 2026-12-11
+    lang: es
+    type: produce
+    targets: [e.buyongxie]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «de nada (no hace falta dar las gracias)»? Escribe el pinyin.'}
+    answer: {typed: bu2 yong4 xie4, hanzi: 不用谢, pinyin: bú yòng xiè, meaning: de nada (no hace falta dar las gracias)}
+    comments: []
+  - id: x.produce.aiya
+    added: 2026-12-11
+    lang: es
+    type: produce
+    targets: [e.aiya]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «¡ay!, ¡vaya! (sorpresa o fastidio)»? Escribe el pinyin.'}
+    answer: {typed: ai1 ya1, hanzi: 哎呀, pinyin: āiyā, meaning: '¡ay!, ¡vaya! (sorpresa o fastidio)'}
+    comments: []
+  - id: x.produce.qing-he-kafei
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.qing-he-kafei
+    targets: [s.qing-he-kafei]
+    context: [w.qing, w.he.drink, w.kafei]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Tome un café, por favor.»'}
+    answer: {meaning: 'Tome un café, por favor.'}
+    comments: []
+  - id: x.produce.xiexie-ni-de-bangzhu
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.xiexie-ni-de-bangzhu
+    targets: [s.xiexie-ni-de-bangzhu]
+    context: [e.xiexie, w.ni, w.de, w.bangzhu]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Gracias por tu ayuda.»'}
+    answer: {meaning: Gracias por tu ayuda.}
+    comments: []
+  - id: x.produce.ni-xuyao-bangzhu-ma
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.ni-xuyao-bangzhu-ma
+    targets: [s.ni-xuyao-bangzhu-ma]
+    context: [w.ni, w.xuyao, w.bangzhu, w.ma]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «¿Necesitas ayuda?»'}
+    answer: {meaning: '¿Necesitas ayuda?'}
+    comments: []
+  - id: x.produce.ni-yao-xiaoxin
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.ni-yao-xiaoxin
+    targets: [s.ni-yao-xiaoxin]
+    context: [w.ni, w.yao, w.xiaoxin]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Tienes que tener cuidado.»'}
+    answer: {meaning: Tienes que tener cuidado.}
+    comments: []
+  - id: x.produce.duibuqi-nimen-chifan-le-ma
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.duibuqi-nimen-chifan-le-ma
+    targets: [s.duibuqi-nimen-chifan-le-ma]
+    context: [w.duibuqi, w.nimen, w.chifan, w.le, w.ma]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Perdón, ¿ya habéis empezado a comer?»'}
+    answer: {meaning: 'Perdón, ¿ya habéis empezado a comer?'}
+    comments: []
+  - id: x.produce.ni-hen-piaoliang
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.ni-hen-piaoliang
+    targets: [s.ni-hen-piaoliang]
+    context: [w.ni, w.hen, w.piaoliang]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «¡Eres muy guapa!»'}
+    answer: {meaning: ¡Eres muy guapa!}
+    comments: []
+  - id: x.produce.lai-le-lai-le
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.lai-le-lai-le
+    targets: [s.lai-le-lai-le]
+    context: [w.lai, w.le]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «¡Ya voy, ya voy! (o ¡ahí viene!)»'}
+    answer: {meaning: '¡Ya voy, ya voy! (o ¡ahí viene!)'}
+    comments: []
+  - id: x.produce.qing-gei-wo-kan-yixia
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.qing-gei-wo-kan-yixia
+    targets: [s.qing-gei-wo-kan-yixia]
+    context: [w.qing, w.gei.to, w.wo, w.kan, w.yixia]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Déjemelo ver, por favor.»'}
+    answer: {meaning: 'Déjemelo ver, por favor.'}
+    comments: []
+  - id: x.produce.wo-neng-kan-yixia-ma
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.wo-neng-kan-yixia-ma
+    targets: [s.wo-neng-kan-yixia-ma]
+    context: [w.wo, w.neng, w.kan, w.yixia, w.ma]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «¿Puedo echarle un vistazo?»'}
+    answer: {meaning: '¿Puedo echarle un vistazo?'}
+    comments: []
+  - id: x.produce.mingtian-zai-shuo
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.mingtian-zai-shuo
+    targets: [s.mingtian-zai-shuo]
+    context: [w.mingtian, w.zai.again, w.shuo]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Ya lo hablamos mañana.»'}
+    answer: {meaning: Ya lo hablamos mañana.}
+    comments: []
+  - id: x.produce.yao-bu-yao-wo-bang-ni
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.yao-bu-yao-wo-bang-ni
+    targets: [s.yao-bu-yao-wo-bang-ni]
+    context: [w.yao, w.bu, w.wo, w.bang, w.ni]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «¿Te ayudo o no?»'}
+    answer: {meaning: '¿Te ayudo o no?'}
+    comments: []
+  - id: x.produce.bie-kai-wanxiao-le
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.bie-kai-wanxiao-le
+    targets: [s.bie-kai-wanxiao-le]
+    context: [w.bie, w.kaiwanxiao, w.le]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «¡No bromees!»'}
+    answer: {meaning: ¡No bromees!}
+    comments: []
+  - id: x.produce.wo-kai-wanxiao-de
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.wo-kai-wanxiao-de
+    targets: [s.wo-kai-wanxiao-de]
+    context: [w.wo, w.kaiwanxiao, w.de]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «¡Es broma!»'}
+    answer: {meaning: ¡Es broma!}
+    comments: []
+  - id: x.produce.ni-tai-bang-le
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.ni-tai-bang-le
+    targets: [s.ni-tai-bang-le]
+    context: [w.ni, w.tai, w.bang.great, w.le]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «¡Eres genial!»'}
+    answer: {meaning: ¡Eres genial!}
+    comments: []
+  - id: x.nuance.xing-bucuo
+    added: '2026-12-11'
+    lang: es
+    type: nuance
+    targets: [w.xing.ok, w.bucuo]
+    skills: [comprehension, discrimination]
+    prompt: {text: 'Te enseñan un coche. 行, 不错 o 还行: ¿qué dices con cada uno?'}
+    answer: {short: '行: lo apruebas · 不错: lo elogias · 还行: lo apruebas sin entusiasmo.', meaning: 'Los tres dicen que el coche
+        está bien. 行 da el visto bueno, «vale, sirve». 不错 lo valora, «¡nada mal!», y ya es un elogio. 还行 aprueba sin entusiasmo:
+        «pasable».'}
+    comments: []
+  - id: x.nuance.keyi-xing
+    added: '2026-12-11'
+    lang: es
+    type: nuance
+    targets: [w.keyi]
+    context: [w.xing.ok]
+    skills: [comprehension, discrimination]
+    prompt:
+      text: '我可以进去吗？ y 我行进去吗？: ¿qué falla?'
+      no_audio: [我行进去吗？]
+    answer: {short: 'Delante de un verbo, solo 可以. 行 va solo: 我进去行吗？', meaning: 'Como respuesta corta se cambian: 行 o 可以, «vale».
+        Delante de un verbo, solo 可以, «poder»: 我可以进去吗？ «¿puedo entrar?». 行 no lleva verbo detrás; se pone al final: 我进去行吗？'}
+    comments: []
+  - id: x.nuance.keyi-de-yiding
+    added: '2026-12-11'
+    lang: es
+    type: nuance
+    targets: [w.keyi, w.yiding]
+    context: [w.de]
+    skills: [comprehension, discrimination]
+    prompt: {text: '你可以, 你可以的 y 你一定可以: ¿qué cambia?'}
+    answer: {short: '的: «que sí, que puedes», reafirma · 一定: «seguro», certeza.', meaning: 'Los tres animan. 你可以 «tú puedes».
+        El 的 del final reafirma ante el otro: 你可以的 «que sí, que puedes». 一定 dice cuánta certeza tienes: 你一定可以 «seguro que puedes».
+        Juntos no sobran: 你一定可以的.'}
+    comments: []
+  - id: x.nuance.duiba-zhende
+    added: '2026-12-11'
+    lang: es
+    type: nuance
+    targets: [e.duiba, w.zhende]
+    skills: [comprehension, discrimination]
+    prompt: {text: '你是西班牙人，对吧？ y 你是西班牙人？真的？: ¿qué cambia?'}
+    answer: {short: '对吧: crees saberlo y lo confirmas · 真的: te sorprende.', meaning: 'Las dos preguntan por algo que acabas
+        de oír o suponer. 对吧 «¿verdad?» busca que te den la razón: ya lo crees. 真的？ «¿en serio?» lo pone en duda: te ha sorprendido.'}
+    comments: []
+  - id: x.situation.jintian-bu-xing
+    added: '2026-12-11'
+    lang: es
+    type: speak
+    sentence: s.jintian-bu-xing-mingtian-ba
+    targets: [e.buxing]
+    skills: [production, speaking]
+    prompt: {text: Situación. Te proponen un café para esta tarde y hoy no puedes. Propón mañana., said: 今天下午一起喝咖啡吧！, said_es: ¡Tomemos
+        un café juntos esta tarde!}
+    answer: {hanzi: 今天不行，明天吧。, pinyin: jīntiān bù xíng míngtiān ba, meaning: 'Hoy no puedo; mañana, ¿vale?'}
+    comments: []
+  - id: x.situation.ni-yiding-keyi-de
+    added: '2026-12-11'
+    lang: es
+    type: speak
+    sentence: s.ni-yiding-keyi-de
+    targets: [w.keyi, w.yiding]
+    skills: [production, speaking]
+    prompt: {text: Situación. Tu amiga tiene mañana una entrevista de trabajo y está nerviosa. Anímala.}
+    answer: {hanzi: 你一定可以的！, pinyin: nǐ yídìng kěyǐ de, meaning: '¡Seguro que puedes, ya verás!'}
+    also: [s.ni-keyi-de]
+    comments: []
+  - id: x.situation.ni-zhen-xing
+    added: '2026-12-11'
+    lang: es
+    type: speak
+    sentence: s.ni-zhen-xing
+    targets: [w.xing.ok]
+    context: [w.zhen]
+    skills: [production, speaking]
+    prompt: {text: 'Situación. Un amigo te arregla el ordenador en cinco minutos. ¿Qué le dices?'}
+    answer: {hanzi: 你真行！, pinyin: nǐ zhēn xíng, meaning: ¡Qué crack eres!}
+    comments: []
+  - id: x.situation.dou-keyi
+    added: '2026-12-11'
+    lang: es
+    type: speak
+    sentence: s.dou-keyi
+    targets: [w.keyi, w.dou]
+    skills: [production, speaking]
+    prompt: {text: Situación. Te preguntan esto y te da igual. Contesta corto., said: 你想喝茶还是咖啡？, said_es: '¿Quieres té o café?'}
+    answer: {hanzi: 都可以。, pinyin: dōu kěyǐ, meaning: Cualquiera me vale.}
+    also: [s.dou-xing]
+    comments: []
+  - id: x.dictation.buxing
+    added: 2026-12-11
+    lang: es
+    type: listen
+    targets: [e.buxing]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: bu4 xing2, hanzi: 不行, pinyin: bù xíng, meaning: 'no vale, no puede ser; no funciona'}
+    comments: []
+  - id: x.produce.buxing
+    added: 2026-12-11
+    lang: es
+    type: produce
+    targets: [e.buxing]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «no vale, no puede ser; no funciona»? Escribe el pinyin.'}
+    answer: {typed: bu4 xing2, hanzi: 不行, pinyin: bù xíng, meaning: 'no vale, no puede ser; no funciona'}
+    comments: []
+  - id: x.read.buxing
+    added: 2026-12-11
+    lang: es
+    type: read
+    targets: [e.buxing]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 不行}
+    answer: {hanzi: 不行, pinyin: bù xíng, meaning: 'no vale, no puede ser; no funciona'}
+    comments: []
+  - id: x.tones.buxing
+    added: 2026-12-11
+    lang: es
+    type: tones
+    targets: [e.buxing]
+    skills: [tones, pinyin]
+    refs: []
+    prompt: {text: 'Escribe el tono de cada sílaba (1–4, 5 = neutro).', hanzi: 不行, pinyin: bu xing}
+    answer: {typed: '42', hanzi: 不行, pinyin: bù xíng, meaning: 'no vale, no puede ser; no funciona'}
+    comments: []
+  - id: x.produce.jintian-bu-xing-mingtian-ba
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.jintian-bu-xing-mingtian-ba
+    targets: [s.jintian-bu-xing-mingtian-ba]
+    context: [w.jintian, e.buxing, w.mingtian, w.ba.particle]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Hoy no puedo; mañana, ¿vale?»'}
+    answer: {meaning: 'Hoy no puedo; mañana, ¿vale?'}
+    comments: []
+  - id: x.produce.wo-bu-xing-le
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.wo-bu-xing-le
+    targets: [s.wo-bu-xing-le]
+    context: [w.wo, e.buxing, w.le]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Ya no puedo más.»'}
+    answer: {meaning: Ya no puedo más.}
+    comments: []
+  - id: x.listen.xing-le-bie-shuo-le
+    added: 2026-12-11
+    lang: es
+    type: listen
+    sentence: s.xing-le-bie-shuo-le
+    targets: [s.xing-le-bie-shuo-le]
+    context: [e.xingle, w.bie, w.shuo, w.le]
+    skills: [listening, comprehension]
+    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
+    answer: {meaning: 'Vale ya, no sigas.'}
+    comments: []
+  - id: x.produce.zheyang-xing-ma
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.zheyang-xing-ma
+    targets: [s.zheyang-xing-ma]
+    context: [w.zheyang, w.xing.ok, w.ma]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «¿Así vale?»'}
+    answer: {meaning: '¿Así vale?'}
+    comments: []
+  - id: x.produce.ye-xing-dou-xing-ba
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.ye-xing-dou-xing-ba
+    targets: [s.ye-xing-dou-xing-ba]
+    context: [w.ye, w.xing.ok, w.dou, e.xingba]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Esta también vale; me vale cualquiera.»'}
+    answer: {meaning: Esta también vale; me vale cualquiera.}
+    comments: []
+  - id: x.produce.xing-ba-mingtian-jian
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.xing-ba-mingtian-jian
+    targets: [s.xing-ba-mingtian-jian]
+    context: [e.xingba, e.mingtianjian]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Bueno, vale; nos vemos mañana.»'}
+    answer: {meaning: 'Bueno, vale; nos vemos mañana.'}
+    comments: []
+  - id: x.produce.ni-keyi-de
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.ni-keyi-de
+    targets: [s.ni-keyi-de]
+    context: [w.ni, w.keyi, w.de]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «¡Tú puedes!»'}
+    answer: {meaning: ¡Tú puedes!}
+    comments: []
+  - id: x.produce.ni-yiding-keyi-de
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.ni-yiding-keyi-de
+    targets: [s.ni-yiding-keyi-de]
+    context: [w.ni, w.yiding, w.keyi, w.de]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «¡Seguro que puedes, ya verás!»'}
+    answer: {meaning: '¡Seguro que puedes, ya verás!'}
+    comments: []
+  - id: x.produce.ni-zhen-xing
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.ni-zhen-xing
+    targets: [s.ni-zhen-xing]
+    context: [w.ni, w.zhen, w.xing.ok]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «¡Qué crack eres!»'}
+    answer: {meaning: ¡Qué crack eres!}
+    comments: []
+  - id: x.produce.dou-keyi
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.dou-keyi
+    targets: [s.dou-keyi]
+    context: [w.dou, w.keyi]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Cualquiera me vale.»'}
+    answer: {meaning: Cualquiera me vale.}
+    comments: []
+  - id: x.produce.xiexie-hai-dei-xue-ne
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.xiexie-hai-dei-xue-ne
+    targets: [s.xiexie-hai-dei-xue-ne]
+    context: [e.xiexie, w.hai.still, w.dei, w.xue, w.ne]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Gracias; aún me queda mucho por aprender.»'}
+    answer: {meaning: Gracias; aún me queda mucho por aprender.}
+    comments: []

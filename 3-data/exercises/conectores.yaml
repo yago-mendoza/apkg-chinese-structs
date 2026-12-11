@@ -1332,3 +1332,95 @@ exercises:
     prompt: {text: 'Dilo en chino, en voz alta: «No bebo nada más que café.»'}
     answer: {meaning: No bebo nada más que café.}
     comments: []
+  - id: x.nuance.haoba-xingba
+    added: '2026-12-11'
+    lang: es
+    type: nuance
+    targets: [e.haoba, e.xingba]
+    skills: [comprehension, discrimination]
+    prompt: {text: 'Una amiga cancela el plan de hoy y propone mañana. 好吧 y 行吧: ¿qué cambia?'}
+    answer: {short: 'Casi nada: los dos ceden. 好吧 da la conformidad; 行吧, que te sirve.', meaning: 'Los dos aceptan sin muchas
+        ganas y casi siempre se cambian. 好吧 «bueno, de acuerdo» da la conformidad; 行吧 «bueno, me vale» dice que mañana te sirve.'}
+    comments: []
+  - id: x.situation.ye-xing-dou-xing-ba
+    added: '2026-12-11'
+    lang: es
+    type: speak
+    sentence: s.ye-xing-dou-xing-ba
+    targets: [e.xingba]
+    context: [w.ye, w.dou]
+    skills: [production, speaking]
+    prompt: {text: Situación. En una tienda te enseñan la cuarta camiseta; te vale y ya te da igual cuál. Contesta., said: 这件呢？,
+      said_es: '¿Y esta?'}
+    answer: {hanzi: 也行，都行吧。, pinyin: yě xíng dōu xíng ba, meaning: Esta también vale; me vale cualquiera.}
+    comments: []
+  - id: x.cloze.xingba
+    added: '2026-12-11'
+    lang: es
+    type: cloze
+    sentence: s.xing-ba-mingtian-jian
+    gap: e.xingba
+    targets: [e.xingba]
+    context: [e.mingtianjian]
+    skills: [production, discrimination]
+    prompt:
+      text: 'Elige. Cancelan el plan de hoy y proponen mañana; aceptas sin ganas: ＿，明天见。'
+      options: [行吧, 行了, 不行]
+    answer: {choice: a, hanzi: 行吧, pinyin: xíng ba, meaning: '行吧: «bueno, vale», cedes. 行了 corta, «basta ya»; 不行 rechaza.'}
+    comments: []
+  - id: x.dictation.xingba
+    added: 2026-12-11
+    lang: es
+    type: listen
+    targets: [e.xingba]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: xing2 ba5, hanzi: 行吧, pinyin: xíng ba, meaning: 'bueno, vale (aceptando sin ganas)'}
+    comments: []
+  - id: x.read.xingba
+    added: 2026-12-11
+    lang: es
+    type: read
+    targets: [e.xingba]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 行吧}
+    answer: {hanzi: 行吧, pinyin: xíng ba, meaning: 'bueno, vale (aceptando sin ganas)'}
+    comments: []
+  - id: x.tones.xingba
+    added: 2026-12-11
+    lang: es
+    type: tones
+    targets: [e.xingba]
+    skills: [tones, pinyin]
+    refs: [p.neutral-tone]
+    prompt: {text: 'Escribe el tono de cada sílaba (1–4, 5 = neutro).', hanzi: 行吧, pinyin: xing ba}
+    answer: {typed: '25', hanzi: 行吧, pinyin: xíng ba, meaning: 'bueno, vale (aceptando sin ganas)'}
+    comments: []
+  - id: x.dictation.xingle
+    added: 2026-12-11
+    lang: es
+    type: listen
+    targets: [e.xingle]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: xing2 le5, hanzi: 行了, pinyin: xíng le, meaning: 'vale, ya está; basta'}
+    comments: []
+  - id: x.read.xingle
+    added: 2026-12-11
+    lang: es
+    type: read
+    targets: [e.xingle]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 行了}
+    answer: {hanzi: 行了, pinyin: xíng le, meaning: 'vale, ya está; basta'}
+    comments: []
+  - id: x.tones.xingle
+    added: 2026-12-11
+    lang: es
+    type: tones
+    targets: [e.xingle]
+    skills: [tones, pinyin]
+    refs: [p.neutral-tone]
+    prompt: {text: 'Escribe el tono de cada sílaba (1–4, 5 = neutro).', hanzi: 行了, pinyin: xing le}
+    answer: {typed: '25', hanzi: 行了, pinyin: xíng le, meaning: 'vale, ya está; basta'}
+    comments: []

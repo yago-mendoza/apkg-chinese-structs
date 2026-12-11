@@ -79,6 +79,7 @@ entries:
     comments:
       - {by: agent, kind: linguistic, private: false, date: '2026-10-11', text: '请说慢一点 «hable un poco más despacio, por favor». Lo contrario es 快 kuài «rápido».'}
       - {by: yago, aim: shape, kind: mnemonic, private: false, date: '2026-10-26', text_en: "Your heart 忄 wants to move on, but a hand 又 has to untangle a net 罒 that has caught the sun 日: it pulls so carefully, so slowly, that the day seems never to end.", text: 'Tu corazón 忄 quiere avanzar, pero una mano 又 tiene que desenredar una red 罒 que ha atrapado al sol 日: tira con tanto cuidado, tan despacio, que parece que el día no acaba nunca.', original: 'Tu corazón 忄 quiere avanzar, pero una mano 又 tiene que desenredar una red 罒 que ha atrapado al sol 日: tira con cuidado para no quemarse, tan lento —慢 (màn)— que parece que el día nunca acaba.'}
+      - {by: yago, date: '2026-12-11', kind: mnemonic, private: false, aim: shape, text: 'Un señor con las piernas malformadas, cruzadas, que se apoya en un palo: por eso va lento.', text_en: 'A man with crooked, crossed legs leaning on a stick: that''s why he goes slowly.', original: Màn lento mnemotecnia parece un señor con las piernas malformadas cruzadas con un palo y por eso va lento}
   - id: w.yidian
     use: say
     role: function
@@ -394,3 +395,32 @@ entries:
     comments:
     - {by: agent, date: '2026-12-04', kind: linguistic, private: false, text: '英语 y 英文 son los dos «inglés»; 英语 es la lengua que se habla, 英文 sobre todo la escrita, pero en la charla se cruzan.'}
     - {by: agent, date: '2026-12-04', kind: mnemonic, private: false, text: 'El 英 de 英国 «Inglaterra» y 语 «lengua» (讠, la palabra): la lengua de Inglaterra.', aim: meaning}
+  - id: w.shibushi
+    use: say
+    role: function
+    kind: word
+    hanzi: 是不是
+    pinyin: shì bu shì
+    accept_pinyin_mismatch: 'el 不 de A不A se dice átono'
+    meaning: {es: '¿no?, ¿verdad que…?', en: 'is it or not; isn''t it?'}
+    source: {origin: gaps, batch: 022-2026-12-11-valorar-aceptar-y-matices, file: 'propuesta del agente: HSK 1 por frecuencia
+        (vida diaria)', date: '2026-12-11'}
+    comments:
+      - {by: agent, date: '2026-12-11', kind: linguistic, private: false, text: 'Pregunta sí o no con 是 y 不是: 你是不是累了？ «estás
+          cansado, ¿no?». Delante del verbo pregunta por todo lo que sigue.'}
+      - {by: agent, date: '2026-12-11', kind: mnemonic, private: false, aim: meaning, text: 'Sí 是, no 不是: la pregunta pone las
+          dos respuestas sobre la mesa.'}
+  - id: w.tingjian
+    use: say
+    role: content
+    kind: word
+    hanzi: 听见
+    pinyin: tīngjiàn
+    meaning: {es: oír (que llega el sonido), en: to hear}
+    source: {origin: gaps, batch: 022-2026-12-11-valorar-aceptar-y-matices, file: 'propuesta del agente: HSK 1 por frecuencia
+        (vida diaria)', date: '2026-12-11'}
+    comments:
+      - {by: agent, date: '2026-12-11', kind: linguistic, private: false, text: '听 es escuchar; 见 dice que llega: 听见 «oír».
+          没听见 «no lo he oído», 听不见 «no se oye».'}
+      - {by: agent, date: '2026-12-11', kind: mnemonic, private: false, aim: meaning, text: 'Escuchar 听 y que se vea 见 el resultado:
+          el sonido te llega.'}

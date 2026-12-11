@@ -3859,3 +3859,61 @@ exercises:
     prompt: {text: 'Dilo en chino, en voz alta: «¿Te gustaría vivir en China más adelante?»'}
     answer: {meaning: '¿Te gustaría vivir en China más adelante?'}
     comments: []
+  - id: x.produce.ta-de-mingzi-shi-shenme
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.ta-de-mingzi-shi-shenme
+    targets: [s.ta-de-mingzi-shi-shenme]
+    context: [w.ta.he, w.de, w.mingzi, w.shi, w.shenme]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «¿Cuál es su nombre?»'}
+    answer: {meaning: '¿Cuál es su nombre?'}
+    comments: []
+  - id: x.produce.ta-shi-na-guo-ren
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.ta-shi-na-guo-ren
+    targets: [s.ta-shi-na-guo-ren]
+    context: [w.ta.she, w.shi, w.na.which, w.guo, w.ren]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «¿De dónde es ella?»'}
+    answer: {meaning: '¿De dónde es ella?'}
+    comments: []
+  - id: x.produce.o-ni-shu-shenme
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.o-ni-shu-shenme
+    targets: [s.o-ni-shu-shenme]
+    context: [w.o.interj, w.ni, w.shu.belong, w.shenme]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Ah, ¿y de qué signo eres?»'}
+    answer: {meaning: 'Ah, ¿y de qué signo eres?'}
+    comments: []
+  - id: x.produce.ni-shi-shuo-ni-jia-haishi-wo-jia
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.ni-shi-shuo-ni-jia-haishi-wo-jia
+    targets: [s.ni-shi-shuo-ni-jia-haishi-wo-jia]
+    context: [w.ni, w.shi, w.shuo, w.jia, w.haishi, w.wo]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «¿Quieres decir tu casa o la mía?»'}
+    answer: {meaning: '¿Quieres decir tu casa o la mía?'}
+    comments: []
+  - id: x.nuance.juede-ne
+    added: '2026-12-11'
+    lang: es
+    type: nuance
+    targets: [w.juede]
+    context: [w.ne, w.zenmeyang]
+    skills: [comprehension, discrimination]
+    prompt:
+      text: '你觉得什么？, 你觉得呢？ y 你觉得怎么样？: ¿cuál suena raro?'
+      no_audio: [你觉得什么？]
+    answer: {short: '你觉得什么 suena raro. 你觉得呢: ¿y tú? · 你觉得怎么样: ¿qué te parece?', meaning: 'Las tres piden opinión. 你觉得什么？ suena
+        poco natural sin más contexto. 你觉得呢？ devuelve la pregunta sobre lo que se está hablando: «¿y tú qué crees?». 你觉得怎么样？
+        va sola: «¿qué te parece?».'}
+    comments: []

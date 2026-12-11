@@ -414,7 +414,7 @@ sentences:
     translation: {es: ¡Estoy agotado!, en: I'm exhausted!}
     source: {origin: inbox, batch: 010-2026-10-11-construir-numeros-y-movimiento, file: review-009-2026-10-10-situaciones-huecos-y-contrastes.md, date: '2026-10-11'}
   - id: s.tai-wan-le
-    use: hear
+    use: say
     kind: formula
     segments:
       - {text: 太, ref: w.tai, pinyin: tài}
@@ -424,7 +424,7 @@ sentences:
     translation: {es: ¡Qué tarde es!, en: It's so late!}
     source: {origin: inbox, batch: 010-2026-10-11-construir-numeros-y-movimiento, file: review-009-2026-10-10-situaciones-huecos-y-contrastes.md, date: '2026-10-11'}
   - id: s.tai-nan-le
-    use: hear
+    use: say
     kind: formula
     segments:
       - {text: 太, ref: w.tai, pinyin: tài}
@@ -625,7 +625,7 @@ sentences:
     translation: {es: '¡Qué bonito!', en: 'How beautiful!'}
     source: {origin: review, batch: 012-2026-10-19-querer-poder-y-matices, file: 'review-011-2026-10-16-clase-primero-edad-y-opiniones.md', date: '2026-10-19'}
   - id: s.wo-de-zhongwen-mamahuhu
-    use: hear
+    use: say
     kind: formula
     segments:
       - {text: 我, ref: w.wo, pinyin: 'wǒ'}
@@ -1308,3 +1308,101 @@ sentences:
       - {text: 。}
     translation: {es: 'Como todo el mundo.', en: 'The same as everyone else.'}
     source: {origin: class, batch: 021-2026-12-04-quedar-series-y-paneles, file: wa-2026-12-03-1520.md (curso transcrito), date: '2026-12-03'}
+  - id: s.ni-de-zhongwen-shuo-de-ting-hao-de
+    use: hear
+    kind: formula
+    segments:
+      - {text: 你, ref: w.ni, pinyin: nǐ}
+      - {text: 的, ref: w.de, pinyin: de}
+      - {text: 中文, ref: w.zhongwen, pinyin: Zhōngwén}
+      - {text: 说, ref: w.shuo, pinyin: shuō}
+      - {text: 得, ref: w.de.complement, pinyin: de}
+      - {text: 挺, ref: w.ting.quite, pinyin: tǐng}
+      - {text: 好, ref: w.hao, pinyin: hǎo}
+      - {text: 的, ref: w.de, pinyin: de}
+      - {text: ！}
+    translation: {es: ¡Hablas chino bastante bien!, en: Your Chinese is pretty good!}
+    source: {origin: inbox, batch: 022-2026-12-11-valorar-aceptar-y-matices, file: wa-2026-12-09-0245.md, date: '2026-12-09'}
+  - id: s.ting-hao-de
+    use: say
+    kind: formula
+    segments:
+      - {text: 挺, ref: w.ting.quite, pinyin: tǐng}
+      - {text: 好, ref: w.hao, pinyin: hǎo}
+      - {text: 的, ref: w.de, pinyin: de}
+      - {text: 。}
+    translation: {es: Está bastante bien., en: It's pretty good.}
+    source: {origin: inbox, batch: 022-2026-12-11-valorar-aceptar-y-matices, file: wa-2026-12-07-0055.md, date: '2026-12-07'}
+  - id: s.bu-tai-xing
+    use: say
+    kind: formula
+    segments:
+      - {text: 不太, ref: e.butai, pinyin: bú tài}
+      - {text: 行, ref: w.xing.ok, pinyin: xíng}
+      - {text: 。}
+    translation: {es: No va muy bien., en: Not so good.}
+    source: {origin: inbox, batch: 022-2026-12-11-valorar-aceptar-y-matices, file: wa-2026-12-07-0055.md, date: '2026-12-07'}
+  - id: s.hai-hao-ba
+    use: say
+    kind: formula
+    segments:
+      - {text: 还好, ref: e.haihao, pinyin: hái hǎo}
+      - {text: 吧, ref: w.ba.particle, pinyin: ba}
+      - {text: 。}
+    translation: {es: Bueno… no está mal., en: 'It''s OK, I guess.'}
+    source: {origin: inbox, batch: 022-2026-12-11-valorar-aceptar-y-matices, file: wa-2026-12-09-0245.md, date: '2026-12-09'}
+  - id: s.hai-hao-mei-shi
+    use: say
+    kind: formula
+    segments:
+      - {text: 还好, ref: e.haihao.lucky, pinyin: hái hǎo}
+      - {text: 没, ref: w.mei, pinyin: méi}
+      - {text: 事, ref: w.shi.matter, pinyin: shì}
+      - {text: 。}
+    translation: {es: Menos mal que no ha pasado nada., en: Luckily nothing happened.}
+    source: {origin: inbox, batch: 022-2026-12-11-valorar-aceptar-y-matices, file: wa-2026-12-09-0245.md, date: '2026-12-09'}
+  - id: s.ta-bu-yiding-lai-suoyi-ni-buyong-deng-ta
+    use: say
+    kind: example
+    useful: true
+    useful_reason: se dice tal cual cuando alguien no sabe si vendrá
+    segments:
+      - {text: 他, ref: w.ta.he, pinyin: tā}
+      - {text: 不, ref: w.bu, pinyin: bù}
+      - {text: 一定, ref: w.yiding, pinyin: yídìng}
+      - {text: 来, ref: w.lai, pinyin: lái}
+      - {text: ，}
+      - {text: 所以, ref: w.suoyi, pinyin: suǒyǐ}
+      - {text: 你, ref: w.ni, pinyin: nǐ}
+      - {text: 不用, ref: w.buyong, pinyin: búyòng}
+      - {text: 等, ref: w.deng, pinyin: děng}
+      - {text: 他, ref: w.ta.he, pinyin: tā}
+      - {text: 。}
+    translation: {es: 'Puede que no venga, así que no hace falta que lo esperes.', en: 'He may not come, so you don''t need
+        to wait for him.'}
+    source: {origin: inbox, batch: 022-2026-12-11-valorar-aceptar-y-matices, file: wa-2026-12-05-1108.md, date: '2026-12-05'}
+  - id: s.ta-hui-lai-de
+    use: say
+    kind: example
+    useful: true
+    useful_reason: se dice tal cual para tranquilizar a alguien
+    segments:
+      - {text: 他, ref: w.ta.he, pinyin: tā}
+      - {text: 会, ref: w.hui.will, pinyin: huì}
+      - {text: 来, ref: w.lai, pinyin: lái}
+      - {text: 的, ref: w.de, pinyin: de}
+      - {text: 。}
+    translation: {es: 'Vendrá, ya verás.', en: 'He''ll come, don''t worry.'}
+    source: {origin: inbox, batch: 022-2026-12-11-valorar-aceptar-y-matices, file: wa-2026-12-09-0245.md, date: '2026-12-09'}
+  - id: s.ni-de-mingzi-hen-haoting
+    use: say
+    kind: formula
+    segments:
+      - {text: 你, ref: w.ni, pinyin: nǐ}
+      - {text: 的, ref: w.de, pinyin: de}
+      - {text: 名字, ref: w.mingzi, pinyin: míngzi}
+      - {text: 很, ref: w.hen, pinyin: hěn}
+      - {text: 好听, ref: w.haoting, pinyin: hǎotīng}
+      - {text: ！}
+    translation: {es: ¡Tu nombre suena muy bonito!, en: Your name sounds lovely!}
+    source: {origin: inbox, batch: 022-2026-12-11-valorar-aceptar-y-matices, file: wa-2026-12-10-0029.md, date: '2026-12-10'}

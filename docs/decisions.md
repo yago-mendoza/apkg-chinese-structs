@@ -760,3 +760,12 @@ Decidido con YAGO al repasar las lecciones en prosa. Sus reglas de una lección,
 - **Lo que queda por mover** por la regla 12, al migrar: 可以 sale de `l.keyi-dei`, que se queda con la obligación junto a `l.must-should`; 行, 还行 y 不行 van con 太…了 y 不太; `l.hui-uses` y `l.hui-neng` comparten 会.
 
 Vive en: `docs/design.md` («Lección», «Lecciones», «Garantías»), `docs/norms.md` y `settings/pipeline.json` (`lesson-question`, `lesson-prose`, `lesson-panel`), `3-data/README.md` (esquema), `3-data/lessons.yaml`, `anki.py` (`lesson_v2_problems`, `lesson_v2_export`, `lesson_panel`, `LESSON_PARTS`, `LESSON_LINES`) y `tests/test_lessons.py` (`LessonsV2`); en la web, el cuaderno de InfraPhysics.
+
+### 2026-12-11 · Primero lo parecido, luego el matiz; las fórmulas que dirías, para decir
+
+YAGO, en el encargo del lote 022: «Empieza por lo parecido, luego matiza»; y en su nota del 9 de diciembre, sobre las tarjetas de traducción: «todas las 'formula' tienen card de traduccion? […] porque necesitan card de traducción todas».
+
+- **Primero lo parecido** (`alike-then-nuance`). Lo que se parece se presenta junto y se explica primero por lo que comparte, como modelo mental, y después por lo que separa a cada uno. Se aplica a la explicación de los grupos, a la respuesta larga de los matices, a los «Para entender» y a las lecciones. Es criterio del agente: ningún código lo comprueba. El lote 022 lo estrena con la familia de 行 (grupos `g.xing-forms` y `g.rating`, lecciones `l.xing-uses` y `l.rating-scale`).
+- **Las fórmulas que dirías, para decir** (amplía `useful-say`). Toda fórmula o expresión corta que él diría pasa a `use: say` y gana su tarjeta de español a chino; `hear` queda solo para lo que dice otro (el camarero, el anfitrión). En el lote 022: 40 frases y 6 expresiones de `hear` a `say` (好冷！, 我开玩笑的！, 对啊, 不用谢, 哎呀, 马马虎虎, 大家好, 下午好…), y tarjeta de producir a mano para 对吧, 什么时候, 您好, 你们好 y 老师好, que solo tenían la de deducir. Se quedan en `hear` las que dicen otros (请慢用, 慢走, 你们想好了吗？, 他多大年纪了？) y las cuatro frases que son su expresión tal cual (小心！, 生日快乐！, 太好了！, 还有呢？), que se dicen en la tarjeta de la entrada.
+
+Vive en: `docs/goal.md` («Cómo se practican las frases»: «Primero lo parecido, luego el matiz», «Tarjetas para las fórmulas»), `docs/norms.md`, `settings/pipeline.json`.

@@ -14,6 +14,7 @@ entries:
     relations: []
     comments:
       - {by: yago, aim: shape, kind: mnemonic, private: false, date: '2026-10-19', text_en: "An open mouth 口 on the left; on the right, a scorching sun 日 and, below it, someone curled up, dying of thirst: they open their mouth to drink.", text: 'Una boca 口 abierta a la izquierda; a la derecha, un sol 日 abrasador y debajo alguien encogido, muerto de sed: abre la boca para beber.', original: 'Mejor imagina esto para 喝 (hē) — beber: 口 (izquierda): una boca abierta. 日 (arriba): un sol abrasador. Debajo del sol: una persona 人 encogida, muerta de sed.'}
+      - {by: yago, date: '2026-12-11', kind: mnemonic, private: false, aim: shape, text: 'Hē es una boca que se abre para que entre el agua, la del de la cueva, que encima tiene una cisterna.', text_en: 'Hē is a mouth opening to let water in, that of the man in the cave, who has a cistern on top.', original: Mirntras que hē es mas una boca abriendose para que entre agua al de la cueva que encima tiene una cisterna}
   - id: w.shui
     use: say
     role: content
@@ -716,3 +717,55 @@ entries:
     comments:
     - {by: agent, date: '2026-12-04', kind: linguistic, private: false, text: 'Como 牛肉 y 猪肉: el animal y luego 肉 «carne». 羊 es oveja o cabra.'}
     - {by: agent, date: '2026-12-04', kind: mnemonic, private: false, text: 'El 羊 tiene cuernos arriba, dos 丷: la oveja. Yáng sube como un balido, y ròu cae en el plato.', aim: shape}
+  - id: w.zaofan
+    use: say
+    role: content
+    kind: word
+    hanzi: 早饭
+    pinyin: zǎofàn
+    meaning: {es: desayuno, en: breakfast}
+    source: {origin: gaps, batch: 022-2026-12-11-valorar-aceptar-y-matices, file: 'propuesta del agente: HSK 1 por frecuencia
+        (vida diaria)', date: '2026-12-11'}
+    comments:
+      - {by: agent, date: '2026-12-11', kind: usage, private: false, text: 'Las tres comidas se dicen con 饭 «comida»: 早饭, 午饭
+          y 晚饭. Con 餐, 早餐 [HSK 2], es lo mismo, algo más formal: en menús y carteles.'}
+      - {by: agent, date: '2026-12-11', kind: mnemonic, private: false, aim: meaning, text: 'La comida 饭 de temprano 早: el desayuno.
+          Zǎo se hunde, como la cabeza que aún no quiere levantarse.'}
+  - id: w.wufan
+    use: say
+    role: content
+    kind: word
+    hanzi: 午饭
+    pinyin: wǔfàn
+    meaning: {es: comida (al mediodía), en: lunch}
+    source: {origin: gaps, batch: 022-2026-12-11-valorar-aceptar-y-matices, file: 'propuesta del agente: HSK 1 por frecuencia
+        (vida diaria)', date: '2026-12-11'}
+    comments:
+      - {by: agent, date: '2026-12-11', kind: mnemonic, private: false, aim: meaning, text: 'La comida 饭 del mediodía 午, el
+          de 中午: a la hora de comer. Wǔ se hunde como el sol que pega a plomo.'}
+  - id: w.wanfan
+    use: say
+    role: content
+    kind: word
+    hanzi: 晚饭
+    pinyin: wǎnfàn
+    meaning: {es: cena, en: dinner}
+    source: {origin: gaps, batch: 022-2026-12-11-valorar-aceptar-y-matices, file: 'propuesta del agente: HSK 1 por frecuencia
+        (vida diaria)', date: '2026-12-11'}
+    comments:
+      - {by: agent, date: '2026-12-11', kind: mnemonic, private: false, aim: meaning, text: 'La comida 饭 de la noche 晚, el de
+          晚上: la cena.'}
+  - id: w.mianbao
+    use: say
+    role: content
+    kind: word
+    hanzi: 面包
+    pinyin: miànbāo
+    meaning: {es: pan, en: bread}
+    source: {origin: gaps, batch: 022-2026-12-11-valorar-aceptar-y-matices, file: 'propuesta del agente: HSK 1 por frecuencia
+        (vida diaria)', date: '2026-12-11'}
+    comments:
+      - {by: agent, date: '2026-12-11', kind: linguistic, private: false, text: 'Palabra a palabra: 面 «harina» + 包 «bollo, envuelto»:
+          un bollo de harina. Es el pan de horno, el de las panaderías.'}
+      - {by: agent, date: '2026-12-11', kind: mnemonic, private: false, aim: meaning, text: 'Harina 面 envuelta 包 en una bolsa:
+          el pan recién comprado.'}

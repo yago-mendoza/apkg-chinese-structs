@@ -2856,10 +2856,10 @@ exercises:
     added: '2026-11-06'
     lang: es
     type: nuance
-    targets: [w.ting, w.jian]
+    targets: [w.ting, w.jian, w.tingjian]
     skills: [comprehension, discrimination]
-    prompt: {text: '我听不见 y 我不听: ¿qué cambia?'}
-    answer: {short: '听不见: no te llega · 不听: no quieres.', meaning: '听不见: quieres oír, pero no te llega el sonido. 不听: no quieres escuchar, no haces caso.'}
+    prompt: {text: '我听不见, 我没听见 y 我不听: ¿qué cambia?'}
+    answer: {short: '听不见: no te llega · 没听见: se te escapó · 不听: no quieres.', meaning: 'Los tres son no enterarse. 听不见: quieres oír, pero no te llega el sonido. 没听见: no lo has oído, porque estabas distraído o no estabas. 不听: no quieres escuchar, no haces caso.'}
     comments: []
   - id: x.contrast.zhe
     added: 2026-11-06
@@ -3170,4 +3170,70 @@ exercises:
     prompt: {text: '¿Cómo suena este hanzi? Escribe la sílaba con su tono.', hanzi: 休}
     answer: {typed: xiu1, hanzi: 休, pinyin: xiū, meaning: 'Sale en 休息 xiūxi «descansar», 休假 xiūjià «estar de vacaciones, disfrutar
         del permiso».'}
+    comments: []
+  - id: x.produce.hao-teng
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.hao-teng
+    targets: [s.hao-teng]
+    context: [w.hao, w.teng]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «¡Qué daño!»'}
+    answer: {meaning: ¡Qué daño!}
+    comments: []
+  - id: x.produce.wo-kan-yixia
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.wo-kan-yixia
+    targets: [s.wo-kan-yixia]
+    context: [w.wo, w.kan, w.yixia]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Déjame ver.»'}
+    answer: {meaning: Déjame ver.}
+    comments: []
+  - id: x.contrast.deng
+    added: 2026-12-11
+    lang: es
+    type: contrast
+    group: g.bamboo-top
+    targets: [w.deng]
+    skills: [reading, discrimination]
+    prompt: {text: '¿Cuál es děng, «esperar»?'}
+    answer: {hanzi: 等, pinyin: děng, meaning: esperar}
+    comments: []
+  - id: x.produce.duibuqi-wo-mei-tingjian
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.duibuqi-wo-mei-tingjian
+    targets: [s.duibuqi-wo-mei-tingjian]
+    context: [w.duibuqi, w.wo, w.mei, w.tingjian]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Perdona, no lo he oído.»'}
+    answer: {meaning: 'Perdona, no lo he oído.'}
+    comments: []
+  - id: x.produce.women-qu-sanbu-ba
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.women-qu-sanbu-ba
+    targets: [s.women-qu-sanbu-ba]
+    context: [w.women, w.qu, w.sanbu, w.ba.particle]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «¡Vamos a dar un paseo!»'}
+    answer: {meaning: ¡Vamos a dar un paseo!}
+    comments: []
+  - id: x.nuance.dei-buyong
+    added: '2026-12-11'
+    lang: es
+    type: nuance
+    targets: [w.dei, w.buyong]
+    skills: [comprehension, discrimination]
+    prompt:
+      text: '我不得工作 y 我不用工作: ¿cuál dice «no tengo que trabajar»?'
+      no_audio: [我不得工作]
+    answer: {short: 我不用工作. 得 děi se niega con 不用 o 不必., meaning: '得 děi «tener que» no se niega con 不: su contrario es 不用 «no
+        hace falta» (o 不必). 不得 se lee dé y es «estar prohibido», otra cosa.'}
     comments: []

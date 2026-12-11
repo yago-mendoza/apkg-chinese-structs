@@ -317,3 +317,137 @@ exercises:
     answer: {meaning: Está a tres kilómetros de aquí.}
     comments:
       - {by: agent, date: '2026-12-01', kind: tip, private: false, text: '离 + sitio + distancia: 离这里三公里. El 有 delante de la cifra se puede quitar.'}
+  - id: x.dictation.menkou
+    added: 2026-12-11
+    lang: es
+    type: listen
+    targets: [w.menkou]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: men2 kou3, hanzi: 门口, pinyin: ménkǒu, meaning: 'la puerta, la entrada (de un sitio)'}
+    comments: []
+  - id: x.produce.menkou
+    added: 2026-12-11
+    lang: es
+    type: produce
+    targets: [w.menkou]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «la puerta, la entrada (de un sitio)»? Escribe el pinyin.'}
+    answer: {typed: men2 kou3, hanzi: 门口, pinyin: ménkǒu, meaning: 'la puerta, la entrada (de un sitio)'}
+    comments: []
+  - id: x.read.menkou
+    added: 2026-12-11
+    lang: es
+    type: read
+    targets: [w.menkou]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 门口}
+    answer: {hanzi: 门口, pinyin: ménkǒu, meaning: 'la puerta, la entrada (de un sitio)'}
+    comments: []
+  - id: x.dictation.zuobian
+    added: 2026-12-11
+    lang: es
+    type: listen
+    targets: [w.zuobian]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: zuo3 bian5, hanzi: 左边, pinyin: zuǒbian, meaning: la izquierda}
+    comments: []
+  - id: x.produce.zuobian
+    added: 2026-12-11
+    lang: es
+    type: produce
+    targets: [w.zuobian]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «la izquierda»? Escribe el pinyin.'}
+    answer: {typed: zuo3 bian5, hanzi: 左边, pinyin: zuǒbian, meaning: la izquierda}
+    comments: []
+  - id: x.read.zuobian
+    added: 2026-12-11
+    lang: es
+    type: read
+    targets: [w.zuobian]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 左边}
+    answer: {hanzi: 左边, pinyin: zuǒbian, meaning: la izquierda}
+    comments: []
+  - id: x.tones.zuobian
+    added: 2026-12-11
+    lang: es
+    type: tones
+    targets: [w.zuobian]
+    skills: [tones, pinyin]
+    refs: [p.neutral-tone]
+    prompt: {text: 'Escribe el tono de cada sílaba (1–4, 5 = neutro).', hanzi: 左边, pinyin: zuo bian}
+    answer: {typed: '35', hanzi: 左边, pinyin: zuǒbian, meaning: la izquierda}
+    comments: []
+  - id: x.dictation.youbian
+    added: 2026-12-11
+    lang: es
+    type: listen
+    targets: [w.youbian]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: you4 bian5, hanzi: 右边, pinyin: yòubian, meaning: la derecha}
+    comments: []
+  - id: x.produce.youbian
+    added: 2026-12-11
+    lang: es
+    type: produce
+    targets: [w.youbian]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «la derecha»? Escribe el pinyin.'}
+    answer: {typed: you4 bian5, hanzi: 右边, pinyin: yòubian, meaning: la derecha}
+    comments: []
+  - id: x.read.youbian
+    added: 2026-12-11
+    lang: es
+    type: read
+    targets: [w.youbian]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 右边}
+    answer: {hanzi: 右边, pinyin: yòubian, meaning: la derecha}
+    comments: []
+  - id: x.tones.youbian
+    added: 2026-12-11
+    lang: es
+    type: tones
+    targets: [w.youbian]
+    skills: [tones, pinyin]
+    refs: [p.neutral-tone]
+    prompt: {text: 'Escribe el tono de cada sílaba (1–4, 5 = neutro).', hanzi: 右边, pinyin: you bian}
+    answer: {typed: '45', hanzi: 右边, pinyin: yòubian, meaning: la derecha}
+    comments: []
+  - id: x.produce.wo-zai-menkou-deng-ni
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.wo-zai-menkou-deng-ni
+    targets: [s.wo-zai-menkou-deng-ni]
+    context: [w.wo, w.zai.at, w.menkou, w.deng, w.ni]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Te espero en la puerta.»'}
+    answer: {meaning: Te espero en la puerta.}
+    comments: []
+  - id: x.produce.cesuo-zai-youbian
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.cesuo-zai-youbian
+    targets: [s.cesuo-zai-youbian]
+    context: [w.cesuo, w.zai.at, w.youbian]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «El baño está a la derecha.»'}
+    answer: {meaning: El baño está a la derecha.}
+    comments: []
+  - id: x.produce.zai-zuobian
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.zai-zuobian
+    targets: [s.zai-zuobian]
+    context: [w.zai.at, w.zuobian]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «A la izquierda.»'}
+    answer: {meaning: A la izquierda.}
+    comments: []

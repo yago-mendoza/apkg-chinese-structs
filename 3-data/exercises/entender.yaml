@@ -1932,3 +1932,136 @@ exercises:
     prompt: {text: '我看不到你 y 我没看到你: ¿qué cambia?'}
     answer: {short: '看不到: no puedo verte (desde aquí). 没看到: no te vi.', meaning: '不 en medio dice que no se consigue: estás tapado o lejos. 没 + verbo cuenta lo que no pasó: estabas, pero no te vi. Con 得 (de) en medio, sí se puede: 看得到 kàndedào.'}
     comments: []
+  - id: x.produce.neige-wo-xiang-wen-yixia
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.neige-wo-xiang-wen-yixia
+    targets: [s.neige-wo-xiang-wen-yixia]
+    context: [w.na.that, w.ge, w.wo, w.xiang, w.wen, w.yixia]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Esto… quería preguntar una cosa.»'}
+    answer: {meaning: Esto… quería preguntar una cosa.}
+    comments: []
+  - id: x.produce.qingwen-na-shi-shenme
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.qingwen-na-shi-shenme
+    targets: [s.qingwen-na-shi-shenme]
+    context: [e.qingwen, w.na.that, w.shi, w.shenme]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Perdone, ¿qué es eso?»'}
+    answer: {meaning: 'Perdone, ¿qué es eso?'}
+    comments: []
+  - id: x.dictation.shibushi
+    added: 2026-12-11
+    lang: es
+    type: listen
+    targets: [w.shibushi]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: shi4 bu5 shi4, hanzi: 是不是, pinyin: shì bu shì, meaning: '¿no?, ¿verdad que…?'}
+    comments: []
+  - id: x.cloze.shibushi
+    added: 2026-12-11
+    lang: es
+    type: cloze
+    sentence: s.ni-shi-bu-shi-lei-le
+    gap: w.shibushi
+    targets: [w.shibushi]
+    context: [w.ni, w.lei, w.le]
+    skills: [production, pinyin]
+    prompt: {text: 'Completa en pinyin: «Estás cansado, ¿no?»'}
+    answer: {typed: shi4 bu5 shi4, hanzi: 是不是, pinyin: shì bu shì, meaning: '¿no?, ¿verdad que…?'}
+    comments: []
+  - id: x.read.shibushi
+    added: 2026-12-11
+    lang: es
+    type: read
+    targets: [w.shibushi]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 是不是}
+    answer: {hanzi: 是不是, pinyin: shì bu shì, meaning: '¿no?, ¿verdad que…?'}
+    comments: []
+  - id: x.tones.shibushi
+    added: 2026-12-11
+    lang: es
+    type: tones
+    targets: [w.shibushi]
+    skills: [tones, pinyin]
+    refs: [p.neutral-tone]
+    prompt: {text: 'Escribe el tono de cada sílaba (1–4, 5 = neutro).', hanzi: 是不是, pinyin: shi bu shi}
+    answer: {typed: '454', hanzi: 是不是, pinyin: shì bu shì, meaning: '¿no?, ¿verdad que…?'}
+    comments: []
+  - id: x.produce.wo-bu-zhidao-zheyang-xing-bu-xing
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.wo-bu-zhidao-zheyang-xing-bu-xing
+    targets: [s.wo-bu-zhidao-zheyang-xing-bu-xing]
+    context: [w.wo, w.bu, w.zhidao, w.zheyang, w.xing.ok]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «No sé si así vale.»'}
+    answer: {meaning: No sé si así vale.}
+    comments: []
+  - id: x.produce.shei-dou-keyi-lai
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.shei-dou-keyi-lai
+    targets: [s.shei-dou-keyi-lai]
+    context: [w.shei, w.dou, w.keyi, w.lai]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Puede venir cualquiera.»'}
+    answer: {meaning: Puede venir cualquiera.}
+    comments: []
+  - id: x.produce.wo-nali-dou-bu-xiang-qu
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.wo-nali-dou-bu-xiang-qu
+    targets: [s.wo-nali-dou-bu-xiang-qu]
+    context: [w.wo, w.nali, w.dou, w.bu, w.xiang, w.qu]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «No quiero ir a ninguna parte.»'}
+    answer: {meaning: No quiero ir a ninguna parte.}
+    comments: []
+  - id: x.produce.ni-shi-bu-shi-lei-le
+    added: 2026-12-11
+    lang: es
+    type: produce
+    sentence: s.ni-shi-bu-shi-lei-le
+    targets: [s.ni-shi-bu-shi-lei-le]
+    context: [w.ni, w.shibushi, w.lei, w.le]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Estás cansado, ¿no?»'}
+    answer: {meaning: 'Estás cansado, ¿no?'}
+    comments: []
+  - id: x.dictation.tingjian
+    added: 2026-12-11
+    lang: es
+    type: listen
+    targets: [w.tingjian]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: ting1 jian4, hanzi: 听见, pinyin: tīngjiàn, meaning: oír (que llega el sonido)}
+    comments: []
+  - id: x.produce.tingjian
+    added: 2026-12-11
+    lang: es
+    type: produce
+    targets: [w.tingjian]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «oír (que llega el sonido)»? Escribe el pinyin.'}
+    answer: {typed: ting1 jian4, hanzi: 听见, pinyin: tīngjiàn, meaning: oír (que llega el sonido)}
+    comments: []
+  - id: x.read.tingjian
+    added: 2026-12-11
+    lang: es
+    type: read
+    targets: [w.tingjian]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 听见}
+    answer: {hanzi: 听见, pinyin: tīngjiàn, meaning: oír (que llega el sonido)}
+    comments: []

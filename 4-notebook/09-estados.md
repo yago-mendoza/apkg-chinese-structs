@@ -9,6 +9,12 @@
 - ✅🃏 惨 cǎn [tsʰan˧˩˧] · terrible; pobre de ti (qué mala suerte) · _adjetivo_ · En clase: 那你太惨了！ «¡pues pobre de ti!», al contarle algo que te salió mal. · 太惨了！ es una reacción de todos los días: «¡qué mal!, ¡pobre!». · Un corazón 忄 junto a tres trazos que caen como lágrimas 彡: un corazón que llora, y la voz se hunde, cǎn.
 - ✅🃏 紧张 jǐnzhāng [tɕin˧˩˧ ʈʂɑŋ˥] · nervioso, tenso · _adjetivo_ · 紧 «apretado» + 张 «tensar un arco»: tenso como un arco a punto de disparar. 别紧张 «¡tranquilo!». · 我很紧张 «estoy nervioso». 别紧张 «tranquilo, no te pongas nervioso». Va sin 是, como un adjetivo.
 - ✅🃏 健康 jiànkāng [tɕjɛn˥˩ kʰɑŋ˥] · salud; sano · _adjetivo_ · 健 jiàn «sano» suena igual que 见 jiàn «ver», incluso el tono: solo los separa la palabra en que van (健康, 健身 frente a 看见, 再见). · 健 lleva una persona 亻 que construye 建 su cuerpo: sana y fuerte.
+- ✅🃏 看病 kànbìng [kʰan˥˩ piŋ˥˩] · pasar consulta: ir al médico, o atender (el médico) · _verbo_ · Lo dice el paciente: 我要去看病 «tengo que ir al médico». 看医生 dice lo mismo. · Que te miren 看 la enfermedad 病: ir al médico.
+- ✅🃏 还好 hái hǎo [xaɪ˧˥ xɑʊ˧˩˧] · no está mal, bien (dentro de lo que cabe) · _expresión_ · Palabra a palabra: 还 «dentro de lo que cabe» + 好 «bien»: bien, sin más. 我还好 «voy tirando»; de una película, 还好 «no está mal». · Al principio de una frase es otra cosa: 还好 «menos mal», 还好没事 «menos mal que no ha pasado nada». · Aún 还 bien 好: sigue en pie, ni más ni menos. Un «bien» con los hombros encogidos.
+- ✅🃏 还好 hái hǎo [xaɪ˧˥ xɑʊ˧˩˧] · menos mal, por suerte · _expresión_ · Al empezar la frase, 还好 es alivio: 还好没事 «menos mal que no ha pasado nada». Aquí no valora nada. · Todavía 还 bien 好 después del susto: ¡menos mal!
+- ✅🃏 还不错 hái búcuò [xaɪ˧˥ pu˧˥ tsʰwɔ˥˩] · está bastante bien · _expresión_ · Palabra a palabra: 还 «dentro de lo que cabe» + 不错 «nada mal»: «está bastante bien». 还 rebaja un poco el elogio de 不错, pero dice más que 还行. · Todavía 还 sin errores 不错: lo miras con lupa y no encuentras fallos. Bastante bien.
+- ✅🃏 挺 tǐng [tʰiŋ˧˩˧] · bastante, muy (al hablar) · _adverbio_ · 挺 es de la calle y suele cerrar con 的: 挺好的 «está bastante bien», 挺不错的. Por escrito, 很. · Va delante del adjetivo, como 很, y su grado suele quedar un poco por debajo: 挺好 «bastante bien». Frente a 还好 «no está mal», 挺好 ya es un elogio claro. · 挺: una mano 扌 que endereza algo hasta dejarlo bastante recto. Tǐng baja y vuelve a subir, como quien asiente: «bastante».
+- ✅🃏 不太 bú tài [pu˧˥ tʰaɪ˥˩] · no muy, no mucho · _nombre propio_ · Palabra a palabra: 不 «no» + 太 «demasiado»: «no demasiado», o sea, «no muy». No lleva 了: 不太好, 我不太喜欢. · 💡 Primero lo que comparten: 太 y 不太 hablan de grado. Luego se separan: 太…了 exagera y exclama (太好了！ «¡genial!») y casi siempre cierra con 了; 不太 rebaja y es la forma cortés del no (不太好 «no muy bien»), sin 了. Con 不 detrás de 太, lo negativo crece: 太不一样了 «¡qué diferente!», frente a 不太一样 «no del todo igual». · Un «no» 不 que frena al «demasiado» 太: se queda en «no muy». Bú sube y tài cae, como quien dice «bueno… no tanto».
 
 ## Contento, feliz, a gusto
 
@@ -19,6 +25,15 @@ Se solapan, pero cada una tiene su situación típica.
 - 快乐 kuàilè · felicitaciones: 生日快乐, 新年快乐
 - 幸福 xìngfú · tu vida te parece plena (familia, pareja)
 
+## Valorar algo: 还好, 还不错, 挺好的 y 太好了
+
+Los cuatro dicen que algo está bien; cambia cuánto, de menos a más. 还 rebaja, «dentro de lo que cabe»; 挺 ya elogia; 太…了 exclama.
+
+- 还好 hái hǎo · dentro de lo que cabe; como 还行 y 还可以
+- 还不错 hái búcuò · bastante bien, sin entusiasmo
+- 挺 tǐng · 挺好的: un elogio claro
+- 太好了 tài hǎo le · exclama, con 了
+
 ## Frases
 
 - ✅🃏 放心，我没事！ · fàngxīn wǒ méi shì · Tranquilo, no me pasa nada.
@@ -27,3 +42,4 @@ Se solapan, pero cada una tiene su situación típica.
 - ✅🃏 他怎么了？ · tā zěnme le · ¿Qué le pasa?
 - ✅🃏 好累啊！ · hǎo lèi a · ¡Qué cansado estoy!
 - ✅ 多喝水很健康。 · duō hē shuǐ hěn jiànkāng · Beber mucha agua es sano.
+- ✅🃏 我要去看病。 · wǒ yào qù kànbìng · Tengo que ir al médico.

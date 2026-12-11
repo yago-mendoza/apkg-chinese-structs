@@ -13,6 +13,9 @@
 - ✅🃏 中间 zhōngjiān [ʈʂʊŋ˥ tɕjɛn˥] · en medio, entre · _sustantivo_ · A + 和 + B + 中间 «entre A y B»: 超市在银行 [HSK 2] 和医院中间. · 中, una flecha que atraviesa el centro, y 间, el hueco entre las hojas de una puerta: justo en medio. Los dos tonos, altos y planos, en equilibrio.
 - ✅🃏 地点 dìdiǎn [ti˥˩ tjɛn˧˩˧] · lugar (de una cita, un evento) · _sustantivo_ · Para el sitio de algo que pasa (una reunión, un examen): 时间和地点 «la hora y el lugar». Para «sitio» en general, 地方. · 地 «suelo» + 点 «punto»: el punto del mapa donde se queda. dì cae al suelo y diǎn se clava en él.
 - ✅🃏 离 lí [li˧˥] · estar a (tal distancia) de · _verbo_ · 离 + lugar + 远 o 近: 离这里远吗？ «¿está lejos de aquí?». · Piensa en una cuerda tendida entre dos sitios: 离 mide lo que hay de uno a otro.
+- ✅🃏 门口 ménkǒu [mən˧˥ kʰoʊ˧˩˧] · la puerta, la entrada (de un sitio) · _sustantivo_ · Para quedar: 我在门口等你 «te espero en la puerta». Es el sitio de la entrada; la puerta misma es 门. · La boca 口 de la puerta 门: la entrada, donde se queda.
+- ✅🃏 左边 zuǒbian [tswɔ˧˩˧ pjɛn] · la izquierda · _sustantivo_ · 边 es «lado»: 左边 «el lado izquierdo», 右边 «el derecho», 这边 «este lado». 左 solo se usa poco al hablar. · 左 lleva abajo 工, la escuadra que sostiene la mano izquierda mientras la derecha trabaja.
+- ✅🃏 右边 yòubian [joʊ˥˩ pjɛn] · la derecha · _sustantivo_ · 边 es «lado»: 右边 «el lado derecho». Para situar algo: 厕所在右边 «el baño está a la derecha». · 右 lleva abajo 口, la boca: la mano derecha es la que se lleva la comida a la boca.
 
 ## 东, 南, 西 y 北
 
@@ -56,3 +59,6 @@ Solo los separa el tono: se distinguen de oído por cómo sube o baja la voz.
 - ✅ 我不知道时间和地点。 · wǒ bù zhīdao shíjiān hé dìdiǎn · No sé la hora ni el lugar.
 - ✅🃏 离这里远吗？ · lí zhèlǐ yuǎn ma · ¿Está lejos de aquí?
 - ✅🃏 离这里有三公里。 · lí zhèlǐ yǒu sān gōnglǐ · Está a tres kilómetros de aquí.
+- ✅🃏 我在门口等你。 · wǒ zài ménkǒu děng nǐ · Te espero en la puerta.
+- ✅🃏 厕所在右边。 · cèsuǒ zài yòubian · El baño está a la derecha.
+- ✅🃏 在左边。 · zài zuǒbian · A la izquierda.

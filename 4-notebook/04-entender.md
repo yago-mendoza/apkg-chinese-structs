@@ -9,7 +9,7 @@
 - ✅🃏 意思 yìsi [i˥˩ sɯ] · significado, sentido · _sustantivo_ · 这个是什么意思？ «¿qué significa esto?». Es el mismo 意思 de 不好意思, literalmente «no es buena intención». · 意: una voz 音 que sale del corazón 心: una intención. 思: un campo 田 de ideas cultivado en el corazón 心: pensar. · 什么意思？ «¿qué significa?»; 我的意思是… «lo que quiero decir es…». · 你是什么意思？ puede sonar desafiante; sin tensión, 你是说…？ «¿quieres decir que…?». · 意 y 思 casi nunca van solos. · Para corregirte al hablar: 不对 «no, espera», 其实 qíshí [HSK 3] «en realidad», 应该说 «mejor dicho», 我的意思是… «lo que quiero decir es…». Mientras piensas, 呃 è, «eh…».
 - ✅🃏 清楚 qīngchu [tɕʰiŋ˥ ʈʂʰu] · claro, nítido (que se ve o se oye bien) · _adjetivo_ · 我没听清楚 «no lo he oído bien»: el problema es el sonido, no entenderlo. 清 lleva 青 qīng, que le da el sonido, como a 请 qǐng. · Detrás del verbo, 清楚 dice que algo se percibe bien: 听清楚 «oír bien», 看清楚 «ver bien», 说清楚 «explicar bien». · 💡 Oírlo y no entenderlo: 听不懂. No oír nada: 听不见. · Agua limpia 清 donde se ve el fondo: claro. Qīng, alto y nítido; chu, flojo.
 - ✅🃏 读 dú [tu˧˥] · leer (en voz alta) · _verbo_ · 这个字怎么读？ «¿cómo se lee este carácter?». Leer para uno mismo, en silencio, también es 看: 看书 «leer un libro». · Dú sube, como la voz que se alza al leer en voz alta.
-- ✅🃏 慢 màn [man˥˩] · lento, despacio · _adjetivo_ · 请说慢一点 «hable un poco más despacio, por favor». Lo contrario es 快 kuài «rápido». · Tu corazón 忄 quiere avanzar, pero una mano 又 tiene que desenredar una red 罒 que ha atrapado al sol 日: tira con tanto cuidado, tan despacio, que parece que el día no acaba nunca.
+- ✅🃏 慢 màn [man˥˩] · lento, despacio · _adjetivo_ · 请说慢一点 «hable un poco más despacio, por favor». Lo contrario es 快 kuài «rápido». · Tu corazón 忄 quiere avanzar, pero una mano 又 tiene que desenredar una red 罒 que ha atrapado al sol 日: tira con tanto cuidado, tan despacio, que parece que el día no acaba nunca. · Un señor con las piernas malformadas, cruzadas, que se apoya en un palo: por eso va lento.
 - ✅🃏 一点 yìdiǎn [i˥˩ tjɛn˧˩˧] · un poco (de una cantidad o de una cualidad) · _adverbio_ · Va detrás de un adjetivo para pedir «un poco más así»: 慢一点 «más despacio», 便宜一点 «más barato». «Un poco» de una acción es 一下: 等一下. · Delante de un nombre, «un poco de»: 一点水. Detrás de un verbo, «un poco»: 吃一点. · Con 有 delante del adjetivo es una queja: 有点贵 «es un poco caro»; 贵一点 es «un poco más caro». · 点 parece un dispensador de jabón soltando sus gotas: 一点, una dosis pequeña, «un poco». · 💡 Tres yi que se confunden: 一下 «un momento», detrás del verbo (你等一下); 一定 «seguro», delante (我一定来); 一点 «un poco», de cantidad (便宜一点).
 - ✅🃏 这样 zhèyàng [ʈʂɤ˥˩ jɑŋ˥˩] · así, de esta manera · _pronombre_ · 这样说对吗？ «¿se dice así?». 那样 nàyàng es «así, como eso». · La forma 样 de esto 这: así. Las dos sílabas caen, como la mano que lo enseña: «¡así!».
 - ✅🃏 说话 shuōhuà [ʂwɔ˥ xwa˥˩] · hablar (con alguien) · _verbo_ · Palabra a palabra: 说 «decir» + 话 «palabras»: hablar, sin decir de qué. Con un idioma va 说 solo: 说中文. 别说话 «no hables», «calla». · Decir 说 palabras 话: hablar. Shuō se queda alto y huà cae, como una frase que acaba.
@@ -33,6 +33,8 @@
 - ✅🃏 水平 shuǐpíng [ʂweɪ˧˩˧ pʰiŋ˧˥] · nivel · _sustantivo_ · El nivel del agua 水 cuando está plana 平: el nivel de algo o de alguien. 你的中文水平很高 «tu chino es de nivel». · En clase: 太有水平了 alaba lo hecho, el nivel de un plato o de un trabajo (你做饭太有水平了); 太厉害了 alaba a la persona.
 - ✅🃏 认为 rènwéi [ʐən˥˩ weɪ˧˥] · opinar, considerar · _verbo_ · 我认为 es «considero, opino»: más formal que 我觉得, que es lo que se dice en la charla. · Reconocer 认 algo como 为 tal: «lo considero así». Rèn cae firme, wéi sube.
 - ✅🃏 英语 Yīngyǔ [iŋ˥ y˧˩˧] · inglés (el idioma) · _nombre propio_ · 英语 y 英文 son los dos «inglés»; 英语 es la lengua que se habla, 英文 sobre todo la escrita, pero en la charla se cruzan. · El 英 de 英国 «Inglaterra» y 语 «lengua» (讠, la palabra): la lengua de Inglaterra.
+- ✅🃏 是不是 shì bu shì [ʂɨ˥˩ pu ʂɨ˥˩] · ¿no?, ¿verdad que…? · _verbo_ · Pregunta sí o no con 是 y 不是: 你是不是累了？ «estás cansado, ¿no?». Delante del verbo pregunta por todo lo que sigue. · Sí 是, no 不是: la pregunta pone las dos respuestas sobre la mesa.
+- ✅🃏 听见 tīngjiàn [tʰiŋ˥ tɕjɛn˥˩] · oír (que llega el sonido) · _verbo_ · 听 es escuchar; 见 dice que llega: 听见 «oír». 没听见 «no lo he oído», 听不见 «no se oye». · Escuchar 听 y que se vea 见 el resultado: el sonido te llega.
 
 ## 话 huà y 花 huā
 
@@ -139,3 +141,7 @@ Delante del verbo, de menos a más: 他可能来 «puede que venga», 他会来 
 - ✅🃏 我真的不知道。 · wǒ zhēnde bù zhīdao · De verdad que no lo sé.
 - ✅🃏 你会说英语吗？ · nǐ huì shuō Yīngyǔ ma · ¿Hablas inglés?
 - ✅🃏 我用英语说吧。 · wǒ yòng Yīngyǔ shuō ba · Te lo digo en inglés.
+- ✅🃏 我不知道这样行不行。 · wǒ bù zhīdao zhèyàng xíng bu xíng · No sé si así vale.
+- ✅🃏 谁都可以来。 · shéi dōu kěyǐ lái · Puede venir cualquiera.
+- ✅🃏 我哪里都不想去。 · wǒ nǎlǐ dōu bù xiǎng qù · No quiero ir a ninguna parte.
+- ✅🃏 你是不是累了？ · nǐ shì bu shì lèi le · Estás cansado, ¿no?

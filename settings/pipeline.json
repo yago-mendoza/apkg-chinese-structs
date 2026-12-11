@@ -751,19 +751,19 @@
    "id": "useful-say",
    "group": "sentences",
    "title": "Lo útil, también para decir",
-   "explain": "Un ejemplo útil que dirías tú se practica también de español a chino; solo se queda para oír si lo dice otro (el camarero, un precio), con su motivo.",
+   "explain": "Una fórmula o un ejemplo útil que dirías tú se practica también de español a chino; solo se queda para oír si lo dice otro (el camarero, un precio), con su motivo.",
    "type": "toggle",
    "default": true,
    "value": true,
    "promptFragment": {
-    "true": "Un ejemplo con `useful: true` que dirías tú lleva `use: say` y gana su tarjeta de español a chino. Se queda en `hear` solo si lo dice otro (el camarero, un precio, una hora que te dan), con `use_reason`.",
+    "true": "Toda fórmula o expresión corta que dirías tú (对吧, 您好, 好冷！) lleva `use: say` y su tarjeta de español a chino, igual que un ejemplo con `useful: true`. Se queda en `hear` solo lo que dice otro (el camarero, un precio, una hora que te dan, 请慢用, 慢走), con `use_reason`.",
     "false": "Un ejemplo útil gana las tarjetas de su `use`, sea cual sea."
    },
    "enforcedBy": "`useful_hear_only` en `check` (aviso; `use_reason` con motivo)",
    "deterministic": true,
    "step": "3, 7",
    "rule": "goal «Cómo se practican las frases» (tarjetas para las fórmulas)",
-   "answer": "YAGO, 2026-12-03 y 04, en los apuntes del lote 021 (docs/decisions.md)"
+   "answer": "YAGO, 2026-12-03 y 04, en los apuntes del lote 021; ampliada a las fórmulas y expresiones cortas el 2026-12-09 (lote 022) (docs/decisions.md)"
   },
   {
    "id": "pasted-lists",
@@ -1146,6 +1146,24 @@
    "answer": "respuestas a las 36 preguntas, 2026-11-30",
    "step": "6, 7",
    "rule": "goal «Huecos y propuestas»"
+  },
+  {
+   "id": "alike-then-nuance",
+   "group": "card-types",
+   "title": "Primero lo parecido, luego el matiz",
+   "explain": "Lo que se parece se presenta junto y empieza por lo que comparte, la idea común; después, lo que separa a cada uno.",
+   "type": "toggle",
+   "default": true,
+   "value": true,
+   "promptFragment": {
+    "true": "Cuando varias palabras o fórmulas se parecen (行 / 好 / 可以; 还好 / 还行 / 还不错), se agrupan y se explican primero por lo que comparten, como modelo mental, y luego por lo que las separa, una diferencia por pieza: la `explanation` de un grupo abre con lo común y cada `cue` da solo lo distintivo; la respuesta larga de un matiz, el «Para entender» y la lección empiezan por lo común.",
+    "false": "Cada pieza se explica por separado, por su diferencia."
+   },
+   "enforcedBy": "criterio del agente",
+   "deterministic": false,
+   "step": "3, 7",
+   "rule": "goal «Cómo se practican las frases» (primero lo parecido)",
+   "answer": "YAGO, 2026-12-11, en el encargo del lote 022: «Empieza por lo parecido, luego matiza»"
   },
   {
    "id": "examples-on-back",

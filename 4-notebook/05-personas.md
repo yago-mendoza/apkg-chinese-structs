@@ -28,7 +28,7 @@
 - ✅🃏 小朋友 xiǎopéngyǒu [ɕjɑʊ˧˩˧ pʰɤŋ˧˥ joʊ˧˩˧] · niño, niña (al hablarle) · _sustantivo_ · Así se llama a un niño que no conoces: 小朋友，你几岁？. · El amigo 朋友 pequeño 小: así se llama a cualquier niño, como un «amiguito».
 - ✅🃏 跟 gēn [kən˥] · con (alguien) · _preposición_ · 跟 + persona + verbo: 你想跟我一起吃饭吗？ «¿quieres comer conmigo?». Suele ir con 一起. · 跟我来 «sígueme»: 跟 también es «seguir». 跟 dice con quién y 一起, que juntos; se juntan a menudo: 我跟你(一起)去 «voy contigo». · Gēn, alto y plano, como una sombra que va siempre a tu misma altura: con alguien, pegado a él. · 跟他说 y 对他说 son los dos «decirle»: 跟 suena a charla entre los dos; 对, a dirigirse a él (对他说：“谢谢”).
 - ✅🃏 一起 yìqǐ [i˥˩ tɕʰi˧˩˧] · juntos · _sustantivo_ · Va delante del verbo: 一起吃饭 «comer juntos». · 一起: varias personas que se levantan 起 a la vez, como una sola 一: juntos. · 💡 一起 va delante del verbo: 我们一起去吧 «vamos juntos». Con alguien: 跟 + persona + 一起 + verbo, 我跟你一起去.
-- ✅🃏 给 gěi [keɪ˧˩˧] · a, para (alguien) · _preposición_ · 给 + persona va delante del verbo: 给我打电话 «llámame». Suelto, el verbo 给 es «dar». · Gěi baja y sube, como la mano que baja a coger algo y sube para dártelo: para ti.
+- ✅🃏 给 gěi [keɪ˧˩˧] · a, para (alguien) · _preposición_ · 给 + persona va delante del verbo: 给我打电话 «llámame». Suelto, el verbo 给 es «dar». · Gěi baja y sube, como la mano que baja a coger algo y sube para dártelo: para ti. · A la derecha se ve un chinito que trae cosas para dar.
 - ✅🃏 男 nán [nan˧˥] · hombre, masculino (en carteles: 男) · _adjetivo_ · En las puertas de los baños: 男 «hombres», 女 «mujeres». 男朋友 «novio». · El campo 田 y la fuerza 力: el hombre que levanta la azada. Nán sube, como la azada que se alza.
 - ✅🃏 女 nǚ [ny˧˩˧] · mujer, femenino (en carteles: 女) · _adjetivo_ · En las puertas de los baños: 女 «mujeres», 男 «hombres». 女朋友 «novia»; 女儿 «hija». · Nǚ se hunde y vuelve a subir, como la figura que se arrodilla y se levanta: mujer.
 - ✅🃏 同学 tóngxué [tʰʊŋ˧˥ ɕɥœ˧˥] · compañero de clase · _sustantivo_ · Palabra a palabra: 同 «mismo» + 学 «estudiar»: el que estudia contigo. · Con 同 también se forman 同事 tóngshì «compañero de trabajo» [HSK 2] y 同时 «al mismo tiempo» [HSK 2]. · Los que estudian 学 en el mismo 同 sitio. Tóng y xué suben los dos, como dos manos que se levantan a la vez en clase.
@@ -201,3 +201,4 @@ El mismo 教 delante y casi el mismo sonido: solo el tono del final los separa.
 - ✅ 除了他，大家都来了。 · chúle tā dàjiā dōu lái le · Han venido todos menos él.
 - ✅🃏 还有我！ · háiyǒu wǒ · ¡Y yo también!
 - ✅🃏 这位女士是我的老师。 · zhè wèi nǚshì shì wǒ de lǎoshī · Esta señora es mi profesora.
+- ✅ 有的人喜欢游泳，有的人不喜欢。 · yǒude rén xǐhuan yóuyǒng yǒude rén bù xǐhuan · A unos les gusta nadar y a otros no.
