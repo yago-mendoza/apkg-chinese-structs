@@ -10,7 +10,7 @@ Todo lo aprendido, por temas. ✅ aprender · 🟡 reconocer · ❌ descartado �
 - [Entender y preguntar](04-entender.md) · 40 entradas, 92 frases
 - [Personas y pronombres](05-personas.md) · 71 entradas, 51 frases
 - [Presentarse](06-presentarse.md) · 63 entradas, 150 frases
-- [Familia](07-familia.md) · 29 entradas, 28 frases
+- [Familia](07-familia.md) · 26 entradas, 28 frases
 - [Describir](08-describir.md) · 78 entradas, 117 frases
 - [Cómo estás y cómo te sientes](09-estados.md) · 29 entradas, 23 frases
 - [Colores](10-colores.md) · 6 entradas, 0 frases
