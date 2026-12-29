@@ -29,6 +29,9 @@
 - ✅🃏 太阳 tàiyáng [tʰaɪ˥˩ jɑŋ˧˥] · sol · _sustantivo_ · 今天太阳很大 «hoy pega el sol». · Lo más 太 luminoso 阳: el sol.
 - ✅🃏 阴天 yīntiān [in˥ tʰjɛn˥] · día nublado · _sustantivo_ · 今天是阴天 «hoy está nublado». Lo contrario, 晴天 «día soleado». · El día 天 a la sombra 阴: sin sol, nublado.
 - ✅🃏 度 dù [tu˥˩] · grado (de temperatura) · _clasificador_ · Va detrás del número: 今天三十度 «hoy estamos a treinta grados». Bajo cero, 零下五度. · Dù cae, como el mercurio del termómetro.
+- ✅🃏 低 dī [ti˥] · bajo (nivel) · _adjetivo_ · 最低 es el mínimo. Para temperatura se contrapone a 最高.
+- ✅🃏 零下 língxià [liŋ˧˥ ɕja˥˩] · bajo cero · _sustantivo_ · 零下九度 son nueve grados bajo cero.
+- ✅🃏 阳光 yángguāng [jɑŋ˧˥ kwɑŋ˥] · luz del sol · _sustantivo_ · 阳光真好 celebra la luz que hace.
 
 ## 热 rè y 日 rì
 
@@ -87,3 +90,5 @@ Los cuatro dicen qué temperatura hace. Dos se agradecen, 暖和 y 凉快; los o
 - ✅🃏 今天太阳很大。 · jīntiān tàiyáng hěn dà · Hoy pega fuerte el sol.
 - ✅🃏 今天是阴天。 · jīntiān shì yīntiān · Hoy está nublado.
 - ✅🃏 今天三十度。 · jīntiān sān shí dù · Hoy estamos a treinta grados.
+- ✅🃏 最高零度，最低零下九度。 · zuì gāo líng dù zuì dī língxià jiǔ dù · Máxima de cero grados, mínima de nueve bajo cero.
+- ✅ 今天阳光真好。 · jīntiān yángguāng zhēn hǎo · Qué sol más agradable hace hoy.

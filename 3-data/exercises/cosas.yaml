@@ -2852,15 +2852,6 @@ exercises:
     prompt: {text: 'Dilo en chino, en voz alta: «¡No te muevas!»'}
     answer: {meaning: ¡No te muevas!}
     comments: []
-  - id: x.nuance.tingbujian-buting
-    added: '2026-11-06'
-    lang: es
-    type: nuance
-    targets: [w.ting, w.jian, w.tingjian]
-    skills: [comprehension, discrimination]
-    prompt: {text: '我听不见, 我没听见 y 我不听: ¿qué cambia?'}
-    answer: {short: '听不见: no te llega · 没听见: se te escapó · 不听: no quieres.', meaning: 'Los tres son no enterarse. 听不见: quieres oír, pero no te llega el sonido. 没听见: no lo has oído, porque estabas distraído o no estabas. 不听: no quieres escuchar, no haces caso.'}
-    comments: []
   - id: x.contrast.zhe
     added: 2026-11-06
     lang: es
@@ -3248,4 +3239,45 @@ exercises:
     answer: {short: '看: mirar · 看见: ver (llega a verse) · 看懂: entender lo que ves o lees', meaning: 'Los tres son mirar. 看 es
         la acción, sin saber cómo acaba; 看见 dice que llegaste a verlo; 看懂, que además lo entendiste. 我看了，但是没看懂 «lo he leído,
         pero no lo he entendido».'}
+    comments: []
+  - id: x.nuance.tingbujian-buting
+    added: '2026-11-06'
+    lang: es
+    type: nuance
+    targets:
+    - w.ting
+    - w.jian
+    - w.tingjian
+    skills:
+    - comprehension
+    - discrimination
+    prompt:
+      text: Desde aquí no me llega el sonido, aunque quiero oírlo. ¿听不见, 没听见, 不听 o 听不懂?
+    answer:
+      short: 听不见
+      meaning: El sonido no llega.
+    comments: []
+  - id: x.nuance.refuse-to-listen
+    added: '2026-12-29'
+    lang: es
+    type: nuance
+    targets:
+    - w.ting
+    skills:
+    - comprehension
+    - discrimination
+    prompt:
+      text: Le doy un consejo y se niega a escucharme. ¿听不见, 没听见, 不听 o 听不懂?
+    answer:
+      short: 不听
+      meaning: Es una negativa a escuchar.
+    comments: []
+  - id: x.charsound.jue-2
+    added: 2026-12-29
+    lang: es
+    type: charsound
+    targets: [w.jueding, w.jiejue]
+    skills: [reading, pinyin, tones]
+    prompt: {text: '¿Cómo suena este hanzi? Escribe la sílaba con su tono.', hanzi: 决}
+    answer: {typed: jue2, hanzi: 决, pinyin: jué, meaning: 'Sale en 决定 juédìng «decidir; decisión», 解决 jiějué «resolver».'}
     comments: []

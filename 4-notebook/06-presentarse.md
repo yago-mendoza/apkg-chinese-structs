@@ -10,14 +10,14 @@
 - ✅ 美 měi · bonito; (en 美国) América
 - ✅🃏 中文 Zhōngwén [ʈʂʊŋ˥ wən˧˥] · chino (la lengua) · _nombre propio_ · 中: una flecha 丨 clavada en el centro de la diana 口. 文: un pecho con un tatuaje, la escritura. La escritura del país del centro. · Modificador + núcleo: 中 «China» especifica 文 «lengua, escritura».
 - ✅🃏 是 shì [ʂɨ˥˩] · ser · _verbo_ · 是: el sol 日 sobre un pie 疋 que camina recto: lo que está a plena luz, lo que es. Shì cae seco, como un sello. · 是 une dos nombres: 我是学生. Con un adjetivo va 很: 我很高, nunca 我是高.
-- ✅🃏 不 bù [pu˥˩] · no · _adverbio_ · 不: un pájaro que vuela hacia el cielo 一 y choca con él: no pasa. Bù cae en seco, como un portazo.
+- ✅🃏 不 bù [pu˥˩] · no · _adverbio_ · Antes de un cuarto tono se oye bú, como en 不是 bú shì. Ante otros tonos, bù, como en 不想 bù xiǎng. En 不会 bú huì cuenta el tono que sigue. · 不: un pájaro que vuela hacia el cielo 一 y choca con él: no pasa. Bù cae en seco, como un portazo.
 - ✅🃏 吗 ma [ma] · ¿…? (convierte la frase en pregunta de sí o no) · _partícula_ · 吗: una boca 口 que le pregunta algo al caballo 马. La pregunta se queda colgando, sin tono. · Partícula final que convierte una afirmación en una pregunta de sí o no.
 - ✅🃏 呢 ne [nɤ] · ¿y…? (devuelve la pregunta) · _partícula_ · Una boca 口 ve a alguien sentado 匕 bajo un techo 尸 (juntos, 尼) y le devuelve la pregunta: «¿y tú?».
 - ✅🃏 也 yě [jɛ˧˩˧] · también · _adverbio_ · 也 parece una serpiente enroscada que se suma a la fila: «yo también». Yě baja y vuelve a subir, como su curva.
-- ✅🃏 都 dōu [toʊ˥] · todos, ambos (adverbio) · _adverbio_ · 都: 者 «los que» junto a 阝, la muralla de una ciudad: todos los de la ciudad, sin excepción. Dōu, alto y plano, como la campana que los llama a todos. · 💡 都 lo incluye todo, hasta el extremo. Todos: 我们都来了. Hasta los niños: 孩子都知道. Ya, de tan tarde: 都十二点了 «ya son las doce».
-- ✅🃏 的 de [tɤ] · de (posesión: 我的 = mi) · _partícula_ · No tiene una sola traducción: 我的 «mío», 这是我的 «es mío», 真的 «de verdad». Une lo que describe con lo descrito. · Como los otros «conejitos» (对, 时, 狗), 的 lleva una pieza a cada lado; aquí, un palito encima las une, como 的 une al dueño con lo suyo: 我的书. · Al final de la frase, 的 reafirma ante el otro: 你可以的！ «¡que sí, que puedes!», 他会来的 «vendrá, ya verás», 没事的 «no pasa nada, tranquilo». 一定 dice lo seguro que estás; 的, que lo afirmas con convicción: 你一定可以的.
+- ✅🃏 都 dōu [toʊ˥] · todos, ambos (adverbio) · _adverbio_ · 每天早上我都喝咖啡 y 我每天早上都喝咖啡 son naturales. 都 abarca todas las mañanas. En 他们都是西班牙人 abarca a todos, o a ambos si son dos. · 都: 者 «los que» junto a 阝, la muralla de una ciudad: todos los de la ciudad, sin excepción. Dōu, alto y plano, como la campana que los llama a todos. · 💡 都 lo incluye todo, hasta el extremo. Todos: 我们都来了. Hasta los niños: 孩子都知道. Ya, de tan tarde: 都十二点了 «ya son las doce».
+- ✅🃏 的 de [tɤ] · de (posesión: 我的 = mi) · _partícula_ · 我自己做的蛋糕 [HSK 5] es el pastel que hice. 我自己的蛋糕 [HSK 5] es mi propio pastel. Para vínculos próximos es normal omitir 的, como en 我朋友家. · No tiene una sola traducción: 我的 «mío», 这是我的 «es mío», 真的 «de verdad». Une lo que describe con lo descrito. · Como los otros «conejitos» (对, 时, 狗), 的 lleva una pieza a cada lado; aquí, un palito encima las une, como 的 une al dueño con lo suyo: 我的书. · Al final de la frase, 的 reafirma ante el otro: 你可以的！ «¡que sí, que puedes!», 他会来的 «vendrá, ya verás», 没事的 «no pasa nada, tranquilo». 一定 dice lo seguro que estás; 的, que lo afirmas con convicción: 你一定可以的.
 - ✅🃏 叫 jiào [tɕjɑʊ˥˩] · llamarse · _verbo_ · 叫: una boca 口 que grita junto a una cuerda enredada 丩: te llaman a voces por tu nombre. Jiào cae, como un grito. · Para confirmar si alguien es una persona se pregunta 你是张丽吗？, no 你叫张丽吗？.
-- ✅🃏 什么 shénme [ʂən˧˥ mɤ] · qué · _interrogativo_ · 什: una persona 亻 junto a un diez 十: diez personas preguntando a la vez «¿qué?». Shén sube, como la voz que pregunta. · 什么 va donde iría la respuesta, sin cambiar el orden: 他叫什么名字？ o 他的名字是什么？ (la primera es la más corriente).
+- ✅🃏 什么 shénme [ʂən˧˥ mɤ] · qué · _interrogativo_ · 你还等什么？ anima a actuar y 谢什么呀 quita importancia al favor. 你懂什么？ suele ser despectivo. El tono hace que 什么 pueda dejar de ser una pregunta literal. · 什: una persona 亻 junto a un diez 十: diez personas preguntando a la vez «¿qué?». Shén sube, como la voz que pregunta. · 什么 va donde iría la respuesta, sin cambiar el orden: 他叫什么名字？ o 他的名字是什么？ (la primera es la más corriente).
 - ✅🃏 名字 míngzi [miŋ˧˥ tsɯ] · nombre · _sustantivo_ · 名: de noche 夕 no se ve a nadie, así que abres la boca 口 y dices tu nombre. 字: un niño 子 bajo el techo 宀, aprendiendo a escribirlo.
 - ✅🃏 认识 rènshi [ʐən˥˩ ʂɨ] · conocer (a alguien) · _verbo_ · 认: unas palabras 讠 junto a una persona 人: conoces a alguien cuando ya habéis hablado. Rèn cae, como un «¡ah, eres tú!». · 认 «reconocer» + 识 «distinguir»: conocer a alguien, estar familiarizado con algo. · 识 aporta la idea de distinguir algo de lo demás porque se conoce.
 - ✅🃏 高兴 gāoxìng [kɑʊ˥ ɕiŋ˥˩] · contento · _adjetivo_ · 高 es una torre alta, y 兴 lleva chispas ⺍ sobre unas piernas 八 que saltan: contento, por las nubes. Gāo se queda arriba, plano. · Con 很 y sin 是: 我很高兴, nunca 我是高兴. Para contestar a 认识你很高兴 basta 我也很高兴.
@@ -30,9 +30,9 @@
 - ✅🃏 北京 Běijīng [peɪ˧˩˧ tɕiŋ˥] · Pekín · _nombre propio_ · Literalmente «capital del norte»: 北 běi «norte» + 京 jīng «capital». · 京 es un edificio alto sobre una colina, la parte de arriba de 高.
 - ✅ 大卫 Dàwèi [ta˥˩ weɪ˥˩] · David (nombre de ejemplo) · _nombre propio_
 - ✅🃏 先生 xiānsheng [ɕjɛn˥ ʂɤŋ] · señor (tras el apellido) · _sustantivo_ · El que nació 生 antes 先 que tú merece «señor». Xiān va alto y plano, como un sombrero de copa. · Detrás del apellido: 白先生 «el señor Bai». Es como se llama a alguien en un trato formal; no por el nombre completo. · 先 «antes» + 生 «nacer»: el que nació antes.
-- ✅🃏 哪 nǎ [na˧˩˧] · qué, cuál · _interrogativo_ · Ves varias cosas y abres la boca 口 para preguntar: «¿cuál de esas 那 quieres?». La boca convierte «ese» en una pregunta, y el tono también cambia: 那 nà baja, 哪 nǎ baja y sube. · Si sabes decir «uno», cambia 一 por 哪 y deja lo demás: de 一天 sale 哪天; de 一个人, 哪个人; de 一本书, 哪本书. 你是哪国人？ es una expresión hecha, sin 个. · 💡 哪 + clasificador: cambia 一 por 哪 y deja el resto. 一个人, 哪个人; 一本书, 哪本书; 一天, 哪天 (sin 个). 哪国人 es fija.
+- ✅🃏 哪 nǎ [na˧˩˧] · qué, cuál · _interrogativo_ · 哪 nǎ pregunta cuál. 啊 a expresa una reacción. Fíjate en el orden de las piezas de la derecha, 那 en 哪 y 阿 en 啊. · Ves varias cosas y abres la boca 口 para preguntar: «¿cuál de esas 那 quieres?». La boca convierte «ese» en una pregunta, y el tono también cambia: 那 nà baja, 哪 nǎ baja y sube. · Si sabes decir «uno», cambia 一 por 哪 y deja lo demás: de 一天 sale 哪天; de 一个人, 哪个人; de 一本书, 哪本书. 你是哪国人？ es una expresión hecha, sin 个. · 💡 哪 + clasificador: cambia 一 por 哪 y deja el resto. 一个人, 哪个人; 一本书, 哪本书; 一天, 哪天 (sin 个). 哪国人 es fija.
 - ✅🃏 国 guó [kwɔ˧˥] · país · _sustantivo_ · 国: una frontera 囗 que guarda un tesoro de jade 玉: el país. Guó sube, como la bandera por su mástil. · En los nombres de países: 中国, 美国. 你是哪国人？ «¿de qué país eres?». · En 中国, 中 zhōng «centro» va delante y 国 guó «país» detrás: «el país del centro». · 💡 国 detrás del nombre hace el país: 中国, 美国. País + 人, la nacionalidad: 中国人. Suelto casi no se usa: 外国, 国家.
-- ✅🃏 会 huì [xweɪ˥˩] · saber (hacer algo) · _verbo_ · 会: una persona 人 sobre una nube 云 de palabras: el que sabe hacer algo lo hace con soltura. Huì cae, seguro de sí. · Saber hacer algo aprendido: 我会说中文. «Saber un dato» es otra palabra, 知道 zhīdào [HSK 1].
+- ✅🃏 会 huì [xweɪ˥˩] · saber (hacer algo) · _verbo_ · 会游泳 es saber nadar. 今天能游泳 es poder nadar hoy. 可以游泳 puede dar permiso. 行 aprueba un plan. Hay solapamiento según quién pregunte. · 会: una persona 人 sobre una nube 云 de palabras: el que sabe hacer algo lo hace con soltura. Huì cae, seguro de sí. · Saber hacer algo aprendido: 我会说中文. «Saber un dato» es otra palabra, 知道 zhīdào [HSK 1].
 - ✅🃏 学习 xuéxí [ɕɥœ˧˥ ɕi˧˥] · estudiar, aprender · _verbo_ · 学 «aprender» + 习 «practicar». 学生 «estudiante» lleva el mismo 学. · 习 xí «practicar»: una esquina de mesa con dos utensilios dentro. · 💡 Estudiar y aprender son el mismo verbo: 学习, o 学 a secas. 我学习中文 «estudio chino»; 我想学游泳 «quiero aprender a nadar».
 - ✅ 成龙 Chéng Lóng [ʈʂʰɤŋ˧˥ lʊŋ˧˥] · Jackie Chan · _nombre propio_ · Su apellido es 成 y su nombre, 龙 «dragón»: 他姓成，叫成龙.
 - ✅🃏 英国 Yīngguó [iŋ˥ kwɔ˧˥] · Reino Unido, Inglaterra · _nombre propio_ · 英 yīng suena a «Eng-», de England. Lleva hierba 艹 arriba: los prados ingleses.
@@ -40,7 +40,7 @@
 - ✅🃏 出生 chūshēng [ʈʂʰu˥ ʂɤŋ˥] · nacer · _verbo_ · 出 «salir» + 生 «nacer»: salir al mundo. · 出生 es salir a la vida; y lleva dos tonos altos y planos, como el golpe de gong del momento en que sales.
 - ✅🃏 属 shǔ [ʂu˧˩˧] · ser (de un signo del zodiaco) · _verbo_ · 我属马 «soy caballo»: el signo del año en que naciste. Se pregunta 你属什么？. · Llevas dentro tu animal del zodiaco: 尸 es el cuerpo que lo envuelve, y dentro se ven la cabeza cuadrada y la cola del animal.
 - ✅🃏 猜 cāi [tsʰaɪ˥] · adivinar · _verbo_ · 猜: un perro 犭 olfatea algo verde 青 escondido entre la hierba y adivina qué es. Cāi, alto y plano, como el olfato atento.
-- ✅🃏 觉得 juéde [tɕɥœ˧˥ tɤ] · creer, parecerle a uno · _verbo_ · Para dar tu opinión: 我觉得很好 «me parece bien». 你觉得怎么样？ «¿qué te parece?». · Ves 见 algo bajo una cubierta 冖 y te saltan tres chispas ⺍ en la cabeza: «¡creo que sé qué es!». Para comprobarlo das un paso 彳 al amanecer 旦 y lo tanteas con la mano 寸: después de verlo y tocarlo, dices «me parece que…». Y juéde suena a «juzgar», opinar. · 💡 Para una opinión, 觉得: 我觉得很好. 我想 es querer o tener pensado: 我想去中国. Y 怎么样 pregunta «¿qué tal?»; 你觉得怎么样？, «¿qué te parece?». · 觉得 es opinar o notar; 感到 gǎndào [HSK 2] subraya que sientes algo: 我感到很开心. Hablando, 觉得 vale para los dos: 我觉得很开心.
+- ✅🃏 觉得 juéde [tɕɥœ˧˥ tɤ] · creer, parecerle a uno · _verbo_ · 我觉得… introduce tu opinión. 你不问我为什么学中文吗？ invita a preguntar. 你是不是… pide confirmación y puede sonar insistente según la entonación, no es brusco por definición. · Para dar tu opinión: 我觉得很好 «me parece bien». 你觉得怎么样？ «¿qué te parece?». · Ves 见 algo bajo una cubierta 冖 y te saltan tres chispas ⺍ en la cabeza: «¡creo que sé qué es!». Para comprobarlo das un paso 彳 al amanecer 旦 y lo tanteas con la mano 寸: después de verlo y tocarlo, dices «me parece que…». Y juéde suena a «juzgar», opinar. · 💡 Para una opinión, 觉得: 我觉得很好. 我想 es querer o tener pensado: 我想去中国. Y 怎么样 pregunta «¿qué tal?»; 你觉得怎么样？, «¿qué te parece?». · 觉得 es opinar o notar; 感到 gǎndào [HSK 2] subraya que sientes algo: 我感到很开心. Hablando, 觉得 vale para los dos: 我觉得很开心.
 - ✅🃏 王 Wáng [wɑŋ˧˥] · Wang (apellido) · _sustantivo_ · 王: tres rayas, el cielo, el hombre y la tierra, unidas por un trazo: el rey. Como apellido, Wáng sube, como quien sube al trono. · Como palabra suelta, 王 es «rey» [HSK 4]; aquí es el apellido.
 - ✅🃏 哪个 nǎge [na˧˩˧ kɤ] · cuál, qué (de varios) · _interrogativo_ · 哪 pregunta y 个 señala una cosa: «¿cuál de ellas?». Nǎ baja y sube, como el dedo que duda entre varias. · Palabra a palabra: 哪 «cuál» + 个, el clasificador. Para elegir entre varios: 哪个人？ «¿qué persona?», 哪个国家？ «¿qué país?».
 - ✅🃏 国家 guójiā [kwɔ˧˥ tɕja˥] · país · _sustantivo_ · 家: un cerdo 豕 bajo un techo 宀, la casa de siempre. 国家: el país es la casa grande de todos. · Palabra a palabra: 国 «país» + 家 «casa». Con 哪个 va la palabra entera: 你来自哪个国家？. · ¿De dónde eres? Lo normal: 你是哪国人？. Más llano: 你哪里人？. Muy educado: 请问您来自哪个国家？.
@@ -60,6 +60,18 @@
 - ✅🃏 兄弟姐妹 xiōngdì jiěmèi [ɕjʊŋ˥ ti˥˩ tɕjɛ˧˩˧ meɪ˥˩] · hermanos (en general) · _expresión_ · Palabra a palabra: 兄 «hermano mayor», 弟 «hermano menor», 姐 «hermana mayor», 妹 «hermana menor». Se pregunta con 你有兄弟姐妹吗？ «¿tienes hermanos?». · Los cuatro hermanos en fila, de mayor a menor: chicos primero, chicas después.
 - ✅🃏 结婚 jiéhūn [tɕjɛ˧˥ xwən˥] · casarse · _verbo_ · 你结婚了吗？ «¿estás casado?» es pregunta corriente en China, nada atrevida. Para esquivarla con gracia: 你猜！ «¡adivina!». · Atar 结 el lazo de la boda 婚: casarse.
 - ✅🃏 马德里 Mǎdélǐ [ma˧˩˧ tɤ˧˥ li˧˩˧] · Madrid · _nombre propio_ · 我是从马德里来的 «soy de Madrid», 欢迎来马德里！ «¡bienvenido a Madrid!». · Mǎ-dé-lǐ: Ma-drid dicho a la china, con caballo 马 delante.
+- ✅🃏 本地 běndì [pən˧˩˧ ti˥˩] · local, de aquí · _pronombre_ · 本地人 es una persona del lugar.
+- ✅🃏 表现 biǎoxiàn [pjɑʊ˧˩˧ ɕjɛn˥˩] · desenvolverse, actuar ante otros · _verbo_ · 好好表现 es esforzarse por dar buena impresión.
+- ✅🃏 像 xiàng [ɕjɑŋ˥˩] · parecerse a · _verbo_ · 像…一样 compara dos maneras de hacer algo.
+- ✅🃏 句 jù [tɕy˥˩] · clasificador de frases · _clasificador_ · 一句话 es una frase.
+- ✅🃏 西班牙语 Xībānyáyǔ [ɕi˥ pan˥ ja˧˥ y˧˩˧] · español (idioma) · _nombre propio_ · 语 convierte 西班牙 en el nombre del idioma.
+- ✅🃏 专业 zhuānyè [ʈʂwan˥ jɛ˥˩] · especialidad universitaria · _sustantivo_ · 你学什么专业？ pregunta qué carrera cursas.
+- ✅🃏 旅行 lǚxíng [ly˧˩˧ ɕiŋ˧˥] · viajar · _verbo_ · 行 aquí se lee xíng.
+- ✅🃏 笑容 xiàoróng [ɕjɑʊ˥˩ ʐʊŋ˧˥] · sonrisa · _sustantivo_ · 笑 es sonreír y 容 aporta la expresión del rostro.
+- ✅🃏 夸 kuā [kʰwa˥] · elogiar · _verbo_ · 你在夸我吗？ comprueba si te están haciendo un cumplido.
+- ✅🃏 扫 sǎo [sɑʊ˧˩˧] · escanear (un código) · _verbo_ · 我扫你 se entiende como escanear tu código QR, por ejemplo en WeChat.
+- ✅🃏 巴塞罗那 Bāsàiluónà [pa˥ saɪ˥˩ lwɔ˧˥ na˥˩] · Barcelona · _nombre propio_ · Transcripción del nombre de la ciudad.
+- ✅🃏 艺术家 yìshùjiā [i˥˩ ʂu˥˩ tɕja˥] · artista · _sustantivo_ · 家 al final de 艺术 indica la persona que se dedica al arte.
 
 ## 美, 每 y 没: mei
 
@@ -271,3 +283,26 @@ Misma sílaba, distinto tono.
 - ✅🃏 你去过西班牙吗？ · nǐ qù guo Xībānyá ma · ¿Has estado en España?
 - ✅🃏 你什么时候到？ · nǐ shénme shíhou dào · ¿Cuándo llegas?
 - ✅🃏 我住在马德里。 · wǒ zhù zài Mǎdélǐ · Vivo en Madrid.
+- ✅🃏 你是本地人吗？ · nǐ shì běndì rén ma · ¿Eres de aquí?
+- ✅🃏 你一直住在这里吗？ · nǐ yìzhí zhù zài zhèlǐ ma · ¿Siempre has vivido aquí?
+- ✅🃏 你在哪里出生的？ · nǐ zài nǎlǐ chūshēng de · ¿Dónde naciste?
+- ✅🃏 你觉得这里怎么样？ · nǐ juéde zhèlǐ zěnmeyàng · ¿Qué te parece este sitio?
+- ✅🃏 你认识别的西班牙人吗？ · nǐ rènshi biéde Xībānyá rén ma · ¿Conoces a otros españoles?
+- ✅🃏 我是你认识的第一个西班牙人吗？ · wǒ shì nǐ rènshi de dì yī ge Xībānyá rén ma · ¿Soy el primer español que conoces?
+- ✅🃏 那我得好好表现了！ · nà wǒ děi hǎo hǎo biǎoxiàn le · ¡Entonces tendré que causar buena impresión!
+- ✅🃏 你在哪里学的中文？ · nǐ zài nǎlǐ xué de Zhōngwén · ¿Dónde aprendiste chino?
+- ✅🃏 你每天学多长时间？ · nǐ měitiān xué duō cháng shíjiān · ¿Cuánto tiempo estudias al día?
+- ✅🃏 你会写汉字吗？ · nǐ huì xiě hànzì ma · ¿Sabes escribir caracteres chinos?
+- ✅🃏 你觉得中文难吗？ · nǐ juéde Zhōngwén nán ma · ¿Te parece difícil el chino?
+- ✅🃏 我才学了几个月。 · wǒ cái xué le jǐ ge yuè · Apenas llevo unos meses estudiando.
+- ✅🃏 我刚开始学。 · wǒ gāng kāishǐ xué · Acabo de empezar.
+- ✅🃏 我想像中国人一样说中文。 · wǒ xiǎng xiàng Zhōngguó rén yíyàng shuō Zhōngwén · Quiero hablar chino como un chino.
+- ✅🃏 你能教我一句中文吗？ · nǐ néng jiāo wǒ yí jù Zhōngwén ma · ¿Me enseñas una frase en chino?
+- ✅🃏 我教你西班牙语，你教我中文，怎么样？ · wǒ jiāo nǐ Xībānyáyǔ nǐ jiāo wǒ Zhōngwén zěnmeyàng · Yo te enseño español y tú me enseñas chino, ¿qué te parece?
+- ✅🃏 你学什么专业？ · nǐ xué shénme zhuānyè · ¿Qué carrera estudias?
+- ✅🃏 你喜欢旅行吗？ · nǐ xǐhuan lǚxíng ma · ¿Te gusta viajar?
+- ✅🃏 我喜欢你的笑容。 · wǒ xǐhuan nǐ de xiàoróng · Me gusta tu sonrisa.
+- ✅🃏 你是不是在夸我？ · nǐ shì bu shì zài kuā wǒ · ¿Me estás haciendo un cumplido?
+- ✅🃏 我扫你还是你扫我？ · wǒ sǎo nǐ háishi nǐ sǎo wǒ · ¿Te escaneo yo o me escaneas tú?
+- ✅🃏 我在巴塞罗那的家人每天都会去健身房。 · wǒ zài Bāsàiluónà de jiārén měitiān dōu huì qù jiànshēnfáng · Mi familia de Barcelona suele ir al gimnasio todos los días.
+- ✅🃏 你才是艺术家！ · nǐ cái shì yìshùjiā · ¡Tú sí que eres artista!

@@ -353,3 +353,71 @@ sentences:
       - {text: 。}
     translation: {es: Hoy estamos a treinta grados., en: It's thirty degrees today.}
     source: {origin: inbox, batch: 024-2026-12-11-lo-basico-por-temas, file: nota-2026-12-11-lo-basico-por-temas.md, date: '2026-12-11'}
+  - id: s.zui-gao-ling-du-zui-di-lingxia-jiu-du
+    use: say
+    kind: example
+    segments:
+    - text: 最
+      ref: w.zui
+      pinyin: zuì
+    - text: 高
+      ref: w.gao
+      pinyin: gāo
+    - text: 零
+      ref: w.ling
+      pinyin: líng
+    - text: 度
+      ref: w.du.degree
+      pinyin: dù
+    - text: ，
+    - text: 最
+      ref: w.zui
+      pinyin: zuì
+    - text: 低
+      ref: w.di
+      pinyin: dī
+    - text: 零下
+      ref: w.lingxia
+      pinyin: língxià
+    - text: 九
+      ref: w.num.jiu
+      pinyin: jiǔ
+    - text: 度
+      ref: w.du.degree
+      pinyin: dù
+    - text: 。
+    translation:
+      es: Máxima de cero grados, mínima de nueve bajo cero.
+      en: High of zero, low of minus nine.
+    source:
+      origin: class
+      batch: 025-2026-12-29-conversation-and-register
+      file: 2026-12-29_conversation-and-register.md
+      date: '2026-12-29'
+    useful: true
+    useful_reason: Turno autónomo para practicar una distinción de clase
+  - id: s.jintian-yangguang-zhen-hao
+    use: hear
+    kind: example
+    segments:
+    - text: 今天
+      ref: w.jintian
+      pinyin: jīntiān
+    - text: 阳光
+      ref: w.yangguang
+      pinyin: yángguāng
+    - text: 真
+      ref: w.zhen
+      pinyin: zhēn
+    - text: 好
+      ref: w.hao
+      pinyin: hǎo
+    - text: 。
+    translation:
+      es: Qué sol más agradable hace hoy.
+      en: The sunshine is lovely today.
+    source:
+      origin: inbox
+      batch: 025-2026-12-29-conversation-and-register
+      file: 2026-12-29_conversation-and-register.md
+      date: '2026-12-29'

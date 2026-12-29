@@ -1141,3 +1141,236 @@ exercises:
     prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
     answer: {meaning: 'Desde casa, hace una videollamada a su madre.'}
     comments: []
+  - id: x.dictation.kou
+    added: 2026-12-29
+    lang: es
+    type: listen
+    targets: [w.kou]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: kou3, hanzi: 口, pinyin: kǒu, meaning: clasificador de miembros de una familia}
+    comments: []
+  - id: x.cloze.kou
+    added: 2026-12-29
+    lang: es
+    type: cloze
+    sentence: s.ta-jia-you-ji-kou-ren
+    gap: w.kou
+    targets: [w.kou]
+    context: [w.ta.he, w.jia, w.you.have, w.ji, w.ren]
+    skills: [production, pinyin]
+    prompt: {text: 'Completa en pinyin: «¿Cuántos son en su familia?»'}
+    answer: {typed: kou3, hanzi: 口, pinyin: kǒu, meaning: clasificador de miembros de una familia}
+    comments: []
+  - id: x.read.kou
+    added: 2026-12-29
+    lang: es
+    type: read
+    targets: [w.kou]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 口}
+    answer: {hanzi: 口, pinyin: kǒu, meaning: clasificador de miembros de una familia}
+    comments: []
+  - id: x.dictation.shengdanjie
+    added: 2026-12-29
+    lang: es
+    type: listen
+    targets: [w.shengdanjie]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: sheng4 dan4 jie2, hanzi: 圣诞节, pinyin: Shèngdànjié, meaning: Navidad}
+    comments: []
+  - id: x.produce.shengdanjie
+    added: 2026-12-29
+    lang: es
+    type: produce
+    targets: [w.shengdanjie]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «Navidad»? Escribe el pinyin.'}
+    answer: {typed: sheng4 dan4 jie2, hanzi: 圣诞节, pinyin: Shèngdànjié, meaning: Navidad}
+    comments: []
+  - id: x.read.shengdanjie
+    added: 2026-12-29
+    lang: es
+    type: read
+    targets: [w.shengdanjie]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 圣诞节}
+    answer: {hanzi: 圣诞节, pinyin: Shèngdànjié, meaning: Navidad}
+    comments: []
+  - id: x.listen.ta-shi-wo-de-zhongwen-laoshi
+    added: 2026-12-29
+    lang: es
+    type: listen
+    sentence: s.ta-shi-wo-de-zhongwen-laoshi
+    targets: [s.ta-shi-wo-de-zhongwen-laoshi]
+    context: [w.ta.she, w.shi, w.wo, w.de, w.zhongwen, w.laoshi]
+    skills: [listening, comprehension]
+    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
+    answer: {meaning: Es mi profesora de chino.}
+    comments: []
+  - id: x.listen.jiao-zhongwen-de-laoshi-zai-nali
+    added: 2026-12-29
+    lang: es
+    type: listen
+    sentence: s.jiao-zhongwen-de-laoshi-zai-nali
+    targets: [s.jiao-zhongwen-de-laoshi-zai-nali]
+    context: [w.jiao.teach, w.zhongwen, w.de, w.laoshi, w.zai.at, w.nali]
+    skills: [listening, comprehension]
+    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
+    answer: {meaning: '¿Dónde está el profesor que da chino?'}
+    comments: []
+  - id: x.listen.tamen-you-liang-ge-nuer-he-yi-ge-erzi
+    added: 2026-12-29
+    lang: es
+    type: listen
+    sentence: s.tamen-you-liang-ge-nuer-he-yi-ge-erzi
+    targets: [s.tamen-you-liang-ge-nuer-he-yi-ge-erzi]
+    context: [w.tamen, w.you.have, w.liang, w.ge, w.nver, w.he.and, w.num.yi, w.erzi]
+    skills: [listening, comprehension]
+    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
+    answer: {meaning: Tienen dos hijas y un hijo.}
+    comments: []
+  - id: x.listen.zhe-ge-jiaoshi-li-you-duoshao-ge-xuesheng
+    added: 2026-12-29
+    lang: es
+    type: listen
+    sentence: s.zhe-ge-jiaoshi-li-you-duoshao-ge-xuesheng
+    targets: [s.zhe-ge-jiaoshi-li-you-duoshao-ge-xuesheng]
+    context: [w.zhe, w.ge, w.jiaoshi.room, w.li.inside, w.you.have, w.duoshao, w.xuesheng]
+    skills: [listening, comprehension]
+    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
+    answer: {meaning: '¿Cuántos alumnos hay en esta aula?'}
+    comments: []
+  - id: x.produce.zhe-ge-jiaoshi-li-you-duoshao-ge-xuesheng
+    added: 2026-12-29
+    lang: es
+    type: produce
+    sentence: s.zhe-ge-jiaoshi-li-you-duoshao-ge-xuesheng
+    targets: [s.zhe-ge-jiaoshi-li-you-duoshao-ge-xuesheng]
+    context: [w.zhe, w.ge, w.jiaoshi.room, w.li.inside, w.you.have, w.duoshao, w.xuesheng]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «¿Cuántos alumnos hay en esta aula?»'}
+    answer: {meaning: '¿Cuántos alumnos hay en esta aula?'}
+    comments: []
+  - id: x.listen.you-san-shi-duo-ge-xuesheng
+    added: 2026-12-29
+    lang: es
+    type: listen
+    sentence: s.you-san-shi-duo-ge-xuesheng
+    targets: [s.you-san-shi-duo-ge-xuesheng]
+    context: [w.you.have, w.num.san, w.num.shi, w.duo, w.ge, w.xuesheng]
+    skills: [listening, comprehension]
+    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
+    answer: {meaning: 'Hay más de treinta alumnos, unos treinta y tantos.'}
+    comments: []
+  - id: x.listen.ta-jia-you-ji-kou-ren
+    added: 2026-12-29
+    lang: es
+    type: listen
+    sentence: s.ta-jia-you-ji-kou-ren
+    targets: [s.ta-jia-you-ji-kou-ren]
+    context: [w.ta.he, w.jia, w.you.have, w.ji, w.kou, w.ren]
+    skills: [listening, comprehension]
+    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
+    answer: {meaning: '¿Cuántos son en su familia?'}
+    comments: []
+  - id: x.produce.ta-jia-you-ji-kou-ren
+    added: 2026-12-29
+    lang: es
+    type: produce
+    sentence: s.ta-jia-you-ji-kou-ren
+    targets: [s.ta-jia-you-ji-kou-ren]
+    context: [w.ta.he, w.jia, w.you.have, w.ji, w.kou, w.ren]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «¿Cuántos son en su familia?»'}
+    answer: {meaning: '¿Cuántos son en su familia?'}
+    comments: []
+  - id: x.listen.qingwen-ji-wei
+    added: 2026-12-29
+    lang: es
+    type: listen
+    sentence: s.qingwen-ji-wei
+    targets: [s.qingwen-ji-wei]
+    context: [e.qingwen, w.ji, w.wei.cl]
+    skills: [listening, comprehension]
+    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
+    answer: {meaning: '¿Cuántos son, por favor? (al entrar en un restaurante)'}
+    comments: []
+  - id: x.produce.qingwen-ji-wei
+    added: 2026-12-29
+    lang: es
+    type: produce
+    sentence: s.qingwen-ji-wei
+    targets: [s.qingwen-ji-wei]
+    context: [e.qingwen, w.ji, w.wei.cl]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «¿Cuántos son, por favor? (al entrar en un restaurante)»'}
+    answer: {meaning: '¿Cuántos son, por favor? (al entrar en un restaurante)'}
+    comments: []
+  - id: x.listen.ni-you-ji-ge-haizi
+    added: 2026-12-29
+    lang: es
+    type: listen
+    sentence: s.ni-you-ji-ge-haizi
+    targets: [s.ni-you-ji-ge-haizi]
+    context: [w.ni, w.you.have, w.ji, w.ge, w.haizi]
+    skills: [listening, comprehension]
+    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
+    answer: {meaning: '¿Cuántos hijos tienes?'}
+    comments: []
+  - id: x.listen.nin-nuer-jinnian-duoda
+    added: 2026-12-29
+    lang: es
+    type: listen
+    sentence: s.nin-nuer-jinnian-duoda
+    targets: [s.nin-nuer-jinnian-duoda]
+    context: [w.nin, w.nver, w.jinnian, w.duoda]
+    skills: [listening, comprehension]
+    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
+    answer: {meaning: '¿Qué edad tiene su hija este año?'}
+    comments: []
+  - id: x.listen.ta-liang-sui
+    added: 2026-12-29
+    lang: es
+    type: listen
+    sentence: s.ta-liang-sui
+    targets: [s.ta-liang-sui]
+    context: [w.ta.she, w.liang, w.sui]
+    skills: [listening, comprehension]
+    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
+    answer: {meaning: Tiene dos años.}
+    comments: []
+  - id: x.produce.ta-liang-sui
+    added: 2026-12-29
+    lang: es
+    type: produce
+    sentence: s.ta-liang-sui
+    targets: [s.ta-liang-sui]
+    context: [w.ta.she, w.liang, w.sui]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Tiene dos años.»'}
+    answer: {meaning: Tiene dos años.}
+    comments: []
+  - id: x.listen.zhe-ge-diannao-wu-qian-san-bai-kuai
+    added: 2026-12-29
+    lang: es
+    type: listen
+    sentence: s.zhe-ge-diannao-wu-qian-san-bai-kuai
+    targets: [s.zhe-ge-diannao-wu-qian-san-bai-kuai]
+    context: [w.zhe, w.ge, w.diannao, w.num.wu, w.qian.thousand, w.num.san, w.bai.hundred, w.kuai]
+    skills: [listening, comprehension]
+    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
+    answer: {meaning: Este ordenador cuesta 5300 yuanes.}
+    comments: []
+  - id: x.listen.shengdanjie-ni-shangban-ma
+    added: 2026-12-29
+    lang: es
+    type: listen
+    sentence: s.shengdanjie-ni-shangban-ma
+    targets: [s.shengdanjie-ni-shangban-ma]
+    context: [w.shengdanjie, w.ni, w.shangban, w.ma]
+    skills: [listening, comprehension]
+    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
+    answer: {meaning: '¿Trabajas en Navidad?'}
+    comments: []

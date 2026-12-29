@@ -691,3 +691,474 @@ sentences:
       - {text: 。}
     translation: {es: Hoy hay muchas palabras nuevas., en: There are lots of new words today.}
     source: {origin: inbox, batch: 024-2026-12-11-lo-basico-por-temas, file: nota-2026-12-11-lo-basico-por-temas.md, date: '2026-12-11'}
+  - id: s.ni-shi-xuesheng-haishi-yijing-gongzuo-le
+    use: say
+    kind: example
+    segments:
+    - text: 你
+      ref: w.ni
+      pinyin: nǐ
+    - text: 是
+      ref: w.shi
+      pinyin: shì
+    - text: 学生
+      ref: w.xuesheng
+      pinyin: xuéshēng
+    - text: 还是
+      ref: w.haishi
+      pinyin: háishi
+    - text: 已经
+      ref: w.yijing
+      pinyin: yǐjīng
+    - text: 工作
+      ref: w.gongzuo
+      pinyin: gōngzuò
+    - text: 了
+      ref: w.le
+      pinyin: le
+    - text: ？
+    translation:
+      es: ¿Estudias o ya trabajas?
+      en: Are you a student or are you working already?
+    source:
+      origin: inbox
+      batch: 025-2026-12-29-conversation-and-register
+      file: 2026-12-29_conversation-and-register.md
+      date: '2026-12-29'
+    useful: true
+    useful_reason: Turno autónomo para conocer a alguien
+  - id: s.ni-zuo-shenme-gongzuo-de
+    use: hear
+    kind: example
+    segments:
+    - text: 你
+      ref: w.ni
+      pinyin: nǐ
+    - text: 做
+      ref: w.zuo.do
+      pinyin: zuò
+    - text: 什么
+      ref: w.shenme
+      pinyin: shénme
+    - text: 工作
+      ref: w.gongzuo
+      pinyin: gōngzuò
+    - text: 的
+      ref: w.de
+      pinyin: de
+    - text: ？
+    translation:
+      es: ¿A qué te dedicas?
+      en: What do you do for work?
+    source:
+      origin: inbox
+      batch: 025-2026-12-29-conversation-and-register
+      file: 2026-12-29_conversation-and-register.md
+      date: '2026-12-29'
+  - id: s.ni-xihuan-ni-de-gongzuo-ma
+    use: say
+    kind: example
+    segments:
+    - text: 你
+      ref: w.ni
+      pinyin: nǐ
+    - text: 喜欢
+      ref: w.xihuan
+      pinyin: xǐhuan
+    - text: 你
+      ref: w.ni
+      pinyin: nǐ
+    - text: 的
+      ref: w.de
+      pinyin: de
+    - text: 工作
+      ref: w.gongzuo
+      pinyin: gōngzuò
+    - text: 吗
+      ref: w.ma
+      pinyin: ma
+    - text: ？
+    translation:
+      es: ¿Te gusta tu trabajo?
+      en: Do you like your job?
+    source:
+      origin: inbox
+      batch: 025-2026-12-29-conversation-and-register
+      file: 2026-12-29_conversation-and-register.md
+      date: '2026-12-29'
+    useful: true
+    useful_reason: Turno autónomo para conocer a alguien
+  - id: s.youkong-lianxi
+    use: say
+    kind: example
+    segments:
+    - text: 有空
+      ref: e.youkong
+      pinyin: yǒu kòng
+    - text: 联系
+      ref: w.lianxi.context
+      pinyin: liánxì
+    - text: ！
+    translation:
+      es: ¡Estamos en contacto!
+      en: Keep in touch!
+    source:
+      origin: inbox
+      batch: 025-2026-12-29-conversation-and-register
+      file: 2026-12-29_conversation-and-register.md
+      date: '2026-12-29'
+    useful: true
+    useful_reason: Turno autónomo para conocer a alguien
+  - id: s.ni-mingtian-xiawu-youkong-ma
+    use: say
+    kind: example
+    segments:
+    - text: 你
+      ref: w.ni
+      pinyin: nǐ
+    - text: 明天
+      ref: w.mingtian
+      pinyin: míngtiān
+    - text: 下午
+      ref: w.xiawu
+      pinyin: xiàwǔ
+    - text: 有空
+      ref: e.youkong
+      pinyin: yǒu kòng
+    - text: 吗
+      ref: w.ma
+      pinyin: ma
+    - text: ？
+    translation:
+      es: ¿Estás libre mañana por la tarde?
+      en: Are you free tomorrow afternoon?
+    source:
+      origin: inbox
+      batch: 025-2026-12-29-conversation-and-register
+      file: 2026-12-29_conversation-and-register.md
+      date: '2026-12-29'
+    useful: true
+    useful_reason: Turno autónomo para resolver una situación cotidiana
+  - id: s.nin-mingtian-xiawu-fangbian-ma
+    use: say
+    kind: example
+    segments:
+    - text: 您
+      ref: w.nin
+      pinyin: nín
+    - text: 明天
+      ref: w.mingtian
+      pinyin: míngtiān
+    - text: 下午
+      ref: w.xiawu
+      pinyin: xiàwǔ
+    - text: 方便
+      ref: w.fangbian
+      pinyin: fāngbiàn
+    - text: 吗
+      ref: w.ma
+      pinyin: ma
+    - text: ？
+    translation:
+      es: ¿Le viene bien mañana por la tarde?
+      en: Would tomorrow afternoon suit you?
+    source:
+      origin: inbox
+      batch: 025-2026-12-29-conversation-and-register
+      file: 2026-12-29_conversation-and-register.md
+      date: '2026-12-29'
+    useful: true
+    useful_reason: Turno autónomo para resolver una situación cotidiana
+  - id: s.wo-lai-anpai-shijian
+    use: say
+    kind: example
+    segments:
+    - text: 我
+      ref: w.wo
+      pinyin: wǒ
+    - text: 来
+      ref: w.lai
+      pinyin: lái
+    - text: 安排
+      ref: w.anpai
+      pinyin: ānpái
+    - text: 时间
+      ref: w.shijian
+      pinyin: shíjiān
+    - text: 。
+    translation:
+      es: Yo me ocupo de cuadrar la hora.
+      en: I'll arrange a time.
+    source:
+      origin: inbox
+      batch: 025-2026-12-29-conversation-and-register
+      file: 2026-12-29_conversation-and-register.md
+      date: '2026-12-29'
+    useful: true
+    useful_reason: Turno autónomo para resolver una situación cotidiana
+  - id: s.mafan-nin-queren-yixia-shijian
+    use: say
+    kind: example
+    segments:
+    - text: 麻烦
+      ref: w.mafan
+      pinyin: máfan
+    - text: 您
+      ref: w.nin
+      pinyin: nín
+    - text: 确认
+      ref: w.queren
+      pinyin: quèrèn
+    - text: 一下
+      ref: w.yixia
+      pinyin: yíxià
+    - text: 时间
+      ref: w.shijian
+      pinyin: shíjiān
+    - text: 。
+    translation:
+      es: ¿Podría confirmarme la hora, por favor?
+      en: Could you please confirm the time?
+    source:
+      origin: inbox
+      batch: 025-2026-12-29-conversation-and-register
+      file: 2026-12-29_conversation-and-register.md
+      date: '2026-12-29'
+    useful: true
+    useful_reason: Turno autónomo para resolver una situación cotidiana
+  - id: s.zhe-ge-xiangmu-shei-fuze
+    use: say
+    kind: example
+    segments:
+    - text: 这
+      ref: w.zhe
+      pinyin: zhè
+    - text: 个
+      ref: w.ge
+      pinyin: ge
+    - text: 项目
+      ref: w.xiangmu
+      pinyin: xiàngmù
+    - text: 谁
+      ref: w.shei
+      pinyin: shéi
+    - text: 负责
+      ref: w.fuze
+      pinyin: fùzé
+    - text: ？
+    translation:
+      es: ¿Quién se encarga de este proyecto?
+      en: Who's in charge of this project?
+    source:
+      origin: inbox
+      batch: 025-2026-12-29-conversation-and-register
+      file: 2026-12-29_conversation-and-register.md
+      date: '2026-12-29'
+    useful: true
+    useful_reason: Turno autónomo para resolver una situación cotidiana
+  - id: s.wo-lai-lianxi-kehu
+    use: say
+    kind: example
+    segments:
+    - text: 我
+      ref: w.wo
+      pinyin: wǒ
+    - text: 来
+      ref: w.lai
+      pinyin: lái
+    - text: 联系
+      ref: w.lianxi.context
+      pinyin: liánxì
+    - text: 客户
+      ref: w.kehu
+      pinyin: kèhù
+    - text: 。
+    translation:
+      es: Yo contactaré con el cliente.
+      en: I'll contact the client.
+    source:
+      origin: inbox
+      batch: 025-2026-12-29-conversation-and-register
+      file: 2026-12-29_conversation-and-register.md
+      date: '2026-12-29'
+    useful: true
+    useful_reason: Turno autónomo para resolver una situación cotidiana
+  - id: s.zhe-ge-wenti-zenme-jiejue
+    use: say
+    kind: example
+    segments:
+    - text: 这
+      ref: w.zhe
+      pinyin: zhè
+    - text: 个
+      ref: w.ge
+      pinyin: ge
+    - text: 问题
+      ref: w.wenti.problem
+      pinyin: wèntí
+    - text: 怎么
+      ref: w.zenme
+      pinyin: zěnme
+    - text: 解决
+      ref: w.jiejue
+      pinyin: jiějué
+    - text: ？
+    translation:
+      es: ¿Cómo resolvemos este problema?
+      en: How do we solve this problem?
+    source:
+      origin: inbox
+      batch: 025-2026-12-29-conversation-and-register
+      file: 2026-12-29_conversation-and-register.md
+      date: '2026-12-29'
+    useful: true
+    useful_reason: Turno autónomo para resolver una situación cotidiana
+  - id: s.xiwang-yihou-you-jihui-hezuo
+    use: say
+    kind: example
+    segments:
+    - text: 希望
+      ref: w.xiwang
+      pinyin: xīwàng
+    - text: 以后
+      ref: w.yihou
+      pinyin: yǐhòu
+    - text: 有
+      ref: w.you.have
+      pinyin: yǒu
+    - text: 机会
+      ref: w.jihui
+      pinyin: jīhuì
+    - text: 合作
+      ref: w.hezuo
+      pinyin: hézuò
+    - text: 。
+    translation:
+      es: Espero que podamos colaborar más adelante.
+      en: I hope we'll get to work together in future.
+    source:
+      origin: inbox
+      batch: 025-2026-12-29-conversation-and-register
+      file: 2026-12-29_conversation-and-register.md
+      date: '2026-12-29'
+    useful: true
+    useful_reason: Turno autónomo para resolver una situación cotidiana
+  - id: s.women-kaihui-de-shihou-zai-taolun-ba
+    use: say
+    kind: example
+    segments:
+    - text: 我们
+      ref: w.women
+      pinyin: wǒmen
+    - text: 开会
+      ref: w.kaihui
+      pinyin: kāihuì
+    - text: 的
+      ref: w.de
+      pinyin: de
+    - text: 时候
+      ref: w.shihou
+      pinyin: shíhou
+    - text: 再
+      ref: w.zai.again
+      pinyin: zài
+    - text: 讨论
+      ref: w.taolun
+      pinyin: tǎolùn
+    - text: 吧
+      ref: w.ba.particle
+      pinyin: ba
+    - text: 。
+    translation:
+      es: Comentémoslo durante la reunión.
+      en: Let's discuss it at the meeting.
+    source:
+      origin: inbox
+      batch: 025-2026-12-29-conversation-and-register
+      file: 2026-12-29_conversation-and-register.md
+      date: '2026-12-29'
+    useful: true
+    useful_reason: Turno autónomo para resolver una situación cotidiana
+  - id: s.wo-bu-e-wo-chi-bao-le
+    use: hear
+    kind: example
+    segments:
+    - text: 我
+      ref: w.wo
+      pinyin: wǒ
+    - text: 不
+      ref: w.bu
+      pinyin: bú
+      sandhi: true
+    - text: 饿
+      ref: w.e.hungry
+      pinyin: è
+    - text: ，
+    - text: 我
+      ref: w.wo
+      pinyin: wǒ
+    - text: 吃
+      ref: w.chi
+      pinyin: chī
+    - text: 饱
+      ref: w.bao.full
+      pinyin: bǎo
+    - text: 了
+      ref: w.le
+      pinyin: le
+    - text: 。
+    translation:
+      es: No tengo hambre, ya estoy lleno.
+      en: I'm not hungry, I've eaten my fill.
+    source:
+      origin: inbox
+      batch: 025-2026-12-29-conversation-and-register
+      file: 2026-12-29_conversation-and-register.md
+      date: '2026-12-29'
+  - id: s.ni-neng-kandao-ma
+    use: hear
+    kind: example
+    segments:
+    - text: 你
+      ref: w.ni
+      pinyin: nǐ
+    - text: 能
+      ref: w.neng
+      pinyin: néng
+    - text: 看到
+      ref: w.kandao
+      pinyin: kàndào
+    - text: 吗
+      ref: w.ma
+      pinyin: ma
+    - text: ？
+    translation:
+      es: ¿Puedes verlo?
+      en: Can you see it?
+    source:
+      origin: inbox
+      batch: 025-2026-12-29-conversation-and-register
+      file: 2026-12-29_conversation-and-register.md
+      date: '2026-12-29'
+  - id: s.qing-du-yixia
+    use: hear
+    kind: example
+    segments:
+    - text: 请
+      ref: w.qing
+      pinyin: qǐng
+    - text: 读
+      ref: w.du
+      pinyin: dú
+    - text: 一下
+      ref: w.yixia
+      pinyin: yíxià
+    - text: 。
+    translation:
+      es: Léelo un momento, por favor.
+      en: Please read it out.
+    source:
+      origin: inbox
+      batch: 025-2026-12-29-conversation-and-register
+      file: 2026-12-29_conversation-and-register.md
+      date: '2026-12-29'

@@ -10,9 +10,9 @@
 - ✅🃏 就 jiù [tɕjoʊ˥˩] · entonces (consecuencia) · _adverbio_ · Tras 如果, marca la consecuencia, detrás del sujeto: 如果你喜欢，就买吧. En inglés se omite el «then»; en chino suele decirse. · 💡 就 junta una cosa con la siguiente, sin espera. 我就来 «voy enseguida». 他一来，我就走 «en cuanto venga, me voy». 就这个 «este mismo». Lo contrario es 才: tarde o poco. · Subes a la capital 京, que está en alto, y llegas: 就, lo que pasa enseguida. Jiù cae rápido, sin esperar.
 - ✅🃏 虽然 suīrán [sweɪ˥ ʐan˧˥] · aunque · _conjunción_ · Aunque 虽 sea así 然: aunque. Suī alto y plano, rán sube, y luego llega el «pero». · Va con 但是 en la segunda parte: 虽然很累，但是我很高兴. En español basta con «aunque».
 - ✅🃏 但是 dànshì [tan˥˩ ʂɨ˥˩] · pero · _conjunción_ · Con 虽然 se dicen los dos: 虽然很累，但是我很高兴. · Una persona 亻 al amanecer 旦: es 是 de día, pero aún tiene sueño. Dàn cae como el «pero» que corta.
-- ✅🃏 一边 yìbiān [i˥˩ pjɛn˥] · mientras (一边…一边…) · _adverbio_ · 一边 + verbo + 一边 + verbo: dos cosas a la vez, 他一边吃一边说. Así se dice «leo y tomo té»: 和 no une acciones. · Un lado 边 para cada cosa: con una mano comes y con la otra pasas página. Dos cosas a la vez.
+- ✅🃏 一边 yìbiān [i˥˩ pjɛn˥] · mientras (一边…一边…) · _adverbio_ · 一边 yìbiān, 一般 yìbān y 一点 yìdiǎn. El segundo sonido cambia. 一边吃一边看 son dos acciones simultáneas. 一般 indica lo habitual y 一点 una cantidad pequeña. · 一边 + verbo + 一边 + verbo: dos cosas a la vez, 他一边吃一边说. Así se dice «leo y tomo té»: 和 no une acciones. · Un lado 边 para cada cosa: con una mano comes y con la otra pasas página. Dos cosas a la vez.
 - ✅🃏 吧 ba [pa] · partícula de propuesta (venga, vale) · _partícula_ · Al final, convierte la frase en propuesta: 我们下午见吧 «nos vemos por la tarde, ¿vale?»; 买吧 «cómpralo». · 吧 es como el «va» de «vinga, va»: anima a hacerlo, sin mandar. · Propone (我们走吧 «vámonos»), suaviza una orden (你坐吧 «siéntate, anda») o supone (你累了吧？ «estarás cansado, ¿no?»). · Una boca 口 junto a media puerta 巴: «venga, vámonos», mientras la empuja para salir. · 💡 吧 propone o suaviza: 走吧 «vamos», 好吧 «vale». 呢 devuelve la pregunta: 你呢？ «¿y tú?». Al aceptar un plan, 好啊; 走吧 es «vámonos ya». · 吧 también cede: 好吧 y 行吧 «bueno, vale», 都行吧 «me vale cualquiera». Y rebaja una valoración: 还好吧 «bueno… no está mal».
-- ✅🃏 再 zài [tsaɪ˥˩] · otra vez, de nuevo · _adverbio_ · Es el 再 de 再见 «adiós», literalmente «volver a ver», y de 再说一遍 «dilo otra vez». Va delante del verbo y habla de algo que aún no ha pasado: 我明天再来 «vuelvo mañana». · 💡 在 zài es estar: 我在学习. 再 zài es volver a hacerlo, algo aún pendiente: 我明天再学习. 又 yòu constata que algo se repite: 他又来了, y también lo que volverá sin remedio, 明天我又要上班了. El 再 de 再见 y de 再说一遍 es el mismo. · Dos rayas arriba, como un 2: otra vez, una segunda. Zài cae decidido: «¡otra!».
+- ✅🃏 再 zài [tsaɪ˥˩] · otra vez, de nuevo · _adverbio_ · 再说一遍 pide otra repetición. 在家 sitúa la acción y 在吃饭 indica que está en curso. Los dos zài suenan igual. · Es el 再 de 再见 «adiós», literalmente «volver a ver», y de 再说一遍 «dilo otra vez». Va delante del verbo y habla de algo que aún no ha pasado: 我明天再来 «vuelvo mañana». · 💡 在 zài es estar: 我在学习. 再 zài es volver a hacerlo, algo aún pendiente: 我明天再学习. 又 yòu constata que algo se repite: 他又来了, y también lo que volverá sin remedio, 明天我又要上班了. El 再 de 再见 y de 再说一遍 es el mismo. · Dos rayas arriba, como un 2: otra vez, una segunda. Zài cae decidido: «¡otra!».
 - ✅ 再 zài [tsaɪ˥˩] · luego, después (primero una cosa, luego otra) · _adverbio_ · Va delante del segundo verbo y lo deja para después: 先洗手，再吃饭 «primero lávate las manos y luego a comer»; 我到家再看 «lo miro cuando llegue a casa».
 - ✅🃏 也许 yěxǔ [jɛ˧˩˧ ɕy˧˩˧] · quizá · _adverbio_ · Va delante del verbo: 也许他不来 «quizá no venga». · 午 wǔ da el sonido a 许 xǔ: mismo tono, aunque hoy la vocal es otra (xu lleva ü). · También 也 podría permitirse 许: quizá. Una puerta que ni se abre ni se cierra.
 - ✅🃏 好吧 hǎo ba [xɑʊ˧˩˧ pa] · bueno, vale (aceptando) · _expresión_ · Palabra a palabra: 好 «bien» + 吧 «venga». Aceptas, a veces sin muchas ganas: «bueno, vale». 好的 es un «vale» sin más. · Bien 好, venga 吧: «bueno, vale», con un encogimiento de hombros. El 吧 se apaga, sin muchas ganas. · En clase, 好吧 va al principio de la respuesta: «vale, bueno», aceptando a medias: a 我们去吃火锅？ se contesta 好吧，走吧.
@@ -28,7 +28,7 @@
 - ✅🃏 比如 bǐrú [pi˧˩˧ ʐu˧˥] · por ejemplo · _verbo_ · Comparar 比 como 如: por ejemplo. Bǐ se hunde al señalar y rú sube al poner el caso. · Va delante de los ejemplos, tras una coma: 我喜欢中国的食物，比如牛肉.
 - ✅🃏 对了 duì le [tweɪ˥˩ lɤ] · por cierto · _expresión_ · Para cambiar de tema o acordarte de algo: 对了，你明天有时间吗？ «por cierto, ¿tienes tiempo mañana?». 也对 es otra cosa: «eso también es verdad». · Palabra a palabra: 对 «correcto» + 了, el cambio: «¡ah, cierto!», algo que acaba de venirte a la cabeza. · Correcto 对, ya 了: «¡ah, cierto!», cuando te acuerdas de algo de golpe. Duì cae como un chasquido de dedos.
 - ✅ 会 huì [xweɪ˥˩] · (lo que va a pasar) va a, seguro que · _verbo_ · El mismo 会 de «saber hacer» (我会说中文), aquí para lo que va a pasar: 明天会下雨 «mañana lloverá», 我觉得明天会下雨 «creo que mañana lloverá». · Gente 人 reunida que habla 云: la reunión ya está convocada, va a pasar. Huì cae, seguro.
-- ✅🃏 才 cái [tsʰaɪ˧˥] · no… hasta (más tarde de lo esperado) · _adverbio_ · 💡 才 dice que algo llega más tarde de lo esperado: 他十点才来 «no viene hasta las diez». Lo contrario de 就, que es pronto. · Un brote que acaba de salir: llega tarde. Cái sube despacio, como quien llega a las tantas.
+- ✅🃏 才 cái [tsʰaɪ˧˥] · no… hasta (más tarde de lo esperado) · _adverbio_ · En 我才学了几个月, 才 limita el tiempo. En 你才是艺术家 devuelve el elogio con énfasis, «el verdadero artista eres tú». · 💡 才 dice que algo llega más tarde de lo esperado: 他十点才来 «no viene hasta las diez». Lo contrario de 就, que es pronto. · Un brote que acaba de salir: llega tarde. Cái sube despacio, como quien llega a las tantas.
 - ✅🃏 除了 chúle [ʈʂʰu˧˥ lɤ] · excepto, menos · _preposición_ · 💡 Con 都 detrás, 除了 deja fuera: 除了咖啡，我什么都喝 «bebo de todo menos café»; 除了他，大家都来了 «han venido todos menos él». · 除 «quitar» + 了: quitando esto. 除了咖啡，我什么都喝 «quitando el café, bebo de todo». · Con una palabra de pregunta, 都不 cierra del todo: 除了咖啡，我什么都不喝 «no bebo nada más que café»; 除了你，我谁都不认识 «no conozco a nadie más que a ti».
 - ✅ 除了 chúle [ʈʂʰu˧˥ lɤ] · además de · _preposición_ · 💡 除了 con 还 o 也 detrás suma, «además de»: 除了咖啡，我还喝茶 «además de café, bebo té».
 - ✅🃏 只 zhǐ [ʈʂɨ˧˩˧] · solo, solamente · _adverbio_ · 💡 只 zhǐ «solo» va delante del verbo: 我只喝水 «solo bebo agua». Con 有, delante del sujeto: 只有我喜欢 «solo a mí me gusta». El 只 zhī de 一只猫 es otra palabra. · 只 es una boca 口 sobre dos patitas: una boca y nada más, solo eso. · En clase: 只 va justo delante de lo que limita. 你只在周末… «solo los fines de semana…»; 你的周末只… «tu fin de semana solo…». · 只能 es «solo poder»: 只 + 能 + verbo, 我只能喝水 «solo puedo beber agua», 我只能在家学习.
@@ -39,6 +39,17 @@
 - ✅🃏 可是 kěshì [kʰɤ˧˩˧ ʂɨ˥˩] · pero · _conjunción_ · 💡 Primero lo que comparten: 可是 y 但是 son «pero» y casi siempre se cambian. El matiz: 可是 es más de hablar; 但是 sirve igual al hablar y por escrito. · Puede 可 ser 是… pero.
 - ✅🃏 而且 érqiě [ɑɻ˧˥ tɕʰjɛ˧˩˧] · y además · _conjunción_ · Suma una razón más: 这里很便宜，而且很好吃 «aquí es barato y además está rico». Con 不但 delante: 不但…而且…. · Y 而 encima 且: además.
 - ✅🃏 就是 jiùshì [tɕjoʊ˥˩ ʂɨ˥˩] · solo que, es que · _verbo_ · Delante de una frase, pone una pega: 很好，就是有点贵 «está bien, solo que es un poco caro». · Justo 就 es 是 eso lo que falla: «solo que».
+- ✅🃏 为了 wèile [weɪ˥˩ lɤ] · para, con el fin de · _preposición_ · 为了你 es por ti. En un brindis puede introducir el motivo.
+- ✅🃏 当然 dāngrán [tɑŋ˥ ʐan˧˥] · por supuesto · _adverbio_ · 那当然 afirma algo con especial seguridad.
+- ✅🃏 其实 qíshí [tɕʰi˧˥ ʂɨ˧˥] · en realidad · _adverbio_ · Introduce lo que no se ve a primera vista o corrige una impresión.
+- ✅🃏 后来 hòulái [xoʊ˥˩ laɪ˧˥] · después (en un relato pasado) · _sustantivo_ · 后来怎么样了？ retoma una historia. Para el futuro usa 以后.
+- ✅🃏 本来 běnlái [pən˧˩˧ laɪ˧˥] · en un principio · _adverbio_ · 本来想… abre un plan que luego cambió.
+- ✅🃏 结果 jiéguǒ [tɕjɛ˧˥ kwɔ˧˩˧] · al final resultó que · _conjunción_ · Tras 本来想…, 结果 introduce el desenlace.
+- ✅🃏 从来 cónglái [tsʰʊŋ˧˥ laɪ˧˥] · nunca (con 不 o 没) · _adverbio_ · 从来不 niega un hábito. 从来没…过 niega una experiencia.
+- ✅🃏 根本 gēnběn [kən˥ pən˧˩˧] · en absoluto (en una negación) · _adverbio_ · 根本不 rechaza la premisa. 从来不 habla de frecuencia.
+- ✅🃏 直接 zhíjiē [ʈʂɨ˧˥ tɕjɛ˥] · directamente · _adjetivo_ · 直接问 pregunta sin rodeos.
+- ✅🃏 平常 píngcháng [pʰiŋ˧˥ ʈʂʰɑŋ˧˥] · normalmente · _adjetivo_ · 平常 y 平时 aluden a lo habitual.
+- ✅🃏 更多 gèngduō [kɤŋ˥˩ twɔ˥] · más (cantidad comparada) · _adjetivo_ · 💡 更多人 amplía el grupo. 多聊 amplía la charla. Pueden coexistir en una frase.
 
 ## 八 bā, 爸 bà y 吧 ba
 
@@ -137,3 +148,21 @@ Acaban igual, en shi; el primero opone, el segundo dice que algo no cambia.
 - ✅🃏 我想去，可是没时间。 · wǒ xiǎng qù kěshì méi shíjiān · Quiero ir, pero no tengo tiempo.
 - ✅🃏 这里很便宜，而且很好吃。 · zhèlǐ hěn piányi érqiě hěn hǎochī · Aquí es barato y además está rico.
 - ✅🃏 很好，就是有点贵。 · hěn hǎo jiùshì yǒudiǎn guì · Está bien, solo que es un poco caro.
+- ✅🃏 为了我的中文，干杯！ · wèile wǒ de Zhōngwén gānbēi · ¡Brindemos por mi chino!
+- ✅🃏 我本来想学中文，现在想认识你。 · wǒ běnlái xiǎng xué Zhōngwén xiànzài xiǎng rènshi nǐ · Al principio quería aprender chino, ahora quiero conocerte a ti.
+- ✅🃏 当然了！ · dāngrán le · ¡Claro que sí!
+- ✅🃏 那当然！ · nà dāngrán · ¡Pues claro!
+- ✅🃏 我也喜欢跟老师学，因为他能教我更多新词。 · wǒ yě xǐhuan gēn lǎoshī xué yīnwèi tā néng jiāo wǒ gèngduō xīn cí · También me gusta estudiar con el profesor porque puede enseñarme más palabras nuevas.
+- ✅🃏 你可以直接问我。 · nǐ kěyǐ zhíjiē wèn wǒ · Puedes preguntármelo directamente.
+- ✅🃏 我想跟更多不认识的人聊天。 · wǒ xiǎng gēn gèngduō bú rènshi de rén liáotiān · Quiero charlar con más gente que no conozco.
+- ✅🃏 我想跟更多我不认识的人多聊聊。 · wǒ xiǎng gēn gèngduō wǒ bú rènshi de rén duō liáo liáo · Quiero hablar más con más gente que no conozco.
+- ✅🃏 你平常需要多练习说中文。 · nǐ píngcháng xūyào duō liànxí shuō Zhōngwén · Te hace falta practicar más el chino hablado en tu día a día.
+- ✅🃏 我要吃更多饺子。 · wǒ yào chī gèngduō jiǎozi · Quiero comer más jiaozi.
+- ✅🃏 我需要更多的时间。 · wǒ xūyào gèngduō de shíjiān · Necesito más tiempo.
+- ✅🃏 你要更多地关心自己。 · nǐ yào gèngduō de guānxīn zìjǐ · Tienes que cuidar más de ti.
+- ✅🃏 我想学到更多知识。 · wǒ xiǎng xué dào gèngduō zhīshi · Quiero adquirir más conocimientos.
+- ✅🃏 我从来不抽烟。 · wǒ cónglái bù chōuyān · Nunca fumo.
+- ✅🃏 我根本不抽烟。 · wǒ gēnběn bù chōuyān · Pero si yo ni siquiera fumo.
+- ✅🃏 我本来想去健身房，结果加班了。 · wǒ běnlái xiǎng qù jiànshēnfáng jiéguǒ jiābān le · Iba a ir al gimnasio, pero al final me tocó hacer horas extra.
+- ✅🃏 你上次说想换工作，后来怎么样了？ · nǐ shàngcì shuō xiǎng huàn gōngzuò hòulái zěnmeyàng le · Me dijiste que querías cambiar de trabajo. ¿Qué pasó al final?
+- ✅🃏 其实我有点紧张。 · qíshí wǒ yǒudiǎn jǐnzhāng · La verdad es que estoy un poco nervioso.

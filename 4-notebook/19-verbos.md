@@ -47,6 +47,8 @@
 - ✅🃏 带来 dàilai [taɪ˥˩ laɪ] · traer · _verbo_ · 带 «llevar consigo» + 来 «hacia aquí»: traer. 我给你带来了一点东西 «te he traído una cosita». · Llevar 带 encima viniendo 来 hacia aquí: traerlo.
 - ✅🃏 坐下 zuòxia [tswɔ˥˩ ɕja] · sentarse · _verbo_ · 坐 «sentarse» + 下 «hacia abajo»: dejarse caer en la silla. 请坐下, o más corto, 请坐. · Sentarse 坐 hacia abajo 下.
 - ✅🃏 站起来 zhàn qilai [ʈʂan˥˩ tɕʰi laɪ] · ponerse de pie · _expresión_ · Palabra a palabra: 站 «estar de pie» + 起来 «hacia arriba»: levantarse del asiento. Su contrario, 坐下. · Estar de pie 站 subiendo 起来: ponerse en pie.
+- ✅🃏 抽烟 chōuyān [ʈʂʰoʊ˥ jɛn˥] · fumar · _verbo_ · 不抽烟 expresa un hábito. 没抽烟 se refiere a una ocasión.
+- ✅🃏 把 bǎ [pa˧˩˧] · marcador de objeto afectado · _preposición_ · 把 + objeto conocido + acción con resultado o destino. 我把链接发给你.
 
 ## El verbo y cómo acaba: 看见, 听懂, 做完…
 
@@ -132,3 +134,13 @@ Detrás del verbo, 来 dice «hacia aquí, hacia mí» y 去 «hacia allí»; de
 - ✅🃏 他站起来了。 · tā zhàn qilai le · Se puso de pie.
 - ✅🃏 我想躺一会。 · wǒ xiǎng tǎng yíhuì · Quiero tumbarme un rato.
 - ✅🃏 你看懂了吗？ · nǐ kàndǒng le ma · ¿Lo has entendido? (lo que has leído)
+- ✅🃏 你能再说一遍吗？ · nǐ néng zài shuō yí biàn ma · ¿Puedes volver a decirlo?
+- ✅ 拿着这个。 · ná zhe zhè ge · Sujeta esto.
+- ✅🃏 别拿走！ · bié ná zǒu · ¡No te lo lleves!
+- ✅ 让我看看。 · ràng wǒ kànkan · A ver, déjame ver.
+- ✅ 这个很好吃。 · zhè ge hěn hǎochī · Esto está muy rico.
+- ✅ 我没去过日本。 · wǒ méi qù guo Rìběn · Nunca he estado en Japón.
+- ✅ 不是我！ · bú shì wǒ · ¡No he sido yo!
+- ✅ 我没做！ · wǒ méi zuò · ¡No lo hice!
+- ✅ 怎么这么贵？ · zěnme zhème guì · ¿Cómo puede ser tan caro?
+- ✅🃏 我把链接发给你。 · wǒ bǎ liànjiē fā gěi nǐ · Te envío el enlace.

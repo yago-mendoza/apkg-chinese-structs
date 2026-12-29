@@ -13,7 +13,7 @@
 - ✅🃏 饭 fàn [fan˥˩] · comida · _sustantivo_ · 饣 es 食 shí «comer, alimento» en su forma de lado; 反 fǎn da el sonido. · El radical de la comida y una mano (又, dentro de 反) que la lleva a la boca. · Para decir «comer» lo normal es 吃饭; 饭 suelto es «la comida» o «el arroz». · 饭 es la comida: 吃饭 «comer», 做饭 «cocinar». El arroz cocido es 米饭, y 米 el grano crudo.
 - ✅🃏 吃饭 chīfàn [ʈʂʰɨ˥ fan˥˩] · comer (una comida) · _verbo_ · Verbo y objeto, «comer comida»: es la forma normal de decir «comer» cuando no dices qué. 吃饭了吗？ es también un saludo. · De alguien que no come nada, como un enfermo, se dice 他不吃东西. · 吃饭 es verbo y objeto, y se separa: 吃了饭 «haber comido», 吃什么饭？ «¿qué comemos?». · Comer 吃 arroz 饭: en China, comer es «comer arroz». Chī arriba y plano; fàn cae, como el cucharón en el cuenco.
 - ✅🃏 饭店 fàndiàn [fan˥˩ tjɛn˥˩] · restaurante · _sustantivo_ · 饭 «comida» + 店 «local»: el local de comida. En nombres propios suele ser un hotel (北京饭店). El de barrio, informal, es 饭馆 fànguǎn; en los rótulos, también 餐厅 cāntīng [HSK 5], restaurante o comedor. · La comida 饭 bajo el tejado de un local 店: el restaurante. Dos tonos que caen, como dos platos que llegan a la mesa.
-- ✅🃏 好吃 hǎochī [xɑʊ˧˩˧ ʈʂʰɨ˥] · rico, bueno (de comer) · _adjetivo_ · 好 + verbo: «bueno de…». 好吃 «rico», 好看 «bonito», 好听 «agradable de oír». · Bueno 好 de comer 吃: lo pruebas, la voz se hunde de gusto, hǎo, y vuelve arriba, chī.
+- ✅🃏 好吃 hǎochī [xɑʊ˧˩˧ ʈʂʰɨ˥] · rico, bueno (de comer) · _adjetivo_ · 他做的饭很好吃 usa 好吃 como predicado. En 好吃的东西 describe al nombre. 有什么好吃的？ deja implícito 东西. · 好 + verbo: «bueno de…». 好吃 «rico», 好看 «bonito», 好听 «agradable de oír». · Bueno 好 de comer 吃: lo pruebas, la voz se hunde de gusto, hǎo, y vuelve arriba, chī.
 - ✅🃏 菜 cài [tsʰaɪ˥˩] · plato, comida · _sustantivo_ · 艹 «hierba» arriba: al principio era la verdura, y de ahí el plato: 中国菜 «comida china». · Debajo de las plantas 艹 está 采 cǎi «recoger»: una mano 爫 sobre un árbol 木. Lo recogido del campo es la verdura, y de ahí el plato. 采 da también el sonido (cǎi, cài); se parece a 来 lái, pero no tiene que ver. · Plantas 艹 arriba y una mano 爫 que recoge del árbol 木: lo que acaba en el plato, cài, de un golpe hacia abajo. · En la mesa, 菜 es cada plato: 点菜 «pedir platos», 中国菜 «comida china».
 - ✅🃏 茶 chá [ʈʂʰa˧˥] · té · _sustantivo_ · 艹 «hierba» arriba: una hoja. 喝茶 «tomar té». · Hierba 艹 que se corta a trocitos dentro de una casa: las hojas del té.
 - ✅🃏 苹果 píngguǒ [pʰiŋ˧˥ kwɔ˧˩˧] · manzana · _sustantivo_ · Una planta 艹 sobre algo plano 平 y el fruto 果 en lo alto del árbol: la manzana sube, píng, y cae al suelo y rebota, guǒ. · 果 «fruto» sale también en 水果 y 果汁. 苹果 es además la marca Apple: 苹果手机.
@@ -61,6 +61,12 @@
 - ✅🃏 晚饭 wǎnfàn [wan˧˩˧ fan˥˩] · cena · _sustantivo_ · La comida 饭 de la noche 晚, el de 晚上: la cena.
 - ✅🃏 面包 miànbāo [mjɛn˥˩ pɑʊ˥] · pan · _sustantivo_ · Palabra a palabra: 面 «harina» + 包 «bollo, envuelto»: un bollo de harina. Es el pan de horno, el de las panaderías. · Harina 面 envuelta 包 en una bolsa: el pan recién comprado.
 - ✅🃏 青菜 qīngcài [tɕʰiŋ˥ tsʰaɪ˥˩] · verdura (de hoja) · _sustantivo_ · Las verduras verdes que se saltean: 我想吃青菜 «me apetece verdura». 蔬菜 es más general y de escribir. · El plato 菜 de color verde 青.
+- ✅🃏 干杯 gānbēi [kan˥ peɪ˥] · ¡salud! (brindis) · _verbo_ · 杯 significa vaso o copa. Se dice al brindar.
+- ✅🃏 牛角包 niújiǎobāo [njoʊ˧˥ tɕjɑʊ˧˩˧ pɑʊ˥] · cruasán · _sustantivo_ · 牛角 es el cuerno de vaca que recuerda a su forma.
+- ✅🃏 夹 jiā [tɕja˥] · coger con palillos · _verbo_ · 夹点菜 es coger un poco de comida con los palillos.
+- ✅🃏 趁 chèn [ʈʂʰən˥˩] · aprovechar mientras · _preposición_ · 趁热吃 invita a comer antes de que se enfríe.
+- ✅🃏 合 hé [xɤ˧˥] · ajustarse a (un gusto) · _verbo_ · 合你的口味 pregunta si algo encaja con tus gustos.
+- ✅🃏 口味 kǒuwèi [kʰoʊ˧˩˧ weɪ˥˩] · gusto culinario · _sustantivo_ · 合口味 habla de preferencias al comer.
 
 ## 喝 hē y 和 hé
 
@@ -181,3 +187,11 @@ Se parecen en la cruz central con trazos a los lados. 来 lleva encima un trazo 
 - ✅🃏 我们一起吃午饭吧！ · wǒmen yìqǐ chī wǔfàn ba · ¡Comamos juntos!
 - ✅🃏 你晚饭吃什么？ · nǐ wǎnfàn chī shénme · ¿Qué cenas?
 - ✅🃏 我想吃青菜。 · wǒ xiǎng chī qīngcài · Me apetece verdura.
+- ✅ 我要一个牛角包。 · wǒ yào yí ge niújiǎobāo · Quiero un cruasán.
+- ✅ 我来了！ · wǒ lái le · ¡Ya estoy aquí!
+- ✅ 这本书比那本有趣多了。 · zhè běn shū bǐ nà běn yǒuqù duō le · Este libro es mucho más interesante que aquel.
+- ✅ 我比我妹妹大两岁半。 · wǒ bǐ wǒ mèimei dà liǎng suì bàn · Le llevo dos años y medio a mi hermana pequeña.
+- ✅ 我买的书跟你买的一样有趣。 · wǒ mǎi de shū gēn nǐ mǎi de yíyàng yǒuqù · El libro que compré es tan interesante como el que compraste.
+- ✅🃏 来，我给你夹点菜。 · lái wǒ gěi nǐ jiā diǎn cài · Venga, te sirvo un poco con los palillos.
+- ✅🃏 趁热吃。 · chèn rè chī · Come mientras esté caliente.
+- ✅🃏 这些菜合你的口味吗？ · zhèxiē cài hé nǐ de kǒuwèi ma · ¿Estos platos son de tu gusto?

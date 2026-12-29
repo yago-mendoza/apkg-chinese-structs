@@ -1555,3 +1555,608 @@ exercises:
     prompt: {text: 'Dilo en chino, en voz alta: «Está bien, solo que es un poco caro.»'}
     answer: {meaning: 'Está bien, solo que es un poco caro.'}
     comments: []
+  - id: x.dictation.weile
+    added: 2026-12-29
+    lang: es
+    type: listen
+    targets: [w.weile]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: wei4 le5, hanzi: 为了, pinyin: wèile, meaning: 'para, con el fin de'}
+    comments: []
+  - id: x.produce.weile
+    added: 2026-12-29
+    lang: es
+    type: produce
+    targets: [w.weile]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «para, con el fin de»? Escribe el pinyin.'}
+    answer: {typed: wei4 le5, hanzi: 为了, pinyin: wèile, meaning: 'para, con el fin de'}
+    comments: []
+  - id: x.read.weile
+    added: 2026-12-29
+    lang: es
+    type: read
+    targets: [w.weile]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 为了}
+    answer: {hanzi: 为了, pinyin: wèile, meaning: 'para, con el fin de'}
+    comments: []
+  - id: x.tones.weile
+    added: 2026-12-29
+    lang: es
+    type: tones
+    targets: [w.weile]
+    skills: [tones, pinyin]
+    refs: [p.neutral-tone]
+    prompt: {text: 'Escribe el tono de cada sílaba (1–4, 5 = neutro).', hanzi: 为了, pinyin: wei le}
+    answer: {typed: '45', hanzi: 为了, pinyin: wèile, meaning: 'para, con el fin de'}
+    comments: []
+  - id: x.dictation.dangran
+    added: 2026-12-29
+    lang: es
+    type: listen
+    targets: [w.dangran]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: dang1 ran2, hanzi: 当然, pinyin: dāngrán, meaning: por supuesto}
+    comments: []
+  - id: x.produce.dangran
+    added: 2026-12-29
+    lang: es
+    type: produce
+    targets: [w.dangran]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «por supuesto»? Escribe el pinyin.'}
+    answer: {typed: dang1 ran2, hanzi: 当然, pinyin: dāngrán, meaning: por supuesto}
+    comments: []
+  - id: x.read.dangran
+    added: 2026-12-29
+    lang: es
+    type: read
+    targets: [w.dangran]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 当然}
+    answer: {hanzi: 当然, pinyin: dāngrán, meaning: por supuesto}
+    comments: []
+  - id: x.dictation.qishi
+    added: 2026-12-29
+    lang: es
+    type: listen
+    targets: [w.qishi]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: qi2 shi2, hanzi: 其实, pinyin: qíshí, meaning: en realidad}
+    comments: []
+  - id: x.produce.qishi
+    added: 2026-12-29
+    lang: es
+    type: produce
+    targets: [w.qishi]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «en realidad»? Escribe el pinyin.'}
+    answer: {typed: qi2 shi2, hanzi: 其实, pinyin: qíshí, meaning: en realidad}
+    comments: []
+  - id: x.read.qishi
+    added: 2026-12-29
+    lang: es
+    type: read
+    targets: [w.qishi]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 其实}
+    answer: {hanzi: 其实, pinyin: qíshí, meaning: en realidad}
+    comments: []
+  - id: x.dictation.houlai
+    added: 2026-12-29
+    lang: es
+    type: listen
+    targets: [w.houlai]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: hou4 lai2, hanzi: 后来, pinyin: hòulái, meaning: después (en un relato pasado)}
+    comments: []
+  - id: x.produce.houlai
+    added: 2026-12-29
+    lang: es
+    type: produce
+    targets: [w.houlai]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «después (en un relato pasado)»? Escribe el pinyin.'}
+    answer: {typed: hou4 lai2, hanzi: 后来, pinyin: hòulái, meaning: después (en un relato pasado)}
+    comments: []
+  - id: x.read.houlai
+    added: 2026-12-29
+    lang: es
+    type: read
+    targets: [w.houlai]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 后来}
+    answer: {hanzi: 后来, pinyin: hòulái, meaning: después (en un relato pasado)}
+    comments: []
+  - id: x.dictation.benlai
+    added: 2026-12-29
+    lang: es
+    type: listen
+    targets: [w.benlai]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: ben3 lai2, hanzi: 本来, pinyin: běnlái, meaning: en un principio}
+    comments: []
+  - id: x.produce.benlai
+    added: 2026-12-29
+    lang: es
+    type: produce
+    targets: [w.benlai]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «en un principio»? Escribe el pinyin.'}
+    answer: {typed: ben3 lai2, hanzi: 本来, pinyin: běnlái, meaning: en un principio}
+    comments: []
+  - id: x.read.benlai
+    added: 2026-12-29
+    lang: es
+    type: read
+    targets: [w.benlai]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 本来}
+    answer: {hanzi: 本来, pinyin: běnlái, meaning: en un principio}
+    comments: []
+  - id: x.dictation.jieguo
+    added: 2026-12-29
+    lang: es
+    type: listen
+    targets: [w.jieguo]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: jie2 guo3, hanzi: 结果, pinyin: jiéguǒ, meaning: al final resultó que}
+    comments: []
+  - id: x.produce.jieguo
+    added: 2026-12-29
+    lang: es
+    type: produce
+    targets: [w.jieguo]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «al final resultó que»? Escribe el pinyin.'}
+    answer: {typed: jie2 guo3, hanzi: 结果, pinyin: jiéguǒ, meaning: al final resultó que}
+    comments: []
+  - id: x.read.jieguo
+    added: 2026-12-29
+    lang: es
+    type: read
+    targets: [w.jieguo]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 结果}
+    answer: {hanzi: 结果, pinyin: jiéguǒ, meaning: al final resultó que}
+    comments: []
+  - id: x.dictation.conglai
+    added: 2026-12-29
+    lang: es
+    type: listen
+    targets: [w.conglai]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: cong2 lai2, hanzi: 从来, pinyin: cónglái, meaning: nunca (con 不 o 没)}
+    comments: []
+  - id: x.produce.conglai
+    added: 2026-12-29
+    lang: es
+    type: produce
+    targets: [w.conglai]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «nunca (con 不 o 没)»? Escribe el pinyin.'}
+    answer: {typed: cong2 lai2, hanzi: 从来, pinyin: cónglái, meaning: nunca (con 不 o 没)}
+    comments: []
+  - id: x.read.conglai
+    added: 2026-12-29
+    lang: es
+    type: read
+    targets: [w.conglai]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 从来}
+    answer: {hanzi: 从来, pinyin: cónglái, meaning: nunca (con 不 o 没)}
+    comments: []
+  - id: x.dictation.genben
+    added: 2026-12-29
+    lang: es
+    type: listen
+    targets: [w.genben]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: gen1 ben3, hanzi: 根本, pinyin: gēnběn, meaning: en absoluto (en una negación)}
+    comments: []
+  - id: x.produce.genben
+    added: 2026-12-29
+    lang: es
+    type: produce
+    targets: [w.genben]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «en absoluto (en una negación)»? Escribe el pinyin.'}
+    answer: {typed: gen1 ben3, hanzi: 根本, pinyin: gēnběn, meaning: en absoluto (en una negación)}
+    comments: []
+  - id: x.read.genben
+    added: 2026-12-29
+    lang: es
+    type: read
+    targets: [w.genben]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 根本}
+    answer: {hanzi: 根本, pinyin: gēnběn, meaning: en absoluto (en una negación)}
+    comments: []
+  - id: x.dictation.zhijie
+    added: 2026-12-29
+    lang: es
+    type: listen
+    targets: [w.zhijie]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: zhi2 jie1, hanzi: 直接, pinyin: zhíjiē, meaning: directamente}
+    comments: []
+  - id: x.produce.zhijie
+    added: 2026-12-29
+    lang: es
+    type: produce
+    targets: [w.zhijie]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «directamente»? Escribe el pinyin.'}
+    answer: {typed: zhi2 jie1, hanzi: 直接, pinyin: zhíjiē, meaning: directamente}
+    comments: []
+  - id: x.read.zhijie
+    added: 2026-12-29
+    lang: es
+    type: read
+    targets: [w.zhijie]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 直接}
+    answer: {hanzi: 直接, pinyin: zhíjiē, meaning: directamente}
+    comments: []
+  - id: x.dictation.pingchang
+    added: 2026-12-29
+    lang: es
+    type: listen
+    targets: [w.pingchang]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: ping2 chang2, hanzi: 平常, pinyin: píngcháng, meaning: normalmente}
+    comments: []
+  - id: x.produce.pingchang
+    added: 2026-12-29
+    lang: es
+    type: produce
+    targets: [w.pingchang]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «normalmente»? Escribe el pinyin.'}
+    answer: {typed: ping2 chang2, hanzi: 平常, pinyin: píngcháng, meaning: normalmente}
+    comments: []
+  - id: x.read.pingchang
+    added: 2026-12-29
+    lang: es
+    type: read
+    targets: [w.pingchang]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 平常}
+    answer: {hanzi: 平常, pinyin: píngcháng, meaning: normalmente}
+    comments: []
+  - id: x.dictation.gengduo
+    added: 2026-12-29
+    lang: es
+    type: listen
+    targets: [w.gengduo]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: geng4 duo1, hanzi: 更多, pinyin: gèngduō, meaning: más (cantidad comparada)}
+    comments: []
+  - id: x.produce.gengduo
+    added: 2026-12-29
+    lang: es
+    type: produce
+    targets: [w.gengduo]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «más (cantidad comparada)»? Escribe el pinyin.'}
+    answer: {typed: geng4 duo1, hanzi: 更多, pinyin: gèngduō, meaning: más (cantidad comparada)}
+    comments: []
+  - id: x.read.gengduo
+    added: 2026-12-29
+    lang: es
+    type: read
+    targets: [w.gengduo]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 更多}
+    answer: {hanzi: 更多, pinyin: gèngduō, meaning: más (cantidad comparada)}
+    comments: []
+  - id: x.produce.weile-wo-de-zhongwen-ganbei
+    added: 2026-12-29
+    lang: es
+    type: produce
+    sentence: s.weile-wo-de-zhongwen-ganbei
+    targets: [s.weile-wo-de-zhongwen-ganbei]
+    context: [w.weile, w.wo, w.de, w.zhongwen, w.ganbei]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «¡Brindemos por mi chino!»'}
+    answer: {meaning: ¡Brindemos por mi chino!}
+    comments: []
+  - id: x.produce.wo-benlai-xiang-xue-zhongwen-xianzai-xiang-renshi-ni
+    added: 2026-12-29
+    lang: es
+    type: produce
+    sentence: s.wo-benlai-xiang-xue-zhongwen-xianzai-xiang-renshi-ni
+    targets: [s.wo-benlai-xiang-xue-zhongwen-xianzai-xiang-renshi-ni]
+    context: [w.wo, w.benlai, w.xiang, w.xue, w.zhongwen, w.xianzai, w.renshi, w.ni]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Al principio quería aprender chino, ahora quiero conocerte a ti.»'}
+    answer: {meaning: 'Al principio quería aprender chino, ahora quiero conocerte a ti.'}
+    comments: []
+  - id: x.produce.dangran-le
+    added: 2026-12-29
+    lang: es
+    type: produce
+    sentence: s.dangran-le
+    targets: [s.dangran-le]
+    context: [w.dangran, w.le]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «¡Claro que sí!»'}
+    answer: {meaning: ¡Claro que sí!}
+    comments: []
+  - id: x.produce.na-dangran
+    added: 2026-12-29
+    lang: es
+    type: produce
+    sentence: s.na-dangran
+    targets: [s.na-dangran]
+    context: [w.na.then, w.dangran]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «¡Pues claro!»'}
+    answer: {meaning: ¡Pues claro!}
+    comments: []
+  - id: x.listen.wo-ye-xihuan-gen-laoshi-xue-yinwei-ta-neng-jiao-wo-gengduo-xin-ci
+    added: 2026-12-29
+    lang: es
+    type: listen
+    sentence: s.wo-ye-xihuan-gen-laoshi-xue-yinwei-ta-neng-jiao-wo-gengduo-xin-ci
+    targets: [s.wo-ye-xihuan-gen-laoshi-xue-yinwei-ta-neng-jiao-wo-gengduo-xin-ci]
+    context: [w.wo, w.ye, w.xihuan, w.gen, w.laoshi, w.xue, w.yinwei, w.ta.he, w.neng, w.jiao.teach, w.gengduo, w.xin.new, w.ci.word]
+    skills: [listening, comprehension]
+    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
+    answer: {meaning: También me gusta estudiar con el profesor porque puede enseñarme más palabras nuevas.}
+    comments: []
+  - id: x.produce.wo-ye-xihuan-gen-laoshi-xue-yinwei-ta-neng-jiao-wo-gengduo-xin-ci
+    added: 2026-12-29
+    lang: es
+    type: produce
+    sentence: s.wo-ye-xihuan-gen-laoshi-xue-yinwei-ta-neng-jiao-wo-gengduo-xin-ci
+    targets: [s.wo-ye-xihuan-gen-laoshi-xue-yinwei-ta-neng-jiao-wo-gengduo-xin-ci]
+    context: [w.wo, w.ye, w.xihuan, w.gen, w.laoshi, w.xue, w.yinwei, w.ta.he, w.neng, w.jiao.teach, w.gengduo, w.xin.new, w.ci.word]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «También me gusta estudiar con el profesor porque puede enseñarme más palabras
+        nuevas.»'}
+    answer: {meaning: También me gusta estudiar con el profesor porque puede enseñarme más palabras nuevas.}
+    comments: []
+  - id: x.listen.ni-keyi-zhijie-wen-wo
+    added: 2026-12-29
+    lang: es
+    type: listen
+    sentence: s.ni-keyi-zhijie-wen-wo
+    targets: [s.ni-keyi-zhijie-wen-wo]
+    context: [w.ni, w.keyi, w.zhijie, w.wen, w.wo]
+    skills: [listening, comprehension]
+    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
+    answer: {meaning: Puedes preguntármelo directamente.}
+    comments: []
+  - id: x.produce.ni-keyi-zhijie-wen-wo
+    added: 2026-12-29
+    lang: es
+    type: produce
+    sentence: s.ni-keyi-zhijie-wen-wo
+    targets: [s.ni-keyi-zhijie-wen-wo]
+    context: [w.ni, w.keyi, w.zhijie, w.wen, w.wo]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Puedes preguntármelo directamente.»'}
+    answer: {meaning: Puedes preguntármelo directamente.}
+    comments: []
+  - id: x.listen.wo-xiang-gen-gengduo-bu-renshi-de-ren-liaotian
+    added: 2026-12-29
+    lang: es
+    type: listen
+    sentence: s.wo-xiang-gen-gengduo-bu-renshi-de-ren-liaotian
+    targets: [s.wo-xiang-gen-gengduo-bu-renshi-de-ren-liaotian]
+    context: [w.wo, w.xiang, w.gen, w.gengduo, w.bu, w.renshi, w.de, w.ren, w.liaotian]
+    skills: [listening, comprehension]
+    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
+    answer: {meaning: Quiero charlar con más gente que no conozco.}
+    comments: []
+  - id: x.produce.wo-xiang-gen-gengduo-bu-renshi-de-ren-liaotian
+    added: 2026-12-29
+    lang: es
+    type: produce
+    sentence: s.wo-xiang-gen-gengduo-bu-renshi-de-ren-liaotian
+    targets: [s.wo-xiang-gen-gengduo-bu-renshi-de-ren-liaotian]
+    context: [w.wo, w.xiang, w.gen, w.gengduo, w.bu, w.renshi, w.de, w.ren, w.liaotian]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Quiero charlar con más gente que no conozco.»'}
+    answer: {meaning: Quiero charlar con más gente que no conozco.}
+    comments: []
+  - id: x.listen.wo-xiang-gen-gengduo-wo-bu-renshi-de-ren-duo-liao-liao
+    added: 2026-12-29
+    lang: es
+    type: listen
+    sentence: s.wo-xiang-gen-gengduo-wo-bu-renshi-de-ren-duo-liao-liao
+    targets: [s.wo-xiang-gen-gengduo-wo-bu-renshi-de-ren-duo-liao-liao]
+    context: [w.wo, w.xiang, w.gen, w.gengduo, w.bu, w.renshi, w.de, w.ren, w.duo, w.liao]
+    skills: [listening, comprehension]
+    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
+    answer: {meaning: Quiero hablar más con más gente que no conozco.}
+    comments: []
+  - id: x.produce.wo-xiang-gen-gengduo-wo-bu-renshi-de-ren-duo-liao-liao
+    added: 2026-12-29
+    lang: es
+    type: produce
+    sentence: s.wo-xiang-gen-gengduo-wo-bu-renshi-de-ren-duo-liao-liao
+    targets: [s.wo-xiang-gen-gengduo-wo-bu-renshi-de-ren-duo-liao-liao]
+    context: [w.wo, w.xiang, w.gen, w.gengduo, w.bu, w.renshi, w.de, w.ren, w.duo, w.liao]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Quiero hablar más con más gente que no conozco.»'}
+    answer: {meaning: Quiero hablar más con más gente que no conozco.}
+    comments: []
+  - id: x.listen.ni-pingchang-xuyao-duo-lianxi-shuo-zhongwen
+    added: 2026-12-29
+    lang: es
+    type: listen
+    sentence: s.ni-pingchang-xuyao-duo-lianxi-shuo-zhongwen
+    targets: [s.ni-pingchang-xuyao-duo-lianxi-shuo-zhongwen]
+    context: [w.ni, w.pingchang, w.xuyao, w.duo, w.lianxi, w.shuo, w.zhongwen]
+    skills: [listening, comprehension]
+    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
+    answer: {meaning: Te hace falta practicar más el chino hablado en tu día a día.}
+    comments: []
+  - id: x.produce.ni-pingchang-xuyao-duo-lianxi-shuo-zhongwen
+    added: 2026-12-29
+    lang: es
+    type: produce
+    sentence: s.ni-pingchang-xuyao-duo-lianxi-shuo-zhongwen
+    targets: [s.ni-pingchang-xuyao-duo-lianxi-shuo-zhongwen]
+    context: [w.ni, w.pingchang, w.xuyao, w.duo, w.lianxi, w.shuo, w.zhongwen]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Te hace falta practicar más el chino hablado en tu día a día.»'}
+    answer: {meaning: Te hace falta practicar más el chino hablado en tu día a día.}
+    comments: []
+  - id: x.listen.wo-yao-chi-gengduo-jiaozi
+    added: 2026-12-29
+    lang: es
+    type: listen
+    sentence: s.wo-yao-chi-gengduo-jiaozi
+    targets: [s.wo-yao-chi-gengduo-jiaozi]
+    context: [w.wo, w.yao, w.chi, w.gengduo, w.jiaozi]
+    skills: [listening, comprehension]
+    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
+    answer: {meaning: Quiero comer más jiaozi.}
+    comments: []
+  - id: x.produce.wo-yao-chi-gengduo-jiaozi
+    added: 2026-12-29
+    lang: es
+    type: produce
+    sentence: s.wo-yao-chi-gengduo-jiaozi
+    targets: [s.wo-yao-chi-gengduo-jiaozi]
+    context: [w.wo, w.yao, w.chi, w.gengduo, w.jiaozi]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Quiero comer más jiaozi.»'}
+    answer: {meaning: Quiero comer más jiaozi.}
+    comments: []
+  - id: x.listen.wo-xuyao-gengduo-de-shijian
+    added: 2026-12-29
+    lang: es
+    type: listen
+    sentence: s.wo-xuyao-gengduo-de-shijian
+    targets: [s.wo-xuyao-gengduo-de-shijian]
+    context: [w.wo, w.xuyao, w.gengduo, w.de, w.shijian]
+    skills: [listening, comprehension]
+    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
+    answer: {meaning: Necesito más tiempo.}
+    comments: []
+  - id: x.listen.ni-yao-gengduo-de-guanxin-ziji
+    added: 2026-12-29
+    lang: es
+    type: listen
+    sentence: s.ni-yao-gengduo-de-guanxin-ziji
+    targets: [s.ni-yao-gengduo-de-guanxin-ziji]
+    context: [w.ni, w.yao.must, w.gengduo, w.de.adv, w.guanxin, w.ziji]
+    skills: [listening, comprehension]
+    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
+    answer: {meaning: Tienes que cuidar más de ti.}
+    comments: []
+  - id: x.produce.ni-yao-gengduo-de-guanxin-ziji
+    added: 2026-12-29
+    lang: es
+    type: produce
+    sentence: s.ni-yao-gengduo-de-guanxin-ziji
+    targets: [s.ni-yao-gengduo-de-guanxin-ziji]
+    context: [w.ni, w.yao.must, w.gengduo, w.de.adv, w.guanxin, w.ziji]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Tienes que cuidar más de ti.»'}
+    answer: {meaning: Tienes que cuidar más de ti.}
+    comments: []
+  - id: x.listen.wo-xiang-xue-dao-gengduo-zhishi
+    added: 2026-12-29
+    lang: es
+    type: listen
+    sentence: s.wo-xiang-xue-dao-gengduo-zhishi
+    targets: [s.wo-xiang-xue-dao-gengduo-zhishi]
+    context: [w.wo, w.xiang, w.xue, w.dao.reach, w.gengduo, w.zhishi]
+    skills: [listening, comprehension]
+    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
+    answer: {meaning: Quiero adquirir más conocimientos.}
+    comments: []
+  - id: x.produce.wo-xiang-xue-dao-gengduo-zhishi
+    added: 2026-12-29
+    lang: es
+    type: produce
+    sentence: s.wo-xiang-xue-dao-gengduo-zhishi
+    targets: [s.wo-xiang-xue-dao-gengduo-zhishi]
+    context: [w.wo, w.xiang, w.xue, w.dao.reach, w.gengduo, w.zhishi]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Quiero adquirir más conocimientos.»'}
+    answer: {meaning: Quiero adquirir más conocimientos.}
+    comments: []
+  - id: x.listen.wo-conglai-bu-chouyan
+    added: 2026-12-29
+    lang: es
+    type: listen
+    sentence: s.wo-conglai-bu-chouyan
+    targets: [s.wo-conglai-bu-chouyan]
+    context: [w.wo, w.conglai, w.bu, w.chouyan]
+    skills: [listening, comprehension]
+    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
+    answer: {meaning: Nunca fumo.}
+    comments: []
+  - id: x.produce.wo-conglai-bu-chouyan
+    added: 2026-12-29
+    lang: es
+    type: produce
+    sentence: s.wo-conglai-bu-chouyan
+    targets: [s.wo-conglai-bu-chouyan]
+    context: [w.wo, w.conglai, w.bu, w.chouyan]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Nunca fumo.»'}
+    answer: {meaning: Nunca fumo.}
+    comments: []
+  - id: x.produce.wo-genben-bu-chouyan
+    added: 2026-12-29
+    lang: es
+    type: produce
+    sentence: s.wo-genben-bu-chouyan
+    targets: [s.wo-genben-bu-chouyan]
+    context: [w.wo, w.genben, w.bu, w.chouyan]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Pero si yo ni siquiera fumo.»'}
+    answer: {meaning: Pero si yo ni siquiera fumo.}
+    comments: []
+  - id: x.produce.wo-benlai-xiang-qu-jianshenfang-jieguo-jiaban-le
+    added: 2026-12-29
+    lang: es
+    type: produce
+    sentence: s.wo-benlai-xiang-qu-jianshenfang-jieguo-jiaban-le
+    targets: [s.wo-benlai-xiang-qu-jianshenfang-jieguo-jiaban-le]
+    context: [w.wo, w.benlai, w.xiang, w.qu, w.jianshenfang, w.jieguo, w.jiaban, w.le]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Iba a ir al gimnasio, pero al final me tocó hacer horas extra.»'}
+    answer: {meaning: 'Iba a ir al gimnasio, pero al final me tocó hacer horas extra.'}
+    comments: []
+  - id: x.produce.ni-shangci-shuo-xiang-huan-gongzuo-houlai-zenmeyang-le
+    added: 2026-12-29
+    lang: es
+    type: produce
+    sentence: s.ni-shangci-shuo-xiang-huan-gongzuo-houlai-zenmeyang-le
+    targets: [s.ni-shangci-shuo-xiang-huan-gongzuo-houlai-zenmeyang-le]
+    context: [w.ni, w.shangci, w.shuo, w.xiang, w.huan, w.gongzuo, w.houlai, w.zenmeyang, w.le]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Me dijiste que querías cambiar de trabajo. ¿Qué pasó al final?»'}
+    answer: {meaning: 'Me dijiste que querías cambiar de trabajo. ¿Qué pasó al final?'}
+    comments: []
+  - id: x.produce.qishi-wo-youdian-jinzhang
+    added: 2026-12-29
+    lang: es
+    type: produce
+    sentence: s.qishi-wo-youdian-jinzhang
+    targets: [s.qishi-wo-youdian-jinzhang]
+    context: [w.qishi, w.wo, w.youdian, w.jinzhang]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «La verdad es que estoy un poco nervioso.»'}
+    answer: {meaning: La verdad es que estoy un poco nervioso.}
+    comments: []

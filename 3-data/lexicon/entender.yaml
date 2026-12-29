@@ -36,6 +36,7 @@ entries:
     accept_cards: 'el matiz 知道 / 懂 que pediste'
     source: {origin: inbox, batch: 010-2026-10-11-construir-numeros-y-movimiento, file: review-009-2026-10-10-situaciones-huecos-y-contrastes.md, date: '2026-10-11'}
     comments:
+      - {"by": "agent", "date": "2026-12-29", "kind": "linguistic", "private": false, "text": "懂 dǒng y 慢 màn comparten el lado izquierdo 忄. Busca la hierba 艹 de 董 para reconocer 懂. En 慢 la parte de arriba a la derecha es 日."}
       - {by: agent, kind: linguistic, private: false, date: '2026-10-11', text: 'Solo es verbo: 我懂了 «ya lo entiendo»; 听不懂 «no lo entiendo (al oírlo)». 明白 es lo mismo, y además puede ser adjetivo, «claro»: 很明白 «muy claro».'}
       - {by: yago, aim: shape, date: '2026-10-31', kind: mnemonic, original: 'pon para el signo de döng de comprender que es como... nose, dificl ponerle una mnemotenica. lo ocnfundo con el xihuan un poco', private: false, text_en: "懂: the heart 忄, standing on the left, and 董 dǒng, which gives the sound: understanding with the heart. 喜 in 喜欢 has nothing on its left.", text: '懂: el corazón 忄, de pie a la izquierda, y 董 dǒng, que da el sonido: entender de corazón. 喜 de 喜欢 no lleva nada a su izquierda.'}
       - {by: yago, date: '2026-12-05', kind: linguistic, private: false, text: 'Con 得 (de) en medio, sí se puede: 我听得懂 wǒ tīngdedǒng «soy capaz de entenderlo». Con 不, no: 我听不懂. Y 没听懂 es que esta vez no lo entendiste.', original: '我听得懂。 Soy capaz de entenderlo. Posibilidad de conseguir el resultado. […] 没听懂 No he conseguido hacerlo'}
@@ -504,3 +505,375 @@ entries:
       - {by: agent, date: '2026-12-11', kind: usage, private: false, text: 'Corrige: 不对，不是这个 «no, no es este». Más suave: 好像不对
           «me parece que no».'}
       - {by: agent, date: '2026-12-11', kind: mnemonic, private: false, aim: meaning, text: 'No 不 correcto 对: «no, así no».'}
+  - id: w.yuanlairuci
+    use: say
+    role: content
+    kind: word
+    hanzi: 原来如此
+    pinyin: yuánlái rúcǐ
+    meaning:
+      es: ¡ah, conque era eso!
+      en: so that's it
+    source:
+      origin: inbox
+      batch: 025-2026-12-29-conversation-and-register
+      file: 2026-12-29_conversation-and-register.md
+      date: '2026-12-29'
+    comments:
+    - by: agent
+      date: '2026-12-29'
+      kind: usage
+      private: false
+      text: Cuando una explicación por fin encaja.
+    pos: expresion
+    level: 3
+    level_reason: Vocabulario de conversación ligado a la frase de este lote.
+  - id: w.nanguai
+    use: say
+    role: content
+    kind: word
+    hanzi: 难怪
+    pinyin: nánguài
+    meaning:
+      es: con razón
+      en: no wonder
+    source:
+      origin: inbox
+      batch: 025-2026-12-29-conversation-and-register
+      file: 2026-12-29_conversation-and-register.md
+      date: '2026-12-29'
+    comments:
+    - by: agent
+      date: '2026-12-29'
+      kind: usage
+      private: false
+      text: Se dice al descubrir qué explica algo.
+    use_reason: Se dice al descubrir qué explica algo.
+  - id: w.qingkuang
+    use: say
+    role: content
+    kind: word
+    hanzi: 情况
+    pinyin: qíngkuàng
+    meaning:
+      es: situación
+      en: situation
+    source:
+      origin: inbox
+      batch: 025-2026-12-29-conversation-and-register
+      file: 2026-12-29_conversation-and-register.md
+      date: '2026-12-29'
+    comments:
+    - by: agent
+      date: '2026-12-29'
+      kind: usage
+      private: false
+      text: 看情况吧 deja una decisión pendiente de las circunstancias.
+  - id: w.qiao
+    use: say
+    role: content
+    kind: word
+    hanzi: 巧
+    pinyin: qiǎo
+    meaning:
+      es: casual, oportuno (coincidencia)
+      en: coincidental
+    source:
+      origin: inbox
+      batch: 025-2026-12-29-conversation-and-register
+      file: 2026-12-29_conversation-and-register.md
+      date: '2026-12-29'
+    comments:
+    - by: agent
+      date: '2026-12-29'
+      kind: usage
+      private: false
+      text: 太巧了 expresa sorpresa al coincidir.
+  - id: w.zhuyi
+    use: say
+    role: content
+    kind: word
+    hanzi: 主意
+    pinyin: zhǔyi
+    meaning:
+      es: idea para hacer algo
+      en: idea
+    source:
+      origin: inbox
+      batch: 025-2026-12-29-conversation-and-register
+      file: 2026-12-29_conversation-and-register.md
+      date: '2026-12-29'
+    comments:
+    - by: agent
+      date: '2026-12-29'
+      kind: usage
+      private: false
+      text: 好主意 aprueba una propuesta.
+    accept_pinyin_mismatch: 意 átona en 主意 al hablar.
+  - id: w.mimi
+    use: say
+    role: content
+    kind: word
+    hanzi: 秘密
+    pinyin: mìmì
+    meaning:
+      es: secreto
+      en: secret
+    source:
+      origin: inbox
+      batch: 025-2026-12-29-conversation-and-register
+      file: 2026-12-29_conversation-and-register.md
+      date: '2026-12-29'
+    comments:
+    - by: agent
+      date: '2026-12-29'
+      kind: usage
+      private: false
+      text: 这是秘密 sirve para reservarte un dato.
+  - id: w.huati
+    use: say
+    role: content
+    kind: word
+    hanzi: 话题
+    pinyin: huàtí
+    meaning:
+      es: tema de conversación
+      en: topic
+    source:
+      origin: class
+      batch: 025-2026-12-29-conversation-and-register
+      file: 2026-12-29_conversation-and-register.md
+      date: '2026-12-29'
+    comments:
+    - by: agent
+      date: '2026-12-29'
+      kind: usage
+      private: false
+      text: 换个话题 significa cambiar de tema.
+  - id: w.la.context
+    use: say
+    role: function
+    kind: word
+    hanzi: 啦
+    pinyin: la
+    meaning:
+      es: partícula final de tono distendido
+      en: friendly final particle
+    source:
+      origin: inbox
+      batch: 025-2026-12-29-conversation-and-register
+      file: 2026-12-29_conversation-and-register.md
+      date: '2026-12-29'
+    comments:
+    - by: agent
+      date: '2026-12-29'
+      kind: usage
+      private: false
+      text: 开玩笑啦 suaviza la aclaración de que era broma.
+  - id: w.ya.context
+    use: say
+    role: function
+    kind: word
+    hanzi: 呀
+    pinyin: ya
+    meaning:
+      es: partícula final expresiva
+      en: expressive final particle
+    source:
+      origin: inbox
+      batch: 025-2026-12-29-conversation-and-register
+      file: 2026-12-29_conversation-and-register.md
+      date: '2026-12-29'
+    comments:
+    - by: agent
+      date: '2026-12-29'
+      kind: usage
+      private: false
+      text: En 谢什么呀 quita importancia al favor.
+  - id: w.xie.context
+    use: say
+    role: content
+    kind: word
+    hanzi: 谢
+    pinyin: xiè
+    meaning:
+      es: dar las gracias
+      en: thank
+    source:
+      origin: inbox
+      batch: 025-2026-12-29-conversation-and-register
+      file: 2026-12-29_conversation-and-register.md
+      date: '2026-12-29'
+    comments:
+    - by: agent
+      date: '2026-12-29'
+      kind: usage
+      private: false
+      text: 谢什么呀 pregunta retóricamente qué hay que agradecer.
+    pos: verbo
+    level: 3
+    level_reason: Vocabulario de conversación ligado a la frase de este lote.
+  - id: w.chongfu
+    use: say
+    role: content
+    kind: word
+    hanzi: 重复
+    pinyin: chóngfù
+    meaning:
+      es: repetir
+      en: repeat
+    source:
+      origin: class
+      batch: 025-2026-12-29-conversation-and-register
+      file: 2026-12-29_conversation-and-register.md
+      date: '2026-12-29'
+    comments:
+    - by: agent
+      date: '2026-12-29'
+      kind: usage
+      private: false
+      text: 重复一下 pide repetir. 再说一遍 pide volver a decirlo de principio a fin.
+  - id: w.qing.context
+    use: say
+    role: content
+    kind: word
+    hanzi: 清
+    pinyin: qīng
+    meaning:
+      es: con claridad (resultado de percibir)
+      en: clearly
+    source:
+      origin: inbox
+      batch: 025-2026-12-29-conversation-and-register
+      file: 2026-12-29_conversation-and-register.md
+      date: '2026-12-29'
+    comments:
+    - by: agent
+      date: '2026-12-29'
+      kind: usage
+      private: false
+      text: 没听清 oí algo pero sin distinguirlo bien. 没听见 no lo oí.
+  - id: w.ti.context
+    use: say
+    role: content
+    kind: word
+    hanzi: 题
+    pinyin: tí
+    meaning:
+      es: pregunta de un ejercicio
+      en: exercise question
+    source:
+      origin: inbox
+      batch: 025-2026-12-29-conversation-and-register
+      file: 2026-12-29_conversation-and-register.md
+      date: '2026-12-29'
+    comments:
+    - by: agent
+      date: '2026-12-29'
+      kind: usage
+      private: false
+      text: 题 tí en 话题. No es 频 pín de 视频.
+  - id: w.dao.context
+    use: say
+    role: function
+    kind: word
+    hanzi: 道
+    pinyin: dào
+    meaning:
+      es: clasificador de ejercicios
+      en: problem classifier
+    source:
+      origin: inbox
+      batch: 025-2026-12-29-conversation-and-register
+      file: 2026-12-29_conversation-and-register.md
+      date: '2026-12-29'
+    comments:
+    - by: agent
+      date: '2026-12-29'
+      kind: usage
+      private: false
+      text: 一道题 es una pregunta del ejercicio.
+    pos: clasificador
+  - id: w.fayin
+    use: say
+    role: content
+    kind: word
+    hanzi: 发音
+    pinyin: fāyīn
+    meaning:
+      es: pronunciación
+      en: pronunciation
+    source:
+      origin: inbox
+      batch: 025-2026-12-29-conversation-and-register
+      file: 2026-12-29_conversation-and-register.md
+      date: '2026-12-29'
+    comments:
+    - by: agent
+      date: '2026-12-29'
+      kind: usage
+      private: false
+      text: 发音 describe cómo se producen los sonidos, no el significado.
+    pos: sustantivo
+    level: 3
+    level_reason: Vocabulario de conversación ligado a la frase de este lote.
+  - id: w.jilei
+    use: say
+    role: content
+    kind: word
+    hanzi: 积累
+    pinyin: jīlěi
+    meaning:
+      es: acumular poco a poco
+      en: accumulate
+    source:
+      origin: inbox
+      batch: 025-2026-12-29-conversation-and-register
+      file: 2026-12-29_conversation-and-register.md
+      date: '2026-12-29'
+    comments:
+    - by: agent
+      date: '2026-12-29'
+      kind: usage
+      private: false
+      text: 积累词汇 es ir ampliando el vocabulario.
+  - id: w.cihui
+    use: say
+    role: content
+    kind: word
+    hanzi: 词汇
+    pinyin: cíhuì
+    meaning:
+      es: vocabulario
+      en: vocabulary
+    source:
+      origin: class
+      batch: 025-2026-12-29-conversation-and-register
+      file: 2026-12-29_conversation-and-register.md
+      date: '2026-12-29'
+    comments:
+    - by: agent
+      date: '2026-12-29'
+      kind: usage
+      private: false
+      text: 词汇 es el conjunto, 生词 una palabra nueva de la lección.
+  - id: w.liaojie
+    use: say
+    role: content
+    kind: word
+    hanzi: 了解
+    pinyin: liǎojiě
+    meaning:
+      es: conocer a fondo
+      en: know about
+    source:
+      origin: inbox
+      batch: 025-2026-12-29-conversation-and-register
+      file: 2026-12-29_conversation-and-register.md
+      date: '2026-12-29'
+    comments:
+    - by: agent
+      date: '2026-12-29'
+      kind: usage
+      private: false
+      text: 了解 se refiere a conocer detalles. 认识 puede ser simplemente conocer a alguien.

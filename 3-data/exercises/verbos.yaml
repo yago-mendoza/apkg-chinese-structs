@@ -1729,3 +1729,104 @@ exercises:
     prompt: {text: 'Dilo en chino, en voz alta: «¿Lo has entendido? (lo que has leído)»'}
     answer: {meaning: '¿Lo has entendido? (lo que has leído)'}
     comments: []
+  - id: x.dictation.chouyan
+    added: 2026-12-29
+    lang: es
+    type: listen
+    targets: [w.chouyan]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: chou1 yan1, hanzi: 抽烟, pinyin: chōuyān, meaning: fumar}
+    comments: []
+  - id: x.produce.chouyan
+    added: 2026-12-29
+    lang: es
+    type: produce
+    targets: [w.chouyan]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «fumar»? Escribe el pinyin.'}
+    answer: {typed: chou1 yan1, hanzi: 抽烟, pinyin: chōuyān, meaning: fumar}
+    comments: []
+  - id: x.read.chouyan
+    added: 2026-12-29
+    lang: es
+    type: read
+    targets: [w.chouyan]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 抽烟}
+    answer: {hanzi: 抽烟, pinyin: chōuyān, meaning: fumar}
+    comments: []
+  - id: x.dictation.ba.context
+    added: 2026-12-29
+    lang: es
+    type: listen
+    targets: [w.ba.context]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: ba3, hanzi: 把, pinyin: bǎ, meaning: marcador de objeto afectado}
+    comments: []
+  - id: x.cloze.ba.context
+    added: 2026-12-29
+    lang: es
+    type: cloze
+    sentence: s.wo-ba-lianjie-fa-gei-ni
+    gap: w.ba.context
+    targets: [w.ba.context]
+    context: [w.wo, w.lianjie, w.fa.send, w.gei.to, w.ni]
+    skills: [production, pinyin]
+    prompt: {text: 'Completa en pinyin: «Te envío el enlace.»'}
+    answer: {typed: ba3, hanzi: 把, pinyin: bǎ, meaning: marcador de objeto afectado}
+    comments: []
+  - id: x.read.ba.context
+    added: 2026-12-29
+    lang: es
+    type: read
+    targets: [w.ba.context]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 把}
+    answer: {hanzi: 把, pinyin: bǎ, meaning: marcador de objeto afectado}
+    comments: []
+  - id: x.listen.ni-neng-zaishuoyibian-ma
+    added: 2026-12-29
+    lang: es
+    type: listen
+    sentence: s.ni-neng-zaishuoyibian-ma
+    targets: [s.ni-neng-zaishuoyibian-ma]
+    context: [w.ni, w.neng, e.zaishuoyibian, w.ma]
+    skills: [listening, comprehension]
+    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
+    answer: {meaning: '¿Puedes volver a decirlo?'}
+    comments: []
+  - id: x.produce.ni-neng-zaishuoyibian-ma
+    added: 2026-12-29
+    lang: es
+    type: produce
+    sentence: s.ni-neng-zaishuoyibian-ma
+    targets: [s.ni-neng-zaishuoyibian-ma]
+    context: [w.ni, w.neng, e.zaishuoyibian, w.ma]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «¿Puedes volver a decirlo?»'}
+    answer: {meaning: '¿Puedes volver a decirlo?'}
+    comments: []
+  - id: x.produce.bie-na-zou
+    added: 2026-12-29
+    lang: es
+    type: produce
+    sentence: s.bie-na-zou
+    targets: [s.bie-na-zou]
+    context: [w.bie, w.na.take, w.zou]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «¡No te lo lleves!»'}
+    answer: {meaning: ¡No te lo lleves!}
+    comments: []
+  - id: x.produce.wo-ba-lianjie-fa-gei-ni
+    added: 2026-12-29
+    lang: es
+    type: produce
+    sentence: s.wo-ba-lianjie-fa-gei-ni
+    targets: [s.wo-ba-lianjie-fa-gei-ni]
+    context: [w.wo, w.ba.context, w.lianjie, w.fa.send, w.gei.to, w.ni]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Te envío el enlace.»'}
+    answer: {meaning: Te envío el enlace.}
+    comments: []

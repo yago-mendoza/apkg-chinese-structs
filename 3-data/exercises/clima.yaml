@@ -1107,3 +1107,115 @@ exercises:
     prompt: {text: 'Dilo en chino, en voz alta: «Hoy estamos a treinta grados.»'}
     answer: {meaning: Hoy estamos a treinta grados.}
     comments: []
+  - id: x.dictation.di
+    added: 2026-12-29
+    lang: es
+    type: listen
+    targets: [w.di]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: di1, hanzi: 低, pinyin: dī, meaning: bajo (nivel)}
+    comments: []
+  - id: x.produce.di
+    added: 2026-12-29
+    lang: es
+    type: produce
+    targets: [w.di]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «bajo (nivel)»? Escribe el pinyin.'}
+    answer: {typed: di1, hanzi: 低, pinyin: dī, meaning: bajo (nivel)}
+    comments: []
+  - id: x.read.di
+    added: 2026-12-29
+    lang: es
+    type: read
+    targets: [w.di]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 低}
+    answer: {hanzi: 低, pinyin: dī, meaning: bajo (nivel)}
+    comments: []
+  - id: x.dictation.lingxia
+    added: 2026-12-29
+    lang: es
+    type: listen
+    targets: [w.lingxia]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: ling2 xia4, hanzi: 零下, pinyin: língxià, meaning: bajo cero}
+    comments: []
+  - id: x.produce.lingxia
+    added: 2026-12-29
+    lang: es
+    type: produce
+    targets: [w.lingxia]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «bajo cero»? Escribe el pinyin.'}
+    answer: {typed: ling2 xia4, hanzi: 零下, pinyin: língxià, meaning: bajo cero}
+    comments: []
+  - id: x.read.lingxia
+    added: 2026-12-29
+    lang: es
+    type: read
+    targets: [w.lingxia]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 零下}
+    answer: {hanzi: 零下, pinyin: língxià, meaning: bajo cero}
+    comments: []
+  - id: x.dictation.yangguang
+    added: 2026-12-29
+    lang: es
+    type: listen
+    targets: [w.yangguang]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: yang2 guang1, hanzi: 阳光, pinyin: yángguāng, meaning: luz del sol}
+    comments: []
+  - id: x.produce.yangguang
+    added: 2026-12-29
+    lang: es
+    type: produce
+    targets: [w.yangguang]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «luz del sol»? Escribe el pinyin.'}
+    answer: {typed: yang2 guang1, hanzi: 阳光, pinyin: yángguāng, meaning: luz del sol}
+    comments: []
+  - id: x.read.yangguang
+    added: 2026-12-29
+    lang: es
+    type: read
+    targets: [w.yangguang]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 阳光}
+    answer: {hanzi: 阳光, pinyin: yángguāng, meaning: luz del sol}
+    comments: []
+  - id: x.listen.zui-gao-ling-du-zui-di-lingxia-jiu-du
+    added: 2026-12-29
+    lang: es
+    type: listen
+    sentence: s.zui-gao-ling-du-zui-di-lingxia-jiu-du
+    targets: [s.zui-gao-ling-du-zui-di-lingxia-jiu-du]
+    context: [w.zui, w.gao, w.ling, w.du.degree, w.di, w.lingxia, w.num.jiu]
+    skills: [listening, comprehension]
+    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
+    answer: {meaning: 'Máxima de cero grados, mínima de nueve bajo cero.'}
+    comments: []
+  - id: x.produce.zui-gao-ling-du-zui-di-lingxia-jiu-du
+    added: 2026-12-29
+    lang: es
+    type: produce
+    sentence: s.zui-gao-ling-du-zui-di-lingxia-jiu-du
+    targets: [s.zui-gao-ling-du-zui-di-lingxia-jiu-du]
+    context: [w.zui, w.gao, w.ling, w.du.degree, w.di, w.lingxia, w.num.jiu]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Máxima de cero grados, mínima de nueve bajo cero.»'}
+    answer: {meaning: 'Máxima de cero grados, mínima de nueve bajo cero.'}
+    comments: []
+  - id: x.charsound.yang-2
+    added: 2026-12-29
+    lang: es
+    type: charsound
+    targets: [w.taiyang, w.yangguang]
+    skills: [reading, pinyin, tones]
+    prompt: {text: '¿Cómo suena este hanzi? Escribe la sílaba con su tono.', hanzi: 阳}
+    answer: {typed: yang2, hanzi: 阳, pinyin: yáng, meaning: 'Sale en 太阳 tàiyáng «sol», 阳光 yángguāng «luz del sol».'}
+    comments: []

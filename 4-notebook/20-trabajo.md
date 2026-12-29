@@ -23,7 +23,7 @@
 - ✅🃏 经理 jīnglǐ [tɕiŋ˥ li˧˩˧] · jefe, gerente · _sustantivo_ · En 理 lǐ, 里 lǐ da el sonido: suenan igual. · El que pasa 经 por todo y lo pone en orden 理: el gerente. Jīng plano y seguro, como su firma.
 - ✅🃏 大学 dàxué [ta˥˩ ɕɥœ˧˥] · universidad · _sustantivo_ · Grande 大 + estudiar 学: la escuela grande, la universidad. Dà cae como un golpe y xué sube como la nota. · Estudiar en la universidad: 在大学学习, con 在 + sitio delante del verbo.
 - ✅🃏 教 jiāo [tɕjɑʊ˥] · enseñar · _verbo_ · A quién y qué, sin nada entre medias: 老师教我们中文 «la profesora nos enseña chino». · Un niño bajo su tejado y, al lado, una mano con una vara 攵: enseñar. Jiāo plano y paciente, como quien repite la lección.
-- ✅🃏 班 bān [pan˥] · clase, grupo (de alumnos) · _sustantivo_ · 我们班 «mi clase». El mismo 班 de 上班 «ir a trabajar»: el turno. · Un cuchillo 刂 reparte el jade 王 en dos montones: la gente repartida en grupos, la clase. Bān plano, como pasar lista. · 班上 «en la clase» lleva las piezas de 上班 al revés: 上 detrás es un sitio, «en».
+- ✅🃏 班 bān [pan˥] · clase, grupo (de alumnos) · _sustantivo_ · 班 es el grupo de alumnos. 课 es la clase a la que asistes. 教室 es el lugar. 上班 pertenece al trabajo. · 我们班 «mi clase». El mismo 班 de 上班 «ir a trabajar»: el turno. · Un cuchillo 刂 reparte el jade 王 en dos montones: la gente repartida en grupos, la clase. Bān plano, como pasar lista. · 班上 «en la clase» lleva las piezas de 上班 al revés: 上 detrás es un sitio, «en».
 - ✅🃏 学 xué [ɕɥœ˧˥] · aprender, estudiar · _verbo_ · Para aprender a hacer algo, 学 a secas: 我想学游泳 «quiero aprender a nadar». · Un niño 子 bajo un techo, con tres chispas de ideas encima: aprender. Xué sube como la mano que se levanta para preguntar.
 - ✅🃏 作业 zuòyè [tswɔ˥˩ jɛ˥˩] · deberes · _sustantivo_ · Palabra a palabra: 作 «hacer, obra» + 业 «tarea». Se hacen con 做: 做作业. 作 y 做 suenan igual; 作 va dentro de palabras (工作, 作业), 做 es el verbo suelto. · Hacer 作 la tarea 业: los deberes. Zuò y yè caen los dos, como dos libros que se dejan sobre la mesa.
 - ✅🃏 处理 chǔlǐ [ʈʂʰu˧˩˧ li˧˩˧] · encargarse de, resolver · _verbo_ · 我会处理的 «descuida, me encargo yo»: tranquiliza a quien te lo pide, en el trabajo sobre todo. · Alguien llega andando 夂 y lo pone en orden 理, como el jade según su veta: se encarga y lo resuelve.
@@ -53,6 +53,14 @@
 - ✅🃏 容易 róngyì [ʐʊŋ˧˥ i˥˩] · fácil · _adjetivo_ · 💡 Primero lo que comparten: 容易 y 简单 son «fácil». El matiz: 容易 es que cuesta poco hacerlo (中文不容易); 简单, que es sencillo, sin complicación (很简单的菜). · Cabe 容 con facilidad 易.
 - ✅🃏 简单 jiǎndān [tɕjɛn˧˩˧ tan˥] · sencillo, simple · _adjetivo_ · 这个很简单 «esto es muy sencillo». Lo contrario, 复杂 «complicado». · Un solo 单 trozo de bambú escrito 简: sencillo.
 - ✅🃏 生词 shēngcí [ʂɤŋ˥ tsʰɯ˧˥] · palabra nueva (de vocabulario) · _sustantivo_ · Las palabras nuevas de una lección: 今天有很多生词 «hoy hay muchas palabras nuevas». · Una palabra 词 aún cruda 生: la que no conoces.
+- ✅🃏 联系 liánxì [ljɛn˧˥ ɕi˥˩] · ponerse en contacto · _verbo_ · 联系客户 es contactar con un cliente. 有空联系 también sirve al despedirte de un amigo.
+- ✅🃏 确认 quèrèn [tɕʰɥœ˥˩ ʐən˥˩] · confirmar · _verbo_ · 确认一下时间 pide comprobar la hora acordada.
+- ✅🃏 项目 xiàngmù [ɕjɑŋ˥˩ mu˥˩] · proyecto · _sustantivo_ · 这个项目 es este proyecto.
+- ✅🃏 负责 fùzé [fu˥˩ tsɤ˧˥] · encargarse de · _verbo_ · 我负责… acepta la responsabilidad de una tarea.
+- ✅🃏 客户 kèhù [kʰɤ˥˩ xu˥˩] · cliente (profesional) · _sustantivo_ · 联系客户, contactar con el cliente.
+- ✅🃏 解决 jiějué [tɕjɛ˧˩˧ tɕɥœ˧˥] · resolver · _verbo_ · 解决问题 resuelve un problema. 回答问题 contesta una pregunta.
+- ✅🃏 合作 hézuò [xɤ˧˥ tswɔ˥˩] · colaborar · _verbo_ · 一起合作 pone el foco en trabajar en equipo.
+- ✅🃏 链接 liànjiē [ljɛn˥˩ tɕjɛ˥] · enlace web · _sustantivo_ · 发链接 es enviar un enlace.
 
 ## 学 xué y 学习 xuéxí: aprender y estudiar
 
@@ -141,3 +149,19 @@ Descansar, pedir el permiso, disfrutarlo y tener fiesta: quién decide que no tr
 - ✅🃏 中文不容易。 · Zhōngwén bù róngyì · El chino no es fácil.
 - ✅🃏 这个很简单。 · zhè ge hěn jiǎndān · Esto es muy sencillo.
 - ✅🃏 今天有很多生词。 · jīntiān yǒu hěn duō shēngcí · Hoy hay muchas palabras nuevas.
+- ✅🃏 你是学生还是已经工作了？ · nǐ shì xuéshēng háishi yǐjīng gōngzuò le · ¿Estudias o ya trabajas?
+- ✅ 你做什么工作的？ · nǐ zuò shénme gōngzuò de · ¿A qué te dedicas?
+- ✅🃏 你喜欢你的工作吗？ · nǐ xǐhuan nǐ de gōngzuò ma · ¿Te gusta tu trabajo?
+- ✅🃏 有空联系！ · yǒu kòng liánxì · ¡Estamos en contacto!
+- ✅🃏 你明天下午有空吗？ · nǐ míngtiān xiàwǔ yǒu kòng ma · ¿Estás libre mañana por la tarde?
+- ✅🃏 您明天下午方便吗？ · nín míngtiān xiàwǔ fāngbiàn ma · ¿Le viene bien mañana por la tarde?
+- ✅🃏 我来安排时间。 · wǒ lái ānpái shíjiān · Yo me ocupo de cuadrar la hora.
+- ✅🃏 麻烦您确认一下时间。 · máfan nín quèrèn yíxià shíjiān · ¿Podría confirmarme la hora, por favor?
+- ✅🃏 这个项目谁负责？ · zhè ge xiàngmù shéi fùzé · ¿Quién se encarga de este proyecto?
+- ✅🃏 我来联系客户。 · wǒ lái liánxì kèhù · Yo contactaré con el cliente.
+- ✅🃏 这个问题怎么解决？ · zhè ge wèntí zěnme jiějué · ¿Cómo resolvemos este problema?
+- ✅🃏 希望以后有机会合作。 · xīwàng yǐhòu yǒu jīhuì hézuò · Espero que podamos colaborar más adelante.
+- ✅🃏 我们开会的时候再讨论吧。 · wǒmen kāihuì de shíhou zài tǎolùn ba · Comentémoslo durante la reunión.
+- ✅ 我不饿，我吃饱了。 · wǒ bú è wǒ chī bǎo le · No tengo hambre, ya estoy lleno.
+- ✅ 你能看到吗？ · nǐ néng kàndào ma · ¿Puedes verlo?
+- ✅ 请读一下。 · qǐng dú yíxià · Léelo un momento, por favor.

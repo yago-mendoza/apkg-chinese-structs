@@ -300,3 +300,1125 @@ sentences:
       - {text: 。}
     translation: {es: Me gusta escuchar canciones en chino., en: I like listening to Chinese songs.}
     source: {origin: inbox, batch: 024-2026-12-11-lo-basico-por-temas, file: nota-2026-12-11-lo-basico-por-temas.md, date: '2026-12-11'}
+  - id: s.ni-yigeren-lai-de-ma
+    use: say
+    kind: example
+    segments:
+    - text: 你
+      ref: w.ni
+      pinyin: nǐ
+    - text: 一个人
+      ref: e.yigeren
+      pinyin: yí ge rén
+    - text: 来
+      ref: w.lai
+      pinyin: lái
+    - text: 的
+      ref: w.de
+      pinyin: de
+    - text: 吗
+      ref: w.ma
+      pinyin: ma
+    - text: ？
+    translation:
+      es: ¿Has venido solo/a?
+      en: Did you come alone?
+    source:
+      origin: inbox
+      batch: 025-2026-12-29-conversation-and-register
+      file: 2026-12-29_conversation-and-register.md
+      date: '2026-12-29'
+    useful: true
+    useful_reason: Turno autónomo para conocer a alguien
+  - id: s.ni-gen-shei-yiqi-lai-de
+    use: say
+    kind: example
+    segments:
+    - text: 你
+      ref: w.ni
+      pinyin: nǐ
+    - text: 跟
+      ref: w.gen
+      pinyin: gēn
+    - text: 谁
+      ref: w.shei
+      pinyin: shéi
+    - text: 一起
+      ref: w.yiqi
+      pinyin: yìqǐ
+    - text: 来
+      ref: w.lai
+      pinyin: lái
+    - text: 的
+      ref: w.de
+      pinyin: de
+    - text: ？
+    translation:
+      es: ¿Con quién has venido?
+      en: Who did you come with?
+    source:
+      origin: inbox
+      batch: 025-2026-12-29-conversation-and-register
+      file: 2026-12-29_conversation-and-register.md
+      date: '2026-12-29'
+    useful: true
+    useful_reason: Turno autónomo para conocer a alguien
+  - id: s.nimen-zenme-renshi-de
+    use: say
+    kind: example
+    segments:
+    - text: 你们
+      ref: w.nimen
+      pinyin: nǐmen
+    - text: 怎么
+      ref: w.zenme
+      pinyin: zěnme
+    - text: 认识
+      ref: w.renshi
+      pinyin: rènshi
+    - text: 的
+      ref: w.de
+      pinyin: de
+    - text: ？
+    translation:
+      es: ¿Cómo os conocisteis?
+      en: How did you meet?
+    source:
+      origin: inbox
+      batch: 025-2026-12-29-conversation-and-register
+      file: 2026-12-29_conversation-and-register.md
+      date: '2026-12-29'
+    useful: true
+    useful_reason: Turno autónomo para conocer a alguien
+  - id: s.nimen-renshi-duojiu-le
+    use: say
+    kind: example
+    segments:
+    - text: 你们
+      ref: w.nimen
+      pinyin: nǐmen
+    - text: 认识
+      ref: w.renshi
+      pinyin: rènshi
+    - text: 多久
+      ref: w.duojiu
+      pinyin: duōjiǔ
+    - text: 了
+      ref: w.le
+      pinyin: le
+    - text: ？
+    translation:
+      es: ¿Cuánto tiempo hace que os conocéis?
+      en: How long have you known each other?
+    source:
+      origin: inbox
+      batch: 025-2026-12-29-conversation-and-register
+      file: 2026-12-29_conversation-and-register.md
+      date: '2026-12-29'
+    useful: true
+    useful_reason: Turno autónomo para conocer a alguien
+  - id: s.ni-zai-he-shenme
+    use: say
+    kind: example
+    segments:
+    - text: 你
+      ref: w.ni
+      pinyin: nǐ
+    - text: 在
+      ref: w.zai.progressive
+      pinyin: zài
+    - text: 喝
+      ref: w.he.drink
+      pinyin: hē
+    - text: 什么
+      ref: w.shenme
+      pinyin: shénme
+    - text: ？
+    translation:
+      es: ¿Qué estás bebiendo?
+      en: What are you drinking?
+    source:
+      origin: inbox
+      batch: 025-2026-12-29-conversation-and-register
+      file: 2026-12-29_conversation-and-register.md
+      date: '2026-12-29'
+    useful: true
+    useful_reason: Turno autónomo para conocer a alguien
+  - id: s.haohe-ma-wo-ye-xiang-shi-shi
+    use: say
+    kind: example
+    segments:
+    - text: 好喝
+      ref: w.haohe
+      pinyin: hǎohē
+    - text: 吗
+      ref: w.ma
+      pinyin: ma
+    - text: ？
+    - text: 我
+      ref: w.wo
+      pinyin: wǒ
+    - text: 也
+      ref: w.ye
+      pinyin: yě
+    - text: 想
+      ref: w.xiang
+      pinyin: xiǎng
+    - text: 试
+      ref: w.shi.try
+      pinyin: shì
+    - text: 试
+      ref: w.shi.try
+      pinyin: shì
+    - text: 。
+    translation:
+      es: ¿Está bueno? Yo también quiero probarlo.
+      en: Is it good? I want to try it too.
+    source:
+      origin: inbox
+      batch: 025-2026-12-29-conversation-and-register
+      file: 2026-12-29_conversation-and-register.md
+      date: '2026-12-29'
+    useful: true
+    useful_reason: Turno autónomo para conocer a alguien
+    accept_one_speaker: Una misma persona pregunta y añade su comentario.
+  - id: s.ni-pingshi-xihuan-he-shenme-jiu
+    use: say
+    kind: example
+    segments:
+    - text: 你
+      ref: w.ni
+      pinyin: nǐ
+    - text: 平时
+      ref: w.pingshi
+      pinyin: píngshí
+    - text: 喜欢
+      ref: w.xihuan
+      pinyin: xǐhuan
+    - text: 喝
+      ref: w.he.drink
+      pinyin: hē
+    - text: 什么
+      ref: w.shenme
+      pinyin: shénme
+    - text: 酒
+      ref: w.jiu.alcohol
+      pinyin: jiǔ
+    - text: ？
+    translation:
+      es: ¿Qué tipo de alcohol sueles beber?
+      en: What kind of alcohol do you usually drink?
+    source:
+      origin: inbox
+      batch: 025-2026-12-29-conversation-and-register
+      file: 2026-12-29_conversation-and-register.md
+      date: '2026-12-29'
+    useful: true
+    useful_reason: Turno autónomo para conocer a alguien
+  - id: s.ni-neng-he-ma
+    use: say
+    kind: example
+    segments:
+    - text: 你
+      ref: w.ni
+      pinyin: nǐ
+    - text: 能
+      ref: w.neng
+      pinyin: néng
+    - text: 喝
+      ref: w.he.drink
+      pinyin: hē
+    - text: 吗
+      ref: w.ma
+      pinyin: ma
+    - text: ？
+    translation:
+      es: ¿Aguantas bien el alcohol?
+      en: Can you hold your drink?
+    source:
+      origin: inbox
+      batch: 025-2026-12-29-conversation-and-register
+      file: 2026-12-29_conversation-and-register.md
+      date: '2026-12-29'
+    useful: true
+    useful_reason: Turno autónomo para conocer a alguien
+  - id: s.wo-butai-neng-he
+    use: say
+    kind: example
+    segments:
+    - text: 我
+      ref: w.wo
+      pinyin: wǒ
+    - text: 不太
+      ref: e.butai
+      pinyin: bú tài
+    - text: 能
+      ref: w.neng
+      pinyin: néng
+    - text: 喝
+      ref: w.he.drink
+      pinyin: hē
+    - text: 。
+    translation:
+      es: No aguanto mucho el alcohol.
+      en: I can't drink much.
+    source:
+      origin: inbox
+      batch: 025-2026-12-29-conversation-and-register
+      file: 2026-12-29_conversation-and-register.md
+      date: '2026-12-29'
+    useful: true
+    useful_reason: Turno autónomo para conocer a alguien
+  - id: s.wo-qing-ni-he-yi-bei-ba
+    use: say
+    kind: example
+    segments:
+    - text: 我
+      ref: w.wo
+      pinyin: wǒ
+    - text: 请
+      ref: w.qing
+      pinyin: qǐng
+    - text: 你
+      ref: w.ni
+      pinyin: nǐ
+    - text: 喝
+      ref: w.he.drink
+      pinyin: hē
+    - text: 一
+      ref: w.num.yi
+      pinyin: yì
+      sandhi: true
+    - text: 杯
+      ref: w.bei.cl
+      pinyin: bēi
+    - text: 吧
+      ref: w.ba.particle
+      pinyin: ba
+    - text: 。
+    translation:
+      es: Te invito a una copa.
+      en: Let me buy you a drink.
+    source:
+      origin: inbox
+      batch: 025-2026-12-29-conversation-and-register
+      file: 2026-12-29_conversation-and-register.md
+      date: '2026-12-29'
+    useful: true
+    useful_reason: Turno autónomo para conocer a alguien
+  - id: s.zai-lai-yi-bei-zenmeyang
+    use: say
+    kind: example
+    segments:
+    - text: 再
+      ref: w.zai.again
+      pinyin: zài
+    - text: 来
+      ref: w.lai.order
+      pinyin: lái
+    - text: 一
+      ref: w.num.yi
+      pinyin: yì
+      sandhi: true
+    - text: 杯
+      ref: w.bei.cl
+      pinyin: bēi
+    - text: 怎么样
+      ref: w.zenmeyang
+      pinyin: zěnmeyàng
+    - text: ？
+    translation:
+      es: ¿Qué tal otra copa?
+      en: How about another drink?
+    source:
+      origin: inbox
+      batch: 025-2026-12-29-conversation-and-register
+      file: 2026-12-29_conversation-and-register.md
+      date: '2026-12-29'
+    useful: true
+    useful_reason: Turno autónomo para conocer a alguien
+  - id: s.wo-mei-he-duo-wo-pingshi-jiu-zheyang
+    use: say
+    kind: example
+    segments:
+    - text: 我
+      ref: w.wo
+      pinyin: wǒ
+    - text: 没
+      ref: w.mei
+      pinyin: méi
+    - text: 喝
+      ref: w.he.drink
+      pinyin: hē
+    - text: 多
+      ref: w.duo
+      pinyin: duō
+    - text: ，
+    - text: 我
+      ref: w.wo
+      pinyin: wǒ
+    - text: 平时
+      ref: w.pingshi
+      pinyin: píngshí
+    - text: 就
+      ref: w.jiu
+      pinyin: jiù
+    - text: 这样
+      ref: w.zheyang
+      pinyin: zhèyàng
+    - text: 。
+    translation:
+      es: No he bebido demasiado, normalmente soy así.
+      en: I haven't had too much, I'm always like this.
+    source:
+      origin: inbox
+      batch: 025-2026-12-29-conversation-and-register
+      file: 2026-12-29_conversation-and-register.md
+      date: '2026-12-29'
+    useful: true
+    useful_reason: Turno autónomo para conocer a alguien
+  - id: s.ni-youkong-de-shihou-yiban-zuo-shenme
+    use: say
+    kind: example
+    segments:
+    - text: 你
+      ref: w.ni
+      pinyin: nǐ
+    - text: 有空
+      ref: e.youkong
+      pinyin: yǒu kòng
+    - text: 的
+      ref: w.de
+      pinyin: de
+    - text: 时候
+      ref: w.shihou
+      pinyin: shíhou
+    - text: 一般
+      ref: w.yiban.ordinary
+      pinyin: yìbān
+    - text: 做
+      ref: w.zuo.do
+      pinyin: zuò
+    - text: 什么
+      ref: w.shenme
+      pinyin: shénme
+    - text: ？
+    translation:
+      es: ¿Qué sueles hacer en tu tiempo libre?
+      en: What do you normally do in your free time?
+    source:
+      origin: inbox
+      batch: 025-2026-12-29-conversation-and-register
+      file: 2026-12-29_conversation-and-register.md
+      date: '2026-12-29'
+    useful: true
+    useful_reason: Turno autónomo para conocer a alguien
+  - id: s.ni-xihuan-yundong-ma
+    use: say
+    kind: example
+    segments:
+    - text: 你
+      ref: w.ni
+      pinyin: nǐ
+    - text: 喜欢
+      ref: w.xihuan
+      pinyin: xǐhuan
+    - text: 运动
+      ref: w.yundong
+      pinyin: yùndòng
+    - text: 吗
+      ref: w.ma
+      pinyin: ma
+    - text: ？
+    translation:
+      es: ¿Te gusta el deporte?
+      en: Do you like sports?
+    source:
+      origin: inbox
+      batch: 025-2026-12-29-conversation-and-register
+      file: 2026-12-29_conversation-and-register.md
+      date: '2026-12-29'
+    useful: true
+    useful_reason: Turno autónomo para conocer a alguien
+  - id: s.ni-xihuan-kan-zuqiu-ma
+    use: say
+    kind: example
+    segments:
+    - text: 你
+      ref: w.ni
+      pinyin: nǐ
+    - text: 喜欢
+      ref: w.xihuan
+      pinyin: xǐhuan
+    - text: 看
+      ref: w.kan
+      pinyin: kàn
+    - text: 足球
+      ref: w.zuqiu
+      pinyin: zúqiú
+    - text: 吗
+      ref: w.ma
+      pinyin: ma
+    - text: ？
+    translation:
+      es: ¿Te gusta ver fútbol?
+      en: Do you like watching football?
+    source:
+      origin: inbox
+      batch: 025-2026-12-29-conversation-and-register
+      file: 2026-12-29_conversation-and-register.md
+      date: '2026-12-29'
+    useful: true
+    useful_reason: Turno autónomo para conocer a alguien
+  - id: s.ni-zui-xiang-qu-nage-guojia
+    use: say
+    kind: example
+    segments:
+    - text: 你
+      ref: w.ni
+      pinyin: nǐ
+    - text: 最
+      ref: w.zui
+      pinyin: zuì
+    - text: 想
+      ref: w.xiang
+      pinyin: xiǎng
+    - text: 去
+      ref: w.qu
+      pinyin: qù
+    - text: 哪个
+      ref: w.nage
+      pinyin: nǎge
+    - text: 国家
+      ref: w.guojia
+      pinyin: guójiā
+    - text: ？
+    translation:
+      es: ¿A qué país te gustaría ir más?
+      en: Which country would you most like to visit?
+    source:
+      origin: inbox
+      batch: 025-2026-12-29-conversation-and-register
+      file: 2026-12-29_conversation-and-register.md
+      date: '2026-12-29'
+    useful: true
+    useful_reason: Turno autónomo para conocer a alguien
+  - id: s.ni-cai-wo-duoda
+    use: say
+    kind: example
+    segments:
+    - text: 你
+      ref: w.ni
+      pinyin: nǐ
+    - text: 猜
+      ref: w.cai.guess
+      pinyin: cāi
+    - text: 我
+      ref: w.wo
+      pinyin: wǒ
+    - text: 多大
+      ref: w.duoda
+      pinyin: duō dà
+    - text: ？
+    translation:
+      es: ¿A que no adivinas cuántos años tengo?
+      en: Guess how old I am.
+    source:
+      origin: inbox
+      batch: 025-2026-12-29-conversation-and-register
+      file: 2026-12-29_conversation-and-register.md
+      date: '2026-12-29'
+    useful: true
+    useful_reason: Turno autónomo para conocer a alguien
+  - id: s.ni-juede-wo-kanqilai-duoda
+    use: say
+    kind: example
+    segments:
+    - text: 你
+      ref: w.ni
+      pinyin: nǐ
+    - text: 觉得
+      ref: w.juede
+      pinyin: juéde
+    - text: 我
+      ref: w.wo
+      pinyin: wǒ
+    - text: 看起来
+      ref: w.kanqilai
+      pinyin: kànqǐlai
+    - text: 多大
+      ref: w.duoda
+      pinyin: duō dà
+    - text: ？
+    translation:
+      es: ¿Cuántos años aparento?
+      en: How old do you think I look?
+    source:
+      origin: inbox
+      batch: 025-2026-12-29-conversation-and-register
+      file: 2026-12-29_conversation-and-register.md
+      date: '2026-12-29'
+    useful: true
+    useful_reason: Turno autónomo para conocer a alguien
+  - id: s.zai-cai-yi-ci
+    use: say
+    kind: example
+    segments:
+    - text: 再
+      ref: w.zai.again
+      pinyin: zài
+    - text: 猜
+      ref: w.cai.guess
+      pinyin: cāi
+    - text: 一
+      ref: w.num.yi
+      pinyin: yí
+      sandhi: true
+    - text: 次
+      ref: w.ci
+      pinyin: cì
+    - text: ！
+    translation:
+      es: ¡Inténtalo otra vez!
+      en: Guess again!
+    source:
+      origin: inbox
+      batch: 025-2026-12-29-conversation-and-register
+      file: 2026-12-29_conversation-and-register.md
+      date: '2026-12-29'
+    useful: true
+    useful_reason: Turno autónomo para conocer a alguien
+  - id: s.da-yidian
+    use: say
+    kind: example
+    segments:
+    - text: 大
+      ref: w.da
+      pinyin: dà
+    - text: 一点
+      ref: w.yidian
+      pinyin: yìdiǎn
+    - text: 。
+    translation:
+      es: Un poco mayor (al adivinar la edad).
+      en: A little older.
+    source:
+      origin: inbox
+      batch: 025-2026-12-29-conversation-and-register
+      file: 2026-12-29_conversation-and-register.md
+      date: '2026-12-29'
+    useful: true
+    useful_reason: Turno autónomo para conocer a alguien
+  - id: s.xiao-yidian
+    use: say
+    kind: example
+    segments:
+    - text: 小
+      ref: w.xiao.small
+      pinyin: xiǎo
+    - text: 一点
+      ref: w.yidian
+      pinyin: yìdiǎn
+    - text: 。
+    translation:
+      es: Un poco más joven (al adivinar la edad).
+      en: A little younger.
+    source:
+      origin: inbox
+      batch: 025-2026-12-29-conversation-and-register
+      file: 2026-12-29_conversation-and-register.md
+      date: '2026-12-29'
+    useful: true
+    useful_reason: Turno autónomo para conocer a alguien
+  - id: s.cha-yidian
+    use: say
+    kind: example
+    segments:
+    - text: 差
+      ref: w.cha.short
+      pinyin: chà
+    - text: 一点
+      ref: w.yidian
+      pinyin: yìdiǎn
+    - text: ！
+    translation:
+      es: ¡Casi!
+      en: So close!
+    source:
+      origin: inbox
+      batch: 025-2026-12-29-conversation-and-register
+      file: 2026-12-29_conversation-and-register.md
+      date: '2026-12-29'
+    useful: true
+    useful_reason: Turno autónomo para conocer a alguien
+  - id: s.ni-cai-dui-le
+    use: say
+    kind: example
+    segments:
+    - text: 你
+      ref: w.ni
+      pinyin: nǐ
+    - text: 猜
+      ref: w.cai.guess
+      pinyin: cāi
+    - text: 对
+      ref: w.dui
+      pinyin: duì
+    - text: 了
+      ref: w.le
+      pinyin: le
+    - text: ！
+    translation:
+      es: ¡Has acertado!
+      en: You got it!
+    source:
+      origin: inbox
+      batch: 025-2026-12-29-conversation-and-register
+      file: 2026-12-29_conversation-and-register.md
+      date: '2026-12-29'
+    useful: true
+    useful_reason: Turno autónomo para conocer a alguien
+  - id: s.wo-you-zheme-lao-ma
+    use: say
+    kind: example
+    segments:
+    - text: 我
+      ref: w.wo
+      pinyin: wǒ
+    - text: 有
+      ref: w.you.have
+      pinyin: yǒu
+    - text: 这么
+      ref: w.zheme
+      pinyin: zhème
+    - text: 老
+      ref: w.lao.old
+      pinyin: lǎo
+    - text: 吗
+      ref: w.ma
+      pinyin: ma
+    - text: ？
+    translation:
+      es: ¿Tan viejo parezco?
+      en: Do I look that old?
+    source:
+      origin: inbox
+      batch: 025-2026-12-29-conversation-and-register
+      file: 2026-12-29_conversation-and-register.md
+      date: '2026-12-29'
+    useful: true
+    useful_reason: Turno autónomo para conocer a alguien
+  - id: s.ni-kanqilai-bi-wo-nianqing
+    use: say
+    kind: example
+    segments:
+    - text: 你
+      ref: w.ni
+      pinyin: nǐ
+    - text: 看起来
+      ref: w.kanqilai
+      pinyin: kànqǐlai
+    - text: 比
+      ref: w.bi
+      pinyin: bǐ
+    - text: 我
+      ref: w.wo
+      pinyin: wǒ
+    - text: 年轻
+      ref: w.nianqing
+      pinyin: niánqīng
+    - text: 。
+    translation:
+      es: Pareces más joven que yo.
+      en: You look younger than me.
+    source:
+      origin: inbox
+      batch: 025-2026-12-29-conversation-and-register
+      file: 2026-12-29_conversation-and-register.md
+      date: '2026-12-29'
+    useful: true
+    useful_reason: Turno autónomo para conocer a alguien
+  - id: s.ni-hen-youyisi
+    use: say
+    kind: example
+    segments:
+    - text: 你
+      ref: w.ni
+      pinyin: nǐ
+    - text: 很
+      ref: w.hen
+      pinyin: hěn
+    - text: 有意思
+      ref: w.youyisi
+      pinyin: yǒuyìsi
+    - text: 。
+    translation:
+      es: Eres una persona muy interesante.
+      en: You're interesting.
+    source:
+      origin: inbox
+      batch: 025-2026-12-29-conversation-and-register
+      file: 2026-12-29_conversation-and-register.md
+      date: '2026-12-29'
+    useful: true
+    useful_reason: Turno autónomo para conocer a alguien
+  - id: s.ni-zhen-hui-shuohua
+    use: say
+    kind: example
+    segments:
+    - text: 你
+      ref: w.ni
+      pinyin: nǐ
+    - text: 真
+      ref: w.zhen
+      pinyin: zhēn
+    - text: 会
+      ref: w.hui.can
+      pinyin: huì
+    - text: 说话
+      ref: w.shuohua
+      pinyin: shuōhuà
+    - text: 。
+    translation:
+      es: Qué bien sabes qué decir.
+      en: You really know what to say.
+    source:
+      origin: inbox
+      batch: 025-2026-12-29-conversation-and-register
+      file: 2026-12-29_conversation-and-register.md
+      date: '2026-12-29'
+    useful: true
+    useful_reason: Turno autónomo para conocer a alguien
+  - id: s.ni-zhen-hui-kaiwanxiao
+    use: say
+    kind: example
+    segments:
+    - text: 你
+      ref: w.ni
+      pinyin: nǐ
+    - text: 真
+      ref: w.zhen
+      pinyin: zhēn
+    - text: 会
+      ref: w.hui.can
+      pinyin: huì
+    - text: 开玩笑
+      ref: w.kaiwanxiao
+      pinyin: kāi wánxiào
+    - text: 。
+    translation:
+      es: Qué bromista eres.
+      en: You're quite a joker.
+    source:
+      origin: inbox
+      batch: 025-2026-12-29-conversation-and-register
+      file: 2026-12-29_conversation-and-register.md
+      date: '2026-12-29'
+    useful: true
+    useful_reason: Turno autónomo para conocer a alguien
+  - id: s.ni-xiao-qilai-hen-haokan
+    use: say
+    kind: example
+    segments:
+    - text: 你
+      ref: w.ni
+      pinyin: nǐ
+    - text: 笑
+      ref: w.xiao.laugh
+      pinyin: xiào
+    - text: 起来
+      ref: w.qilai
+      pinyin: qǐlai
+    - text: 很
+      ref: w.hen
+      pinyin: hěn
+    - text: 好看
+      ref: w.haokan
+      pinyin: hǎokàn
+    - text: 。
+    translation:
+      es: Tienes una sonrisa muy bonita.
+      en: You look great when you smile.
+    source:
+      origin: inbox
+      batch: 025-2026-12-29-conversation-and-register
+      file: 2026-12-29_conversation-and-register.md
+      date: '2026-12-29'
+    useful: true
+    useful_reason: Turno autónomo para conocer a alguien
+  - id: s.gen-ni-liaotian-hen-kaixin
+    use: say
+    kind: example
+    segments:
+    - text: 跟
+      ref: w.gen
+      pinyin: gēn
+    - text: 你
+      ref: w.ni
+      pinyin: nǐ
+    - text: 聊天
+      ref: w.liaotian
+      pinyin: liáotiān
+    - text: 很
+      ref: w.hen
+      pinyin: hěn
+    - text: 开心
+      ref: w.kaixin
+      pinyin: kāixīn
+    - text: 。
+    translation:
+      es: Me lo paso muy bien hablando contigo.
+      en: It's fun talking with you.
+    source:
+      origin: inbox
+      batch: 025-2026-12-29-conversation-and-register
+      file: 2026-12-29_conversation-and-register.md
+      date: '2026-12-29'
+    useful: true
+    useful_reason: Turno autónomo para conocer a alguien
+  - id: s.ni-dui-mei-ge-ren-dou-zheme-shuo-ma
+    use: say
+    kind: example
+    segments:
+    - text: 你
+      ref: w.ni
+      pinyin: nǐ
+    - text: 对
+      ref: w.dui
+      pinyin: duì
+    - text: 每
+      ref: w.mei.each
+      pinyin: měi
+    - text: 个
+      ref: w.ge
+      pinyin: ge
+    - text: 人
+      ref: w.ren
+      pinyin: rén
+    - text: 都
+      ref: w.dou
+      pinyin: dōu
+    - text: 这么
+      ref: w.zheme
+      pinyin: zhème
+    - text: 说
+      ref: w.shuo
+      pinyin: shuō
+    - text: 吗
+      ref: w.ma
+      pinyin: ma
+    - text: ？
+    translation:
+      es: ¿Eso se lo dices a todo el mundo?
+      en: Do you say that to everyone?
+    source:
+      origin: inbox
+      batch: 025-2026-12-29-conversation-and-register
+      file: 2026-12-29_conversation-and-register.md
+      date: '2026-12-29'
+    useful: true
+    useful_reason: Turno autónomo para conocer a alguien
+  - id: s.ni-you-nanpengyou-ma
+    use: say
+    kind: example
+    segments:
+    - text: 你
+      ref: w.ni
+      pinyin: nǐ
+    - text: 有
+      ref: w.you.have
+      pinyin: yǒu
+    - text: 男朋友
+      ref: w.nanpengyou
+      pinyin: nánpéngyou
+    - text: 吗
+      ref: w.ma
+      pinyin: ma
+    - text: ？
+    translation:
+      es: ¿Tienes novio?
+      en: Do you have a boyfriend?
+    source:
+      origin: inbox
+      batch: 025-2026-12-29-conversation-and-register
+      file: 2026-12-29_conversation-and-register.md
+      date: '2026-12-29'
+    useful: true
+    useful_reason: Turno autónomo para conocer a alguien
+  - id: s.nimen-deng-yixia-qu-nali
+    use: say
+    kind: example
+    segments:
+    - text: 你们
+      ref: w.nimen
+      pinyin: nǐmen
+    - text: 等
+      ref: w.deng
+      pinyin: děng
+    - text: 一下
+      ref: w.yixia
+      pinyin: yíxià
+    - text: 去
+      ref: w.qu
+      pinyin: qù
+    - text: 哪里
+      ref: w.nali
+      pinyin: nǎlǐ
+    - text: ？
+    translation:
+      es: ¿Adónde vais luego?
+      en: Where are you all going later?
+    source:
+      origin: inbox
+      batch: 025-2026-12-29-conversation-and-register
+      file: 2026-12-29_conversation-and-register.md
+      date: '2026-12-29'
+    useful: true
+    useful_reason: Turno autónomo para conocer a alguien
+  - id: s.zheli-fujin-you-shenme-haowan-de
+    use: say
+    kind: example
+    segments:
+    - text: 这里
+      ref: w.zheli
+      pinyin: zhèlǐ
+    - text: 附近
+      ref: w.fujin
+      pinyin: fùjìn
+    - text: 有
+      ref: w.you.have
+      pinyin: yǒu
+    - text: 什么
+      ref: w.shenme
+      pinyin: shénme
+    - text: 好玩
+      ref: w.haowan
+      pinyin: hǎowán
+    - text: 的
+      ref: w.de
+      pinyin: de
+    - text: ？
+    translation:
+      es: ¿Qué hay divertido por aquí cerca?
+      en: What is there to do around here?
+    source:
+      origin: inbox
+      batch: 025-2026-12-29-conversation-and-register
+      file: 2026-12-29_conversation-and-register.md
+      date: '2026-12-29'
+    useful: true
+    useful_reason: Turno autónomo para conocer a alguien
+  - id: s.ni-you-shenme-tuijian-ma
+    use: say
+    kind: example
+    segments:
+    - text: 你
+      ref: w.ni
+      pinyin: nǐ
+    - text: 有
+      ref: w.you.have
+      pinyin: yǒu
+    - text: 什么
+      ref: w.shenme
+      pinyin: shénme
+    - text: 推荐
+      ref: w.tuijian
+      pinyin: tuījiàn
+    - text: 吗
+      ref: w.ma
+      pinyin: ma
+    - text: ？
+    translation:
+      es: ¿Me recomiendas algo?
+      en: Any recommendations?
+    source:
+      origin: inbox
+      batch: 025-2026-12-29-conversation-and-register
+      file: 2026-12-29_conversation-and-register.md
+      date: '2026-12-29'
+    useful: true
+    useful_reason: Turno autónomo para conocer a alguien
+  - id: s.xiaci-yiqi-chifan-ba
+    use: say
+    kind: example
+    segments:
+    - text: 下次
+      ref: w.xiaci
+      pinyin: xiàcì
+    - text: 一起
+      ref: w.yiqi
+      pinyin: yìqǐ
+    - text: 吃饭
+      ref: w.chifan
+      pinyin: chīfàn
+    - text: 吧
+      ref: w.ba.particle
+      pinyin: ba
+    - text: ！
+    translation:
+      es: ¡A ver si comemos juntos otro día!
+      en: Let's eat together next time!
+    source:
+      origin: inbox
+      batch: 025-2026-12-29-conversation-and-register
+      file: 2026-12-29_conversation-and-register.md
+      date: '2026-12-29'
+    useful: true
+    useful_reason: Turno autónomo para conocer a alguien
+  - id: s.ni-mingtian-youkong-ma
+    use: say
+    kind: example
+    segments:
+    - text: 你
+      ref: w.ni
+      pinyin: nǐ
+    - text: 明天
+      ref: w.mingtian
+      pinyin: míngtiān
+    - text: 有空
+      ref: e.youkong
+      pinyin: yǒu kòng
+    - text: 吗
+      ref: w.ma
+      pinyin: ma
+    - text: ？
+    translation:
+      es: ¿Estás libre mañana?
+      en: Are you free tomorrow?
+    source:
+      origin: inbox
+      batch: 025-2026-12-29-conversation-and-register
+      file: 2026-12-29_conversation-and-register.md
+      date: '2026-12-29'
+    useful: true
+    useful_reason: Turno autónomo para conocer a alguien
+  - id: s.women-jia-ge-weixin-ba
+    use: say
+    kind: example
+    segments:
+    - text: 我们
+      ref: w.women
+      pinyin: wǒmen
+    - text: 加
+      ref: w.jia.add
+      pinyin: jiā
+    - text: 个
+      ref: w.ge
+      pinyin: ge
+    - text: 微信
+      ref: w.weixin
+      pinyin: Wēixìn
+    - text: 吧
+      ref: w.ba.particle
+      pinyin: ba
+    - text: 。
+    translation:
+      es: Vamos a agregarnos a WeChat.
+      en: Let's add each other on WeChat.
+    source:
+      origin: inbox
+      batch: 025-2026-12-29-conversation-and-register
+      file: 2026-12-29_conversation-and-register.md
+      date: '2026-12-29'
+    useful: true
+    useful_reason: Turno autónomo para conocer a alguien

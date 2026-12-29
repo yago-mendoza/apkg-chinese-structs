@@ -2204,3 +2204,210 @@ exercises:
     prompt: {text: 'Dilo en chino, en voz alta: «Me apetece verdura.»'}
     answer: {meaning: Me apetece verdura.}
     comments: []
+  - id: x.dictation.ganbei
+    added: 2026-12-29
+    lang: es
+    type: listen
+    targets: [w.ganbei]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: gan1 bei1, hanzi: 干杯, pinyin: gānbēi, meaning: ¡salud! (brindis)}
+    comments: []
+  - id: x.produce.ganbei
+    added: 2026-12-29
+    lang: es
+    type: produce
+    targets: [w.ganbei]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «¡salud! (brindis)»? Escribe el pinyin.'}
+    answer: {typed: gan1 bei1, hanzi: 干杯, pinyin: gānbēi, meaning: ¡salud! (brindis)}
+    comments: []
+  - id: x.read.ganbei
+    added: 2026-12-29
+    lang: es
+    type: read
+    targets: [w.ganbei]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 干杯}
+    answer: {hanzi: 干杯, pinyin: gānbēi, meaning: ¡salud! (brindis)}
+    comments: []
+  - id: x.dictation.niujiaobao
+    added: 2026-12-29
+    lang: es
+    type: listen
+    targets: [w.niujiaobao]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: niu2 jiao3 bao1, hanzi: 牛角包, pinyin: niújiǎobāo, meaning: cruasán}
+    comments: []
+  - id: x.produce.niujiaobao
+    added: 2026-12-29
+    lang: es
+    type: produce
+    targets: [w.niujiaobao]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «cruasán»? Escribe el pinyin.'}
+    answer: {typed: niu2 jiao3 bao1, hanzi: 牛角包, pinyin: niújiǎobāo, meaning: cruasán}
+    comments: []
+  - id: x.read.niujiaobao
+    added: 2026-12-29
+    lang: es
+    type: read
+    targets: [w.niujiaobao]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 牛角包}
+    answer: {hanzi: 牛角包, pinyin: niújiǎobāo, meaning: cruasán}
+    comments: []
+  - id: x.dictation.jia.context
+    added: 2026-12-29
+    lang: es
+    type: listen
+    targets: [w.jia.context]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: jia1, hanzi: 夹, pinyin: jiā, meaning: coger con palillos}
+    comments: []
+  - id: x.produce.jia.context
+    added: 2026-12-29
+    lang: es
+    type: produce
+    targets: [w.jia.context]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «coger con palillos»? Escribe el pinyin.'}
+    answer: {typed: jia1, hanzi: 夹, pinyin: jiā, meaning: coger con palillos}
+    comments: []
+  - id: x.read.jia.context
+    added: 2026-12-29
+    lang: es
+    type: read
+    targets: [w.jia.context]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 夹}
+    answer: {hanzi: 夹, pinyin: jiā, meaning: coger con palillos}
+    comments: []
+  - id: x.dictation.chen
+    added: 2026-12-29
+    lang: es
+    type: listen
+    targets: [w.chen]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: chen4, hanzi: 趁, pinyin: chèn, meaning: aprovechar mientras}
+    comments: []
+  - id: x.cloze.chen
+    added: 2026-12-29
+    lang: es
+    type: cloze
+    sentence: s.chen-re-chi
+    gap: w.chen
+    targets: [w.chen]
+    context: [w.re, w.chi]
+    skills: [production, pinyin]
+    prompt: {text: 'Completa en pinyin: «Come mientras esté caliente.»'}
+    answer: {typed: chen4, hanzi: 趁, pinyin: chèn, meaning: aprovechar mientras}
+    comments: []
+  - id: x.read.chen
+    added: 2026-12-29
+    lang: es
+    type: read
+    targets: [w.chen]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 趁}
+    answer: {hanzi: 趁, pinyin: chèn, meaning: aprovechar mientras}
+    comments: []
+  - id: x.dictation.he
+    added: 2026-12-29
+    lang: es
+    type: listen
+    targets: [w.he]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: he2, hanzi: 合, pinyin: hé, meaning: ajustarse a (un gusto)}
+    comments: []
+  - id: x.produce.he
+    added: 2026-12-29
+    lang: es
+    type: produce
+    targets: [w.he]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «ajustarse a (un gusto)»? Escribe el pinyin.'}
+    answer: {typed: he2, hanzi: 合, pinyin: hé, meaning: ajustarse a (un gusto)}
+    comments: []
+  - id: x.read.he-2
+    added: 2026-12-29
+    lang: es
+    type: read
+    targets: [w.he]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 合}
+    answer: {hanzi: 合, pinyin: hé, meaning: ajustarse a (un gusto)}
+    comments: []
+  - id: x.dictation.kouwei
+    added: 2026-12-29
+    lang: es
+    type: listen
+    targets: [w.kouwei]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: kou3 wei4, hanzi: 口味, pinyin: kǒuwèi, meaning: gusto culinario}
+    comments: []
+  - id: x.produce.kouwei
+    added: 2026-12-29
+    lang: es
+    type: produce
+    targets: [w.kouwei]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «gusto culinario»? Escribe el pinyin.'}
+    answer: {typed: kou3 wei4, hanzi: 口味, pinyin: kǒuwèi, meaning: gusto culinario}
+    comments: []
+  - id: x.read.kouwei
+    added: 2026-12-29
+    lang: es
+    type: read
+    targets: [w.kouwei]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 口味}
+    answer: {hanzi: 口味, pinyin: kǒuwèi, meaning: gusto culinario}
+    comments: []
+  - id: x.produce.lai-wo-gei-ni-jia-dian-cai
+    added: 2026-12-29
+    lang: es
+    type: produce
+    sentence: s.lai-wo-gei-ni-jia-dian-cai
+    targets: [s.lai-wo-gei-ni-jia-dian-cai]
+    context: [w.lai, w.wo, w.gei.to, w.ni, w.jia.context, w.dian.bit, w.cai]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Venga, te sirvo un poco con los palillos.»'}
+    answer: {meaning: 'Venga, te sirvo un poco con los palillos.'}
+    comments: []
+  - id: x.produce.chen-re-chi
+    added: 2026-12-29
+    lang: es
+    type: produce
+    sentence: s.chen-re-chi
+    targets: [s.chen-re-chi]
+    context: [w.chen, w.re, w.chi]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Come mientras esté caliente.»'}
+    answer: {meaning: Come mientras esté caliente.}
+    comments: []
+  - id: x.produce.zhexie-cai-he-ni-de-kouwei-ma
+    added: 2026-12-29
+    lang: es
+    type: produce
+    sentence: s.zhexie-cai-he-ni-de-kouwei-ma
+    targets: [s.zhexie-cai-he-ni-de-kouwei-ma]
+    context: [w.zhexie, w.cai, w.he, w.ni, w.de, w.kouwei, w.ma]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «¿Estos platos son de tu gusto?»'}
+    answer: {meaning: '¿Estos platos son de tu gusto?'}
+    comments: []
+  - id: x.charsound.wei-2
+    added: 2026-12-29
+    lang: es
+    type: charsound
+    targets: [w.kouwei, w.weidao]
+    skills: [reading, pinyin, tones]
+    prompt: {text: '¿Cómo suena este hanzi? Escribe la sílaba con su tono.', hanzi: 味}
+    answer: {typed: wei4, hanzi: 味, pinyin: wèi, meaning: 'Sale en 口味 kǒuwèi «gusto culinario», 味道 wèidao «sabor».'}
+    comments: []

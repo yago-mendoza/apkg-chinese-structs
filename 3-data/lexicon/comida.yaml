@@ -124,6 +124,7 @@ entries:
     meaning: {es: 'rico, bueno (de comer)', en: 'tasty'}
     source: {origin: inbox, batch: 003-2026-10-01-comer-dinero-y-contrastes, file: sin-fecha_pegado-en-el-chat-2.md, date: '2026-10-01'}
     comments:
+      - {"by": "agent", "date": "2026-12-29", "kind": "linguistic", "private": false, "text": "他做的饭很好吃 usa 好吃 como predicado. En 好吃的东西 describe al nombre. 有什么好吃的？ deja implícito 东西."}
       - {by: agent, kind: linguistic, private: false, date: '2026-10-01', text: '好 + verbo: «bueno de…». 好吃 «rico», 好看 «bonito», 好听 «agradable de oír».'}
       - {by: agent, date: '2026-12-01', kind: mnemonic, aim: meaning, private: false, text: 'Bueno 好 de comer 吃: lo pruebas, la voz se hunde de gusto, hǎo, y vuelve arriba, chī.'}
   - id: w.cai
@@ -784,3 +785,128 @@ entries:
       - {by: agent, date: '2026-12-11', kind: usage, private: false, text: 'Las verduras verdes que se saltean: 我想吃青菜 «me apetece
           verdura». 蔬菜 es más general y de escribir.'}
       - {by: agent, date: '2026-12-11', kind: mnemonic, private: false, aim: meaning, text: El plato 菜 de color verde 青.}
+  - id: w.ganbei
+    use: say
+    role: content
+    kind: word
+    hanzi: 干杯
+    pinyin: gānbēi
+    meaning:
+      es: ¡salud! (brindis)
+      en: cheers
+    source:
+      origin: inbox
+      batch: 025-2026-12-29-conversation-and-register
+      file: 2026-12-29_conversation-and-register.md
+      date: '2026-12-29'
+    comments:
+    - by: agent
+      date: '2026-12-29'
+      kind: usage
+      private: false
+      text: 杯 significa vaso o copa. Se dice al brindar.
+  - id: w.niujiaobao
+    use: say
+    role: content
+    kind: word
+    hanzi: 牛角包
+    pinyin: niújiǎobāo
+    meaning:
+      es: cruasán
+      en: croissant
+    source:
+      origin: inbox
+      batch: 025-2026-12-29-conversation-and-register
+      file: 2026-12-29_conversation-and-register.md
+      date: '2026-12-29'
+    comments:
+    - by: agent
+      date: '2026-12-29'
+      kind: usage
+      private: false
+      text: 牛角 es el cuerno de vaca que recuerda a su forma.
+    pos: sustantivo
+    level: 3
+    level_reason: Vocabulario de conversación ligado a la frase de este lote.
+  - id: w.jia.context
+    use: say
+    role: content
+    kind: word
+    hanzi: 夹
+    pinyin: jiā
+    meaning:
+      es: coger con palillos
+      en: pick up with chopsticks
+    source:
+      origin: inbox
+      batch: 025-2026-12-29-conversation-and-register
+      file: 2026-12-29_conversation-and-register.md
+      date: '2026-12-29'
+    comments:
+    - by: agent
+      date: '2026-12-29'
+      kind: usage
+      private: false
+      text: 夹点菜 es coger un poco de comida con los palillos.
+  - id: w.chen
+    use: say
+    role: function
+    kind: word
+    hanzi: 趁
+    pinyin: chèn
+    meaning:
+      es: aprovechar mientras
+      en: take advantage of
+    source:
+      origin: inbox
+      batch: 025-2026-12-29-conversation-and-register
+      file: 2026-12-29_conversation-and-register.md
+      date: '2026-12-29'
+    comments:
+    - by: agent
+      date: '2026-12-29'
+      kind: usage
+      private: false
+      text: 趁热吃 invita a comer antes de que se enfríe.
+    use_reason: 趁热吃 invita a comer antes de que se enfríe.
+  - id: w.he
+    use: say
+    role: content
+    kind: word
+    hanzi: 合
+    pinyin: hé
+    meaning:
+      es: ajustarse a (un gusto)
+      en: suit
+    source:
+      origin: inbox
+      batch: 025-2026-12-29-conversation-and-register
+      file: 2026-12-29_conversation-and-register.md
+      date: '2026-12-29'
+    comments:
+    - by: agent
+      date: '2026-12-29'
+      kind: usage
+      private: false
+      text: 合你的口味 pregunta si algo encaja con tus gustos.
+  - id: w.kouwei
+    use: say
+    role: content
+    kind: word
+    hanzi: 口味
+    pinyin: kǒuwèi
+    meaning:
+      es: gusto culinario
+      en: taste in food
+    source:
+      origin: inbox
+      batch: 025-2026-12-29-conversation-and-register
+      file: 2026-12-29_conversation-and-register.md
+      date: '2026-12-29'
+    comments:
+    - by: agent
+      date: '2026-12-29'
+      kind: usage
+      private: false
+      text: 合口味 habla de preferencias al comer.
+    use_reason: 合口味 habla de preferencias al comer.

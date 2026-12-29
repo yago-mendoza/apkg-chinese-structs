@@ -92,8 +92,8 @@ items:
 
   # ---------------------------------------------------------------- lugares, direcciones, países
   - id: a.zhuanjia
-    snooze: 021-2026-12-04-quedar-series-y-paneles
-    snooze_reason: 'despierta con 看医生, pero es otro tema: un experto, no ir al médico'
+    snooze: 025-2026-12-29-conversation-and-register
+    snooze_reason: An expert is a different target from a university major. Wait for a practical consultation scene.
     hanzi: 专家
     pinyin: zhuānjiā
     meaning: {es: experto}
@@ -215,16 +215,6 @@ items:
       - {text: '你确定吗？ «¿estás seguro?».'}
       - {text: 'Volvió en el examen de 想 y 觉得 del review 011: 我还不确定 «todavía no estoy seguro», 不确定今天能不能做 «no sé seguro si hoy podré hacerlo».'}
     source: {batch: 009-2026-10-10-situaciones-huecos-y-contrastes, file: review-008-2026-10-08-pedir-ayuda-lugares-y-finales.md, date: '2026-10-09'}
-  - id: a.zhuyi
-    hanzi: 主意
-    pinyin: zhǔyi
-    meaning: {es: 'idea, plan'}
-    theme: cortesia
-    links: [好主意, 注意]
-    reason: HSK 3, de tu lista de 16 frases de conversación (我理解, 你确定吗, 我同意, 好主意…), investigada por tu cuenta. Entraría como 好主意 «¡buena idea!».
-    notes:
-      - {text: '好主意！ «¡buena idea!». No confundir con 注意 zhùyì «atención, cuidado», que suena casi igual.'}
-    source: {batch: 009-2026-10-10-situaciones-huecos-y-contrastes, file: review-008-2026-10-08-pedir-ayuda-lugares-y-finales.md, date: '2026-10-09'}
   - id: a.daoqian
     hanzi: 道歉
     pinyin: dàoqiàn
@@ -327,19 +317,6 @@ items:
       - {text: '明 «brillante» + 星 «estrella»: el mismo 星 de 星期 y 星星.'}
     snooze: 017-2026-11-11-pedir-en-el-restaurante
     snooze_reason: 'despierta con 星 de 五星, pero sigue sin frase tuya o de clase'
-    source: {batch: 010-2026-10-11-construir-numeros-y-movimiento, file: review-009-2026-10-10-situaciones-huecos-y-contrastes.md, date: '2026-10-11'}
-  - id: a.dao.cl
-    hanzi: 道
-    pinyin: dào
-    meaning: {es: 'clasificador de preguntas y ejercicios (一道题)'}
-    theme: numeros
-    links: [题, 题目, 考试]
-    reason: 'HSK 2 como clasificador; de momento basta 问题.'
-    notes:
-      - {text: '这道题太难了！ «¡este ejercicio es dificilísimo!». 题目 «enunciado» [HSK 3] y 话题 «tema de conversación» [HSK 3] llevan el mismo 题 de 问题.'}
-      - {text: 'También cuenta platos: 一道菜 «un plato». 这个让我想起西班牙的一道菜 «esto me recuerda a un plato español».'}
-    snooze: 024-2026-12-11-lo-basico-por-temas
-    snooze_reason: 'despierta con 味道, donde 道 es átono y otro sentido; el clasificador sigue esperando a salir en clase'
     source: {batch: 010-2026-10-11-construir-numeros-y-movimiento, file: review-009-2026-10-10-situaciones-huecos-y-contrastes.md, date: '2026-10-11'}
   - id: a.tongshi.sametime
     hanzi: 同时
@@ -477,15 +454,6 @@ items:
     source: {batch: 011-2026-10-16-clase-primero-edad-y-opiniones, file: 'deberes 2026-10-13', date: '2026-10-13'}
     snooze: 014-2026-10-26-duplicados-diagramas-y-recuadros
     snooze_reason: 'despertó con 果汁, pero sigue siendo una palabra de ejercicio de pinyin (HSK 5): espera a salir en clase con su sentido.'
-  - id: a.zhaoji
-    hanzi: 着急
-    pinyin: zháojí
-    meaning: {es: 'tener prisa; estar nervioso, agobiado'}
-    theme: describir
-    links: [急]
-    reason: 'Palabra de un ejercicio de pinyin de clase, solo para oír cómo suena; de HSK 4 y sin frase. Espera hasta que salga en clase con su sentido (regla del review 010).'
-    notes: []
-    source: {batch: 011-2026-10-16-clase-primero-edad-y-opiniones, file: 'deberes 2026-10-13', date: '2026-10-13'}
   - id: a.turan
     hanzi: 突然
     pinyin: tūrán
@@ -555,17 +523,6 @@ items:
     reason: 'Sílaba de una lista para leer pinyin (material de una clase de prueba), sin frase; HSK 5.'
     notes: []
     source: {batch: 012-2026-10-19-querer-poder-y-matices, file: 'material de una clase de prueba', date: '2026-10-19'}
-  - id: a.conglai
-    hanzi: 从来
-    pinyin: cónglái
-    meaning: {es: 'nunca (con 没/不); siempre (hasta ahora)'}
-    theme: tiempo
-    links: [过, 没]
-    reason: 'HSK 3, del examen y del resumen de gramática.'
-    notes:
-      - {text: 'Casi siempre negativo: 我从来没去过 «no he ido nunca»; refuerza 没…过.'}
-      - {text: '从来不 es lo que no haces nunca (我从来不喝酒); 从来没…过, lo que no has hecho en la vida. Ya está en la serie de frecuencia y en la nota de 很少.'}
-    source: {batch: 012-2026-10-19-querer-poder-y-matices, file: 'review-011-2026-10-16-clase-primero-edad-y-opiniones.md', date: '2026-10-19'}
   - id: a.buzai
     hanzi: 不再
     pinyin: búzài
@@ -654,6 +611,8 @@ items:
     notes: []
     source: {batch: 013-2026-10-23-pagar-opinar-y-contrastes, file: 'diapositivas 2026-10-23', date: '2026-10-23'}
   - id: a.shishi
+    snooze: 025-2026-12-29-conversation-and-register
+    snooze_reason: Distinguish fact from actually when contrasting evidence and opinions. This batch trains 其实.
     hanzi: 事实
     pinyin: shìshí
     meaning: {es: 'hecho, realidad'}
@@ -788,16 +747,6 @@ items:
       - {text: '我是地道的中国人 «soy chino de pura cepa», y 这家菜很地道 «esta comida es auténtica». 纯正 chúnzhèng [HSK 4+] es «puro, sin mezcla», más enfático; 纯血 «de sangre pura» suena racial y no se usa para la nacionalidad.'}
       - {text: 'En los letreros, 正宗 zhèngzōng dice lo mismo: 正宗老火锅 «hot pot auténtico de toda la vida» (de tu lectura de los letreros de Shanghái).'}
     source: {batch: 016-2026-11-06-improvisar-y-la-clase-del-6, file: review-015-2026-10-31-volver-a-casa-y-para-entender.md, date: '2026-11-06'}
-  - id: a.liaojie
-    hanzi: 了解
-    pinyin: liǎojiě
-    meaning: {es: 'conocer bien, estar al tanto'}
-    theme: entender
-    links: [理解]
-    reason: HSK 4; salió en clase solo para leer en voz alta (3+3).
-    notes:
-      - {text: 'En los deberes del 6, para leer en voz alta: liǎojiě, dos terceros tonos seguidos.'}
-    source: {batch: 016-2026-11-06-improvisar-y-la-clase-del-6, file: hoja de clase 2026-11-06, date: '2026-11-06'}
   - id: a.wudao
     hanzi: 舞蹈
     pinyin: wǔdǎo
@@ -809,6 +758,8 @@ items:
       - {text: 'En los deberes del 6, para leer en voz alta: wǔdǎo. «Bailar» al hablar es 跳舞 tiàowǔ.'}
     source: {batch: 016-2026-11-06-improvisar-y-la-clase-del-6, file: hoja de clase 2026-11-06, date: '2026-11-06'}
   - id: a.guai
+    snooze: 025-2026-12-29-conversation-and-register
+    snooze_reason: 难怪 is a complete conversational response. The separate meanings of 怪 would need their own contexts.
     hanzi: 怪
     pinyin: guài
     meaning: {es: 'culpar, echar la culpa; raro'}
@@ -817,8 +768,6 @@ items:
     reason: HSK 4; de tus consultas. Entra 这都是你的错, que dice lo mismo con HSK 1.
     notes:
       - {text: 都怪你！ «¡todo es culpa tuya!» es un reproche; 因为你 «por ti» es neutro.}
-    snooze: 023-2026-12-11-lo-basico-de-cada-dia
-    snooze_reason: 'despierta con 怪不得, que se aprende entero; 怪 suelto (HSK 4) sigue esperando'
     source: {batch: 016-2026-11-06-improvisar-y-la-clase-del-6, file: review-015-2026-10-31-volver-a-casa-y-para-entender.md, date: '2026-11-06'}
   - id: a.changjinglu
     hanzi: 长颈鹿
@@ -946,18 +895,6 @@ items:
     notes:
       - {text: '今天不要出去，因为今天有游行 «hoy no salgas, que hay manifestación».'}
     source: {batch: 017-2026-11-11-pedir-en-el-restaurante, file: review-016-2026-11-06-improvisar-y-la-clase-del-6.md, date: '2026-11-11'}
-  - id: a.jiejue
-    hanzi: 解决
-    pinyin: jiějué
-    meaning: {es: 'resolver, solucionar'}
-    theme: cosas
-    links: [决定, 问题]
-    reason: HSK 3; de tus notas de 快 y 决. Entró 决定; 解决 espera.
-    notes:
-      - {text: '没问题，我来解决！ «¡sin problema, yo lo arreglo!». El mismo 决 de 决定.'}
-    snooze: 017-2026-11-11-pedir-en-el-restaurante
-    snooze_reason: 'entró al desván en este mismo lote, al dejar para más adelante lo de nivel alto de tu diálogo del restaurante'
-    source: {batch: 017-2026-11-11-pedir-en-el-restaurante, file: review-016-2026-11-06-improvisar-y-la-clase-del-6.md, date: '2026-11-11'}
   - id: a.xiaoqilai
     hanzi: 笑起来
     pinyin: xiào qǐlai
@@ -1028,19 +965,9 @@ items:
     notes:
       - {text: '结账 es más formal que 买单: se oye en hoteles y tiendas.'}
     source: {batch: 018-2026-11-23-paneles-y-contrastes, file: 'chat 2026-11-23', date: '2026-11-23'}
-  - id: a.la
-    hanzi: 啦
-    pinyin: la
-    meaning: {es: 'partícula final que suma 了 y 啊: tono vivo'}
-    theme: conectores
-    links: [了, 啊, 好啦]
-    level: 3
-    level_reason: 'no está en la lista; partícula coloquial'
-    reason: 'De una consulta tuya; coloquial y sin frase propia. 我走啦！ «¡me voy!», 好啦！ «¡vale!».'
-    notes:
-      - {text: '啦 no va con 吗: 这个啦吗 no se dice.'}
-    source: {batch: 018-2026-11-23-paneles-y-contrastes, file: 'chat 2026-11-23', date: '2026-11-23'}
   - id: a.manman
+    snooze: 025-2026-12-29-conversation-and-register
+    snooze_reason: Already available in 慢慢吃 through repeated 慢. Avoid another production prompt for the same dinner cue.
     hanzi: 慢慢
     pinyin: mànmàn
     meaning: {es: 'despacio, con calma'}
@@ -1100,18 +1027,6 @@ items:
     notes:
     - {text: '你还好意思笑？ «¿encima tienes la cara de reírte?».'}
     source: {origin: inbox, batch: 020-2026-12-01-quedar-servir-y-matices, file: wa-2026-11-28-2026.md, date: '2026-11-28'}
-  - id: a.chongfu
-    hanzi: 重复
-    pinyin: chóngfù
-    meaning: {es: repetir}
-    theme: entender
-    links: [学会]
-    reason: tu frase entró simplificada (请大声一点); 重复 y 好让 esperan.
-    notes:
-    - {text: '请你大声重复一遍，好让我学会怎么说 «repítelo en voz alta, para que aprenda a decirlo».'}
-    snooze: 023-2026-12-11-lo-basico-de-cada-dia
-    snooze_reason: 'despierta con 学会, pero pedir que repitan ya entra con 再说一遍'
-    source: {origin: inbox, batch: 020-2026-12-01-quedar-servir-y-matices, file: wa-2026-11-24-1955.md, date: '2026-11-24'}
   - id: a.bangongshi
     hanzi: 办公室
     pinyin: bàngōngshì
@@ -1157,6 +1072,8 @@ items:
       - {text: '通常 elige la opción de costumbre: 通常我坐地铁 «normalmente voy en metro». Para cuántas veces, 常常.'}
     source: {batch: 021-2026-12-04-quedar-series-y-paneles, file: wa-2026-12-02-1308.md, date: '2026-12-02'}
   - id: a.ouer
+    snooze: 025-2026-12-29-conversation-and-register
+    snooze_reason: Save for a focused frequency contrast with 有时候. This batch already practises 从来 and 平常.
     hanzi: 偶尔
     pinyin: ǒu’ěr
     meaning: {es: 'de vez en cuando'}
@@ -1214,26 +1131,6 @@ items:
     notes:
       - {text: '仍然 es 还 formal: algo sigue pese al tiempo o a un cambio. 十年过去了，我们仍然是朋友.'}
     source: {batch: 021-2026-12-04-quedar-series-y-paneles, file: wa-2026-12-02-1308.md, date: '2026-12-02'}
-  - id: a.houlai
-    hanzi: 后来
-    pinyin: hòulái
-    meaning: {es: 'después (en una historia pasada)'}
-    theme: tiempo
-    links: [以后, 然后]
-    reason: 'HSK 2. Sirve para contar historias pasadas, que aún no salen en clase; entrará cuando cuentes algo en pasado.'
-    notes:
-      - {text: '后来 cuenta lo que pasó luego dentro de una historia: 小时候我怕水，后来学会了游泳. Para «te llamo luego», 一会.'}
-    source: {batch: 021-2026-12-04-quedar-series-y-paneles, file: wa-2026-12-02-1308.md, date: '2026-12-02'}
-  - id: a.dangran
-    hanzi: 当然
-    pinyin: dāngrán
-    meaning: {es: 'claro, por supuesto'}
-    theme: cortesia
-    links: [可以, 没问题]
-    reason: 'HSK 3, de pasada en una explicación, sin frase tuya ni contraste.'
-    notes:
-      - {text: '当然 «claro»: 当然可以 «claro que sí».'}
-    source: {batch: 021-2026-12-04-quedar-series-y-paneles, file: wa-2026-12-04-0046.md, date: '2026-12-04'}
   - id: a.youxi
     hanzi: 游戏
     pinyin: yóuxì
@@ -1245,16 +1142,6 @@ items:
       - {text: '游戏 lleva agua porque al simplificar 游 se fundió con 遊 «pasear, divertirse» (tradicional 遊戲).'}
     snooze: 023-2026-12-11-lo-basico-de-cada-dia
     snooze_reason: 'despierta con 游 «nadar», que es otro sentido; 游戏 (HSK 3) espera a que llegue el ocio de pantallas'
-    source: {batch: 021-2026-12-04-quedar-series-y-paneles, file: wa-2026-12-04-0046.md, date: '2026-12-04'}
-  - id: a.ba
-    hanzi: 把
-    pinyin: bǎ
-    meaning: {es: '(adelanta el objeto para decir qué le haces)'}
-    theme: estructuras
-    links: [放, 拿]
-    reason: 'HSK 3; la construcción con 把 pide su lección (está en los huecos de las lecciones), no una palabra suelta.'
-    notes:
-      - {text: '把 + objeto + verbo + resultado: 把书放在这里 «deja el libro aquí». Sale cuando mueves o cambias algo.'}
     source: {batch: 021-2026-12-04-quedar-series-y-paneles, file: wa-2026-12-04-0046.md, date: '2026-12-04'}
   - id: a.gandao
     hanzi: 感到
@@ -1275,18 +1162,6 @@ items:
     reason: 'HSK 2; salió de pasada, sin frase tuya.'
     notes:
       - {text: '方法 «manera de hacer algo»: 学中文的方法.'}
-    source: {batch: 021-2026-12-04-quedar-series-y-paneles, file: wa-2026-12-04-0046.md, date: '2026-12-04'}
-  - id: a.qishi
-    hanzi: 其实
-    pinyin: qíshí
-    meaning: {es: 'en realidad'}
-    theme: entender
-    links: [意思, 不对]
-    reason: 'HSK 3; queda en la nota de 意思, entre las formas de corregirte al hablar. Entrará con una frase de clase.'
-    notes:
-      - {text: '其实 «en realidad» corrige o matiza lo dicho: 其实我不太喜欢.'}
-    snooze: 024-2026-12-11-lo-basico-por-temas
-    snooze_reason: 'despierta con 不对, pero sigue esperando a una frase de clase'
     source: {batch: 021-2026-12-04-quedar-series-y-paneles, file: wa-2026-12-04-0046.md, date: '2026-12-04'}
   - id: a.huitou
     hanzi: 回头

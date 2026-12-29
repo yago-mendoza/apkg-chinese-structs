@@ -6,7 +6,7 @@
 
 - ✅🃏 问题 wèntí [wən˥˩ tʰi˧˥] · pregunta · _sustantivo_ · 💡 问题 es «pregunta»: 我有一个问题 «tengo una pregunta», 好问题 «¡buena pregunta!». · Palabra a palabra: 问 «preguntar» + 题 «tema, ejercicio». · 题 lleva 是 a la izquierda, que le daba el sonido (hoy ya no se parece: tí), y 页 «página» a la derecha. · Lo que preguntas 问 sobre un tema 题: una pregunta.
 - ✅ 问题 wèntí [wən˥˩ tʰi˧˥] · problema · _sustantivo_ · 💡 El mismo 问题 de «pregunta», aquí «problema»: 我遇到了一个问题 «me he encontrado con un problema», 没问题 «sin problema».
-- ✅🃏 懂 dǒng [tʊŋ˧˩˧] · entender, comprender · _verbo_ · Solo es verbo: 我懂了 «ya lo entiendo»; 听不懂 «no lo entiendo (al oírlo)». 明白 es lo mismo, y además puede ser adjetivo, «claro»: 很明白 «muy claro». · 懂: el corazón 忄, de pie a la izquierda, y 董 dǒng, que da el sonido: entender de corazón. 喜 de 喜欢 no lleva nada a su izquierda. · Con 得 (de) en medio, sí se puede: 我听得懂 wǒ tīngdedǒng «soy capaz de entenderlo». Con 不, no: 我听不懂. Y 没听懂 es que esta vez no lo entendiste.
+- ✅🃏 懂 dǒng [tʊŋ˧˩˧] · entender, comprender · _verbo_ · 懂 dǒng y 慢 màn comparten el lado izquierdo 忄. Busca la hierba 艹 de 董 para reconocer 懂. En 慢 la parte de arriba a la derecha es 日. · Solo es verbo: 我懂了 «ya lo entiendo»; 听不懂 «no lo entiendo (al oírlo)». 明白 es lo mismo, y además puede ser adjetivo, «claro»: 很明白 «muy claro». · 懂: el corazón 忄, de pie a la izquierda, y 董 dǒng, que da el sonido: entender de corazón. 喜 de 喜欢 no lleva nada a su izquierda. · Con 得 (de) en medio, sí se puede: 我听得懂 wǒ tīngdedǒng «soy capaz de entenderlo». Con 不, no: 我听不懂. Y 没听懂 es que esta vez no lo entendiste.
 - ✅🃏 意思 yìsi [i˥˩ sɯ] · significado, sentido · _sustantivo_ · 这个是什么意思？ «¿qué significa esto?». Es el mismo 意思 de 不好意思, literalmente «no es buena intención». · 意: una voz 音 que sale del corazón 心: una intención. 思: un campo 田 de ideas cultivado en el corazón 心: pensar. · 什么意思？ «¿qué significa?»; 我的意思是… «lo que quiero decir es…». · 你是什么意思？ puede sonar desafiante; sin tensión, 你是说…？ «¿quieres decir que…?». · 意 y 思 casi nunca van solos. · Para corregirte al hablar: 不对 «no, espera», 其实 qíshí [HSK 3] «en realidad», 应该说 «mejor dicho», 我的意思是… «lo que quiero decir es…». Mientras piensas, 呃 è, «eh…».
 - ✅🃏 清楚 qīngchu [tɕʰiŋ˥ ʈʂʰu] · claro, nítido (que se ve o se oye bien) · _adjetivo_ · 我没听清楚 «no lo he oído bien»: el problema es el sonido, no entenderlo. 清 lleva 青 qīng, que le da el sonido, como a 请 qǐng. · Detrás del verbo, 清楚 dice que algo se percibe bien: 听清楚 «oír bien», 看清楚 «ver bien», 说清楚 «explicar bien». · 💡 Oírlo y no entenderlo: 听不懂. No oír nada: 听不见. · Agua limpia 清 donde se ve el fondo: claro. Qīng, alto y nítido; chu, flojo.
 - ✅🃏 读 dú [tu˧˥] · leer (en voz alta) · _verbo_ · 这个字怎么读？ «¿cómo se lee este carácter?». Leer para uno mismo, en silencio, también es 看: 看书 «leer un libro». · Dú sube, como la voz que se alza al leer en voz alta.
@@ -41,6 +41,24 @@
 - ✅🃏 怪不得 guàibude [kwaɪ˥˩ pu tɤ] · con razón, ya decía yo · _adverbio_ · Cuando algo por fin se explica: 怪不得你的中文这么好！ «¡con razón hablas tan bien chino!». · No se puede 不得 culpar 怪: ahora todo tiene sentido.
 - ✅🃏 差不多 chàbuduō [ʈʂʰa˥˩ pu twɔ˥] · casi, más o menos igual · _expresión_ · 跟西班牙差不多 «es más o menos como en España», 差不多了 «ya casi está». Lo contrario, 不一样. · La diferencia 差 no 不 es mucha 多: casi igual.
 - ✅🃏 不对 bú duì [pu˧˥ tweɪ˥˩] · no es así, no está bien · _adjetivo_ · Corrige: 不对，不是这个 «no, no es este». Más suave: 好像不对 «me parece que no». · No 不 correcto 对: «no, así no».
+- ✅🃏 原来如此 yuánlái rúcǐ [ɥœn˧˥ laɪ˧˥ ʐu˧˥ tsʰɯ˧˩˧] · ¡ah, conque era eso! · _expresión_ · Cuando una explicación por fin encaja.
+- ✅🃏 难怪 nánguài [nan˧˥ kwaɪ˥˩] · con razón · _adverbio_ · Se dice al descubrir qué explica algo.
+- ✅🃏 情况 qíngkuàng [tɕʰiŋ˧˥ kʰwɑŋ˥˩] · situación · _sustantivo_ · 看情况吧 deja una decisión pendiente de las circunstancias.
+- ✅🃏 巧 qiǎo [tɕʰjɑʊ˧˩˧] · casual, oportuno (coincidencia) · _adjetivo_ · 太巧了 expresa sorpresa al coincidir.
+- ✅🃏 主意 zhǔyi [ʈʂu˧˩˧ i] · idea para hacer algo · _sustantivo_ · 好主意 aprueba una propuesta.
+- ✅🃏 秘密 mìmì [mi˥˩ mi˥˩] · secreto · _sustantivo_ · 这是秘密 sirve para reservarte un dato.
+- ✅🃏 话题 huàtí [xwa˥˩ tʰi˧˥] · tema de conversación · _sustantivo_ · 换个话题 significa cambiar de tema.
+- ✅🃏 啦 la [la] · partícula final de tono distendido · _partícula_ · 开玩笑啦 suaviza la aclaración de que era broma.
+- ✅🃏 呀 ya [ja] · partícula final expresiva · _partícula_ · En 谢什么呀 quita importancia al favor.
+- ✅🃏 谢 xiè [ɕjɛ˥˩] · dar las gracias · _verbo_ · 谢什么呀 pregunta retóricamente qué hay que agradecer.
+- ✅🃏 重复 chóngfù [ʈʂʰʊŋ˧˥ fu˥˩] · repetir · _verbo_ · 重复一下 pide repetir. 再说一遍 pide volver a decirlo de principio a fin.
+- ✅🃏 清 qīng [tɕʰiŋ˥] · con claridad (resultado de percibir) · _adjetivo_ · 没听清 oí algo pero sin distinguirlo bien. 没听见 no lo oí.
+- ✅🃏 题 tí [tʰi˧˥] · pregunta de un ejercicio · _sustantivo_ · 题 tí en 话题. No es 频 pín de 视频.
+- ✅🃏 道 dào [tɑʊ˥˩] · clasificador de ejercicios · _clasificador_ · 一道题 es una pregunta del ejercicio.
+- ✅🃏 发音 fāyīn [fa˥ in˥] · pronunciación · _sustantivo_ · 发音 describe cómo se producen los sonidos, no el significado.
+- ✅🃏 积累 jīlěi [tɕi˥ leɪ˧˩˧] · acumular poco a poco · _verbo_ · 积累词汇 es ir ampliando el vocabulario.
+- ✅🃏 词汇 cíhuì [tsʰɯ˧˥ xweɪ˥˩] · vocabulario · _sustantivo_ · 词汇 es el conjunto, 生词 una palabra nueva de la lección.
+- ✅🃏 了解 liǎojiě [ljɑʊ˧˩˧ tɕjɛ˧˩˧] · conocer a fondo · _verbo_ · 了解 se refiere a conocer detalles. 认识 puede ser simplemente conocer a alguien.
 
 ## 话 huà y 花 huā
 
@@ -159,3 +177,56 @@ Delante del verbo, de menos a más: 他可能来 «puede que venga», 他会来 
 - ✅🃏 跟西班牙差不多。 · gēn Xībānyá chàbuduō · Es más o menos como en España.
 - ✅🃏 我不太明白。 · wǒ bú tài míngbai · No acabo de entenderlo.
 - ✅🃏 不对，不是这个。 · bú duì bú shì zhè ge · No, no es este.
+- ✅🃏 你对西班牙了解多少？ · nǐ duì Xībānyá liǎojiě duōshao · ¿Cuánto sabes de España?
+- ✅🃏 我每天学一个小时左右。 · wǒ měitiān xué yí ge xiǎoshí zuǒyòu · Estudio alrededor de una hora al día.
+- ✅🃏 我觉得听比说难。 · wǒ juéde tīng bǐ shuō nán · Me parece más difícil entender al escuchar que hablar.
+- ✅🃏 我知道很多词，但是不会用。 · wǒ zhīdao hěn duō cí dànshì bú huì yòng · Sé muchas palabras, pero no sé utilizarlas.
+- ✅🃏 我说得比听得好。 · wǒ shuō de bǐ tīng de hǎo · Hablo mejor de lo que entiendo al escuchar.
+- ✅🃏 有时候我自己也听不懂我说的话。 · yǒushíhou wǒ zìjǐ yě tīng bù dǒng wǒ shuō de huà · A veces ni yo entiendo lo que digo.
+- ✅🃏 我说得对吗？ · wǒ shuō de duì ma · ¿Lo he dicho bien?
+- ✅🃏 中国人也这么说吗？ · Zhōngguó rén yě zhème shuō ma · ¿Los chinos también lo dicen así?
+- ✅🃏 教我一点有用的吧！ · jiāo wǒ yìdiǎn yǒuyòng de ba · ¡Enséñame algo útil!
+- ✅🃏 教我怎么开玩笑吧！ · jiāo wǒ zěnme kāi wánxiào ba · ¡Enséñame a hacer bromas!
+- ✅🃏 好，我记住了。 · hǎo wǒ jìzhu le · Vale, ya se me ha quedado.
+- ✅🃏 我又忘了。 · wǒ yòu wàng le · Ya se me ha olvidado otra vez.
+- ✅🃏 你是个好老师！ · nǐ shì ge hǎo lǎoshī · ¡Eres un buen profesor!
+- ✅🃏 看情况吧。 · kàn qíngkuàng ba · Depende.
+- ✅🃏 太巧了！ · tài qiǎo le · ¡Qué casualidad!
+- ✅🃏 好主意！ · hǎo zhǔyi · ¡Buena idea!
+- ✅🃏 这是秘密。 · zhè shì mìmì · Es un secreto.
+- ✅🃏 最近我在家里学习中文。 · zuìjìn wǒ zài jiāli xuéxí Zhōngwén · Últimamente estudio chino en casa.
+- ✅🃏 我觉得中文很难，但是我喜欢学中文。 · wǒ juéde Zhōngwén hěn nán dànshì wǒ xǐhuan xué Zhōngwén · El chino me parece difícil, pero me gusta estudiarlo.
+- ✅🃏 每天早上我都喝咖啡。 · měitiān zǎoshang wǒ dōu hē kāfēi · Todas las mañanas tomo café.
+- ✅🃏 他们每天下午都去他家。 · tāmen měitiān xiàwǔ dōu qù tā jiā · Todas las tardes van a casa de él.
+- ✅🃏 他们都是西班牙人。 · tāmen dōu shì Xībānyá rén · Todos ellos son españoles.
+- ✅🃏 我要吃饺子。 · wǒ yào chī jiǎozi · Quiero comer jiaozi.
+- ✅🃏 我要多吃饺子。 · wǒ yào duō chī jiǎozi · Quiero comer jiaozi más a menudo.
+- ✅🃏 再吃一点吧。 · zài chī yìdiǎn ba · Come un poquito más.
+- ✅🃏 再来一次。 · zài lái yí cì · Otra vez.
+- ✅🃏 比如说，你喜欢什么运动？ · bǐrú shuō nǐ xǐhuan shénme yùndòng · Por ejemplo, ¿qué deporte te gusta?
+- ✅🃏 你有问题吗？ · nǐ yǒu wèntí ma · ¿Tienes alguna pregunta?
+- ✅🃏 今天你想多聊聊哪个话题？ · jīntiān nǐ xiǎng duō liáo liáo nǎge huàtí · ¿De qué tema quieres hablar más hoy?
+- ✅🃏 我早就知道你是中国人了，我开玩笑啦！ · wǒ zǎo jiù zhīdao nǐ shì Zhōngguó rén le wǒ kāi wánxiào la · ¡Ya sabía que eras de China, estaba de broma!
+- ✅🃏 你很会聊天。 · nǐ hěn huì liáotiān · Se te da muy bien conversar.
+- ✅🃏 谁不想呢？ · shéi bù xiǎng ne · ¿Y quién no querría?
+- ✅🃏 不过，也许真的有人不想。 · búguò yěxǔ zhēnde yǒu rén bù xiǎng · Aunque quizá sí haya alguien que no quiera.
+- ✅🃏 你不问我为什么学中文吗？ · nǐ bú wèn wǒ wèishénme xué Zhōngwén ma · ¿No me preguntas por qué estudio chino?
+- ✅🃏 你不是已经告诉我了吗？ · nǐ bú shì yǐjīng gàosu wǒ le ma · ¿No me lo habías dicho ya?
+- ✅🃏 这位教师教中文。 · zhè wèi jiàoshī jiāo Zhōngwén · Este docente enseña chino.
+- ✅🃏 他说得很好。 · tā shuō de hěn hǎo · Habla muy bien.
+- ✅🃏 请重复一下。 · qǐng chóngfù yíxià · Repítelo, por favor.
+- ✅ 有道理。 · yǒu dàolǐ · Tiene sentido.
+- ✅ 我没听清。 · wǒ méi tīng qīng · No lo he oído bien.
+- ✅🃏 你说呢？ · nǐ shuō ne · ¿Y tú qué crees?
+- ✅🃏 我在开玩笑。 · wǒ zài kāi wánxiào · Estoy de broma.
+- ✅🃏 我一边吃饭，一边看视频。 · wǒ yìbiān chīfàn yìbiān kàn shìpín · Veo vídeos mientras como.
+- ✅ 你还等什么？ · nǐ hái děng shénme · ¿A qué esperas?
+- ✅🃏 谢什么呀！ · xiè shénme ya · ¡Pero si no hay de qué dar las gracias!
+- ✅ 你猜是男生还是女生？ · nǐ cāi shì nánshēng háishi nǚshēng · Adivina, ¿es un chico o una chica?
+- ✅🃏 我刚吃完早饭。 · wǒ gāng chīwán zǎofàn · Acabo de terminar de desayunar.
+- ✅🃏 我现在正在吃早饭，不过一会就吃完了。 · wǒ xiànzài zhèngzài chī zǎofàn búguò yíhuì jiù chīwán le · Estoy desayunando, pero termino dentro de un momento.
+- ✅ 这道题是什么意思？ · zhè dào tí shì shénme yìsi · ¿Qué significa esta pregunta del ejercicio?
+- ✅ 你的发音很清楚。 · nǐ de fāyīn hěn qīngchu · Tu pronunciación es muy clara.
+- ✅ 我想积累更多词汇。 · wǒ xiǎng jīlěi gèngduō cíhuì · Quiero ampliar mi vocabulario.
+- ✅ 原来如此，我懂了。 · yuánlái rúcǐ wǒ dǒng le · Ah, conque era eso, ya entiendo.
+- ✅ 难怪你这么忙。 · nánguài nǐ zhème máng · Con razón estás tan ocupado.

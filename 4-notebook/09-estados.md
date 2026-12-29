@@ -31,6 +31,12 @@
 - ✅🃏 害怕 hàipà [xaɪ˥˩ pʰa˥˩] · tener miedo · _verbo_ · 💡 Primero lo que comparten: 怕 y 害怕 son tener miedo. El matiz: 怕 suele llevar detrás lo que asusta o lo que temes que pase (我怕狗, 我怕迟到); 害怕 habla más del miedo en sí: 我很害怕 «tengo mucho miedo». · El daño 害 que da miedo 怕.
 - ✅🃏 无聊 wúliáo [u˧˥ ljɑʊ˧˥] · aburrido; aburrirse · _adjetivo_ · Sirve para ti y para la cosa: 我很无聊 «me aburro», 这个电影很无聊 «esta peli es un rollo». · Sin 无 nada de qué charlar 聊: aburrido.
 - ✅🃏 讨厌 tǎoyàn [tʰɑʊ˧˩˧ jɛn˥˩] · odiar, no soportar; pesado · _verbo_ · 我讨厌下雨 «odio la lluvia». Dicho a alguien, medio en broma: 讨厌！ «¡qué pesado!». · Pedir 讨 lo que ya te harta 厌.
+- ✅🃏 关心 guānxīn [kwan˥ ɕin˥] · preocuparse por el bienestar de · _verbo_ · 关心 expresa interés y cuidado. 担心 expresa inquietud.
+- ✅🃏 着急 zháojí [ʈʂɑʊ˧˥ tɕi˧˥] · impacientarse · _adjetivo_ · 别着急 invita a tomárselo con calma.
+- ✅🃏 心情 xīnqíng [ɕin˥ tɕʰiŋ˧˥] · estado de ánimo · _sustantivo_ · 没心情 significa no estar de humor. En tradicional se escribe 沒心情.
+- ✅🃏 尴尬 gāngà [kan˥ ka˥˩] · incómodo (socialmente) · _adjetivo_ · 有点尴尬 describe una situación embarazosa.
+- ✅🃏 习惯 xíguàn [ɕi˧˥ kwan˥˩] · estar acostumbrado · _sustantivo_ · 还不习惯 expresa que la adaptación sigue en curso.
+- ✅🃏 经历 jīnglì [tɕiŋ˥ li˥˩] · experiencia vivida · _sustantivo_ · 一次经历 es un episodio concreto, no la pericia acumulada.
 
 ## Contento, feliz, a gusto
 
@@ -75,3 +81,8 @@ Los cuatro dicen que algo está bien; cambia cuánto, de menos a más. 还 rebaj
 - ✅🃏 我很害怕。 · wǒ hěn hàipà · Tengo mucho miedo.
 - ✅🃏 我好无聊啊！ · wǒ hǎo wúliáo a · ¡Qué aburrimiento!
 - ✅🃏 我讨厌下雨。 · wǒ tǎoyàn xiàyǔ · Odio la lluvia.
+- ✅ 别着急，慢慢吃。 · bié zháojí màn màn chī · Sin prisa, come tranquilamente.
+- ✅ 我没心情。 · wǒ méi xīnqíng · No estoy de humor.
+- ✅🃏 有点尴尬。 · yǒudiǎn gāngà · Es un poco incómodo.
+- ✅🃏 我还不习惯。 · wǒ hái bù xíguàn · Todavía no me he acostumbrado.
+- ✅ 这是一次很特别的经历。 · zhè shì yí cì hěn tèbié de jīnglì · Fue una experiencia muy especial.

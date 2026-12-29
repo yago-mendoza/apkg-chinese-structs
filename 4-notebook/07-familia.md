@@ -27,6 +27,8 @@
 - ✅🃏 家人 jiārén [tɕja˥ ʐən˧˥] · familia (las personas) · _sustantivo_ · 家 «casa, familia» + 人 «persona»: los de casa. 你的家人都好吗？ es una pregunta muy de cortesía. · La gente 人 de casa 家: tu familia, las personas. Jiā plano y rén sube, como al abrir la puerta y saludar.
 - ✅🃏 妹妹 mèimei [meɪ˥˩ meɪ] · hermana pequeña · _sustantivo_ · Una mujer 女 que aún no 未 es mayor, dos veces: la hermana pequeña. Mèi cae, como bajar la vista hacia ella. · La hermana pequeña; la mayor es 姐姐. Hablando de ella, 我妹妹, sin 的.
 - ✅🃏 幸福 xìngfú [ɕiŋ˥˩ fu˧˥] · feliz, dichoso (con la vida que tienes) · _adjetivo_ · Suerte 幸 + dicha 福: la felicidad de una vida que va bien. Xìng cae y fú sube, como un suspiro satisfecho. · Más hondo que 高兴: 高兴 es estar contento ahora; 幸福, ser feliz con la vida que tienes.
+- ✅🃏 口 kǒu [kʰoʊ˧˩˧] · clasificador de miembros de una familia · _clasificador_ · 💡 几口人 pregunta por los miembros de casa. Para hijos, 几个孩子.
+- ✅🃏 圣诞节 Shèngdànjié [ʂɤŋ˥˩ tan˥˩ tɕjɛ˧˥] · Navidad · _sustantivo_ · 节 marca la festividad.
 
 ## 儿子, 女儿 y 孩子
 
@@ -86,3 +88,15 @@ Se llama a la gente por lo que es para ti, no por su nombre.
 - ✅ 我有一个妹妹。 · wǒ yǒu yí ge mèimei · Tengo una hermana pequeña.
 - ✅ 他们很幸福。 · tāmen hěn xìngfú · Son muy felices (con su vida).
 - ✅🃏 她在家里给妈妈打视频。 · tā zài jiāli gěi māma dǎ shìpín · Desde casa, hace una videollamada a su madre.
+- ✅🃏 她是我的中文老师。 · tā shì wǒ de Zhōngwén lǎoshī · Es mi profesora de chino.
+- ✅🃏 教中文的老师在哪里？ · jiāo Zhōngwén de lǎoshī zài nǎlǐ · ¿Dónde está el profesor que da chino?
+- ✅🃏 他们有两个女儿和一个儿子。 · tāmen yǒu liǎng ge nǚ'ér hé yí ge érzi · Tienen dos hijas y un hijo.
+- ✅🃏 这个教室里有多少个学生？ · zhè ge jiàoshì lǐ yǒu duōshao ge xuéshēng · ¿Cuántos alumnos hay en esta aula?
+- ✅🃏 有三十多个学生。 · yǒu sān shí duō ge xuéshēng · Hay más de treinta alumnos, unos treinta y tantos.
+- ✅🃏 他家有几口人？ · tā jiā yǒu jǐ kǒu rén · ¿Cuántos son en su familia?
+- ✅🃏 请问，几位？ · qǐngwèn jǐ wèi · ¿Cuántos son, por favor? (al entrar en un restaurante)
+- ✅🃏 你有几个孩子？ · nǐ yǒu jǐ ge háizi · ¿Cuántos hijos tienes?
+- ✅🃏 您女儿今年多大？ · nín nǚ'ér jīnnián duō dà · ¿Qué edad tiene su hija este año?
+- ✅🃏 她两岁。 · tā liǎng suì · Tiene dos años.
+- ✅🃏 这个电脑五千三百块。 · zhè ge diànnǎo wǔ qiān sān bǎi kuài · Este ordenador cuesta 5300 yuanes.
+- ✅🃏 圣诞节你上班吗？ · Shèngdànjié nǐ shàngbān ma · ¿Trabajas en Navidad?

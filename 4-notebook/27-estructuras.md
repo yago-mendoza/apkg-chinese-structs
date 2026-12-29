@@ -4,7 +4,7 @@
 
 ## Vocabulario
 
-- ✅🃏 地 de · partícula: cómo se hace algo (delante del verbo) · _partícula_ · Une un adjetivo con el verbo que describe: 他高兴地走了 «se fue contento». Suena igual que 的 y que el 得 de 说得很好: los tres son de, átonos. · 地 es la tierra que se pisa: dice cómo pisa la acción, de qué manera. Aquí suena de, flojo, como 的 y 得.
+- ✅🃏 地 de · partícula: cómo se hace algo (delante del verbo) · _partícula_ · 更多地关心自己 modifica la acción. En 更多的时间 el nombre va después de 的. En 说得好, 得 va detrás del verbo y presenta la valoración. · Une un adjetivo con el verbo que describe: 他高兴地走了 «se fue contento». Suena igual que 的 y que el 得 de 说得很好: los tres son de, átonos. · 地 es la tierra que se pisa: dice cómo pisa la acción, de qué manera. Aquí suena de, flojo, como 的 y 得.
 - ✅🃏 着 zhe [ʈʂɤ] · partícula: algo que dura, sigue así · _partícula_ · Detrás del verbo, un estado que sigue: 门开着 «la puerta está abierta», 你坐着吧 «quédate sentado». Con otro tono es otra palabra: 着急 zháojí [HSK 4]. · 着 lleva un ojo 目 abajo: mira la escena, que sigue tal cual. Aquí suena zhe, flojo, sin tono.
 
 ## 的, 地 y 得: tres de

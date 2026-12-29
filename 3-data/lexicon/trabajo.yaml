@@ -226,6 +226,7 @@ entries:
     meaning: {en: class (group of students), es: 'clase, grupo (de alumnos)'}
     source: {batch: 015-2026-10-31-volver-a-casa-y-para-entender, date: '2026-10-31', file: 'propuesta del agente: HSK 1 por frecuencia', origin: gaps}
     comments:
+      - {"by": "agent", "date": "2026-12-29", "kind": "linguistic", "private": false, "text": "班 es el grupo de alumnos. 课 es la clase a la que asistes. 教室 es el lugar. 上班 pertenece al trabajo."}
       - {by: agent, date: '2026-10-31', kind: linguistic, private: false, text: '我们班 «mi clase». El mismo 班 de 上班 «ir a trabajar»: el turno.'}
       - {by: agent, date: '2026-12-01', kind: mnemonic, private: false, aim: shape, text: 'Un cuchillo 刂 reparte el jade 王 en dos montones: la gente repartida en grupos, la clase. Bān plano, como pasar lista.'}
       - {by: yago, date: '2026-12-05', kind: linguistic, private: false, text: '班上 «en la clase» lleva las piezas de 上班 al revés: 上 detrás es un sitio, «en».', original: 'Si también te referías a 班上 (bān shàng), existe, pero significa en la clase o dentro del grupo.'}
@@ -607,3 +608,166 @@ entries:
           hay muchas palabras nuevas».'}
       - {by: agent, date: '2026-12-11', kind: mnemonic, private: false, aim: meaning, text: 'Una palabra 词 aún cruda 生: la que
           no conoces.'}
+  - id: w.lianxi.context
+    use: say
+    role: content
+    kind: word
+    hanzi: 联系
+    pinyin: liánxì
+    meaning:
+      es: ponerse en contacto
+      en: contact
+    source:
+      origin: inbox
+      batch: 025-2026-12-29-conversation-and-register
+      file: 2026-12-29_conversation-and-register.md
+      date: '2026-12-29'
+    comments:
+    - by: agent
+      date: '2026-12-29'
+      kind: usage
+      private: false
+      text: 联系客户 es contactar con un cliente. 有空联系 también sirve al despedirte de un amigo.
+  - id: w.queren
+    use: say
+    role: content
+    kind: word
+    hanzi: 确认
+    pinyin: quèrèn
+    meaning:
+      es: confirmar
+      en: confirm
+    source:
+      origin: inbox
+      batch: 025-2026-12-29-conversation-and-register
+      file: 2026-12-29_conversation-and-register.md
+      date: '2026-12-29'
+    comments:
+    - by: agent
+      date: '2026-12-29'
+      kind: usage
+      private: false
+      text: 确认一下时间 pide comprobar la hora acordada.
+  - id: w.xiangmu
+    use: say
+    role: content
+    kind: word
+    hanzi: 项目
+    pinyin: xiàngmù
+    meaning:
+      es: proyecto
+      en: project
+    source:
+      origin: inbox
+      batch: 025-2026-12-29-conversation-and-register
+      file: 2026-12-29_conversation-and-register.md
+      date: '2026-12-29'
+    comments:
+    - by: agent
+      date: '2026-12-29'
+      kind: usage
+      private: false
+      text: 这个项目 es este proyecto.
+  - id: w.fuze
+    use: say
+    role: content
+    kind: word
+    hanzi: 负责
+    pinyin: fùzé
+    meaning:
+      es: encargarse de
+      en: be responsible for
+    source:
+      origin: inbox
+      batch: 025-2026-12-29-conversation-and-register
+      file: 2026-12-29_conversation-and-register.md
+      date: '2026-12-29'
+    comments:
+    - by: agent
+      date: '2026-12-29'
+      kind: usage
+      private: false
+      text: 我负责… acepta la responsabilidad de una tarea.
+  - id: w.kehu
+    use: say
+    role: content
+    kind: word
+    hanzi: 客户
+    pinyin: kèhù
+    meaning:
+      es: cliente (profesional)
+      en: client
+    source:
+      origin: inbox
+      batch: 025-2026-12-29-conversation-and-register
+      file: 2026-12-29_conversation-and-register.md
+      date: '2026-12-29'
+    comments:
+    - by: agent
+      date: '2026-12-29'
+      kind: usage
+      private: false
+      text: 联系客户, contactar con el cliente.
+  - id: w.jiejue
+    use: say
+    role: content
+    kind: word
+    hanzi: 解决
+    pinyin: jiějué
+    meaning:
+      es: resolver
+      en: solve
+    source:
+      origin: inbox
+      batch: 025-2026-12-29-conversation-and-register
+      file: 2026-12-29_conversation-and-register.md
+      date: '2026-12-29'
+    comments:
+    - by: agent
+      date: '2026-12-29'
+      kind: usage
+      private: false
+      text: 解决问题 resuelve un problema. 回答问题 contesta una pregunta.
+  - id: w.hezuo
+    use: say
+    role: content
+    kind: word
+    hanzi: 合作
+    pinyin: hézuò
+    meaning:
+      es: colaborar
+      en: collaborate
+    source:
+      origin: inbox
+      batch: 025-2026-12-29-conversation-and-register
+      file: 2026-12-29_conversation-and-register.md
+      date: '2026-12-29'
+    comments:
+    - by: agent
+      date: '2026-12-29'
+      kind: usage
+      private: false
+      text: 一起合作 pone el foco en trabajar en equipo.
+  - id: w.lianjie
+    use: say
+    role: content
+    kind: word
+    hanzi: 链接
+    pinyin: liànjiē
+    meaning:
+      es: enlace web
+      en: link
+    source:
+      origin: inbox
+      batch: 025-2026-12-29-conversation-and-register
+      file: 2026-12-29_conversation-and-register.md
+      date: '2026-12-29'
+    comments:
+    - by: agent
+      date: '2026-12-29'
+      kind: usage
+      private: false
+      text: 发链接 es enviar un enlace.
+    pos: sustantivo
+    level: 3
+    level_reason: Vocabulario de conversación ligado a la frase de este lote.

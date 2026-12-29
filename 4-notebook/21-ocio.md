@@ -84,3 +84,41 @@ A la derecha se parecen mucho; la mitad izquierda dice cuál es.
 - ✅🃏 你有什么推荐的吗？ · nǐ yǒu shénme tuījiàn de ma · ¿Qué me recomiendas?
 - ✅🃏 我们去逛街吧。 · wǒmen qù guàng jiē ba · Vamos de tiendas.
 - ✅🃏 我喜欢听中文歌。 · wǒ xǐhuan tīng Zhōngwén gē · Me gusta escuchar canciones en chino.
+- ✅🃏 你一个人来的吗？ · nǐ yí ge rén lái de ma · ¿Has venido solo/a?
+- ✅🃏 你跟谁一起来的？ · nǐ gēn shéi yìqǐ lái de · ¿Con quién has venido?
+- ✅🃏 你们怎么认识的？ · nǐmen zěnme rènshi de · ¿Cómo os conocisteis?
+- ✅🃏 你们认识多久了？ · nǐmen rènshi duōjiǔ le · ¿Cuánto tiempo hace que os conocéis?
+- ✅🃏 你在喝什么？ · nǐ zài hē shénme · ¿Qué estás bebiendo?
+- ✅🃏 好喝吗？我也想试试。 · hǎohē ma wǒ yě xiǎng shì shì · ¿Está bueno? Yo también quiero probarlo.
+- ✅🃏 你平时喜欢喝什么酒？ · nǐ píngshí xǐhuan hē shénme jiǔ · ¿Qué tipo de alcohol sueles beber?
+- ✅🃏 你能喝吗？ · nǐ néng hē ma · ¿Aguantas bien el alcohol?
+- ✅🃏 我不太能喝。 · wǒ bú tài néng hē · No aguanto mucho el alcohol.
+- ✅🃏 我请你喝一杯吧。 · wǒ qǐng nǐ hē yì bēi ba · Te invito a una copa.
+- ✅🃏 再来一杯怎么样？ · zài lái yì bēi zěnmeyàng · ¿Qué tal otra copa?
+- ✅🃏 我没喝多，我平时就这样。 · wǒ méi hē duō wǒ píngshí jiù zhèyàng · No he bebido demasiado, normalmente soy así.
+- ✅🃏 你有空的时候一般做什么？ · nǐ yǒu kòng de shíhou yìbān zuò shénme · ¿Qué sueles hacer en tu tiempo libre?
+- ✅🃏 你喜欢运动吗？ · nǐ xǐhuan yùndòng ma · ¿Te gusta el deporte?
+- ✅🃏 你喜欢看足球吗？ · nǐ xǐhuan kàn zúqiú ma · ¿Te gusta ver fútbol?
+- ✅🃏 你最想去哪个国家？ · nǐ zuì xiǎng qù nǎge guójiā · ¿A qué país te gustaría ir más?
+- ✅🃏 你猜我多大？ · nǐ cāi wǒ duō dà · ¿A que no adivinas cuántos años tengo?
+- ✅🃏 你觉得我看起来多大？ · nǐ juéde wǒ kànqǐlai duō dà · ¿Cuántos años aparento?
+- ✅🃏 再猜一次！ · zài cāi yí cì · ¡Inténtalo otra vez!
+- ✅🃏 大一点。 · dà yìdiǎn · Un poco mayor (al adivinar la edad).
+- ✅🃏 小一点。 · xiǎo yìdiǎn · Un poco más joven (al adivinar la edad).
+- ✅🃏 差一点！ · chà yìdiǎn · ¡Casi!
+- ✅🃏 你猜对了！ · nǐ cāi duì le · ¡Has acertado!
+- ✅🃏 我有这么老吗？ · wǒ yǒu zhème lǎo ma · ¿Tan viejo parezco?
+- ✅🃏 你看起来比我年轻。 · nǐ kànqǐlai bǐ wǒ niánqīng · Pareces más joven que yo.
+- ✅🃏 你很有意思。 · nǐ hěn yǒuyìsi · Eres una persona muy interesante.
+- ✅🃏 你真会说话。 · nǐ zhēn huì shuōhuà · Qué bien sabes qué decir.
+- ✅🃏 你真会开玩笑。 · nǐ zhēn huì kāi wánxiào · Qué bromista eres.
+- ✅🃏 你笑起来很好看。 · nǐ xiào qǐlai hěn hǎokàn · Tienes una sonrisa muy bonita.
+- ✅🃏 跟你聊天很开心。 · gēn nǐ liáotiān hěn kāixīn · Me lo paso muy bien hablando contigo.
+- ✅🃏 你对每个人都这么说吗？ · nǐ duì měi ge rén dōu zhème shuō ma · ¿Eso se lo dices a todo el mundo?
+- ✅🃏 你有男朋友吗？ · nǐ yǒu nánpéngyou ma · ¿Tienes novio?
+- ✅🃏 你们等一下去哪里？ · nǐmen děng yíxià qù nǎlǐ · ¿Adónde vais luego?
+- ✅🃏 这里附近有什么好玩的？ · zhèlǐ fùjìn yǒu shénme hǎowán de · ¿Qué hay divertido por aquí cerca?
+- ✅🃏 你有什么推荐吗？ · nǐ yǒu shénme tuījiàn ma · ¿Me recomiendas algo?
+- ✅🃏 下次一起吃饭吧！ · xiàcì yìqǐ chīfàn ba · ¡A ver si comemos juntos otro día!
+- ✅🃏 你明天有空吗？ · nǐ míngtiān yǒu kòng ma · ¿Estás libre mañana?
+- ✅🃏 我们加个微信吧。 · wǒmen jiā ge Wēixìn ba · Vamos a agregarnos a WeChat.

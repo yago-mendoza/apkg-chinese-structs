@@ -2337,3 +2337,1280 @@ exercises:
     prompt: {text: 'Dilo en chino, en voz alta: «No, no es este.»'}
     answer: {meaning: 'No, no es este.'}
     comments: []
+  - id: x.nuance.missed-sound
+    added: '2026-12-29'
+    lang: es
+    type: nuance
+    targets:
+    - w.tingjian
+    skills:
+    - comprehension
+    - discrimination
+    prompt:
+      text: Estaba distraído y se me escapó lo que dijiste. ¿听不见, 没听见, 不听 o 听不懂?
+    answer:
+      short: 没听见
+      meaning: En esa ocasión no lo oí.
+    comments: []
+  - id: x.nuance.audible-unknown
+    added: '2026-12-29'
+    lang: es
+    type: nuance
+    targets:
+    - w.dong
+    skills:
+    - comprehension
+    - discrimination
+    prompt:
+      text: La voz se oye perfectamente, pero no entiendo el idioma. ¿听不见, 没听见, 不听 o 听不懂?
+    answer:
+      short: 听不懂
+      meaning: Oigo los sonidos, pero no entiendo las palabras.
+    comments: []
+  - id: x.dictation.yuanlairuci
+    added: 2026-12-29
+    lang: es
+    type: listen
+    targets: [w.yuanlairuci]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: yuan2 lai2 ru2 ci3, hanzi: 原来如此, pinyin: yuánlái rúcǐ, meaning: '¡ah, conque era eso!'}
+    comments: []
+  - id: x.produce.yuanlairuci
+    added: 2026-12-29
+    lang: es
+    type: produce
+    targets: [w.yuanlairuci]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «¡ah, conque era eso!»? Escribe el pinyin.'}
+    answer: {typed: yuan2 lai2 ru2 ci3, hanzi: 原来如此, pinyin: yuánlái rúcǐ, meaning: '¡ah, conque era eso!'}
+    comments: []
+  - id: x.read.yuanlairuci
+    added: 2026-12-29
+    lang: es
+    type: read
+    targets: [w.yuanlairuci]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 原来如此}
+    answer: {hanzi: 原来如此, pinyin: yuánlái rúcǐ, meaning: '¡ah, conque era eso!'}
+    comments: []
+  - id: x.dictation.nanguai
+    added: 2026-12-29
+    lang: es
+    type: listen
+    targets: [w.nanguai]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: nan2 guai4, hanzi: 难怪, pinyin: nánguài, meaning: con razón}
+    comments: []
+  - id: x.produce.nanguai
+    added: 2026-12-29
+    lang: es
+    type: produce
+    targets: [w.nanguai]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «con razón»? Escribe el pinyin.'}
+    answer: {typed: nan2 guai4, hanzi: 难怪, pinyin: nánguài, meaning: con razón}
+    comments: []
+  - id: x.read.nanguai
+    added: 2026-12-29
+    lang: es
+    type: read
+    targets: [w.nanguai]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 难怪}
+    answer: {hanzi: 难怪, pinyin: nánguài, meaning: con razón}
+    comments: []
+  - id: x.dictation.qingkuang
+    added: 2026-12-29
+    lang: es
+    type: listen
+    targets: [w.qingkuang]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: qing2 kuang4, hanzi: 情况, pinyin: qíngkuàng, meaning: situación}
+    comments: []
+  - id: x.produce.qingkuang
+    added: 2026-12-29
+    lang: es
+    type: produce
+    targets: [w.qingkuang]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «situación»? Escribe el pinyin.'}
+    answer: {typed: qing2 kuang4, hanzi: 情况, pinyin: qíngkuàng, meaning: situación}
+    comments: []
+  - id: x.read.qingkuang
+    added: 2026-12-29
+    lang: es
+    type: read
+    targets: [w.qingkuang]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 情况}
+    answer: {hanzi: 情况, pinyin: qíngkuàng, meaning: situación}
+    comments: []
+  - id: x.dictation.qiao
+    added: 2026-12-29
+    lang: es
+    type: listen
+    targets: [w.qiao]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: qiao3, hanzi: 巧, pinyin: qiǎo, meaning: 'casual, oportuno (coincidencia)'}
+    comments: []
+  - id: x.produce.qiao
+    added: 2026-12-29
+    lang: es
+    type: produce
+    targets: [w.qiao]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «casual, oportuno (coincidencia)»? Escribe el pinyin.'}
+    answer: {typed: qiao3, hanzi: 巧, pinyin: qiǎo, meaning: 'casual, oportuno (coincidencia)'}
+    comments: []
+  - id: x.read.qiao
+    added: 2026-12-29
+    lang: es
+    type: read
+    targets: [w.qiao]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 巧}
+    answer: {hanzi: 巧, pinyin: qiǎo, meaning: 'casual, oportuno (coincidencia)'}
+    comments: []
+  - id: x.dictation.zhuyi
+    added: 2026-12-29
+    lang: es
+    type: listen
+    targets: [w.zhuyi]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: zhu3 yi5, hanzi: 主意, pinyin: zhǔyi, meaning: idea para hacer algo}
+    comments: []
+  - id: x.produce.zhuyi
+    added: 2026-12-29
+    lang: es
+    type: produce
+    targets: [w.zhuyi]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «idea para hacer algo»? Escribe el pinyin.'}
+    answer: {typed: zhu3 yi5, hanzi: 主意, pinyin: zhǔyi, meaning: idea para hacer algo}
+    comments: []
+  - id: x.read.zhuyi
+    added: 2026-12-29
+    lang: es
+    type: read
+    targets: [w.zhuyi]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 主意}
+    answer: {hanzi: 主意, pinyin: zhǔyi, meaning: idea para hacer algo}
+    comments: []
+  - id: x.tones.zhuyi
+    added: 2026-12-29
+    lang: es
+    type: tones
+    targets: [w.zhuyi]
+    skills: [tones, pinyin]
+    refs: [p.neutral-tone]
+    prompt: {text: 'Escribe el tono de cada sílaba (1–4, 5 = neutro).', hanzi: 主意, pinyin: zhu yi}
+    answer: {typed: '35', hanzi: 主意, pinyin: zhǔyi, meaning: idea para hacer algo}
+    comments: []
+  - id: x.dictation.mimi
+    added: 2026-12-29
+    lang: es
+    type: listen
+    targets: [w.mimi]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: mi4 mi4, hanzi: 秘密, pinyin: mìmì, meaning: secreto}
+    comments: []
+  - id: x.produce.mimi
+    added: 2026-12-29
+    lang: es
+    type: produce
+    targets: [w.mimi]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «secreto»? Escribe el pinyin.'}
+    answer: {typed: mi4 mi4, hanzi: 秘密, pinyin: mìmì, meaning: secreto}
+    comments: []
+  - id: x.read.mimi
+    added: 2026-12-29
+    lang: es
+    type: read
+    targets: [w.mimi]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 秘密}
+    answer: {hanzi: 秘密, pinyin: mìmì, meaning: secreto}
+    comments: []
+  - id: x.dictation.huati
+    added: 2026-12-29
+    lang: es
+    type: listen
+    targets: [w.huati]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: hua4 ti2, hanzi: 话题, pinyin: huàtí, meaning: tema de conversación}
+    comments: []
+  - id: x.produce.huati
+    added: 2026-12-29
+    lang: es
+    type: produce
+    targets: [w.huati]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «tema de conversación»? Escribe el pinyin.'}
+    answer: {typed: hua4 ti2, hanzi: 话题, pinyin: huàtí, meaning: tema de conversación}
+    comments: []
+  - id: x.read.huati
+    added: 2026-12-29
+    lang: es
+    type: read
+    targets: [w.huati]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 话题}
+    answer: {hanzi: 话题, pinyin: huàtí, meaning: tema de conversación}
+    comments: []
+  - id: x.dictation.la.context
+    added: 2026-12-29
+    lang: es
+    type: listen
+    targets: [w.la.context]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: la5, hanzi: 啦, pinyin: la, meaning: partícula final de tono distendido}
+    comments: []
+  - id: x.cloze.la.context
+    added: 2026-12-29
+    lang: es
+    type: cloze
+    sentence: s.wo-zao-jiu-zhidao-ni-shi-zhongguo-ren-le-wo-kaiwanxiao-la
+    gap: w.la.context
+    targets: [w.la.context]
+    context: [w.wo, w.zao.early, w.jiu, w.zhidao, w.ni, w.shi, w.zhongguo, w.ren, w.le, w.kaiwanxiao]
+    skills: [production, pinyin]
+    prompt: {text: 'Completa en pinyin: «¡Ya sabía que eras de China, estaba de broma!»'}
+    answer: {typed: la5, hanzi: 啦, pinyin: la, meaning: partícula final de tono distendido}
+    comments: []
+  - id: x.read.la.context
+    added: 2026-12-29
+    lang: es
+    type: read
+    targets: [w.la.context]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 啦}
+    answer: {hanzi: 啦, pinyin: la, meaning: partícula final de tono distendido}
+    comments: []
+  - id: x.dictation.ya.context
+    added: 2026-12-29
+    lang: es
+    type: listen
+    targets: [w.ya.context]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: ya5, hanzi: 呀, pinyin: ya, meaning: partícula final expresiva}
+    comments: []
+  - id: x.cloze.ya.context
+    added: 2026-12-29
+    lang: es
+    type: cloze
+    sentence: s.xie-shenme-ya
+    gap: w.ya.context
+    targets: [w.ya.context]
+    context: [w.xie.context, w.shenme]
+    skills: [production, pinyin]
+    prompt: {text: 'Completa en pinyin: «¡Pero si no hay de qué dar las gracias!»'}
+    answer: {typed: ya5, hanzi: 呀, pinyin: ya, meaning: partícula final expresiva}
+    comments: []
+  - id: x.read.ya.context
+    added: 2026-12-29
+    lang: es
+    type: read
+    targets: [w.ya.context]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 呀}
+    answer: {hanzi: 呀, pinyin: ya, meaning: partícula final expresiva}
+    comments: []
+  - id: x.dictation.xie.context
+    added: 2026-12-29
+    lang: es
+    type: listen
+    targets: [w.xie.context]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: xie4, hanzi: 谢, pinyin: xiè, meaning: dar las gracias}
+    comments: []
+  - id: x.produce.xie.context
+    added: 2026-12-29
+    lang: es
+    type: produce
+    targets: [w.xie.context]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «dar las gracias»? Escribe el pinyin.'}
+    answer: {typed: xie4, hanzi: 谢, pinyin: xiè, meaning: dar las gracias}
+    comments: []
+  - id: x.read.xie.context
+    added: 2026-12-29
+    lang: es
+    type: read
+    targets: [w.xie.context]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 谢}
+    answer: {hanzi: 谢, pinyin: xiè, meaning: dar las gracias}
+    comments: []
+  - id: x.dictation.chongfu
+    added: 2026-12-29
+    lang: es
+    type: listen
+    targets: [w.chongfu]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: chong2 fu4, hanzi: 重复, pinyin: chóngfù, meaning: repetir}
+    comments: []
+  - id: x.produce.chongfu
+    added: 2026-12-29
+    lang: es
+    type: produce
+    targets: [w.chongfu]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «repetir»? Escribe el pinyin.'}
+    answer: {typed: chong2 fu4, hanzi: 重复, pinyin: chóngfù, meaning: repetir}
+    comments: []
+  - id: x.read.chongfu
+    added: 2026-12-29
+    lang: es
+    type: read
+    targets: [w.chongfu]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 重复}
+    answer: {hanzi: 重复, pinyin: chóngfù, meaning: repetir}
+    comments: []
+  - id: x.dictation.qing.context
+    added: 2026-12-29
+    lang: es
+    type: listen
+    targets: [w.qing.context]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: qing1, hanzi: 清, pinyin: qīng, meaning: con claridad (resultado de percibir)}
+    comments: []
+  - id: x.produce.qing.context
+    added: 2026-12-29
+    lang: es
+    type: produce
+    targets: [w.qing.context]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «con claridad (resultado de percibir)»? Escribe el pinyin.'}
+    answer: {typed: qing1, hanzi: 清, pinyin: qīng, meaning: con claridad (resultado de percibir)}
+    comments: []
+  - id: x.read.qing.context
+    added: 2026-12-29
+    lang: es
+    type: read
+    targets: [w.qing.context]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 清}
+    answer: {hanzi: 清, pinyin: qīng, meaning: con claridad (resultado de percibir)}
+    comments: []
+  - id: x.dictation.ti.context
+    added: 2026-12-29
+    lang: es
+    type: listen
+    targets: [w.ti.context]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: ti2, hanzi: 题, pinyin: tí, meaning: pregunta de un ejercicio}
+    comments: []
+  - id: x.produce.ti.context
+    added: 2026-12-29
+    lang: es
+    type: produce
+    targets: [w.ti.context]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «pregunta de un ejercicio»? Escribe el pinyin.'}
+    answer: {typed: ti2, hanzi: 题, pinyin: tí, meaning: pregunta de un ejercicio}
+    comments: []
+  - id: x.read.ti.context
+    added: 2026-12-29
+    lang: es
+    type: read
+    targets: [w.ti.context]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 题}
+    answer: {hanzi: 题, pinyin: tí, meaning: pregunta de un ejercicio}
+    comments: []
+  - id: x.dictation.dao.context
+    added: 2026-12-29
+    lang: es
+    type: listen
+    targets: [w.dao.context]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: dao4, hanzi: 道, pinyin: dào, meaning: clasificador de ejercicios}
+    comments: []
+  - id: x.cloze.dao.context
+    added: 2026-12-29
+    lang: es
+    type: cloze
+    sentence: s.zhe-dao-ti-shi-shenme-yisi
+    gap: w.dao.context
+    targets: [w.dao.context]
+    context: [w.zhe, w.ti.context, w.shi, w.shenme, w.yisi]
+    skills: [production, pinyin]
+    prompt: {text: 'Completa en pinyin: «¿Qué significa esta pregunta del ejercicio?»'}
+    answer: {typed: dao4, hanzi: 道, pinyin: dào, meaning: clasificador de ejercicios}
+    comments: []
+  - id: x.read.dao.context
+    added: 2026-12-29
+    lang: es
+    type: read
+    targets: [w.dao.context]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 道}
+    answer: {hanzi: 道, pinyin: dào, meaning: clasificador de ejercicios}
+    comments: []
+  - id: x.dictation.fayin
+    added: 2026-12-29
+    lang: es
+    type: listen
+    targets: [w.fayin]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: fa1 yin1, hanzi: 发音, pinyin: fāyīn, meaning: pronunciación}
+    comments: []
+  - id: x.produce.fayin
+    added: 2026-12-29
+    lang: es
+    type: produce
+    targets: [w.fayin]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «pronunciación»? Escribe el pinyin.'}
+    answer: {typed: fa1 yin1, hanzi: 发音, pinyin: fāyīn, meaning: pronunciación}
+    comments: []
+  - id: x.read.fayin
+    added: 2026-12-29
+    lang: es
+    type: read
+    targets: [w.fayin]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 发音}
+    answer: {hanzi: 发音, pinyin: fāyīn, meaning: pronunciación}
+    comments: []
+  - id: x.dictation.jilei
+    added: 2026-12-29
+    lang: es
+    type: listen
+    targets: [w.jilei]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: ji1 lei3, hanzi: 积累, pinyin: jīlěi, meaning: acumular poco a poco}
+    comments: []
+  - id: x.produce.jilei
+    added: 2026-12-29
+    lang: es
+    type: produce
+    targets: [w.jilei]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «acumular poco a poco»? Escribe el pinyin.'}
+    answer: {typed: ji1 lei3, hanzi: 积累, pinyin: jīlěi, meaning: acumular poco a poco}
+    comments: []
+  - id: x.read.jilei
+    added: 2026-12-29
+    lang: es
+    type: read
+    targets: [w.jilei]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 积累}
+    answer: {hanzi: 积累, pinyin: jīlěi, meaning: acumular poco a poco}
+    comments: []
+  - id: x.dictation.cihui
+    added: 2026-12-29
+    lang: es
+    type: listen
+    targets: [w.cihui]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: ci2 hui4, hanzi: 词汇, pinyin: cíhuì, meaning: vocabulario}
+    comments: []
+  - id: x.produce.cihui
+    added: 2026-12-29
+    lang: es
+    type: produce
+    targets: [w.cihui]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «vocabulario»? Escribe el pinyin.'}
+    answer: {typed: ci2 hui4, hanzi: 词汇, pinyin: cíhuì, meaning: vocabulario}
+    comments: []
+  - id: x.read.cihui
+    added: 2026-12-29
+    lang: es
+    type: read
+    targets: [w.cihui]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 词汇}
+    answer: {hanzi: 词汇, pinyin: cíhuì, meaning: vocabulario}
+    comments: []
+  - id: x.dictation.liaojie
+    added: 2026-12-29
+    lang: es
+    type: listen
+    targets: [w.liaojie]
+    skills: [listening, pinyin, tones]
+    prompt: {text: Escucha y escribe el pinyin., audio: true}
+    answer: {typed: liao3 jie3, hanzi: 了解, pinyin: liǎojiě, meaning: conocer a fondo}
+    comments: []
+  - id: x.produce.liaojie
+    added: 2026-12-29
+    lang: es
+    type: produce
+    targets: [w.liaojie]
+    skills: [production, pinyin]
+    prompt: {text: '¿Cómo se dice «conocer a fondo»? Escribe el pinyin.'}
+    answer: {typed: liao3 jie3, hanzi: 了解, pinyin: liǎojiě, meaning: conocer a fondo}
+    comments: []
+  - id: x.read.liaojie
+    added: 2026-12-29
+    lang: es
+    type: read
+    targets: [w.liaojie]
+    skills: [reading, pinyin]
+    prompt: {text: 'Léelo en voz alta; luego, pinyin y significado.', hanzi: 了解}
+    answer: {hanzi: 了解, pinyin: liǎojiě, meaning: conocer a fondo}
+    comments: []
+  - id: x.tones.liaojie
+    added: 2026-12-29
+    lang: es
+    type: tones
+    targets: [w.liaojie]
+    skills: [tones, pinyin]
+    refs: [p.third-tone-sandhi]
+    prompt: {text: 'Escribe el tono de cada sílaba (1–4, 5 = neutro).', hanzi: 了解, pinyin: liao jie}
+    answer: {typed: '33', hanzi: 了解, pinyin: liǎojiě, meaning: conocer a fondo}
+    comments: []
+  - id: x.produce.ni-dui-xibanya-liaojie-duoshao
+    added: 2026-12-29
+    lang: es
+    type: produce
+    sentence: s.ni-dui-xibanya-liaojie-duoshao
+    targets: [s.ni-dui-xibanya-liaojie-duoshao]
+    context: [w.ni, w.dui, w.xibanya, w.liaojie, w.duoshao]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «¿Cuánto sabes de España?»'}
+    answer: {meaning: '¿Cuánto sabes de España?'}
+    comments: []
+  - id: x.produce.wo-meitian-xue-yi-ge-xiaoshi-zuoyou
+    added: 2026-12-29
+    lang: es
+    type: produce
+    sentence: s.wo-meitian-xue-yi-ge-xiaoshi-zuoyou
+    targets: [s.wo-meitian-xue-yi-ge-xiaoshi-zuoyou]
+    context: [w.wo, w.meitian, w.xue, w.num.yi, w.ge, w.xiaoshi, w.zuoyou]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Estudio alrededor de una hora al día.»'}
+    answer: {meaning: Estudio alrededor de una hora al día.}
+    comments: []
+  - id: x.produce.wo-juede-ting-bi-shuo-nan
+    added: 2026-12-29
+    lang: es
+    type: produce
+    sentence: s.wo-juede-ting-bi-shuo-nan
+    targets: [s.wo-juede-ting-bi-shuo-nan]
+    context: [w.wo, w.juede, w.ting, w.bi, w.shuo, w.nan]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Me parece más difícil entender al escuchar que hablar.»'}
+    answer: {meaning: Me parece más difícil entender al escuchar que hablar.}
+    comments: []
+  - id: x.produce.wo-zhidao-hen-duo-ci-danshi-bu-hui-yong
+    added: 2026-12-29
+    lang: es
+    type: produce
+    sentence: s.wo-zhidao-hen-duo-ci-danshi-bu-hui-yong
+    targets: [s.wo-zhidao-hen-duo-ci-danshi-bu-hui-yong]
+    context: [w.wo, w.zhidao, w.hen, w.duo, w.ci.word, w.danshi, w.bu, w.hui.can, w.yong]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Sé muchas palabras, pero no sé utilizarlas.»'}
+    answer: {meaning: 'Sé muchas palabras, pero no sé utilizarlas.'}
+    comments: []
+  - id: x.produce.wo-shuo-de-bi-ting-de-hao
+    added: 2026-12-29
+    lang: es
+    type: produce
+    sentence: s.wo-shuo-de-bi-ting-de-hao
+    targets: [s.wo-shuo-de-bi-ting-de-hao]
+    context: [w.wo, w.shuo, w.de.complement, w.bi, w.ting, w.hao]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Hablo mejor de lo que entiendo al escuchar.»'}
+    answer: {meaning: Hablo mejor de lo que entiendo al escuchar.}
+    comments: []
+  - id: x.produce.youshihou-wo-ziji-ye-ting-bu-dong-wo-shuo-de-hua
+    added: 2026-12-29
+    lang: es
+    type: produce
+    sentence: s.youshihou-wo-ziji-ye-ting-bu-dong-wo-shuo-de-hua
+    targets: [s.youshihou-wo-ziji-ye-ting-bu-dong-wo-shuo-de-hua]
+    context: [w.youshihou, w.wo, w.ziji, w.ye, w.ting, w.bu, w.dong, w.shuo, w.de, w.hua.words]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «A veces ni yo entiendo lo que digo.»'}
+    answer: {meaning: A veces ni yo entiendo lo que digo.}
+    comments: []
+  - id: x.produce.wo-shuo-de-dui-ma
+    added: 2026-12-29
+    lang: es
+    type: produce
+    sentence: s.wo-shuo-de-dui-ma
+    targets: [s.wo-shuo-de-dui-ma]
+    context: [w.wo, w.shuo, w.de.complement, w.dui, w.ma]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «¿Lo he dicho bien?»'}
+    answer: {meaning: '¿Lo he dicho bien?'}
+    comments: []
+  - id: x.produce.zhongguo-ren-ye-zheme-shuo-ma
+    added: 2026-12-29
+    lang: es
+    type: produce
+    sentence: s.zhongguo-ren-ye-zheme-shuo-ma
+    targets: [s.zhongguo-ren-ye-zheme-shuo-ma]
+    context: [w.zhongguo, w.ren, w.ye, w.zheme, w.shuo, w.ma]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «¿Los chinos también lo dicen así?»'}
+    answer: {meaning: '¿Los chinos también lo dicen así?'}
+    comments: []
+  - id: x.produce.jiao-wo-yidian-youyong-de-ba
+    added: 2026-12-29
+    lang: es
+    type: produce
+    sentence: s.jiao-wo-yidian-youyong-de-ba
+    targets: [s.jiao-wo-yidian-youyong-de-ba]
+    context: [w.jiao.teach, w.wo, w.yidian, w.youyong.useful, w.de, w.ba.particle]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «¡Enséñame algo útil!»'}
+    answer: {meaning: ¡Enséñame algo útil!}
+    comments: []
+  - id: x.produce.jiao-wo-zenme-kaiwanxiao-ba
+    added: 2026-12-29
+    lang: es
+    type: produce
+    sentence: s.jiao-wo-zenme-kaiwanxiao-ba
+    targets: [s.jiao-wo-zenme-kaiwanxiao-ba]
+    context: [w.jiao.teach, w.wo, w.zenme, w.kaiwanxiao, w.ba.particle]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «¡Enséñame a hacer bromas!»'}
+    answer: {meaning: ¡Enséñame a hacer bromas!}
+    comments: []
+  - id: x.produce.hao-wo-jizhu-le
+    added: 2026-12-29
+    lang: es
+    type: produce
+    sentence: s.hao-wo-jizhu-le
+    targets: [s.hao-wo-jizhu-le]
+    context: [w.hao, w.wo, w.jizhu, w.le]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Vale, ya se me ha quedado.»'}
+    answer: {meaning: 'Vale, ya se me ha quedado.'}
+    comments: []
+  - id: x.produce.wo-you-wang-le
+    added: 2026-12-29
+    lang: es
+    type: produce
+    sentence: s.wo-you-wang-le
+    targets: [s.wo-you-wang-le]
+    context: [w.wo, w.you.again, w.wang.forget, w.le]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Ya se me ha olvidado otra vez.»'}
+    answer: {meaning: Ya se me ha olvidado otra vez.}
+    comments: []
+  - id: x.produce.ni-shi-ge-hao-laoshi
+    added: 2026-12-29
+    lang: es
+    type: produce
+    sentence: s.ni-shi-ge-hao-laoshi
+    targets: [s.ni-shi-ge-hao-laoshi]
+    context: [w.ni, w.shi, w.ge, w.hao, w.laoshi]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «¡Eres un buen profesor!»'}
+    answer: {meaning: ¡Eres un buen profesor!}
+    comments: []
+  - id: x.produce.kan-qingkuang-ba
+    added: 2026-12-29
+    lang: es
+    type: produce
+    sentence: s.kan-qingkuang-ba
+    targets: [s.kan-qingkuang-ba]
+    context: [w.kan, w.qingkuang, w.ba.particle]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Depende.»'}
+    answer: {meaning: Depende.}
+    comments: []
+  - id: x.produce.tai-qiao-le
+    added: 2026-12-29
+    lang: es
+    type: produce
+    sentence: s.tai-qiao-le
+    targets: [s.tai-qiao-le]
+    context: [w.tai, w.qiao, w.le]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «¡Qué casualidad!»'}
+    answer: {meaning: ¡Qué casualidad!}
+    comments: []
+  - id: x.produce.hao-zhuyi
+    added: 2026-12-29
+    lang: es
+    type: produce
+    sentence: s.hao-zhuyi
+    targets: [s.hao-zhuyi]
+    context: [w.hao, w.zhuyi]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «¡Buena idea!»'}
+    answer: {meaning: ¡Buena idea!}
+    comments: []
+  - id: x.produce.zhe-shi-mimi
+    added: 2026-12-29
+    lang: es
+    type: produce
+    sentence: s.zhe-shi-mimi
+    targets: [s.zhe-shi-mimi]
+    context: [w.zhe, w.shi, w.mimi]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Es un secreto.»'}
+    answer: {meaning: Es un secreto.}
+    comments: []
+  - id: x.listen.zuijin-wo-zai-jiali-xuexi-zhongwen
+    added: 2026-12-29
+    lang: es
+    type: listen
+    sentence: s.zuijin-wo-zai-jiali-xuexi-zhongwen
+    targets: [s.zuijin-wo-zai-jiali-xuexi-zhongwen]
+    context: [w.zuijin, w.wo, w.zai.at, w.jiali, w.xuexi, w.zhongwen]
+    skills: [listening, comprehension]
+    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
+    answer: {meaning: Últimamente estudio chino en casa.}
+    comments: []
+  - id: x.produce.zuijin-wo-zai-jiali-xuexi-zhongwen
+    added: 2026-12-29
+    lang: es
+    type: produce
+    sentence: s.zuijin-wo-zai-jiali-xuexi-zhongwen
+    targets: [s.zuijin-wo-zai-jiali-xuexi-zhongwen]
+    context: [w.zuijin, w.wo, w.zai.at, w.jiali, w.xuexi, w.zhongwen]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Últimamente estudio chino en casa.»'}
+    answer: {meaning: Últimamente estudio chino en casa.}
+    comments: []
+  - id: x.listen.wo-juede-zhongwen-hen-nan-danshi-wo-xihuan-xue-zhongwen
+    added: 2026-12-29
+    lang: es
+    type: listen
+    sentence: s.wo-juede-zhongwen-hen-nan-danshi-wo-xihuan-xue-zhongwen
+    targets: [s.wo-juede-zhongwen-hen-nan-danshi-wo-xihuan-xue-zhongwen]
+    context: [w.wo, w.juede, w.zhongwen, w.hen, w.nan, w.danshi, w.xihuan, w.xue]
+    skills: [listening, comprehension]
+    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
+    answer: {meaning: 'El chino me parece difícil, pero me gusta estudiarlo.'}
+    comments: []
+  - id: x.produce.wo-juede-zhongwen-hen-nan-danshi-wo-xihuan-xue-zhongwen
+    added: 2026-12-29
+    lang: es
+    type: produce
+    sentence: s.wo-juede-zhongwen-hen-nan-danshi-wo-xihuan-xue-zhongwen
+    targets: [s.wo-juede-zhongwen-hen-nan-danshi-wo-xihuan-xue-zhongwen]
+    context: [w.wo, w.juede, w.zhongwen, w.hen, w.nan, w.danshi, w.xihuan, w.xue]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «El chino me parece difícil, pero me gusta estudiarlo.»'}
+    answer: {meaning: 'El chino me parece difícil, pero me gusta estudiarlo.'}
+    comments: []
+  - id: x.listen.meitian-zaoshang-wo-dou-he-kafei
+    added: 2026-12-29
+    lang: es
+    type: listen
+    sentence: s.meitian-zaoshang-wo-dou-he-kafei
+    targets: [s.meitian-zaoshang-wo-dou-he-kafei]
+    context: [w.meitian, w.zaoshang, w.wo, w.dou, w.he.drink, w.kafei]
+    skills: [listening, comprehension]
+    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
+    answer: {meaning: Todas las mañanas tomo café.}
+    comments: []
+  - id: x.produce.meitian-zaoshang-wo-dou-he-kafei
+    added: 2026-12-29
+    lang: es
+    type: produce
+    sentence: s.meitian-zaoshang-wo-dou-he-kafei
+    targets: [s.meitian-zaoshang-wo-dou-he-kafei]
+    context: [w.meitian, w.zaoshang, w.wo, w.dou, w.he.drink, w.kafei]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Todas las mañanas tomo café.»'}
+    answer: {meaning: Todas las mañanas tomo café.}
+    comments: []
+  - id: x.listen.tamen-meitian-xiawu-dou-qu-ta-jia
+    added: 2026-12-29
+    lang: es
+    type: listen
+    sentence: s.tamen-meitian-xiawu-dou-qu-ta-jia
+    targets: [s.tamen-meitian-xiawu-dou-qu-ta-jia]
+    context: [w.tamen, w.meitian, w.xiawu, w.dou, w.qu, w.ta.he, w.jia]
+    skills: [listening, comprehension]
+    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
+    answer: {meaning: Todas las tardes van a casa de él.}
+    comments: []
+  - id: x.produce.tamen-meitian-xiawu-dou-qu-ta-jia
+    added: 2026-12-29
+    lang: es
+    type: produce
+    sentence: s.tamen-meitian-xiawu-dou-qu-ta-jia
+    targets: [s.tamen-meitian-xiawu-dou-qu-ta-jia]
+    context: [w.tamen, w.meitian, w.xiawu, w.dou, w.qu, w.ta.he, w.jia]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Todas las tardes van a casa de él.»'}
+    answer: {meaning: Todas las tardes van a casa de él.}
+    comments: []
+  - id: x.listen.tamen-dou-shi-xibanya-ren
+    added: 2026-12-29
+    lang: es
+    type: listen
+    sentence: s.tamen-dou-shi-xibanya-ren
+    targets: [s.tamen-dou-shi-xibanya-ren]
+    context: [w.tamen, w.dou, w.shi, w.xibanya, w.ren]
+    skills: [listening, comprehension]
+    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
+    answer: {meaning: Todos ellos son españoles.}
+    comments: []
+  - id: x.produce.tamen-dou-shi-xibanya-ren
+    added: 2026-12-29
+    lang: es
+    type: produce
+    sentence: s.tamen-dou-shi-xibanya-ren
+    targets: [s.tamen-dou-shi-xibanya-ren]
+    context: [w.tamen, w.dou, w.shi, w.xibanya, w.ren]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Todos ellos son españoles.»'}
+    answer: {meaning: Todos ellos son españoles.}
+    comments: []
+  - id: x.listen.wo-yao-chi-jiaozi
+    added: 2026-12-29
+    lang: es
+    type: listen
+    sentence: s.wo-yao-chi-jiaozi
+    targets: [s.wo-yao-chi-jiaozi]
+    context: [w.wo, w.yao, w.chi, w.jiaozi]
+    skills: [listening, comprehension]
+    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
+    answer: {meaning: Quiero comer jiaozi.}
+    comments: []
+  - id: x.produce.wo-yao-chi-jiaozi
+    added: 2026-12-29
+    lang: es
+    type: produce
+    sentence: s.wo-yao-chi-jiaozi
+    targets: [s.wo-yao-chi-jiaozi]
+    context: [w.wo, w.yao, w.chi, w.jiaozi]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Quiero comer jiaozi.»'}
+    answer: {meaning: Quiero comer jiaozi.}
+    comments: []
+  - id: x.listen.wo-yao-duo-chi-jiaozi
+    added: 2026-12-29
+    lang: es
+    type: listen
+    sentence: s.wo-yao-duo-chi-jiaozi
+    targets: [s.wo-yao-duo-chi-jiaozi]
+    context: [w.wo, w.yao, w.duo, w.chi, w.jiaozi]
+    skills: [listening, comprehension]
+    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
+    answer: {meaning: Quiero comer jiaozi más a menudo.}
+    comments: []
+  - id: x.produce.wo-yao-duo-chi-jiaozi
+    added: 2026-12-29
+    lang: es
+    type: produce
+    sentence: s.wo-yao-duo-chi-jiaozi
+    targets: [s.wo-yao-duo-chi-jiaozi]
+    context: [w.wo, w.yao, w.duo, w.chi, w.jiaozi]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Quiero comer jiaozi más a menudo.»'}
+    answer: {meaning: Quiero comer jiaozi más a menudo.}
+    comments: []
+  - id: x.listen.zai-chi-yidian-ba
+    added: 2026-12-29
+    lang: es
+    type: listen
+    sentence: s.zai-chi-yidian-ba
+    targets: [s.zai-chi-yidian-ba]
+    context: [w.zai.again, w.chi, w.yidian, w.ba.particle]
+    skills: [listening, comprehension]
+    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
+    answer: {meaning: Come un poquito más.}
+    comments: []
+  - id: x.produce.zai-chi-yidian-ba
+    added: 2026-12-29
+    lang: es
+    type: produce
+    sentence: s.zai-chi-yidian-ba
+    targets: [s.zai-chi-yidian-ba]
+    context: [w.zai.again, w.chi, w.yidian, w.ba.particle]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Come un poquito más.»'}
+    answer: {meaning: Come un poquito más.}
+    comments: []
+  - id: x.listen.zai-lai-yi-ci
+    added: 2026-12-29
+    lang: es
+    type: listen
+    sentence: s.zai-lai-yi-ci
+    targets: [s.zai-lai-yi-ci]
+    context: [w.zai.again, w.lai, w.num.yi, w.ci]
+    skills: [listening, comprehension]
+    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
+    answer: {meaning: Otra vez.}
+    comments: []
+  - id: x.produce.zai-lai-yi-ci
+    added: 2026-12-29
+    lang: es
+    type: produce
+    sentence: s.zai-lai-yi-ci
+    targets: [s.zai-lai-yi-ci]
+    context: [w.zai.again, w.lai, w.num.yi, w.ci]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Otra vez.»'}
+    answer: {meaning: Otra vez.}
+    comments: []
+  - id: x.listen.biru-shuo-ni-xihuan-shenme-yundong
+    added: 2026-12-29
+    lang: es
+    type: listen
+    sentence: s.biru-shuo-ni-xihuan-shenme-yundong
+    targets: [s.biru-shuo-ni-xihuan-shenme-yundong]
+    context: [w.biru, w.shuo, w.ni, w.xihuan, w.shenme, w.yundong]
+    skills: [listening, comprehension]
+    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
+    answer: {meaning: 'Por ejemplo, ¿qué deporte te gusta?'}
+    comments: []
+  - id: x.produce.biru-shuo-ni-xihuan-shenme-yundong
+    added: 2026-12-29
+    lang: es
+    type: produce
+    sentence: s.biru-shuo-ni-xihuan-shenme-yundong
+    targets: [s.biru-shuo-ni-xihuan-shenme-yundong]
+    context: [w.biru, w.shuo, w.ni, w.xihuan, w.shenme, w.yundong]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Por ejemplo, ¿qué deporte te gusta?»'}
+    answer: {meaning: 'Por ejemplo, ¿qué deporte te gusta?'}
+    comments: []
+  - id: x.listen.ni-you-wenti-ma
+    added: 2026-12-29
+    lang: es
+    type: listen
+    sentence: s.ni-you-wenti-ma
+    targets: [s.ni-you-wenti-ma]
+    context: [w.ni, w.you.have, w.wenti, w.ma]
+    skills: [listening, comprehension]
+    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
+    answer: {meaning: '¿Tienes alguna pregunta?'}
+    comments: []
+  - id: x.produce.ni-you-wenti-ma
+    added: 2026-12-29
+    lang: es
+    type: produce
+    sentence: s.ni-you-wenti-ma
+    targets: [s.ni-you-wenti-ma]
+    context: [w.ni, w.you.have, w.wenti, w.ma]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «¿Tienes alguna pregunta?»'}
+    answer: {meaning: '¿Tienes alguna pregunta?'}
+    comments: []
+  - id: x.listen.jintian-ni-xiang-duo-liao-liao-nage-huati
+    added: 2026-12-29
+    lang: es
+    type: listen
+    sentence: s.jintian-ni-xiang-duo-liao-liao-nage-huati
+    targets: [s.jintian-ni-xiang-duo-liao-liao-nage-huati]
+    context: [w.jintian, w.ni, w.xiang, w.duo, w.liao, w.nage, w.huati]
+    skills: [listening, comprehension]
+    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
+    answer: {meaning: '¿De qué tema quieres hablar más hoy?'}
+    comments: []
+  - id: x.produce.jintian-ni-xiang-duo-liao-liao-nage-huati
+    added: 2026-12-29
+    lang: es
+    type: produce
+    sentence: s.jintian-ni-xiang-duo-liao-liao-nage-huati
+    targets: [s.jintian-ni-xiang-duo-liao-liao-nage-huati]
+    context: [w.jintian, w.ni, w.xiang, w.duo, w.liao, w.nage, w.huati]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «¿De qué tema quieres hablar más hoy?»'}
+    answer: {meaning: '¿De qué tema quieres hablar más hoy?'}
+    comments: []
+  - id: x.listen.wo-zao-jiu-zhidao-ni-shi-zhongguo-ren-le-wo-kaiwanxiao-la
+    added: 2026-12-29
+    lang: es
+    type: listen
+    sentence: s.wo-zao-jiu-zhidao-ni-shi-zhongguo-ren-le-wo-kaiwanxiao-la
+    targets: [s.wo-zao-jiu-zhidao-ni-shi-zhongguo-ren-le-wo-kaiwanxiao-la]
+    context: [w.wo, w.zao.early, w.jiu, w.zhidao, w.ni, w.shi, w.zhongguo, w.ren, w.le, w.kaiwanxiao, w.la.context]
+    skills: [listening, comprehension]
+    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
+    answer: {meaning: '¡Ya sabía que eras de China, estaba de broma!'}
+    comments: []
+  - id: x.produce.wo-zao-jiu-zhidao-ni-shi-zhongguo-ren-le-wo-kaiwanxiao-la
+    added: 2026-12-29
+    lang: es
+    type: produce
+    sentence: s.wo-zao-jiu-zhidao-ni-shi-zhongguo-ren-le-wo-kaiwanxiao-la
+    targets: [s.wo-zao-jiu-zhidao-ni-shi-zhongguo-ren-le-wo-kaiwanxiao-la]
+    context: [w.wo, w.zao.early, w.jiu, w.zhidao, w.ni, w.shi, w.zhongguo, w.ren, w.le, w.kaiwanxiao, w.la.context]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «¡Ya sabía que eras de China, estaba de broma!»'}
+    answer: {meaning: '¡Ya sabía que eras de China, estaba de broma!'}
+    comments: []
+  - id: x.listen.ni-hen-hui-liaotian
+    added: 2026-12-29
+    lang: es
+    type: listen
+    sentence: s.ni-hen-hui-liaotian
+    targets: [s.ni-hen-hui-liaotian]
+    context: [w.ni, w.hen, w.hui.can, w.liaotian]
+    skills: [listening, comprehension]
+    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
+    answer: {meaning: Se te da muy bien conversar.}
+    comments: []
+  - id: x.produce.ni-hen-hui-liaotian
+    added: 2026-12-29
+    lang: es
+    type: produce
+    sentence: s.ni-hen-hui-liaotian
+    targets: [s.ni-hen-hui-liaotian]
+    context: [w.ni, w.hen, w.hui.can, w.liaotian]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Se te da muy bien conversar.»'}
+    answer: {meaning: Se te da muy bien conversar.}
+    comments: []
+  - id: x.listen.shei-bu-xiang-ne
+    added: 2026-12-29
+    lang: es
+    type: listen
+    sentence: s.shei-bu-xiang-ne
+    targets: [s.shei-bu-xiang-ne]
+    context: [w.shei, w.bu, w.xiang, w.ne]
+    skills: [listening, comprehension]
+    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
+    answer: {meaning: '¿Y quién no querría?'}
+    comments: []
+  - id: x.produce.shei-bu-xiang-ne
+    added: 2026-12-29
+    lang: es
+    type: produce
+    sentence: s.shei-bu-xiang-ne
+    targets: [s.shei-bu-xiang-ne]
+    context: [w.shei, w.bu, w.xiang, w.ne]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «¿Y quién no querría?»'}
+    answer: {meaning: '¿Y quién no querría?'}
+    comments: []
+  - id: x.listen.buguo-yexu-zhende-you-ren-bu-xiang
+    added: 2026-12-29
+    lang: es
+    type: listen
+    sentence: s.buguo-yexu-zhende-you-ren-bu-xiang
+    targets: [s.buguo-yexu-zhende-you-ren-bu-xiang]
+    context: [w.buguo, w.yexu, w.zhende, w.you.have, w.ren, w.bu, w.xiang]
+    skills: [listening, comprehension]
+    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
+    answer: {meaning: Aunque quizá sí haya alguien que no quiera.}
+    comments: []
+  - id: x.produce.buguo-yexu-zhende-you-ren-bu-xiang
+    added: 2026-12-29
+    lang: es
+    type: produce
+    sentence: s.buguo-yexu-zhende-you-ren-bu-xiang
+    targets: [s.buguo-yexu-zhende-you-ren-bu-xiang]
+    context: [w.buguo, w.yexu, w.zhende, w.you.have, w.ren, w.bu, w.xiang]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Aunque quizá sí haya alguien que no quiera.»'}
+    answer: {meaning: Aunque quizá sí haya alguien que no quiera.}
+    comments: []
+  - id: x.listen.ni-bu-wen-wo-weishenme-xue-zhongwen-ma
+    added: 2026-12-29
+    lang: es
+    type: listen
+    sentence: s.ni-bu-wen-wo-weishenme-xue-zhongwen-ma
+    targets: [s.ni-bu-wen-wo-weishenme-xue-zhongwen-ma]
+    context: [w.ni, w.bu, w.wen, w.wo, w.weishenme, w.xue, w.zhongwen, w.ma]
+    skills: [listening, comprehension]
+    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
+    answer: {meaning: '¿No me preguntas por qué estudio chino?'}
+    comments: []
+  - id: x.produce.ni-bu-wen-wo-weishenme-xue-zhongwen-ma
+    added: 2026-12-29
+    lang: es
+    type: produce
+    sentence: s.ni-bu-wen-wo-weishenme-xue-zhongwen-ma
+    targets: [s.ni-bu-wen-wo-weishenme-xue-zhongwen-ma]
+    context: [w.ni, w.bu, w.wen, w.wo, w.weishenme, w.xue, w.zhongwen, w.ma]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «¿No me preguntas por qué estudio chino?»'}
+    answer: {meaning: '¿No me preguntas por qué estudio chino?'}
+    comments: []
+  - id: x.listen.ni-bu-shi-yijing-gaosu-wo-le-ma
+    added: 2026-12-29
+    lang: es
+    type: listen
+    sentence: s.ni-bu-shi-yijing-gaosu-wo-le-ma
+    targets: [s.ni-bu-shi-yijing-gaosu-wo-le-ma]
+    context: [w.ni, w.bu, w.shi, w.yijing, w.gaosu, w.wo, w.le, w.ma]
+    skills: [listening, comprehension]
+    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
+    answer: {meaning: '¿No me lo habías dicho ya?'}
+    comments: []
+  - id: x.produce.ni-bu-shi-yijing-gaosu-wo-le-ma
+    added: 2026-12-29
+    lang: es
+    type: produce
+    sentence: s.ni-bu-shi-yijing-gaosu-wo-le-ma
+    targets: [s.ni-bu-shi-yijing-gaosu-wo-le-ma]
+    context: [w.ni, w.bu, w.shi, w.yijing, w.gaosu, w.wo, w.le, w.ma]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «¿No me lo habías dicho ya?»'}
+    answer: {meaning: '¿No me lo habías dicho ya?'}
+    comments: []
+  - id: x.listen.zhe-wei-jiaoshi-jiao-zhongwen
+    added: 2026-12-29
+    lang: es
+    type: listen
+    sentence: s.zhe-wei-jiaoshi-jiao-zhongwen
+    targets: [s.zhe-wei-jiaoshi-jiao-zhongwen]
+    context: [w.zhe, w.wei.cl, w.jiaoshi.teacher, w.jiao.teach, w.zhongwen]
+    skills: [listening, comprehension]
+    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
+    answer: {meaning: Este docente enseña chino.}
+    comments: []
+  - id: x.produce.zhe-wei-jiaoshi-jiao-zhongwen
+    added: 2026-12-29
+    lang: es
+    type: produce
+    sentence: s.zhe-wei-jiaoshi-jiao-zhongwen
+    targets: [s.zhe-wei-jiaoshi-jiao-zhongwen]
+    context: [w.zhe, w.wei.cl, w.jiaoshi.teacher, w.jiao.teach, w.zhongwen]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Este docente enseña chino.»'}
+    answer: {meaning: Este docente enseña chino.}
+    comments: []
+  - id: x.listen.ta-shuo-de-hen-hao
+    added: 2026-12-29
+    lang: es
+    type: listen
+    sentence: s.ta-shuo-de-hen-hao
+    targets: [s.ta-shuo-de-hen-hao]
+    context: [w.ta.he, w.shuo, w.de.complement, w.hen, w.hao]
+    skills: [listening, comprehension]
+    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
+    answer: {meaning: Habla muy bien.}
+    comments: []
+  - id: x.produce.ta-shuo-de-hen-hao
+    added: 2026-12-29
+    lang: es
+    type: produce
+    sentence: s.ta-shuo-de-hen-hao
+    targets: [s.ta-shuo-de-hen-hao]
+    context: [w.ta.he, w.shuo, w.de.complement, w.hen, w.hao]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Habla muy bien.»'}
+    answer: {meaning: Habla muy bien.}
+    comments: []
+  - id: x.listen.qing-chongfu-yixia
+    added: 2026-12-29
+    lang: es
+    type: listen
+    sentence: s.qing-chongfu-yixia
+    targets: [s.qing-chongfu-yixia]
+    context: [w.qing, w.chongfu, w.yixia]
+    skills: [listening, comprehension]
+    prompt: {text: 'Escucha. ¿Qué significa?', audio: true}
+    answer: {meaning: 'Repítelo, por favor.'}
+    comments: []
+  - id: x.produce.ni-shuo-ne
+    added: 2026-12-29
+    lang: es
+    type: produce
+    sentence: s.ni-shuo-ne
+    targets: [s.ni-shuo-ne]
+    context: [w.ni, w.shuo, w.ne]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «¿Y tú qué crees?»'}
+    answer: {meaning: '¿Y tú qué crees?'}
+    comments: []
+  - id: x.produce.wo-zai-kaiwanxiao
+    added: 2026-12-29
+    lang: es
+    type: produce
+    sentence: s.wo-zai-kaiwanxiao
+    targets: [s.wo-zai-kaiwanxiao]
+    context: [w.wo, w.zai.progressive, w.kaiwanxiao]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Estoy de broma.»'}
+    answer: {meaning: Estoy de broma.}
+    comments: []
+  - id: x.produce.wo-yibian-chifan-yibian-kan-shipin
+    added: 2026-12-29
+    lang: es
+    type: produce
+    sentence: s.wo-yibian-chifan-yibian-kan-shipin
+    targets: [s.wo-yibian-chifan-yibian-kan-shipin]
+    context: [w.wo, w.yibian, w.chifan, w.kan, w.shipin]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Veo vídeos mientras como.»'}
+    answer: {meaning: Veo vídeos mientras como.}
+    comments: []
+  - id: x.produce.xie-shenme-ya
+    added: 2026-12-29
+    lang: es
+    type: produce
+    sentence: s.xie-shenme-ya
+    targets: [s.xie-shenme-ya]
+    context: [w.xie.context, w.shenme, w.ya.context]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «¡Pero si no hay de qué dar las gracias!»'}
+    answer: {meaning: ¡Pero si no hay de qué dar las gracias!}
+    comments: []
+  - id: x.produce.wo-gang-chiwan-zaofan
+    added: 2026-12-29
+    lang: es
+    type: produce
+    sentence: s.wo-gang-chiwan-zaofan
+    targets: [s.wo-gang-chiwan-zaofan]
+    context: [w.wo, w.gang, w.chiwan, w.zaofan]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Acabo de terminar de desayunar.»'}
+    answer: {meaning: Acabo de terminar de desayunar.}
+    comments: []
+  - id: x.produce.wo-xianzai-zhengzai-chi-zaofan-buguo-yihui-jiu-chiwan-le
+    added: 2026-12-29
+    lang: es
+    type: produce
+    sentence: s.wo-xianzai-zhengzai-chi-zaofan-buguo-yihui-jiu-chiwan-le
+    targets: [s.wo-xianzai-zhengzai-chi-zaofan-buguo-yihui-jiu-chiwan-le]
+    context: [w.wo, w.xianzai, w.zhengzai, w.chi, w.zaofan, w.buguo, w.yihui, w.jiu, w.chiwan, w.le]
+    skills: [production, speaking]
+    prompt: {text: 'Dilo en chino, en voz alta: «Estoy desayunando, pero termino dentro de un momento.»'}
+    answer: {meaning: 'Estoy desayunando, pero termino dentro de un momento.'}
+    comments: []
+  - id: x.charsound.fu-2
+    added: 2026-12-29
+    lang: es
+    type: charsound
+    targets: [w.chongfu, w.fuxi]
+    skills: [reading, pinyin, tones]
+    prompt: {text: '¿Cómo suena este hanzi? Escribe la sílaba con su tono.', hanzi: 复}
+    answer: {typed: fu4, hanzi: 复, pinyin: fù, meaning: 'Sale en 重复 chóngfù «repetir», 复习 fùxí «repasar».'}
+    comments: []
+  - id: x.charsound.mi
+    added: 2026-12-29
+    lang: es
+    type: charsound
+    targets: [w.mimi, w.mima]
+    skills: [reading, pinyin, tones]
+    prompt: {text: '¿Cómo suena este hanzi? Escribe la sílaba con su tono.', hanzi: 密}
+    answer: {typed: mi4, hanzi: 密, pinyin: mì, meaning: 'Sale en 秘密 mìmì «secreto», 密码 mìmǎ «contraseña».'}
+    comments: []
+  - id: x.charsound.guai
+    added: 2026-12-29
+    lang: es
+    type: charsound
+    targets: [w.guaibude, w.nanguai]
+    skills: [reading, pinyin, tones]
+    prompt: {text: '¿Cómo suena este hanzi? Escribe la sílaba con su tono.', hanzi: 怪}
+    answer: {typed: guai4, hanzi: 怪, pinyin: guài, meaning: 'Sale en 怪不得 guàibude «con razón, ya decía yo», 难怪 nánguài «con
+        razón».'}
+    comments: []
