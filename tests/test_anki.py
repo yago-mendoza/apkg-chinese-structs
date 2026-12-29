@@ -1297,9 +1297,23 @@ class SentenceKindTest(unittest.TestCase):
         extra = anki.surplus_exercises(entries, sentences, exercises)
         sby = {s["id"]: s for s in sentences}
         self.assertTrue(extra)
+        spoken = {t for x in exercises if x["type"] == "produce" for t in x.get("targets", [])}
         for ex in extra:
             self.assertIn(ex["type"], anki.SURPLUS_TYPES)
-            self.assertTrue(all(anki.plain_example(sby[t]) for t in ex["targets"]))
+            for target in ex["targets"]:
+                sentence = sby[target]
+                if anki.plain_example(sentence):
+                    if ex["type"] == "listen":
+                        self.assertIsNot(sentence.get("listen"), True)
+                        self.assertNotIn((sentence.get("source") or {}).get("origin"), anki.CLASS_ORIGINS)
+                    continue
+                # A non-class formula already practised in production also plays its audio on the back.
+                self.assertEqual(ex["type"], "listen")
+                self.assertEqual(sentence["kind"], "formula")
+                self.assertIn("say", anki.use_modalities(sentence))
+                self.assertNotIn("listen", sentence)
+                self.assertNotIn((sentence.get("source") or {}).get("origin"), anki.CLASS_ORIGINS)
+                self.assertIn(target, spoken)
         tmp = Path(tempfile.mkdtemp())
         try:
             (tmp / "exercises").mkdir()
