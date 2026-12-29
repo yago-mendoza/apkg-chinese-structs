@@ -182,3 +182,8 @@ Si sus apuntes muestran que otra forma de trabajar le serviría mejor (otra clas
 ## Seguimiento
 
 En cada lote, una reflexión acumulativa («Seguimiento», al final del log): su nivel, qué le están enseñando en clase y si encaja con este objetivo, cómo está estudiando visto a lo largo de los lotes, y un consejo concreto. Sin consejos de cuántas nuevas abrir al día: el ritmo es cosa suya. Directa y útil, no complaciente. Formato y reglas: `docs/design.md`, «Seguimiento».
+
+
+## Conversation and register
+
+Target 85% everyday conversation and 15% transferable professional language. Across 500 new opportunities aim for 150 everyday verbs and patterns, 100 social and emotional turns, 75 links and nuances, 100 everyday situations in China and 75 work uses. These are editorial targets. Prefer relevant vocabulary over filling quotas.

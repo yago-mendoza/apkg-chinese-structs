@@ -3641,7 +3641,7 @@ def diagram_rules(entries):
 def prompt_key(ex, eby, sby):
     """Lo que se ve al preguntar, para comparar tarjetas: la consigna sin la cabecera, el anverso y el audio de la
     pregunta (por su texto chino). Dos tarjetas con la misma clave son la misma pregunta para el que aprende."""
-    f = card_fields(ex, eby, sby, {}, set())
+    f = card_fields(ex, eby, sby, {}, set(), prompt_only=True)
     front = re.sub(r"<[^>]+>", " ", f["front"])
     spoken = None
     if (ex.get("prompt") or {}).get("audio") or ex.get("pair"):
@@ -4971,7 +4971,7 @@ def no_confundir_html(rows, eby, lang, px):
     return f"<h4>No confundir</h4>{out}" if out else ""
 
 
-def card_fields(ex, eby, sby, manifest, media_files, exercises=None):
+def card_fields(ex, eby, sby, manifest, media_files, exercises=None, *, prompt_only=False):
     """Lo que muestra una tarjeta, campo a campo, en HTML: lo usan Anki (build_note) y la exportación pública.
     `exercises`: las tarjetas del mazo (para los códigos de «No confundir»); por omisión, las que cargó `load`."""
     prompt, ans, lang = ex.get("prompt") or {}, ex.get("answer") or {}, ex.get("lang", "es")
@@ -5041,6 +5041,12 @@ def card_fields(ex, eby, sby, manifest, media_files, exercises=None):
         front += ('<div class="legend"><span class="t1">1 ā alto y plano</span> · <span class="t2">2 á sube</span> · '
                   '<span class="t3">3 ǎ baja (y sube)</span> · <span class="t4">4 à baja fuerte</span> · '
                   '<span class="t5">5 a neutro, corto</span></div>')
+    if not ans.get("typed") and ex["type"] == "produce" and sent:
+        front += '<span class="acs-typable" style="display:none"></span>'
+        if TRANSLATE_SLOTS:
+            front += slots_html(sent, ex["id"])
+    if prompt_only:
+        return {"task": esc(task), "front": tone_color(front)}
     prompt_audio = sound(spoken, manifest, media_files) if prompt.get("audio") else ""
     if said and not prompt_audio:                # lo que te dicen se oye; tu respuesta, no hasta girar
         prompt_audio = sound(said, manifest, media_files)
@@ -5370,9 +5376,6 @@ def card_fields(ex, eby, sby, manifest, media_files, exercises=None):
         exp_py, exp_hz = typed, ans.get("hanzi", "")
     elif ex["type"] == "produce" and sent:
         exp_py, exp_hz = sentence_pinyin(sent), sentence_text(sent)
-        front += '<span class="acs-typable" style="display:none"></span>'
-        if TRANSLATE_SLOTS:
-            front += slots_html(sent, ex["id"])
     else:
         exp_py = exp_hz = ""
     if exp_py or exp_hz:
@@ -6836,7 +6839,7 @@ def cmd_close_batch(batch, dry_run):
               + f" pasa de {GIT_FILE_MAX // 2**20} MB y GitHub lo rechazaría. Sacarlo del commit (Git LFS, una release)"
               + " y repetir.")
         return 1
-    _git("commit", "-q", "-m", f"lote {batch}\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>")
+    _git("commit", "-q", "-m", f"lote {batch}")
     tag = f"lote-{batch[:3]}"
     _git("tag", "-a", tag, "-m", f"Lote {batch}: estado tras procesarlo")
     # Every batch goes up at once (YAGO, 2026-10-31): infraphysics.net reads the deck from GitHub at main's commit.
@@ -6911,6 +6914,50 @@ STAGE = {"read": 0, "contrast": 1, "components": 1, "nuance": 1, "listen": 2, "t
 STAGE_GAP = 40     # posiciones (las nuevas de un día, STUDY_PACE) entre un paso de una entrada y el siguiente
 
 
+WORK_TERMS = frozenset("""
+公司 同事 老板 客户 开会 项目 安排 确认 方便 联系 讨论 合作 解决 负责 需要 工作
+经理 加班 上班 下班 请假 休假 软件 处理 工人 收到 决定 介绍 准备 机会
+""".split())
+
+
+def register_order(order, exercises, entries, sentences, share):
+    """Aim for transferable work Chinese without bunching variants or requiring industry jargon."""
+    if not share or not order:
+        return order
+    words = {k for k, item in entries.items() if item.get("hanzi") in WORK_TERMS}
+    work = words | {k for k, item in sentences.items()
+                    if any(seg.get("ref") in words for seg in item.get("segments", []))}
+    targets = {ex["id"]: tuple(ex.get("targets") or []) for ex in exercises}
+    professional = {k for k in order if work.intersection(targets[k])}
+    if not professional:
+        return order
+    lanes = {flag: [k for k in order if (k in professional) == flag] for flag in (True, False)}
+    result, last, count = [], {}, 0
+
+    def available(lane):
+        # Keep the relative order of variants within each target family.
+        seen = set()
+        for i, key in enumerate(lane):
+            family = targets[key]
+            if not any(t in seen or len(result) - last.get(t, -STAGE_GAP) < STAGE_GAP for t in family):
+                return i
+            seen.update(family)
+        return None
+
+    for _ in order:
+        want = count < round((len(result) + 1) * share)
+        index = available(lanes[want])
+        if index is None and lanes[not want]:
+            want = not want
+            index = available(lanes[want])
+        key = lanes[want].pop(index or 0)
+        count += int(want)
+        for target in targets[key]:
+            last[target] = len(result)
+        result.append(key)
+    return result
+
+
 def new_card_order(entries, sentences, exercises, pending=None, met=None):
     """Posición de cada ejercicio entre las nuevas (interruptor `everyday-first`, «lo cotidiano primero»). Cada
     tarjeta lleva una puntuación (`order_scores`): lo que sirve en la charla de todos los días, lo frecuente al hablar,
@@ -6966,6 +7013,7 @@ def new_card_order(entries, sentences, exercises, pending=None, met=None):
         band = order_band()
         order = [x for i in range(0, len(order), band)
                  for x in interleave_streams([xby[y] for y in order[i:i + band]], lambda ex: at[ex["id"]], needs=needs)]
+    order = register_order(order, exercises, eby, sby, float(setting("order-work-share", 0.15)))
     order = context_first(order, {ex["id"]: ex for ex in exercises}, needs)
     return {ex_id: pos for pos, ex_id in enumerate(order)}
 

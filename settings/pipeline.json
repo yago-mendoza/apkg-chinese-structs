@@ -2053,6 +2053,26 @@
    "rule": "goal «Qué entra y qué sale primero»; design «Anki»"
   },
   {
+   "id": "order-work-share",
+   "group": "new-order",
+   "title": "Professional and dual-use Chinese",
+   "explain": "Soft share of new exercises on work and transferable language. Context dependencies take priority. Each lane retains the class, exposure and frequency ranking.",
+   "type": "number",
+   "default": 0.15,
+   "value": 0.15,
+   "unit": "parte",
+   "min": 0,
+   "promptFragment": {
+    "*": "Aim for a {value} share of transferable work Chinese among new exercises. Space variants and keep class and frequency priorities within each lane."
+   },
+   "enforcedBy": "register_order in new_card_order",
+   "deterministic": true,
+   "answer": "2026-12-29 register preference",
+   "step": "10",
+   "rule": "goal «Qué entra y qué sale primero»; design «Anki»",
+   "max": 1
+  },
+  {
    "id": "order-class-share",
    "group": "new-order",
    "title": "Parte de lo de clase",

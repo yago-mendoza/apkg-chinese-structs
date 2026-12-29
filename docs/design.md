@@ -554,3 +554,8 @@ Las cifras del mazo (entradas, frases, tarjetas, audio pendiente, huecos) no se 
 - [Azure Speech](https://learn.microsoft.com/azure/ai-services/speech-service/text-to-speech) · [precios](https://azure.microsoft.com/en-us/pricing/details/cognitive-services/speech-services/) · [uso del audio según nivel (Q&A)](https://learn.microsoft.com/en-us/answers/questions/5805156/please-clarify-the-conflicting-information-regardi)
 
 Condiciones y precios se vuelven a comprobar al implementar cada parte.
+
+
+## Conversation and register
+
+After merging ranked class, encountered and general queues, register_order aims for order-work-share across two independently ranked lanes. It recognises direct targets and sentence segments from WORK_TERMS, including dual-use language. The first available target in each lane wins, keeping a 40-position buffer where possible. Context prerequisites run last and may override this. No due reviews are moved.

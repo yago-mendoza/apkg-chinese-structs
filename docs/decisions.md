@@ -817,3 +817,8 @@ YAGO, ante la tarjeta de 便 que pedía «pián / biàn» a la vez: «quita esa 
 - Descartado: dejar «pián / biàn» con una pista; partir en dos todas las palabras de dos traducciones españolas (sería multiplicar tarjetas para un mismo sentido).
 
 Vive en: `docs/goal.md` («Una forma, un sentido»), `docs/design.md` («Datos», «Comentarios», «Tarjetas»), `docs/norms.md`, `settings/pipeline.json`, `3-data/README.md`, `anki.py` (`char_sound_picks`, `char_gloss`, `word_ficha`, validación), prueba `test_one_meaning_per_card`.
+
+
+## Conversation and register
+
+2026-12-29. Use a soft 85/15 register split with dual-use vocabulary, preserving the existing class / exposure / utility ranking. GGUF.OS reads the new control through desktop/chinese-settings.mjs. A new listening or production exercise can test a word already seen in reading.
