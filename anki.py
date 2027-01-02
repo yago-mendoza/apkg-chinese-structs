@@ -115,9 +115,9 @@ AZURE_TIER = "S0"          # nivel de pago desde 2026-09-27: el audio generado p
 # La voz española de la escucha de fondo (Traducir y Responder en la web). Sin <prosody> ni <break>, que Azure cobra
 # como caracteres: el silencio inicial y el volumen se ponen en local con ffmpeg (ES_GAIN_DB iguala su sonoridad a la
 # del chino, medida con loudnorm).
-ES_VOICE = "es-ES-ElviraNeural"
+ES_VOICE = "es-ES-XimenaNeural"
 ES_PREFIX = "aes_"
-ES_GAIN_DB = -3.0          # Elvira sale unos 3,3 LU por encima del chino del mazo (medido el 2027-01-02)
+ES_GAIN_DB = -3.0          # con él, Ximena queda a unos -24,9 LUFS, como el chino del mazo (-25; medido el 2027-01-02)
 TTS_EUR_PER_MILLION = 16.0  # precio de la voz neuronal, redondeado hacia arriba: solo para estimar antes de gastar
 AUDIO_MAX_EUR = 0.5         # `audio` se para si lo que va a generar costaría más, salvo con --max-eur
 
@@ -477,8 +477,9 @@ def situation_audio_zh(sits):
 
 
 def situation_audio_es(sits):
-    return {spoken_es(t) for s in sits for t in [(s.get("context") or {}).get("es"), (s.get("intention") or {}).get("es")]
-            + [(a or {}).get("es") for a in s.get("answers") or []] if t}
+    """Lo que la escucha de fondo dice en español de una situación: sus respuestas (Traducir). El contexto y la
+    intención se decían en el modo Responder, quitado el 2027-01-02; siguen escritos, sin audio."""
+    return {spoken_es(t) for s in sits for t in [(a or {}).get("es") for a in s.get("answers") or []] if t}
 
 
 def validate_situations(sits, entries, require_audio=True):
@@ -643,11 +644,11 @@ def export_situations(sits, entries):
         sp, line = s.get("speaker") or {}, s.get("line") or {}
         out.append({
             "id": s["id"], "theme": s["theme"],
-            "context": s.get("context") or {}, "contextAudio": es_of((s.get("context") or {}).get("es")),
+            "context": s.get("context") or {},
             "speaker": {k: sp.get(k) for k in ("zh", "es", "en")},
             "line": {k: line.get(k) for k in ("hanzi", "pinyin", "es", "en")}
                     | {"audio": path(zh.get(conv_key(sp.get("voice"), line.get("hanzi"))))},
-            "intention": s.get("intention") or {}, "intentionAudio": es_of((s.get("intention") or {}).get("es")),
+            "intention": s.get("intention") or {},
             "answers": [{k: a.get(k) for k in ("hanzi", "pinyin", "es", "en")}
                         | {"audio": path(zh.get(conv_key(AZURE_VOICE, a.get("hanzi")))), "audioEs": es_of(a.get("es"))}
                         for a in s.get("answers") or []],
@@ -4536,7 +4537,7 @@ def cmd_audio(dry_run, max_eur=AUDIO_MAX_EUR):
                                             "date": datetime.date.today().isoformat()}
         save_manifest_as(SIT_AUDIO_MANIFEST, sit_manifest, "Audio en chino de las situaciones (3-data/situations/), por «voz|texto».")
         print(f"  ✓ {voice} · {t} → {name}")
-    # Español: significados y frases del mazo (Traducir) y contexto, intención y respuestas de las situaciones.
+    # Español: significados y frases del mazo y respuestas de las situaciones (Traducir).
     for n, t in enumerate(es_pending, 1):
         name = es_key(t)
         path = MEDIA / name
