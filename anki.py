@@ -624,11 +624,13 @@ def azure_tts_es(text, key, region):
         raise RuntimeError(f"ffmpeg no pudo procesar la voz española de «{text[:40]}»")
 
 
-def export_situations(sits):
+def export_situations(sits, entries):
     """Para la web: cada situación con sus textos, las palabras del mazo que usa (`words`, ids) y las de fuera
-    (`outside`), y la ruta de cada audio: el chino de lo que me dicen y de cada respuesta, el español del contexto, de
-    la intención y de cada respuesta."""
+    (`outside`), las mismas solo de lo que me dicen (`lineWords`, `lineOutside`: la web la da por mía si ahí hay como
+    mucho una que no he estudiado; las respuestas son lo que se aprende), y la ruta de cada audio: el chino de lo que me
+    dicen y de cada respuesta, el español del contexto, de la intención y de cada respuesta."""
     zh, es = load_sit_manifest(), load_es_manifest()
+    lex, known = deck_lexicon(entries), situation_known(entries)
 
     def path(item):
         return (MEDIA / item["file"]).relative_to(ROOT).as_posix() if item else None
@@ -650,6 +652,7 @@ def export_situations(sits):
                         | {"audio": path(zh.get(conv_key(AZURE_VOICE, a.get("hanzi")))), "audioEs": es_of(a.get("es"))}
                         for a in s.get("answers") or []],
             "words": s.get("words") or [], "outside": s.get("outside") or []})
+        out[-1]["lineWords"], out[-1]["lineOutside"] = situation_words({"line": line}, lex, known)
     return out
 
 
@@ -6963,7 +6966,7 @@ def export_dictionary(entries, sentences, exercises, history_cache=None, batch=N
         # Conversaciones enteras, frase a frase con la voz de quien habla: la web las oye seguidas (no son tarjetas).
         "conversations": export_conversations(load_conversations()),
         # Situaciones del modo Responder: lo que me dicen, mi intención y tres respuestas, con su audio (no son tarjetas).
-        "situations": export_situations(load_situations()),
+        "situations": export_situations(load_situations(), entries),
         "lessons": lessons, "lessonIndex": lesson_index,
         "cards": cards, "history": history, "historyBatches": batch_history(exercises, card_level, batch, previous_batches), "historyCache": new_cache,
         "coverage": [{"level": lv, "total": total, "trained": have, "inDeck": in_deck}
