@@ -337,3 +337,319 @@ situations:
   - w.de
   - w.shihou
   outside: []
+- id: sit.cortesia.spanish-lesson-thanks
+  context:
+    es: 'En una cafetería de Madrid, la estudiante china a la que ayudas con el español te dice al despedirse:'
+    en: 'In a Madrid café, the Chinese student you help with her Spanish says as she leaves:'
+  speaker:
+    zh: 留学生
+    es: estudiante de intercambio
+    en: exchange student
+    voice: zh-CN-XiaoyiNeural
+  line:
+    hanzi: 谢谢你！你太好了！
+    pinyin: Xièxie nǐ! Nǐ tài hǎo le!
+    es: ¡Gracias! ¡Eres un sol!
+    en: Thank you! You're so kind!
+  intention:
+    es: No hay de qué, y le propones seguir mañana juntos.
+    en: It was nothing, and you suggest carrying on together tomorrow.
+  answers:
+  - hanzi: 不客气！明天见！
+    pinyin: Bú kèqi! Míngtiān jiàn!
+    es: ¡De nada! ¡Hasta mañana!
+    en: You're welcome! See you tomorrow!
+  - hanzi: 不用谢！明天我们还一起学习？
+    pinyin: Bú yòng xiè! Míngtiān wǒmen hái yìqǐ xuéxí?
+    es: ¡No hay de qué! ¿Mañana estudiamos juntos otra vez?
+    en: No need to thank me! Shall we study together again tomorrow?
+  - hanzi: 客气什么！明天还一起学习，好不好？
+    pinyin: Kèqi shénme! Míngtiān hái yìqǐ xuéxí, hǎo bu hǎo?
+    es: ¡Qué va! Mañana seguimos juntos, ¿vale?
+    en: Don't mention it! Same again tomorrow, okay?
+  words:
+  - e.xiexie
+  - w.ni
+  - e.taihaole
+  - e.bukeqi
+  - e.mingtianjian
+  - e.buyongxie
+  - w.mingtian
+  - w.women
+  - w.hai.still
+  - w.yiqi
+  - w.xuexi
+  - w.keqi
+  - w.shenme
+  - w.hao
+  - w.bu
+  outside: []
+- id: sit.cortesia.friend-lost-track
+  context:
+    es: 'En la puerta del restaurante, tu amiga llega corriendo y te dice:'
+    en: 'At the restaurant door, your friend rushes up and says:'
+  speaker:
+    zh: 朋友
+    es: amiga
+    en: friend
+    voice: zh-CN-XiaoxiaoNeural
+  line:
+    hanzi: 对不起！我忘了时间！
+    pinyin: Duìbuqǐ! Wǒ wàng le shíjiān!
+    es: ¡Perdona! ¡Se me ha ido la hora!
+    en: Sorry! I lost track of time!
+  intention:
+    es: 'No pasa nada: tú también acabas de llegar.'
+    en: 'No problem: you have only just arrived too.'
+  answers:
+  - hanzi: 没关系，我也刚到！
+    pinyin: Méi guānxi, wǒ yě gāng dào!
+    es: ¡No pasa nada, yo también acabo de llegar!
+    en: No worries, I just got here too!
+  - hanzi: 没关系，我也是刚到的。
+    pinyin: Méi guānxi, wǒ yě shì gāng dào de.
+    es: No pasa nada, yo también acabo de llegar.
+    en: It's fine, I only just got here myself.
+  - hanzi: 没关系没关系，我也刚到！走吧，吃饭！
+    pinyin: Méi guānxi méi guānxi, wǒ yě gāng dào! Zǒu ba, chīfàn!
+    es: ¡Tranquila, tranquila, yo también acabo de llegar! ¡Vamos a comer!
+    en: Don't worry, I just got here too! Come on, let's eat!
+  words:
+  - w.duibuqi
+  - w.wo
+  - w.wang.forget
+  - w.le
+  - w.shijian
+  - e.meiguanxi
+  - w.ye
+  - w.gang
+  - w.dao.reach
+  - w.shi
+  - w.de
+  - e.zouba
+  - w.chifan
+  outside: []
+- id: sit.cortesia.water-or-alcohol
+  context:
+    es: 'En casa de un compañero chino, su padre te ofrece algo de beber:'
+    en: 'At a Chinese colleague''s home, his father offers you a drink:'
+  speaker:
+    zh: 朋友的爸爸
+    es: padre de tu compañero
+    en: colleague's father
+    voice: zh-CN-YunzeNeural
+  line:
+    hanzi: 你喝什么？水还是酒？
+    pinyin: Nǐ hē shénme? Shuǐ háishi jiǔ?
+    es: ¿Qué tomas? ¿Agua o algo de alcohol?
+    en: What will you have? Water or something stronger?
+  intention:
+    es: 'Agua, gracias: tú no bebes alcohol.'
+    en: 'Water, thanks: you don''t drink alcohol.'
+  answers:
+  - hanzi: 水，谢谢！
+    pinyin: Shuǐ, xièxie!
+    es: ¡Agua, gracias!
+    en: Water, thanks!
+  - hanzi: 我喝水，谢谢。我不喝酒。
+    pinyin: Wǒ hē shuǐ, xièxie. Wǒ bù hē jiǔ.
+    es: Agua, gracias. No bebo alcohol.
+    en: Water, thanks. I don't drink.
+  - hanzi: 喝水就行，谢谢！我不喝酒的。
+    pinyin: Hē shuǐ jiù xíng, xièxie! Wǒ bù hē jiǔ de.
+    es: Con agua me vale, gracias. Yo no bebo.
+    en: Water's fine, thanks! I don't drink.
+  words:
+  - w.ni
+  - w.he.drink
+  - w.shenme
+  - w.shui
+  - w.haishi
+  - w.jiu.alcohol
+  - e.xiexie
+  - w.wo
+  - w.bu
+  - w.jiu
+  - w.xing.ok
+  - w.de
+  outside: []
+- id: sit.cortesia.chinese-compliment
+  context:
+    es: 'En un restaurante chino de Valencia, el dueño te oye pedir en chino y te dice:'
+    en: 'In a Chinese restaurant in Valencia, the owner hears you order in Chinese and says:'
+  speaker:
+    zh: 老板
+    es: dueño
+    en: owner
+    voice: zh-CN-YunjianNeural
+  line:
+    hanzi: 你的中文真好啊！
+    pinyin: Nǐ de Zhōngwén zhēn hǎo a!
+    es: ¡Qué bien hablas chino!
+    en: Your Chinese is really good!
+  intention:
+    es: 'Le quitas importancia: todavía te queda mucho por aprender.'
+    en: 'You play it down: you still have a lot to learn.'
+  answers:
+  - hanzi: 哪里哪里！还要学习。
+    pinyin: Nǎlǐ nǎlǐ! Hái yào xuéxí.
+    es: ¡Qué va! Aún me falta.
+    en: Not at all! Still learning.
+  - hanzi: 谢谢！可是我还要多学习。
+    pinyin: Xièxie! Kěshì wǒ hái yào duō xuéxí.
+    es: ¡Gracias! Pero aún tengo que estudiar mucho.
+    en: Thanks! But I still have a lot to learn.
+  - hanzi: 哪里哪里，我还要多学习呢！
+    pinyin: Nǎlǐ nǎlǐ, wǒ hái yào duō xuéxí ne!
+    es: ¡Qué va, qué va, todavía me queda mucho!
+    en: Oh, not at all, I've still got loads to learn!
+  words:
+  - w.ni
+  - w.de
+  - w.zhongwen
+  - w.zhen
+  - w.hao
+  - w.a.particle
+  - w.nali
+  - w.hai.still
+  - w.yao
+  - w.xuexi
+  - e.xiexie
+  - w.keshi
+  - w.wo
+  - w.duo
+  - w.ne
+  outside: []
+- id: sit.cortesia.toilet-not-from-here
+  context:
+    es: 'En un centro comercial de Shanghái, una señora se te acerca y te pregunta:'
+    en: 'In a Shanghai shopping mall, a woman comes up to you and asks:'
+  speaker:
+    zh: 女士
+    es: señora
+    en: woman
+    voice: zh-CN-XiaochenNeural
+  line:
+    hanzi: 请问，洗手间在哪里？
+    pinyin: Qǐngwèn, xǐshǒujiān zài nǎlǐ?
+    es: Perdone, ¿dónde está el baño?
+    en: Excuse me, where's the toilet?
+  intention:
+    es: 'Lo sientes, no lo sabes: tú tampoco eres de aquí.'
+    en: 'You''re sorry, you don''t know: you''re not from here either.'
+  answers:
+  - hanzi: 对不起，我不知道。
+    pinyin: Duìbuqǐ, wǒ bù zhīdào.
+    es: Lo siento, no lo sé.
+    en: Sorry, I don't know.
+  - hanzi: 对不起，我也不知道，我是外国人。
+    pinyin: Duìbuqǐ, wǒ yě bù zhīdào, wǒ shì wàiguó rén.
+    es: Lo siento, yo tampoco lo sé, soy extranjero.
+    en: Sorry, I don't know either, I'm a foreigner.
+  - hanzi: 对不起啊，我也不是这里的人。
+    pinyin: Duìbuqǐ a, wǒ yě bú shì zhèlǐ de rén.
+    es: Lo siento, yo tampoco soy de aquí.
+    en: Sorry, I'm not from around here either.
+  words:
+  - e.qingwen
+  - w.xishoujian
+  - w.zai.at
+  - w.nali
+  - w.duibuqi
+  - w.wo
+  - w.bu
+  - w.zhidao
+  - w.ye
+  - w.shi
+  - w.waiguo
+  - w.ren
+  - w.a.particle
+  - w.zheli
+  - w.de
+  outside: []
+- id: sit.cortesia.boy-returns-phone
+  context:
+    es: 'En un parque, se te cae el móvil del bolsillo y un niño corre detrás de ti gritando:'
+    en: 'In a park, your phone slips out of your pocket and a boy runs after you shouting:'
+  speaker:
+    zh: 小朋友
+    es: niño
+    en: boy
+    voice: zh-CN-YunxiaNeural
+  line:
+    hanzi: 叔叔！你的手机！
+    pinyin: Shūshu! Nǐ de shǒujī!
+    es: ¡Señor! ¡Su móvil!
+    en: Mister! Your phone!
+  intention:
+    es: Le das las gracias y le dices que es un niño muy bueno.
+    en: You thank him and tell him he's a really good kid.
+  answers:
+  - hanzi: 谢谢，你真好！
+    pinyin: Xièxie, nǐ zhēn hǎo!
+    es: ¡Gracias, qué majo eres!
+    en: Thanks, you're so nice!
+  - hanzi: 谢谢你，小朋友！你真好！
+    pinyin: Xièxie nǐ, xiǎopéngyǒu! Nǐ zhēn hǎo!
+    es: ¡Gracias, chaval! ¡Qué majo eres!
+    en: Thank you, little one! You're so nice!
+  - hanzi: 哦！谢谢你啊，小朋友，你太好了！
+    pinyin: Ò! Xièxie nǐ a, xiǎopéngyǒu, nǐ tài hǎo le!
+    es: ¡Anda! Muchas gracias, chaval, ¡eres un sol!
+    en: Oh! Thanks so much, little one, you're a star!
+  words:
+  - w.shushu
+  - w.ni
+  - w.de
+  - w.shouji
+  - e.xiexie
+  - w.zhen
+  - w.hao
+  - w.xiaopengyou
+  - w.o.interj
+  - w.a.particle
+  - e.taihaole
+  outside: []
+- id: sit.cortesia.ticket-machine-help
+  context:
+    es: 'En el metro de Madrid, una turista china atascada con la máquina de billetes te dice:'
+    en: 'In the Madrid metro, a Chinese tourist stuck at the ticket machine says to you:'
+  speaker:
+    zh: 游客
+    es: turista
+    en: tourist
+    voice: zh-CN-XiaoxiaoNeural
+  line:
+    hanzi: 你好，可以帮我一下吗？
+    pinyin: Nǐ hǎo, kěyǐ bāng wǒ yíxià ma?
+    es: Hola, ¿me puedes echar una mano?
+    en: Hi, could you help me for a second?
+  intention:
+    es: 'Claro que sí: miras qué le pasa.'
+    en: 'Of course: you take a look at what''s wrong.'
+  answers:
+  - hanzi: 没问题！
+    pinyin: Méi wèntí!
+    es: ¡Sin problema!
+    en: No problem!
+  - hanzi: 可以，怎么了？
+    pinyin: Kěyǐ, zěnme le?
+    es: Claro, ¿qué pasa?
+    en: Sure, what's up?
+  - hanzi: 行啊，没问题！我看一下。
+    pinyin: Xíng a, méi wèntí! Wǒ kàn yíxià.
+    es: ¡Claro, sin problema! A ver.
+    en: Sure, no problem! Let me have a look.
+  words:
+  - e.nihao
+  - w.keyi
+  - w.bang
+  - w.wo
+  - w.yixia
+  - w.ma
+  - e.meiwenti
+  - e.zenmele
+  - w.xing.ok
+  - w.a.particle
+  - w.kan
+  outside: []

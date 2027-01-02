@@ -246,3 +246,173 @@ situations:
   - w.mafan
   - w.nin
   outside: []
+- id: sit.tiempo.back-tomorrow-noon
+  context:
+    es: 'Estás de viaje y, por teléfono, tu madre te pregunta:'
+    en: 'You are away and, on the phone, your mother asks you:'
+  speaker:
+    zh: 妈妈
+    es: madre
+    en: mother
+    voice: zh-CN-XiaoxiaoNeural
+  line:
+    hanzi: 你什么时候回来？
+    pinyin: Nǐ shénme shíhou huílai?
+    es: ¿Cuándo vuelves?
+    en: When are you coming back?
+  intention:
+    es: Esta noche no vuelves; llegas mañana a mediodía.
+    en: You are not back tonight; you arrive tomorrow at noon.
+  answers:
+  - hanzi: 明天中午。
+    pinyin: Míngtiān zhōngwǔ.
+    es: Mañana a mediodía.
+    en: Tomorrow at noon.
+  - hanzi: 今天不回来了，明天中午回来。
+    pinyin: Jīntiān bù huílai le, míngtiān zhōngwǔ huílai.
+    es: Hoy ya no vuelvo; vuelvo mañana a mediodía.
+    en: I'm not coming back today; I'll be back tomorrow at noon.
+  - hanzi: 今天晚上不回来了，明天中午到。
+    pinyin: Jīntiān wǎnshang bù huílai le, míngtiān zhōngwǔ dào.
+    es: Esta noche no vuelvo; llego mañana a mediodía.
+    en: Not coming back tonight; I'll get there tomorrow at noon.
+  words:
+  - w.ni
+  - e.shenmeshihou
+  - w.huilai
+  - w.mingtian
+  - w.zhongwu
+  - w.jintian
+  - w.bu
+  - w.le
+  - w.wanshang
+  - w.dao.reach
+  outside: []
+- id: sit.tiempo.clinic-slot
+  context:
+    es: 'Al teléfono, la recepcionista de la clínica te pregunta:'
+    en: 'On the phone, the clinic receptionist asks you:'
+  speaker:
+    zh: 前台
+    es: recepcionista
+    en: receptionist
+    voice: zh-CN-XiaoyiNeural
+  line:
+    hanzi: 您上午来还是下午来？
+    pinyin: Nín shàngwǔ lái háishi xiàwǔ lái?
+    es: ¿Viene por la mañana o por la tarde?
+    en: Will you come in the morning or the afternoon?
+  intention:
+    es: Por la tarde, porque por la mañana trabajas.
+    en: In the afternoon, because you work in the mornings.
+  answers:
+  - hanzi: 下午，上午我上班。
+    pinyin: Xiàwǔ, shàngwǔ wǒ shàngbān.
+    es: Por la tarde; por la mañana trabajo.
+    en: Afternoon; I work in the morning.
+  - hanzi: 我下午来，上午我要上班。
+    pinyin: Wǒ xiàwǔ lái, shàngwǔ wǒ yào shàngbān.
+    es: Voy por la tarde, por la mañana tengo que trabajar.
+    en: I'll come in the afternoon, I have to work in the morning.
+  - hanzi: 上午要上班，下午行吗？
+    pinyin: Shàngwǔ yào shàngbān, xiàwǔ xíng ma?
+    es: Por la mañana trabajo, ¿le va bien por la tarde?
+    en: I work in the morning, is the afternoon OK?
+  words:
+  - w.nin
+  - w.shangwu
+  - w.lai
+  - w.haishi
+  - w.xiawu
+  - w.wo
+  - w.shangban
+  - w.yao
+  - w.xing.ok
+  - w.ma
+  outside: []
+- id: sit.tiempo.arrived-last-year
+  context:
+    es: 'En una fiesta en Shanghái, un chico te pregunta:'
+    en: 'At a party in Shanghai, a young man asks you:'
+  speaker:
+    zh: 男生
+    es: chico
+    en: young man
+    voice: zh-CN-YunxiNeural
+  line:
+    hanzi: 你是今年来的吗？
+    pinyin: Nǐ shì jīnnián lái de ma?
+    es: ¿Llegaste este año?
+    en: Did you come here this year?
+  intention:
+    es: 'No: llegaste el año pasado, ya llevas un tiempo.'
+    en: 'No: you came last year, you have been here a while.'
+  answers:
+  - hanzi: 不是，去年。
+    pinyin: Bú shì, qùnián.
+    es: No, el año pasado.
+    en: No, last year.
+  - hanzi: 不是，我去年来的。
+    pinyin: Bú shì, wǒ qùnián lái de.
+    es: No, vine el año pasado.
+    en: No, I came last year.
+  - hanzi: 不是，去年就来了。
+    pinyin: Bú shì, qùnián jiù lái le.
+    es: Qué va, ya vine el año pasado.
+    en: No, I was already here last year.
+  words:
+  - w.ni
+  - w.shi
+  - w.jinnian
+  - w.lai
+  - w.de
+  - w.ma
+  - w.bu
+  - w.qunian
+  - w.wo
+  - w.jiu
+  - w.le
+  outside: []
+- id: sit.tiempo.friend-late-cinema
+  context:
+    es: 'En la puerta del cine, tu amigo llega corriendo y te dice:'
+    en: 'At the cinema door, your friend runs up and says:'
+  speaker:
+    zh: 朋友
+    es: amigo
+    en: friend
+    voice: zh-CN-YunjianNeural
+  line:
+    hanzi: 对不起，我来晚了！
+    pinyin: Duìbuqǐ, wǒ lái wǎn le!
+    es: ¡Perdona, llego tarde!
+    en: Sorry, I'm late!
+  intention:
+    es: No pasa nada, pero queréis entrar ya, que va a empezar.
+    en: No problem, but you want to go in now, it is about to start.
+  answers:
+  - hanzi: 没关系，走吧！
+    pinyin: Méi guānxi, zǒu ba!
+    es: No pasa nada, ¡vamos!
+    en: No problem, let's go!
+  - hanzi: 没关系，我们走吧，快到时间了。
+    pinyin: Méi guānxi, wǒmen zǒu ba, kuài dào shíjiān le.
+    es: No pasa nada, vamos, que ya casi es la hora.
+    en: No problem, let's go, it's almost time.
+  - hanzi: 没关系没关系，快走吧！
+    pinyin: Méi guānxi méi guānxi, kuài zǒu ba!
+    es: Tranquilo, tranquilo, ¡corre, vamos!
+    en: It's fine, it's fine, come on, quick!
+  words:
+  - w.duibuqi
+  - w.wo
+  - w.lai
+  - w.wan
+  - w.le
+  - e.meiguanxi
+  - e.zouba
+  - w.women
+  - w.kuai.fast
+  - w.dao.reach
+  - w.shijian
+  outside: []

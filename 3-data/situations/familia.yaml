@@ -290,3 +290,227 @@ situations:
   - w.xuexiao
   - w.jiao.teach
   outside: []
+- id: sit.familia.younger-looks-older
+  context:
+    es: 'En tu cafetería de siempre, la dueña te ve entrar con tu hermano y pregunta:'
+    en: 'At your usual café, the owner sees you come in with your brother and asks:'
+  speaker:
+    zh: 老板娘
+    es: dueña
+    en: café owner
+    voice: zh-CN-XiaochenNeural
+  line:
+    hanzi: 他是你哥哥还是弟弟？
+    pinyin: Tā shì nǐ gēge háishi dìdi?
+    es: ¿Es tu hermano mayor o el pequeño?
+    en: Is he your older or younger brother?
+  intention:
+    es: Es el pequeño, aunque todos creen que es el mayor.
+    en: He's the younger one, though everyone thinks he's the older.
+  answers:
+  - hanzi: 弟弟！
+    pinyin: Dìdi!
+    es: ¡El pequeño!
+    en: Younger!
+  - hanzi: 他是我弟弟，不是哥哥。
+    pinyin: Tā shì wǒ dìdi, bú shì gēge.
+    es: Es mi hermano pequeño, no el mayor.
+    en: He's my younger brother, not my older one.
+  - hanzi: 弟弟！大家都觉得他是哥哥。
+    pinyin: Dìdi! Dàjiā dōu juéde tā shì gēge.
+    es: ¡El pequeño! Todo el mundo cree que es el mayor.
+    en: Younger! Everyone thinks he's the older one.
+  words:
+  - w.ta.he
+  - w.shi
+  - w.ni
+  - w.gege
+  - w.haishi
+  - w.didi
+  - w.wo
+  - w.bu
+  - w.dajia
+  - w.dou
+  - w.juede
+  outside: []
+- id: sit.familia.mum-dinner-tonight
+  context:
+    es: 'A media tarde, tu madre te llama y pregunta:'
+    en: 'Mid-afternoon, your mum calls and asks:'
+  speaker:
+    zh: 妈妈
+    es: madre
+    en: mum
+    voice: zh-CN-XiaoqiuNeural
+  line:
+    hanzi: 今天回来吃饭吗？
+    pinyin: Jīntiān huílai chīfàn ma?
+    es: ¿Vienes hoy a comer?
+    en: Are you coming home to eat today?
+  intention:
+    es: Hoy no, comes con amigos; mañana sí vas.
+    en: Not today, you're eating with friends; tomorrow you will.
+  answers:
+  - hanzi: 今天不回来了。
+    pinyin: Jīntiān bù huílai le.
+    es: Hoy no voy.
+    en: Not today.
+  - hanzi: 妈，今天不回来了，我跟朋友吃。
+    pinyin: Mā, jīntiān bù huílai le, wǒ gēn péngyou chī.
+    es: Mamá, hoy no voy, como con amigos.
+    en: Mum, not today, I'm eating with friends.
+  - hanzi: 不回来了妈，跟朋友吃，明天回来！
+    pinyin: Bù huílai le mā, gēn péngyou chī, míngtiān huílai!
+    es: Hoy no, mamá, como con amigos. ¡Mañana voy!
+    en: Not today, Mum, eating with friends. I'll come tomorrow!
+  words:
+  - w.jintian
+  - w.huilai
+  - w.chifan
+  - w.ma
+  - w.bu
+  - w.le
+  - w.ma.mom
+  - w.wo
+  - w.gen
+  - w.pengyou
+  - w.chi
+  - w.mingtian
+  outside: []
+- id: sit.familia.daughter-like-mum
+  context:
+    es: 'En el ascensor, una vecina mira a tu hija y te dice:'
+    en: 'In the lift, a neighbour looks at your daughter and says to you:'
+  speaker:
+    zh: 邻居
+    es: vecina
+    en: neighbour
+    voice: zh-CN-XiaoxiaoNeural
+  line:
+    hanzi: 你女儿真可爱！
+    pinyin: Nǐ nǚ'ér zhēn kě'ài!
+    es: ¡Qué mona es tu hija!
+    en: Your daughter is so cute!
+  intention:
+    es: Das las gracias y dices que ha salido a su madre, no a ti.
+    en: You thank her and say she takes after her mother, not you.
+  answers:
+  - hanzi: 谢谢！像她妈妈。
+    pinyin: Xièxie! Xiàng tā māma.
+    es: ¡Gracias! Ha salido a su madre.
+    en: Thanks! She takes after her mum.
+  - hanzi: 谢谢，她很像她妈妈。
+    pinyin: Xièxie, tā hěn xiàng tā māma.
+    es: Gracias, se parece mucho a su madre.
+    en: Thanks, she looks a lot like her mum.
+  - hanzi: 谢谢！像她妈妈，不像我。
+    pinyin: Xièxie! Xiàng tā māma, bú xiàng wǒ.
+    es: ¡Gracias! Ha salido a su madre, no a mí.
+    en: Thanks! She gets it from her mum, not me.
+  words:
+  - w.ni
+  - w.nver
+  - w.zhen
+  - w.keai
+  - e.xiexie
+  - w.xiang.context
+  - w.ta.she
+  - w.mama
+  - w.hen
+  - w.bu
+  - w.wo
+  outside: []
+- id: sit.familia.parents-never-been
+  context:
+    es: 'Por videollamada, tu amiga de Cantón te pregunta:'
+    en: 'On a video call, your friend from Guangzhou asks you:'
+  speaker:
+    zh: 朋友
+    es: amiga
+    en: friend
+    voice: zh-CN-XiaoyiNeural
+  line:
+    hanzi: 你爸妈喜欢中国吗？
+    pinyin: Nǐ bàmā xǐhuan Zhōngguó ma?
+    es: ¿A tus padres les gusta China?
+    en: Do your parents like China?
+  intention:
+    es: Nunca han ido, pero les encantan los jiaozi.
+    en: They've never been, but they love jiaozi.
+  answers:
+  - hanzi: 没去过，但是喜欢饺子！
+    pinyin: Méi qùguo, dànshì xǐhuan jiǎozi!
+    es: No han ido, ¡pero les gustan los jiaozi!
+    en: Never been, but they like jiaozi!
+  - hanzi: 他们没去过，但是很喜欢吃饺子。
+    pinyin: Tāmen méi qùguo, dànshì hěn xǐhuan chī jiǎozi.
+    es: No han ido nunca, pero les encanta comer jiaozi.
+    en: They've never been, but they love eating jiaozi.
+  - hanzi: 他们还没去过，可是都很喜欢吃饺子。
+    pinyin: Tāmen hái méi qùguo, kěshì dōu hěn xǐhuan chī jiǎozi.
+    es: Aún no han ido, pero a los dos les encanta comer jiaozi.
+    en: They haven't been yet, but they both love eating jiaozi.
+  words:
+  - w.ni
+  - w.bama
+  - w.xihuan
+  - w.zhongguo
+  - w.ma
+  - w.mei
+  - w.qu
+  - w.guo.exp
+  - w.danshi
+  - w.jiaozi
+  - w.tamen
+  - w.hen
+  - w.chi
+  - w.hai.still
+  - w.keshi
+  - w.dou
+  outside: []
+- id: sit.familia.son-studies-medicine
+  context:
+    es: 'En el mercado, una señora que conoce a tu familia desde hace años te pregunta:'
+    en: 'At the market, a lady who has known your family for years asks you:'
+  speaker:
+    zh: 阿姨
+    es: señora
+    en: older lady
+    voice: zh-CN-XiaoqiuNeural
+  line:
+    hanzi: 你儿子上班了吗？
+    pinyin: Nǐ érzi shàngbān le ma?
+    es: ¿Tu hijo ya trabaja?
+    en: Is your son working yet?
+  intention:
+    es: Todavía no; estudia medicina y le quedan muchos años.
+    en: Not yet; he's studying medicine and has many years to go.
+  answers:
+  - hanzi: 还没，他学医呢。
+    pinyin: Hái méi, tā xué yī ne.
+    es: Todavía no, estudia medicina.
+    en: Not yet, he's studying medicine.
+  - hanzi: 还没上班，他学医呢。
+    pinyin: Hái méi shàngbān, tā xué yī ne.
+    es: Aún no trabaja, está estudiando medicina.
+    en: He's not working yet, he's studying medicine.
+  - hanzi: 还没呢！他学医，还要学习很多年。
+    pinyin: Hái méi ne! Tā xué yī, hái yào xuéxí hěn duō nián.
+    es: ¡Qué va! Estudia medicina, le quedan muchos años.
+    en: Not yet! He's doing medicine, still years of study ahead.
+  words:
+  - w.ni
+  - w.erzi
+  - w.shangban
+  - w.le
+  - w.ma
+  - w.hai.still
+  - w.mei
+  - w.ta.he
+  - e.xueyi
+  - w.ne
+  - w.yao
+  - w.xuexi
+  - w.hen
+  outside:
+  - 多年

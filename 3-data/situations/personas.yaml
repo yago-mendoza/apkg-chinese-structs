@@ -140,3 +140,299 @@ situations:
   - w.huilai
   outside:
   - 有人
+- id: sit.personas.gym-stranger
+  context:
+    es: 'En el gimnasio, un chico te saluda desde lejos y el entrenador te pregunta:'
+    en: 'At the gym, a guy waves at you from afar and the trainer asks you:'
+  speaker:
+    zh: 教练
+    es: entrenador
+    en: trainer
+    voice: zh-CN-YunjianNeural
+  line:
+    hanzi: 他是你朋友吗？
+    pinyin: Tā shì nǐ péngyou ma?
+    es: ¿Es amigo tuyo?
+    en: Is he your friend?
+  intention:
+    es: No; ni siquiera sabes quién es.
+    en: No; you don't even know who he is.
+  answers:
+  - hanzi: 不是。
+    pinyin: Bú shì.
+    es: No.
+    en: No.
+  - hanzi: 不是，我不认识他。
+    pinyin: Bú shì, wǒ bú rènshi tā.
+    es: No, no lo conozco.
+    en: No, I don't know him.
+  - hanzi: 不是啊，我都不认识他。
+    pinyin: Bú shì a, wǒ dōu bú rènshi tā.
+    es: Qué va, si ni lo conozco.
+    en: No way, I don't even know him.
+  words:
+  - w.ta.he
+  - w.shi
+  - w.ni
+  - w.pengyou
+  - w.ma
+  - w.bu
+  - w.wo
+  - w.renshi
+  - w.a.particle
+  - w.dou
+  outside: []
+- id: sit.personas.friends-son-asks
+  context:
+    es: 'En el parque, el hijo pequeño de una amiga se te queda mirando y dice:'
+    en: 'In the park, a friend''s little boy stares at you and says:'
+  speaker:
+    zh: 小男孩
+    es: niño
+    en: little boy
+    voice: zh-CN-YunxiaNeural
+  line:
+    hanzi: 你是谁啊？
+    pinyin: Nǐ shì shéi a?
+    es: ¿Tú quién eres?
+    en: Who are you?
+  intention:
+    es: Eres amigo de su madre.
+    en: You're his mum's friend.
+  answers:
+  - hanzi: 你妈妈的朋友。
+    pinyin: Nǐ māma de péngyou.
+    es: Un amigo de tu mamá.
+    en: Your mum's friend.
+  - hanzi: 小朋友，我是你妈妈的好朋友。
+    pinyin: Xiǎopéngyǒu, wǒ shì nǐ māma de hǎo péngyou.
+    es: Pequeño, soy un buen amigo de tu mamá.
+    en: Little one, I'm a good friend of your mum's.
+  - hanzi: 我啊？我是你妈妈的朋友呀。
+    pinyin: Wǒ a? Wǒ shì nǐ māma de péngyou ya.
+    es: ¿Yo? Soy amigo de tu mamá.
+    en: Me? I'm your mum's friend.
+  words:
+  - w.ni
+  - w.shi
+  - w.shei
+  - w.a.particle
+  - w.mama
+  - w.de
+  - w.pengyou
+  - w.xiaopengyou
+  - w.wo
+  - e.haopengyou
+  - w.ya.context
+  outside: []
+- id: sit.personas.know-only-her
+  context:
+    es: 'En una boda, tu amiga señala a una pareja que acaba de llegar y te pregunta:'
+    en: 'At a wedding, your friend points at a couple who just arrived and asks you:'
+  speaker:
+    zh: 朋友
+    es: amiga
+    en: friend
+    voice: zh-CN-XiaoxiaoNeural
+  line:
+    hanzi: 你认识他们吗？
+    pinyin: Nǐ rènshi tāmen ma?
+    es: ¿Los conoces?
+    en: Do you know them?
+  intention:
+    es: A ella sí, a él no.
+    en: You know her, but not him.
+  answers:
+  - hanzi: 我认识她。
+    pinyin: Wǒ rènshi tā.
+    es: A ella la conozco.
+    en: I know her.
+  - hanzi: 我认识她，不认识他。
+    pinyin: Wǒ rènshi tā, bú rènshi tā.
+    es: La conozco a ella, a él no.
+    en: I know her, not him.
+  - hanzi: 她我认识，他我不认识。
+    pinyin: Tā wǒ rènshi, tā wǒ bú rènshi.
+    es: A ella sí la conozco; a él, no.
+    en: Her I know; him, no.
+  words:
+  - w.ni
+  - w.renshi
+  - w.tamen
+  - w.ma
+  - w.wo
+  - w.ta.she
+  - w.bu
+  - w.ta.he
+  outside: []
+- id: sit.personas.young-doctor
+  context:
+    es: 'Un amigo sabe que has cambiado de médico y, tomando algo, te pregunta:'
+    en: 'A friend knows you changed doctors and, over a drink, asks you:'
+  speaker:
+    zh: 朋友
+    es: amigo
+    en: friend
+    voice: zh-CN-YunxiNeural
+  line:
+    hanzi: 你的医生怎么样？
+    pinyin: Nǐ de yīshēng zěnmeyàng?
+    es: ¿Qué tal tu médica?
+    en: How's your doctor?
+  intention:
+    es: Es muy joven, pero muy seria y cuidadosa.
+    en: She's very young, but very serious and thorough.
+  answers:
+  - hanzi: 年轻，但是很认真。
+    pinyin: Niánqīng, dànshì hěn rènzhēn.
+    es: Joven, pero muy seria.
+    en: Young, but very conscientious.
+  - hanzi: 她很年轻，但是很认真。
+    pinyin: Tā hěn niánqīng, dànshì hěn rènzhēn.
+    es: Es muy joven, pero muy seria.
+    en: She's very young, but very conscientious.
+  - hanzi: 人年轻，可是特别认真。
+    pinyin: Rén niánqīng, kěshì tèbié rènzhēn.
+    es: Es joven, pero seria como pocas.
+    en: She's young, but really conscientious.
+  words:
+  - w.ni
+  - w.de
+  - w.yisheng
+  - w.zenmeyang
+  - w.nianqing
+  - w.danshi
+  - w.hen
+  - w.renzhen
+  - w.ta.she
+  - w.ren
+  - w.keshi
+  - w.tebie
+  outside: []
+- id: sit.personas.photo-on-phone
+  context:
+    es: 'En la oficina, una compañera ve una foto en tu móvil y dice:'
+    en: 'At the office, a colleague sees a photo on your phone and says:'
+  speaker:
+    zh: 同事
+    es: compañera
+    en: colleague
+    voice: zh-CN-XiaochenNeural
+  line:
+    hanzi: 她是谁？好漂亮！
+    pinyin: Tā shì shéi? Hǎo piàoliang!
+    es: ¿Quién es? ¡Qué guapa!
+    en: Who's she? So pretty!
+  intention:
+    es: Es tu mejor amiga, y es china.
+    en: She's your best friend, and she's Chinese.
+  answers:
+  - hanzi: 我的好朋友！
+    pinyin: Wǒ de hǎo péngyou!
+    es: ¡Mi mejor amiga!
+    en: My best friend!
+  - hanzi: 她是我的好朋友，是中国人。
+    pinyin: Tā shì wǒ de hǎo péngyou, shì Zhōngguó rén.
+    es: Es mi mejor amiga, es china.
+    en: She's my best friend, she's Chinese.
+  - hanzi: 我好朋友，中国人，漂亮吧？
+    pinyin: Wǒ hǎo péngyou, Zhōngguó rén, piàoliang ba?
+    es: Mi mejor amiga, china. Guapa, ¿eh?
+    en: My best friend, Chinese. Pretty, right?
+  words:
+  - w.ta.she
+  - w.shi
+  - w.shei
+  - w.hao
+  - w.piaoliang
+  - w.wo
+  - w.de
+  - e.haopengyou
+  - w.zhongguo
+  - w.ren
+  - w.ba.particle
+  outside: []
+- id: sit.personas.table-for-one
+  context:
+    es: 'Entras en un restaurante de Chengdu y la camarera te recibe:'
+    en: 'You walk into a restaurant in Chengdu and the waitress greets you:'
+  speaker:
+    zh: 服务员
+    es: camarera
+    en: waitress
+    voice: zh-CN-XiaoyiNeural
+  line:
+    hanzi: 您好！一个人吗？
+    pinyin: Nín hǎo! Yí ge rén ma?
+    es: ¡Hola! ¿Viene usted solo?
+    en: Hello! Just yourself?
+  intention:
+    es: No; tus amigos están fuera y ahora entran.
+    en: No; your friends are outside and coming in.
+  answers:
+  - hanzi: 不是，跟朋友。
+    pinyin: Bú shì, gēn péngyou.
+    es: No, con amigos.
+    en: No, with friends.
+  - hanzi: 不是，我跟朋友一起。
+    pinyin: Bú shì, wǒ gēn péngyou yìqǐ.
+    es: No, vengo con unos amigos.
+    en: No, I'm with some friends.
+  - hanzi: 不是，我朋友在外面呢。
+    pinyin: Bú shì, wǒ péngyou zài wàimiàn ne.
+    es: No, mis amigos están ahí fuera.
+    en: No, my friends are just outside.
+  words:
+  - e.ninhao
+  - e.yigeren
+  - w.ma
+  - w.bu
+  - w.shi
+  - w.gen
+  - w.pengyou
+  - w.wo
+  - w.yiqi
+  - w.zai.at
+  - w.waimian
+  - w.ne
+  outside: []
+- id: sit.personas.not-a-teacher
+  context:
+    es: 'En el pasillo de la escuela de idiomas, un chico chino te saluda muy formal:'
+    en: 'In the language school corridor, a Chinese guy greets you very formally:'
+  speaker:
+    zh: 学生
+    es: chico
+    en: young man
+    voice: zh-CN-YunxiNeural
+  line:
+    hanzi: 老师好！
+    pinyin: Lǎoshī hǎo!
+    es: ¡Hola, profe!
+    en: Hello, teacher!
+  intention:
+    es: No eres profesor; también eres alumno.
+    en: You're not a teacher; you're a student too.
+  answers:
+  - hanzi: 我不是老师！
+    pinyin: Wǒ bú shì lǎoshī!
+    es: ¡No soy profesor!
+    en: I'm not a teacher!
+  - hanzi: 我不是老师，我也是学生。
+    pinyin: Wǒ bú shì lǎoshī, wǒ yě shì xuéshēng.
+    es: No soy profesor, yo también soy alumno.
+    en: I'm not a teacher, I'm a student too.
+  - hanzi: 我不是老师啦，我也是学生。
+    pinyin: Wǒ bú shì lǎoshī la, wǒ yě shì xuéshēng.
+    es: Que no soy profesor, hombre, yo también soy alumno.
+    en: Oh, I'm not a teacher, I'm a student too.
+  words:
+  - e.laoshihao
+  - w.wo
+  - w.bu
+  - w.shi
+  - w.laoshi
+  - w.ye
+  - w.xuesheng
+  - w.la.context
+  outside: []

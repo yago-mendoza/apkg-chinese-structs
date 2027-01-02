@@ -240,3 +240,236 @@ situations:
   - w.ya.context
   outside:
   - 小时候
+- id: sit.describir.daughter-medicine
+  context:
+    es: 'En el rellano, tu vecina mayor te cuenta muy orgullosa:'
+    en: 'On the landing, your elderly neighbour tells you proudly:'
+  speaker:
+    zh: 邻居
+    es: vecina
+    en: neighbour
+    voice: zh-CN-XiaoqiuNeural
+  line:
+    hanzi: 我女儿今年学医了！
+    pinyin: Wǒ nǚ'ér jīnnián xué yī le!
+    es: ¡Mi hija ha empezado Medicina este año!
+    en: My daughter started studying medicine this year!
+  intention:
+    es: 'La felicitas: qué lista es su hija.'
+    en: 'You congratulate her: her daughter is so clever.'
+  answers:
+  - hanzi: 恭喜！她真聪明。
+    pinyin: Gōngxǐ! Tā zhēn cōngming.
+    es: ¡Enhorabuena! Qué lista es.
+    en: Congratulations! She's really clever.
+  - hanzi: 恭喜恭喜，你女儿真聪明！
+    pinyin: Gōngxǐ gōngxǐ, nǐ nǚ'ér zhēn cōngming!
+    es: ¡Enhorabuena! Tu hija es muy lista.
+    en: Congratulations, your daughter is really clever!
+  - hanzi: 学医？她也太厉害了！
+    pinyin: Xué yī? Tā yě tài lìhai le!
+    es: ¿Medicina? ¡Es un fenómeno!
+    en: Medicine? She's amazing!
+  words:
+  - w.wo
+  - w.nver
+  - w.jinnian
+  - e.xueyi
+  - w.le
+  - e.gongxi
+  - w.ta.she
+  - w.zhen
+  - w.congming
+  - w.ni
+  - w.ye
+  - w.tai
+  - w.lihai
+  outside: []
+- id: sit.describir.teacher-too-serious
+  context:
+    es: 'Tomando algo en Madrid, un amigo te pregunta por tus clases:'
+    en: 'Over a drink in Madrid, a friend asks about your classes:'
+  speaker:
+    zh: 朋友
+    es: amigo
+    en: friend
+    voice: zh-CN-YunxiNeural
+  line:
+    hanzi: 你的中文老师怎么样？
+    pinyin: Nǐ de Zhōngwén lǎoshī zěnmeyàng?
+    es: ¿Qué tal tu profesora de chino?
+    en: What's your Chinese teacher like?
+  intention:
+    es: Te gusta, es muy maja, pero se lo toma todo demasiado en serio.
+    en: You like her, she is very nice, but she takes everything too seriously.
+  answers:
+  - hanzi: 很好，太认真了。
+    pinyin: Hěn hǎo, tài rènzhēn le.
+    es: Muy bien; demasiado seria.
+    en: Great; too serious.
+  - hanzi: 她人很好，但是太认真了。
+    pinyin: Tā rén hěn hǎo, dànshì tài rènzhēn le.
+    es: Es muy maja, pero demasiado seria.
+    en: She's very nice, but too serious.
+  - hanzi: 人很好啊，可是也太认真了！
+    pinyin: Rén hěn hǎo a, kěshì yě tài rènzhēn le!
+    es: Es majísima, ¡pero se lo toma todo tan en serio!
+    en: She's really nice, but way too serious!
+  words:
+  - w.ni
+  - w.de
+  - w.zhongwen
+  - w.laoshi
+  - w.zenmeyang
+  - w.hen
+  - w.hao
+  - w.tai
+  - w.renzhen
+  - w.le
+  - w.ta.she
+  - w.ren
+  - w.danshi
+  - w.a.particle
+  - w.keshi
+  - w.ye
+  outside: []
+- id: sit.describir.baby-video
+  context:
+    es: 'En la oficina, una compañera te enseña el móvil y te dice:'
+    en: 'At the office, a colleague shows you her phone and says:'
+  speaker:
+    zh: 同事
+    es: compañera
+    en: colleague
+    voice: zh-CN-XiaochenNeural
+  line:
+    hanzi: 你看，我儿子的视频！
+    pinyin: Nǐ kàn, wǒ érzi de shìpín!
+    es: ¡Mira, un vídeo de mi hijo!
+    en: Look, a video of my son!
+  intention:
+    es: Te parece monísimo y quieres saber cuántos años tiene.
+    en: You find him adorable and want to know how old he is.
+  answers:
+  - hanzi: 真可爱！多大了？
+    pinyin: Zhēn kě'ài! Duō dà le?
+    es: ¡Qué mono! ¿Cuántos años tiene?
+    en: So cute! How old is he?
+  - hanzi: 他真可爱！今年多大了？
+    pinyin: Tā zhēn kě'ài! Jīnnián duō dà le?
+    es: ¡Qué mono es! ¿Cuántos años tiene ya?
+    en: He's so cute! How old is he now?
+  - hanzi: 也太可爱了！他多大了？
+    pinyin: Yě tài kě'ài le! Tā duō dà le?
+    es: ¡Es para comérselo! ¿Cuántos años tiene?
+    en: He's way too cute! How old is he?
+  words:
+  - w.ni
+  - w.kan
+  - w.wo
+  - w.erzi
+  - w.de
+  - w.shipin
+  - w.zhen
+  - w.keai
+  - w.duoda
+  - w.le
+  - w.ta.he
+  - w.jinnian
+  - w.ye
+  - w.tai
+  outside: []
+- id: sit.describir.blind-date
+  context:
+    es: 'Al salir de cenar, tu amiga te pregunta por la chica que te ha presentado:'
+    en: 'Leaving dinner, your friend asks about the girl she introduced you to:'
+  speaker:
+    zh: 朋友
+    es: amiga
+    en: friend
+    voice: zh-CN-XiaoyiNeural
+  line:
+    hanzi: 你觉得她怎么样？
+    pinyin: Nǐ juéde tā zěnmeyàng?
+    es: ¿Qué te ha parecido?
+    en: What did you think of her?
+  intention:
+    es: Es lista y maja, pero no te gusta para salir con ella.
+    en: She is smart and nice, but you are not into her.
+  answers:
+  - hanzi: 她很好，但是我不喜欢。
+    pinyin: Tā hěn hǎo, dànshì wǒ bù xǐhuan.
+    es: Es maja, pero no me gusta.
+    en: She's nice, but I'm not into her.
+  - hanzi: 她很聪明，人也很好，可是我不是很喜欢。
+    pinyin: Tā hěn cōngming, rén yě hěn hǎo, kěshì wǒ bú shì hěn xǐhuan.
+    es: Es lista y muy maja, pero no me acaba de gustar.
+    en: She's smart and very nice, but I'm not really into her.
+  - hanzi: 人是很好，也很聪明，可是……我真的不喜欢。
+    pinyin: Rén shì hěn hǎo, yě hěn cōngming, kěshì… wǒ zhēnde bù xǐhuan.
+    es: Maja sí es, y lista también, pero… de verdad que no me gusta.
+    en: She's nice, sure, and smart too, but… I'm really not into her.
+  words:
+  - w.ni
+  - w.juede
+  - w.ta.she
+  - w.zenmeyang
+  - w.hen
+  - w.hao
+  - w.danshi
+  - w.wo
+  - w.bu
+  - w.xihuan
+  - w.congming
+  - w.ren
+  - w.ye
+  - w.keshi
+  - w.shi
+  - w.zhende
+  outside: []
+- id: sit.describir.eye-test
+  context:
+    es: 'En la revisión médica de la empresa, el médico te pregunta:'
+    en: 'At the company check-up, the doctor asks you:'
+  speaker:
+    zh: 医生
+    es: médico
+    en: doctor
+    voice: zh-CN-YunjianNeural
+  line:
+    hanzi: 你的视力怎么样？
+    pinyin: Nǐ de shìlì zěnmeyàng?
+    es: ¿Qué tal la vista?
+    en: How's your eyesight?
+  intention:
+    es: 'No muy bien: no ves las cosas con claridad.'
+    en: 'Not great: you do not see things clearly.'
+  answers:
+  - hanzi: 不是很好。
+    pinyin: Bú shì hěn hǎo.
+    es: No muy bien.
+    en: Not great.
+  - hanzi: 不是很好，我看不清楚。
+    pinyin: Bú shì hěn hǎo, wǒ kàn bu qīngchu.
+    es: No muy bien, no veo claro.
+    en: Not great, I can't see clearly.
+  - hanzi: 很一般，看东西都不是很清楚。
+    pinyin: Hěn yìbān, kàn dōngxi dōu bú shì hěn qīngchu.
+    es: Regular; lo veo todo un poco borroso.
+    en: So-so; everything looks a bit blurry.
+  words:
+  - w.ni
+  - w.de
+  - w.shili
+  - w.zenmeyang
+  - w.bu
+  - w.shi
+  - w.hen
+  - w.hao
+  - w.wo
+  - w.kan
+  - w.qingchu
+  - w.yiban.ordinary
+  - w.dongxi
+  - w.dou
+  outside: []

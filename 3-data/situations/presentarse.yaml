@@ -286,3 +286,354 @@ situations:
   - w.yuan.far
   - w.ne
   outside: []
+- id: sit.presentarse.not-american
+  context:
+    es: 'En el metro de Pekín, un señor mayor te mira con curiosidad y pregunta:'
+    en: 'On the Beijing metro, an older man looks at you curiously and asks:'
+  speaker:
+    zh: 老先生
+    es: señor mayor
+    en: older man
+    voice: zh-CN-YunzeNeural
+  line:
+    hanzi: 你是美国人吗？
+    pinyin: Nǐ shì Měiguó rén ma?
+    es: ¿Eres estadounidense?
+    en: Are you American?
+  intention:
+    es: No lo eres; eres de España.
+    en: You are not; you are from Spain.
+  answers:
+  - hanzi: 不是，西班牙人。
+    pinyin: Bú shì, Xībānyá rén.
+    es: No, español.
+    en: No, Spanish.
+  - hanzi: 不是，我是西班牙人。
+    pinyin: Bú shì, wǒ shì Xībānyá rén.
+    es: No, soy español.
+    en: No, I'm Spanish.
+  - hanzi: 不是，不是，我来自西班牙。
+    pinyin: Bú shì, bú shì, wǒ láizì Xībānyá.
+    es: No, no, vengo de España.
+    en: No, no, I'm from Spain.
+  words:
+  - w.ni
+  - w.shi
+  - w.meiguo
+  - w.ren
+  - w.ma
+  - w.bu
+  - w.xibanya
+  - w.wo
+  - w.laizi
+  outside: []
+- id: sit.presentarse.chinese-name
+  context:
+    es: 'Primer día de clase de chino; la profesora pasa lista y te pregunta:'
+    en: 'First day of Chinese class; the teacher takes the register and asks you:'
+  speaker:
+    zh: 老师
+    es: profesora
+    en: teacher
+    voice: zh-CN-XiaoxiaoNeural
+  line:
+    hanzi: 你的中文名字叫什么？
+    pinyin: Nǐ de Zhōngwén míngzi jiào shénme?
+    es: ¿Cómo es tu nombre chino?
+    en: What's your Chinese name?
+  intention:
+    es: Aún no tienes, y le pides que te ayude a pensar uno.
+    en: You don't have one yet, and you ask her to help you think of one.
+  answers:
+  - hanzi: 还没有！
+    pinyin: Hái méiyǒu!
+    es: ¡Todavía no tengo!
+    en: I don't have one yet!
+  - hanzi: 我还没有中文名字，老师帮帮我？
+    pinyin: Wǒ hái méiyǒu Zhōngwén míngzi, lǎoshī bāngbang wǒ?
+    es: Todavía no tengo nombre chino, ¿me ayuda, profe?
+    en: I don't have a Chinese name yet, can you help me, teacher?
+  - hanzi: 还没有呢，老师帮我想想？
+    pinyin: Hái méiyǒu ne, lǎoshī bāng wǒ xiǎngxiang?
+    es: Todavía no, ¿me ayuda a pensar uno, profe?
+    en: Not yet, could you help me think of one, teacher?
+  words:
+  - w.ni
+  - w.de
+  - w.zhongwen
+  - w.mingzi
+  - w.jiao
+  - w.shenme
+  - w.hai.still
+  - w.meiyou
+  - w.wo
+  - w.laoshi
+  - w.bang
+  - w.ne
+  - w.xiang
+  outside: []
+- id: sit.presentarse.why-chinese
+  context:
+    es: 'En la comida de empresa, un compañero chino te oye hablar chino y pregunta:'
+    en: 'At a work lunch, a Chinese colleague hears you speak Chinese and asks:'
+  speaker:
+    zh: 同事
+    es: compañero
+    en: colleague
+    voice: zh-CN-YunjianNeural
+  line:
+    hanzi: 你为什么学习中文啊？
+    pinyin: Nǐ wèishénme xuéxí Zhōngwén a?
+    es: ¿Y por qué estudias chino?
+    en: So why are you learning Chinese?
+  intention:
+    es: Te gusta China y tienes muchos amigos chinos.
+    en: You like China and you have lots of Chinese friends.
+  answers:
+  - hanzi: 我喜欢中国！
+    pinyin: Wǒ xǐhuan Zhōngguó!
+    es: ¡Me gusta China!
+    en: I like China!
+  - hanzi: 我很喜欢中国，中国朋友也很多。
+    pinyin: Wǒ hěn xǐhuan Zhōngguó, Zhōngguó péngyou yě hěn duō.
+    es: Me gusta mucho China, y también tengo muchos amigos chinos.
+    en: I really like China, and I have lots of Chinese friends too.
+  - hanzi: 喜欢中国啊，我中国朋友也多。
+    pinyin: Xǐhuan Zhōngguó a, wǒ Zhōngguó péngyou yě duō.
+    es: Porque me gusta China, y tengo muchos amigos chinos.
+    en: Because I like China, and I've got plenty of Chinese friends.
+  words:
+  - w.ni
+  - w.weishenme
+  - w.xuexi
+  - w.zhongwen
+  - w.a.particle
+  - w.wo
+  - w.xihuan
+  - w.zhongguo
+  - w.hen
+  - w.pengyou
+  - w.ye
+  - w.duo
+  outside: []
+- id: sit.presentarse.exchange-student-too
+  context:
+    es: 'En el comedor de una universidad de Shanghái, una estudiante se sienta a tu lado y pregunta:'
+    en: 'In a Shanghai university canteen, a student sits next to you and asks:'
+  speaker:
+    zh: 学生
+    es: estudiante
+    en: student
+    voice: zh-CN-XiaoyiNeural
+  line:
+    hanzi: 你也是留学生吗？
+    pinyin: Nǐ yě shì liúxuéshēng ma?
+    es: ¿Tú también eres estudiante extranjero?
+    en: Are you an exchange student too?
+  intention:
+    es: Sí; eres de España y has venido a estudiar chino.
+    en: Yes; you are from Spain and came to study Chinese.
+  answers:
+  - hanzi: 是的，我是西班牙人。
+    pinyin: Shì de, wǒ shì Xībānyá rén.
+    es: Sí, soy español.
+    en: Yes, I'm Spanish.
+  - hanzi: 对，我来自西班牙，来学习中文。
+    pinyin: Duì, wǒ láizì Xībānyá, lái xuéxí Zhōngwén.
+    es: Sí, vengo de España, a estudiar chino.
+    en: Yes, I'm from Spain, here to study Chinese.
+  - hanzi: 对对，我是西班牙来的，来学习中文。
+    pinyin: Duì duì, wǒ shì Xībānyá lái de, lái xuéxí Zhōngwén.
+    es: Sí, soy de España, he venido a estudiar chino.
+    en: Yeah, I came from Spain to study Chinese.
+  words:
+  - w.ni
+  - w.ye
+  - w.shi
+  - w.liuxuesheng
+  - w.ma
+  - e.shide
+  - w.wo
+  - w.xibanya
+  - w.ren
+  - w.dui
+  - w.laizi
+  - w.lai
+  - w.xuexi
+  - w.zhongwen
+  - w.de
+  outside: []
+- id: sit.presentarse.modest-chinese
+  context:
+    es: 'En una tienda de barrio en Madrid, la dueña china te oye pedir en chino y exclama:'
+    en: 'In a corner shop in Madrid, the Chinese owner hears you order in Chinese and exclaims:'
+  speaker:
+    zh: 老板娘
+    es: dueña
+    en: shop owner
+    voice: zh-CN-XiaochenNeural
+  line:
+    hanzi: 你会中文啊！真厉害！
+    pinyin: Nǐ huì Zhōngwén a! Zhēn lìhai!
+    es: ¡Sabes chino! ¡Qué nivel!
+    en: You speak Chinese! Impressive!
+  intention:
+    es: Le quitas importancia; sabes un poco y sigues aprendiendo.
+    en: You play it down; you know a little and are still learning.
+  answers:
+  - hanzi: 哪里哪里！
+    pinyin: Nǎlǐ nǎlǐ!
+    es: ¡Qué va!
+    en: Oh, not at all!
+  - hanzi: 我会一点，还在学习。
+    pinyin: Wǒ huì yìdiǎn, hái zài xuéxí.
+    es: Sé un poco, todavía estoy aprendiendo.
+    en: I know a little, I'm still learning.
+  - hanzi: 哪里哪里，还在学习呢。
+    pinyin: Nǎlǐ nǎlǐ, hái zài xuéxí ne.
+    es: Qué va, todavía estoy aprendiendo.
+    en: Not at all, I'm still learning.
+  words:
+  - w.ni
+  - w.hui.can
+  - w.zhongwen
+  - w.a.particle
+  - w.zhen
+  - w.lihai
+  - w.nali
+  - w.wo
+  - w.yidian
+  - w.hai.still
+  - w.zai.at
+  - w.xuexi
+  - w.ne
+  outside: []
+- id: sit.presentarse.brothers-friend
+  context:
+    es: 'En la cena de cumpleaños de tu hermano, una chica se te acerca sonriendo y dice:'
+    en: 'At your brother''s birthday dinner, a young woman comes up smiling and says:'
+  speaker:
+    zh: 女生
+    es: chica
+    en: young woman
+    voice: zh-CN-XiaoyiNeural
+  line:
+    hanzi: 你好！我是你哥哥的朋友。
+    pinyin: Nǐ hǎo! Wǒ shì nǐ gēge de péngyou.
+    es: ¡Hola! Soy amiga de tu hermano.
+    en: Hi! I'm your brother's friend.
+  intention:
+    es: Ya sabías quién era, y te alegra conocerla.
+    en: You already knew who she was, and you're glad to meet her.
+  answers:
+  - hanzi: 你好！很高兴认识你。
+    pinyin: Nǐ hǎo! Hěn gāoxìng rènshi nǐ.
+    es: ¡Hola! Encantado de conocerte.
+    en: Hi! Nice to meet you.
+  - hanzi: 你好！我知道你，很高兴认识你。
+    pinyin: Nǐ hǎo! Wǒ zhīdao nǐ, hěn gāoxìng rènshi nǐ.
+    es: ¡Hola! Ya sé quién eres, encantado de conocerte.
+    en: Hi! I know who you are, nice to meet you.
+  - hanzi: 哦，是你啊！很高兴认识你！
+    pinyin: Ò, shì nǐ a! Hěn gāoxìng rènshi nǐ!
+    es: ¡Ah, eres tú! ¡Encantado de conocerte!
+    en: Oh, so it's you! So nice to meet you!
+  words:
+  - e.nihao
+  - w.wo
+  - w.shi
+  - w.ni
+  - w.gege
+  - w.de
+  - w.pengyou
+  - w.hen
+  - w.gaoxing
+  - w.renshi
+  - w.zhidao
+  - w.o.interj
+  - w.a.particle
+  outside: []
+- id: sit.presentarse.call-the-teacher
+  context:
+    es: 'Llamas por primera vez a tu nueva profesora de chino y ella contesta:'
+    en: 'You call your new Chinese teacher for the first time and she answers:'
+  speaker:
+    zh: 老师
+    es: profesora
+    en: teacher
+    voice: zh-CN-XiaoqiuNeural
+  line:
+    hanzi: 喂，您好，哪位？
+    pinyin: Wèi, nín hǎo, nǎ wèi?
+    es: ¿Diga? Hola, ¿quién es?
+    en: Hello? Who's calling?
+  intention:
+    es: Saludarla y decirle que eres su alumno español.
+    en: Greet her and tell her you're her Spanish student.
+  answers:
+  - hanzi: 老师好，我是您的学生。
+    pinyin: Lǎoshī hǎo, wǒ shì nín de xuéshēng.
+    es: Hola, profe, soy su alumno.
+    en: Hello, teacher, I'm your student.
+  - hanzi: 老师好，我是您的西班牙学生。
+    pinyin: Lǎoshī hǎo, wǒ shì nín de Xībānyá xuéshēng.
+    es: Hola, profe, soy su alumno español.
+    en: Hello, teacher, I'm your Spanish student.
+  - hanzi: 喂，老师好！是我，您的西班牙学生。
+    pinyin: Wèi, lǎoshī hǎo! Shì wǒ, nín de Xībānyá xuéshēng.
+    es: ¡Hola, profe! Soy yo, su alumno español.
+    en: Hello, teacher! It's me, your Spanish student.
+  words:
+  - w.wei.hello
+  - e.ninhao
+  - w.na.which
+  - w.wei.cl
+  - e.laoshihao
+  - w.wo
+  - w.shi
+  - w.nin
+  - w.de
+  - w.xuesheng
+  - w.xibanya
+  outside: []
+- id: sit.presentarse.doctor-not-teacher
+  context:
+    es: 'A la salida del colegio, una madre china te ve rodeado de niños y pregunta:'
+    en: 'Outside the school gates, a Chinese mother sees you surrounded by kids and asks:'
+  speaker:
+    zh: 妈妈
+    es: madre
+    en: mother
+    voice: zh-CN-XiaoxiaoNeural
+  line:
+    hanzi: 你是老师吗？
+    pinyin: Nǐ shì lǎoshī ma?
+    es: ¿Eres profesor?
+    en: Are you a teacher?
+  intention:
+    es: No, eres médico; la profesora es tu madre.
+    en: No, you're a doctor; your mother is the teacher.
+  answers:
+  - hanzi: 不是，我是医生。
+    pinyin: Bú shì, wǒ shì yīshēng.
+    es: No, soy médico.
+    en: No, I'm a doctor.
+  - hanzi: 不是，我是医生，我妈妈是老师。
+    pinyin: Bú shì, wǒ shì yīshēng, wǒ māma shì lǎoshī.
+    es: No, soy médico; mi madre es la profesora.
+    en: No, I'm a doctor; my mum is the teacher.
+  - hanzi: 不是啊，我是医生，老师是我妈妈。
+    pinyin: Bú shì a, wǒ shì yīshēng, lǎoshī shì wǒ māma.
+    es: Qué va, soy médico; la profesora es mi madre.
+    en: No, I'm a doctor; the teacher is my mum.
+  words:
+  - w.ni
+  - w.shi
+  - w.laoshi
+  - w.ma
+  - w.bu
+  - w.wo
+  - w.yisheng
+  - w.mama
+  - w.a.particle
+  outside: []

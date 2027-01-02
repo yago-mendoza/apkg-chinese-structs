@@ -353,3 +353,273 @@ situations:
   - w.shouji
   - w.shang.on
   outside: []
+- id: sit.entender.joke-not-funny
+  context:
+    es: 'En la comida del trabajo, un compañero chino cuenta un chiste, todos se ríen y te pregunta:'
+    en: 'At a work lunch, a Chinese colleague tells a joke, everyone laughs, and he asks you:'
+  speaker:
+    zh: 同事
+    es: compañero
+    en: colleague
+    voice: zh-CN-YunxiNeural
+  line:
+    hanzi: 笑死我了！你懂了吗？
+    pinyin: Xiào sǐ wǒ le! Nǐ dǒng le ma?
+    es: ¡Me parto! ¿Lo has pillado?
+    en: I'm dying! Did you get it?
+  intention:
+    es: Has entendido las palabras, pero no le ves la gracia.
+    en: You understood the words, but you don't see why it's funny.
+  answers:
+  - hanzi: 懂了，可是为什么笑？
+    pinyin: Dǒng le, kěshì wèishénme xiào?
+    es: Lo he entendido, pero ¿por qué os reís?
+    en: I got it, but why are you laughing?
+  - hanzi: 话我都懂了，可是不明白为什么笑。
+    pinyin: Huà wǒ dōu dǒng le, kěshì bù míngbai wèishénme xiào.
+    es: He entendido todas las palabras, pero no sé de qué os reís.
+    en: I understood every word, but I don't see what's funny.
+  - hanzi: 懂是懂了……可是为什么笑啊？
+    pinyin: Dǒng shì dǒng le… kěshì wèishénme xiào a?
+    es: Entenderlo, lo he entendido… pero ¿dónde está la gracia?
+    en: I mean, I understood it… but what's so funny?
+  words:
+  - e.xiaosiwole
+  - w.ni
+  - w.dong
+  - w.le
+  - w.ma
+  - w.keshi
+  - w.weishenme
+  - w.xiao.laugh
+  - w.hua.words
+  - w.wo
+  - w.dou
+  - w.bu
+  - w.mingbai
+  - w.shi
+  - w.a.particle
+  outside: []
+- id: sit.entender.fruit-stall-slowly
+  context:
+    es: 'En un mercado de Madrid, la dueña china de un puesto de fruta te oye dar las gracias en chino y te pregunta:'
+    en: 'At a Madrid market, the Chinese owner of a fruit stall hears you say thanks in Chinese and asks:'
+  speaker:
+    zh: 老板娘
+    es: dueña del puesto
+    en: stall owner
+    voice: zh-CN-XiaochenNeural
+  line:
+    hanzi: 你懂中文吗？
+    pinyin: Nǐ dǒng Zhōngwén ma?
+    es: ¿Entiendes chino?
+    en: Do you understand Chinese?
+  intention:
+    es: Un poco, si te habla despacio.
+    en: A little, if she speaks slowly.
+  answers:
+  - hanzi: 懂一点，请慢一点。
+    pinyin: Dǒng yìdiǎn, qǐng màn yìdiǎn.
+    es: Un poco, despacio, por favor.
+    en: A little, slowly please.
+  - hanzi: 懂一点，请你慢一点，好吗？
+    pinyin: Dǒng yìdiǎn, qǐng nǐ màn yìdiǎn, hǎo ma?
+    es: Un poco; ¿me hablas despacio, por favor?
+    en: A little; could you go slowly, please?
+  - hanzi: 懂一点！你慢一点，我就懂了。
+    pinyin: Dǒng yìdiǎn! Nǐ màn yìdiǎn, wǒ jiù dǒng le.
+    es: ¡Un poco! Si vas despacio, te entiendo.
+    en: A little! If you go slowly, I'll get it.
+  words:
+  - w.ni
+  - w.dong
+  - w.zhongwen
+  - w.ma
+  - w.yidian
+  - w.qing
+  - w.man
+  - w.hao
+  - w.wo
+  - w.jiu
+  - w.le
+  outside: []
+- id: sit.entender.doctor-no-alcohol
+  context:
+    es: 'En la consulta, la médica termina de explicarte y te dice:'
+    en: 'At the clinic, the doctor finishes explaining and tells you:'
+  speaker:
+    zh: 医生
+    es: médica
+    en: doctor
+    voice: zh-CN-XiaoxiaoNeural
+  line:
+    hanzi: 今天多喝水，不喝酒，明白了吗？
+    pinyin: Jīntiān duō hē shuǐ, bù hē jiǔ, míngbai le ma?
+    es: Hoy bebe mucha agua y nada de alcohol, ¿entendido?
+    en: Drink plenty of water today and no alcohol, understood?
+  intention:
+    es: Entendido, pero quieres saber si el café tampoco.
+    en: Understood, but you want to know if coffee is out too.
+  answers:
+  - hanzi: 明白了！咖啡呢？
+    pinyin: Míngbai le! Kāfēi ne?
+    es: ¡Entendido! ¿Y el café?
+    en: Got it! What about coffee?
+  - hanzi: 明白了。咖啡可以喝吗？
+    pinyin: Míngbai le. Kāfēi kěyǐ hē ma?
+    es: Entendido. ¿Puedo tomar café?
+    en: Understood. Can I drink coffee?
+  - hanzi: 好的，明白。咖啡也不可以吗？
+    pinyin: Hǎo de, míngbai. Kāfēi yě bù kěyǐ ma?
+    es: Vale, entendido. ¿El café tampoco?
+    en: Okay, got it. Coffee's out too?
+  words:
+  - w.jintian
+  - w.duo
+  - w.he.drink
+  - w.shui
+  - w.bu
+  - w.jiu.alcohol
+  - w.mingbai
+  - w.le
+  - w.ma
+  - w.kafei
+  - w.ne
+  - w.keyi
+  - e.haode
+  - w.ye
+  outside: []
+- id: sit.entender.trip-to-america
+  context:
+    es: 'Tomando algo en una terraza, tu amigo te suelta de repente:'
+    en: 'Having a drink on a terrace, your friend suddenly tells you:'
+  speaker:
+    zh: 朋友
+    es: amigo
+    en: friend
+    voice: zh-CN-YunxiNeural
+  line:
+    hanzi: 我明天去美国！
+    pinyin: Wǒ míngtiān qù Měiguó!
+    es: ¡Mañana me voy a Estados Unidos!
+    en: I'm off to the States tomorrow!
+  intention:
+    es: 'Crees haber oído mal: ¿Estados Unidos, y mañana mismo?'
+    en: 'You think you misheard: the States, tomorrow already?'
+  answers:
+  - hanzi: 美国？真的吗？
+    pinyin: Měiguó? Zhēn de ma?
+    es: ¿Estados Unidos? ¿De verdad?
+    en: The States? Really?
+  - hanzi: 什么？你明天去美国？
+    pinyin: Shénme? Nǐ míngtiān qù Měiguó?
+    es: ¿Qué? ¿Que mañana te vas a Estados Unidos?
+    en: What? You're going to the States tomorrow?
+  - hanzi: 真的假的？明天就去美国？
+    pinyin: Zhēn de jiǎ de? Míngtiān jiù qù Měiguó?
+    es: ¿Va en serio? ¿Mañana mismo a Estados Unidos?
+    en: Are you serious? The States, tomorrow already?
+  words:
+  - w.wo
+  - w.mingtian
+  - w.qu
+  - w.meiguo
+  - e.zhendema
+  - w.shenme
+  - w.ni
+  - e.zhendejiade
+  - w.jiu
+  outside: []
+- id: sit.entender.family-video-too-fast
+  context:
+    es: 'Tu amiga china te ha mandado un vídeo con su familia, y luego te escribe un audio:'
+    en: 'Your Chinese friend sent you a video with her family, then follows up with a voice message:'
+  speaker:
+    zh: 朋友
+    es: amiga
+    en: friend
+    voice: zh-CN-XiaoyiNeural
+  line:
+    hanzi: 你看到我的视频了吗？
+    pinyin: Nǐ kàndào wǒ de shìpín le ma?
+    es: ¿Has visto mi vídeo?
+    en: Did you see my video?
+  intention:
+    es: Lo has visto, pero hablaban tan rápido que casi no entendiste nada.
+    en: You saw it, but they talked so fast you barely understood a thing.
+  answers:
+  - hanzi: 看到了，太快了！
+    pinyin: Kàndào le, tài kuài le!
+    es: ¡Sí, pero muy rápido!
+    en: Yes, way too fast!
+  - hanzi: 看到了，可是你们说话太快，我不懂。
+    pinyin: Kàndào le, kěshì nǐmen shuōhuà tài kuài, wǒ bù dǒng.
+    es: Sí, pero hablabais muy rápido y no lo entendí.
+    en: I did, but you all talked so fast I didn't understand.
+  - hanzi: 看到了！你们说话太快了，我都没听清楚。
+    pinyin: Kàndào le! Nǐmen shuōhuà tài kuài le, wǒ dōu méi tīng qīngchu.
+    es: ¡Sí! Hablabais tan rápido que no pillé casi nada.
+    en: I did! You talked so fast I couldn't catch a thing.
+  words:
+  - w.ni
+  - w.kandao
+  - w.wo
+  - w.de
+  - w.shipin
+  - w.le
+  - w.ma
+  - w.tai
+  - w.kuai.fast
+  - w.keshi
+  - w.nimen
+  - w.shuohua
+  - w.bu
+  - w.dong
+  - w.dou
+  - w.mei
+  - w.ting
+  - w.qingchu
+  outside: []
+- id: sit.entender.read-but-not-meaning
+  context:
+    es: 'En clase, la profesora señala un carácter en la pizarra y te pregunta:'
+    en: 'In class, the teacher points at a character on the board and asks you:'
+  speaker:
+    zh: 老师
+    es: profesora
+    en: teacher
+    voice: zh-CN-XiaoqiuNeural
+  line:
+    hanzi: 你会读吗？
+    pinyin: Nǐ huì dú ma?
+    es: ¿Sabes leerlo?
+    en: Can you read it?
+  intention:
+    es: Sabes leerlo, pero no sabes qué significa.
+    en: You can read it, but you don't know what it means.
+  answers:
+  - hanzi: 会读，可是不懂。
+    pinyin: Huì dú, kěshì bù dǒng.
+    es: Leerlo sí, pero no lo entiendo.
+    en: I can read it, but I don't get it.
+  - hanzi: 我会读，但是不明白。
+    pinyin: Wǒ huì dú, dànshì bù míngbai.
+    es: Sé leerlo, pero no sé qué quiere decir.
+    en: I can read it, but I don't know what it means.
+  - hanzi: 读我会读，可是不懂啊。
+    pinyin: Dú wǒ huì dú, kěshì bù dǒng a.
+    es: Leer, lo sé leer… pero no tengo ni idea de qué es.
+    en: Reading it, sure… but no idea what it means.
+  words:
+  - w.ni
+  - w.hui.can
+  - w.du
+  - w.ma
+  - w.keshi
+  - w.bu
+  - w.dong
+  - w.wo
+  - w.danshi
+  - w.mingbai
+  - w.a.particle
+  outside: []

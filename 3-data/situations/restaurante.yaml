@@ -380,3 +380,276 @@ situations:
   - w.lai
   outside:
   - 完了
+- id: sit.restaurante.friends-coming
+  context:
+    es: 'Entras en un restaurante de Pekín y la camarera de la puerta te recibe:'
+    en: 'You walk into a restaurant in Beijing and the hostess at the door greets you:'
+  speaker:
+    zh: 服务员
+    es: camarera
+    en: hostess
+    voice: zh-CN-XiaoyiNeural
+  line:
+    hanzi: 您好！一个人吗？
+    pinyin: Nín hǎo! Yí ge rén ma?
+    es: ¡Hola! ¿Viene solo?
+    en: Hello! Just you?
+  intention:
+    es: 'No: vienen unos amigos y están a punto de llegar.'
+    en: 'No: some friends are coming and will be here any minute.'
+  answers:
+  - hanzi: 不是，朋友快到了。
+    pinyin: Bú shì, péngyou kuài dào le.
+    es: No, mis amigos están al llegar.
+    en: No, my friends are almost here.
+  - hanzi: 不是，我跟朋友一起，他们快到了。
+    pinyin: Bú shì, wǒ gēn péngyou yìqǐ, tāmen kuài dào le.
+    es: No, vengo con unos amigos; están a punto de llegar.
+    en: No, I'm with friends; they're nearly here.
+  - hanzi: 不是，还有朋友，快到了。
+    pinyin: Bú shì, hái yǒu péngyou, kuài dào le.
+    es: No, faltan unos amigos, ya casi están.
+    en: No, there are friends coming, nearly here.
+  words:
+  - e.ninhao
+  - e.yigeren
+  - w.ma
+  - w.bu
+  - w.shi
+  - w.pengyou
+  - w.kuai.fast
+  - w.dao.reach
+  - w.le
+  - w.wo
+  - w.gen
+  - w.yiqi
+  - w.tamen
+  - w.haiyou
+  outside: []
+- id: sit.restaurante.noodles-not-rice
+  context:
+    es: 'En un restaurante chino de Barcelona, el camarero toma nota y te pregunta:'
+    en: 'In a Chinese restaurant in Barcelona, the waiter takes your order and asks:'
+  speaker:
+    zh: 服务员
+    es: camarero
+    en: waiter
+    voice: zh-CN-YunxiNeural
+  line:
+    hanzi: 米饭要吗？
+    pinyin: Mǐfàn yào ma?
+    es: ¿Quiere arroz?
+    en: Would you like rice?
+  intention:
+    es: 'Arroz no: prefieres un cuenco de fideos.'
+    en: 'No rice: you''d rather have a bowl of noodles.'
+  answers:
+  - hanzi: 不用，要面条。
+    pinyin: Bú yòng, yào miàntiáo.
+    es: No, fideos.
+    en: No, noodles.
+  - hanzi: 米饭不用，给我面条。
+    pinyin: Mǐfàn bú yòng, gěi wǒ miàntiáo.
+    es: Arroz no hace falta, tráigame fideos.
+    en: No need for rice, give me noodles.
+  - hanzi: 米饭不用了，来碗面条吧。
+    pinyin: Mǐfàn bú yòng le, lái wǎn miàntiáo ba.
+    es: El arroz lo dejo; póngame un cuenco de fideos.
+    en: I'll skip the rice; a bowl of noodles, please.
+  words:
+  - w.mifan
+  - w.yao
+  - w.ma
+  - w.buyong
+  - w.miantiao
+  - w.gei.to
+  - w.wo
+  - w.le
+  - w.lai
+  - w.wan.cl
+  - w.ba.particle
+  outside: []
+- id: sit.restaurante.soup-too-much
+  context:
+    es: 'Ya habéis pedido mucho y la camarera os recomienda algo más:'
+    en: 'You''ve already ordered plenty and the waitress suggests one more thing:'
+  speaker:
+    zh: 服务员
+    es: camarera
+    en: waitress
+    voice: zh-CN-XiaochenNeural
+  line:
+    hanzi: 我们这里的汤很好喝，来一碗？
+    pinyin: Wǒmen zhèlǐ de tāng hěn hǎohē, lái yì wǎn?
+    es: Nuestra sopa está muy rica, ¿les pongo un cuenco?
+    en: Our soup is really good, would you like a bowl?
+  intention:
+    es: Suena bien, pero ya habéis pedido demasiado.
+    en: It sounds good, but you've already ordered too much.
+  answers:
+  - hanzi: 不用了，谢谢。
+    pinyin: Bú yòng le, xièxie.
+    es: No, gracias.
+    en: No, thanks.
+  - hanzi: 谢谢，不用了，东西太多了。
+    pinyin: Xièxie, bú yòng le, dōngxi tài duō le.
+    es: Gracias, no hace falta; ya es demasiada comida.
+    en: Thanks, no need; it's already too much food.
+  - hanzi: 不用了，我们吃不了这么多。
+    pinyin: Bú yòng le, wǒmen chī bu liǎo zhème duō.
+    es: No, gracias, no nos da para tanto.
+    en: No thanks, we can't eat that much.
+  words:
+  - w.women
+  - w.zheli
+  - w.de
+  - w.tang
+  - w.hen
+  - w.haohe
+  - w.lai
+  - w.num.yi
+  - w.wan.cl
+  - w.buyong
+  - w.le
+  - e.xiexie
+  - w.dongxi
+  - w.tai
+  - w.duo
+  - w.chi
+  - w.bu
+  - w.zheme
+  outside: []
+- id: sit.restaurante.owner-asks-dumplings
+  context:
+    es: 'Al pagar en un restaurante pequeño, la dueña te pregunta con una sonrisa:'
+    en: 'As you pay at a small restaurant, the owner asks you with a smile:'
+  speaker:
+    zh: 老板娘
+    es: dueña
+    en: owner
+    voice: zh-CN-XiaoqiuNeural
+  line:
+    hanzi: 今天的饺子怎么样？
+    pinyin: Jīntiān de jiǎozi zěnmeyàng?
+    es: ¿Qué tal los jiaozi de hoy?
+    en: How were the dumplings today?
+  intention:
+    es: 'Estaban buenísimos: mañana vuelves con amigos.'
+    en: 'They were delicious: you''ll come back tomorrow with friends.'
+  answers:
+  - hanzi: 很好吃！
+    pinyin: Hěn hǎochī!
+    es: ¡Muy ricos!
+    en: Very good!
+  - hanzi: 太好吃了，明天我还来。
+    pinyin: Tài hǎochī le, míngtiān wǒ hái lái.
+    es: Buenísimos, mañana vuelvo.
+    en: Delicious, I'll be back tomorrow.
+  - hanzi: 太好吃了！明天带朋友来。
+    pinyin: Tài hǎochī le! Míngtiān dài péngyou lái.
+    es: ¡Buenísimos! Mañana me traigo a unos amigos.
+    en: So good! I'll bring friends tomorrow.
+  words:
+  - w.jintian
+  - w.de
+  - w.jiaozi
+  - w.zenmeyang
+  - w.hen
+  - w.haochi
+  - w.tai
+  - w.le
+  - w.mingtian
+  - w.wo
+  - w.hai.still
+  - w.lai
+  - w.dai.take
+  - w.pengyou
+  outside: []
+- id: sit.restaurante.need-a-minute
+  context:
+    es: 'Acabáis de sentaros y la carta es enorme; el camarero ya está a tu lado:'
+    en: 'You''ve just sat down, the menu is huge, and the waiter is already by your side:'
+  speaker:
+    zh: 服务员
+    es: camarero
+    en: waiter
+    voice: zh-CN-YunjianNeural
+  line:
+    hanzi: 您好，想吃什么？
+    pinyin: Nín hǎo, xiǎng chī shénme?
+    es: Buenas, ¿qué van a tomar?
+    en: Hello, what would you like?
+  intention:
+    es: 'Todavía no lo tenéis claro: necesitáis mirar un poco más.'
+    en: 'You haven''t decided yet: you need a bit more time to look.'
+  answers:
+  - hanzi: 我们看一下。
+    pinyin: Wǒmen kàn yíxià.
+    es: Estamos mirando.
+    en: We're having a look.
+  - hanzi: 我们还没想好，看一下。
+    pinyin: Wǒmen hái méi xiǎng hǎo, kàn yíxià.
+    es: Aún no lo tenemos claro, estamos mirando.
+    en: We haven't decided yet, just looking.
+  - hanzi: 还没想好，我们再看一下啊。
+    pinyin: Hái méi xiǎng hǎo, wǒmen zài kàn yíxià a.
+    es: Aún no sabemos; déjenos mirar un poquito más.
+    en: Not sure yet; let us look a bit longer.
+  words:
+  - e.ninhao
+  - w.xiang
+  - w.chi
+  - w.shenme
+  - w.women
+  - w.kan
+  - w.yixia
+  - w.hai.still
+  - w.mei
+  - w.hao
+  - w.zai.again
+  - w.a.particle
+  outside: []
+- id: sit.restaurante.soup-and-noodles-both
+  context:
+    es: 'En un local de fideos de Xi''an, tu amigo mira la carta y te pregunta:'
+    en: 'In a noodle shop in Xi''an, your friend looks at the menu and asks you:'
+  speaker:
+    zh: 朋友
+    es: amigo
+    en: friend
+    voice: zh-CN-YunxiNeural
+  line:
+    hanzi: 你要汤还是面条？
+    pinyin: Nǐ yào tāng háishi miàntiáo?
+    es: ¿Tú quieres sopa o fideos?
+    en: Do you want soup or noodles?
+  intention:
+    es: 'Las dos cosas: tienes un hambre tremenda.'
+    en: 'Both: you''re starving.'
+  answers:
+  - hanzi: 都要！
+    pinyin: Dōu yào!
+    es: ¡Las dos!
+    en: Both!
+  - hanzi: 我都要，汤也要，面条也要。
+    pinyin: Wǒ dōu yào, tāng yě yào, miàntiáo yě yào.
+    es: 'Quiero las dos: sopa y también fideos.'
+    en: I want both, soup and noodles too.
+  - hanzi: 都要！我今天太饿了。
+    pinyin: Dōu yào! Wǒ jīntiān tài è le.
+    es: ¡Las dos! Hoy me muero de hambre.
+    en: Both! I'm starving today.
+  words:
+  - w.ni
+  - w.yao
+  - w.tang
+  - w.haishi
+  - w.miantiao
+  - w.dou
+  - w.wo
+  - w.ye
+  - w.jintian
+  - w.tai
+  - w.e.hungry
+  - w.le
+  outside: []

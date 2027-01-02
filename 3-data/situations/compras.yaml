@@ -460,3 +460,275 @@ situations:
   - w.le
   - w.lai
   outside: []
+- id: sit.compras.butcher-chicken
+  context:
+    es: 'En un mercado de Chengdu, el carnicero te señala el mostrador y te dice:'
+    en: 'At a market in Chengdu, the butcher points at his counter and tells you:'
+  speaker:
+    zh: 卖肉的
+    es: carnicero
+    en: butcher
+    voice: zh-CN-YunjianNeural
+  line:
+    hanzi: 今天的猪肉很好，来一点？
+    pinyin: Jīntiān de zhūròu hěn hǎo, lái yìdiǎn?
+    es: El cerdo de hoy está muy bueno, ¿le pongo un poco?
+    en: The pork is really good today, want some?
+  intention:
+    es: 'Cerdo no: has venido a por pollo.'
+    en: 'No pork: you came for chicken.'
+  answers:
+  - hanzi: 我要鸡肉。
+    pinyin: Wǒ yào jīròu.
+    es: Quiero pollo.
+    en: I want chicken.
+  - hanzi: 谢谢，可是我今天要鸡肉。
+    pinyin: Xièxie, kěshì wǒ jīntiān yào jīròu.
+    es: Gracias, pero hoy quiero pollo.
+    en: Thanks, but today I want chicken.
+  - hanzi: 猪肉不用了，给我鸡肉吧。
+    pinyin: Zhūròu bú yòng le, gěi wǒ jīròu ba.
+    es: El cerdo lo dejo; póngame pollo.
+    en: I'll skip the pork; give me chicken.
+  words:
+  - w.jintian
+  - w.de
+  - w.zhurou
+  - w.hen
+  - w.hao
+  - w.lai
+  - w.yidian
+  - w.wo
+  - w.yao
+  - w.jirou
+  - e.xiexie
+  - w.keshi
+  - w.buyong
+  - w.le
+  - w.gei.to
+  - w.ba.particle
+  outside: []
+- id: sit.compras.cashier-bag
+  context:
+    es: 'En la caja del súper, la cajera pasa tus cosas y te pregunta:'
+    en: 'At the supermarket till, the cashier scans your things and asks:'
+  speaker:
+    zh: 收银员
+    es: cajera
+    en: cashier
+    voice: zh-CN-XiaochenNeural
+  line:
+    hanzi: 要袋子吗？
+    pinyin: Yào dàizi ma?
+    es: ¿Quiere bolsa?
+    en: Do you need a bag?
+  intention:
+    es: 'No hace falta: llevas pocas cosas.'
+    en: 'No need: you only have a few things.'
+  answers:
+  - hanzi: 不用，谢谢。
+    pinyin: Bú yòng, xièxie.
+    es: No, gracias.
+    en: No, thanks.
+  - hanzi: 不用了，东西不多。
+    pinyin: Bú yòng le, dōngxi bù duō.
+    es: No hace falta, son pocas cosas.
+    en: No need, it's not much.
+  - hanzi: 不用不用，东西不多，谢谢。
+    pinyin: Bú yòng bú yòng, dōngxi bù duō, xièxie.
+    es: Nada, nada, son cuatro cosas, gracias.
+    en: No, no, it's only a few things, thanks.
+  words:
+  - w.yao
+  - w.daizi
+  - w.ma
+  - w.buyong
+  - e.xiexie
+  - w.le
+  - w.dongxi
+  - w.bu
+  - w.duo
+  outside: []
+- id: sit.compras.flatmate-supermarket-run
+  context:
+    es: 'Tu compañera de piso se pone el abrigo en la puerta y te pregunta:'
+    en: 'Your flatmate puts her coat on at the door and asks you:'
+  speaker:
+    zh: 室友
+    es: compañera de piso
+    en: flatmate
+    voice: zh-CN-XiaoyiNeural
+  line:
+    hanzi: 我去超市，你要什么东西吗？
+    pinyin: Wǒ qù chāoshì, nǐ yào shénme dōngxi ma?
+    es: Voy al súper, ¿quieres algo?
+    en: I'm going to the supermarket, do you need anything?
+  intention:
+    es: 'Sí: agua, y también un poco de pollo para esta noche.'
+    en: 'Yes: water, and a bit of chicken for tonight too.'
+  answers:
+  - hanzi: 要，水！
+    pinyin: Yào, shuǐ!
+    es: ¡Sí, agua!
+    en: Yes, water!
+  - hanzi: 我要水，还要一点鸡肉。
+    pinyin: Wǒ yào shuǐ, hái yào yìdiǎn jīròu.
+    es: Quiero agua, y también un poco de pollo.
+    en: I need water, and a bit of chicken too.
+  - hanzi: 要！水，还有一点鸡肉，晚上吃。
+    pinyin: Yào! Shuǐ, hái yǒu yìdiǎn jīròu, wǎnshang chī.
+    es: ¡Sí! Agua, y un poco de pollo para la cena.
+    en: Yes! Water, and some chicken for tonight.
+  words:
+  - w.wo
+  - w.qu
+  - w.chaoshi
+  - w.ni
+  - w.yao
+  - w.shenme
+  - w.dongxi
+  - w.ma
+  - w.shui
+  - w.hai.still
+  - w.yidian
+  - w.jirou
+  - w.haiyou
+  - w.wanshang
+  - w.chi
+  outside: []
+- id: sit.compras.white-or-green
+  context:
+    es: 'En una tienda de ropa de Shanghái, la dependienta te enseña una camiseta y te dice:'
+    en: 'In a clothes shop in Shanghai, the shop assistant shows you a T-shirt and says:'
+  speaker:
+    zh: 店员
+    es: dependienta
+    en: shop assistant
+    voice: zh-CN-XiaoxiaoNeural
+  line:
+    hanzi: 这个怎么样？白色的，很漂亮。
+    pinyin: Zhège zěnmeyàng? Báisè de, hěn piàoliang.
+    es: ¿Qué tal esta? Blanca, es muy bonita.
+    en: How about this one? It's white, very pretty.
+  intention:
+    es: Es bonita, pero a ti te gusta más en verde.
+    en: It's nice, but you prefer it in green.
+  answers:
+  - hanzi: 我要绿色的。
+    pinyin: Wǒ yào lǜsè de.
+    es: La quiero verde.
+    en: I want the green one.
+  - hanzi: 很漂亮，可是我更喜欢绿色的。
+    pinyin: Hěn piàoliang, kěshì wǒ gèng xǐhuan lǜsè de.
+    es: Es muy bonita, pero me gusta más la verde.
+    en: It's very pretty, but I like the green one more.
+  - hanzi: 还行，有绿色的吗？
+    pinyin: Hái xíng, yǒu lǜsè de ma?
+    es: No está mal; ¿la tiene en verde?
+    en: Not bad; do you have it in green?
+  words:
+  - e.zhegezenmeyang
+  - w.baise
+  - w.de
+  - w.hen
+  - w.piaoliang
+  - w.wo
+  - w.yao
+  - w.lvse
+  - w.keshi
+  - w.geng
+  - w.xihuan
+  - w.hai.still
+  - w.xing.ok
+  - w.you.have
+  - w.ma
+  outside: []
+- id: sit.compras.morning-flight
+  context:
+    es: 'En una agencia de viajes, la empleada mira la pantalla y te dice:'
+    en: 'At a travel agency, the agent looks at her screen and tells you:'
+  speaker:
+    zh: 工作人员
+    es: empleada
+    en: agent
+    voice: zh-CN-XiaochenNeural
+  line:
+    hanzi: 明天上午的机票，可以吗？
+    pinyin: Míngtiān shàngwǔ de jīpiào, kěyǐ ma?
+    es: Hay billete para mañana por la mañana, ¿le va bien?
+    en: A ticket for tomorrow morning, is that OK?
+  intention:
+    es: 'Por la mañana es muy pronto para ti: lo prefieres por la tarde.'
+    en: 'The morning is too early for you: you''d rather fly in the afternoon.'
+  answers:
+  - hanzi: 要下午的。
+    pinyin: Yào xiàwǔ de.
+    es: Lo quiero por la tarde.
+    en: The afternoon one, please.
+  - hanzi: 上午太早了，我要下午的。
+    pinyin: Shàngwǔ tài zǎo le, wǒ yào xiàwǔ de.
+    es: Por la mañana es muy pronto, lo quiero por la tarde.
+    en: The morning's too early, I want an afternoon one.
+  - hanzi: 上午太早了，有下午的吗？
+    pinyin: Shàngwǔ tài zǎo le, yǒu xiàwǔ de ma?
+    es: Por la mañana es muy temprano; ¿hay alguno por la tarde?
+    en: The morning's too early; is there one in the afternoon?
+  words:
+  - w.mingtian
+  - w.shangwu
+  - w.de
+  - w.jipiao
+  - w.keyi
+  - w.ma
+  - w.yao
+  - w.xiawu
+  - w.tai
+  - w.zao
+  - w.le
+  - w.wo
+  - w.you.have
+  outside: []
+- id: sit.compras.supermarket-too-crowded
+  context:
+    es: 'Vuelves a casa con las manos vacías y tu pareja te pregunta:'
+    en: 'You come home empty-handed and your partner asks you:'
+  speaker:
+    zh: 女朋友
+    es: novia
+    en: girlfriend
+    voice: zh-CN-XiaoxiaoNeural
+  line:
+    hanzi: 你去超市了吗？
+    pinyin: Nǐ qù chāoshì le ma?
+    es: ¿Has ido al súper?
+    en: Did you go to the supermarket?
+  intention:
+    es: 'No has entrado: había muchísima gente; irás mañana.'
+    en: 'You didn''t go in: it was packed; you''ll go tomorrow.'
+  answers:
+  - hanzi: 没去，人太多了。
+    pinyin: Méi qù, rén tài duō le.
+    es: No, había demasiada gente.
+    en: No, too many people.
+  - hanzi: 没去，超市人太多了，我明天去。
+    pinyin: Méi qù, chāoshì rén tài duō le, wǒ míngtiān qù.
+    es: No, el súper estaba a tope; voy mañana.
+    en: No, the supermarket was packed; I'll go tomorrow.
+  - hanzi: 没去，人太多了，明天再去。
+    pinyin: Méi qù, rén tài duō le, míngtiān zài qù.
+    es: Qué va, estaba lleno de gente; ya iré mañana.
+    en: Nope, way too crowded; I'll go again tomorrow.
+  words:
+  - w.ni
+  - w.qu
+  - w.chaoshi
+  - w.le
+  - w.ma
+  - w.mei
+  - w.ren
+  - w.tai
+  - w.duo
+  - w.wo
+  - w.mingtian
+  - w.zai.again
+  outside: []

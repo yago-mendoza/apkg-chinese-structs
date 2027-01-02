@@ -191,3 +191,136 @@ situations:
   - e.meiguanxi
   - w.suibian
   outside: []
+- id: sit.cosas.phone-left-behind
+  context:
+    es: 'Al salir de un restaurante en Pekín, el camarero corre detrás de ti y te dice:'
+    en: 'As you leave a restaurant in Beijing, the waiter runs after you and says:'
+  speaker:
+    zh: 服务员
+    es: camarero
+    en: waiter
+    voice: zh-CN-YunxiNeural
+  line:
+    hanzi: 先生，您的手机！
+    pinyin: Xiānsheng, nín de shǒujī!
+    es: ¡Señor, su móvil!
+    en: Sir, your phone!
+  intention:
+    es: Te lo habías olvidado y se lo agradeces mucho.
+    en: You had forgotten it and you thank him warmly.
+  answers:
+  - hanzi: 谢谢！我忘了！
+    pinyin: Xièxie! Wǒ wàng le!
+    es: ¡Gracias! ¡Se me olvidó!
+    en: Thanks! I forgot it!
+  - hanzi: 啊，我忘了！谢谢您！
+    pinyin: À, wǒ wàng le! Xièxie nín!
+    es: ¡Ah, se me había olvidado! ¡Muchas gracias!
+    en: Oh, I forgot it! Thank you!
+  - hanzi: 哦，我的天！太谢谢您了！
+    pinyin: Ò, wǒ de tiān! Tài xièxie nín le!
+    es: ¡Madre mía! ¡Mil gracias!
+    en: Oh my God! Thank you so much!
+  words:
+  - w.xiansheng
+  - w.nin
+  - w.de
+  - w.shouji
+  - e.xiexie
+  - w.wo
+  - w.wang.forget
+  - w.le
+  - w.a.particle
+  - w.o.interj
+  - e.wodetian
+  - w.tai
+  outside: []
+- id: sit.cosas.whose-bag
+  context:
+    es: 'En el piso compartido, tu compañera señala una bolsa en el sofá y te pregunta:'
+    en: 'In the shared flat, your flatmate points at a bag on the sofa and asks:'
+  speaker:
+    zh: 室友
+    es: compañera de piso
+    en: flatmate
+    voice: zh-CN-XiaoyiNeural
+  line:
+    hanzi: 这是谁的东西？
+    pinyin: Zhè shì shéi de dōngxi?
+    es: ¿De quién es esto?
+    en: Whose stuff is this?
+  intention:
+    es: 'No es tuyo: crees que es de tu hermano mayor, que vino de visita.'
+    en: 'It is not yours: you think it is your older brother''s, who came to visit.'
+  answers:
+  - hanzi: 我哥哥的。
+    pinyin: Wǒ gēge de.
+    es: De mi hermano.
+    en: My brother's.
+  - hanzi: 不是我的，是我哥哥的。
+    pinyin: Bú shì wǒ de, shì wǒ gēge de.
+    es: No es mío, es de mi hermano.
+    en: It's not mine, it's my brother's.
+  - hanzi: 哦，不是我的，我觉得是我哥哥的。
+    pinyin: Ò, bú shì wǒ de, wǒ juéde shì wǒ gēge de.
+    es: Ah, mío no es; creo que es de mi hermano.
+    en: Oh, it's not mine; I think it's my brother's.
+  words:
+  - w.zhe
+  - w.shi
+  - w.shei
+  - w.de
+  - w.dongxi
+  - w.wo
+  - w.gege
+  - w.bu
+  - w.o.interj
+  - w.juede
+  outside: []
+- id: sit.cosas.book-on-metro
+  context:
+    es: 'En el metro de Pekín, la señora de al lado ve tu libro y te pregunta:'
+    en: 'On the Beijing metro, the lady next to you sees your book and asks:'
+  speaker:
+    zh: 阿姨
+    es: señora
+    en: lady
+    voice: zh-CN-XiaoqiuNeural
+  line:
+    hanzi: 你看的书怎么样？
+    pinyin: Nǐ kàn de shū zěnmeyàng?
+    es: ¿Qué tal el libro que lees?
+    en: How's the book you're reading?
+  intention:
+    es: 'Regular: lo empezaste y no te engancha.'
+    en: 'So-so: you started it and it does not grip you.'
+  answers:
+  - hanzi: 一般。
+    pinyin: Yìbān.
+    es: Normalito.
+    en: So-so.
+  - hanzi: 一般，我不是很喜欢。
+    pinyin: Yìbān, wǒ bú shì hěn xǐhuan.
+    es: Normalito, no me gusta mucho.
+    en: So-so, I don't really like it.
+  - hanzi: 很一般，我看了一点就不想看了。
+    pinyin: Hěn yìbān, wǒ kàn le yìdiǎn jiù bù xiǎng kàn le.
+    es: Flojito; leí un poco y se me quitaron las ganas.
+    en: Pretty meh; I read a bit and lost interest.
+  words:
+  - w.ni
+  - w.kan
+  - w.de
+  - w.shu
+  - w.zenmeyang
+  - w.yiban.ordinary
+  - w.wo
+  - w.bu
+  - w.shi
+  - w.hen
+  - w.xihuan
+  - w.le
+  - w.yidian
+  - w.jiu
+  - w.xiang
+  outside: []

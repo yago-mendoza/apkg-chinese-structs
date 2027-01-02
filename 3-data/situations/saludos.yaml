@@ -230,3 +230,323 @@ situations:
   - w.baibai
   - w.women
   outside: []
+- id: sit.saludos.early-at-office
+  context:
+    es: 'A las ocho en la oficina, tu compañero te ve llegar y te dice:'
+    en: 'At eight in the office, your colleague sees you come in and says:'
+  speaker:
+    zh: 同事
+    es: compañero
+    en: colleague
+    voice: zh-CN-YunxiNeural
+  line:
+    hanzi: 早！今天怎么这么早？
+    pinyin: Zǎo! Jīntiān zěnme zhème zǎo?
+    es: ¡Buenas! ¿Y eso tan pronto hoy?
+    en: Morning! How come you're so early today?
+  intention:
+    es: Has ido al gimnasio antes de venir.
+    en: You went to the gym before coming in.
+  answers:
+  - hanzi: 早！去健身了。
+    pinyin: Zǎo! Qù jiànshēn le.
+    es: ¡Buenas! He ido al gimnasio.
+    en: Morning! I went to the gym.
+  - hanzi: 早！我今天早上去健身房了。
+    pinyin: Zǎo! Wǒ jīntiān zǎoshang qù jiànshēnfáng le.
+    es: ¡Buenas! Esta mañana he ido al gimnasio.
+    en: Morning! I went to the gym this morning.
+  - hanzi: 早啊！今天早上健身去了。
+    pinyin: Zǎo a! Jīntiān zǎoshang jiànshēn qù le.
+    es: ¡Buenas! Esta mañana tocaba gimnasio.
+    en: Morning! Hit the gym first thing today.
+  words:
+  - w.zao
+  - w.jintian
+  - w.zenme
+  - w.zheme
+  - w.qu
+  - w.jianshen
+  - w.le
+  - w.wo
+  - w.zaoshang
+  - w.jianshenfang
+  - w.a.particle
+  outside: []
+- id: sit.saludos.mum-video-call
+  context:
+    es: 'Un domingo, tu madre te hace una videollamada desde China:'
+    en: 'On a Sunday, your mother video-calls you from China:'
+  speaker:
+    zh: 妈妈
+    es: madre
+    en: mother
+    voice: zh-CN-XiaoqiuNeural
+  line:
+    hanzi: 喂，儿子！最近怎么样？
+    pinyin: Wéi, érzi! Zuìjìn zěnmeyàng?
+    es: ¡Hola, hijo! ¿Qué tal últimamente?
+    en: Hello, son! How have you been?
+  intention:
+    es: Todo bien, solo que vas muy liado con el trabajo.
+    en: All good, you're just very busy with work.
+  answers:
+  - hanzi: 很好，很忙！
+    pinyin: Hěn hǎo, hěn máng!
+    es: ¡Bien, muy liado!
+    en: Good, very busy!
+  - hanzi: 妈，我很好，就是上班很忙。
+    pinyin: Mā, wǒ hěn hǎo, jiùshì shàngbān hěn máng.
+    es: Mamá, estoy bien, solo que voy muy liado en el trabajo.
+    en: Mum, I'm fine, just really busy at work.
+  - hanzi: 都好！就是上班太忙了。
+    pinyin: Dōu hǎo! Jiùshì shàngbān tài máng le.
+    es: ¡Todo bien! Es solo que el trabajo me tiene frito.
+    en: All good! Work's just crazy busy.
+  words:
+  - w.wei.hello
+  - w.erzi
+  - e.zuijinzenmeyang
+  - w.hen
+  - w.hao
+  - w.mang
+  - w.ma.mom
+  - w.wo
+  - w.jiushi
+  - w.shangban
+  - w.dou
+  - w.tai
+  - w.le
+  outside: []
+- id: sit.saludos.baby-daughter
+  context:
+    es: 'En el trabajo, una compañera china se entera de que acabas de ser padre y te dice:'
+    en: 'At work, a Chinese colleague hears you''ve just become a father and says:'
+  speaker:
+    zh: 同事
+    es: compañera
+    en: colleague
+    voice: zh-CN-XiaoyiNeural
+  line:
+    hanzi: 恭喜恭喜！是儿子还是女儿？
+    pinyin: Gōngxǐ gōngxǐ! Shì érzi háishi nǚ'ér?
+    es: ¡Enhorabuena! ¿Niño o niña?
+    en: Congratulations! A boy or a girl?
+  intention:
+    es: Es una niña, y es preciosa.
+    en: It's a girl, and she's gorgeous.
+  answers:
+  - hanzi: 女儿！很可爱！
+    pinyin: Nǚ'ér! Hěn kě'ài!
+    es: ¡Niña! ¡Es preciosa!
+    en: A girl! She's lovely!
+  - hanzi: 谢谢！是女儿，很可爱。
+    pinyin: Xièxie! Shì nǚ'ér, hěn kě'ài.
+    es: ¡Gracias! Es una niña, es preciosa.
+    en: Thanks! It's a girl, she's lovely.
+  - hanzi: 谢谢！是个女儿，太可爱了！
+    pinyin: Xièxie! Shì ge nǚ'ér, tài kě'ài le!
+    es: ¡Gracias! Una niña, ¡es para comérsela!
+    en: Thanks! A little girl, she's just too cute!
+  words:
+  - e.gongxi
+  - w.shi
+  - w.erzi
+  - w.haishi
+  - w.nver
+  - w.hen
+  - w.keai
+  - e.xiexie
+  - w.ge
+  - w.tai
+  - w.le
+  outside: []
+- id: sit.saludos.neighbour-evening-gym
+  context:
+    es: 'Por la noche, en el portal, tu vecino te ve salir con la bolsa de deporte y te dice:'
+    en: 'In the evening, at the front door, your neighbour sees you heading out with your gym bag and says:'
+  speaker:
+    zh: 邻居
+    es: vecino
+    en: neighbour
+    voice: zh-CN-YunjianNeural
+  line:
+    hanzi: 晚上好！去哪里啊？
+    pinyin: Wǎnshang hǎo! Qù nǎlǐ a?
+    es: ¡Buenas noches! ¿Adónde vas?
+    en: Good evening! Where are you off to?
+  intention:
+    es: Vas al gimnasio, y le preguntas si quiere venir.
+    en: You're going to the gym, and you ask if he wants to come.
+  answers:
+  - hanzi: 健身房！一起去？
+    pinyin: Jiànshēnfáng! Yìqǐ qù?
+    es: ¡Al gimnasio! ¿Vienes?
+    en: The gym! Coming?
+  - hanzi: 晚上好！我去健身房，你想一起去吗？
+    pinyin: Wǎnshang hǎo! Wǒ qù jiànshēnfáng, nǐ xiǎng yìqǐ qù ma?
+    es: ¡Buenas noches! Voy al gimnasio, ¿quieres venir conmigo?
+    en: Good evening! I'm going to the gym, want to come along?
+  - hanzi: 健身去！你也来吗？
+    pinyin: Jiànshēn qù! Nǐ yě lái ma?
+    es: ¡A entrenar! ¿Te apuntas?
+    en: Off to train! You in?
+  words:
+  - e.wanshanghao
+  - w.qu
+  - w.nali
+  - w.a.particle
+  - w.jianshenfang
+  - w.yiqi
+  - w.wo
+  - w.ni
+  - w.xiang
+  - w.ma
+  - w.jianshen
+  - w.ye
+  - w.lai
+  outside: []
+- id: sit.saludos.host-sees-you-off
+  context:
+    es: 'Después de cenar en casa de unos amigos chinos, el padre te acompaña a la puerta y te dice:'
+    en: 'After dinner at some Chinese friends'' home, the father sees you to the door and says:'
+  speaker:
+    zh: 朋友的爸爸
+    es: padre de tus amigos
+    en: friends' father
+    voice: zh-CN-YunzeNeural
+  line:
+    hanzi: 好，慢走啊！
+    pinyin: Hǎo, màn zǒu a!
+    es: ¡Bueno, ve con cuidado!
+    en: Right, take care on the way home!
+  intention:
+    es: 'Le das las gracias: los jiaozi estaban buenísimos. Y te despides.'
+    en: 'You thank him: the dumplings were delicious. And you say goodbye.'
+  answers:
+  - hanzi: 谢谢！再见！
+    pinyin: Xièxie! Zàijiàn!
+    es: ¡Gracias! ¡Adiós!
+    en: Thanks! Bye!
+  - hanzi: 谢谢您，饺子很好吃！再见！
+    pinyin: Xièxie nín, jiǎozi hěn hǎochī! Zàijiàn!
+    es: Gracias, los jiaozi estaban muy buenos. ¡Adiós!
+    en: Thank you, the dumplings were great! Goodbye!
+  - hanzi: 今天太谢谢了！饺子真好吃，再见！
+    pinyin: Jīntiān tài xièxie le! Jiǎozi zhēn hǎochī, zàijiàn!
+    es: ¡Mil gracias por hoy! Qué jiaozi más ricos. ¡Adiós!
+    en: Thanks so much for today! Those dumplings were amazing, bye!
+  words:
+  - w.hao
+  - w.man
+  - w.zou
+  - w.a.particle
+  - e.xiexie
+  - w.zaijian
+  - w.nin
+  - w.jiaozi
+  - w.hen
+  - w.haochi
+  - w.jintian
+  - w.tai
+  - w.le
+  - w.zhen
+  outside: []
+- id: sit.saludos.teacher-sees-you-down
+  context:
+    es: 'En clase de chino, la profesora te ve con mala cara y te pregunta:'
+    en: 'In Chinese class, the teacher sees you looking glum and asks:'
+  speaker:
+    zh: 老师
+    es: profesora
+    en: teacher
+    voice: zh-CN-XiaochenNeural
+  line:
+    hanzi: 你怎么了？今天不开心吗？
+    pinyin: Nǐ zěnme le? Jīntiān bù kāixīn ma?
+    es: ¿Qué te pasa? ¿Hoy no estás contento?
+    en: What's up? Not happy today?
+  intention:
+    es: 'Estás bien: solo que hoy te has levantado demasiado pronto.'
+    en: 'You''re fine: you just got up far too early today.'
+  answers:
+  - hanzi: 我很好！起床太早了。
+    pinyin: Wǒ hěn hǎo! Qǐchuáng tài zǎo le.
+    es: ¡Estoy bien! Me he levantado muy pronto.
+    en: I'm fine! I got up too early.
+  - hanzi: 老师，我很好，今天起床太早了。
+    pinyin: Lǎoshī, wǒ hěn hǎo, jīntiān qǐchuáng tài zǎo le.
+    es: Profe, estoy bien, hoy me he levantado demasiado pronto.
+    en: I'm fine, teacher, I just got up too early today.
+  - hanzi: 没有没有，今天起床太早了！
+    pinyin: Méiyǒu méiyǒu, jīntiān qǐchuáng tài zǎo le!
+    es: ¡Qué va, qué va! Es que hoy he madrugado demasiado.
+    en: No, no! I just got up way too early today.
+  words:
+  - w.ni
+  - e.zenmele
+  - w.jintian
+  - w.bu
+  - w.kaixin
+  - w.ma
+  - w.wo
+  - w.hen
+  - w.hao
+  - w.qichuang
+  - w.tai
+  - w.zao
+  - w.le
+  - w.laoshi
+  - w.meiyou
+  outside: []
+- id: sit.saludos.old-teacher-still-studying
+  context:
+    es: 'Por una calle de Pekín, te cruzas con tu antiguo profesor de chino, que te dice:'
+    en: 'On a street in Beijing, you bump into your old Chinese teacher, who says:'
+  speaker:
+    zh: 老师
+    es: profesor
+    en: teacher
+    voice: zh-CN-YunzeNeural
+  line:
+    hanzi: 好久不见啊！还在学习中文吗？
+    pinyin: Hǎojiǔ bú jiàn a! Hái zài xuéxí Zhōngwén ma?
+    es: ¡Cuánto tiempo! ¿Sigues estudiando chino?
+    en: Long time no see! Still studying Chinese?
+  intention:
+    es: Sí, cada día, aunque ahora trabajas y vas muy liado.
+    en: Yes, every day, though you're working now and very busy.
+  answers:
+  - hanzi: 每天学习，可是很忙！
+    pinyin: Měitiān xuéxí, kěshì hěn máng!
+    es: Cada día, pero voy muy liado.
+    en: Every day, but I'm really busy.
+  - hanzi: 老师好！我每天都学习，可是上班很忙。
+    pinyin: Lǎoshī hǎo! Wǒ měitiān dōu xuéxí, kěshì shàngbān hěn máng.
+    es: ¡Hola, profe! Estudio cada día, pero el trabajo me tiene liado.
+    en: Hello, teacher! I study every day, but work keeps me busy.
+  - hanzi: 对，每天都学习呢！可是上班太忙了。
+    pinyin: Duì, měitiān dōu xuéxí ne! Kěshì shàngbān tài máng le.
+    es: ¡Sí, cada día! Aunque con el trabajo voy a tope.
+    en: Yep, every single day! Work's just really busy.
+  words:
+  - e.haojiubujian
+  - w.a.particle
+  - w.hai.still
+  - w.zai.at
+  - w.xuexi
+  - w.zhongwen
+  - w.ma
+  - w.meitian
+  - w.keshi
+  - w.hen
+  - w.mang
+  - e.laoshihao
+  - w.wo
+  - w.dou
+  - w.shangban
+  - w.dui
+  - w.ne
+  - w.tai
+  - w.le
+  outside: []

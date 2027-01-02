@@ -473,3 +473,91 @@ situations:
   - w.ye
   - w.ba.particle
   outside: []
+- id: sit.trabajo.lunch-tomorrow-instead
+  context:
+    es: 'A última hora, una compañera se asoma a tu mesa y te dice:'
+    en: 'Late in the day, a colleague leans over your desk and says:'
+  speaker:
+    zh: 同事
+    es: compañera
+    en: colleague
+    voice: zh-CN-XiaoxiaoNeural
+  line:
+    hanzi: 今天下班一起吃饭吗？
+    pinyin: Jīntiān xiàbān yìqǐ chīfàn ma?
+    es: ¿Cenamos juntos hoy al salir?
+    en: Shall we eat together after work today?
+  intention:
+    es: Hoy no puedes, vas a tope; propones mañana a mediodía.
+    en: You cannot today, you are swamped; you suggest tomorrow at lunch.
+  answers:
+  - hanzi: 今天不行，明天中午？
+    pinyin: Jīntiān bù xíng, míngtiān zhōngwǔ?
+    es: Hoy no puedo, ¿mañana a mediodía?
+    en: Not today, tomorrow at lunch?
+  - hanzi: 今天太忙了，明天中午怎么样？
+    pinyin: Jīntiān tài máng le, míngtiān zhōngwǔ zěnmeyàng?
+    es: Hoy voy fatal de trabajo, ¿qué tal mañana a mediodía?
+    en: I'm too busy today, how about tomorrow at lunch?
+  - hanzi: 今天真的不行，太忙了。明天中午怎么样？
+    pinyin: Jīntiān zhēnde bù xíng, tài máng le. Míngtiān zhōngwǔ zěnmeyàng?
+    es: Hoy de verdad que no puedo, voy a tope. ¿Mañana a mediodía?
+    en: Today I really can't, I'm swamped. How about tomorrow at lunch?
+  words:
+  - w.jintian
+  - w.xiaban
+  - w.yiqi
+  - w.chifan
+  - w.ma
+  - e.buxing
+  - w.mingtian
+  - w.zhongwu
+  - w.tai
+  - w.mang
+  - w.le
+  - w.zenmeyang
+  - w.zhende
+  outside: []
+- id: sit.trabajo.client-speaks-chinese
+  context:
+    es: 'En una reunión en Madrid, un cliente chino te pregunta sorprendido:'
+    en: 'At a meeting in Madrid, a Chinese client asks you, surprised:'
+  speaker:
+    zh: 客户
+    es: cliente
+    en: client
+    voice: zh-CN-YunzeNeural
+  line:
+    hanzi: 你会中文吗？
+    pinyin: Nǐ huì Zhōngwén ma?
+    es: ¿Sabes chino?
+    en: You speak Chinese?
+  intention:
+    es: 'Un poco: lo estás estudiando.'
+    en: 'A little: you are learning it.'
+  answers:
+  - hanzi: 会一点。
+    pinyin: Huì yìdiǎn.
+    es: Un poco.
+    en: A little.
+  - hanzi: 会一点，我每天学习。
+    pinyin: Huì yìdiǎn, wǒ měitiān xuéxí.
+    es: Un poco, estudio todos los días.
+    en: A little, I study every day.
+  - hanzi: 会一点，还在学习呢。
+    pinyin: Huì yìdiǎn, hái zài xuéxí ne.
+    es: Un poquito, todavía estoy aprendiendo.
+    en: A little, I'm still learning.
+  words:
+  - w.ni
+  - w.hui.can
+  - w.zhongwen
+  - w.ma
+  - w.yidian
+  - w.wo
+  - w.meitian
+  - w.xuexi
+  - w.hai.still
+  - w.zai.at
+  - w.ne
+  outside: []

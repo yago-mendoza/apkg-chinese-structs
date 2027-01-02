@@ -410,3 +410,351 @@ situations:
   - w.ni
   - w.ge
   outside: []
+- id: sit.comida.just-water
+  context:
+    es: 'En casa de un amigo en Madrid, nada más sentarte, te pregunta:'
+    en: 'At a friend''s flat in Madrid, as soon as you sit down, he asks you:'
+  speaker:
+    zh: 朋友
+    es: amigo
+    en: friend
+    voice: zh-CN-YunxiNeural
+  line:
+    hanzi: 你想喝什么？
+    pinyin: Nǐ xiǎng hē shénme?
+    es: ¿Qué quieres beber?
+    en: What would you like to drink?
+  intention:
+    es: 'Hoy no bebes alcohol: solo quieres un poco de agua.'
+    en: 'No alcohol today: you just want a little water.'
+  answers:
+  - hanzi: 水，谢谢。
+    pinyin: Shuǐ, xièxie.
+    es: Agua, gracias.
+    en: Water, thanks.
+  - hanzi: 我今天不喝酒，喝水。
+    pinyin: Wǒ jīntiān bù hē jiǔ, hē shuǐ.
+    es: Hoy no bebo alcohol, tomo agua.
+    en: I'm not drinking today, I'll have water.
+  - hanzi: 今天不喝酒了，给我一点水就行。
+    pinyin: Jīntiān bù hē jiǔ le, gěi wǒ yìdiǎn shuǐ jiù xíng.
+    es: Hoy paso del alcohol; con un poco de agua me vale.
+    en: No drinking for me today; a bit of water is fine.
+  words:
+  - w.ni
+  - w.xiang
+  - w.he.drink
+  - w.shenme
+  - w.shui
+  - e.xiexie
+  - w.wo
+  - w.jintian
+  - w.bu
+  - w.jiu.alcohol
+  - w.le
+  - w.gei.to
+  - w.yidian
+  - w.jiu
+  - w.xing.ok
+  outside: []
+- id: sit.comida.skipped-breakfast
+  context:
+    es: 'A media mañana, en la oficina, una compañera te ve la cara y te pregunta:'
+    en: 'Mid-morning at the office, a colleague looks at your face and asks you:'
+  speaker:
+    zh: 同事
+    es: compañera
+    en: colleague
+    voice: zh-CN-XiaoyiNeural
+  line:
+    hanzi: 你吃早饭了吗？
+    pinyin: Nǐ chī zǎofàn le ma?
+    es: ¿Has desayunado?
+    en: Have you had breakfast?
+  intention:
+    es: 'No: por la mañana ibas muy liado; ya comerás más a mediodía.'
+    en: 'No: the morning was too busy; you''ll eat more at lunch.'
+  answers:
+  - hanzi: 没吃，没时间。
+    pinyin: Méi chī, méi shíjiān.
+    es: No, no he tenido tiempo.
+    en: No, no time.
+  - hanzi: 还没吃，早上太忙了。
+    pinyin: Hái méi chī, zǎoshang tài máng le.
+    es: Todavía no, la mañana ha sido una locura.
+    en: Not yet, the morning was too busy.
+  - hanzi: 没呢，早上太忙了，中午多吃一点。
+    pinyin: Méi ne, zǎoshang tài máng le, zhōngwǔ duō chī yìdiǎn.
+    es: Qué va, por la mañana no he parado; a mediodía comeré más.
+    en: Nope, the morning was crazy; I'll eat a bit more at lunch.
+  words:
+  - w.ni
+  - w.chi
+  - w.zaofan
+  - w.le
+  - w.ma
+  - w.mei
+  - w.shijian
+  - w.hai.still
+  - w.zaoshang
+  - w.tai
+  - w.mang
+  - w.ne
+  - w.zhongwu
+  - w.duo
+  - w.yidian
+  outside: []
+- id: sit.comida.friend-beef-noodles
+  context:
+    es: 'Tu amiga china te ha preparado fideos con ternera y te mira mientras pruebas el primer bocado:'
+    en: 'Your Chinese friend has made you beef noodles and watches you take the first bite:'
+  speaker:
+    zh: 朋友
+    es: amiga
+    en: friend
+    voice: zh-CN-XiaoxiaoNeural
+  line:
+    hanzi: 怎么样？好吃吗？
+    pinyin: Zěnmeyàng? Hǎochī ma?
+    es: ¿Qué tal? ¿Está bueno?
+    en: How is it? Is it good?
+  intention:
+    es: Está riquísimo, pero pica muchísimo para ti.
+    en: It's delicious, but far too spicy for you.
+  answers:
+  - hanzi: 好吃，太辣了！
+    pinyin: Hǎochī, tài là le!
+    es: ¡Rico, pero pica muchísimo!
+    en: Tasty, too spicy!
+  - hanzi: 很好吃，但是太辣了。
+    pinyin: Hěn hǎochī, dànshì tài là le.
+    es: Está muy rico, pero pica demasiado.
+    en: It's really good, but it's too spicy.
+  - hanzi: 好吃是好吃，可是太辣了！
+    pinyin: Hǎochī shì hǎochī, kěshì tài là le!
+    es: Rico, lo que se dice rico, sí; pero ¡cómo pica!
+    en: Tasty it is, but it's way too spicy!
+  words:
+  - w.zenmeyang
+  - w.haochi
+  - w.ma
+  - w.tai
+  - w.la
+  - w.le
+  - w.hen
+  - w.danshi
+  - w.shi
+  - w.keshi
+  outside: []
+- id: sit.comida.mum-lunch-call
+  context:
+    es: 'Un domingo, tu madre te llama por videollamada y te pregunta:'
+    en: 'On a Sunday, your mum video-calls you and asks:'
+  speaker:
+    zh: 妈妈
+    es: madre
+    en: mum
+    voice: zh-CN-XiaoqiuNeural
+  line:
+    hanzi: 中午吃什么了？
+    pinyin: Zhōngwǔ chī shénme le?
+    es: ¿Qué has comido a mediodía?
+    en: What did you have for lunch?
+  intention:
+    es: 'Poca cosa: unos fideos, tú solo en casa.'
+    en: 'Not much: some noodles, on your own at home.'
+  answers:
+  - hanzi: 面条。
+    pinyin: Miàntiáo.
+    es: Fideos.
+    en: Noodles.
+  - hanzi: 我一个人，吃了面条。
+    pinyin: Wǒ yí ge rén, chī le miàntiáo.
+    es: Estaba solo, he comido fideos.
+    en: I was on my own, I had noodles.
+  - hanzi: 没吃什么，一个人吃了点面条。
+    pinyin: Méi chī shénme, yí ge rén chī le diǎn miàntiáo.
+    es: Nada especial; solo, me he hecho unos fideos.
+    en: Nothing much; on my own, I just had some noodles.
+  words:
+  - w.zhongwu
+  - w.chi
+  - w.shenme
+  - w.le
+  - w.miantiao
+  - w.wo
+  - e.yigeren
+  - w.mei
+  - w.dian.bit
+  outside: []
+- id: sit.comida.no-pork
+  context:
+    es: 'En una comida de trabajo en Pekín, un compañero te acerca un plato y te pregunta:'
+    en: 'At a work lunch in Beijing, a colleague passes you a plate and asks:'
+  speaker:
+    zh: 同事
+    es: compañero
+    en: colleague
+    voice: zh-CN-YunjianNeural
+  line:
+    hanzi: 你吃猪肉吗？
+    pinyin: Nǐ chī zhūròu ma?
+    es: ¿Comes cerdo?
+    en: Do you eat pork?
+  intention:
+    es: Cerdo no comes, pero pollo sí.
+    en: You don't eat pork, but chicken is fine.
+  answers:
+  - hanzi: 不吃，鸡肉可以。
+    pinyin: Bù chī, jīròu kěyǐ.
+    es: No, pero pollo sí.
+    en: No, chicken is OK.
+  - hanzi: 我不吃猪肉，鸡肉可以。
+    pinyin: Wǒ bù chī zhūròu, jīròu kěyǐ.
+    es: No como cerdo, el pollo sí.
+    en: I don't eat pork, chicken is fine.
+  - hanzi: 猪肉我不吃，鸡肉行。
+    pinyin: Zhūròu wǒ bù chī, jīròu xíng.
+    es: El cerdo no lo como; el pollo, sin problema.
+    en: Pork I don't eat; chicken's fine.
+  words:
+  - w.ni
+  - w.chi
+  - w.zhurou
+  - w.ma
+  - w.bu
+  - w.jirou
+  - w.keyi
+  - w.wo
+  - w.xing.ok
+  outside: []
+- id: sit.comida.kid-dinner-dumplings
+  context:
+    es: 'Por la tarde, tu hijo pequeño entra en la cocina y te pregunta:'
+    en: 'In the late afternoon, your young son comes into the kitchen and asks:'
+  speaker:
+    zh: 儿子
+    es: hijo
+    en: son
+    voice: zh-CN-YunxiaNeural
+  line:
+    hanzi: 晚上吃什么啊？
+    pinyin: Wǎnshang chī shénme a?
+    es: ¿Qué cenamos?
+    en: What's for dinner?
+  intention:
+    es: Jiaozi, que es lo que más le gusta.
+    en: Jiaozi, his favourite.
+  answers:
+  - hanzi: 饺子！
+    pinyin: Jiǎozi!
+    es: ¡Jiaozi!
+    en: Dumplings!
+  - hanzi: 晚上吃饺子，你喜欢的。
+    pinyin: Wǎnshang chī jiǎozi, nǐ xǐhuan de.
+    es: Esta noche jiaozi, los que te gustan.
+    en: Dumplings tonight, the ones you like.
+  - hanzi: 吃饺子，你最喜欢的！
+    pinyin: Chī jiǎozi, nǐ zuì xǐhuan de!
+    es: ¡Jiaozi, tus favoritos!
+    en: Dumplings, your favourite!
+  words:
+  - w.wanshang
+  - w.chi
+  - w.shenme
+  - w.a.particle
+  - w.jiaozi
+  - w.ni
+  - w.xihuan
+  - w.de
+  - w.zui
+  outside: []
+- id: sit.comida.flatmate-drinks
+  context:
+    es: 'Un viernes, tu compañero de piso abre la nevera y te pregunta:'
+    en: 'On a Friday, your flatmate opens the fridge and asks you:'
+  speaker:
+    zh: 室友
+    es: compañero de piso
+    en: flatmate
+    voice: zh-CN-YunxiNeural
+  line:
+    hanzi: 晚上喝一点酒？
+    pinyin: Wǎnshang hē yìdiǎn jiǔ?
+    es: ¿Tomamos algo esta noche?
+    en: A few drinks tonight?
+  intention:
+    es: 'Te apuntas, pero solo un poco: mañana trabajas.'
+    en: 'You''re in, but only a little: you work tomorrow.'
+  answers:
+  - hanzi: 好，就一点。
+    pinyin: Hǎo, jiù yìdiǎn.
+    es: Vale, solo un poco.
+    en: OK, just a little.
+  - hanzi: 好的，可是我明天上班。
+    pinyin: Hǎo de, kěshì wǒ míngtiān shàngbān.
+    es: Vale, pero mañana trabajo.
+    en: Sure, but I work tomorrow.
+  - hanzi: 喝一点可以，明天还要上班。
+    pinyin: Hē yìdiǎn kěyǐ, míngtiān hái yào shàngbān.
+    es: Un poquito sí, que mañana toca currar.
+    en: A little is fine, I've got work tomorrow.
+  words:
+  - w.wanshang
+  - w.he.drink
+  - w.yidian
+  - w.jiu.alcohol
+  - w.hao
+  - w.jiu
+  - e.haode
+  - w.keshi
+  - w.wo
+  - w.mingtian
+  - w.shangban
+  - w.keyi
+  - w.hai.still
+  - w.yao
+  outside: []
+- id: sit.comida.no-rice-gym
+  context:
+    es: 'En la cena, tu padre ve que no tocas el arroz y te pregunta:'
+    en: 'At dinner, your dad sees you haven''t touched the rice and asks:'
+  speaker:
+    zh: 爸爸
+    es: padre
+    en: dad
+    voice: zh-CN-YunzeNeural
+  line:
+    hanzi: 你怎么不吃米饭？
+    pinyin: Nǐ zěnme bù chī mǐfàn?
+    es: ¿Por qué no comes arroz?
+    en: Why aren't you eating the rice?
+  intention:
+    es: Vas al gimnasio todos los días y por la noche ya no comes arroz, solo pollo.
+    en: You go to the gym every day and no longer eat rice at night, just chicken.
+  answers:
+  - hanzi: 我晚上不吃米饭。
+    pinyin: Wǒ wǎnshang bù chī mǐfàn.
+    es: Por la noche no como arroz.
+    en: I don't eat rice at night.
+  - hanzi: 晚上不吃米饭，我吃鸡肉。
+    pinyin: Wǎnshang bù chī mǐfàn, wǒ chī jīròu.
+    es: Por la noche no tomo arroz, como pollo.
+    en: No rice at night, I eat chicken.
+  - hanzi: 我每天健身，晚上不吃米饭了。
+    pinyin: Wǒ měitiān jiànshēn, wǎnshang bù chī mǐfàn le.
+    es: Ahora voy al gimnasio cada día; por la noche ya no como arroz.
+    en: I work out every day now; I've stopped eating rice at night.
+  words:
+  - w.ni
+  - w.zenme
+  - w.bu
+  - w.chi
+  - w.mifan
+  - w.wo
+  - w.wanshang
+  - w.jirou
+  - w.meitian
+  - w.jianshen
+  - w.le
+  outside: []

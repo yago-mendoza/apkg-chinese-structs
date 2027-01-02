@@ -396,3 +396,136 @@ situations:
   - w.zhebian
   outside:
   - 下个月
+- id: sit.lugares.toilet-stranger
+  context:
+    es: 'En un centro comercial de Shanghái, una turista te para y te pregunta:'
+    en: 'In a Shanghai shopping mall, a tourist stops you and asks:'
+  speaker:
+    zh: 游客
+    es: turista
+    en: tourist
+    voice: zh-CN-XiaochenNeural
+  line:
+    hanzi: 请问，洗手间在哪里？
+    pinyin: Qǐngwèn, xǐshǒujiān zài nǎlǐ?
+    es: Perdone, ¿dónde está el baño?
+    en: Excuse me, where's the toilet?
+  intention:
+    es: 'No lo sabes: tú tampoco eres de aquí.'
+    en: 'You do not know: you are not from here either.'
+  answers:
+  - hanzi: 对不起，不知道。
+    pinyin: Duìbuqǐ, bù zhīdào.
+    es: Lo siento, no lo sé.
+    en: Sorry, I don't know.
+  - hanzi: 对不起，我不是这里的人。
+    pinyin: Duìbuqǐ, wǒ bú shì zhèlǐ de rén.
+    es: Lo siento, no soy de aquí.
+    en: Sorry, I'm not from here.
+  - hanzi: 啊，对不起，我也不是这里的人。
+    pinyin: À, duìbuqǐ, wǒ yě bú shì zhèlǐ de rén.
+    es: Ay, lo siento, yo tampoco soy de aquí.
+    en: Oh, sorry, I'm not from here either.
+  words:
+  - e.qingwen
+  - w.xishoujian
+  - w.zai.at
+  - w.nali
+  - w.duibuqi
+  - w.bu
+  - w.zhidao
+  - w.wo
+  - w.shi
+  - w.zheli
+  - w.de
+  - w.ren
+  - w.a.particle
+  - w.ye
+  outside: []
+- id: sit.lugares.supermarket-errand
+  context:
+    es: 'En casa, tu compañero de piso te ve ponerte la chaqueta y te pregunta:'
+    en: 'At home, your flatmate sees you putting your jacket on and asks:'
+  speaker:
+    zh: 室友
+    es: compañero de piso
+    en: flatmate
+    voice: zh-CN-YunjianNeural
+  line:
+    hanzi: 你去超市吗？
+    pinyin: Nǐ qù chāoshì ma?
+    es: ¿Vas al súper?
+    en: Are you going to the supermarket?
+  intention:
+    es: Sí, y te ofreces a traerle algo.
+    en: Yes, and you offer to bring him something.
+  answers:
+  - hanzi: 去，你要什么？
+    pinyin: Qù, nǐ yào shénme?
+    es: Sí, ¿quieres algo?
+    en: Yes, what do you want?
+  - hanzi: 去啊，你要什么东西吗？
+    pinyin: Qù a, nǐ yào shénme dōngxi ma?
+    es: Sí, ¿necesitas alguna cosa?
+    en: Yeah, do you need anything?
+  - hanzi: 对，去。要我帮你带什么吗？
+    pinyin: Duì, qù. Yào wǒ bāng nǐ dài shénme ma?
+    es: Sí, voy. ¿Te traigo algo?
+    en: Yeah, I am. Want me to get you anything?
+  words:
+  - w.ni
+  - w.qu
+  - w.chaoshi
+  - w.ma
+  - w.yao
+  - w.shenme
+  - w.a.particle
+  - w.dongxi
+  - w.dui
+  - w.wo
+  - w.bang
+  - w.dai.take
+  outside: []
+- id: sit.lugares.still-at-gym
+  context:
+    es: 'Has quedado con una amiga y, como no llegas, te llama al móvil:'
+    en: 'You have arranged to meet a friend and, as you are not there yet, she calls you:'
+  speaker:
+    zh: 朋友
+    es: amiga
+    en: friend
+    voice: zh-CN-XiaoxiaoNeural
+  line:
+    hanzi: 喂，你在哪里？
+    pinyin: Wéi, nǐ zài nǎlǐ?
+    es: Oye, ¿dónde estás?
+    en: Hey, where are you?
+  intention:
+    es: Sigues en el gimnasio, pero ya casi has terminado.
+    en: You are still at the gym, but almost done.
+  answers:
+  - hanzi: 健身房，快好了！
+    pinyin: Jiànshēnfáng, kuài hǎo le!
+    es: En el gimnasio, ¡ya casi termino!
+    en: At the gym, nearly done!
+  - hanzi: 我在健身房，快好了。
+    pinyin: Wǒ zài jiànshēnfáng, kuài hǎo le.
+    es: Estoy en el gimnasio, ya casi termino.
+    en: I'm at the gym, almost done.
+  - hanzi: 还在健身房呢，快好了快好了！
+    pinyin: Hái zài jiànshēnfáng ne, kuài hǎo le kuài hǎo le!
+    es: Sigo en el gimnasio, ¡ya acabo, ya acabo!
+    en: Still at the gym, almost done, almost done!
+  words:
+  - w.wei.hello
+  - w.ni
+  - w.zai.at
+  - w.nali
+  - w.jianshenfang
+  - w.kuai.fast
+  - w.hao
+  - w.le
+  - w.wo
+  - w.hai.still
+  - w.ne
+  outside: []

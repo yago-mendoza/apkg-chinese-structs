@@ -501,3 +501,140 @@ situations:
   - w.zhen
   - w.xing.ok
   outside: []
+- id: sit.ocio.video-call-brother
+  context:
+    es: 'Tu hermano pequeño te manda un audio desde Chengdu:'
+    en: 'Your little brother sends you a voice message from Chengdu:'
+  speaker:
+    zh: 弟弟
+    es: hermano pequeño
+    en: little brother
+    voice: zh-CN-YunxiaNeural
+  line:
+    hanzi: 今天晚上打视频吗？
+    pinyin: Jīntiān wǎnshang dǎ shìpín ma?
+    es: ¿Hacemos videollamada esta noche?
+    en: Shall we video call tonight?
+  intention:
+    es: Sí, cuando salgas de trabajar; le llamas tú.
+    en: Yes, once you finish work; you will call him.
+  answers:
+  - hanzi: 好，下班了打。
+    pinyin: Hǎo, xiàbān le dǎ.
+    es: Vale, cuando salga del trabajo.
+    en: OK, after work.
+  - hanzi: 好啊，我下班了给你打视频。
+    pinyin: Hǎo a, wǒ xiàbān le gěi nǐ dǎ shìpín.
+    es: Vale, cuando salga del trabajo te hago una videollamada.
+    en: Sure, I'll video call you after work.
+  - hanzi: 行啊，等我下班了给你打。
+    pinyin: Xíng a, děng wǒ xiàbān le gěi nǐ dǎ.
+    es: Hecho, cuando salga del trabajo te llamo.
+    en: Sure, I'll call you once I'm off work.
+  words:
+  - w.jintian
+  - w.wanshang
+  - w.da.play
+  - w.shipin
+  - w.ma
+  - w.hao
+  - w.xiaban
+  - w.le
+  - w.a.particle
+  - w.wo
+  - w.gei.to
+  - w.ni
+  - w.xing.ok
+  - w.deng
+  outside: []
+- id: sit.ocio.tv-after-shower
+  context:
+    es: 'De visita en casa de tus padres, después de cenar tu padre te dice:'
+    en: 'Visiting your parents, after dinner your father says:'
+  speaker:
+    zh: 爸爸
+    es: padre
+    en: father
+    voice: zh-CN-YunzeNeural
+  line:
+    hanzi: 一起看电视吗？
+    pinyin: Yìqǐ kàn diànshì ma?
+    es: ¿Vemos la tele juntos?
+    en: Watch some TV together?
+  intention:
+    es: Te apetece, pero antes te duchas.
+    en: You would like to, but you will shower first.
+  answers:
+  - hanzi: 好，我先洗澡。
+    pinyin: Hǎo, wǒ xiān xǐzǎo.
+    es: Vale, primero me ducho.
+    en: OK, I'll shower first.
+  - hanzi: 好啊，可是我想先洗澡。
+    pinyin: Hǎo a, kěshì wǒ xiǎng xiān xǐzǎo.
+    es: Vale, pero antes quiero ducharme.
+    en: Sure, but I want to shower first.
+  - hanzi: 行啊，我先洗澡，很快的！
+    pinyin: Xíng a, wǒ xiān xǐzǎo, hěn kuài de!
+    es: Venga, me ducho primero, ¡es un momento!
+    en: Sure, I'll shower first, won't be long!
+  words:
+  - w.yiqi
+  - w.kan
+  - w.dianshi
+  - w.ma
+  - w.hao
+  - w.wo
+  - w.xian.first
+  - w.xizao
+  - w.a.particle
+  - w.keshi
+  - w.xiang
+  - w.xing.ok
+  - w.hen
+  - w.kuai.fast
+  - w.de
+  outside: []
+- id: sit.ocio.funny-video
+  context:
+    es: 'En el sofá, tu amigo te pone el móvil delante muerto de risa y te dice:'
+    en: 'On the sofa, your friend shoves his phone at you, cracking up, and says:'
+  speaker:
+    zh: 朋友
+    es: amigo
+    en: friend
+    voice: zh-CN-YunxiNeural
+  line:
+    hanzi: 快看快看！笑死我了！
+    pinyin: Kuài kàn kuài kàn! Xiào sǐ wǒ le!
+    es: ¡Mira, mira! ¡Me parto!
+    en: Look, look! I'm dying!
+  intention:
+    es: 'No le ves la gracia: no lo has pillado.'
+    en: 'You do not see what is funny: you did not get it.'
+  answers:
+  - hanzi: 我没懂。
+    pinyin: Wǒ méi dǒng.
+    es: No lo pillo.
+    en: I don't get it.
+  - hanzi: 我看了，可是没看明白。
+    pinyin: Wǒ kàn le, kěshì méi kàn míngbai.
+    es: Lo he visto, pero no lo he entendido.
+    en: I watched it, but I didn't get it.
+  - hanzi: 啊？哪里好笑了？我没看明白。
+    pinyin: Á? Nǎlǐ hǎoxiào le? Wǒ méi kàn míngbai.
+    es: ¿Eh? ¿Dónde está la gracia? No lo he pillado.
+    en: Huh? What's funny? I didn't get it.
+  words:
+  - w.kuai.fast
+  - w.kan
+  - e.xiaosiwole
+  - w.wo
+  - w.mei
+  - w.dong
+  - w.le
+  - w.keshi
+  - w.mingbai
+  - w.a.particle
+  - w.nali
+  outside:
+  - 好笑
