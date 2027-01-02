@@ -1,0 +1,187 @@
+# Situations: numeros. Something said to me and three ways to answer what I want to say. Format: docs/design.md, «Situaciones».
+situations:
+- id: sit.numeros.sofa-delivery
+  context:
+    es: 'En la tienda de muebles, el dependiente que te llevará el sofá te pregunta:'
+    en: 'At the furniture shop, the assistant who will deliver your sofa asks:'
+  speaker:
+    zh: 服务员
+    es: dependiente
+    en: shop assistant
+    voice: zh-CN-YunxiNeural
+  line:
+    hanzi: 你住几号楼？几楼？
+    pinyin: Nǐ zhù jǐ hào lóu? Jǐ lóu?
+    es: ¿En qué portal vives? ¿Qué piso?
+    en: Which building do you live in? Which floor?
+  intention:
+    es: Vives en el portal ocho, en el piso doce.
+    en: You live in building eight, on the twelfth floor.
+  answers:
+  - hanzi: 八号楼，十二楼。
+    pinyin: Bā hào lóu, shí'èr lóu.
+    es: Portal ocho, piso doce.
+    en: Building eight, twelfth floor.
+  - hanzi: 我住八号楼，十二楼。
+    pinyin: Wǒ zhù bā hào lóu, shí'èr lóu.
+    es: Vivo en el portal ocho, piso doce.
+    en: I live in building eight, twelfth floor.
+  - hanzi: 八号楼，在十二楼，有点高啊。
+    pinyin: Bā hào lóu, zài shí'èr lóu, yǒudiǎn gāo a.
+    es: Portal ocho, en el doce; está algo alto, ¿eh?
+    en: Building eight, on the twelfth; it's a bit high up.
+  words:
+  - w.ni
+  - w.zhu.live
+  - w.ji
+  - w.hao.date
+  - w.lou
+  - w.ba
+  - w.num.shi
+  - w.num.er
+  - w.wo
+  - w.zai.at
+  - w.youdian
+  - w.gao
+  - w.a.particle
+  outside: []
+- id: sit.numeros.age-guess
+  context:
+    es: 'En un banco del parque, una señora mayor muy curiosa te pregunta:'
+    en: 'On a park bench, a very curious older lady asks you:'
+  speaker:
+    zh: 奶奶
+    es: señora mayor
+    en: old lady
+    voice: zh-CN-XiaoqiuNeural
+  line:
+    hanzi: 你多大了？有三十岁吗？
+    pinyin: Nǐ duō dà le? Yǒu sānshí suì ma?
+    es: ¿Cuántos años tienes? ¿Treinta?
+    en: How old are you? Thirty?
+  intention:
+    es: Qué va, tienes solo veintiséis.
+    en: Not at all, you're only twenty-six.
+  answers:
+  - hanzi: 没有，我二十六。
+    pinyin: Méiyǒu, wǒ èrshíliù.
+    es: No, tengo veintiséis.
+    en: No, I'm twenty-six.
+  - hanzi: 没有，我今年二十六岁。
+    pinyin: Méiyǒu, wǒ jīnnián èrshíliù suì.
+    es: No, este año cumplo veintiséis.
+    en: No, I'm twenty-six this year.
+  - hanzi: 哪有啊，我才二十六！
+    pinyin: Nǎ yǒu a, wǒ cái èrshíliù!
+    es: ¡Qué va, si solo tengo veintiséis!
+    en: No way, I'm only twenty-six!
+  words:
+  - w.ni
+  - w.duoda
+  - w.le
+  - w.you.have
+  - w.num.san
+  - w.num.shi
+  - w.sui
+  - w.ma
+  - w.meiyou
+  - w.wo
+  - w.num.er
+  - w.num.liu
+  - w.jinnian
+  - w.na.which
+  - w.a.particle
+  - w.cai.only
+  outside: []
+- id: sit.numeros.apples-market
+  context:
+    es: 'En el mercado, el frutero te pregunta:'
+    en: 'At the market, the fruit seller asks you:'
+  speaker:
+    zh: 老板
+    es: frutero
+    en: fruit seller
+    voice: zh-CN-YunjianNeural
+  line:
+    hanzi: 苹果要几斤？
+    pinyin: Píngguǒ yào jǐ jīn?
+    es: ¿Cuántos jin de manzanas?
+    en: How many jin of apples?
+  intention:
+    es: Tres, y le preguntas cuánto es en total.
+    en: Three, and you ask how much it comes to.
+  answers:
+  - hanzi: 三斤，多少钱？
+    pinyin: Sān jīn, duōshao qián?
+    es: Tres, ¿cuánto es?
+    en: Three, how much?
+  - hanzi: 我要三斤，一共多少钱？
+    pinyin: Wǒ yào sān jīn, yígòng duōshao qián?
+    es: Quiero tres, ¿cuánto es en total?
+    en: I'll take three, how much altogether?
+  - hanzi: 来三斤吧，一共多少钱？
+    pinyin: Lái sān jīn ba, yígòng duōshao qián?
+    es: Póngame tres, ¿cuánto es todo?
+    en: Give me three, what's the total?
+  words:
+  - w.pingguo
+  - w.yao
+  - w.ji
+  - w.jin.weight
+  - w.num.san
+  - e.duoshaoqian
+  - w.wo
+  - w.yigong
+  - w.lai
+  - w.ba.particle
+  outside: []
+- id: sit.numeros.running-distance
+  context:
+    es: 'El lunes por la mañana, un compañero te pregunta:'
+    en: 'On Monday morning, a colleague asks you:'
+  speaker:
+    zh: 同事
+    es: compañero
+    en: colleague
+    voice: zh-CN-YunxiNeural
+  line:
+    hanzi: 你昨天跑了多少公里？
+    pinyin: Nǐ zuótiān pǎo le duōshao gōnglǐ?
+    es: ¿Cuántos kilómetros corriste ayer?
+    en: How many kilometres did you run yesterday?
+  intention:
+    es: Unos diez, pero la mitad los hiciste andando.
+    en: About ten, but you walked half of them.
+  answers:
+  - hanzi: 十公里，走了一半。
+    pinyin: Shí gōnglǐ, zǒu le yíbàn.
+    es: Diez, la mitad andando.
+    en: Ten, I walked half.
+  - hanzi: 大概十公里，可是一半是走的。
+    pinyin: Dàgài shí gōnglǐ, kěshì yíbàn shì zǒu de.
+    es: Unos diez, pero la mitad fue andando.
+    en: About ten, but half of it was walking.
+  - hanzi: 十公里左右吧，不过有一半是走路的！
+    pinyin: Shí gōnglǐ zuǒyòu ba, búguò yǒu yíbàn shì zǒulù de!
+    es: Unos diez, ¡aunque la mitad fue andando!
+    en: About ten, though half of it was walking!
+  words:
+  - w.ni
+  - w.zuotian
+  - w.pao
+  - w.le
+  - w.duoshao
+  - w.gongli
+  - w.num.shi
+  - w.zou
+  - w.yiban
+  - w.dagai
+  - w.keshi
+  - w.shi
+  - w.de
+  - w.zuoyou
+  - w.ba.particle
+  - w.buguo
+  - w.you.have
+  - w.zoulu
+  outside: []

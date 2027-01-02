@@ -1,0 +1,341 @@
+# Situations: orientarse. Something said to me and three ways to answer what I want to say. Format: docs/design.md, «Situaciones».
+situations:
+- id: sit.orientarse.bank-nearby
+  context:
+    es: 'En la calle, un señor mayor con prisa te pregunta:'
+    en: 'In the street, an older man in a hurry asks you:'
+  speaker:
+    zh: 先生
+    es: señor
+    en: gentleman
+    voice: zh-CN-YunzeNeural
+  line:
+    hanzi: 请问，银行离这里远吗？
+    pinyin: Qǐngwèn, yínháng lí zhèlǐ yuǎn ma?
+    es: Perdone, ¿el banco queda lejos de aquí?
+    en: Excuse me, is the bank far from here?
+  intention:
+    es: 'No: está a cinco minutos andando; en el cruce, a la izquierda.'
+    en: 'No: it''s five minutes'' walk; turn left at the crossing.'
+  answers:
+  - hanzi: 不远，路口往左。
+    pinyin: Bù yuǎn, lùkǒu wǎng zuǒ.
+    es: No está lejos; en el cruce, a la izquierda.
+    en: Not far; left at the crossing.
+  - hanzi: 不远，走路五分钟，到路口往左走。
+    pinyin: Bù yuǎn, zǒulù wǔ fēnzhōng, dào lùkǒu wǎng zuǒ zǒu.
+    es: No está lejos, cinco minutos andando; en el cruce, a la izquierda.
+    en: Not far, five minutes' walk; at the crossing, go left.
+  - hanzi: 不远不远，走五分钟，到了路口往左边走就是。
+    pinyin: Bù yuǎn bù yuǎn, zǒu wǔ fēnzhōng, dàole lùkǒu wǎng zuǒbian zǒu jiù shì.
+    es: Qué va, cinco minutos; llega al cruce, gira a la izquierda y ahí está.
+    en: Not far at all, five minutes; at the crossing go left and you're there.
+  words:
+  - e.qingwen
+  - w.yinhang
+  - w.li.from
+  - w.zheli
+  - w.yuan.far
+  - w.ma
+  - w.bu
+  - w.lukou
+  - w.wang
+  - w.zuo.left
+  - w.zoulu
+  - w.num.wu
+  - w.fenzhong
+  - w.dao.reach
+  - w.zou
+  - w.le
+  - w.zuobian
+  - w.jiushi
+  outside: []
+- id: sit.orientarse.friend-lost
+  context:
+    es: 'Habéis quedado y tu amiga te llama por teléfono:'
+    en: 'You''re meeting up, and your friend phones you:'
+  speaker:
+    zh: 朋友
+    es: amiga
+    en: friend
+    voice: zh-CN-XiaoyiNeural
+  line:
+    hanzi: 我迷路了，你在哪里？
+    pinyin: Wǒ mílù le, nǐ zài nǎlǐ?
+    es: Me he perdido, ¿dónde estás?
+    en: I'm lost, where are you?
+  intention:
+    es: Estás en la puerta de la biblioteca, enfrente del parque.
+    en: You're at the library entrance, opposite the park.
+  answers:
+  - hanzi: 图书馆门口。
+    pinyin: Túshūguǎn ménkǒu.
+    es: En la puerta de la biblioteca.
+    en: At the library entrance.
+  - hanzi: 我在图书馆门口，公园对面。
+    pinyin: Wǒ zài túshūguǎn ménkǒu, gōngyuán duìmiàn.
+    es: Estoy en la puerta de la biblioteca, enfrente del parque.
+    en: I'm at the library entrance, opposite the park.
+  - hanzi: 我就在图书馆门口，公园对面，你过来吧。
+    pinyin: Wǒ jiù zài túshūguǎn ménkǒu, gōngyuán duìmiàn, nǐ guòlai ba.
+    es: Estoy justo en la puerta de la biblioteca, enfrente del parque; vente.
+    en: I'm right at the library entrance, opposite the park; come over.
+  words:
+  - w.wo
+  - w.milu
+  - w.le
+  - w.ni
+  - w.zai.at
+  - w.nali
+  - w.tushuguan
+  - w.menkou
+  - w.gongyuan
+  - w.duimian
+  - w.jiu
+  - w.guolai
+  - w.ba.particle
+  outside: []
+- id: sit.orientarse.taxi-stop-here
+  context:
+    es: 'Llegando en taxi, el conductor frena y te pregunta:'
+    en: 'Arriving by taxi, the driver slows down and asks:'
+  speaker:
+    zh: 司机
+    es: taxista
+    en: taxi driver
+    voice: zh-CN-YunzeNeural
+  line:
+    hanzi: 在这里停吗？
+    pinyin: Zài zhèlǐ tíng ma?
+    es: ¿Paro aquí?
+    en: Shall I stop here?
+  intention:
+    es: 'Un poco más adelante: en la puerta de la farmacia.'
+    en: 'A bit further on: outside the pharmacy.'
+  answers:
+  - hanzi: 往前一点，药店门口。
+    pinyin: Wǎng qián yìdiǎn, yàodiàn ménkǒu.
+    es: Un poco más adelante, en la farmacia.
+    en: A bit further, at the pharmacy.
+  - hanzi: 不是，再往前一点，在药店门口停。
+    pinyin: Bú shì, zài wǎng qián yìdiǎn, zài yàodiàn ménkǒu tíng.
+    es: No, un poco más adelante; pare en la puerta de la farmacia.
+    en: No, a bit further on; stop outside the pharmacy.
+  - hanzi: 再往前开一点，药店门口停就行。
+    pinyin: Zài wǎng qián kāi yìdiǎn, yàodiàn ménkǒu tíng jiù xíng.
+    es: Siga un poquito más; en la puerta de la farmacia me vale.
+    en: Go on a little more; outside the pharmacy is fine.
+  words:
+  - w.zai.at
+  - w.zheli
+  - w.ting.stop
+  - w.ma
+  - w.wang
+  - w.qian.before
+  - w.yidian
+  - w.yaodian
+  - w.menkou
+  - w.bu
+  - w.shi
+  - w.zai.again
+  - w.kai
+  - w.jiu
+  - w.xing.ok
+  outside: []
+- id: sit.orientarse.late-again
+  context:
+    es: 'Entras en la reunión y tu jefa te dice:'
+    en: 'You walk into the meeting and your boss says:'
+  speaker:
+    zh: 经理
+    es: jefa
+    en: boss
+    voice: zh-CN-XiaochenNeural
+  line:
+    hanzi: 你怎么又迟到了？
+    pinyin: Nǐ zěnme yòu chídào le?
+    es: ¿Cómo es que llegas tarde otra vez?
+    en: How come you're late again?
+  intention:
+    es: Había un atasco tremendo; la próxima vez vendrás en metro.
+    en: There was a terrible traffic jam; next time you'll come by metro.
+  answers:
+  - hanzi: 堵车，下次坐地铁。
+    pinyin: Dǔchē, xiàcì zuò dìtiě.
+    es: Atasco; la próxima vez, en metro.
+    en: Traffic; next time I'll take the metro.
+  - hanzi: 路上堵车了，下次我坐地铁来。
+    pinyin: Lùshang dǔchē le, xiàcì wǒ zuò dìtiě lái.
+    es: Había atasco por el camino; la próxima vez vengo en metro.
+    en: There was traffic on the way; next time I'll come by metro.
+  - hanzi: 对不起，今天太堵了！下次我还是坐地铁吧。
+    pinyin: Duìbuqǐ, jīntiān tài dǔ le! Xiàcì wǒ háishi zuò dìtiě ba.
+    es: Perdón, ¡hoy había un atasco horrible! La próxima vez mejor vengo en metro.
+    en: Sorry, the traffic was awful today! Next time I'd better take the metro.
+  words:
+  - w.ni
+  - w.zenme
+  - w.you.again
+  - w.chidao
+  - w.le
+  - w.duche
+  - w.xiaci
+  - w.zuo.sit
+  - w.ditie
+  - w.lushang
+  - w.wo
+  - w.lai
+  - w.duibuqi
+  - w.jintian
+  - w.tai
+  - w.haishi
+  - w.ba.particle
+  outside:
+  - 堵
+- id: sit.orientarse.passport-at-home
+  context:
+    es: 'Saliendo hacia el aeropuerto, tu amigo te pregunta:'
+    en: 'Setting off for the airport, your friend asks:'
+  speaker:
+    zh: 朋友
+    es: amigo
+    en: friend
+    voice: zh-CN-YunxiNeural
+  line:
+    hanzi: 护照带了吗？
+    pinyin: Hùzhào dài le ma?
+    es: ¿Llevas el pasaporte?
+    en: Have you got your passport?
+  intention:
+    es: ¡Vaya, no! Se te ha quedado en casa y vuelves a por él.
+    en: Oh no! You've left it at home and you're going back for it.
+  answers:
+  - hanzi: 哎呀，放家里了！
+    pinyin: Āiyā, fàng jiāli le!
+    es: ¡Ay, se ha quedado en casa!
+    en: Oh no, I left it at home!
+  - hanzi: 没带，护照放家里了，我回去拿。
+    pinyin: Méi dài, hùzhào fàng jiāli le, wǒ huíqu ná.
+    es: No lo llevo, está en casa; vuelvo a por él.
+    en: I haven't got it, it's at home; I'll go back for it.
+  - hanzi: 哎呀，忘家里了！我马上回去拿。
+    pinyin: Āiyā, wàng jiāli le! Wǒ mǎshàng huíqu ná.
+    es: ¡Ay, me lo he dejado en casa! Voy a por él ahora mismo.
+    en: Oh no, I left it at home! I'll go back and get it right now.
+  words:
+  - w.huzhao
+  - w.dai.take
+  - w.le
+  - w.ma
+  - e.aiya
+  - w.fang.put
+  - w.jiali
+  - w.mei
+  - w.wo
+  - w.huiqu
+  - w.na.take
+  - w.wang.forget
+  - w.mashang
+  outside: []
+- id: sit.orientarse.wrong-bus
+  context:
+    es: 'En una parada de autobús, una chica te pregunta:'
+    en: 'At a bus stop, a young woman asks you:'
+  speaker:
+    zh: 女生
+    es: chica
+    en: young woman
+    voice: zh-CN-XiaoyiNeural
+  line:
+    hanzi: 这个公交车去火车站吗？
+    pinyin: Zhège gōngjiāochē qù huǒchēzhàn ma?
+    es: ¿Este autobús va a la estación de tren?
+    en: Does this bus go to the train station?
+  intention:
+    es: No; que coja el metro, la estación está al otro lado de la calle.
+    en: No; she should take the metro, the station is across the street.
+  answers:
+  - hanzi: 不去，对面坐地铁。
+    pinyin: Bú qù, duìmiàn zuò dìtiě.
+    es: No, coge el metro de enfrente.
+    en: No, take the metro across the road.
+  - hanzi: 不去，你坐地铁吧，地铁站在马路对面。
+    pinyin: Bú qù, nǐ zuò dìtiě ba, dìtiězhàn zài mǎlù duìmiàn.
+    es: No, coge el metro; la estación está al otro lado de la calle.
+    en: No, take the metro; the station is across the street.
+  - hanzi: 这车不到，你去对面坐地铁，很方便。
+    pinyin: Zhè chē bú dào, nǐ qù duìmiàn zuò dìtiě, hěn fāngbiàn.
+    es: Este no llega; cruza y coge el metro, es muy cómodo.
+    en: This one doesn't go there; take the metro across the road, it's easy.
+  words:
+  - w.zhe
+  - w.ge
+  - w.gongjiaoche
+  - w.qu
+  - w.huochezhan
+  - w.ma
+  - w.bu
+  - w.duimian
+  - w.zuo.sit
+  - w.ditie
+  - w.ni
+  - w.ba.particle
+  - w.ditiezhan
+  - w.zai.at
+  - w.malu
+  - w.che
+  - w.dao.reach
+  - w.hen
+  - w.fangbian
+  outside: []
+- id: sit.orientarse.no-pickup
+  context:
+    es: 'Al salir del trabajo, un compañero se ofrece:'
+    en: 'Leaving work, a colleague offers:'
+  speaker:
+    zh: 同事
+    es: compañero
+    en: colleague
+    voice: zh-CN-YunjianNeural
+  line:
+    hanzi: 明天我开车去接你吧？
+    pinyin: Míngtiān wǒ kāichē qù jiē nǐ ba?
+    es: ¿Mañana paso a recogerte en coche?
+    en: Shall I pick you up by car tomorrow?
+  intention:
+    es: 'No hace falta: está cerca e irás en bici.'
+    en: 'No need: it''s close and you''ll go by bike.'
+  answers:
+  - hanzi: 不用，我骑自行车。
+    pinyin: Bú yòng, wǒ qí zìxíngchē.
+    es: No hace falta, voy en bici.
+    en: No need, I'll cycle.
+  - hanzi: 不用了，不远，我骑自行车去。
+    pinyin: Bú yòng le, bù yuǎn, wǒ qí zìxíngchē qù.
+    es: No hace falta, no está lejos; voy en bici.
+    en: No need, it's not far; I'll go by bike.
+  - hanzi: 不用不用，挺近的，我骑自行车过去就行。
+    pinyin: Bú yòng bú yòng, tǐng jìn de, wǒ qí zìxíngchē guòqu jiù xíng.
+    es: Que no, que está cerquita; voy en bici y listo.
+    en: No, no, it's pretty close; I'll just cycle over.
+  words:
+  - w.mingtian
+  - w.wo
+  - w.kaiche
+  - w.qu
+  - w.jie.pickup
+  - w.ni
+  - w.ba.particle
+  - w.buyong
+  - w.qi.ride
+  - w.zixingche
+  - w.le
+  - w.bu
+  - w.yuan.far
+  - w.ting.quite
+  - w.jin.near
+  - w.de
+  - w.guoqu
+  - w.jiu
+  - w.xing.ok
+  outside: []

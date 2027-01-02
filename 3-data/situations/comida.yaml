@@ -1,0 +1,412 @@
+# Situations: comida. Something said to me and three ways to answer what I want to say. Format: docs/design.md, «Situaciones».
+situations:
+- id: sit.comida.eat-more-full
+  context:
+    es: 'Cenando en casa de un amigo, su madre te llena otra vez el plato y te dice:'
+    en: 'Having dinner at a friend''s house, his mother fills your plate again and says:'
+  speaker:
+    zh: 阿姨
+    es: madre de tu amigo
+    en: friend's mother
+    voice: zh-CN-XiaoxiaoNeural
+  line:
+    hanzi: 多吃一点，别客气！
+    pinyin: Duō chī yìdiǎn, bié kèqi!
+    es: ¡Come un poco más, no te cortes!
+    en: Eat a bit more, don't be shy!
+  intention:
+    es: Estaba buenísimo, pero ya estás lleno.
+    en: It was delicious, but you're already full.
+  answers:
+  - hanzi: 我吃饱了，谢谢！
+    pinyin: Wǒ chī bǎo le, xièxie!
+    es: Estoy lleno, ¡gracias!
+    en: I'm full, thank you!
+  - hanzi: 太好吃了，可是我已经吃饱了。
+    pinyin: Tài hǎochī le, kěshì wǒ yǐjīng chī bǎo le.
+    es: Está riquísimo, pero ya estoy lleno.
+    en: It's delicious, but I'm already full.
+  - hanzi: 阿姨做的菜太好吃了，不过我真的吃饱了。
+    pinyin: Āyí zuò de cài tài hǎochī le, búguò wǒ zhēn de chī bǎo le.
+    es: Cocina usted de maravilla, pero de verdad que estoy lleno.
+    en: Your cooking is wonderful, but I'm really full.
+  words:
+  - w.duo
+  - w.chi
+  - w.yidian
+  - w.bie
+  - w.keqi
+  - w.wo
+  - w.bao.full
+  - w.le
+  - e.xiexie
+  - w.tai
+  - w.haochi
+  - w.keshi
+  - w.yijing
+  - w.ayi
+  - w.zuo.do
+  - w.de
+  - w.cai
+  - w.buguo
+  - w.zhende
+  outside: []
+- id: sit.comida.roommate-dumplings
+  context:
+    es: 'En la cocina, tu compañero de piso te enseña una olla y te dice:'
+    en: 'In the kitchen, your flatmate shows you a pot and says:'
+  speaker:
+    zh: 室友
+    es: compañero de piso
+    en: flatmate
+    voice: zh-CN-YunxiNeural
+  line:
+    hanzi: 我做了饺子，你吃吗？
+    pinyin: Wǒ zuò le jiǎozi, nǐ chī ma?
+    es: He hecho jiaozi, ¿quieres?
+    en: I made dumplings. Want some?
+  intention:
+    es: 'Sí, pero ya has cenado: solo un par.'
+    en: 'Yes, but you''ve already had dinner: just a couple.'
+  answers:
+  - hanzi: 好，我吃两个。
+    pinyin: Hǎo, wǒ chī liǎng ge.
+    es: Vale, me como dos.
+    en: OK, I'll have two.
+  - hanzi: 好啊，可是我吃过晚饭了，就吃两个吧。
+    pinyin: Hǎo a, kěshì wǒ chī guo wǎnfàn le, jiù chī liǎng ge ba.
+    es: Vale, pero ya he cenado; solo dos.
+    en: Sure, but I've had dinner already, so just two.
+  - hanzi: 我刚吃完晚饭，给我来两个尝一下！
+    pinyin: Wǒ gāng chī wán wǎnfàn, gěi wǒ lái liǎng ge cháng yíxià!
+    es: Acabo de cenar, ¡pero ponme dos para probar!
+    en: I just finished dinner, but give me two to try!
+  words:
+  - w.wo
+  - w.zuo.do
+  - w.le
+  - w.jiaozi
+  - w.ni
+  - w.chi
+  - w.ma
+  - w.hao
+  - w.liang.weight
+  - w.ge
+  - w.a.particle
+  - w.keshi
+  - w.guo.exp
+  - w.wanfan
+  - w.jiu
+  - w.ba.particle
+  - w.gang
+  - w.chiwan
+  - w.gei.to
+  - w.lai
+  - w.chang.taste
+  - w.yixia
+  outside: []
+- id: sit.comida.hotpot-no-spice
+  context:
+    es: 'En la oficina, a mediodía, una compañera se asoma y te dice:'
+    en: 'At the office, at noon, a colleague pops her head in and says:'
+  speaker:
+    zh: 同事
+    es: compañera
+    en: colleague
+    voice: zh-CN-XiaochenNeural
+  line:
+    hanzi: 中午一起去吃火锅吧？
+    pinyin: Zhōngwǔ yìqǐ qù chī huǒguō ba?
+    es: ¿Vamos juntos a comer hot pot a mediodía?
+    en: Shall we go for hot pot together at lunch?
+  intention:
+    es: Te apetece, pero no aguantas el picante.
+    en: You'd love to, but you can't handle spicy food.
+  answers:
+  - hanzi: 好，可是我怕辣。
+    pinyin: Hǎo, kěshì wǒ pà là.
+    es: Vale, pero no aguanto el picante.
+    en: OK, but I can't handle spice.
+  - hanzi: 好啊，不过我不能吃辣的。
+    pinyin: Hǎo a, búguò wǒ bù néng chī là de.
+    es: Venga, pero no puedo comer picante.
+    en: Sure, but I can't eat spicy food.
+  - hanzi: 行啊，我怕辣，我们点个不辣的吧。
+    pinyin: Xíng a, wǒ pà là, wǒmen diǎn ge bú là de ba.
+    es: Vale, pero el picante me mata; pedimos uno que no pique.
+    en: Sure, but I'm scared of spice; let's order a mild one.
+  words:
+  - w.zhongwu
+  - w.yiqi
+  - w.qu
+  - w.chi
+  - w.huoguo
+  - w.ba.particle
+  - w.hao
+  - w.keshi
+  - w.wo
+  - w.pa
+  - w.la
+  - w.a.particle
+  - w.buguo
+  - w.bu
+  - w.neng
+  - w.de
+  - w.xing.ok
+  - w.women
+  - w.dian.bit
+  - w.ge
+  outside: []
+- id: sit.comida.kid-no-greens
+  context:
+    es: 'Cuidas al hijo de unos amigos; en la cena aparta el plato y te dice:'
+    en: 'You''re looking after your friends'' son; at dinner he pushes his plate away and says:'
+  speaker:
+    zh: 孩子
+    es: niño
+    en: boy
+    voice: zh-CN-YunxiaNeural
+  line:
+    hanzi: 我不想吃青菜！
+    pinyin: Wǒ bù xiǎng chī qīngcài!
+    es: ¡No quiero comer verdura!
+    en: I don't want to eat vegetables!
+  intention:
+    es: Le dices que si se come la verdura, luego le das chocolate.
+    en: You tell him that if he eats his vegetables, he'll get chocolate afterwards.
+  answers:
+  - hanzi: 吃了给你巧克力。
+    pinyin: Chī le gěi nǐ qiǎokèlì.
+    es: Si te la comes, te doy chocolate.
+    en: Eat it and you get chocolate.
+  - hanzi: 你吃了青菜，我就给你巧克力。
+    pinyin: Nǐ chī le qīngcài, wǒ jiù gěi nǐ qiǎokèlì.
+    es: Si te comes la verdura, te doy chocolate.
+    en: If you eat your vegetables, I'll give you chocolate.
+  - hanzi: 先把青菜吃完，再吃巧克力，好不好？
+    pinyin: Xiān bǎ qīngcài chī wán, zài chī qiǎokèlì, hǎo bu hǎo?
+    es: Primero te acabas la verdura y luego chocolate, ¿vale?
+    en: Finish your vegetables first, then chocolate, OK?
+  words:
+  - w.wo
+  - w.bu
+  - w.xiang
+  - w.chi
+  - w.qingcai
+  - w.le
+  - w.gei.to
+  - w.ni
+  - w.qiaokeli
+  - w.jiu
+  - w.xian.first
+  - w.ba.context
+  - w.chiwan
+  - w.zai.again
+  - w.hao
+  outside: []
+- id: sit.comida.breakfast-buns
+  context:
+    es: 'Por la mañana, un amigo llega con una bolsa caliente y te dice:'
+    en: 'In the morning, a friend turns up with a warm bag and says:'
+  speaker:
+    zh: 朋友
+    es: amigo
+    en: friend
+    voice: zh-CN-YunjianNeural
+  line:
+    hanzi: 你吃早饭了吗？我买了包子。
+    pinyin: Nǐ chī zǎofàn le ma? Wǒ mǎi le bāozi.
+    es: ¿Has desayunado? He comprado baozi.
+    en: Have you had breakfast? I bought some buns.
+  intention:
+    es: Todavía no, y te comes uno encantado.
+    en: Not yet, and you'd happily have one.
+  answers:
+  - hanzi: 还没，给我一个！
+    pinyin: Hái méi, gěi wǒ yí ge!
+    es: Aún no, ¡dame uno!
+    en: Not yet, give me one!
+  - hanzi: 还没吃呢，我可以吃一个吗？
+    pinyin: Hái méi chī ne, wǒ kěyǐ chī yí ge ma?
+    es: Todavía no. ¿Puedo comerme uno?
+    en: Not yet. Can I have one?
+  - hanzi: 还没呢，太好了，我来一个！
+    pinyin: Hái méi ne, tài hǎo le, wǒ lái yí ge!
+    es: Aún no, ¡genial, me pillo uno!
+    en: Not yet. Great, I'll grab one!
+  words:
+  - w.ni
+  - w.chi
+  - w.zaofan
+  - w.le
+  - w.ma
+  - w.wo
+  - w.mai
+  - w.baozi
+  - w.hai.still
+  - w.mei
+  - w.gei.to
+  - w.num.yi
+  - w.ge
+  - w.ne
+  - w.keyi
+  - e.taihaole
+  - w.lai
+  outside: []
+- id: sit.comida.beer-driving
+  context:
+    es: 'En una comida familiar, el padre de tu amiga te levanta el vaso y te dice:'
+    en: 'At a family meal, your friend''s father raises his glass to you and says:'
+  speaker:
+    zh: 叔叔
+    es: padre de tu amiga
+    en: friend's father
+    voice: zh-CN-YunzeNeural
+  line:
+    hanzi: 来，喝啤酒！干杯！
+    pinyin: Lái, hē píjiǔ! Gānbēi!
+    es: ¡Venga, cerveza! ¡Salud!
+    en: Come on, have a beer! Cheers!
+  intention:
+    es: No puedes beber porque conduces; brindas con zumo.
+    en: You can't drink because you're driving; you toast with juice.
+  answers:
+  - hanzi: 我开车，喝果汁吧。
+    pinyin: Wǒ kāichē, hē guǒzhī ba.
+    es: Conduzco; mejor zumo.
+    en: I'm driving, I'll have juice.
+  - hanzi: 我今天开车，不能喝酒，我喝果汁。
+    pinyin: Wǒ jīntiān kāichē, bù néng hē jiǔ, wǒ hē guǒzhī.
+    es: Hoy conduzco, no puedo beber; tomo zumo.
+    en: I'm driving today, I can't drink. I'll have juice.
+  - hanzi: 不好意思叔叔，我开车来的，用果汁跟您干杯！
+    pinyin: Bù hǎoyìsi shūshu, wǒ kāichē lái de, yòng guǒzhī gēn nín gānbēi!
+    es: Perdone, he venido en coche; ¡brindo con usted con zumo!
+    en: Sorry, I drove here. I'll toast you with juice!
+  words:
+  - w.lai
+  - w.he.drink
+  - w.pijiu
+  - w.ganbei
+  - w.wo
+  - w.kaiche
+  - w.guozhi
+  - w.ba.particle
+  - w.jintian
+  - w.bu
+  - w.neng
+  - w.jiu.alcohol
+  - e.buhaoyisi
+  - w.shushu
+  - w.de
+  - w.yong
+  - w.gen
+  - w.nin
+  outside: []
+- id: sit.comida.grandma-soup
+  context:
+    es: 'En casa de una amiga, su abuela te sirve sopa y te pregunta:'
+    en: 'At a friend''s home, her grandmother serves you soup and asks:'
+  speaker:
+    zh: 奶奶
+    es: abuela
+    en: grandmother
+    voice: zh-CN-XiaoqiuNeural
+  line:
+    hanzi: 这个汤味道怎么样？
+    pinyin: Zhège tāng wèidao zěnmeyàng?
+    es: ¿Qué tal está la sopa?
+    en: How does the soup taste?
+  intention:
+    es: Está riquísima y quieres que te enseñe a hacerla.
+    en: It's delicious and you want her to teach you how to make it.
+  answers:
+  - hanzi: 很好喝！怎么做的？
+    pinyin: Hěn hǎohē! Zěnme zuò de?
+    es: ¡Muy rica! ¿Cómo se hace?
+    en: Delicious! How do you make it?
+  - hanzi: 太好喝了，您能教我怎么做吗？
+    pinyin: Tài hǎohē le, nín néng jiāo wǒ zěnme zuò ma?
+    es: Está riquísima, ¿me enseña a hacerla?
+    en: It's delicious. Could you teach me how to make it?
+  - hanzi: 奶奶，味道真不错！下次教教我吧！
+    pinyin: Nǎinai, wèidao zhēn búcuò! Xiàcì jiāojiao wǒ ba!
+    es: ¡Qué buena está! ¡La próxima vez enséñeme!
+    en: It tastes great! Teach me next time!
+  words:
+  - w.zhe
+  - w.ge
+  - w.tang
+  - w.weidao
+  - w.zenmeyang
+  - w.hen
+  - w.haohe
+  - w.zenme
+  - w.zuo.do
+  - w.de
+  - w.tai
+  - w.le
+  - w.nin
+  - w.neng
+  - w.jiao.teach
+  - w.wo
+  - w.ma
+  - w.nainai
+  - w.zhen
+  - w.bucuo
+  - w.xiaci
+  - w.ba.particle
+  outside: []
+- id: sit.comida.takeaway-or-cook
+  context:
+    es: 'Por la noche en tu casa, una amiga se estira en el sofá y te dice:'
+    en: 'At night at your place, a friend stretches out on the sofa and says:'
+  speaker:
+    zh: 朋友
+    es: amiga
+    en: friend
+    voice: zh-CN-XiaoyiNeural
+  line:
+    hanzi: 我饿了，我们叫外卖吧？
+    pinyin: Wǒ è le, wǒmen jiào wàimài ba?
+    es: Tengo hambre, ¿pedimos comida a domicilio?
+    en: I'm hungry. Shall we order takeaway?
+  intention:
+    es: 'Mejor no: hay huevos y arroz en la nevera y haces tú arroz frito.'
+    en: 'Better not: there are eggs and rice in the fridge, and you''ll make fried rice.'
+  answers:
+  - hanzi: 别叫了，我做炒饭！
+    pinyin: Bié jiào le, wǒ zuò chǎofàn!
+    es: No pidas, ¡hago arroz frito!
+    en: Don't order, I'll make fried rice!
+  - hanzi: 冰箱里有鸡蛋和米饭，我做炒饭吧。
+    pinyin: Bīngxiāng li yǒu jīdàn hé mǐfàn, wǒ zuò chǎofàn ba.
+    es: En la nevera hay huevos y arroz; hago arroz frito.
+    en: There are eggs and rice in the fridge. I'll make fried rice.
+  - hanzi: 叫什么外卖啊，有鸡蛋有米饭，我给你做个炒饭！
+    pinyin: Jiào shénme wàimài a, yǒu jīdàn yǒu mǐfàn, wǒ gěi nǐ zuò ge chǎofàn!
+    es: '¡Qué domicilio ni qué! Hay huevos y arroz: te hago un arroz frito.'
+    en: Forget takeaway! We've got eggs and rice; I'll make you fried rice!
+  words:
+  - w.wo
+  - w.e.hungry
+  - w.le
+  - w.women
+  - w.jiao
+  - w.waimai
+  - w.ba.particle
+  - w.bie
+  - w.zuo.do
+  - w.chaofan
+  - w.bingxiang
+  - w.li.inside
+  - w.you.have
+  - w.jidan
+  - w.he.and
+  - w.mifan
+  - w.shenme
+  - w.a.particle
+  - w.gei.to
+  - w.ni
+  - w.ge
+  outside: []

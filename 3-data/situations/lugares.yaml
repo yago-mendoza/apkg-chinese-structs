@@ -1,0 +1,398 @@
+# Situations: lugares. Something said to me and three ways to answer what I want to say. Format: docs/design.md, «Situaciones».
+situations:
+- id: sit.lugares.taxi-wrong-street
+  context:
+    es: 'En el taxi, el conductor se da cuenta de algo y te dice:'
+    en: 'In the taxi, the driver realises something and tells you:'
+  speaker:
+    zh: 司机
+    es: taxista
+    en: taxi driver
+    voice: zh-CN-YunjianNeural
+  line:
+    hanzi: 不好意思，我走错路了。
+    pinyin: Bù hǎoyìsi, wǒ zǒu cuò lù le.
+    es: Perdone, me he equivocado de calle.
+    en: Sorry, I've taken the wrong street.
+  intention:
+    es: No pasa nada, pero vas al aeropuerto y tienes prisa.
+    en: No problem, but you're going to the airport and you're in a hurry.
+  answers:
+  - hanzi: 没关系，快一点。
+    pinyin: Méi guānxi, kuài yìdiǎn.
+    es: No pasa nada, un poco más rápido.
+    en: No problem, just a bit faster.
+  - hanzi: 没关系，可是我要去机场，有点着急。
+    pinyin: Méi guānxi, kěshì wǒ yào qù jīchǎng, yǒudiǎn zháojí.
+    es: No pasa nada, pero voy al aeropuerto y tengo algo de prisa.
+    en: No problem, but I'm going to the airport and I'm in a bit of a hurry.
+  - hanzi: 没关系，不过我要赶飞机，麻烦您开快一点。
+    pinyin: Méi guānxi, búguò wǒ yào gǎn fēijī, máfan nín kāi kuài yìdiǎn.
+    es: No pasa nada, pero tengo que coger un avión; dese prisa, por favor.
+    en: No problem, but I've got a plane to catch, so please hurry.
+  words:
+  - e.buhaoyisi
+  - w.wo
+  - w.zou
+  - w.cuo
+  - w.lu
+  - w.le
+  - e.meiguanxi
+  - w.kuai.fast
+  - w.yidian
+  - w.keshi
+  - w.yao
+  - w.qu
+  - w.jichang
+  - w.youdian
+  - w.zhaoji
+  - w.buguo
+  - w.feiji
+  - w.mafan
+  - w.nin
+  - w.kai
+  outside:
+  - 赶
+- id: sit.lugares.photo-in-square
+  context:
+    es: 'En una plaza, una turista te da su móvil y te pide:'
+    en: 'In a square, a tourist hands you her phone and asks:'
+  speaker:
+    zh: 游客
+    es: turista
+    en: tourist
+    voice: zh-CN-XiaochenNeural
+  line:
+    hanzi: 可以帮我们拍照吗？
+    pinyin: Kěyǐ bāng wǒmen pāizhào ma?
+    es: ¿Nos puedes hacer una foto?
+    en: Could you take a photo of us?
+  intention:
+    es: Claro; que se pongan allí, en la puerta, que queda más bonito.
+    en: Sure; they should stand over there by the gate, it looks nicer.
+  answers:
+  - hanzi: 好，去那边吧。
+    pinyin: Hǎo, qù nàbiān ba.
+    es: Vale, id allí.
+    en: Sure, go over there.
+  - hanzi: 可以，你们站那边吧，门口好看。
+    pinyin: Kěyǐ, nǐmen zhàn nàbiān ba, ménkǒu hǎokàn.
+    es: Claro, poneos allí, en la puerta queda bonito.
+    en: Sure, stand over there, the gate looks nice.
+  - hanzi: 没问题！你们去门口那边站，那边更好看。
+    pinyin: Méi wèntí! Nǐmen qù ménkǒu nàbiān zhàn, nàbiān gèng hǎokàn.
+    es: ¡Sin problema! Poneos allí, en la puerta, que queda más bonito.
+    en: No problem! Go and stand by the gate over there, it looks nicer.
+  words:
+  - w.keyi
+  - w.bang
+  - w.women
+  - w.paizhao
+  - w.ma
+  - w.hao
+  - w.qu
+  - w.nabian
+  - w.ba.particle
+  - w.nimen
+  - w.zhan
+  - w.menkou
+  - w.haokan
+  - e.meiwenti
+  - w.geng
+  outside: []
+- id: sit.lugares.train-ticket
+  context:
+    es: 'En el tren, la revisora se para a tu lado y te dice:'
+    en: 'On the train, the ticket inspector stops next to you and says:'
+  speaker:
+    zh: 乘务员
+    es: revisora
+    en: inspector
+    voice: zh-CN-XiaoxiaoNeural
+  line:
+    hanzi: 您好，请给我看一下车票。
+    pinyin: Nín hǎo, qǐng gěi wǒ kàn yíxià chēpiào.
+    es: Buenas, enséñeme el billete, por favor.
+    en: Hello, may I see your ticket, please?
+  intention:
+    es: Lo tienes en el móvil, y se lo enseñas.
+    en: It's on your phone, and you show it to her.
+  answers:
+  - hanzi: 在手机上。
+    pinyin: Zài shǒujī shang.
+    es: Está en el móvil.
+    en: It's on my phone.
+  - hanzi: 车票在我手机上，你看。
+    pinyin: Chēpiào zài wǒ shǒujī shang, nǐ kàn.
+    es: El billete lo tengo en el móvil, mire.
+    en: The ticket's on my phone, look.
+  - hanzi: 在手机里呢，您看一下。
+    pinyin: Zài shǒujī li ne, nín kàn yíxià.
+    es: Lo tengo en el móvil, mire.
+    en: It's on my phone, have a look.
+  words:
+  - e.ninhao
+  - w.qing
+  - w.gei.to
+  - w.wo
+  - w.kan
+  - w.yixia
+  - w.chepiao
+  - w.zai.at
+  - w.shouji
+  - w.shang.on
+  - w.ni
+  - w.li.inside
+  - w.ne
+  - w.nin
+  outside: []
+- id: sit.lugares.forbidden-city-stop
+  context:
+    es: 'En el metro, una señora mayor te pregunta:'
+    en: 'On the metro, an older lady asks you:'
+  speaker:
+    zh: 阿姨
+    es: señora
+    en: lady
+    voice: zh-CN-XiaoqiuNeural
+  line:
+    hanzi: 请问，去故宫在哪站下车？
+    pinyin: Qǐngwèn, qù Gùgōng zài nǎ zhàn xià chē?
+    es: Perdone, ¿en qué parada me bajo para la Ciudad Prohibida?
+    en: Excuse me, which stop do I get off at for the Forbidden City?
+  intention:
+    es: 'No tienes ni idea: tú tampoco eres de aquí.'
+    en: 'You have no idea: you''re not from here either.'
+  answers:
+  - hanzi: 对不起，我不是这里人。
+    pinyin: Duìbuqǐ, wǒ bú shì zhèlǐ rén.
+    es: Lo siento, no soy de aquí.
+    en: Sorry, I'm not from here.
+  - hanzi: 不好意思，我也不清楚，我不是这里的人。
+    pinyin: Bù hǎoyìsi, wǒ yě bù qīngchu, wǒ bú shì zhèlǐ de rén.
+    es: Lo siento, yo tampoco lo sé, no soy de aquí.
+    en: Sorry, I'm not sure either, I'm not from here.
+  - hanzi: 哎呀，我也是第一次来，不太清楚。
+    pinyin: Āiyā, wǒ yě shì dì yī cì lái, bú tài qīngchu.
+    es: Uy, yo también vengo por primera vez, no lo tengo claro.
+    en: Oh, it's my first time here too, I'm not really sure.
+  words:
+  - e.qingwen
+  - w.qu
+  - w.gugong
+  - w.zai.at
+  - w.na.which
+  - w.zhan
+  - w.xiache
+  - w.duibuqi
+  - w.wo
+  - w.bu
+  - w.shi
+  - w.zheli
+  - w.ren
+  - e.buhaoyisi
+  - w.ye
+  - w.qingchu
+  - w.de
+  - e.aiya
+  - w.diyici
+  - w.lai
+  - e.butai
+  outside: []
+- id: sit.lugares.lift-home
+  context:
+    es: 'Saliendo de cenar, un amigo con coche te dice:'
+    en: 'Leaving dinner, a friend with a car says:'
+  speaker:
+    zh: 朋友
+    es: amigo
+    en: friend
+    voice: zh-CN-YunxiNeural
+  line:
+    hanzi: 我送你回家吧？
+    pinyin: Wǒ sòng nǐ huíjiā ba?
+    es: ¿Te llevo a casa?
+    en: Shall I drive you home?
+  intention:
+    es: Gracias, pero solo hasta la estación de metro; desde allí vuelves en metro.
+    en: Thanks, but only as far as the metro station; you'll take the metro from there.
+  answers:
+  - hanzi: 谢谢，到地铁站就行。
+    pinyin: Xièxie, dào dìtiězhàn jiù xíng.
+    es: Gracias, hasta el metro vale.
+    en: Thanks, the metro station is fine.
+  - hanzi: 谢谢你，不用到家，送我到地铁站就可以。
+    pinyin: Xièxie nǐ, bú yòng dào jiā, sòng wǒ dào dìtiězhàn jiù kěyǐ.
+    es: Gracias, no hace falta hasta casa; déjame en el metro.
+    en: Thank you, no need to go all the way home; drop me at the metro station.
+  - hanzi: 太好了，不过到地铁站放我下来就行，我坐地铁回去。
+    pinyin: Tài hǎo le, búguò dào dìtiězhàn fàng wǒ xiàlai jiù xíng, wǒ zuò dìtiě huíqu.
+    es: Genial, pero déjame en la estación de metro y vuelvo en metro.
+    en: Great, but just drop me at the metro station, I'll take the metro back.
+  words:
+  - w.wo
+  - w.song.give
+  - w.ni
+  - w.huijia
+  - w.ba.particle
+  - e.xiexie
+  - w.dao.reach
+  - w.ditiezhan
+  - w.jiu
+  - w.xing.ok
+  - w.buyong
+  - w.jia
+  - w.keyi
+  - e.taihaole
+  - w.buguo
+  - w.fang.put
+  - w.xialai
+  - w.zuo.sit
+  - w.ditie
+  - w.huiqu
+  outside: []
+- id: sit.lugares.walked-in
+  context:
+    es: 'Por la mañana en la oficina, una compañera te pregunta:'
+    en: 'In the office in the morning, a colleague asks:'
+  speaker:
+    zh: 同事
+    es: compañera
+    en: colleague
+    voice: zh-CN-XiaoxiaoNeural
+  line:
+    hanzi: 你今天开车来的吗？
+    pinyin: Nǐ jīntiān kāichē lái de ma?
+    es: ¿Hoy has venido en coche?
+    en: Did you drive in today?
+  intention:
+    es: 'No: has venido andando, vives muy cerca.'
+    en: 'No: you walked, you live very close.'
+  answers:
+  - hanzi: 没有，我走路来的。
+    pinyin: Méiyǒu, wǒ zǒulù lái de.
+    es: No, he venido andando.
+    en: No, I walked.
+  - hanzi: 没有，我住得很近，是走路来的。
+    pinyin: Méiyǒu, wǒ zhù de hěn jìn, shì zǒulù lái de.
+    es: No, vivo muy cerca, he venido andando.
+    en: No, I live really close, I walked.
+  - hanzi: 没开，我家就在旁边，走路过来的。
+    pinyin: Méi kāi, wǒ jiā jiù zài pángbiān, zǒulù guòlai de.
+    es: No, vivo aquí al lado, he venido a pie.
+    en: No, I live just next door, I walked over.
+  words:
+  - w.ni
+  - w.jintian
+  - w.kaiche
+  - w.lai
+  - w.de
+  - w.ma
+  - w.meiyou
+  - w.wo
+  - w.zoulu
+  - w.zhu.live
+  - w.de.complement
+  - w.hen
+  - w.jin.near
+  - w.shi
+  - w.mei
+  - w.kai
+  - w.jia
+  - w.jiu
+  - w.zai.at
+  - w.pangbian
+  - w.guolai
+  outside: []
+- id: sit.lugares.mall-exit
+  context:
+    es: 'En un centro comercial, un niño con prisa te pregunta:'
+    en: 'In a shopping centre, a boy in a hurry asks you:'
+  speaker:
+    zh: 小朋友
+    es: niño
+    en: boy
+    voice: zh-CN-YunxiaNeural
+  line:
+    hanzi: 叔叔，出口在哪里？
+    pinyin: Shūshu, chūkǒu zài nǎlǐ?
+    es: Señor, ¿dónde está la salida?
+    en: Mister, where's the exit?
+  intention:
+    es: Allí, al lado del supermercado.
+    en: Over there, next to the supermarket.
+  answers:
+  - hanzi: 超市旁边。
+    pinyin: Chāoshì pángbiān.
+    es: Al lado del súper.
+    en: Next to the supermarket.
+  - hanzi: 出口在那边，超市旁边。
+    pinyin: Chūkǒu zài nàbiān, chāoshì pángbiān.
+    es: La salida está allí, al lado del súper.
+    en: The exit's over there, next to the supermarket.
+  - hanzi: 就在那边，超市旁边就是。
+    pinyin: Jiù zài nàbiān, chāoshì pángbiān jiù shì.
+    es: Ahí mismo, justo al lado del súper.
+    en: Right over there, just next to the supermarket.
+  words:
+  - w.shushu
+  - w.chukou
+  - w.zai.at
+  - w.nali
+  - w.chaoshi
+  - w.pangbian
+  - w.nabian
+  - w.jiu
+  - w.jiushi
+  outside: []
+- id: sit.lugares.summer-here
+  context:
+    es: 'Cenando, una amiga te pregunta:'
+    en: 'Over dinner, a friend asks:'
+  speaker:
+    zh: 朋友
+    es: amiga
+    en: friend
+    voice: zh-CN-XiaoyiNeural
+  line:
+    hanzi: 你下个月回国吗？
+    pinyin: Nǐ xià ge yuè huíguó ma?
+    es: ¿Vuelves a tu país el mes que viene?
+    en: Are you going home next month?
+  intention:
+    es: 'No: este verano te quedas aquí y volverás en invierno.'
+    en: 'No: this summer you''re staying here, and you''ll go back in winter.'
+  answers:
+  - hanzi: 不回，冬天回。
+    pinyin: Bù huí, dōngtiān huí.
+    es: No, vuelvo en invierno.
+    en: No, I'm going back in winter.
+  - hanzi: 不回国，夏天我留在这里，冬天再回去。
+    pinyin: Bù huíguó, xiàtiān wǒ liú zài zhèlǐ, dōngtiān zài huíqu.
+    es: No, en verano me quedo aquí y vuelvo en invierno.
+    en: No, I'm staying here in summer and going back in winter.
+  - hanzi: 不回了，今年夏天就待在这边，冬天再回。
+    pinyin: Bù huí le, jīnnián xiàtiān jiù dāi zài zhèbiān, dōngtiān zài huí.
+    es: No, este verano me quedo por aquí; ya volveré en invierno.
+    en: Not now, I'm staying around here this summer; I'll go back in winter.
+  words:
+  - w.ni
+  - w.huiguo
+  - w.ma
+  - w.bu
+  - w.hui.return
+  - w.dongtian
+  - w.xiatian
+  - w.wo
+  - w.liu
+  - w.zai.at
+  - w.zheli
+  - w.zai.again
+  - w.huiqu
+  - w.le
+  - w.jinnian
+  - w.jiu
+  - w.dai.stay
+  - w.zhebian
+  outside:
+  - 下个月

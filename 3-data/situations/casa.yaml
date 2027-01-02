@@ -1,0 +1,297 @@
+# Situations: casa. Something said to me and three ways to answer what I want to say. Format: docs/design.md, «Situaciones».
+situations:
+- id: sit.casa.noisy-party
+  context:
+    es: 'En la escalera, la vecina de abajo te pregunta:'
+    en: 'On the stairs, your downstairs neighbour asks:'
+  speaker:
+    zh: 阿姨
+    es: vecina
+    en: neighbour
+    voice: zh-CN-XiaoqiuNeural
+  line:
+    hanzi: 昨天晚上你们在跳舞吗？
+    pinyin: Zuótiān wǎnshang nǐmen zài tiàowǔ ma?
+    es: ¿Anoche estabais bailando?
+    en: Were you lot dancing last night?
+  intention:
+    es: 'Pides perdón: era el cumpleaños de un amigo, y la próxima vez haréis menos ruido.'
+    en: 'You apologise: it was a friend''s birthday, and next time you''ll be quieter.'
+  answers:
+  - hanzi: 对不起，是朋友的生日。
+    pinyin: Duìbuqǐ, shì péngyou de shēngrì.
+    es: Perdón, era el cumpleaños de un amigo.
+    en: Sorry, it was a friend's birthday.
+  - hanzi: 不好意思，昨天是我朋友的生日，下次我们安静一点。
+    pinyin: Bù hǎoyìsi, zuótiān shì wǒ péngyou de shēngrì, xiàcì wǒmen ānjìng yìdiǎn.
+    es: Lo siento, ayer era el cumpleaños de un amigo; la próxima vez haremos menos ruido.
+    en: Sorry, yesterday was my friend's birthday; next time we'll be quieter.
+  - hanzi: 哎呀，真对不起！朋友过生日，以后一定安静点儿。
+    pinyin: Āiyā, zhēn duìbuqǐ! Péngyou guò shēngrì, yǐhòu yídìng ānjìng diǎnr.
+    es: ¡Ay, perdone de verdad! Era el cumpleaños de un amigo; a partir de ahora, más tranquilos, seguro.
+    en: Oh, I'm so sorry! A friend was having his birthday; we'll definitely keep it down from now on.
+  words:
+  - w.zuotian
+  - w.wanshang
+  - w.nimen
+  - w.zai.at
+  - w.tiaowu
+  - w.ma
+  - w.duibuqi
+  - w.shi
+  - w.pengyou
+  - w.de
+  - w.shengri
+  - e.buhaoyisi
+  - w.wo
+  - w.xiaci
+  - w.women
+  - w.anjing
+  - w.yidian
+  - e.aiya
+  - w.zhen
+  - w.guo.exp
+  - w.yihou
+  - w.yiding
+  - w.dian.bit
+  - c.er
+  outside: []
+- id: sit.casa.lost-keys
+  context:
+    es: 'Tu compañero de piso, revolviendo el salón, te pregunta:'
+    en: 'Your flatmate, turning the living room upside down, asks:'
+  speaker:
+    zh: 室友
+    es: compañero de piso
+    en: flatmate
+    voice: zh-CN-YunxiNeural
+  line:
+    hanzi: 你看见我的钥匙了吗？
+    pinyin: Nǐ kànjiàn wǒ de yàoshi le ma?
+    es: ¿Has visto mis llaves?
+    en: Have you seen my keys?
+  intention:
+    es: 'Sí: están en el sofá del salón, delante de sus narices.'
+    en: 'Yes: they''re on the living-room sofa, right under his nose.'
+  answers:
+  - hanzi: 在沙发上。
+    pinyin: Zài shāfā shang.
+    es: En el sofá.
+    en: On the sofa.
+  - hanzi: 看见了，在客厅的沙发上。
+    pinyin: Kànjiàn le, zài kètīng de shāfā shang.
+    es: Sí, están en el sofá del salón.
+    en: Yes, they're on the living-room sofa.
+  - hanzi: 看到了，就在客厅沙发上呢。
+    pinyin: Kàndào le, jiù zài kètīng shāfā shang ne.
+    es: Sí, están ahí mismo, en el sofá del salón.
+    en: Yep, they're right there on the living-room sofa.
+  words:
+  - w.ni
+  - w.kanjian
+  - w.wo
+  - w.de
+  - w.yaoshi
+  - w.le
+  - w.ma
+  - w.zai.at
+  - w.shafa
+  - w.shang.on
+  - w.keting
+  - w.kandao
+  - w.jiu
+  - w.ne
+  outside: []
+- id: sit.casa.kitchen-light
+  context:
+    es: 'La casera pasa a verte y te pregunta:'
+    en: 'Your landlady drops by and asks:'
+  speaker:
+    zh: 房东
+    es: casera
+    en: landlady
+    voice: zh-CN-XiaochenNeural
+  line:
+    hanzi: 房间住得怎么样？
+    pinyin: Fángjiān zhù de zěnmeyàng?
+    es: ¿Qué tal se vive en la habitación?
+    en: How are you finding the room?
+  intention:
+    es: Muy bien y muy tranquila, pero la luz de la cocina no funciona.
+    en: Very good and very quiet, but the kitchen light doesn't work.
+  answers:
+  - hanzi: 很好，可是厨房灯坏了。
+    pinyin: Hěn hǎo, kěshì chúfáng dēng huài le.
+    es: Muy bien, pero la luz de la cocina está rota.
+    en: Very good, but the kitchen light is broken.
+  - hanzi: 住得很好，很安静，可是厨房的灯坏了。
+    pinyin: Zhù de hěn hǎo, hěn ānjìng, kěshì chúfáng de dēng huài le.
+    es: Se vive muy bien, es muy tranquila, pero la luz de la cocina se ha roto.
+    en: It's great, very quiet, but the kitchen light has broken.
+  - hanzi: 挺好的，很安静，就是厨房的灯不亮了。
+    pinyin: Tǐng hǎo de, hěn ānjìng, jiùshì chúfáng de dēng bú liàng le.
+    es: Muy bien, muy tranquila; solo que la luz de la cocina ya no enciende.
+    en: Pretty good, very quiet; it's just that the kitchen light won't come on.
+  words:
+  - w.fangjian
+  - w.zhu.live
+  - w.de.complement
+  - w.zenmeyang
+  - w.hen
+  - w.hao
+  - w.keshi
+  - w.chufang
+  - w.deng.lamp
+  - w.huai.bad
+  - w.le
+  - w.anjing
+  - w.de
+  - w.ting.quite
+  - e.haode
+  - w.jiushi
+  - w.bu
+  - w.liang.bright
+  outside: []
+- id: sit.casa.tv-before-bed
+  context:
+    es: 'Por la noche, tu hijo pequeño te pregunta:'
+    en: 'In the evening, your little son asks:'
+  speaker:
+    zh: 儿子
+    es: hijo
+    en: son
+    voice: zh-CN-YunxiaNeural
+  line:
+    hanzi: 我可以看电视吗？
+    pinyin: Wǒ kěyǐ kàn diànshì ma?
+    es: ¿Puedo ver la tele?
+    en: Can I watch TV?
+  intention:
+    es: Sí, pero primero tiene que lavarse los dientes.
+    en: Yes, but first he has to brush his teeth.
+  answers:
+  - hanzi: 可以，先刷牙。
+    pinyin: Kěyǐ, xiān shuāyá.
+    es: Sí, primero lávate los dientes.
+    en: Yes, brush your teeth first.
+  - hanzi: 可以，但是你先去刷牙。
+    pinyin: Kěyǐ, dànshì nǐ xiān qù shuāyá.
+    es: Sí, pero antes ve a lavarte los dientes.
+    en: Yes, but go and brush your teeth first.
+  - hanzi: 行，先去刷牙，然后再看。
+    pinyin: Xíng, xiān qù shuāyá, ránhòu zài kàn.
+    es: Vale, primero a lavarte los dientes y luego la ves.
+    en: Okay, go brush your teeth first, then you can watch.
+  words:
+  - w.wo
+  - w.keyi
+  - w.kan
+  - w.dianshi
+  - w.ma
+  - w.xian.first
+  - w.shuaya
+  - w.danshi
+  - w.ni
+  - w.qu
+  - w.xing.ok
+  - w.ranhou
+  - w.zai.again
+  outside: []
+- id: sit.casa.wifi-password
+  context:
+    es: 'Una amiga que ha venido a casa te pregunta:'
+    en: 'A friend visiting your flat asks:'
+  speaker:
+    zh: 朋友
+    es: amiga
+    en: friend
+    voice: zh-CN-XiaoyiNeural
+  line:
+    hanzi: 我想上网，密码是多少？
+    pinyin: Wǒ xiǎng shàngwǎng, mìmǎ shì duōshao?
+    es: Quiero conectarme, ¿cuál es la contraseña?
+    en: I want to get online, what's the password?
+  intention:
+    es: Está escrita en un papel pegado en la nevera.
+    en: It's written on a piece of paper on the fridge.
+  answers:
+  - hanzi: 在冰箱上。
+    pinyin: Zài bīngxiāng shang.
+    es: En la nevera.
+    en: On the fridge.
+  - hanzi: 密码写在冰箱上的纸上。
+    pinyin: Mìmǎ xiě zài bīngxiāng shang de zhǐ shang.
+    es: La contraseña está escrita en el papel de la nevera.
+    en: The password is written on the paper on the fridge.
+  - hanzi: 你看一下冰箱上那张纸就知道了。
+    pinyin: Nǐ kàn yíxià bīngxiāng shang nà zhāng zhǐ jiù zhīdào le.
+    es: Mira el papel de la nevera y ya está.
+    en: Just look at that piece of paper on the fridge.
+  words:
+  - w.wo
+  - w.xiang
+  - w.shangwang
+  - w.mima
+  - w.shi
+  - w.duoshao
+  - w.zai.at
+  - w.bingxiang
+  - w.shang.on
+  - w.xie
+  - w.de
+  - w.zhi.paper
+  - w.ni
+  - w.kan
+  - w.yixia
+  - w.na.that
+  - w.zhang.cl
+  - w.jiu
+  - w.zhidao
+  - w.le
+  outside: []
+- id: sit.casa.mum-wake-up
+  context:
+    es: 'Son las once de la mañana; tu madre te llama y te pregunta:'
+    en: 'It''s eleven in the morning; your mum calls and asks:'
+  speaker:
+    zh: 妈妈
+    es: madre
+    en: mum
+    voice: zh-CN-XiaoqiuNeural
+  line:
+    hanzi: 你起床了吗？
+    pinyin: Nǐ qǐchuáng le ma?
+    es: ¿Ya te has levantado?
+    en: Are you up yet?
+  intention:
+    es: Sí, hace rato, y ya estás haciendo la comida.
+    en: Yes, ages ago, and you're already cooking.
+  answers:
+  - hanzi: 起了，我在做饭。
+    pinyin: Qǐ le, wǒ zài zuò fàn.
+    es: Sí, estoy cocinando.
+    en: Yes, I'm cooking.
+  - hanzi: 早就起床了，我正在做饭呢。
+    pinyin: Zǎo jiù qǐchuáng le, wǒ zhèngzài zuò fàn ne.
+    es: Me levanté hace mucho, estoy haciendo la comida.
+    en: I got up ages ago, I'm making lunch right now.
+  - hanzi: 早起来了，都在做饭了！
+    pinyin: Zǎo qǐlai le, dōu zài zuò fàn le!
+    es: ¡Hace rato! Si ya estoy cocinando.
+    en: Ages ago! I'm already cooking.
+  words:
+  - w.ni
+  - w.qichuang
+  - w.le
+  - w.ma
+  - w.qi.up
+  - w.wo
+  - w.zai.at
+  - w.zuofan
+  - w.zhengzai
+  - w.ne
+  - w.zao
+  - w.qilai
+  - w.dou
+  outside:
+  - 早就

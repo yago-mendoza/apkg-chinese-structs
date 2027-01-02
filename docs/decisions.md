@@ -822,3 +822,11 @@ Vive en: `docs/goal.md` («Una forma, un sentido»), `docs/design.md` («Datos»
 ## Conversation and register
 
 2026-12-29. Use a soft 85/15 register split with dual-use vocabulary, preserving the existing class / exposure / utility ranking. GGUF.OS reads the new control through desktop/chinese-settings.mjs. A new listening or production exercise can test a word already seen in reading.
+
+
+## Situaciones y la voz española
+
+2027-01-02. YAGO pide una escucha para no mirar la pantalla: traducir oyendo (el chino siempre se oye) y contestar a algo que te dicen, con tiempo para pensar. Se hace en la escucha de fondo de la web, con tres modos (Escuchar, Traducir, Responder), y el mazo pone lo que falta: una voz española para significados, frases y situaciones (`audioEs`), y las situaciones de Responder (`3-data/situations/`), que van aparte de lo estudiado como las conversaciones. Una situación es siempre una respuesta a algo que te dicen, con tu intención dicha en español («si no, podría decir cualquier cosa») y tres maneras de decirla. Se escriben sobre todo el vocabulario del mazo y la web filtra por lo estudiado, en vez de escribirlas solo con lo que ya se sabe. El filtro es el de la web (el registro de estudio en vivo); AnkiConnect no, porque solo funciona en el PC con Anki abierto. La voz española no lleva etiquetas que Azure cobre: silencio y volumen, en local.
+
+Vive en: `docs/design.md` («Audio», «Situaciones»), `3-data/README.md`, `anki.py` (`load_situations`, `situation_words`, `validate_situations`, `cmd_situations`, `spoken_es`, `azure_tts_es`, `export_situations`), pruebas `Situations`.
+

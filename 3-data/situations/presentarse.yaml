@@ -1,0 +1,288 @@
+# Situations: presentarse. Something said to me and three ways to answer what I want to say. Format: docs/design.md, «Situaciones».
+situations:
+- id: sit.presentarse.taxi-accent
+  context:
+    es: 'En un taxi, el conductor te oye hablar y te dice:'
+    en: 'In a taxi, the driver hears you speak and says:'
+  speaker:
+    zh: 司机
+    es: taxista
+    en: taxi driver
+    voice: zh-CN-YunzeNeural
+  line:
+    hanzi: 听你说话，你不是中国人吧？
+    pinyin: Tīng nǐ shuōhuà, nǐ bú shì Zhōngguó rén ba?
+    es: Por cómo hablas, no eres chino, ¿no?
+    en: From the way you talk, you're not Chinese, are you?
+  intention:
+    es: 'No: eres español, de Madrid.'
+    en: 'No: you''re Spanish, from Madrid.'
+  answers:
+  - hanzi: 不是，我是马德里人。
+    pinyin: Bú shì, wǒ shì Mǎdélǐ rén.
+    es: No, soy de Madrid.
+    en: No, I'm from Madrid.
+  - hanzi: 对，我是西班牙人，马德里的。
+    pinyin: Duì, wǒ shì Xībānyá rén, Mǎdélǐ de.
+    es: Así es, soy español, de Madrid.
+    en: Right, I'm Spanish, from Madrid.
+  - hanzi: 不是，我是西班牙人，从马德里来的。
+    pinyin: Bú shì, wǒ shì Xībānyá rén, cóng Mǎdélǐ lái de.
+    es: No, soy español, vengo de Madrid.
+    en: No, I'm Spanish, I come from Madrid.
+  words:
+  - w.ting
+  - w.ni
+  - w.shuohua
+  - w.bu
+  - w.shi
+  - w.zhongguo
+  - w.ren
+  - w.ba.particle
+  - w.wo
+  - w.madeli
+  - w.dui
+  - w.xibanya
+  - w.de
+  - w.cong
+  - w.lai
+  outside: []
+- id: sit.presentarse.new-colleague
+  context:
+    es: 'En tu primer día en la empresa, un compañero se acerca a tu mesa y te dice:'
+    en: 'On your first day at the company, a colleague comes to your desk and says:'
+  speaker:
+    zh: 同事
+    es: compañero
+    en: colleague
+    voice: zh-CN-YunjianNeural
+  line:
+    hanzi: 你好，你是新来的同事吧？
+    pinyin: Nǐ hǎo, nǐ shì xīn lái de tóngshì ba?
+    es: Hola, tú eres el nuevo, ¿no?
+    en: Hi, you're the new colleague, right?
+  intention:
+    es: 'Sí: te llamas David y estás encantado de conocerle.'
+    en: 'Yes: your name is David and you''re pleased to meet him.'
+  answers:
+  - hanzi: 对，我叫大卫。
+    pinyin: Duì, wǒ jiào Dàwèi.
+    es: Sí, me llamo David.
+    en: Yes, I'm David.
+  - hanzi: 是的，我叫大卫，很高兴认识你。
+    pinyin: Shì de, wǒ jiào Dàwèi, hěn gāoxìng rènshi nǐ.
+    es: Sí, me llamo David, encantado.
+    en: Yes, my name is David, nice to meet you.
+  - hanzi: 对对，我是大卫，认识你很高兴！
+    pinyin: Duì duì, wǒ shì Dàwèi, rènshi nǐ hěn gāoxìng!
+    es: Sí, sí, soy David, ¡encantado de conocerte!
+    en: Yes, yes, I'm David, really nice to meet you!
+  words:
+  - e.nihao
+  - w.ni
+  - w.shi
+  - w.xin.new
+  - w.lai
+  - w.de
+  - w.tongshi
+  - w.ba.particle
+  - w.dui
+  - w.wo
+  - w.jiao
+  - w.dawei
+  - e.shide
+  - w.hen
+  - w.gaoxing
+  - w.renshi
+  outside: []
+- id: sit.presentarse.guess-age
+  context:
+    es: 'En una cena familiar, el niño de la casa te mira muy serio y te pregunta:'
+    en: 'At a family dinner, the little boy of the house looks at you very seriously and asks:'
+  speaker:
+    zh: 小朋友
+    es: niño
+    en: boy
+    voice: zh-CN-YunxiaNeural
+  line:
+    hanzi: 叔叔，你多大了？
+    pinyin: Shūshu, nǐ duō dà le?
+    es: ¿Cuántos años tienes?
+    en: How old are you, mister?
+  intention:
+    es: Que lo adivine él; si acierta, le das un chocolate.
+    en: He should guess; if he gets it right, you'll give him a chocolate.
+  answers:
+  - hanzi: 猜对了给你巧克力！
+    pinyin: Cāiduì le gěi nǐ qiǎokèlì!
+    es: ¡Si aciertas, te doy un chocolate!
+    en: Guess right and you get a chocolate!
+  - hanzi: 你猜猜看？猜对了我给你巧克力。
+    pinyin: Nǐ cāicai kàn? Cāiduì le wǒ gěi nǐ qiǎokèlì.
+    es: ¿A ver, adivínalo? Si aciertas, te doy un chocolate.
+    en: Go on, guess? If you're right, I'll give you a chocolate.
+  - hanzi: 你猜呀，猜对了叔叔给你巧克力吃！
+    pinyin: Nǐ cāi ya, cāiduì le shūshu gěi nǐ qiǎokèlì chī!
+    es: ¡Adivina! Si aciertas, te ganas un chocolate.
+    en: Guess! Get it right and I'll give you a chocolate!
+  words:
+  - w.shushu
+  - w.ni
+  - w.duoda
+  - w.le
+  - w.cai.guess
+  - e.duile
+  - w.gei.to
+  - w.qiaokeli
+  - w.kan
+  - w.wo
+  - w.ya.context
+  - w.chi
+  outside: []
+- id: sit.presentarse.wedding-uncle
+  context:
+    es: 'En una boda, te sientan junto al tío de la novia, que te pregunta:'
+    en: 'At a wedding, you''re seated next to the bride''s uncle, who asks you:'
+  speaker:
+    zh: 叔叔
+    es: tío de la novia
+    en: bride's uncle
+    voice: zh-CN-YunzeNeural
+  line:
+    hanzi: 你是做什么工作的？
+    pinyin: Nǐ shì zuò shénme gōngzuò de?
+    es: ¿Y tú a qué te dedicas?
+    en: So what do you do for a living?
+  intention:
+    es: Eres ingeniero de software en una empresa pequeña.
+    en: You're a software engineer at a small company.
+  answers:
+  - hanzi: 我在小公司做软件。
+    pinyin: Wǒ zài xiǎo gōngsī zuò ruǎnjiàn.
+    es: Hago software en una empresa pequeña.
+    en: I make software at a small company.
+  - hanzi: 我是软件工程师，在一个小公司。
+    pinyin: Wǒ shì ruǎnjiàn gōngchéngshī, zài yí ge xiǎo gōngsī.
+    es: Soy ingeniero de software, en una empresa pequeña.
+    en: I'm a software engineer, at a small company.
+  - hanzi: 我在一家小公司当软件工程师。
+    pinyin: Wǒ zài yì jiā xiǎo gōngsī dāng ruǎnjiàn gōngchéngshī.
+    es: Trabajo de ingeniero de software en una empresa pequeña.
+    en: I work as a software engineer at a small company.
+  words:
+  - w.ni
+  - w.shi
+  - w.zuo.do
+  - w.shenme
+  - w.gongzuo
+  - w.de
+  - w.wo
+  - w.zai.at
+  - w.xiao.small
+  - w.gongsi
+  - w.ruanjian
+  - w.gongchengshi
+  - w.num.yi
+  - w.ge
+  - w.jia
+  - w.dang
+  outside: []
+- id: sit.presentarse.add-wechat
+  context:
+    es: 'Al acabar un intercambio de idiomas, la chica con la que has practicado te dice:'
+    en: 'At the end of a language exchange, the young woman you practised with says:'
+  speaker:
+    zh: 女生
+    es: chica
+    en: young woman
+    voice: zh-CN-XiaoyiNeural
+  line:
+    hanzi: 我们加个微信吧？
+    pinyin: Wǒmen jiā ge Wēixìn ba?
+    es: ¿Nos agregamos en WeChat?
+    en: Shall we add each other on WeChat?
+  intention:
+    es: 'Sí, claro: que te escanee ella a ti.'
+    en: 'Yes, sure: she should scan your code.'
+  answers:
+  - hanzi: 好啊，你扫我吧。
+    pinyin: Hǎo a, nǐ sǎo wǒ ba.
+    es: Vale, escanéame tú.
+    en: Sure, you scan me.
+  - hanzi: 可以啊，我打开微信，你扫我。
+    pinyin: Kěyǐ a, wǒ dǎkāi Wēixìn, nǐ sǎo wǒ.
+    es: Claro, abro WeChat y me escaneas.
+    en: Sure, I'll open WeChat and you scan me.
+  - hanzi: 当然可以！来，你扫我吧。
+    pinyin: Dāngrán kěyǐ! Lái, nǐ sǎo wǒ ba.
+    es: ¡Por supuesto! Venga, escanéame tú.
+    en: Of course! Here, you scan me.
+  words:
+  - w.women
+  - w.jia.add
+  - w.ge
+  - w.weixin
+  - w.ba.particle
+  - w.hao
+  - w.a.particle
+  - w.ni
+  - w.sao
+  - w.wo
+  - w.keyi
+  - w.dakai
+  - w.dangran
+  - w.lai
+  outside: []
+- id: sit.presentarse.fruit-shop
+  context:
+    es: 'En la frutería del barrio, el dueño se sorprende al oírte y te dice:'
+    en: 'At the local fruit shop, the owner is surprised to hear you and says:'
+  speaker:
+    zh: 老板
+    es: frutero
+    en: shop owner
+    voice: zh-CN-YunjianNeural
+  line:
+    hanzi: 你的中文说得真好！学了多久了？
+    pinyin: Nǐ de Zhōngwén shuō de zhēn hǎo! Xué le duōjiǔ le?
+    es: ¡Qué bien hablas chino! ¿Cuánto tiempo llevas?
+    en: Your Chinese is really good! How long have you been learning?
+  intention:
+    es: 'Gracias, pero todavía no es muy bueno: solo llevas un año.'
+    en: 'Thanks, but it''s not that good yet: you''ve only been at it a year.'
+  answers:
+  - hanzi: 谢谢！才学了一年。
+    pinyin: Xièxie! Cái xué le yì nián.
+    es: ¡Gracias! Solo llevo un año.
+    en: Thanks! Only a year.
+  - hanzi: 谢谢，还不太好，我学了一年了。
+    pinyin: Xièxie, hái bú tài hǎo, wǒ xué le yì nián le.
+    es: Gracias, aún no es muy bueno, llevo un año.
+    en: Thanks, it's not great yet, I've been learning for a year.
+  - hanzi: 哪里哪里，还差得远呢，我才学了一年。
+    pinyin: Nǎlǐ nǎlǐ, hái chà de yuǎn ne, wǒ cái xué le yì nián.
+    es: Qué va, me queda mucho, solo llevo un año.
+    en: Oh, not at all, I've a long way to go, it's only been a year.
+  words:
+  - w.ni
+  - w.de
+  - w.zhongwen
+  - w.shuo
+  - w.de.complement
+  - w.zhen
+  - w.hao
+  - w.xue
+  - w.le
+  - w.duojiu
+  - e.xiexie
+  - w.cai.only
+  - w.num.yi
+  - w.nian
+  - w.hai.still
+  - e.butai
+  - w.wo
+  - w.nali
+  - w.cha.short
+  - w.yuan.far
+  - w.ne
+  outside: []

@@ -1,0 +1,462 @@
+# Situations: compras. Something said to me and three ways to answer what I want to say. Format: docs/design.md, «Situaciones».
+situations:
+- id: sit.compras.apples-bought-yesterday
+  context:
+    es: 'En el mercado, una frutera te llama al pasar:'
+    en: 'At the market, a fruit seller calls out as you pass:'
+  speaker:
+    zh: 阿姨
+    es: frutera
+    en: fruit seller
+    voice: zh-CN-XiaoqiuNeural
+  line:
+    hanzi: 帅哥，买点苹果吧？很甜的！
+    pinyin: Shuàigē, mǎi diǎn píngguǒ ba? Hěn tián de!
+    es: ¡Guapo! ¿Te llevas unas manzanas? ¡Son muy dulces!
+    en: Hey, handsome! Buy some apples? They're really sweet!
+  intention:
+    es: Hoy no, porque ya compraste fruta ayer.
+    en: Not today, because you already bought fruit yesterday.
+  answers:
+  - hanzi: 今天不买了，谢谢。
+    pinyin: Jīntiān bù mǎi le, xièxie.
+    es: Hoy no, gracias.
+    en: Not today, thanks.
+  - hanzi: 不用了，我昨天买了水果。
+    pinyin: Búyòng le, wǒ zuótiān mǎi le shuǐguǒ.
+    es: No hace falta, ayer compré fruta.
+    en: No need, I bought fruit yesterday.
+  - hanzi: 谢谢阿姨，我昨天刚买过，下次吧。
+    pinyin: Xièxie āyí, wǒ zuótiān gāng mǎi guo, xiàcì ba.
+    es: Gracias, señora, justo compré ayer; otra vez será.
+    en: Thanks, I just bought some yesterday. Next time.
+  words:
+  - w.shuaige
+  - w.mai
+  - w.dian.bit
+  - w.pingguo
+  - w.ba.particle
+  - w.hen
+  - w.tian.sweet
+  - w.de
+  - w.jintian
+  - w.bu
+  - w.le
+  - e.xiexie
+  - w.buyong
+  - w.wo
+  - w.zuotian
+  - w.shuiguo
+  - w.ayi
+  - w.gang
+  - w.guo.exp
+  - w.xiaci
+  outside: []
+- id: sit.compras.jacket-discount
+  context:
+    es: 'En una tienda de ropa, la dependienta te dice mientras te miras al espejo:'
+    en: 'In a clothes shop, the assistant says as you look in the mirror:'
+  speaker:
+    zh: 服务员
+    es: dependienta
+    en: shop assistant
+    voice: zh-CN-XiaoyiNeural
+  line:
+    hanzi: 这件外套你穿太合适了！
+    pinyin: Zhè jiàn wàitào nǐ chuān tài héshì le!
+    es: ¡Esta chaqueta te queda perfecta!
+    en: This jacket fits you perfectly!
+  intention:
+    es: Te gusta, pero es demasiado cara; preguntas si hay descuento.
+    en: You like it, but it's too expensive; you ask if there's a discount.
+  answers:
+  - hanzi: 太贵了，能打折吗？
+    pinyin: Tài guì le, néng dǎzhé ma?
+    es: Es muy cara, ¿me hace descuento?
+    en: It's too expensive. Any discount?
+  - hanzi: 我很喜欢，可是有点贵，可以打折吗？
+    pinyin: Wǒ hěn xǐhuan, kěshì yǒudiǎn guì, kěyǐ dǎzhé ma?
+    es: Me gusta mucho, pero es un poco cara. ¿Puede hacerme descuento?
+    en: I really like it, but it's a bit pricey. Can you give me a discount?
+  - hanzi: 好看是好看，就是太贵了，能便宜一点吗？
+    pinyin: Hǎokàn shì hǎokàn, jiùshì tài guì le, néng piányi yìdiǎn ma?
+    es: Bonita sí es, pero es carísima. ¿Me la deja un poco más barata?
+    en: It looks good, sure, it's just too expensive. Could you make it a bit cheaper?
+  words:
+  - w.zhe
+  - w.jian.cl
+  - w.waitao
+  - w.ni
+  - w.chuan.wear
+  - w.tai
+  - w.heshi
+  - w.le
+  - w.gui
+  - w.neng
+  - w.dazhe
+  - w.ma
+  - w.wo
+  - w.hen
+  - w.xihuan
+  - w.keshi
+  - w.youdian
+  - w.keyi
+  - w.haokan
+  - w.shi
+  - w.jiushi
+  - w.pianyi
+  - w.yidian
+  outside: []
+- id: sit.compras.hundred-note
+  context:
+    es: 'En la caja de una tienda pequeña, el dueño te dice:'
+    en: 'At the till of a small shop, the owner tells you:'
+  speaker:
+    zh: 老板
+    es: dueño
+    en: owner
+    voice: zh-CN-YunjianNeural
+  line:
+    hanzi: 一共八十五块。
+    pinyin: Yígòng bāshíwǔ kuài.
+    es: Son ochenta y cinco en total.
+    en: That's eighty-five in total.
+  intention:
+    es: Solo tienes un billete de cien y preguntas si tiene cambio.
+    en: You only have a hundred note and ask if he has change.
+  answers:
+  - hanzi: 我只有一百块。
+    pinyin: Wǒ zhǐ yǒu yìbǎi kuài.
+    es: Solo tengo cien.
+    en: I only have a hundred.
+  - hanzi: 我只有一百的，你能找钱吗？
+    pinyin: Wǒ zhǐ yǒu yìbǎi de, nǐ néng zhǎoqián ma?
+    es: Solo tengo uno de cien, ¿tiene cambio?
+    en: I only have a hundred. Can you give change?
+  - hanzi: 不好意思，一百的能找吗？
+    pinyin: Bù hǎoyìsi, yìbǎi de néng zhǎo ma?
+    es: Perdone, ¿tiene cambio de cien?
+    en: Sorry, can you change a hundred?
+  words:
+  - w.yigong
+  - w.ba
+  - w.num.shi
+  - w.num.wu
+  - w.kuai
+  - w.wo
+  - w.num.yi
+  - w.bai.hundred
+  - w.de
+  - w.ni
+  - w.neng
+  - w.zhaoqian
+  - w.ma
+  - e.buhaoyisi
+  - w.zhao
+  outside:
+  - 只有
+- id: sit.compras.shoes-too-small
+  context:
+    es: 'En una zapatería, el dependiente te pregunta mientras te pruebas unos:'
+    en: 'In a shoe shop, the assistant asks while you try a pair on:'
+  speaker:
+    zh: 服务员
+    es: dependiente
+    en: shop assistant
+    voice: zh-CN-YunxiNeural
+  line:
+    hanzi: 你穿多大的鞋？
+    pinyin: Nǐ chuān duō dà de xié?
+    es: ¿Qué número calzas?
+    en: What size shoe do you wear?
+  intention:
+    es: 'Usas un 42, y estos te quedan pequeños: quieres unos más grandes.'
+    en: 'You wear a 42, and these are too small: you want a bigger pair.'
+  answers:
+  - hanzi: 四十二号，有点小。
+    pinyin: Sìshí'èr hào, yǒudiǎn xiǎo.
+    es: Un 42; me quedan pequeños.
+    en: A 42. These are a bit small.
+  - hanzi: 我穿四十二号，这个有点小。
+    pinyin: Wǒ chuān sìshí'èr hào, zhège yǒudiǎn xiǎo.
+    es: Calzo un 42 y estos me quedan algo pequeños.
+    en: I wear a 42, and these are a bit small.
+  - hanzi: 四十二的，有大一点的吗？
+    pinyin: Sìshí'èr de, yǒu dà yìdiǎn de ma?
+    es: Un 42. ¿Los tiene un poco más grandes?
+    en: A 42. Do you have them a bit bigger?
+  words:
+  - w.ni
+  - w.chuan.wear
+  - w.duoda
+  - w.de
+  - w.xie.shoes
+  - w.num.si
+  - w.num.shi
+  - w.num.er
+  - w.hao.date
+  - w.youdian
+  - w.xiao.small
+  - w.wo
+  - w.zhe
+  - w.ge
+  - w.you.have
+  - w.da
+  - w.yidian
+  - w.ma
+  outside: []
+- id: sit.compras.friend-hates-colour
+  context:
+    es: 'De compras con una amiga, se ríe y te dice:'
+    en: 'Out shopping with a friend, she laughs and tells you:'
+  speaker:
+    zh: 朋友
+    es: amiga
+    en: friend
+    voice: zh-CN-XiaoyiNeural
+  line:
+    hanzi: 这个颜色你穿太老了！
+    pinyin: Zhège yánsè nǐ chuān tài lǎo le!
+    es: ¡Con ese color pareces un abuelo!
+    en: That colour makes you look ancient!
+  intention:
+    es: 'No estás de acuerdo: a ti te gusta y te lo vas a comprar igual.'
+    en: 'You disagree: you like it and you''re buying it anyway.'
+  answers:
+  - hanzi: 我喜欢，我要买！
+    pinyin: Wǒ xǐhuan, wǒ yào mǎi!
+    es: Me gusta, ¡me lo compro!
+    en: I like it, I'm buying it!
+  - hanzi: 我觉得很好看，我要买。
+    pinyin: Wǒ juéde hěn hǎokàn, wǒ yào mǎi.
+    es: A mí me parece muy bonito; me lo llevo.
+    en: I think it looks great. I'm getting it.
+  - hanzi: 没事，我就喜欢这个，买了！
+    pinyin: Méi shì, wǒ jiù xǐhuan zhège, mǎi le!
+    es: Me da igual, me gusta este. ¡Comprado!
+    en: Whatever, I like this one. Sold!
+  words:
+  - w.zhe
+  - w.ge
+  - w.yanse
+  - w.ni
+  - w.chuan.wear
+  - w.tai
+  - w.lao.old
+  - w.le
+  - w.wo
+  - w.xihuan
+  - w.yao
+  - w.mai
+  - w.juede
+  - w.hen
+  - w.haokan
+  - w.mei
+  - w.shi.matter
+  - w.jiu
+  outside: []
+- id: sit.compras.neighbour-many-bags
+  context:
+    es: 'En el ascensor, tu vecino mira tus bolsas y te dice:'
+    en: 'In the lift, your neighbour looks at your bags and says:'
+  speaker:
+    zh: 叔叔
+    es: vecino
+    en: neighbour
+    voice: zh-CN-YunzeNeural
+  line:
+    hanzi: 你买了这么多东西啊！
+    pinyin: Nǐ mǎi le zhème duō dōngxi a!
+    es: ¡Cuántas cosas has comprado!
+    en: You've bought so much stuff!
+  intention:
+    es: Es que hoy el súper tenía descuentos.
+    en: It's because the supermarket had discounts today.
+  answers:
+  - hanzi: 今天打折！
+    pinyin: Jīntiān dǎzhé!
+    es: ¡Hoy había descuento!
+    en: It was on sale today!
+  - hanzi: 今天超市打折，所以买了很多。
+    pinyin: Jīntiān chāoshì dǎzhé, suǒyǐ mǎi le hěn duō.
+    es: Hoy el súper tenía descuentos, así que he comprado mucho.
+    en: The supermarket had a sale today, so I bought a lot.
+  - hanzi: 对啊，超市打折，我就多买了点。
+    pinyin: Duì a, chāoshì dǎzhé, wǒ jiù duō mǎi le diǎn.
+    es: Sí, el súper estaba de rebajas y he comprado un poco más.
+    en: Yeah, the supermarket had a sale, so I bought a bit extra.
+  words:
+  - w.ni
+  - w.mai
+  - w.le
+  - w.zheme
+  - w.duo
+  - w.dongxi
+  - w.a.particle
+  - w.jintian
+  - w.dazhe
+  - w.chaoshi
+  - w.suoyi
+  - w.hen
+  - e.duia
+  - w.wo
+  - w.jiu
+  - w.dian.bit
+  outside: []
+- id: sit.compras.courier-at-door
+  context:
+    es: 'Te llama por teléfono el repartidor y te dice:'
+    en: 'The courier phones you and says:'
+  speaker:
+    zh: 快递员
+    es: repartidor
+    en: courier
+    voice: zh-CN-YunxiNeural
+  line:
+    hanzi: 你好，你的快递到了，你在家吗？
+    pinyin: Nǐ hǎo, nǐ de kuàidì dào le, nǐ zài jiā ma?
+    es: Hola, ha llegado tu paquete, ¿estás en casa?
+    en: Hi, your parcel is here. Are you home?
+  intention:
+    es: 'No estás en casa: que lo deje en la puerta.'
+    en: 'You''re not home: he should leave it at the door.'
+  answers:
+  - hanzi: 不在，放门口吧。
+    pinyin: Bú zài, fàng ménkǒu ba.
+    es: No, déjalo en la puerta.
+    en: No, leave it at the door.
+  - hanzi: 我现在不在家，请放在门口。
+    pinyin: Wǒ xiànzài bú zài jiā, qǐng fàng zài ménkǒu.
+    es: Ahora no estoy en casa, déjalo en la puerta, por favor.
+    en: I'm not home right now. Please leave it at the door.
+  - hanzi: 我不在家，你放门口就行，谢谢！
+    pinyin: Wǒ bú zài jiā, nǐ fàng ménkǒu jiù xíng, xièxie!
+    es: No estoy en casa; con que lo dejes en la puerta vale, ¡gracias!
+    en: I'm not home. Just leave it at the door, thanks!
+  words:
+  - e.nihao
+  - w.ni
+  - w.de
+  - w.kuaidi
+  - w.dao.reach
+  - w.le
+  - w.ma
+  - w.bu
+  - w.zai.at
+  - w.fang.put
+  - w.menkou
+  - w.ba.particle
+  - w.wo
+  - w.xianzai
+  - w.qing
+  - w.jiu
+  - w.xing.ok
+  - e.xiexie
+  outside:
+  - 在家
+- id: sit.compras.phone-repair-three-days
+  context:
+    es: 'En una tienda de móviles, el técnico mira el tuyo y te dice:'
+    en: 'In a phone shop, the repairman looks at yours and tells you:'
+  speaker:
+    zh: 老板
+    es: técnico
+    en: repairman
+    voice: zh-CN-YunjianNeural
+  line:
+    hanzi: 你的手机坏了，要修三天。
+    pinyin: Nǐ de shǒujī huài le, yào xiū sān tiān.
+    es: Tu móvil está roto; la reparación tarda tres días.
+    en: Your phone is broken. It'll take three days to fix.
+  intention:
+    es: 'Es demasiado: lo necesitas para trabajar y preguntas si puede estar mañana.'
+    en: 'That''s too long: you need it for work and ask if it can be ready tomorrow.'
+  answers:
+  - hanzi: 三天太慢了，明天行吗？
+    pinyin: Sān tiān tài màn le, míngtiān xíng ma?
+    es: Tres días es mucho. ¿Puede ser mañana?
+    en: Three days is too slow. Could it be tomorrow?
+  - hanzi: 我要用手机工作，明天能修好吗？
+    pinyin: Wǒ yào yòng shǒujī gōngzuò, míngtiān néng xiū hǎo ma?
+    es: Necesito el móvil para trabajar. ¿Puede tenerlo mañana?
+    en: I need my phone for work. Can it be fixed by tomorrow?
+  - hanzi: 三天？我明天还要工作呢，能快一点吗？
+    pinyin: Sān tiān? Wǒ míngtiān hái yào gōngzuò ne, néng kuài yìdiǎn ma?
+    es: ¿Tres días? Mañana tengo que trabajar. ¿No puede ser más rápido?
+    en: Three days? I've got work tomorrow. Can't you make it quicker?
+  words:
+  - w.ni
+  - w.de
+  - w.shouji
+  - w.huai.bad
+  - w.le
+  - w.yao
+  - w.xiu
+  - w.num.san
+  - w.tian
+  - w.tai
+  - w.man
+  - w.mingtian
+  - w.xing.ok
+  - w.ma
+  - w.wo
+  - w.yong
+  - w.gongzuo
+  - w.neng
+  - w.hao
+  - w.hai.still
+  - w.ne
+  - w.kuai.fast
+  - w.yidian
+  outside: []
+- id: sit.compras.kid-strawberries
+  context:
+    es: 'En un puesto de fruta, el hijo de la dueña te ofrece una fresa y te dice:'
+    en: 'At a fruit stall, the owner''s little boy offers you a strawberry and says:'
+  speaker:
+    zh: 小朋友
+    es: niño
+    en: little boy
+    voice: zh-CN-YunxiaNeural
+  line:
+    hanzi: 叔叔，草莓很甜，你尝一下！
+    pinyin: Shūshu, cǎoméi hěn tián, nǐ cháng yíxià!
+    es: ¡Señor, las fresas están muy dulces, pruebe una!
+    en: Mister, the strawberries are really sweet, try one!
+  intention:
+    es: La pruebas, está buenísima, y te llevas dos jin.
+    en: You try it, it's delicious, and you take two jin.
+  answers:
+  - hanzi: 真甜！要两斤。
+    pinyin: Zhēn tián! Yào liǎng jīn.
+    es: ¡Qué dulce! Dos jin.
+    en: So sweet! Two jin, please.
+  - hanzi: 很好吃，给我两斤吧。
+    pinyin: Hěn hǎochī, gěi wǒ liǎng jīn ba.
+    es: Está muy rica, ponme dos jin.
+    en: It's delicious. Give me two jin.
+  - hanzi: 哎呀，太甜了！来两斤！
+    pinyin: Āiyā, tài tián le! Lái liǎng jīn!
+    es: ¡Uy, qué dulce! ¡Ponme dos jin!
+    en: Wow, so sweet! Two jin!
+  words:
+  - w.shushu
+  - w.caomei
+  - w.hen
+  - w.tian.sweet
+  - w.ni
+  - w.chang.taste
+  - w.yixia
+  - w.zhen
+  - w.yao
+  - w.liang.weight
+  - w.jin.weight
+  - w.haochi
+  - w.gei.to
+  - w.wo
+  - w.ba.particle
+  - e.aiya
+  - w.tai
+  - w.le
+  - w.lai
+  outside: []

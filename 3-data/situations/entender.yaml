@@ -1,0 +1,355 @@
+# Situations: entender. Something said to me and three ways to answer what I want to say. Format: docs/design.md, «Situaciones».
+situations:
+- id: sit.entender.fast-seller
+  context:
+    es: 'En el mercado, el frutero te suelta a toda velocidad:'
+    en: 'At the market, the fruit seller rattles off at full speed:'
+  speaker:
+    zh: 老板
+    es: frutero
+    en: fruit seller
+    voice: zh-CN-YunzeNeural
+  line:
+    hanzi: 这个苹果又甜又便宜，来几斤？
+    pinyin: Zhège píngguǒ yòu tián yòu piányi, lái jǐ jīn?
+    es: Estas manzanas son dulces y baratas, ¿cuántas le pongo?
+    en: These apples are sweet and cheap, how many jin?
+  intention:
+    es: 'No le has entendido: que lo repita más despacio.'
+    en: 'You didn''t understand him: ask him to say it again more slowly.'
+  answers:
+  - hanzi: 请说慢一点。
+    pinyin: Qǐng shuō màn yìdiǎn.
+    es: Más despacio, por favor.
+    en: Slower, please.
+  - hanzi: 不好意思，您能说慢一点吗？
+    pinyin: Bù hǎoyìsi, nín néng shuō màn yìdiǎn ma?
+    es: Perdone, ¿puede hablar más despacio?
+    en: Sorry, could you speak more slowly?
+  - hanzi: 老板，我没听懂，您慢点儿再说一遍？
+    pinyin: Lǎobǎn, wǒ méi tīngdǒng, nín màn diǎnr zài shuō yí biàn?
+    es: Perdone, no le he entendido, ¿me lo repite más despacio?
+    en: Sorry, I didn't catch that, could you say it again more slowly?
+  words:
+  - w.zhe
+  - w.ge
+  - w.pingguo
+  - w.you.again
+  - w.tian.sweet
+  - w.pianyi
+  - w.lai
+  - w.ji
+  - w.jin.weight
+  - w.qing
+  - w.shuo
+  - w.man
+  - w.yidian
+  - e.buhaoyisi
+  - w.nin
+  - w.neng
+  - w.ma
+  - w.laoban
+  - w.wo
+  - w.mei
+  - w.tingdong
+  - w.dian.bit
+  - c.er
+  - e.zaishuoyibian
+  outside: []
+- id: sit.entender.after-meals
+  context:
+    es: 'En la consulta, la médica te da una caja de pastillas y te dice:'
+    en: 'At the clinic, the doctor hands you a box of pills and says:'
+  speaker:
+    zh: 医生
+    es: médica
+    en: doctor
+    voice: zh-CN-XiaochenNeural
+  line:
+    hanzi: 这个药一天三次，饭后吃。
+    pinyin: Zhège yào yì tiān sān cì, fàn hòu chī.
+    es: Esta medicina, tres veces al día, después de comer.
+    en: Take this medicine three times a day, after meals.
+  intention:
+    es: 'Quieres asegurarte: ¿después de comer, no antes?'
+    en: 'You want to make sure: after meals, not before?'
+  answers:
+  - hanzi: 饭后吃，对吗？
+    pinyin: Fàn hòu chī, duì ma?
+    es: Después de comer, ¿verdad?
+    en: After meals, right?
+  - hanzi: 医生，是吃完饭以后吃吗？
+    pinyin: Yīshēng, shì chīwán fàn yǐhòu chī ma?
+    es: Doctora, ¿es después de haber comido?
+    en: Doctor, is it after I've eaten?
+  - hanzi: 您是说吃完饭再吃，不是饭前，对吧？
+    pinyin: Nín shì shuō chīwán fàn zài chī, bú shì fàn qián, duì ba?
+    es: Quiere decir después de comer, no antes, ¿verdad?
+    en: You mean after eating, not before, right?
+  words:
+  - w.zhe
+  - w.ge
+  - w.yao.medicine
+  - w.num.yi
+  - w.tian
+  - w.num.san
+  - w.ci
+  - w.fan
+  - w.hou.after
+  - w.chi
+  - w.dui
+  - w.ma
+  - w.yisheng
+  - w.shi
+  - w.chiwan
+  - w.yihou
+  - w.nin
+  - w.shuo
+  - w.zai.again
+  - w.bu
+  - w.qian.before
+  - e.duiba
+  outside: []
+- id: sit.entender.new-word
+  context:
+    es: 'Cenando, pides el tercer plato y tu amiga se ríe y te dice:'
+    en: 'At dinner, you order a third dish and your friend laughs and says:'
+  speaker:
+    zh: 朋友
+    es: amiga
+    en: friend
+    voice: zh-CN-XiaoxiaoNeural
+  line:
+    hanzi: 你真是个吃货！
+    pinyin: Nǐ zhēn shì ge chīhuò!
+    es: ¡Eres un tragón!
+    en: You're such a foodie!
+  intention:
+    es: 'No conoces la palabra «chīhuò»: pregúntale qué significa.'
+    en: 'You don''t know the word «chīhuò»: ask her what it means.'
+  answers:
+  - hanzi: 吃货是什么？
+    pinyin: Chīhuò shì shénme?
+    es: ¿Qué es un «chīhuò»?
+    en: What's a «chīhuò»?
+  - hanzi: 吃货是什么意思？
+    pinyin: Chīhuò shì shénme yìsi?
+    es: ¿Qué significa «chīhuò»?
+    en: What does «chīhuò» mean?
+  - hanzi: 等一下，吃货是什么意思啊？
+    pinyin: Děng yíxià, chīhuò shì shénme yìsi a?
+    es: Espera, ¿qué quiere decir «chīhuò»?
+    en: Wait, what does «chīhuò» mean?
+  words:
+  - w.ni
+  - w.zhen
+  - w.shi
+  - w.ge
+  - w.chi
+  - w.shenme
+  - w.yisi
+  - w.deng
+  - w.yixia
+  - w.a.particle
+  outside:
+  - 货
+- id: sit.entender.phone-noise
+  context:
+    es: 'En una calle llena de tráfico, un amigo te llama y te dice:'
+    en: 'On a street full of traffic, a friend calls you and says:'
+  speaker:
+    zh: 朋友
+    es: amigo
+    en: friend
+    voice: zh-CN-YunxiNeural
+  line:
+    hanzi: 喂？我到门口了，你在哪里？
+    pinyin: Wéi? Wǒ dào ménkǒu le, nǐ zài nǎlǐ?
+    es: ¿Oye? Ya estoy en la puerta, ¿dónde estás?
+    en: Hello? I'm at the door, where are you?
+  intention:
+    es: 'No le oyes bien: que hable más alto.'
+    en: 'You can''t hear him well: he should speak up.'
+  answers:
+  - hanzi: 听不清，大声点儿！
+    pinyin: Tīng bu qīng, dàshēng diǎnr!
+    es: ¡No te oigo, más alto!
+    en: I can't hear you, louder!
+  - hanzi: 喂？我听不清楚，你大声一点。
+    pinyin: Wéi? Wǒ tīng bu qīngchu, nǐ dàshēng yìdiǎn.
+    es: ¿Oye? No te oigo bien, habla más alto.
+    en: Hello? I can't hear you clearly, speak louder.
+  - hanzi: 喂喂？我这边听不太清楚，你大声点儿说。
+    pinyin: Wéi wéi? Wǒ zhèbiān tīng bu tài qīngchu, nǐ dàshēng diǎnr shuō.
+    es: ¿Hola, hola? Aquí no te oigo muy bien, habla más alto.
+    en: Hello, hello? I can't really hear you here, speak up.
+  words:
+  - w.wei.hello
+  - w.wo
+  - w.dao.reach
+  - w.menkou
+  - w.le
+  - w.ni
+  - w.zai.at
+  - w.nali
+  - w.ting
+  - w.bu
+  - w.qing.context
+  - w.dasheng
+  - w.dian.bit
+  - c.er
+  - w.qingchu
+  - w.yidian
+  - w.zhebian
+  - e.butai
+  - w.shuo
+  outside: []
+- id: sit.entender.last-sentence
+  context:
+    es: 'En clase, después de una explicación larga, la profesora os pregunta:'
+    en: 'In class, after a long explanation, the teacher asks you all:'
+  speaker:
+    zh: 老师
+    es: profesora
+    en: teacher
+    voice: zh-CN-XiaoxiaoNeural
+  line:
+    hanzi: 我说的，你们都明白了吗？
+    pinyin: Wǒ shuō de, nǐmen dōu míngbai le ma?
+    es: ¿Lo habéis entendido todo?
+    en: Did you all understand what I said?
+  intention:
+    es: Casi todo, pero la última frase no.
+    en: Almost everything, but not the last sentence.
+  answers:
+  - hanzi: 最后一句没懂。
+    pinyin: Zuìhòu yí jù méi dǒng.
+    es: La última frase no la he entendido.
+    en: I didn't get the last sentence.
+  - hanzi: 差不多，可是最后一句我没听懂。
+    pinyin: Chàbuduō, kěshì zuìhòu yí jù wǒ méi tīngdǒng.
+    es: Casi, pero la última frase no la he entendido.
+    en: Mostly, but I didn't understand the last sentence.
+  - hanzi: 差不多明白了，就是最后那句还不太懂。
+    pinyin: Chàbuduō míngbai le, jiùshì zuìhòu nà jù hái bú tài dǒng.
+    es: Casi todo, solo que la última frase aún no la pillo.
+    en: Pretty much, it's just the last sentence I still don't quite get.
+  words:
+  - w.wo
+  - w.shuo
+  - w.de
+  - w.nimen
+  - w.dou
+  - w.mingbai
+  - w.le
+  - w.ma
+  - w.zuihou
+  - w.num.yi
+  - w.ju
+  - w.mei
+  - w.dong
+  - w.chabuduo
+  - w.keshi
+  - w.tingdong
+  - w.jiushi
+  - w.na.that
+  - w.hai.still
+  - e.butai
+  outside: []
+- id: sit.entender.not-boyfriend
+  context:
+    es: 'En una fiesta, tu amiga se ríe de tu cara y te aclara:'
+    en: 'At a party, your friend laughs at your face and explains:'
+  speaker:
+    zh: 朋友
+    es: amiga
+    en: friend
+    voice: zh-CN-XiaoyiNeural
+  line:
+    hanzi: 他是我哥哥，不是我男朋友！
+    pinyin: Tā shì wǒ gēge, bú shì wǒ nánpéngyou!
+    es: ¡Es mi hermano, no mi novio!
+    en: He's my brother, not my boyfriend!
+  intention:
+    es: 'Ah, conque era eso: tú creías que era su novio.'
+    en: 'Oh, so that''s it: you thought he was her boyfriend.'
+  answers:
+  - hanzi: 哦，我以为是男朋友！
+    pinyin: Ò, wǒ yǐwéi shì nánpéngyou!
+    es: ¡Ah, creía que era tu novio!
+    en: Oh, I thought he was your boyfriend!
+  - hanzi: 原来是这样！我以为他是你男朋友。
+    pinyin: Yuánlái shì zhèyàng! Wǒ yǐwéi tā shì nǐ nánpéngyou.
+    es: ¡Así que era eso! Pensaba que era tu novio.
+    en: So that's it! I thought he was your boyfriend.
+  - hanzi: 原来如此！我一直以为他是你男朋友呢。
+    pinyin: Yuánlái rúcǐ! Wǒ yìzhí yǐwéi tā shì nǐ nánpéngyou ne.
+    es: ¡Ah, conque era eso! Todo el rato he pensado que era tu novio.
+    en: Ah, so that's it! I'd been thinking he was your boyfriend all along.
+  words:
+  - w.ta.he
+  - w.shi
+  - w.wo
+  - w.gege
+  - w.bu
+  - w.nanpengyou
+  - w.o.interj
+  - w.yiwei
+  - w.yuanlai
+  - w.zheyang
+  - w.ni
+  - w.yuanlairuci
+  - w.yizhi
+  - w.ne
+  outside: []
+- id: sit.entender.write-it
+  context:
+    es: 'En una tienda de mensajería, la dependienta te pregunta algo muy deprisa:'
+    en: 'At a courier shop, the clerk asks you something very quickly:'
+  speaker:
+    zh: 小姐
+    es: dependienta
+    en: clerk
+    voice: zh-CN-XiaoxiaoNeural
+  line:
+    hanzi: 您好，您寄什么东西？寄到哪里？
+    pinyin: Nín hǎo, nín jì shénme dōngxi? Jì dào nǎlǐ?
+    es: Hola, ¿qué envía? ¿Adónde?
+    en: Hello, what are you sending? Where to?
+  intention:
+    es: 'No la has entendido: que te lo escriba en tu móvil.'
+    en: 'You didn''t understand her: ask her to write it on your phone.'
+  answers:
+  - hanzi: 请写一下。
+    pinyin: Qǐng xiě yíxià.
+    es: Escríbamelo, por favor.
+    en: Please write it down.
+  - hanzi: 我没听懂，您能写一下吗？
+    pinyin: Wǒ méi tīngdǒng, nín néng xiě yíxià ma?
+    es: No la he entendido, ¿me lo puede escribir?
+    en: I didn't understand, could you write it down?
+  - hanzi: 不好意思，我没听懂，您能在我手机上写一下吗？
+    pinyin: Bù hǎoyìsi, wǒ méi tīngdǒng, nín néng zài wǒ shǒujī shang xiě yíxià ma?
+    es: Perdone, no la he entendido, ¿me lo escribe en el móvil?
+    en: Sorry, I didn't catch that, could you write it on my phone?
+  words:
+  - e.ninhao
+  - w.nin
+  - w.ji.mail
+  - w.shenme
+  - w.dongxi
+  - w.dao.reach
+  - w.nali
+  - w.qing
+  - w.xie
+  - w.yixia
+  - w.wo
+  - w.mei
+  - w.tingdong
+  - w.neng
+  - w.ma
+  - e.buhaoyisi
+  - w.zai.at
+  - w.shouji
+  - w.shang.on
+  outside: []

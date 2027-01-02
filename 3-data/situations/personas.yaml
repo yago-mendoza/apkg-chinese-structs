@@ -1,0 +1,142 @@
+# Situations: personas. Something said to me and three ways to answer what I want to say. Format: docs/design.md, «Situaciones».
+situations:
+- id: sit.personas.know-her
+  context:
+    es: 'En una fiesta, un amigo señala a una chica y te pregunta:'
+    en: 'At a party, a friend points at a girl and asks:'
+  speaker:
+    zh: 朋友
+    es: amigo
+    en: friend
+    voice: zh-CN-YunxiNeural
+  line:
+    hanzi: 你认识她吗？
+    pinyin: Nǐ rènshi tā ma?
+    es: ¿La conoces?
+    en: Do you know her?
+  intention:
+    es: 'Sí: es tu compañera de piso, y es muy maja.'
+    en: 'Yes: she''s your flatmate, and she''s really nice.'
+  answers:
+  - hanzi: 我室友，人很好。
+    pinyin: Wǒ shìyǒu, rén hěn hǎo.
+    es: Mi compañera de piso; es muy maja.
+    en: My flatmate; she's really nice.
+  - hanzi: 认识，她是我的室友，人很热情。
+    pinyin: Rènshi, tā shì wǒ de shìyǒu, rén hěn rèqíng.
+    es: Sí, es mi compañera de piso, es muy cálida.
+    en: Yes, she's my flatmate, she's very warm.
+  - hanzi: 当然认识，是我室友，人特别热情。
+    pinyin: Dāngrán rènshi, shì wǒ shìyǒu, rén tèbié rèqíng.
+    es: Claro, es mi compañera de piso, majísima.
+    en: Of course, that's my flatmate, she's super friendly.
+  words:
+  - w.ni
+  - w.renshi
+  - w.ta.she
+  - w.ma
+  - w.wo
+  - w.shiyou
+  - w.ren
+  - w.hen
+  - w.hao
+  - w.shi
+  - w.de
+  - w.reqing
+  - w.dangran
+  - w.tebie
+  outside: []
+- id: sit.personas.sore-foot
+  context:
+    es: 'En la consulta, el médico te pregunta:'
+    en: 'At the surgery, the doctor asks you:'
+  speaker:
+    zh: 医生
+    es: médico
+    en: doctor
+    voice: zh-CN-YunjianNeural
+  line:
+    hanzi: 你哪里不舒服？
+    pinyin: Nǐ nǎlǐ bù shūfu?
+    es: ¿Qué le pasa?
+    en: What seems to be the problem?
+  intention:
+    es: Te duele el pie derecho desde ayer.
+    en: Your right foot has hurt since yesterday.
+  answers:
+  - hanzi: 右脚疼，昨天开始的。
+    pinyin: Yòu jiǎo téng, zuótiān kāishǐ de.
+    es: Me duele el pie derecho, desde ayer.
+    en: My right foot hurts, since yesterday.
+  - hanzi: 我的右脚很疼，从昨天开始的。
+    pinyin: Wǒ de yòu jiǎo hěn téng, cóng zuótiān kāishǐ de.
+    es: Me duele mucho el pie derecho, desde ayer.
+    en: My right foot really hurts, it started yesterday.
+  - hanzi: 医生，我右脚从昨天开始就一直疼。
+    pinyin: Yīshēng, wǒ yòu jiǎo cóng zuótiān kāishǐ jiù yìzhí téng.
+    es: Doctor, el pie derecho me duele sin parar desde ayer.
+    en: Doctor, my right foot has been hurting nonstop since yesterday.
+  words:
+  - w.ni
+  - w.nali
+  - w.bu
+  - w.shufu
+  - w.you.right
+  - w.jiao.foot
+  - w.teng
+  - w.zuotian
+  - w.kaishi
+  - w.de
+  - w.wo
+  - w.hen
+  - w.cong
+  - w.yisheng
+  - w.jiu
+  - w.yizhi
+  outside: []
+- id: sit.personas.seat-taken
+  context:
+    es: 'En el tren, una chica señala el asiento de al lado y te pregunta:'
+    en: 'On the train, a girl points at the seat next to you and asks:'
+  speaker:
+    zh: 女生
+    es: chica
+    en: girl
+    voice: zh-CN-XiaoyiNeural
+  line:
+    hanzi: 你好，这里有人吗？
+    pinyin: Nǐ hǎo, zhèlǐ yǒu rén ma?
+    es: Hola, ¿está ocupado este sitio?
+    en: Hi, is this seat taken?
+  intention:
+    es: Sí, es de tu amigo, que ha ido un momento al baño.
+    en: Yes, it's your friend's, he's just gone to the toilet.
+  answers:
+  - hanzi: 有人，我朋友的。
+    pinyin: Yǒu rén, wǒ péngyou de.
+    es: Sí, es de mi amigo.
+    en: Yes, it's my friend's.
+  - hanzi: 有人，我朋友去洗手间了。
+    pinyin: Yǒu rén, wǒ péngyou qù xǐshǒujiān le.
+    es: Sí, mi amigo ha ido al baño.
+    en: Yes, my friend's gone to the toilet.
+  - hanzi: 不好意思，有人，我朋友去洗手间了，马上就回来。
+    pinyin: Bù hǎoyìsi, yǒu rén, wǒ péngyou qù xǐshǒujiān le, mǎshàng jiù huílai.
+    es: Perdona, está ocupado; mi amigo ha ido al baño y vuelve enseguida.
+    en: Sorry, it's taken; my friend went to the toilet, he'll be right back.
+  words:
+  - e.nihao
+  - w.zheli
+  - w.ma
+  - w.wo
+  - w.pengyou
+  - w.de
+  - w.qu
+  - w.xishoujian
+  - w.le
+  - e.buhaoyisi
+  - w.mashang
+  - w.jiu
+  - w.huilai
+  outside:
+  - 有人

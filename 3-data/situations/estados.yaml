@@ -1,0 +1,400 @@
+# Situations: estados. Something said to me and three ways to answer what I want to say. Format: docs/design.md, «Situaciones».
+situations:
+- id: sit.estados.crying-upstairs
+  context:
+    es: 'Por la mañana en la oficina, una compañera te mira y te dice:'
+    en: 'In the morning at the office, a colleague looks at you and says:'
+  speaker:
+    zh: 同事
+    es: compañera
+    en: colleague
+    voice: zh-CN-XiaochenNeural
+  line:
+    hanzi: 你怎么了？看起来很累。
+    pinyin: Nǐ zěnme le? Kànqǐlai hěn lèi.
+    es: ¿Qué te pasa? Pareces muy cansado.
+    en: What's up? You look really tired.
+  intention:
+    es: 'No has dormido: el niño del piso de arriba ha llorado toda la noche.'
+    en: 'You didn''t sleep: the child upstairs cried all night.'
+  answers:
+  - hanzi: 楼上的孩子一直哭。
+    pinyin: Lóushàng de háizi yìzhí kū.
+    es: El niño de arriba no paraba de llorar.
+    en: The kid upstairs kept crying.
+  - hanzi: 我没睡好，楼上的孩子一直哭。
+    pinyin: Wǒ méi shuì hǎo, lóushàng de háizi yìzhí kū.
+    es: He dormido mal, el niño de arriba no ha parado de llorar.
+    en: I slept badly, the kid upstairs kept crying.
+  - hanzi: 楼上的小孩哭了一晚上，我根本没怎么睡。
+    pinyin: Lóushàng de xiǎohái kū le yì wǎnshang, wǒ gēnběn méi zěnme shuì.
+    es: El crío de arriba ha llorado toda la noche; casi no he pegado ojo.
+    en: The kid upstairs cried all night; I barely slept at all.
+  words:
+  - w.ni
+  - e.zenmele
+  - w.kanqilai
+  - w.hen
+  - w.lei
+  - w.loushang
+  - w.de
+  - w.haizi
+  - w.yizhi
+  - w.ku
+  - w.wo
+  - w.mei
+  - w.shui.sleep
+  - w.hao
+  - w.xiaohai
+  - w.le
+  - w.num.yi
+  - w.wanshang
+  - w.genben
+  - w.zenme
+  outside: []
+- id: sit.estados.no-fever
+  context:
+    es: 'En el centro de salud, un médico mayor te pregunta:'
+    en: 'At the health centre, an older doctor asks you:'
+  speaker:
+    zh: 医生
+    es: médico
+    en: doctor
+    voice: zh-CN-YunzeNeural
+  line:
+    hanzi: 发烧了吗？
+    pinyin: Fāshāo le ma?
+    es: ¿Tienes fiebre?
+    en: Do you have a fever?
+  intention:
+    es: No tienes fiebre, pero te duele muchísimo la cabeza.
+    en: You don't have a fever, but your head hurts a lot.
+  answers:
+  - hanzi: 没有，可是头很疼。
+    pinyin: Méiyǒu, kěshì tóu hěn téng.
+    es: No, pero me duele mucho la cabeza.
+    en: No, but my head really hurts.
+  - hanzi: 没有发烧，但是头特别疼。
+    pinyin: Méiyǒu fāshāo, dànshì tóu tèbié téng.
+    es: No tengo fiebre, pero la cabeza me duele muchísimo.
+    en: I don't have a fever, but my head hurts a lot.
+  - hanzi: 没发烧，就是头疼得厉害。
+    pinyin: Méi fāshāo, jiùshì tóu téng de lìhai.
+    es: Fiebre no, lo que pasa es que me duele muchísimo la cabeza.
+    en: No fever, it's just that my head hurts badly.
+  words:
+  - w.fashao
+  - w.le
+  - w.ma
+  - w.meiyou
+  - w.keshi
+  - w.tou
+  - w.hen
+  - w.teng
+  - w.danshi
+  - w.tebie
+  - w.mei
+  - w.jiushi
+  - w.touteng
+  - w.de.complement
+  - w.lihai
+  outside: []
+- id: sit.estados.exam-nerves
+  context:
+    es: 'Al salir de clase, un compañero te pregunta:'
+    en: 'Leaving class, a classmate asks you:'
+  speaker:
+    zh: 同学
+    es: compañero
+    en: classmate
+    voice: zh-CN-YunxiNeural
+  line:
+    hanzi: 明天考试，你紧张吗？
+    pinyin: Míngtiān kǎoshì, nǐ jǐnzhāng ma?
+    es: Mañana es el examen, ¿estás nervioso?
+    en: The exam is tomorrow, are you nervous?
+  intention:
+    es: Un poco, pero lo has preparado bien.
+    en: A little, but you've prepared well.
+  answers:
+  - hanzi: 有点，不过准备好了。
+    pinyin: Yǒudiǎn, búguò zhǔnbèi hǎo le.
+    es: Un poco, pero lo tengo preparado.
+    en: A bit, but I'm ready.
+  - hanzi: 有点紧张，不过我准备得很好。
+    pinyin: Yǒudiǎn jǐnzhāng, búguò wǒ zhǔnbèi de hěn hǎo.
+    es: Un poco nervioso, pero lo he preparado bien.
+    en: A bit nervous, but I've prepared well.
+  - hanzi: 有一点，不过我已经准备得差不多了。
+    pinyin: Yǒu yìdiǎn, búguò wǒ yǐjīng zhǔnbèi de chàbuduō le.
+    es: Un poquito, pero ya lo tengo casi todo preparado.
+    en: A little, but I'm pretty much ready.
+  words:
+  - w.mingtian
+  - w.kaoshi
+  - w.ni
+  - w.jinzhang
+  - w.ma
+  - w.youdian
+  - w.buguo
+  - w.zhunbei
+  - w.hao
+  - w.le
+  - w.wo
+  - w.de.complement
+  - w.hen
+  - w.you.have
+  - w.yidian
+  - w.yijing
+  - w.chabuduo
+  outside: []
+- id: sit.estados.wrong-street
+  context:
+    es: 'El taxista se ha metido por la calle que no era y te dice:'
+    en: 'The taxi driver has turned into the wrong street and says:'
+  speaker:
+    zh: 司机
+    es: taxista
+    en: taxi driver
+    voice: zh-CN-YunjianNeural
+  line:
+    hanzi: 不好意思，我走错路了。
+    pinyin: Bù hǎoyìsi, wǒ zǒu cuò lù le.
+    es: Perdone, me he equivocado de calle.
+    en: Sorry, I've taken the wrong road.
+  intention:
+    es: No pasa nada, no tienes prisa.
+    en: It's fine, you're in no hurry.
+  answers:
+  - hanzi: 没关系，我不着急。
+    pinyin: Méi guānxi, wǒ bù zháojí.
+    es: No pasa nada, no tengo prisa.
+    en: No problem, I'm not in a hurry.
+  - hanzi: 没关系，我一点也不着急。
+    pinyin: Méi guānxi, wǒ yìdiǎn yě bù zháojí.
+    es: No pasa nada, no tengo ninguna prisa.
+    en: No problem, I'm in no hurry at all.
+  - hanzi: 没事没事，我不着急，您慢慢开。
+    pinyin: Méi shì méi shì, wǒ bù zháojí, nín mànman kāi.
+    es: Tranquilo, no tengo prisa, vaya con calma.
+    en: Don't worry, I'm not in a hurry, take your time.
+  words:
+  - e.buhaoyisi
+  - w.wo
+  - w.zou
+  - w.cuo
+  - w.lu
+  - w.le
+  - e.meiguanxi
+  - w.bu
+  - w.zhaoji
+  - w.yidian
+  - w.ye
+  - w.mei
+  - w.shi.matter
+  - w.nin
+  - w.kai
+  outside:
+  - 慢慢
+- id: sit.estados.bad-mood
+  context:
+    es: 'Por teléfono, una amiga te dice con voz apagada:'
+    en: 'On the phone, a friend says in a flat voice:'
+  speaker:
+    zh: 朋友
+    es: amiga
+    en: friend
+    voice: zh-CN-XiaoxiaoNeural
+  line:
+    hanzi: 我今天心情很不好。
+    pinyin: Wǒ jīntiān xīnqíng hěn bù hǎo.
+    es: Hoy estoy de muy mal humor.
+    en: I'm in a really bad mood today.
+  intention:
+    es: Le preguntas qué le pasa y la invitas a cenar esta noche.
+    en: You ask what's wrong and invite her to dinner tonight.
+  answers:
+  - hanzi: 怎么了？我请你吃饭！
+    pinyin: Zěnme le? Wǒ qǐng nǐ chīfàn!
+    es: ¿Qué pasa? ¡Te invito a cenar!
+    en: What's wrong? Dinner's on me!
+  - hanzi: 怎么了？今晚我请你吃饭吧。
+    pinyin: Zěnme le? Jīnwǎn wǒ qǐng nǐ chīfàn ba.
+    es: ¿Qué te pasa? Esta noche te invito a cenar.
+    en: What's wrong? Let me take you to dinner tonight.
+  - hanzi: 怎么了？走，今天晚上我请客！
+    pinyin: Zěnme le? Zǒu, jīntiān wǎnshang wǒ qǐngkè!
+    es: ¿Qué ha pasado? Venga, esta noche invito yo.
+    en: What happened? Come on, tonight's on me!
+  words:
+  - w.wo
+  - w.jintian
+  - w.xinqing
+  - w.hen
+  - w.bu
+  - w.hao
+  - e.zenmele
+  - w.qing
+  - w.ni
+  - w.chifan
+  - e.jinwan
+  - w.ba.particle
+  - w.zou
+  - w.wanshang
+  - w.qingke
+  outside: []
+- id: sit.estados.wedding-dance
+  context:
+    es: 'En una boda, una señora mayor te tira del brazo y te dice:'
+    en: 'At a wedding, an older lady tugs at your arm and says:'
+  speaker:
+    zh: 阿姨
+    es: señora
+    en: lady
+    voice: zh-CN-XiaoqiuNeural
+  line:
+    hanzi: 来，一起跳舞吧！
+    pinyin: Lái, yìqǐ tiàowǔ ba!
+    es: ¡Venga, a bailar!
+    en: Come on, let's dance!
+  intention:
+    es: 'Te da muchísima vergüenza: bailas fatal.'
+    en: 'You''re really embarrassed: you dance terribly.'
+  answers:
+  - hanzi: 不行，我不会跳。
+    pinyin: Bù xíng, wǒ bú huì tiào.
+    es: Ay, no, no sé bailar.
+    en: Oh no, I can't dance.
+  - hanzi: 不好意思，我跳得很不好。
+    pinyin: Bù hǎoyìsi, wǒ tiào de hěn bù hǎo.
+    es: Qué vergüenza, bailo muy mal.
+    en: Sorry, I'm a really bad dancer.
+  - hanzi: 算了算了，我跳得太差了，太尴尬了。
+    pinyin: Suàn le suàn le, wǒ tiào de tài chà le, tài gāngà le.
+    es: Uy, no, no, bailo fatal, qué vergüenza.
+    en: Oh no, no, I dance terribly, it's too embarrassing.
+  words:
+  - w.lai
+  - w.yiqi
+  - w.tiaowu
+  - w.ba.particle
+  - e.buxing
+  - w.wo
+  - w.bu
+  - w.hui.can
+  - w.tiao
+  - e.buhaoyisi
+  - w.de.complement
+  - w.hen
+  - w.hao
+  - e.suanle
+  - w.tai
+  - w.cha.short
+  - w.le
+  - w.ganga
+  outside: []
+- id: sit.estados.bored-cat
+  context:
+    es: 'Tu compañero de piso asoma la cabeza por la puerta y te dice:'
+    en: 'Your flatmate pokes his head round the door and says:'
+  speaker:
+    zh: 室友
+    es: compañero de piso
+    en: flatmate
+    voice: zh-CN-YunxiNeural
+  line:
+    hanzi: 你的猫一直在叫，是不是饿了？
+    pinyin: Nǐ de māo yìzhí zài jiào, shì bu shì è le?
+    es: Tu gata no para de maullar, ¿tendrá hambre?
+    en: Your cat won't stop meowing, is she hungry?
+  intention:
+    es: No, acaba de comer; solo está aburrida.
+    en: No, she's just eaten; she's only bored.
+  answers:
+  - hanzi: 不饿，它很无聊。
+    pinyin: Bú è, tā hěn wúliáo.
+    es: No tiene hambre, está aburrida.
+    en: She's not hungry, she's bored.
+  - hanzi: 不是，它刚吃完，就是有点无聊。
+    pinyin: Bú shì, tā gāng chīwán, jiùshì yǒudiǎn wúliáo.
+    es: No, acaba de comer, solo está un poco aburrida.
+    en: No, she's just eaten, she's only a bit bored.
+  - hanzi: 不会吧，它刚吃完，应该就是太无聊了。
+    pinyin: Bú huì ba, tā gāng chīwán, yīnggāi jiùshì tài wúliáo le.
+    es: Qué va, si acaba de comer; seguro que solo se aburre.
+    en: Can't be, she's just eaten; she must just be bored.
+  words:
+  - w.ni
+  - w.de
+  - w.mao
+  - w.yizhi
+  - w.zai.at
+  - w.jiao
+  - w.shibushi
+  - w.e.hungry
+  - w.le
+  - w.bu
+  - w.ta.it
+  - w.hen
+  - w.wuliao
+  - w.shi
+  - w.gang
+  - w.chiwan
+  - w.jiushi
+  - w.youdian
+  - w.hui.can
+  - w.ba.particle
+  - w.yinggai
+  - w.tai
+  outside: []
+- id: sit.estados.settling-in
+  context:
+    es: 'Después de clase, tu profesora de chino te pregunta:'
+    en: 'After class, your Chinese teacher asks you:'
+  speaker:
+    zh: 老师
+    es: profesora
+    en: teacher
+    voice: zh-CN-XiaoxiaoNeural
+  line:
+    hanzi: 你习惯这里的生活了吗？
+    pinyin: Nǐ xíguàn zhèlǐ de shēnghuó le ma?
+    es: ¿Te has acostumbrado a la vida aquí?
+    en: Have you got used to life here?
+  intention:
+    es: Casi; solo que todavía echas de menos la comida de España.
+    en: Almost; you just still miss Spanish food.
+  answers:
+  - hanzi: 还行，就想西班牙菜。
+    pinyin: Hái xíng, jiù xiǎng Xībānyá cài.
+    es: Más o menos; solo echo de menos la comida española.
+    en: Sort of; I just miss Spanish food.
+  - hanzi: 差不多习惯了，就是有点想西班牙菜。
+    pinyin: Chàbuduō xíguàn le, jiùshì yǒudiǎn xiǎng Xībānyá cài.
+    es: Casi, solo que echo un poco de menos la comida española.
+    en: Almost, I just miss Spanish food a bit.
+  - hanzi: 差不多了，就是还是很想吃西班牙菜。
+    pinyin: Chàbuduō le, jiùshì háishi hěn xiǎng chī Xībānyá cài.
+    es: Casi del todo, solo que sigo echando mucho de menos la comida de casa.
+    en: Pretty much, I just still really miss Spanish food.
+  words:
+  - w.ni
+  - w.xiguan
+  - w.zheli
+  - w.de
+  - w.shenghuo
+  - w.le
+  - w.ma
+  - w.hai.still
+  - w.xing.ok
+  - w.jiu
+  - w.xiang
+  - w.xibanya
+  - w.cai
+  - w.chabuduo
+  - w.jiushi
+  - w.youdian
+  - w.haishi
+  - w.hen
+  - w.chi
+  outside: []

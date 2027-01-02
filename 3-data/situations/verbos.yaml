@@ -1,0 +1,307 @@
+# Situations: verbos. Something said to me and three ways to answer what I want to say. Format: docs/design.md, «Situaciones».
+situations:
+- id: sit.verbos.lend-money
+  context:
+    es: 'En casa, tu compañero de piso te pone cara de pena y te pide:'
+    en: 'At home, your flatmate puts on a sad face and asks:'
+  speaker:
+    zh: 室友
+    es: compañero de piso
+    en: flatmate
+    voice: zh-CN-YunxiNeural
+  line:
+    hanzi: 你能借我一百块钱吗？
+    pinyin: Nǐ néng jiè wǒ yìbǎi kuài qián ma?
+    es: ¿Me puedes dejar cien yuanes?
+    en: Can you lend me a hundred yuan?
+  intention:
+    es: Sí, pero te los tiene que devolver el viernes.
+    en: Yes, but he has to pay you back on Friday.
+  answers:
+  - hanzi: 可以，星期五还我。
+    pinyin: Kěyǐ, xīngqīwǔ huán wǒ.
+    es: Vale, me los devuelves el viernes.
+    en: Okay, pay me back on Friday.
+  - hanzi: 行，不过星期五要还给我。
+    pinyin: Xíng, búguò xīngqīwǔ yào huán gěi wǒ.
+    es: Vale, pero el viernes me los devuelves.
+    en: Fine, but you have to give it back on Friday.
+  - hanzi: 行啊，星期五记得还我就行。
+    pinyin: Xíng a, xīngqīwǔ jìde huán wǒ jiù xíng.
+    es: Claro, tú acuérdate de devolvérmelos el viernes.
+    en: Sure, just remember to pay me back on Friday.
+  words:
+  - w.ni
+  - w.neng
+  - w.jie.lend
+  - w.wo
+  - w.num.yi
+  - w.bai.hundred
+  - w.kuai
+  - w.qian
+  - w.ma
+  - w.keyi
+  - w.xingqi
+  - w.num.wu
+  - w.hai.still
+  - w.xing.ok
+  - w.buguo
+  - w.yao
+  - w.gei.to
+  - w.a.particle
+  - w.jide
+  - w.jiu
+  outside: []
+- id: sit.verbos.seen-my-keys
+  context:
+    es: 'A punto de salir, tu compañera de piso revuelve el bolso y te pregunta:'
+    en: 'About to go out, your flatmate rummages through her bag and asks:'
+  speaker:
+    zh: 室友
+    es: compañera de piso
+    en: flatmate
+    voice: zh-CN-XiaoyiNeural
+  line:
+    hanzi: 你看到我的钥匙了吗？
+    pinyin: Nǐ kàndào wǒ de yàoshi le ma?
+    es: ¿Has visto mis llaves?
+    en: Have you seen my keys?
+  intention:
+    es: 'Sí: esta mañana estaban en la mesa de la cocina.'
+    en: 'Yes: this morning they were on the kitchen table.'
+  answers:
+  - hanzi: 在厨房桌子上。
+    pinyin: Zài chúfáng zhuōzi shang.
+    es: En la mesa de la cocina.
+    en: On the kitchen table.
+  - hanzi: 看到了，早上在厨房的桌子上。
+    pinyin: Kàndào le, zǎoshang zài chúfáng de zhuōzi shang.
+    es: Sí, esta mañana estaban en la mesa de la cocina.
+    en: Yes, this morning they were on the kitchen table.
+  - hanzi: 我早上在厨房桌子上看到了，你去找找。
+    pinyin: Wǒ zǎoshang zài chúfáng zhuōzi shang kàndào le, nǐ qù zhǎozhao.
+    es: Esta mañana las vi en la mesa de la cocina; mira a ver.
+    en: I saw them on the kitchen table this morning; go and have a look.
+  words:
+  - w.ni
+  - w.kandao
+  - w.wo
+  - w.de
+  - w.yaoshi
+  - w.le
+  - w.ma
+  - w.zai.at
+  - w.chufang
+  - w.zhuozi
+  - w.shang.on
+  - w.zaoshang
+  - w.qu
+  - w.zhao
+  outside: []
+- id: sit.verbos.moving-saturday
+  context:
+    es: 'Por teléfono, un amigo te dice:'
+    en: 'On the phone, a friend tells you:'
+  speaker:
+    zh: 朋友
+    es: amigo
+    en: friend
+    voice: zh-CN-YunjianNeural
+  line:
+    hanzi: 星期六我搬家，你能来帮忙吗？
+    pinyin: Xīngqīliù wǒ bānjiā, nǐ néng lái bāngmáng ma?
+    es: El sábado me mudo, ¿puedes venir a echar una mano?
+    en: I'm moving on Saturday, can you come and help?
+  intention:
+    es: Por la mañana no puedes, pero por la tarde sí.
+    en: You can't in the morning, but you can in the afternoon.
+  answers:
+  - hanzi: 下午可以。
+    pinyin: Xiàwǔ kěyǐ.
+    es: Por la tarde, sí.
+    en: The afternoon works.
+  - hanzi: 上午不行，下午我可以去。
+    pinyin: Shàngwǔ bù xíng, xiàwǔ wǒ kěyǐ qù.
+    es: Por la mañana no puedo; por la tarde sí voy.
+    en: Not in the morning; I can come in the afternoon.
+  - hanzi: 上午我要上班，下午过去帮你搬，行吗？
+    pinyin: Shàngwǔ wǒ yào shàngbān, xiàwǔ guòqu bāng nǐ bān, xíng ma?
+    es: Por la mañana trabajo; por la tarde voy y te ayudo, ¿vale?
+    en: I'm working in the morning; I'll come over in the afternoon and help you, okay?
+  words:
+  - w.xingqi
+  - w.num.liu
+  - w.wo
+  - w.ni
+  - w.neng
+  - w.lai
+  - w.bangmang
+  - w.ma
+  - w.xiawu
+  - w.keyi
+  - w.shangwu
+  - e.buxing
+  - w.qu
+  - w.yao
+  - w.shangban
+  - w.guoqu
+  - w.bang
+  - w.ban.move
+  - w.xing.ok
+  outside:
+  - 搬家
+- id: sit.verbos.taxi-wrong-street
+  context:
+    es: 'En un taxi, el conductor frena y te dice apurado:'
+    en: 'In a taxi, the driver slows down and says, embarrassed:'
+  speaker:
+    zh: 司机
+    es: taxista
+    en: taxi driver
+    voice: zh-CN-YunjianNeural
+  line:
+    hanzi: 哎呀，不好意思，我走错路了。
+    pinyin: Āiyā, bù hǎoyìsi, wǒ zǒucuò lù le.
+    es: Vaya, perdone, me he equivocado de calle.
+    en: Oh dear, sorry, I've taken the wrong street.
+  intention:
+    es: 'No pasa nada: que pare aquí, que sigues andando.'
+    en: 'No problem: he can stop here, you will walk the rest.'
+  answers:
+  - hanzi: 没关系，这里停吧。
+    pinyin: Méi guānxi, zhèlǐ tíng ba.
+    es: No pasa nada, pare aquí.
+    en: That's okay, stop here.
+  - hanzi: 没关系，你在这里停吧，我走路过去。
+    pinyin: Méi guānxi, nǐ zài zhèlǐ tíng ba, wǒ zǒulù guòqu.
+    es: No pasa nada, pare aquí y voy andando.
+    en: No problem, stop here and I'll walk over.
+  - hanzi: 没关系，就停这里吧，我自己走路过去。
+    pinyin: Méi guānxi, jiù tíng zhèlǐ ba, wǒ zìjǐ zǒulù guòqu.
+    es: Tranquilo, pare aquí mismo, que ya voy yo andando.
+    en: Don't worry, just stop here, I'll walk the rest myself.
+  words:
+  - e.aiya
+  - e.buhaoyisi
+  - w.wo
+  - w.zou
+  - w.cuo
+  - w.lu
+  - w.le
+  - e.meiguanxi
+  - w.zheli
+  - w.ting.stop
+  - w.ba.particle
+  - w.ni
+  - w.zai.at
+  - w.zoulu
+  - w.guoqu
+  - w.jiu
+  - w.ziji
+  outside: []
+- id: sit.verbos.forgot-birthday
+  context:
+    es: 'Cenando, tu amiga deja los palillos, te mira muy seria y te pregunta:'
+    en: 'At dinner, your friend puts down her chopsticks, looks at you very seriously and asks:'
+  speaker:
+    zh: 朋友
+    es: amiga
+    en: friend
+    voice: zh-CN-XiaoxiaoNeural
+  line:
+    hanzi: 你是不是忘了今天是我生日？
+    pinyin: Nǐ shì bu shì wàng le jīntiān shì wǒ shēngrì?
+    es: ¿A que se te ha olvidado que hoy es mi cumpleaños?
+    en: You've forgotten it's my birthday today, haven't you?
+  intention:
+    es: 'No se te ha olvidado: su regalo llega mañana.'
+    en: 'You haven''t forgotten: her present arrives tomorrow.'
+  answers:
+  - hanzi: 没忘！礼物明天到。
+    pinyin: Méi wàng! Lǐwù míngtiān dào.
+    es: ¡No se me ha olvidado! El regalo llega mañana.
+    en: I haven't forgotten! The present arrives tomorrow.
+  - hanzi: 我没忘，你的礼物明天才到。
+    pinyin: Wǒ méi wàng, nǐ de lǐwù míngtiān cái dào.
+    es: No se me ha olvidado; tu regalo no llega hasta mañana.
+    en: I didn't forget; your present only arrives tomorrow.
+  - hanzi: 怎么会忘呢！礼物在路上，明天就到。
+    pinyin: Zěnme huì wàng ne! Lǐwù zài lùshang, míngtiān jiù dào.
+    es: ¡Cómo se me va a olvidar! El regalo está de camino, mañana llega.
+    en: How could I forget! The present is on its way, it arrives tomorrow.
+  words:
+  - w.ni
+  - w.shibushi
+  - w.wang.forget
+  - w.le
+  - w.jintian
+  - w.shi
+  - w.wo
+  - w.shengri
+  - w.mei
+  - w.liwu
+  - w.mingtian
+  - w.dao.reach
+  - w.de
+  - w.cai.only
+  - w.zenme
+  - w.hui.can
+  - w.ne
+  - w.zai.at
+  - w.lushang
+  - w.jiu
+  outside: []
+- id: sit.verbos.phone-repair
+  context:
+    es: 'En una tienda de reparaciones, el dueño mira tu móvil y te dice:'
+    en: 'In a repair shop, the owner looks at your phone and says:'
+  speaker:
+    zh: 老板
+    es: dueño
+    en: shop owner
+    voice: zh-CN-YunxiNeural
+  line:
+    hanzi: 你的手机明天下午才能修好。
+    pinyin: Nǐ de shǒujī míngtiān xiàwǔ cái néng xiūhǎo.
+    es: Tu móvil no estará arreglado hasta mañana por la tarde.
+    en: Your phone won't be fixed until tomorrow afternoon.
+  intention:
+    es: De acuerdo; preguntas si puedes pasar a recogerlo a las seis.
+    en: All right; you ask if you can come and pick it up at six.
+  answers:
+  - hanzi: 六点来拿，行吗？
+    pinyin: Liù diǎn lái ná, xíng ma?
+    es: ¿Vengo a por él a las seis?
+    en: Can I pick it up at six?
+  - hanzi: 好的，我明天下午六点来取，可以吗？
+    pinyin: Hǎo de, wǒ míngtiān xiàwǔ liù diǎn lái qǔ, kěyǐ ma?
+    es: Vale, ¿puedo venir a recogerlo mañana a las seis?
+    en: Okay, can I come and collect it tomorrow at six?
+  - hanzi: 行，那我明天六点左右过来拿，可以吧？
+    pinyin: Xíng, nà wǒ míngtiān liù diǎn zuǒyòu guòlai ná, kěyǐ ba?
+    es: Vale, pues me paso mañana sobre las seis, ¿te va bien?
+    en: Fine, then I'll drop by around six tomorrow, is that okay?
+  words:
+  - w.ni
+  - w.de
+  - w.shouji
+  - w.mingtian
+  - w.xiawu
+  - w.xiu
+  - w.hao
+  - w.num.liu
+  - w.dian.bit
+  - w.lai
+  - w.na.take
+  - w.xing.ok
+  - w.ma
+  - e.haode
+  - w.wo
+  - w.qu.take
+  - w.keyi
+  - w.na.that
+  - w.zuoyou
+  - w.guolai
+  - w.ba.particle
+  outside:
+  - 才能

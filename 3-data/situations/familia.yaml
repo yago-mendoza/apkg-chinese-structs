@@ -1,0 +1,292 @@
+# Situations: familia. Something said to me and three ways to answer what I want to say. Format: docs/design.md, «Situaciones».
+situations:
+- id: sit.familia.not-my-son
+  context:
+    es: 'En el ascensor, una vecina mayor ve al niño que llevas de la mano y te dice:'
+    en: 'In the lift, an elderly neighbour sees the little boy holding your hand and says:'
+  speaker:
+    zh: 阿姨
+    es: señora
+    en: lady
+    voice: zh-CN-XiaoqiuNeural
+  line:
+    hanzi: 这是你儿子吗？真可爱！
+    pinyin: Zhè shì nǐ érzi ma? Zhēn kě'ài!
+    es: ¿Es tu hijo? ¡Qué mono!
+    en: Is he your son? How cute!
+  intention:
+    es: 'No es tuyo: es el hijo de tu hermana mayor.'
+    en: 'He isn''t yours: he''s your older sister''s son.'
+  answers:
+  - hanzi: 不是，是我姐姐的。
+    pinyin: Bú shì, shì wǒ jiějie de.
+    es: No, es de mi hermana.
+    en: No, he's my sister's.
+  - hanzi: 不是，他是我姐姐的儿子。
+    pinyin: Bú shì, tā shì wǒ jiějie de érzi.
+    es: No, es el hijo de mi hermana mayor.
+    en: No, he's my older sister's son.
+  - hanzi: 不是不是，这是我姐姐家的孩子。
+    pinyin: Bú shì bú shì, zhè shì wǒ jiějie jiā de háizi.
+    es: Qué va, es el niño de mi hermana.
+    en: Oh no, this is my sister's little one.
+  words:
+  - w.zhe
+  - w.shi
+  - w.ni
+  - w.erzi
+  - w.ma
+  - w.zhen
+  - w.keai
+  - w.bu
+  - w.wo
+  - w.jiejie
+  - w.de
+  - w.ta.he
+  - w.shibushi
+  - w.jia
+  - w.haizi
+  outside: []
+- id: sit.familia.christmas-home
+  context:
+    es: 'En la oficina, una compañera te pregunta:'
+    en: 'At the office, a colleague asks you:'
+  speaker:
+    zh: 同事
+    es: compañera
+    en: colleague
+    voice: zh-CN-XiaochenNeural
+  line:
+    hanzi: 圣诞节你回家吗？
+    pinyin: Shèngdànjié nǐ huíjiā ma?
+    es: ¿Vuelves a casa por Navidad?
+    en: Are you going home for Christmas?
+  intention:
+    es: 'Sí: vuelves a España a ver a tus padres.'
+    en: 'Yes: you''re going back to Spain to see your parents.'
+  answers:
+  - hanzi: 回，去看我爸妈。
+    pinyin: Huí, qù kàn wǒ bàmā.
+    es: Sí, a ver a mis padres.
+    en: Yes, to see my parents.
+  - hanzi: 回，我要回西班牙看我爸妈。
+    pinyin: Huí, wǒ yào huí Xībānyá kàn wǒ bàmā.
+    es: Sí, vuelvo a España a ver a mis padres.
+    en: Yes, I'm going back to Spain to see my parents.
+  - hanzi: 当然回，回西班牙看看我爸妈。
+    pinyin: Dāngrán huí, huí Xībānyá kànkan wǒ bàmā.
+    es: Claro, vuelvo a España a ver a mis padres.
+    en: Of course, I'm going back to Spain to see my folks.
+  words:
+  - w.shengdanjie
+  - w.ni
+  - w.huijia
+  - w.ma
+  - w.hui.return
+  - w.qu
+  - w.kan
+  - w.wo
+  - w.bama
+  - w.yao
+  - w.xibanya
+  - w.dangran
+  - w.kankan
+  outside: []
+- id: sit.familia.taller-brother
+  context:
+    es: 'Cenando con un amigo, le enseñas una foto y te dice:'
+    en: 'At dinner you show a friend a photo, and he says:'
+  speaker:
+    zh: 朋友
+    es: amigo
+    en: friend
+    voice: zh-CN-YunxiNeural
+  line:
+    hanzi: 这是你哥哥吗？你们真像！
+    pinyin: Zhè shì nǐ gēge ma? Nǐmen zhēn xiàng!
+    es: ¿Es tu hermano mayor? ¡Cómo os parecéis!
+    en: Is that your big brother? You look so alike!
+  intention:
+    es: Es tu hermano pequeño, aunque es más alto que tú.
+    en: He's your little brother, even though he's taller than you.
+  answers:
+  - hanzi: 是弟弟，比我高。
+    pinyin: Shì dìdi, bǐ wǒ gāo.
+    es: Es mi hermano pequeño; es más alto que yo.
+    en: It's my little brother; he's taller than me.
+  - hanzi: 不是，是我弟弟，他比我高。
+    pinyin: Bú shì, shì wǒ dìdi, tā bǐ wǒ gāo.
+    es: No, es mi hermano pequeño; es más alto que yo.
+    en: No, it's my little brother; he's taller than me.
+  - hanzi: 不是，这是我弟弟，他比我还高呢。
+    pinyin: Bú shì, zhè shì wǒ dìdi, tā bǐ wǒ hái gāo ne.
+    es: No, es mi hermano pequeño, y encima es más alto que yo.
+    en: No, that's my little brother, and he's even taller than me.
+  words:
+  - w.zhe
+  - w.shi
+  - w.ni
+  - w.gege
+  - w.ma
+  - w.nimen
+  - w.zhen
+  - w.xiang.context
+  - w.didi
+  - w.bi
+  - w.wo
+  - w.gao
+  - w.bu
+  - w.ta.he
+  - w.hai.still
+  - w.ne
+  outside: []
+- id: sit.familia.married-yet
+  context:
+    es: 'En el taxi, el conductor, muy hablador, te pregunta:'
+    en: 'In the taxi, the very chatty driver asks you:'
+  speaker:
+    zh: 司机
+    es: taxista
+    en: taxi driver
+    voice: zh-CN-YunzeNeural
+  line:
+    hanzi: 你结婚了吗？
+    pinyin: Nǐ jiéhūn le ma?
+    es: ¿Estás casado?
+    en: Are you married?
+  intention:
+    es: Todavía no, y tus padres te lo preguntan todos los días.
+    en: Not yet, and your parents ask you about it every day.
+  answers:
+  - hanzi: 还没，爸妈天天问。
+    pinyin: Hái méi, bàmā tiāntiān wèn.
+    es: Todavía no; mis padres lo preguntan cada día.
+    en: Not yet; my parents ask every day.
+  - hanzi: 还没有，我爸妈每天都问我。
+    pinyin: Hái méiyǒu, wǒ bàmā měitiān dōu wèn wǒ.
+    es: Todavía no, mis padres me lo preguntan todos los días.
+    en: Not yet, my parents ask me every day.
+  - hanzi: 还没呢，我爸妈天天问我什么时候结婚。
+    pinyin: Hái méi ne, wǒ bàmā tiāntiān wèn wǒ shénme shíhou jiéhūn.
+    es: Aún no; mis padres me preguntan cada día cuándo me caso.
+    en: Not yet; my parents ask me every day when I'm getting married.
+  words:
+  - w.ni
+  - w.jiehun
+  - w.le
+  - w.ma
+  - w.hai.still
+  - w.mei
+  - w.bama
+  - w.tiantian
+  - w.wen
+  - w.meiyou
+  - w.wo
+  - w.meitian
+  - w.dou
+  - w.ne
+  - e.shenmeshihou
+  outside: []
+- id: sit.familia.sister-far-away
+  context:
+    es: 'En el parque, un niño se te acerca y te pregunta:'
+    en: 'In the park, a little boy comes up to you and asks:'
+  speaker:
+    zh: 小朋友
+    es: niño
+    en: child
+    voice: zh-CN-YunxiaNeural
+  line:
+    hanzi: 你有妹妹吗？她能跟我玩吗？
+    pinyin: Nǐ yǒu mèimei ma? Tā néng gēn wǒ wán ma?
+    es: ¿Tienes una hermana pequeña? ¿Puede jugar conmigo?
+    en: Do you have a little sister? Can she play with me?
+  intention:
+    es: Tienes una, pero vive en Madrid, muy lejos de aquí.
+    en: You do, but she lives in Madrid, very far from here.
+  answers:
+  - hanzi: 有，她住马德里，很远。
+    pinyin: Yǒu, tā zhù Mǎdélǐ, hěn yuǎn.
+    es: Sí, vive en Madrid, muy lejos.
+    en: Yes, she lives in Madrid, far away.
+  - hanzi: 有啊，不过她住在马德里，很远。
+    pinyin: Yǒu a, búguò tā zhù zài Mǎdélǐ, hěn yuǎn.
+    es: Sí, pero vive en Madrid, está muy lejos.
+    en: Yes, but she lives in Madrid, it's very far.
+  - hanzi: 有是有，可是她住在马德里，离这里太远了。
+    pinyin: Yǒu shì yǒu, kěshì tā zhù zài Mǎdélǐ, lí zhèlǐ tài yuǎn le.
+    es: Tener, tengo, pero vive en Madrid, lejísimos de aquí.
+    en: I do, but she lives in Madrid, way too far from here.
+  words:
+  - w.ni
+  - w.you.have
+  - w.meimei
+  - w.ma
+  - w.ta.she
+  - w.neng
+  - w.gen
+  - w.wo
+  - w.wan.play
+  - w.zhu.live
+  - w.madeli
+  - w.hen
+  - w.yuan.far
+  - w.a.particle
+  - w.buguo
+  - w.zai.at
+  - w.shi
+  - w.keshi
+  - w.li.from
+  - w.zheli
+  - w.tai
+  - w.le
+  outside: []
+- id: sit.familia.parents-jobs
+  context:
+    es: 'En clase de chino, una compañera te pregunta:'
+    en: 'In Chinese class, a classmate asks you:'
+  speaker:
+    zh: 同学
+    es: compañera
+    en: classmate
+    voice: zh-CN-XiaoyiNeural
+  line:
+    hanzi: 你爸爸妈妈是做什么的？
+    pinyin: Nǐ bàba māma shì zuò shénme de?
+    es: ¿A qué se dedican tus padres?
+    en: What do your parents do?
+  intention:
+    es: Tu padre es médico y tu madre da clases de inglés.
+    en: Your father is a doctor and your mother teaches English.
+  answers:
+  - hanzi: 医生和英语老师。
+    pinyin: Yīshēng hé Yīngyǔ lǎoshī.
+    es: Médico y profesora de inglés.
+    en: A doctor and an English teacher.
+  - hanzi: 我爸爸是医生，妈妈是英语老师。
+    pinyin: Wǒ bàba shì yīshēng, māma shì Yīngyǔ lǎoshī.
+    es: Mi padre es médico y mi madre, profesora de inglés.
+    en: My dad is a doctor and my mum is an English teacher.
+  - hanzi: 我爸是医生，我妈在学校教英语。
+    pinyin: Wǒ bà shì yīshēng, wǒ mā zài xuéxiào jiāo Yīngyǔ.
+    es: Mi padre es médico y mi madre enseña inglés en un colegio.
+    en: My dad's a doctor and my mum teaches English at a school.
+  words:
+  - w.ni
+  - w.baba
+  - w.mama
+  - w.shi
+  - w.zuo.do
+  - w.shenme
+  - w.de
+  - w.yisheng
+  - w.he.and
+  - w.yingyu
+  - w.laoshi
+  - w.wo
+  - w.ba.dad
+  - w.ma.mom
+  - w.zai.at
+  - w.xuexiao
+  - w.jiao.teach
+  outside: []

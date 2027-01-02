@@ -383,6 +383,7 @@ Las listas de frecuencia ordenan palabras, no sonidos; la pronunciación necesit
 - El audio de una frase solo vale para esa frase exacta: pocas frases útiles y estables, reutilizadas como ejemplo y en textos de comprensión, mejor que variantes casi iguales.
 - **Licencia**: solo el audio generado en un nivel de pago puede redistribuirse (`AZURE_TIER`, y `tier` en `index.yaml`); los MP3 se versionan. Al publicar, indicar que el audio es sintético (lo dice el README).
 - Si no se puede comprobar cómo lee la voz una sílaba (un polífono, una sílaba suelta), se fija su lectura con `tts` y se da por buena; si el que aprende oye algo mal, lo dice por el chat con el código de la tarjeta (`tts-doubt`).
+- **La voz española** (`ES_VOICE`, es-ES-ElviraNeural) dice lo que la escucha de fondo de la web necesita en español: el significado de cada palabra y expresión con audio, la traducción de cada frase con audio (modo Traducir) y el contexto, la intención y las respuestas de las situaciones (modo Responder). Dice el texto tal como se oye (`spoken_es`: sin lo que va entre paréntesis o corchetes, «;» como pausa, un hanzi suelto en pinyin), por texto, en `3-data/audio/spanish.yaml`; la exportación lo pone en `audioEs`. Sin `<prosody>` ni `<break>`, que Azure cobra como caracteres: el silencio inicial y una ganancia fija (`ES_GAIN_DB`, que iguala su sonoridad a la del chino) se ponen en local con ffmpeg. `audio` estima antes lo que va a costar y se para por encima de `AUDIO_MAX_EUR` salvo con `--max-eur`.
 - Un polífono que la voz lee mal se fija en su entrada: `tts` (pinyin SAPI, «dei 3») envuelve ese trozo en `<phoneme alphabet="sapi">` en todo audio que lo lleva (`tts_readings`). El manifiesto guarda la lectura usada (`phonemes`): si cambia, `audio` lo genera otra vez y `check` da error hasta entonces.
 
 ## Conversaciones
@@ -398,6 +399,24 @@ Una conversación entera, para oírla seguida en la web: un archivo por conversa
 - **La voz va con la persona**: la `voice` de Azure tiene que casar con quien habla (Xiaoxiao es voz de mujer; Yunyang y Yunxi, de hombre), y el nombre de la persona, su cara y su voz cuentan lo mismo.
 - Una limpieza de audios sin usar tiene que contar también este manifiesto, o borraría el audio de las conversaciones.
 - **Las conversaciones van aparte de lo estudiado** (norma `conversations-apart`; YAGO, 2026-12-05: «mantenerlas completamente separadas… solo un espacio donde ocasionalmente voy a mirar una conversación», y «no quiero que contamine… lo de “lo que he visto” pierde todo su sentido»). Se escriben para que suenen naturales y traen palabras que el mazo no tiene (生啤, 瓶装, 地铁站…): por eso nunca cuentan como estudiado, ni en la escucha de fondo ni en ningún test o escucha que diga «lo que he estudiado», que sale solo de las tarjetas respondidas. Su conocimiento no se tira: `gaps` lista las palabras de las conversaciones que no están ni en el mazo ni en el desván (`conversation_words_outside`, cortando por el mazo, el desván y la lista del HSK 3.0), y cada lote lleva las útiles a una entrada o al desván con su frase como contexto; una frase suya que valga puede entrar como frase o fórmula del mazo. Desde que su tarjeta se estudia, cuenta. Una escucha o un test nuevo de la web sigue la misma regla.
+
+## Situaciones
+
+Algo que me dicen y lo que quiero contestar, para el modo Responder de la escucha de fondo de la web: se oye el contexto en español, la frase en chino dos veces, mi intención en español, 20 s para decirlo y tres maneras de decirlo, cada una en chino y luego en español. Un archivo por tema en `3-data/situations/<tema>.yaml`, con `situations`, cada una:
+
+- `id`: `sit.<tema>.<nombre>`.
+- `context: {es, en}`: una frase corta, en segunda persona, que dice dónde y quién y acaba en lo que hace: «En el ascensor, tu vecina te dice:».
+- `speaker: {zh, es, en, voice}`: quién habla, y su voz de Azure, que casa con la persona (como en las conversaciones); nunca la voz del mazo, que es la mía.
+- `line: {hanzi, pinyin, es, en}`: lo que me dicen. **Siempre es una respuesta a algo que me dicen**, nunca yo abriendo la conversación: empezar a hablar ya lo entrena Traducir.
+- `intention: {es, en}`: lo que quiero contestar, concreto, para que la respuesta no sea cualquier cosa («Te apetece, pero estás cansado y quieres irte a casa», «Sí, pero los quieres con carne»).
+- `answers`: tres `{hanzi, pinyin, es, en}` que dicen esa misma intención: la fácil (lo más corto), la normal y la nativa (la más natural, con palabras sencillas). Con mi voz, la del mazo.
+- `words` y `outside`: las entradas del mazo que usa (ids) y las palabras que el mazo no tiene. Los calcula `anki.py situations`, cortando con el mazo, el desván y la lista del HSK, para que una palabra que el mazo no tiene no pase por sus piezas; no se escriben a mano.
+
+Se escriben sobre todo el vocabulario del mazo, con **como mucho una palabra fuera del mazo** por situación (`SIT_OUTSIDE_MAX`): escenas cotidianas, propias y variadas. La web pone en «lo que he estudiado» las que tienen como mucho una palabra sin estudiar (la de fuera cuenta como una). Como las conversaciones, **no son tarjetas y no cuentan como estudiado**.
+
+- `audio` genera lo que me dicen con la voz de quien habla y las respuestas con la del mazo (`3-data/audio/situations.yaml`, por «voz|texto»), y el español con la voz española (ver «Audio»).
+- `check` da error si falta un campo, si no son tres respuestas, si un `id` se repite, si hay más de una palabra fuera del mazo, si `words` u `outside` no están al día o si falta un audio; avisa de un pinyin que no cuadra con pypinyin sílaba a sílaba (se aceptan el neutro y el tono que se dice de 不 y 一).
+- `export` las lleva a `dictionary.json` (`situations`, con la ruta de cada audio).
 
 ## Lecciones
 

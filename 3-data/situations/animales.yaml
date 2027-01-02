@@ -1,0 +1,199 @@
+# Situations: animales. Something said to me and three ways to answer what I want to say. Format: docs/design.md, «Situaciones».
+situations:
+- id: sit.animales.zodiac-tiger
+  context:
+    es: 'En el parque, un niño curioso se te acerca y te pregunta:'
+    en: 'In the park, a curious boy comes up and asks you:'
+  speaker:
+    zh: 小朋友
+    es: niño
+    en: boy
+    voice: zh-CN-YunxiaNeural
+  line:
+    hanzi: 叔叔，你属什么？
+    pinyin: Shūshu, nǐ shǔ shénme?
+    es: Señor, ¿de qué signo eres?
+    en: Mister, what's your zodiac sign?
+  intention:
+    es: Eres del tigre, y le preguntas a él de qué es.
+    en: You're a tiger, and you ask him what he is.
+  answers:
+  - hanzi: 我属虎。你呢？
+    pinyin: Wǒ shǔ hǔ. Nǐ ne?
+    es: Soy tigre. ¿Y tú?
+    en: I'm a tiger. And you?
+  - hanzi: 我属老虎，你属什么？
+    pinyin: Wǒ shǔ lǎohǔ, nǐ shǔ shénme?
+    es: Soy del tigre, ¿y tú de qué eres?
+    en: I'm a tiger, what are you?
+  - hanzi: 我属虎的。你呢，小朋友？
+    pinyin: Wǒ shǔ hǔ de. Nǐ ne, xiǎopéngyǒu?
+    es: Yo soy tigre. ¿Y tú, pequeño?
+    en: I'm a tiger. What about you, little one?
+  words:
+  - w.shushu
+  - w.ni
+  - w.shu.belong
+  - w.shenme
+  - w.wo
+  - w.hu
+  - e.nine
+  - w.laohu
+  - w.de
+  - w.xiaopengyou
+  outside: []
+- id: sit.animales.cat-next-door
+  context:
+    es: 'Abres la puerta y tu vecina, con tu gato en brazos, te dice:'
+    en: 'You open the door and your neighbour, holding your cat, says:'
+  speaker:
+    zh: 阿姨
+    es: vecina
+    en: neighbour
+    voice: zh-CN-XiaoqiuNeural
+  line:
+    hanzi: 你家的猫又来我家了！
+    pinyin: Nǐ jiā de māo yòu lái wǒ jiā le!
+    es: ¡Tu gato se ha vuelto a colar en mi casa!
+    en: Your cat's got into my flat again!
+  intention:
+    es: Te disculpas y vas a buscarlo ahora mismo.
+    en: You apologise and go to fetch it right now.
+  answers:
+  - hanzi: 对不起，我马上去！
+    pinyin: Duìbuqǐ, wǒ mǎshàng qù!
+    es: ¡Perdón, voy enseguida!
+    en: Sorry, I'm coming right away!
+  - hanzi: 不好意思，我现在就去接它回来。
+    pinyin: Bù hǎoyìsi, wǒ xiànzài jiù qù jiē tā huílai.
+    es: Lo siento, ahora mismo voy a por él.
+    en: Sorry, I'll go and get it right now.
+  - hanzi: 哎呀，真不好意思！我这就过去把它带回来。
+    pinyin: Āiyā, zhēn bù hǎoyìsi! Wǒ zhè jiù guòqu bǎ tā dài huílai.
+    es: ¡Ay, cuánto lo siento! Voy ahora mismo a traérmelo.
+    en: Oh, I'm so sorry! I'll come over and bring it back right now.
+  words:
+  - w.ni
+  - w.jia
+  - w.de
+  - w.mao
+  - w.you.again
+  - w.lai
+  - w.wo
+  - w.le
+  - w.duibuqi
+  - w.mashang
+  - w.qu
+  - e.buhaoyisi
+  - w.xianzai
+  - w.jiu
+  - w.jie.pickup
+  - w.ta.it
+  - w.huilai
+  - e.aiya
+  - w.zhen
+  - w.zhe
+  - w.guoqu
+  - w.ba.context
+  - w.dai.take
+  outside: []
+- id: sit.animales.sleeping-panda
+  context:
+    es: 'En el zoo, tu amiga te tira de la manga y te dice:'
+    en: 'At the zoo, your friend tugs your sleeve and says:'
+  speaker:
+    zh: 朋友
+    es: amiga
+    en: friend
+    voice: zh-CN-XiaoyiNeural
+  line:
+    hanzi: 你看，熊猫在睡觉！
+    pinyin: Nǐ kàn, xióngmāo zài shuìjiào!
+    es: ¡Mira, el panda está durmiendo!
+    en: Look, the panda's asleep!
+  intention:
+    es: Es monísimo, pero quieres ir a ver los elefantes, que están al lado.
+    en: It's adorable, but you want to go and see the elephants, which are next door.
+  answers:
+  - hanzi: 真可爱！去看大象吧。
+    pinyin: Zhēn kě'ài! Qù kàn dàxiàng ba.
+    es: ¡Qué mono! Vamos a ver los elefantes.
+    en: So cute! Let's go see the elephants.
+  - hanzi: 太可爱了！可是我想去看旁边的大象。
+    pinyin: Tài kě'ài le! Kěshì wǒ xiǎng qù kàn pángbiān de dàxiàng.
+    es: ¡Qué mono! Pero quiero ir a ver los elefantes de al lado.
+    en: So cute! But I want to go and see the elephants next door.
+  - hanzi: 好可爱啊！走吧，大象就在旁边，我们去看看。
+    pinyin: Hǎo kě'ài a! Zǒu ba, dàxiàng jiù zài pángbiān, wǒmen qù kànkan.
+    es: ¡Qué monada! Venga, los elefantes están aquí al lado, vamos a verlos.
+    en: How adorable! Come on, the elephants are right next door, let's go and look.
+  words:
+  - w.ni
+  - w.kan
+  - w.xiongmao
+  - w.zai.at
+  - w.shuijiao
+  - w.zhen
+  - w.keai
+  - w.qu
+  - w.daxiang
+  - w.ba.particle
+  - w.tai
+  - w.le
+  - w.keshi
+  - w.wo
+  - w.xiang
+  - w.pangbian
+  - w.de
+  - w.hao
+  - w.a.particle
+  - e.zouba
+  - w.jiu
+  - w.women
+  - w.kankan
+  outside: []
+- id: sit.animales.snakes-or-mice
+  context:
+    es: 'Cenando, un amigo te enseña un vídeo en el móvil y te pregunta:'
+    en: 'Over dinner, a friend shows you a video on his phone and asks:'
+  speaker:
+    zh: 朋友
+    es: amigo
+    en: friend
+    voice: zh-CN-YunjianNeural
+  line:
+    hanzi: 你怕蛇吗？
+    pinyin: Nǐ pà shé ma?
+    es: ¿Te dan miedo las serpientes?
+    en: Are you scared of snakes?
+  intention:
+    es: Las serpientes no, pero a los ratones les tienes pánico.
+    en: Not snakes, but you're terrified of mice.
+  answers:
+  - hanzi: 不怕，我怕老鼠。
+    pinyin: Bú pà, wǒ pà lǎoshǔ.
+    es: No, a mí me dan miedo los ratones.
+    en: No, I'm scared of mice.
+  - hanzi: 蛇不怕，可是我很怕老鼠。
+    pinyin: Shé bú pà, kěshì wǒ hěn pà lǎoshǔ.
+    es: Las serpientes no, pero los ratones me dan mucho miedo.
+    en: Not snakes, but I'm really scared of mice.
+  - hanzi: 蛇还好，我最怕的是老鼠！
+    pinyin: Shé hái hǎo, wǒ zuì pà de shì lǎoshǔ!
+    es: Las serpientes, pase; ¡lo que más miedo me da son los ratones!
+    en: Snakes are okay; what I'm most scared of is mice!
+  words:
+  - w.ni
+  - w.pa
+  - w.she
+  - w.ma
+  - w.bu
+  - w.wo
+  - w.laoshu
+  - w.keshi
+  - w.hen
+  - e.haihao
+  - w.zui
+  - w.de
+  - w.shi
+  outside: []

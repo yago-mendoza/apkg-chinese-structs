@@ -1,0 +1,146 @@
+# Situations: colores. Something said to me and three ways to answer what I want to say. Format: docs/design.md, «Situaciones».
+situations:
+- id: sit.colores.black-or-white
+  context:
+    es: 'En una tienda de ropa, la dependienta te enseña una camiseta y te pregunta:'
+    en: 'In a clothes shop, the assistant shows you a T-shirt and asks:'
+  speaker:
+    zh: 服务员
+    es: dependienta
+    en: shop assistant
+    voice: zh-CN-XiaoyiNeural
+  line:
+    hanzi: 你要黑色的还是白色的？
+    pinyin: Nǐ yào hēisè de háishi báisè de?
+    es: ¿La quieres negra o blanca?
+    en: Do you want the black one or the white one?
+  intention:
+    es: La blanca, porque negra ya tienes una.
+    en: The white one, because you already have a black one.
+  answers:
+  - hanzi: 白色的，黑的我有。
+    pinyin: Báisè de, hēi de wǒ yǒu.
+    es: La blanca; negra ya tengo.
+    en: The white one; I've got a black one.
+  - hanzi: 我要白色的，黑色的我已经有了。
+    pinyin: Wǒ yào báisè de, hēisè de wǒ yǐjīng yǒu le.
+    es: Quiero la blanca, la negra ya la tengo.
+    en: I'll take the white one, I already have the black.
+  - hanzi: 白的吧，黑的我已经有一件了。
+    pinyin: Bái de ba, hēi de wǒ yǐjīng yǒu yí jiàn le.
+    es: Mejor la blanca, negra ya tengo una.
+    en: White, I think; I already have a black one.
+  words:
+  - w.ni
+  - w.yao
+  - w.heise
+  - w.de
+  - w.haishi
+  - w.baise
+  - w.hei
+  - w.wo
+  - w.you.have
+  - w.yijing
+  - w.le
+  - w.bai
+  - w.ba.particle
+  - w.num.yi
+  - w.jian.cl
+  outside: []
+- id: sit.colores.red-coat
+  context:
+    es: 'Has pedido un taxi y el conductor te llama para encontrarte:'
+    en: 'You''ve booked a taxi and the driver calls to find you:'
+  speaker:
+    zh: 司机
+    es: conductor
+    en: driver
+    voice: zh-CN-YunjianNeural
+  line:
+    hanzi: 喂，你穿什么颜色的衣服？
+    pinyin: Wèi, nǐ chuān shénme yánsè de yīfu?
+    es: ¿Diga? ¿De qué color vas vestido?
+    en: Hello? What colour are you wearing?
+  intention:
+    es: Llevas un abrigo rojo y estás en la puerta del banco.
+    en: You're wearing a red coat and standing at the bank entrance.
+  answers:
+  - hanzi: 红色外套，银行门口。
+    pinyin: Hóngsè wàitào, yínháng ménkǒu.
+    es: Abrigo rojo, en la puerta del banco.
+    en: Red coat, at the bank entrance.
+  - hanzi: 我穿红色的外套，在银行门口。
+    pinyin: Wǒ chuān hóngsè de wàitào, zài yínháng ménkǒu.
+    es: Llevo un abrigo rojo, estoy en la puerta del banco.
+    en: I'm wearing a red coat, I'm at the bank entrance.
+  - hanzi: 我穿着红色的外套，就站在银行门口。
+    pinyin: Wǒ chuān zhe hóngsè de wàitào, jiù zhàn zài yínháng ménkǒu.
+    es: Llevo un abrigo rojo, estoy justo en la puerta del banco.
+    en: I've got a red coat on, I'm standing right at the bank entrance.
+  words:
+  - w.wei.hello
+  - w.ni
+  - w.chuan.wear
+  - w.shenme
+  - w.yanse
+  - w.de
+  - w.yifu
+  - w.hongse
+  - w.waitao
+  - w.yinhang
+  - w.menkou
+  - w.wo
+  - w.zai.at
+  - w.jiu
+  - w.zhan
+  outside:
+  - 穿着
+- id: sit.colores.green-hair
+  context:
+    es: 'Al verte llegar a la cena, un amigo casi se atraganta y te pregunta:'
+    en: 'When he sees you arrive for dinner, a friend nearly chokes and asks:'
+  speaker:
+    zh: 朋友
+    es: amigo
+    en: friend
+    voice: zh-CN-YunxiNeural
+  line:
+    hanzi: 你的头发怎么是绿色的？
+    pinyin: Nǐ de tóufa zěnme shì lǜsè de?
+    es: ¿Cómo es que tienes el pelo verde?
+    en: How come your hair's gone green?
+  intention:
+    es: Fue idea de tu hermana pequeña, y a ti no te gusta nada.
+    en: It was your little sister's idea, and you don't like it at all.
+  answers:
+  - hanzi: 妹妹的主意，我不喜欢。
+    pinyin: Mèimei de zhǔyi, wǒ bù xǐhuan.
+    es: Idea de mi hermana; no me gusta.
+    en: My sister's idea; I don't like it.
+  - hanzi: 是我妹妹的主意，我一点也不喜欢。
+    pinyin: Shì wǒ mèimei de zhǔyi, wǒ yìdiǎn yě bù xǐhuan.
+    es: Fue idea de mi hermana pequeña, no me gusta nada.
+    en: It was my little sister's idea, I don't like it at all.
+  - hanzi: 哎呀，都是我妹妹的主意，我自己根本不喜欢。
+    pinyin: Āiyā, dōu shì wǒ mèimei de zhǔyi, wǒ zìjǐ gēnběn bù xǐhuan.
+    es: Ay, todo fue idea de mi hermana; a mí no me gusta nada.
+    en: Oh, it was all my sister's idea; I can't stand it.
+  words:
+  - w.ni
+  - w.de
+  - w.toufa
+  - w.zenme
+  - w.shi
+  - w.lvse
+  - w.meimei
+  - w.zhuyi
+  - w.wo
+  - w.bu
+  - w.xihuan
+  - w.yidian
+  - w.ye
+  - e.aiya
+  - w.dou
+  - w.ziji
+  - w.genben
+  outside: []

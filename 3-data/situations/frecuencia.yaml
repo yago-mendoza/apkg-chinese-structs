@@ -1,0 +1,293 @@
+# Situations: frecuencia. Something said to me and three ways to answer what I want to say. Format: docs/design.md, «Situaciones».
+situations:
+- id: sit.frecuencia.gym-regular
+  context:
+    es: 'En el gimnasio, un chico que ves a menudo te pregunta:'
+    en: 'At the gym, a guy you often see asks you:'
+  speaker:
+    zh: 年轻人
+    es: chico
+    en: young man
+    voice: zh-CN-YunxiNeural
+  line:
+    hanzi: 你天天来健身房吗？
+    pinyin: Nǐ tiāntiān lái jiànshēnfáng ma?
+    es: ¿Vienes al gimnasio todos los días?
+    en: Do you come to the gym every day?
+  intention:
+    es: Qué va, solo vienes dos veces por semana.
+    en: Not at all, you only come twice a week.
+  answers:
+  - hanzi: 不，一个星期两次。
+    pinyin: Bù, yí ge xīngqī liǎng cì.
+    es: No, dos veces por semana.
+    en: No, twice a week.
+  - hanzi: 不是，我一个星期来两次。
+    pinyin: Bú shì, wǒ yí ge xīngqī lái liǎng cì.
+    es: No, vengo dos veces por semana.
+    en: No, I come twice a week.
+  - hanzi: 哪有，我一个星期就来两次。
+    pinyin: Nǎ yǒu, wǒ yí ge xīngqī jiù lái liǎng cì.
+    es: Qué va, solo vengo dos veces por semana.
+    en: No way, I only come twice a week.
+  words:
+  - w.ni
+  - w.tiantian
+  - w.lai
+  - w.jianshenfang
+  - w.ma
+  - w.bu
+  - w.num.yi
+  - w.ge
+  - w.xingqi
+  - w.liang.weight
+  - w.ci
+  - w.shi
+  - w.wo
+  - w.na.which
+  - w.you.have
+  - w.jiu
+  outside: []
+- id: sit.frecuencia.home-cooking
+  context:
+    es: 'Comiendo en la oficina, una compañera te pregunta:'
+    en: 'Having lunch at the office, a colleague asks you:'
+  speaker:
+    zh: 同事
+    es: compañera
+    en: colleague
+    voice: zh-CN-XiaoxiaoNeural
+  line:
+    hanzi: 你平时自己做饭吗？
+    pinyin: Nǐ píngshí zìjǐ zuò fàn ma?
+    es: ¿Normalmente cocinas tú?
+    en: Do you usually cook for yourself?
+  intention:
+    es: Entre semana sí, pero el fin de semana comes fuera.
+    en: On weekdays yes, but at weekends you eat out.
+  answers:
+  - hanzi: 做，周末不做。
+    pinyin: Zuò, zhōumò bú zuò.
+    es: Sí, el fin de semana no.
+    en: Yes, not at weekends.
+  - hanzi: 平时做，周末在外面吃。
+    pinyin: Píngshí zuò, zhōumò zài wàimiàn chī.
+    es: Entre semana sí, el fin de semana como fuera.
+    en: On weekdays yes, at weekends I eat out.
+  - hanzi: 一般自己做，周末就出去吃。
+    pinyin: Yìbān zìjǐ zuò, zhōumò jiù chūqu chī.
+    es: Normalmente cocino yo, y el fin de semana salgo a comer.
+    en: I usually cook, and at weekends I go out to eat.
+  words:
+  - w.ni
+  - w.pingshi
+  - w.ziji
+  - w.zuofan
+  - w.ma
+  - w.zuo.do
+  - w.zhoumo
+  - w.bu
+  - w.zai.at
+  - w.waimian
+  - w.chi
+  - w.yiban.ordinary
+  - w.jiu
+  - w.chuqu
+  outside: []
+- id: sit.frecuencia.usual-coffee
+  context:
+    es: 'En la cafetería de cada mañana, la camarera te dice sonriendo:'
+    en: 'At your usual morning café, the waitress says with a smile:'
+  speaker:
+    zh: 服务员
+    es: camarera
+    en: waitress
+    voice: zh-CN-XiaoyiNeural
+  line:
+    hanzi: 你每天都来，今天还是咖啡吗？
+    pinyin: Nǐ měitiān dōu lái, jīntiān háishi kāfēi ma?
+    es: Vienes todos los días, ¿hoy también café?
+    en: You come every day, coffee again today?
+  intention:
+    es: 'Hoy no: hoy te apetece un té.'
+    en: 'Not today: today you feel like a tea.'
+  answers:
+  - hanzi: 不，今天要茶。
+    pinyin: Bù, jīntiān yào chá.
+    es: No, hoy quiero té.
+    en: No, tea today.
+  - hanzi: 今天不喝咖啡了，我要一杯茶。
+    pinyin: Jīntiān bù hē kāfēi le, wǒ yào yì bēi chá.
+    es: Hoy no tomo café, quiero un té.
+    en: No coffee today, I'd like a tea.
+  - hanzi: 今天换一下，来杯茶吧！
+    pinyin: Jīntiān huàn yíxià, lái bēi chá ba!
+    es: Hoy cambio, ¡ponme un té!
+    en: Let's switch today, a tea please!
+  words:
+  - w.ni
+  - w.meitian
+  - w.dou
+  - w.lai
+  - w.jintian
+  - w.haishi
+  - w.kafei
+  - w.ma
+  - w.bu
+  - w.yao
+  - w.cha
+  - w.he.drink
+  - w.le
+  - w.wo
+  - w.num.yi
+  - w.bei.cl
+  - w.huan
+  - w.yixia
+  - w.ba.particle
+  outside: []
+- id: sit.frecuencia.calling-home
+  context:
+    es: 'Tomando algo con una amiga, te pregunta:'
+    en: 'Having a drink with a friend, she asks you:'
+  speaker:
+    zh: 朋友
+    es: amiga
+    en: friend
+    voice: zh-CN-XiaochenNeural
+  line:
+    hanzi: 你常常给家里打电话吗？
+    pinyin: Nǐ chángcháng gěi jiāli dǎ diànhuà ma?
+    es: ¿Llamas a menudo a casa?
+    en: Do you often call home?
+  intention:
+    es: 'No mucho: una vez por semana, normalmente el domingo.'
+    en: 'Not much: once a week, usually on Sunday.'
+  answers:
+  - hanzi: 不常，星期天打。
+    pinyin: Bù cháng, xīngqītiān dǎ.
+    es: No mucho, llamo el domingo.
+    en: Not often, I call on Sunday.
+  - hanzi: 不常打，一个星期打一次。
+    pinyin: Bù cháng dǎ, yí ge xīngqī dǎ yí cì.
+    es: No mucho, llamo una vez por semana.
+    en: Not often, once a week.
+  - hanzi: 也不常，一般星期天打一次。
+    pinyin: Yě bù cháng, yìbān xīngqītiān dǎ yí cì.
+    es: Tampoco mucho, normalmente una vez, el domingo.
+    en: Not that often, usually once, on Sunday.
+  words:
+  - w.ni
+  - w.changchang
+  - w.gei.to
+  - w.jiali
+  - w.dadianhua
+  - w.ma
+  - w.bu
+  - w.chang.often
+  - w.xingqitian
+  - w.da.play
+  - w.num.yi
+  - w.ge
+  - w.xingqi
+  - w.ci
+  - w.ye
+  - w.yiban.ordinary
+  outside: []
+- id: sit.frecuencia.late-again
+  context:
+    es: 'Entras en la oficina y tu jefe te dice:'
+    en: 'You walk into the office and your boss says:'
+  speaker:
+    zh: 老板
+    es: jefe
+    en: boss
+    voice: zh-CN-YunjianNeural
+  line:
+    hanzi: 你怎么又迟到了？
+    pinyin: Nǐ zěnme yòu chídào le?
+    es: ¿Cómo es que llegas tarde otra vez?
+    en: How come you're late again?
+  intention:
+    es: Es la primera vez este mes; el metro se ha averiado.
+    en: It's the first time this month; the metro broke down.
+  answers:
+  - hanzi: 对不起，地铁坏了。
+    pinyin: Duìbuqǐ, dìtiě huài le.
+    es: Perdón, se averió el metro.
+    en: Sorry, the metro broke down.
+  - hanzi: 这个月是第一次，地铁坏了。
+    pinyin: Zhège yuè shì dì yī cì, dìtiě huài le.
+    es: Es la primera vez este mes, se averió el metro.
+    en: It's the first time this month, the metro broke down.
+  - hanzi: 不好意思，这个月才第一次，地铁出问题了。
+    pinyin: Bù hǎoyìsi, zhège yuè cái dì yī cì, dìtiě chū wèntí le.
+    es: Lo siento, es solo la primera vez este mes; el metro ha tenido un problema.
+    en: Sorry, it's only the first time this month; the metro had a problem.
+  words:
+  - w.ni
+  - w.zenme
+  - w.you.again
+  - w.chidao
+  - w.le
+  - w.duibuqi
+  - w.ditie
+  - w.huai.bad
+  - w.zhe
+  - w.ge
+  - w.yue.month
+  - w.shi
+  - w.diyici
+  - e.buhaoyisi
+  - w.cai.only
+  - w.chu
+  - w.wenti
+  outside: []
+- id: sit.frecuencia.spicy-food
+  context:
+    es: 'Cenando con un amigo, ve que apartas la guindilla y te pregunta:'
+    en: 'At dinner, a friend sees you pushing the chilli aside and asks:'
+  speaker:
+    zh: 朋友
+    es: amigo
+    en: friend
+    voice: zh-CN-YunjianNeural
+  line:
+    hanzi: 你从来不吃辣的吗？
+    pinyin: Nǐ cónglái bù chī là de ma?
+    es: ¿Nunca comes picante?
+    en: You never eat spicy food?
+  intention:
+    es: Sí que comes, pero solo a veces y poquito.
+    en: You do, but only sometimes and just a little.
+  answers:
+  - hanzi: 有时候吃一点。
+    pinyin: Yǒushíhou chī yìdiǎn.
+    es: A veces como un poco.
+    en: Sometimes I have a little.
+  - hanzi: 吃，不过不常吃，只吃一点。
+    pinyin: Chī, búguò bù cháng chī, zhǐ chī yìdiǎn.
+    es: Sí, pero no a menudo, y solo un poco.
+    en: I do, but not often, and only a little.
+  - hanzi: 也吃啊，就是吃得不多。
+    pinyin: Yě chī a, jiùshì chī de bù duō.
+    es: Sí que como, lo que pasa es que poco.
+    en: I do, I just don't eat much of it.
+  words:
+  - w.ni
+  - w.chi
+  - w.la
+  - w.de
+  - w.ma
+  - w.youshihou
+  - w.yidian
+  - w.buguo
+  - w.bu
+  - w.chang.often
+  - w.zhi.cl
+  - w.ye
+  - w.a.particle
+  - w.jiushi
+  - w.de.complement
+  - w.duo
+  outside:
+  - 从来不

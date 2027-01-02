@@ -2442,3 +2442,31 @@ class ConversationsApart(unittest.TestCase):
         self.assertEqual([w for w, _, _ in got], ["生啤"])
         self.assertEqual(got[0][1], ["bar"])
         self.assertEqual(got[0][2], "小李，有生啤吗？")
+
+
+class Situations(unittest.TestCase):
+    """Las situaciones del modo Responder y la voz española de la escucha de fondo."""
+
+    def test_spoken_es_drops_reading_notes(self):
+        self.assertEqual(anki.spoken_es("adiós (informal, del inglés bye-bye)"), "adiós")
+        self.assertEqual(anki.spoken_es("bienvenido; dar la bienvenida"), "bienvenido, dar la bienvenida")
+        self.assertEqual(anki.spoken_es("¿Has venido solo/a?"), "¿Has venido solo?")
+        self.assertEqual(anki.spoken_es("Un 斤 son quinientos gramos."), "Un jin son quinientos gramos.")
+
+    def test_segment_does_not_split_an_unknown_word_into_deck_pieces(self):
+        known = {"我", "要", "面", "条", "面条", "牛肉"}
+        self.assertEqual(anki.segment_known("我要面条。", known), ["我", "要", "面条"])
+        self.assertEqual(anki.segment_known("牛肉汤", known), ["牛肉", "汤"])
+
+    def test_words_and_outside(self):
+        lex = {"我": "w.wo", "要": "w.yao", "三": "w.san", "十": "w.shi"}
+        known = set(lex) | {"面条"}
+        s = {"line": {"hanzi": "你要三十个？"}, "answers": [{"hanzi": "我要面条。"}]}
+        ids, outside = anki.situation_words(s, lex, known | {"你", "个"})
+        self.assertEqual(ids, ["w.yao", "w.san", "w.shi", "w.wo"])
+        self.assertEqual(outside, ["你", "个", "面条"])
+
+    def test_every_situation_has_its_words_and_answers(self):
+        entries, _, _ = anki.load()
+        errors, _ = anki.validate_situations(anki.load_situations(), entries, require_audio=False)
+        self.assertEqual(errors, [])

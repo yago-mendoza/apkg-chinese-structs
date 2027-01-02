@@ -1,0 +1,242 @@
+# Situations: describir. Something said to me and three ways to answer what I want to say. Format: docs/design.md, «Situaciones».
+situations:
+- id: sit.describir.short-coat
+  context:
+    es: 'De compras con una amiga, sale del probador y te pregunta:'
+    en: 'Shopping with a friend, she comes out of the fitting room and asks:'
+  speaker:
+    zh: 朋友
+    es: amiga
+    en: friend
+    voice: zh-CN-XiaoxiaoNeural
+  line:
+    hanzi: 这件外套怎么样？
+    pinyin: Zhè jiàn wàitào zěnmeyàng?
+    es: ¿Qué tal este abrigo?
+    en: How's this coat?
+  intention:
+    es: Le queda bonito, pero un poco corto.
+    en: It looks nice on her, but it's a bit short.
+  answers:
+  - hanzi: 好看，有点短。
+    pinyin: Hǎokàn, yǒudiǎn duǎn.
+    es: Bonito, un poco corto.
+    en: Nice, a bit short.
+  - hanzi: 很好看，可是有点短。
+    pinyin: Hěn hǎokàn, kěshì yǒudiǎn duǎn.
+    es: Es muy bonito, pero un poco corto.
+    en: It's really nice, but a bit short.
+  - hanzi: 挺漂亮的，就是有点短。
+    pinyin: Tǐng piàoliang de, jiùshì yǒudiǎn duǎn.
+    es: Queda bastante bien, solo que es algo corto.
+    en: It looks pretty good, it's just a bit short.
+  words:
+  - w.zhe
+  - w.jian.cl
+  - w.waitao
+  - w.zenmeyang
+  - w.haokan
+  - w.youdian
+  - w.duan
+  - w.hen
+  - w.keshi
+  - w.ting.quite
+  - w.piaoliang
+  - w.de
+  - w.jiushi
+  outside: []
+- id: sit.describir.too-young
+  context:
+    es: 'Tu amiga te enseña la foto de un chico en el móvil y te pregunta:'
+    en: 'Your friend shows you a photo of a guy on her phone and asks:'
+  speaker:
+    zh: 朋友
+    es: amiga
+    en: friend
+    voice: zh-CN-XiaochenNeural
+  line:
+    hanzi: 你看，这个男生帅不帅？
+    pinyin: Nǐ kàn, zhège nánshēng shuài bu shuài?
+    es: Mira, ¿a que es guapo?
+    en: Look, is he handsome or what?
+  intention:
+    es: Es guapo, pero parece demasiado joven.
+    en: He's handsome, but he looks far too young.
+  answers:
+  - hanzi: 帅，可是太年轻了。
+    pinyin: Shuài, kěshì tài niánqīng le.
+    es: Guapo, pero demasiado joven.
+    en: Handsome, but too young.
+  - hanzi: 很帅，不过看起来太年轻了。
+    pinyin: Hěn shuài, búguò kànqǐlai tài niánqīng le.
+    es: Muy guapo, pero parece demasiado joven.
+    en: Very handsome, but he looks too young.
+  - hanzi: 挺帅的，就是看起来年纪有点小。
+    pinyin: Tǐng shuài de, jiùshì kànqǐlai niánjì yǒudiǎn xiǎo.
+    es: Es bastante guapo, solo que parece un poco crío.
+    en: He's pretty handsome, he just looks a bit young.
+  words:
+  - w.ni
+  - w.kan
+  - w.zhe
+  - w.ge
+  - w.nansheng
+  - w.shuai
+  - w.bu
+  - w.keshi
+  - w.tai
+  - w.nianqing
+  - w.le
+  - w.hen
+  - w.buguo
+  - w.kanqilai
+  - w.ting.quite
+  - w.de
+  - w.jiushi
+  - w.nianji
+  - w.youdian
+  - w.xiao.small
+  outside: []
+- id: sit.describir.new-manager
+  context:
+    es: 'Junto a la máquina de café, un compañero te pregunta en voz baja:'
+    en: 'By the coffee machine, a colleague asks you quietly:'
+  speaker:
+    zh: 同事
+    es: compañero
+    en: colleague
+    voice: zh-CN-YunjianNeural
+  line:
+    hanzi: 新来的经理怎么样？
+    pinyin: Xīn lái de jīnglǐ zěnmeyàng?
+    es: ¿Qué tal el jefe nuevo?
+    en: What's the new manager like?
+  intention:
+    es: Es muy serio trabajando, pero también tiene gracia.
+    en: He's very serious about work, but he's also funny.
+  answers:
+  - hanzi: 又认真又幽默。
+    pinyin: Yòu rènzhēn yòu yōumò.
+    es: Serio y gracioso a la vez.
+    en: Serious and funny at once.
+  - hanzi: 他很认真，但是也很幽默。
+    pinyin: Tā hěn rènzhēn, dànshì yě hěn yōumò.
+    es: Es muy serio, pero también muy gracioso.
+    en: He's very serious, but also very funny.
+  - hanzi: 工作挺认真的，不过人也挺幽默的。
+    pinyin: Gōngzuò tǐng rènzhēn de, búguò rén yě tǐng yōumò de.
+    es: En el trabajo es bastante serio, pero como persona tiene mucha gracia.
+    en: He's quite serious at work, but he's a funny guy too.
+  words:
+  - w.xin.new
+  - w.lai
+  - w.de
+  - w.jingli
+  - w.zenmeyang
+  - w.you.again
+  - w.renzhen
+  - w.youmo
+  - w.ta.he
+  - w.hen
+  - w.danshi
+  - w.ye
+  - w.gongzuo
+  - w.ting.quite
+  - w.buguo
+  - w.ren
+  outside: []
+- id: sit.describir.lost-dog
+  context:
+    es: 'En el parque, una señora muy preocupada te pregunta:'
+    en: 'In the park, a very worried lady asks you:'
+  speaker:
+    zh: 女士
+    es: señora
+    en: lady
+    voice: zh-CN-XiaoqiuNeural
+  line:
+    hanzi: 你看见一只小白狗了吗？
+    pinyin: Nǐ kànjiàn yì zhī xiǎo bái gǒu le ma?
+    es: ¿Has visto un perrito blanco?
+    en: Have you seen a little white dog?
+  intention:
+    es: Sí, hace un momento has visto uno que corría hacia allí.
+    en: Yes, a moment ago you saw one running over there.
+  answers:
+  - hanzi: 看见了，往那边跑了！
+    pinyin: Kànjiàn le, wǎng nàbiān pǎo le!
+    es: ¡Sí, ha corrido hacia allí!
+    en: Yes, it ran that way!
+  - hanzi: 看见了，刚才往那边跑了。
+    pinyin: Kànjiàn le, gāngcái wǎng nàbiān pǎo le.
+    es: Sí, hace un momento ha corrido hacia allí.
+    en: Yes, it ran that way a moment ago.
+  - hanzi: 看到了，它刚才往那边跑过去了。
+    pinyin: Kàndào le, tā gāngcái wǎng nàbiān pǎo guòqu le.
+    es: Sí, lo he visto; hace nada se ha ido corriendo por allí.
+    en: I did, it just ran off over there.
+  words:
+  - w.ni
+  - w.kanjian
+  - w.num.yi
+  - w.zhi.cl
+  - w.xiao.small
+  - w.bai
+  - w.gou
+  - w.le
+  - w.ma
+  - w.wang
+  - w.nabian
+  - w.pao
+  - w.gangcai
+  - w.kandao
+  - w.ta.it
+  - w.guoqu
+  outside: []
+- id: sit.describir.why-so-tall
+  context:
+    es: 'En el autobús, un niño te mira de abajo arriba y te pregunta:'
+    en: 'On the bus, a little boy looks you up and down and asks:'
+  speaker:
+    zh: 小朋友
+    es: niño
+    en: child
+    voice: zh-CN-YunxiaNeural
+  line:
+    hanzi: 叔叔，你为什么这么高？
+    pinyin: Shūshu, nǐ wèishénme zhème gāo?
+    es: Señor, ¿por qué eres tan alto?
+    en: Mister, why are you so tall?
+  intention:
+    es: Le dices en broma que es porque de pequeño comías mucha verdura.
+    en: You joke that it's because you ate lots of vegetables as a kid.
+  answers:
+  - hanzi: 因为我吃很多青菜！
+    pinyin: Yīnwèi wǒ chī hěn duō qīngcài!
+    es: ¡Porque como mucha verdura!
+    en: Because I eat lots of greens!
+  - hanzi: 因为我小时候吃了很多青菜。
+    pinyin: Yīnwèi wǒ xiǎo shíhou chī le hěn duō qīngcài.
+    es: Porque de pequeño comí mucha verdura.
+    en: Because I ate lots of greens when I was little.
+  - hanzi: 因为我小时候天天吃青菜呀！
+    pinyin: Yīnwèi wǒ xiǎo shíhou tiāntiān chī qīngcài ya!
+    es: ¡Porque de pequeño comía verdura todos los días!
+    en: Because I ate my greens every day when I was little!
+  words:
+  - w.shushu
+  - w.ni
+  - w.weishenme
+  - w.zheme
+  - w.gao
+  - w.yinwei
+  - w.wo
+  - w.chi
+  - w.hen
+  - w.duo
+  - w.qingcai
+  - w.le
+  - w.tiantian
+  - w.ya.context
+  outside:
+  - 小时候

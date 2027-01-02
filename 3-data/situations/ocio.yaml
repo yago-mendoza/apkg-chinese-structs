@@ -1,0 +1,503 @@
+# Situations: ocio. Something said to me and three ways to answer what I want to say. Format: docs/design.md, «Situaciones».
+situations:
+- id: sit.ocio.photo-viewpoint
+  context:
+    es: 'En un mirador, una señora te da su móvil y te pide:'
+    en: 'At a viewpoint, a woman hands you her phone and asks:'
+  speaker:
+    zh: 女士
+    es: señora
+    en: lady
+    voice: zh-CN-XiaochenNeural
+  line:
+    hanzi: 你好，可以帮我们拍照吗？
+    pinyin: Nǐ hǎo, kěyǐ bāng wǒmen pāizhào ma?
+    es: Hola, ¿nos puedes hacer una foto?
+    en: Hi, could you take a photo of us?
+  intention:
+    es: Claro; que se pongan un poco a la izquierda para que salga la montaña.
+    en: Sure; they should move a little to the left so the mountain is in the shot.
+  answers:
+  - hanzi: 好的，往左一点。
+    pinyin: Hǎo de, wǎng zuǒ yìdiǎn.
+    es: Vale, un poco a la izquierda.
+    en: Sure, a bit to the left.
+  - hanzi: 可以，你们往左边走一点。
+    pinyin: Kěyǐ, nǐmen wǎng zuǒbian zǒu yìdiǎn.
+    es: Claro, moveos un poco a la izquierda.
+    en: Sure, move a little to the left.
+  - hanzi: 没问题！再往左一点，这样山也能看到。
+    pinyin: Méi wèntí! Zài wǎng zuǒ yìdiǎn, zhèyàng shān yě néng kàndào.
+    es: ¡Claro! Un poco más a la izquierda, que así sale también la montaña.
+    en: No problem! A bit more to the left, so the mountain gets in too.
+  words:
+  - e.nihao
+  - w.keyi
+  - w.bang
+  - w.women
+  - w.paizhao
+  - w.ma
+  - e.haode
+  - w.wang
+  - w.zuo.left
+  - w.yidian
+  - w.nimen
+  - w.zuobian
+  - w.zou
+  - e.meiwenti
+  - w.zai.again
+  - w.zheyang
+  - w.shan
+  - w.ye
+  - w.neng
+  - w.kandao
+  outside: []
+- id: sit.ocio.gym-at-seven
+  context:
+    es: 'Por la noche, un amigo te escribe un audio muy animado:'
+    en: 'In the evening, a friend sends you a very cheerful voice message:'
+  speaker:
+    zh: 朋友
+    es: amigo
+    en: friend
+    voice: zh-CN-YunxiNeural
+  line:
+    hanzi: 明天早上七点一起去健身吧！
+    pinyin: Míngtiān zǎoshang qī diǎn yìqǐ qù jiànshēn ba!
+    es: ¡Mañana a las siete vamos juntos al gimnasio!
+    en: Let's hit the gym together tomorrow at seven!
+  intention:
+    es: 'A las siete ni hablar: propones ir por la tarde.'
+    en: 'Seven is out of the question: you suggest going in the afternoon.'
+  answers:
+  - hanzi: 太早了！下午吧。
+    pinyin: Tài zǎo le! Xiàwǔ ba.
+    es: ¡Muy pronto! Mejor por la tarde.
+    en: Too early! The afternoon.
+  - hanzi: 七点太早了，我们下午去，好不好？
+    pinyin: Qī diǎn tài zǎo le, wǒmen xiàwǔ qù, hǎo bu hǎo?
+    es: Las siete es muy pronto, ¿vamos por la tarde?
+    en: Seven is too early, shall we go in the afternoon?
+  - hanzi: 七点？我肯定起不来，下午去行不行？
+    pinyin: Qī diǎn? Wǒ kěndìng qǐ bu lái, xiàwǔ qù xíng bu xíng?
+    es: ¿A las siete? No me levanto ni de broma; ¿qué tal por la tarde?
+    en: Seven? There's no way I'll get up; how about the afternoon?
+  words:
+  - w.mingtian
+  - w.zaoshang
+  - w.num.qi
+  - w.dian.bit
+  - w.yiqi
+  - w.qu
+  - w.jianshen
+  - w.ba.particle
+  - w.tai
+  - w.zao
+  - w.le
+  - w.xiawu
+  - w.women
+  - w.hao
+  - w.bu
+  - w.wo
+  - w.kending
+  - w.qi.up
+  - w.lai
+  - w.xing.ok
+  - e.buxing
+  outside: []
+- id: sit.ocio.film-too-long
+  context:
+    es: 'Saliendo del cine, tu amiga te pregunta:'
+    en: 'Coming out of the cinema, your friend asks:'
+  speaker:
+    zh: 朋友
+    es: amiga
+    en: friend
+    voice: zh-CN-XiaoyiNeural
+  line:
+    hanzi: 怎么样？这个电影好看吗？
+    pinyin: Zěnmeyàng? Zhège diànyǐng hǎokàn ma?
+    es: ¿Qué tal? ¿Te ha gustado la peli?
+    en: So? Was the film good?
+  intention:
+    es: La música te ha encantado, pero se te ha hecho larga.
+    en: You loved the music, but it felt too long.
+  answers:
+  - hanzi: 音乐好听，太长了。
+    pinyin: Yīnyuè hǎotīng, tài cháng le.
+    es: La música, bonita; demasiado larga.
+    en: Nice music; far too long.
+  - hanzi: 音乐很好听，可是电影太长了。
+    pinyin: Yīnyuè hěn hǎotīng, kěshì diànyǐng tài cháng le.
+    es: La música es muy bonita, pero la peli es demasiado larga.
+    en: The music is lovely, but the film is too long.
+  - hanzi: 音乐很不错，就是有点长。
+    pinyin: Yīnyuè hěn búcuò, jiùshì yǒudiǎn cháng.
+    es: La música está muy bien, solo que se hace un poco larga.
+    en: The music is really good, it's just a bit long.
+  words:
+  - w.zenmeyang
+  - w.zhe
+  - w.ge
+  - w.dianying
+  - w.haokan
+  - w.ma
+  - w.yinyue
+  - w.haoting
+  - w.tai
+  - w.chang
+  - w.le
+  - w.hen
+  - w.keshi
+  - w.bucuo
+  - w.jiushi
+  - w.youdian
+  outside: []
+- id: sit.ocio.karaoke-turn
+  context:
+    es: 'En un karaoke, una compañera te pasa el micrófono y te dice:'
+    en: 'At a karaoke, a colleague passes you the microphone and says:'
+  speaker:
+    zh: 同事
+    es: compañera
+    en: colleague
+    voice: zh-CN-XiaoxiaoNeural
+  line:
+    hanzi: 来，你也唱一个！
+    pinyin: Lái, nǐ yě chàng yí ge!
+    es: ¡Venga, ahora cantas tú una!
+    en: Come on, you sing one too!
+  intention:
+    es: En chino no sabes cantar ninguna; cantas una en inglés.
+    en: You can't sing anything in Chinese; you will sing one in English.
+  answers:
+  - hanzi: 我唱英语歌吧。
+    pinyin: Wǒ chàng Yīngyǔ gē ba.
+    es: Canto una en inglés.
+    en: I'll sing an English song.
+  - hanzi: 我不会唱中文歌，唱一个英语的，可以吗？
+    pinyin: Wǒ bú huì chàng Zhōngwén gē, chàng yí ge Yīngyǔ de, kěyǐ ma?
+    es: No sé canciones en chino; ¿vale una en inglés?
+    en: I can't sing Chinese songs; is an English one okay?
+  - hanzi: 中文歌我真的不会，那我来个英语歌吧！
+    pinyin: Zhōngwén gē wǒ zhēn de bú huì, nà wǒ lái ge Yīngyǔ gē ba!
+    es: En chino de verdad que no sé; ¡pues me marco una en inglés!
+    en: I really can't do Chinese songs; I'll go for an English one then!
+  words:
+  - w.lai
+  - w.ni
+  - w.ye
+  - w.chang.sing
+  - w.num.yi
+  - w.ge
+  - w.wo
+  - w.yingyu
+  - w.ge.song
+  - w.ba.particle
+  - w.bu
+  - w.hui.can
+  - w.zhongwen
+  - w.de
+  - w.keyi
+  - w.ma
+  - w.zhende
+  - w.na.that
+  outside: []
+- id: sit.ocio.park-football
+  context:
+    es: 'En el parque, un niño con un balón se te acerca y te pregunta:'
+    en: 'In the park, a boy with a ball comes up and asks you:'
+  speaker:
+    zh: 小朋友
+    es: niño
+    en: boy
+    voice: zh-CN-YunxiaNeural
+  line:
+    hanzi: 叔叔，你会踢足球吗？
+    pinyin: Shūshu, nǐ huì tī zúqiú ma?
+    es: ¿Sabes jugar al fútbol?
+    en: Mister, can you play football?
+  intention:
+    es: Un poco; y le propones jugar con él.
+    en: A little; and you offer to play with him.
+  answers:
+  - hanzi: 会一点，一起踢吧！
+    pinyin: Huì yìdiǎn, yìqǐ tī ba!
+    es: Un poco, ¡jugamos juntos!
+    en: A bit, let's play together!
+  - hanzi: 会一点点。你想一起踢吗？
+    pinyin: Huì yìdiǎndiǎn. Nǐ xiǎng yìqǐ tī ma?
+    es: Un poquito. ¿Quieres que juguemos?
+    en: Just a little. Do you want to play together?
+  - hanzi: 会一点，走，我跟你一起踢！
+    pinyin: Huì yìdiǎn, zǒu, wǒ gēn nǐ yìqǐ tī!
+    es: Algo sé; ¡venga, juego contigo!
+    en: A bit; come on, I'll play with you!
+  words:
+  - w.shushu
+  - w.ni
+  - w.hui.can
+  - w.ti
+  - w.zuqiu
+  - w.ma
+  - w.yidian
+  - w.yiqi
+  - w.ba.particle
+  - w.yidiandian
+  - w.xiang
+  - w.zou
+  - w.wo
+  - w.gen
+  outside: []
+- id: sit.ocio.hike-saturday
+  context:
+    es: 'Tomando algo, un amigo te cuenta su plan y te pregunta:'
+    en: 'Over a drink, a friend tells you his plan and asks:'
+  speaker:
+    zh: 朋友
+    es: amigo
+    en: friend
+    voice: zh-CN-YunjianNeural
+  line:
+    hanzi: 星期六我们去爬山，你来吗？
+    pinyin: Xīngqīliù wǒmen qù páshān, nǐ lái ma?
+    es: El sábado vamos a la montaña, ¿te vienes?
+    en: We're going hiking on Saturday, are you coming?
+  intention:
+    es: Te apuntas, y preguntas a qué hora salen.
+    en: You are in, and you ask what time they are leaving.
+  answers:
+  - hanzi: 来！几点走？
+    pinyin: Lái! Jǐ diǎn zǒu?
+    es: ¡Voy! ¿A qué hora salimos?
+    en: I'm in! What time do we leave?
+  - hanzi: 我去！我们几点出发？
+    pinyin: Wǒ qù! Wǒmen jǐ diǎn chūfā?
+    es: ¡Yo voy! ¿A qué hora salimos?
+    en: I'll come! What time are we setting off?
+  - hanzi: 算我一个！几点出发？
+    pinyin: Suàn wǒ yí ge! Jǐ diǎn chūfā?
+    es: ¡Cuenta conmigo! ¿A qué hora se sale?
+    en: Count me in! What time do we set off?
+  words:
+  - w.xingqi
+  - w.num.liu
+  - w.women
+  - w.qu
+  - w.pashan
+  - w.ni
+  - w.lai
+  - w.ma
+  - w.ji
+  - w.dian.bit
+  - w.zou
+  - w.wo
+  - w.chufa
+  - w.suan
+  - w.num.yi
+  - w.ge
+  outside: []
+- id: sit.ocio.guitar-neighbour
+  context:
+    es: 'En el ascensor, la vecina de abajo te mira y te pregunta:'
+    en: 'In the lift, the neighbour from downstairs looks at you and asks:'
+  speaker:
+    zh: 阿姨
+    es: vecina
+    en: neighbour
+    voice: zh-CN-XiaoqiuNeural
+  line:
+    hanzi: 晚上弹吉他的是你吗？
+    pinyin: Wǎnshang tán jítā de shì nǐ ma?
+    es: ¿Eres tú el que toca la guitarra por las noches?
+    en: Is it you playing the guitar at night?
+  intention:
+    es: 'Eres tú: le pides perdón y le prometes no tocar después de las diez.'
+    en: 'It is you: you apologise and promise not to play after ten.'
+  answers:
+  - hanzi: 对不起，是我！
+    pinyin: Duìbuqǐ, shì wǒ!
+    es: ¡Perdón, soy yo!
+    en: Sorry, that's me!
+  - hanzi: 对不起，是我。晚上十点以后我不弹了。
+    pinyin: Duìbuqǐ, shì wǒ. Wǎnshang shí diǎn yǐhòu wǒ bù tán le.
+    es: Perdón, soy yo. Después de las diez de la noche ya no toco.
+    en: Sorry, it's me. I won't play after ten at night any more.
+  - hanzi: 真不好意思，是我。以后一到十点我就不弹了。
+    pinyin: Zhēn bù hǎoyìsi, shì wǒ. Yǐhòu yí dào shí diǎn wǒ jiù bù tán le.
+    es: Lo siento mucho, soy yo. A partir de ahora, en cuanto den las diez, paro.
+    en: I'm so sorry, it's me. From now on I'll stop as soon as it's ten.
+  words:
+  - w.wanshang
+  - w.jita
+  - w.de
+  - w.shi
+  - w.ni
+  - w.ma
+  - w.duibuqi
+  - w.wo
+  - w.num.shi
+  - w.dian.bit
+  - w.yihou
+  - w.bu
+  - w.le
+  - w.zhen
+  - e.buhaoyisi
+  - w.num.yi
+  - w.dao.reach
+  - w.jiu
+  outside:
+  - 弹
+- id: sit.ocio.run-slow-down
+  context:
+    es: 'Corriendo junto al río, tu amiga jadea y te dice:'
+    en: 'Running by the river, your friend pants and says:'
+  speaker:
+    zh: 朋友
+    es: amiga
+    en: friend
+    voice: zh-CN-XiaoyiNeural
+  line:
+    hanzi: 慢一点吧，我跑不动了！
+    pinyin: Màn yìdiǎn ba, wǒ pǎo bu dòng le!
+    es: ¡Más despacio, que no puedo más!
+    en: Slow down, I can't run any more!
+  intention:
+    es: Vale, y le propones dejar de correr y pasear un rato.
+    en: Okay, and you suggest you stop running and walk for a while.
+  answers:
+  - hanzi: 好，我们走一下。
+    pinyin: Hǎo, wǒmen zǒu yíxià.
+    es: Vale, andamos un poco.
+    en: Okay, let's walk a bit.
+  - hanzi: 好的，那我们走一走，休息一下。
+    pinyin: Hǎo de, nà wǒmen zǒu yi zǒu, xiūxi yíxià.
+    es: Vale, pues andamos un poco y descansamos.
+    en: Sure, let's walk a little and rest.
+  - hanzi: 行，不跑了，我们散步吧。
+    pinyin: Xíng, bù pǎo le, wǒmen sànbù ba.
+    es: Venga, se acabó correr; vamos paseando.
+    en: Fine, no more running; let's just take a walk.
+  words:
+  - w.man
+  - w.yidian
+  - w.ba.particle
+  - w.wo
+  - w.pao
+  - w.bu
+  - w.dong.move
+  - w.le
+  - w.hao
+  - w.women
+  - w.zou
+  - w.yixia
+  - e.haode
+  - w.na.that
+  - w.num.yi
+  - w.xiuxi
+  - w.xing.ok
+  - w.sanbu
+  outside: []
+- id: sit.ocio.taxi-great-wall
+  context:
+    es: 'En un taxi en Pekín, el conductor te mira por el retrovisor y te pregunta:'
+    en: 'In a taxi in Beijing, the driver looks at you in the mirror and asks:'
+  speaker:
+    zh: 司机
+    es: taxista
+    en: taxi driver
+    voice: zh-CN-YunzeNeural
+  line:
+    hanzi: 你是来旅游的吧？去过长城吗？
+    pinyin: Nǐ shì lái lǚyóu de ba? Qùguo Chángchéng ma?
+    es: Has venido de turismo, ¿no? ¿Has ido ya a la Gran Muralla?
+    en: You're here as a tourist, right? Have you been to the Great Wall?
+  intention:
+    es: Sí, eres turista; a la Muralla aún no has ido, vas pasado mañana.
+    en: Yes, you are a tourist; you haven't been to the Wall yet, you are going the day after tomorrow.
+  answers:
+  - hanzi: 还没，后天去。
+    pinyin: Hái méi, hòutiān qù.
+    es: Aún no, voy pasado mañana.
+    en: Not yet, I'm going the day after tomorrow.
+  - hanzi: 对，我还没去过长城，打算后天去。
+    pinyin: Duì, wǒ hái méi qùguo Chángchéng, dǎsuàn hòutiān qù.
+    es: Sí, aún no he ido a la Muralla; pienso ir pasado mañana.
+    en: Yes, I haven't been to the Wall yet; I plan to go the day after tomorrow.
+  - hanzi: 是啊，长城还没去呢，后天就去。
+    pinyin: Shì a, Chángchéng hái méi qù ne, hòutiān jiù qù.
+    es: Pues sí; la Muralla, todavía no, pero pasado mañana voy.
+    en: That's right; not the Wall yet, but I'm going the day after tomorrow.
+  words:
+  - w.ni
+  - w.shi
+  - w.lai
+  - w.lvyou
+  - w.de
+  - w.ba.particle
+  - w.qu
+  - w.guo.exp
+  - w.changcheng
+  - w.ma
+  - w.hai.still
+  - w.mei
+  - w.houtian
+  - w.dui
+  - w.wo
+  - w.dasuan
+  - w.a.particle
+  - w.ne
+  - w.jiu
+  outside: []
+- id: sit.ocio.wedding-dance
+  context:
+    es: 'En una boda, una amiga de la novia te tira del brazo y te dice:'
+    en: 'At a wedding, a friend of the bride tugs your arm and says:'
+  speaker:
+    zh: 朋友
+    es: amiga
+    en: friend
+    voice: zh-CN-XiaochenNeural
+  line:
+    hanzi: 别坐着了，来跳舞吧！
+    pinyin: Bié zuòzhe le, lái tiàowǔ ba!
+    es: ¡No te quedes sentado, ven a bailar!
+    en: Don't just sit there, come and dance!
+  intention:
+    es: No sabes bailar; prefieres quedarte mirando.
+    en: You can't dance; you would rather stay and watch.
+  answers:
+  - hanzi: 我不会，我看就好。
+    pinyin: Wǒ bú huì, wǒ kàn jiù hǎo.
+    es: No sé; yo miro.
+    en: I can't; I'll just watch.
+  - hanzi: 我不会跳舞，我在这里看你们跳吧。
+    pinyin: Wǒ bú huì tiàowǔ, wǒ zài zhèlǐ kàn nǐmen tiào ba.
+    es: No sé bailar; os miro desde aquí.
+    en: I can't dance; I'll watch you from here.
+  - hanzi: 算了算了，我真不会跳，看你们跳就行。
+    pinyin: Suàn le suàn le, wǒ zhēn bú huì tiào, kàn nǐmen tiào jiù xíng.
+    es: Que no, que no, de verdad que no sé; ya me lo paso bien mirándoos.
+    en: No, no, I really can't dance; watching you is fine by me.
+  words:
+  - w.bie
+  - w.zuo.sit
+  - w.zhe.dur
+  - w.le
+  - w.lai
+  - w.tiaowu
+  - w.ba.particle
+  - w.wo
+  - w.bu
+  - w.hui.can
+  - w.kan
+  - w.jiu
+  - w.hao
+  - w.zai.at
+  - w.zheli
+  - w.nimen
+  - w.tiao
+  - e.suanle
+  - w.zhen
+  - w.xing.ok
+  outside: []

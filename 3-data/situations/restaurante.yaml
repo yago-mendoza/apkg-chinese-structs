@@ -1,0 +1,382 @@
+# Situations: restaurante. Something said to me and three ways to answer what I want to say. Format: docs/design.md, «Situaciones».
+situations:
+- id: sit.restaurante.table-outside
+  context:
+    es: 'Entras en un restaurante y la camarera te pregunta:'
+    en: 'You walk into a restaurant and the waitress asks:'
+  speaker:
+    zh: 服务员
+    es: camarera
+    en: waitress
+    voice: zh-CN-XiaoyiNeural
+  line:
+    hanzi: 你好，几位？
+    pinyin: Nǐ hǎo, jǐ wèi?
+    es: Hola, ¿cuántos sois?
+    en: Hello, how many?
+  intention:
+    es: Sois tres y preferís sentaros fuera.
+    en: There are three of you and you'd rather sit outside.
+  answers:
+  - hanzi: 三位，坐外面。
+    pinyin: Sān wèi, zuò wàimiàn.
+    es: Tres, fuera.
+    en: Three, outside.
+  - hanzi: 我们三个，想坐外面。
+    pinyin: Wǒmen sān ge, xiǎng zuò wàimiàn.
+    es: Tres personas; queremos sentarnos fuera.
+    en: Three people. We'd like to sit outside.
+  - hanzi: 三位，外面还有地方吗？
+    pinyin: Sān wèi, wàimiàn hái yǒu dìfang ma?
+    es: Tres. ¿Queda sitio fuera?
+    en: Three. Is there still room outside?
+  words:
+  - e.nihao
+  - w.ji
+  - w.wei.cl
+  - w.num.san
+  - w.zuo.sit
+  - w.waimian
+  - w.women
+  - w.ge
+  - w.xiang
+  - w.haiyou
+  - w.difang
+  - w.ma
+  outside: []
+- id: sit.restaurante.recommend-not-spicy
+  context:
+    es: 'Llevas un rato mirando la carta y el camarero te pregunta:'
+    en: 'You''ve been staring at the menu for a while and the waiter asks:'
+  speaker:
+    zh: 服务员
+    es: camarero
+    en: waiter
+    voice: zh-CN-YunxiNeural
+  line:
+    hanzi: 想好了吗？你想点什么？
+    pinyin: Xiǎng hǎo le ma? Nǐ xiǎng diǎn shénme?
+    es: ¿Ya lo tienes? ¿Qué vas a pedir?
+    en: Ready? What would you like?
+  intention:
+    es: 'No te decides: que te recomiende algo que no pique.'
+    en: 'You can''t decide: you want him to recommend something that isn''t spicy.'
+  answers:
+  - hanzi: 有什么不辣的？
+    pinyin: Yǒu shénme bú là de?
+    es: ¿Qué hay que no pique?
+    en: What is there that isn't spicy?
+  - hanzi: 我还没想好，你推荐一个不辣的菜吧。
+    pinyin: Wǒ hái méi xiǎng hǎo, nǐ tuījiàn yí ge bú là de cài ba.
+    es: Aún no lo sé; recomiéndame un plato que no pique.
+    en: I haven't decided. Recommend me a dish that isn't spicy.
+  - hanzi: 你帮我推荐一下吧，我不吃辣。
+    pinyin: Nǐ bāng wǒ tuījiàn yíxià ba, wǒ bù chī là.
+    es: Recomiéndame tú algo; yo no como picante.
+    en: You recommend something for me; I don't eat spicy food.
+  words:
+  - w.xiang
+  - w.hao
+  - w.le
+  - w.ma
+  - w.ni
+  - w.dian.bit
+  - w.shenme
+  - w.you.have
+  - w.bu
+  - w.la
+  - w.de
+  - w.wo
+  - w.hai.still
+  - w.mei
+  - w.tuijian
+  - w.num.yi
+  - w.ge
+  - w.cai
+  - w.ba.particle
+  - w.bang
+  - w.yixia
+  - w.chi
+  outside: []
+- id: sit.restaurante.wrong-dish
+  context:
+    es: 'La camarera deja un plato en tu mesa y te dice:'
+    en: 'The waitress puts a dish on your table and says:'
+  speaker:
+    zh: 服务员
+    es: camarera
+    en: waitress
+    voice: zh-CN-XiaochenNeural
+  line:
+    hanzi: 你的鱼来了，请慢用。
+    pinyin: Nǐ de yú lái le, qǐng màn yòng.
+    es: Aquí tienes tu pescado, que aproveche.
+    en: Here's your fish. Enjoy.
+  intention:
+    es: 'No has pedido pescado: pediste ternera.'
+    en: 'You didn''t order fish: you ordered beef.'
+  answers:
+  - hanzi: 我没点鱼。
+    pinyin: Wǒ méi diǎn yú.
+    es: No he pedido pescado.
+    en: I didn't order fish.
+  - hanzi: 不好意思，我没点鱼，我点的是牛肉。
+    pinyin: Bù hǎoyìsi, wǒ méi diǎn yú, wǒ diǎn de shì niúròu.
+    es: Perdona, no he pedido pescado; he pedido ternera.
+    en: Sorry, I didn't order fish. I ordered beef.
+  - hanzi: 这不是我的吧？我要的是牛肉。
+    pinyin: Zhè bú shì wǒ de ba? Wǒ yào de shì niúròu.
+    es: ¿Esto no será mío, no? Yo pedí ternera.
+    en: This isn't mine, is it? I asked for beef.
+  words:
+  - w.ni
+  - w.de
+  - w.yu.fish
+  - w.lai
+  - w.le
+  - w.qing
+  - w.man
+  - w.yong
+  - w.wo
+  - w.mei
+  - w.dian.bit
+  - e.buhaoyisi
+  - w.shi
+  - w.niurou
+  - w.zhe
+  - w.bu
+  - w.ba.particle
+  - w.yao
+  outside: []
+- id: sit.restaurante.my-turn-to-pay
+  context:
+    es: 'Al acabar de cenar, tu amigo saca el móvil y te dice:'
+    en: 'When dinner is over, your friend takes out his phone and says:'
+  speaker:
+    zh: 朋友
+    es: amigo
+    en: friend
+    voice: zh-CN-YunjianNeural
+  line:
+    hanzi: 今天我请客！
+    pinyin: Jīntiān wǒ qǐngkè!
+    es: ¡Hoy invito yo!
+    en: Today's on me!
+  intention:
+    es: 'Ni hablar: la última vez pagó él, así que esta vez te toca a ti.'
+    en: 'No way: he paid last time, so this time it''s on you.'
+  answers:
+  - hanzi: 不行，我来！
+    pinyin: Bù xíng, wǒ lái!
+    es: ¡Ni hablar, pago yo!
+    en: No way, I've got it!
+  - hanzi: 不行，上次你请了，这次我请。
+    pinyin: Bù xíng, shàngcì nǐ qǐng le, zhècì wǒ qǐng.
+    es: No, la última vez invitaste tú; esta vez invito yo.
+    en: No, you paid last time. This time I'm paying.
+  - hanzi: 别别别，上次是你，今天我来买单！
+    pinyin: Bié bié bié, shàngcì shì nǐ, jīntiān wǒ lái mǎidān!
+    es: 'Quita, quita: la última fuiste tú, ¡hoy pago yo!'
+    en: No, no, no, last time was you. Today I'm getting the bill!
+  words:
+  - w.jintian
+  - w.wo
+  - w.qingke
+  - e.buxing
+  - w.lai
+  - w.shangci
+  - w.ni
+  - w.qing
+  - w.le
+  - w.zheci
+  - w.bie
+  - w.shi
+  - w.maidan
+  outside: []
+- id: sit.restaurante.water-and-bill
+  context:
+    es: 'En un restaurante pequeño, el dueño pasa por tu mesa y te pregunta:'
+    en: 'In a small restaurant, the owner stops by your table and asks:'
+  speaker:
+    zh: 老板
+    es: dueño
+    en: owner
+    voice: zh-CN-YunzeNeural
+  line:
+    hanzi: 还要别的吗？
+    pinyin: Hái yào biéde ma?
+    es: ¿Algo más?
+    en: Anything else?
+  intention:
+    es: 'Sí: otra botella de agua y, de paso, la cuenta.'
+    en: 'Yes: another bottle of water and, while he''s at it, the bill.'
+  answers:
+  - hanzi: 一瓶水，买单。
+    pinyin: Yì píng shuǐ, mǎidān.
+    es: Una botella de agua y la cuenta.
+    en: A bottle of water, and the bill.
+  - hanzi: 再要一瓶水，然后买单。
+    pinyin: Zài yào yì píng shuǐ, ránhòu mǎidān.
+    es: Otra botella de agua y luego la cuenta.
+    en: Another bottle of water, then the bill.
+  - hanzi: 再来一瓶水吧，还有，我们买单。
+    pinyin: Zài lái yì píng shuǐ ba, háiyǒu, wǒmen mǎidān.
+    es: Ponme otra botella de agua y, además, la cuenta.
+    en: Another bottle of water, please. And we'll have the bill.
+  words:
+  - w.hai.still
+  - w.yao
+  - w.biede
+  - w.ma
+  - w.num.yi
+  - w.ping.cl
+  - w.shui
+  - w.maidan
+  - w.zai.again
+  - w.ranhou
+  - w.lai
+  - w.ba.particle
+  - w.haiyou
+  - w.women
+  outside: []
+- id: sit.restaurante.doggy-bag-chicken
+  context:
+    es: 'Quedan restos en la mesa y la camarera te pregunta:'
+    en: 'There are leftovers on the table and the waitress asks:'
+  speaker:
+    zh: 服务员
+    es: camarera
+    en: waitress
+    voice: zh-CN-XiaoxiaoNeural
+  line:
+    hanzi: 这些要打包吗？
+    pinyin: Zhèxiē yào dǎbāo ma?
+    es: ¿Os pongo esto para llevar?
+    en: Shall I box these up for you?
+  intention:
+    es: Sí, pero solo el pollo; lo demás no.
+    en: Yes, but only the chicken; not the rest.
+  answers:
+  - hanzi: 鸡肉打包。
+    pinyin: Jīròu dǎbāo.
+    es: El pollo, para llevar.
+    en: The chicken, to go.
+  - hanzi: 要，可是只打包鸡肉。
+    pinyin: Yào, kěshì zhǐ dǎbāo jīròu.
+    es: Sí, pero solo el pollo.
+    en: Yes, but just the chicken.
+  - hanzi: 就打包那个鸡肉吧，别的不用了。
+    pinyin: Jiù dǎbāo nàge jīròu ba, biéde búyòng le.
+    es: Ponme solo ese pollo; lo demás no.
+    en: Just box up that chicken. We don't need the rest.
+  words:
+  - w.zhexie
+  - w.yao
+  - w.dabao
+  - w.ma
+  - w.jirou
+  - w.keshi
+  - w.zhi.cl
+  - w.jiu
+  - w.na.that
+  - w.ge
+  - w.ba.particle
+  - w.biede
+  - w.buyong
+  - w.le
+  outside: []
+- id: sit.restaurante.chopsticks-fine
+  context:
+    es: 'Cenando hot pot, una amiga te ve con los palillos y te pregunta, medio en broma:'
+    en: 'Over hot pot, a friend sees you with chopsticks and asks, half joking:'
+  speaker:
+    zh: 朋友
+    es: amiga
+    en: friend
+    voice: zh-CN-XiaoyiNeural
+  line:
+    hanzi: 你会用筷子吗？我给你拿个叉子吧？
+    pinyin: Nǐ huì yòng kuàizi ma? Wǒ gěi nǐ ná ge chāzi ba?
+    es: ¿Sabes usar los palillos? ¿Te traigo un tenedor?
+    en: Can you use chopsticks? Shall I get you a fork?
+  intention:
+    es: Sabes usarlos perfectamente; no te hace falta tenedor.
+    en: You can use them just fine; you don't need a fork.
+  answers:
+  - hanzi: 会，不用！
+    pinyin: Huì, búyòng!
+    es: Sí sé, ¡no hace falta!
+    en: I can, no need!
+  - hanzi: 我会用筷子，不用叉子。
+    pinyin: Wǒ huì yòng kuàizi, búyòng chāzi.
+    es: Sé usar los palillos, no necesito tenedor.
+    en: I can use chopsticks, I don't need a fork.
+  - hanzi: 放心吧，我用得很好！
+    pinyin: Fàngxīn ba, wǒ yòng de hěn hǎo!
+    es: Tranquila, ¡los manejo muy bien!
+    en: Don't worry, I'm really good with them!
+  words:
+  - w.ni
+  - w.hui.can
+  - w.yong
+  - w.kuaizi
+  - w.ma
+  - w.wo
+  - w.gei.to
+  - w.na.take
+  - w.ge
+  - w.ba.particle
+  - w.buyong
+  - w.fangxin
+  - w.de.complement
+  - w.hen
+  - w.hao
+  outside:
+  - 叉子
+- id: sit.restaurante.duck-sold-out
+  context:
+    es: 'Acabas de pedir y el camarero vuelve con cara de apuro y te dice:'
+    en: 'You''ve just ordered and the waiter comes back looking awkward and says:'
+  speaker:
+    zh: 服务员
+    es: camarero
+    en: waiter
+    voice: zh-CN-YunxiNeural
+  line:
+    hanzi: 不好意思，烤鸭卖完了。
+    pinyin: Bù hǎoyìsi, kǎoyā mài wán le.
+    es: Lo siento, se ha acabado el pato laqueado.
+    en: Sorry, the roast duck is sold out.
+  intention:
+    es: Qué pena; entonces tomas fideos salteados.
+    en: What a shame; then you'll have fried noodles.
+  answers:
+  - hanzi: 那要炒面吧。
+    pinyin: Nà yào chǎomiàn ba.
+    es: Entonces fideos salteados.
+    en: Then fried noodles.
+  - hanzi: 没关系，那我要一份炒面。
+    pinyin: Méi guānxi, nà wǒ yào yí fèn chǎomiàn.
+    es: No pasa nada; entonces quiero unos fideos salteados.
+    en: No problem. Then I'll have fried noodles.
+  - hanzi: 哎呀，那就来一份炒面吧。
+    pinyin: Āiyā, nà jiù lái yí fèn chǎomiàn ba.
+    es: Vaya; pues ponme unos fideos salteados.
+    en: Oh no. Well, fried noodles then.
+  words:
+  - e.buhaoyisi
+  - w.kaoya
+  - w.mai.sell
+  - w.na.that
+  - w.yao
+  - w.chaomian
+  - w.ba.particle
+  - e.meiguanxi
+  - w.wo
+  - w.num.yi
+  - w.fen.cl
+  - e.aiya
+  - w.jiu
+  - w.lai
+  outside:
+  - 完了

@@ -1,0 +1,475 @@
+# Situations: trabajo. Something said to me and three ways to answer what I want to say. Format: docs/design.md, «Situaciones».
+situations:
+- id: sit.trabajo.overtime
+  context:
+    es: 'Son las cinco y media en la oficina. Una compañera te pregunta:'
+    en: 'It is half past five at the office. A colleague asks you:'
+  speaker:
+    zh: 同事
+    es: compañera
+    en: colleague
+    voice: zh-CN-XiaochenNeural
+  line:
+    hanzi: 今天晚上你要加班吗？
+    pinyin: Jīntiān wǎnshang nǐ yào jiābān ma?
+    es: ¿Te quedas esta noche a hacer horas extra?
+    en: Are you working late tonight?
+  intention:
+    es: 'No: hoy sales a las seis porque cenas con tus padres.'
+    en: 'No: today you leave at six because you are having dinner with your parents.'
+  answers:
+  - hanzi: 不加，我六点走。
+    pinyin: Bù jiā, wǒ liù diǎn zǒu.
+    es: No, me voy a las seis.
+    en: No, I'm leaving at six.
+  - hanzi: 今天不加班，我要跟爸妈吃晚饭。
+    pinyin: Jīntiān bù jiābān, wǒ yào gēn bàmā chī wǎnfàn.
+    es: Hoy no me quedo, ceno con mis padres.
+    en: Not today, I'm having dinner with my parents.
+  - hanzi: 今天不行，晚上跟爸妈吃饭，六点就走。
+    pinyin: Jīntiān bù xíng, wǎnshang gēn bàmā chīfàn, liù diǎn jiù zǒu.
+    es: Hoy no puedo, ceno con mis padres y a las seis me voy.
+    en: Not today, I'm eating with my parents tonight, I'm off at six.
+  words:
+  - w.jintian
+  - w.wanshang
+  - w.ni
+  - w.yao
+  - w.jiaban
+  - w.ma
+  - w.bu
+  - w.jia.add
+  - w.wo
+  - w.num.liu
+  - w.dian.bit
+  - w.zou
+  - w.gen
+  - w.bama
+  - w.chi
+  - w.wanfan
+  - e.buxing
+  - w.chifan
+  - w.jiu
+  outside: []
+- id: sit.trabajo.deadline
+  context:
+    es: 'Tu jefe se para junto a tu mesa y te pregunta:'
+    en: 'Your boss stops by your desk and asks:'
+  speaker:
+    zh: 经理
+    es: jefe
+    en: manager
+    voice: zh-CN-YunjianNeural
+  line:
+    hanzi: 这个项目明天能做完吗？
+    pinyin: Zhège xiàngmù míngtiān néng zuòwán ma?
+    es: ¿Puedes terminar este proyecto mañana?
+    en: Can you finish this project tomorrow?
+  intention:
+    es: 'Mañana no: te falta un poco y lo tienes pasado mañana por la mañana.'
+    en: 'Not tomorrow: there is a bit left and you will have it the morning after.'
+  answers:
+  - hanzi: 后天上午可以。
+    pinyin: Hòutiān shàngwǔ kěyǐ.
+    es: Pasado mañana por la mañana, sí.
+    en: The day after tomorrow in the morning, yes.
+  - hanzi: 明天不行，后天上午能做完。
+    pinyin: Míngtiān bù xíng, hòutiān shàngwǔ néng zuòwán.
+    es: Mañana no, pero pasado mañana por la mañana está.
+    en: Not tomorrow, but I can finish it the morning after.
+  - hanzi: 差不多了，还有一点，后天上午给您。
+    pinyin: Chàbuduō le, hái yǒu yìdiǎn, hòutiān shàngwǔ gěi nín.
+    es: Casi está, queda un poco; se lo doy pasado mañana por la mañana.
+    en: It's nearly done, a bit left; you'll have it the morning after tomorrow.
+  words:
+  - w.zhe
+  - w.ge
+  - w.xiangmu
+  - w.mingtian
+  - w.neng
+  - w.zuowan
+  - w.ma
+  - w.houtian
+  - w.shangwu
+  - w.keyi
+  - e.buxing
+  - w.chabuduo
+  - w.le
+  - w.haiyou
+  - w.yidian
+  - w.gei.to
+  - w.nin
+  outside: []
+- id: sit.trabajo.broken-laptop
+  context:
+    es: 'En la oficina, tu compañero de al lado resopla y te dice:'
+    en: 'At the office, the colleague next to you sighs and says:'
+  speaker:
+    zh: 同事
+    es: compañero
+    en: colleague
+    voice: zh-CN-YunxiNeural
+  line:
+    hanzi: 哎呀，我的电脑又坏了！
+    pinyin: Āiyā, wǒ de diànnǎo yòu huài le!
+    es: ¡Vaya, se me ha vuelto a estropear el ordenador!
+    en: Oh no, my computer has broken down again!
+  intention:
+    es: 'Le ofreces el tuyo: tú te vas ahora a una reunión.'
+    en: 'You offer him yours: you are off to a meeting now.'
+  answers:
+  - hanzi: 用我的吧。
+    pinyin: Yòng wǒ de ba.
+    es: Usa el mío.
+    en: Use mine.
+  - hanzi: 你用我的电脑吧，我现在去开会。
+    pinyin: Nǐ yòng wǒ de diànnǎo ba, wǒ xiànzài qù kāihuì.
+    es: Usa mi ordenador, yo me voy ahora a una reunión.
+    en: Use my computer, I'm going to a meeting now.
+  - hanzi: 别着急，你先用我的，我要去开会了。
+    pinyin: Bié zháojí, nǐ xiān yòng wǒ de, wǒ yào qù kāihuì le.
+    es: Tranquilo, usa el mío de momento, que me voy a una reunión.
+    en: Don't worry, use mine for now, I'm about to go to a meeting.
+  words:
+  - e.aiya
+  - w.wo
+  - w.de
+  - w.diannao
+  - w.you.again
+  - w.huai.bad
+  - w.le
+  - w.yong
+  - w.ba.particle
+  - w.ni
+  - w.xianzai
+  - w.qu
+  - w.kaihui
+  - w.bie
+  - w.zhaoji
+  - w.xian.first
+  - w.yao
+  outside: []
+- id: sit.trabajo.client-calling
+  context:
+    es: 'Estás en una reunión y una compañera asoma la cabeza y te dice:'
+    en: 'You are in a meeting and a colleague pops her head in and says:'
+  speaker:
+    zh: 同事
+    es: compañera
+    en: colleague
+    voice: zh-CN-XiaoyiNeural
+  line:
+    hanzi: 有个客户打电话找你。
+    pinyin: Yǒu ge kèhù dǎ diànhuà zhǎo nǐ.
+    es: Hay un cliente al teléfono que pregunta por ti.
+    en: There's a client on the phone asking for you.
+  intention:
+    es: Que le diga que le llamas tú en cuanto acabe la reunión.
+    en: Ask her to tell him you will call back as soon as the meeting ends.
+  answers:
+  - hanzi: 我等一下打给他。
+    pinyin: Wǒ děng yíxià dǎ gěi tā.
+    es: Lo llamo dentro de un rato.
+    en: I'll call him in a bit.
+  - hanzi: 我在开会，开完会给他打电话。
+    pinyin: Wǒ zài kāihuì, kāiwán huì gěi tā dǎ diànhuà.
+    es: Estoy en una reunión; cuando acabe, lo llamo.
+    en: I'm in a meeting; when it's over I'll call him.
+  - hanzi: 麻烦跟他说一下，我开完会马上打过去。
+    pinyin: Máfan gēn tā shuō yíxià, wǒ kāiwán huì mǎshàng dǎ guòqu.
+    es: ¿Se lo dices, por favor? En cuanto acabe la reunión lo llamo.
+    en: Could you tell him? I'll call him right after the meeting.
+  words:
+  - w.you.have
+  - w.ge
+  - w.kehu
+  - w.dadianhua
+  - w.zhao
+  - w.ni
+  - w.wo
+  - w.deng
+  - w.yixia
+  - w.da.play
+  - w.gei.to
+  - w.ta.he
+  - w.zai.at
+  - w.kaihui
+  - w.kai
+  - w.wan.finish
+  - w.hui.can
+  - w.mafan
+  - w.gen
+  - w.shuo
+  - w.mashang
+  - w.guoqu
+  outside: []
+- id: sit.trabajo.how-long-here
+  context:
+    es: 'Junto a la máquina de café, un compañero nuevo te pregunta:'
+    en: 'By the coffee machine, a new colleague asks you:'
+  speaker:
+    zh: 新同事
+    es: compañero nuevo
+    en: new colleague
+    voice: zh-CN-YunxiNeural
+  line:
+    hanzi: 你在这个公司工作多久了？
+    pinyin: Nǐ zài zhège gōngsī gōngzuò duōjiǔ le?
+    es: ¿Cuánto tiempo llevas en esta empresa?
+    en: How long have you worked at this company?
+  intention:
+    es: Casi tres años; y le dices que te pregunte lo que no sepa.
+    en: Almost three years; and you tell him to ask you anything he doesn't know.
+  answers:
+  - hanzi: 三年了，有问题问我。
+    pinyin: Sān nián le, yǒu wèntí wèn wǒ.
+    es: Tres años. Si tienes dudas, pregúntame.
+    en: Three years. Any questions, ask me.
+  - hanzi: 差不多三年了。你有问题可以问我。
+    pinyin: Chàbuduō sān nián le. Nǐ yǒu wèntí kěyǐ wèn wǒ.
+    es: Casi tres años. Si tienes alguna duda, me puedes preguntar.
+    en: Almost three years. If you have questions, you can ask me.
+  - hanzi: 快三年了，有什么不懂的就来找我吧。
+    pinyin: Kuài sān nián le, yǒu shénme bù dǒng de jiù lái zhǎo wǒ ba.
+    es: Va para tres años; lo que no entiendas, ven a buscarme.
+    en: Nearly three years; if there's anything you don't get, come and find me.
+  words:
+  - w.ni
+  - w.zai.at
+  - w.zhe
+  - w.ge
+  - w.gongsi
+  - w.gongzuo
+  - w.duojiu
+  - w.le
+  - w.num.san
+  - w.nian
+  - w.you.have
+  - w.wenti
+  - w.wen
+  - w.wo
+  - w.chabuduo
+  - w.keyi
+  - w.kuai.fast
+  - w.shenme
+  - w.bu
+  - w.dong
+  - w.de
+  - w.jiu
+  - w.lai
+  - w.zhao
+  - w.ba.particle
+  outside: []
+- id: sit.trabajo.meeting-doctor
+  context:
+    es: 'Tu jefa pasa por tu mesa y te dice:'
+    en: 'Your boss walks past your desk and says:'
+  speaker:
+    zh: 老板
+    es: jefa
+    en: boss
+    voice: zh-CN-XiaoqiuNeural
+  line:
+    hanzi: 明天下午三点开会，你能来吗？
+    pinyin: Míngtiān xiàwǔ sān diǎn kāihuì, nǐ néng lái ma?
+    es: Mañana a las tres hay reunión, ¿puedes venir?
+    en: There's a meeting tomorrow at three, can you come?
+  intention:
+    es: 'No puedes: tienes médico y le pides la tarde libre.'
+    en: 'You can''t: you have a doctor''s appointment and you ask for the afternoon off.'
+  answers:
+  - hanzi: 不好意思，我要看医生。
+    pinyin: Bù hǎoyìsi, wǒ yào kàn yīshēng.
+    es: Lo siento, tengo médico.
+    en: Sorry, I have to see the doctor.
+  - hanzi: 明天下午我不能来，我要去医院。
+    pinyin: Míngtiān xiàwǔ wǒ bù néng lái, wǒ yào qù yīyuàn.
+    es: Mañana por la tarde no puedo, tengo que ir al hospital.
+    en: I can't tomorrow afternoon, I have to go to the hospital.
+  - hanzi: 真不好意思，我明天下午要去看医生，可以请假吗？
+    pinyin: Zhēn bù hǎoyìsi, wǒ míngtiān xiàwǔ yào qù kàn yīshēng, kěyǐ qǐngjià ma?
+    es: Lo siento mucho, mañana por la tarde tengo que ir al médico. ¿Me puedo coger la tarde?
+    en: I'm really sorry, I have to see the doctor tomorrow afternoon. Can I take the time off?
+  words:
+  - w.mingtian
+  - w.xiawu
+  - w.num.san
+  - w.dian.bit
+  - w.kaihui
+  - w.ni
+  - w.neng
+  - w.lai
+  - w.ma
+  - e.buhaoyisi
+  - w.wo
+  - w.yao
+  - e.kanyisheng
+  - w.bu
+  - w.qu
+  - w.yiyuan
+  - w.zhen
+  - w.keyi
+  - w.qingjia
+  outside: []
+- id: sit.trabajo.lunch-go-ahead
+  context:
+    es: 'A mediodía, un compañero se pone la chaqueta y te dice:'
+    en: 'At noon, a colleague puts on his jacket and says:'
+  speaker:
+    zh: 同事
+    es: compañero
+    en: colleague
+    voice: zh-CN-YunjianNeural
+  line:
+    hanzi: 走，一起去吃午饭吧！
+    pinyin: Zǒu, yìqǐ qù chī wǔfàn ba!
+    es: ¡Venga, vamos a comer juntos!
+    en: Come on, let's go for lunch together!
+  intention:
+    es: 'Quieres ir, pero antes tienes que acabar una cosa: que vayan yendo y llegas enseguida.'
+    en: 'You want to go, but you have to finish something first: they should go ahead and you will be there soon.'
+  answers:
+  - hanzi: 你们先去，我马上来。
+    pinyin: Nǐmen xiān qù, wǒ mǎshàng lái.
+    es: Id yendo, ahora voy.
+    en: You go ahead, I'll be right there.
+  - hanzi: 好啊，可是我还有一点事，你们先去吧。
+    pinyin: Hǎo a, kěshì wǒ hái yǒu yìdiǎn shì, nǐmen xiān qù ba.
+    es: Vale, pero aún tengo algo que hacer; id vosotros primero.
+    en: Sure, but I still have something to do; you go first.
+  - hanzi: 你们先走，我把这个弄完马上就到。
+    pinyin: Nǐmen xiān zǒu, wǒ bǎ zhège nòngwán mǎshàng jiù dào.
+    es: Id yendo; acabo esto y enseguida estoy.
+    en: Go ahead; I'll finish this and be right there.
+  words:
+  - w.zou
+  - w.yiqi
+  - w.qu
+  - w.chi
+  - w.wufan
+  - w.ba.particle
+  - w.nimen
+  - w.xian.first
+  - w.wo
+  - w.ma.horse
+  - w.shanglai
+  - w.hao
+  - w.a.particle
+  - w.keshi
+  - w.haiyou
+  - w.yidian
+  - w.shi.matter
+  - w.ba.context
+  - w.zhe
+  - w.ge
+  - w.nong
+  - w.wan.finish
+  - w.mashang
+  - w.jiu
+  - w.dao.reach
+  outside: []
+- id: sit.trabajo.boss-mood
+  context:
+    es: 'En el pasillo, una compañera te avisa en voz baja:'
+    en: 'In the corridor, a colleague warns you quietly:'
+  speaker:
+    zh: 同事
+    es: compañera
+    en: colleague
+    voice: zh-CN-XiaoxiaoNeural
+  line:
+    hanzi: 老板今天心情不好，你小心点儿。
+    pinyin: Lǎobǎn jīntiān xīnqíng bù hǎo, nǐ xiǎoxīn diǎnr.
+    es: El jefe está de mal humor hoy, ten cuidado.
+    en: The boss is in a bad mood today, be careful.
+  intention:
+    es: 'Le das las gracias: le hablarás mañana.'
+    en: 'You thank her: you will talk to him tomorrow.'
+  answers:
+  - hanzi: 谢谢，我明天再找他。
+    pinyin: Xièxie, wǒ míngtiān zài zhǎo tā.
+    es: Gracias, ya lo busco mañana.
+    en: Thanks, I'll see him tomorrow.
+  - hanzi: 谢谢你告诉我，那我明天再跟他说。
+    pinyin: Xièxie nǐ gàosu wǒ, nà wǒ míngtiān zài gēn tā shuō.
+    es: Gracias por avisarme; entonces se lo digo mañana.
+    en: Thanks for telling me; then I'll talk to him tomorrow.
+  - hanzi: 还好你告诉我，那我今天就不去找他了，明天再说吧。
+    pinyin: Hái hǎo nǐ gàosu wǒ, nà wǒ jīntiān jiù bú qù zhǎo tā le, míngtiān zài shuō ba.
+    es: Menos mal que me lo dices; hoy no voy a verlo, ya mañana.
+    en: Good thing you told me; I won't go and see him today, tomorrow then.
+  words:
+  - w.laoban
+  - w.jintian
+  - w.xinqing
+  - w.bu
+  - w.hao
+  - w.ni
+  - w.xiaoxin
+  - w.dian.bit
+  - c.er
+  - e.xiexie
+  - w.wo
+  - w.mingtian
+  - w.zai.again
+  - w.zhao
+  - w.ta.he
+  - w.gaosu
+  - w.na.that
+  - w.gen
+  - w.shuo
+  - e.haihao
+  - w.jiu
+  - w.qu
+  - w.le
+  - w.ba.particle
+  outside:
+  - 再说
+- id: sit.trabajo.it-fixed
+  context:
+    es: 'El técnico termina de arreglar tu ordenador y te dice:'
+    en: 'The technician finishes fixing your computer and says:'
+  speaker:
+    zh: 工程师
+    es: técnico
+    en: technician
+    voice: zh-CN-YunxiNeural
+  line:
+    hanzi: 好了，电脑修好了，你试一下。
+    pinyin: Hǎo le, diànnǎo xiūhǎo le, nǐ shì yíxià.
+    es: Listo, el ordenador ya está arreglado; pruébalo.
+    en: Done, the computer is fixed; give it a try.
+  intention:
+    es: 'Lo pruebas y funciona: le das las gracias y le dices que es un crack.'
+    en: 'You try it and it works: you thank him and tell him he is brilliant.'
+  answers:
+  - hanzi: 可以了，谢谢！
+    pinyin: Kěyǐ le, xièxie!
+    es: Ya va, ¡gracias!
+    en: It works, thanks!
+  - hanzi: 没问题了，谢谢你，你真厉害！
+    pinyin: Méi wèntí le, xièxie nǐ, nǐ zhēn lìhai!
+    es: Ya va bien, gracias, ¡eres un crack!
+    en: It's fine now, thank you, you're amazing!
+  - hanzi: 真的好了！太谢谢了，你也太厉害了吧！
+    pinyin: Zhēn de hǎo le! Tài xièxie le, nǐ yě tài lìhai le ba!
+    es: ¡Pues sí que va! Muchísimas gracias, ¡qué crack!
+    en: It really works! Thanks so much, you're incredible!
+  words:
+  - w.hao
+  - w.le
+  - w.diannao
+  - w.xiu
+  - w.ni
+  - w.shi.try
+  - w.yixia
+  - w.keyi
+  - e.xiexie
+  - e.meiwenti
+  - w.zhen
+  - w.lihai
+  - w.zhende
+  - w.tai
+  - w.ye
+  - w.ba.particle
+  outside: []

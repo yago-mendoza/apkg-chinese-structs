@@ -1,0 +1,193 @@
+# Situations: cosas. Something said to me and three ways to answer what I want to say. Format: docs/design.md, «Situaciones».
+situations:
+- id: sit.cosas.favourite-pen
+  context:
+    es: 'En una reunión, el compañero de al lado te pide:'
+    en: 'In a meeting, the colleague next to you asks:'
+  speaker:
+    zh: 同事
+    es: compañero
+    en: colleague
+    voice: zh-CN-YunjianNeural
+  line:
+    hanzi: 你的笔能借我用一下吗？
+    pinyin: Nǐ de bǐ néng jiè wǒ yòng yíxià ma?
+    es: ¿Me dejas tu boli un momento?
+    en: Can I borrow your pen for a second?
+  intention:
+    es: 'Sí, pero que te lo devuelva: es tu boli favorito.'
+    en: 'Yes, but he has to give it back: it''s your favourite pen.'
+  answers:
+  - hanzi: 行，用完给我。
+    pinyin: Xíng, yòngwán gěi wǒ.
+    es: Vale, devuélvemelo luego.
+    en: Sure, give it back after.
+  - hanzi: 可以，不过这是我最喜欢的笔，用完给我。
+    pinyin: Kěyǐ, búguò zhè shì wǒ zuì xǐhuan de bǐ, yòngwán gěi wǒ.
+    es: Claro, pero es mi boli favorito, devuélvemelo.
+    en: Sure, but it's my favourite pen, give it back after.
+  - hanzi: 拿吧，用完记得给我，这是我最喜欢的！
+    pinyin: Ná ba, yòngwán jìde gěi wǒ, zhè shì wǒ zuì xǐhuan de!
+    es: Cógelo, pero acuérdate de devolvérmelo, ¡que es mi favorito!
+    en: Take it, just remember to give it back, it's my favourite!
+  words:
+  - w.ni
+  - w.de
+  - w.bi.pen
+  - w.neng
+  - w.jie.lend
+  - w.wo
+  - w.yong
+  - w.yixia
+  - w.ma
+  - w.xing.ok
+  - w.wan.finish
+  - w.gei.to
+  - w.keyi
+  - w.buguo
+  - w.zhe
+  - w.shi
+  - w.zui
+  - w.xihuan
+  - w.na.take
+  - w.ba.particle
+  - w.jide
+  outside: []
+- id: sit.cosas.lost-keys
+  context:
+    es: 'Llamas al timbre de la casera para que te abra, y te dice:'
+    en: 'You ring your landlady''s bell to be let in, and she says:'
+  speaker:
+    zh: 阿姨
+    es: casera
+    en: landlady
+    voice: zh-CN-XiaochenNeural
+  line:
+    hanzi: 你的钥匙呢？又丢了？
+    pinyin: Nǐ de yàoshi ne? Yòu diū le?
+    es: ¿Y tus llaves? ¿Las has vuelto a perder?
+    en: Where are your keys? Lost them again?
+  intention:
+    es: 'No las has perdido: te las has dejado en la oficina.'
+    en: 'You haven''t lost them: you left them at the office.'
+  answers:
+  - hanzi: 没丢，在公司。
+    pinyin: Méi diū, zài gōngsī.
+    es: No, están en la oficina.
+    en: No, they're at the office.
+  - hanzi: 没丢，我忘在公司了。
+    pinyin: Méi diū, wǒ wàng zài gōngsī le.
+    es: No las he perdido, me las he dejado en la oficina.
+    en: I didn't lose them, I left them at the office.
+  - hanzi: 不是丢了，是放在公司了。
+    pinyin: Bú shì diū le, shì fàng zài gōngsī le.
+    es: Perdido no, me las he dejado en la oficina.
+    en: Not lost, I left them at the office.
+  words:
+  - w.ni
+  - w.de
+  - w.yaoshi
+  - w.ne
+  - w.you.again
+  - w.diu
+  - w.le
+  - w.mei
+  - w.zai.at
+  - w.gongsi
+  - w.wo
+  - w.wang.forget
+  - w.bu
+  - w.shi
+  - w.fang.put
+  outside: []
+- id: sit.cosas.dropped-headphones
+  context:
+    es: 'Bajando del metro, una chica te avisa:'
+    en: 'Getting off the metro, a young woman calls out:'
+  speaker:
+    zh: 女生
+    es: chica
+    en: young woman
+    voice: zh-CN-XiaoyiNeural
+  line:
+    hanzi: 你的耳机掉了！
+    pinyin: Nǐ de ěrjī diào le!
+    es: ¡Se te han caído los auriculares!
+    en: You dropped your headphones!
+  intention:
+    es: 'Le das las gracias: no te habías dado cuenta.'
+    en: 'You thank her: you hadn''t noticed.'
+  answers:
+  - hanzi: 啊，谢谢！
+    pinyin: A, xièxie!
+    es: ¡Ah, gracias!
+    en: Oh, thanks!
+  - hanzi: 谢谢你，我没看到。
+    pinyin: Xièxie nǐ, wǒ méi kàndào.
+    es: Gracias, no lo había visto.
+    en: Thank you, I didn't see.
+  - hanzi: 哎呀，谢谢！我都没发现。
+    pinyin: Āiyā, xièxie! Wǒ dōu méi fāxiàn.
+    es: ¡Uy, gracias! Ni me había dado cuenta.
+    en: Oh, thanks! I didn't even notice.
+  words:
+  - w.ni
+  - w.de
+  - w.erji
+  - w.diao
+  - w.le
+  - w.a.particle
+  - e.xiexie
+  - w.wo
+  - w.mei
+  - w.kandao
+  - e.aiya
+  - w.dou
+  - w.faxian
+  outside: []
+- id: sit.cosas.fridge-milk
+  context:
+    es: 'En la cocina, tu compañero de piso abre la nevera y te pregunta:'
+    en: 'In the kitchen, your flatmate opens the fridge and asks:'
+  speaker:
+    zh: 室友
+    es: compañero de piso
+    en: flatmate
+    voice: zh-CN-YunxiNeural
+  line:
+    hanzi: 冰箱里的牛奶是你的吗？
+    pinyin: Bīngxiāng li de niúnǎi shì nǐ de ma?
+    es: ¿La leche de la nevera es tuya?
+    en: Is the milk in the fridge yours?
+  intention:
+    es: Sí, pero que se la beba tranquilo, no pasa nada.
+    en: Yes, but he can drink it, no problem.
+  answers:
+  - hanzi: 是，你喝吧。
+    pinyin: Shì, nǐ hē ba.
+    es: Sí, bébetela.
+    en: Yes, go ahead and drink it.
+  - hanzi: 是我的，你想喝就喝吧。
+    pinyin: Shì wǒ de, nǐ xiǎng hē jiù hē ba.
+    es: Es mía, si quieres, bébetela.
+    en: It's mine, drink it if you want.
+  - hanzi: 是我的，没关系，你随便喝！
+    pinyin: Shì wǒ de, méi guānxi, nǐ suíbiàn hē!
+    es: Es mía, no pasa nada, ¡bebe lo que quieras!
+    en: It's mine, no worries, help yourself!
+  words:
+  - w.bingxiang
+  - w.li.inside
+  - w.de
+  - w.niunai
+  - w.shi
+  - w.ni
+  - w.ma
+  - w.he.drink
+  - w.ba.particle
+  - w.wo
+  - w.xiang
+  - w.jiu
+  - e.meiguanxi
+  - w.suibian
+  outside: []

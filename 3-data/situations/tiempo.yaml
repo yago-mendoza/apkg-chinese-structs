@@ -1,0 +1,248 @@
+# Situations: tiempo. Something said to me and three ways to answer what I want to say. Format: docs/design.md, «Situaciones».
+situations:
+- id: sit.tiempo.running-late
+  context:
+    es: 'Vas con retraso. Tu amigo te llama y te dice:'
+    en: 'You are running late. Your friend calls and says:'
+  speaker:
+    zh: 朋友
+    es: amigo
+    en: friend
+    voice: zh-CN-YunxiNeural
+  line:
+    hanzi: 你在哪里？我们都到了。
+    pinyin: Nǐ zài nǎlǐ? Wǒmen dōu dào le.
+    es: ¿Dónde estás? Ya hemos llegado todos.
+    en: Where are you? We're all here already.
+  intention:
+    es: Estás en el metro y llegas en cinco minutos.
+    en: You are on the metro and you'll be there in five minutes.
+  answers:
+  - hanzi: 我五分钟到。
+    pinyin: Wǒ wǔ fēnzhōng dào.
+    es: Llego en cinco minutos.
+    en: I'll be there in five minutes.
+  - hanzi: 我在地铁上，五分钟就到。
+    pinyin: Wǒ zài dìtiě shang, wǔ fēnzhōng jiù dào.
+    es: Estoy en el metro, llego en cinco minutos.
+    en: I'm on the metro, I'll be there in five minutes.
+  - hanzi: 快到了，在地铁上呢，再等我五分钟！
+    pinyin: Kuài dào le, zài dìtiě shang ne, zài děng wǒ wǔ fēnzhōng!
+    es: Ya casi estoy, voy en el metro, espérame cinco minutos más.
+    en: Almost there, I'm on the metro, give me five more minutes!
+  words:
+  - w.ni
+  - w.zai.at
+  - w.nali
+  - w.women
+  - w.dou
+  - w.dao.reach
+  - w.le
+  - w.wo
+  - w.num.wu
+  - w.fenzhong
+  - w.ditie
+  - w.shang.on
+  - w.jiu
+  - w.kuai.fast
+  - w.ne
+  - w.zai.again
+  - w.deng
+  outside: []
+- id: sit.tiempo.doctor-appointment
+  context:
+    es: 'En la consulta, la doctora te dice:'
+    en: 'At the clinic, the doctor tells you:'
+  speaker:
+    zh: 医生
+    es: doctora
+    en: doctor
+    voice: zh-CN-XiaochenNeural
+  line:
+    hanzi: 明天上午九点再来，可以吗？
+    pinyin: Míngtiān shàngwǔ jiǔ diǎn zài lái, kěyǐ ma?
+    es: Vuelve mañana a las nueve de la mañana, ¿puedes?
+    en: Come back tomorrow at nine in the morning, is that OK?
+  intention:
+    es: A las nueve tienes una reunión; preguntas si puede ser a las diez.
+    en: You have a meeting at nine; you ask if ten would work.
+  answers:
+  - hanzi: 十点可以吗？
+    pinyin: Shí diǎn kěyǐ ma?
+    es: ¿Puede ser a las diez?
+    en: Could it be at ten?
+  - hanzi: 九点我要开会，十点行吗？
+    pinyin: Jiǔ diǎn wǒ yào kāihuì, shí diǎn xíng ma?
+    es: A las nueve tengo reunión, ¿vale a las diez?
+    en: I have a meeting at nine, is ten OK?
+  - hanzi: 九点我有个会，十点可以吗？
+    pinyin: Jiǔ diǎn wǒ yǒu ge huì, shí diǎn kěyǐ ma?
+    es: A las nueve tengo una reunión, ¿podría ser a las diez?
+    en: I've got a meeting at nine, could we do ten?
+  words:
+  - w.mingtian
+  - w.shangwu
+  - w.num.jiu
+  - w.dian.bit
+  - w.zai.again
+  - w.lai
+  - w.keyi
+  - w.ma
+  - w.num.shi
+  - w.wo
+  - w.yao
+  - w.kaihui
+  - w.xing.ok
+  - w.you.have
+  - w.ge
+  - w.hui.can
+  outside: []
+- id: sit.tiempo.midnight-singing
+  context:
+    es: 'En el ascensor, tu vecina mayor te dice con cara seria:'
+    en: 'In the lift, your elderly neighbour says with a straight face:'
+  speaker:
+    zh: 阿姨
+    es: vecina
+    en: neighbour
+    voice: zh-CN-XiaoqiuNeural
+  line:
+    hanzi: 昨天晚上十二点，你还在唱歌吧？
+    pinyin: Zuótiān wǎnshang shí'èr diǎn, nǐ hái zài chànggē ba?
+    es: Anoche a las doce aún estabas cantando, ¿no?
+    en: You were still singing at midnight last night, weren't you?
+  intention:
+    es: 'No eras tú: tú te fuiste a dormir a las diez.'
+    en: 'It wasn''t you: you went to bed at ten.'
+  answers:
+  - hanzi: 不是我，我睡了。
+    pinyin: Bú shì wǒ, wǒ shuì le.
+    es: No era yo, estaba dormido.
+    en: Not me, I was asleep.
+  - hanzi: 不是我，我十点就睡觉了。
+    pinyin: Bú shì wǒ, wǒ shí diǎn jiù shuìjiào le.
+    es: No era yo, me fui a dormir a las diez.
+    en: It wasn't me, I went to bed at ten.
+  - hanzi: 不是我啊，我昨天十点就睡了！
+    pinyin: Bú shì wǒ a, wǒ zuótiān shí diǎn jiù shuì le!
+    es: ¡Que no era yo! Ayer a las diez ya estaba dormido.
+    en: Wasn't me! I was asleep by ten last night!
+  words:
+  - w.zuotian
+  - w.wanshang
+  - w.num.shi
+  - w.num.er
+  - w.dian.bit
+  - w.ni
+  - w.hai.still
+  - w.zai.at
+  - w.changge
+  - w.ba.particle
+  - w.bu
+  - w.shi
+  - w.wo
+  - w.shui.sleep
+  - w.le
+  - w.jiu
+  - w.shuijiao
+  - w.a.particle
+  outside: []
+- id: sit.tiempo.birthday-date
+  context:
+    es: 'En casa de unos amigos, su hijo pequeño te pregunta:'
+    en: 'At some friends'' house, their little son asks you:'
+  speaker:
+    zh: 小朋友
+    es: niño
+    en: child
+    voice: zh-CN-YunxiaNeural
+  line:
+    hanzi: 叔叔，你的生日是几月几号？
+    pinyin: Shūshu, nǐ de shēngrì shì jǐ yuè jǐ hào?
+    es: Oye, ¿qué día es tu cumpleaños?
+    en: Hey, when is your birthday?
+  intention:
+    es: Es el cinco de marzo, la semana que viene.
+    en: It's the fifth of March, next week.
+  answers:
+  - hanzi: 三月五号。
+    pinyin: Sān yuè wǔ hào.
+    es: El cinco de marzo.
+    en: March the fifth.
+  - hanzi: 我的生日是三月五号，下个星期。
+    pinyin: Wǒ de shēngrì shì sān yuè wǔ hào, xià ge xīngqī.
+    es: Mi cumpleaños es el cinco de marzo, la semana que viene.
+    en: My birthday is March the fifth, next week.
+  - hanzi: 三月五号，就是下个星期！
+    pinyin: Sān yuè wǔ hào, jiùshì xià ge xīngqī!
+    es: El cinco de marzo, ¡la semana que viene!
+    en: March the fifth, that's next week!
+  words:
+  - w.shushu
+  - w.ni
+  - w.de
+  - w.shengri
+  - w.shi
+  - w.ji
+  - w.yue.month
+  - w.hao.date
+  - w.num.san
+  - w.num.wu
+  - w.wo
+  - w.xia.down
+  - w.ge
+  - w.xingqi
+  - w.jiushi
+  outside: []
+- id: sit.tiempo.traffic-flight
+  context:
+    es: 'En el taxi hacia el aeropuerto, el taxista te dice:'
+    en: 'In the taxi to the airport, the driver tells you:'
+  speaker:
+    zh: 司机
+    es: taxista
+    en: taxi driver
+    voice: zh-CN-YunzeNeural
+  line:
+    hanzi: 路上堵车，可能要一个小时。
+    pinyin: Lùshang dǔchē, kěnéng yào yí ge xiǎoshí.
+    es: Hay atasco, puede que tardemos una hora.
+    en: There's traffic, it might take an hour.
+  intention:
+    es: Tu avión sale a las tres; le pides que vaya más rápido.
+    en: Your plane leaves at three; you ask him to go faster.
+  answers:
+  - hanzi: 好，请快一点。
+    pinyin: Hǎo, qǐng kuài yìdiǎn.
+    es: Vale, más rápido, por favor.
+    en: OK, faster please.
+  - hanzi: 我的飞机三点走，请开快一点。
+    pinyin: Wǒ de fēijī sān diǎn zǒu, qǐng kāi kuài yìdiǎn.
+    es: Mi avión sale a las tres, vaya un poco más rápido, por favor.
+    en: My plane leaves at three, please drive a bit faster.
+  - hanzi: 我三点的飞机，麻烦您开快一点！
+    pinyin: Wǒ sān diǎn de fēijī, máfan nín kāi kuài yìdiǎn!
+    es: Tengo el avión a las tres, ¿le importa ir un poco más rápido?
+    en: I've got a three o'clock flight, would you mind going a bit faster?
+  words:
+  - w.lushang
+  - w.duche
+  - w.keneng
+  - w.yao
+  - w.num.yi
+  - w.ge
+  - w.xiaoshi
+  - w.hao
+  - w.qing
+  - w.kuai.fast
+  - w.yidian
+  - w.wo
+  - w.de
+  - w.feiji
+  - w.num.san
+  - w.dian.bit
+  - w.zou
+  - w.kai
+  - w.mafan
+  - w.nin
+  outside: []

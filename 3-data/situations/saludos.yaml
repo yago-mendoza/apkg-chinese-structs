@@ -1,0 +1,232 @@
+# Situations: saludos. Something said to me and three ways to answer what I want to say. Format: docs/design.md, «Situaciones».
+situations:
+- id: sit.saludos.long-time
+  context:
+    es: 'En el súper, te encuentras a un antiguo compañero de clase. Te dice:'
+    en: 'At the supermarket you run into an old classmate. He says:'
+  speaker:
+    zh: 同学
+    es: compañero
+    en: classmate
+    voice: zh-CN-YunxiNeural
+  line:
+    hanzi: 好久不见！你最近怎么样？
+    pinyin: Hǎojiǔ bú jiàn! Nǐ zuìjìn zěnmeyàng?
+    es: ¡Cuánto tiempo! ¿Qué tal estás últimamente?
+    en: Long time no see! How have you been lately?
+  intention:
+    es: Estás bien, pero muy liado con el trabajo.
+    en: You are fine, but very busy with work.
+  answers:
+  - hanzi: 还好，工作很忙。
+    pinyin: Hái hǎo, gōngzuò hěn máng.
+    es: Bien, el trabajo me tiene muy liado.
+    en: Fine, work keeps me busy.
+  - hanzi: 我很好，就是工作很忙。
+    pinyin: Wǒ hěn hǎo, jiùshì gōngzuò hěn máng.
+    es: Estoy bien, solo que tengo mucho trabajo.
+    en: I'm good, just very busy with work.
+  - hanzi: 还不错，不过最近工作特别忙。
+    pinyin: Hái búcuò, búguò zuìjìn gōngzuò tèbié máng.
+    es: No me va mal, pero últimamente voy a tope de trabajo.
+    en: Not bad, but work has been really busy lately.
+  words:
+  - e.haojiubujian
+  - w.ni
+  - e.zuijinzenmeyang
+  - e.haihao
+  - w.gongzuo
+  - w.hen
+  - w.mang
+  - w.wo
+  - w.hao
+  - w.jiushi
+  - e.haibucuo
+  - w.buguo
+  - w.zuijin
+  - w.tebie
+  outside: []
+- id: sit.saludos.have-you-eaten
+  context:
+    es: 'Es la una y bajas la escalera. La señora del tercero te saluda:'
+    en: 'It''s one o''clock and you''re going down the stairs. The lady from the third floor greets you:'
+  speaker:
+    zh: 阿姨
+    es: vecina
+    en: neighbour
+    voice: zh-CN-XiaoqiuNeural
+  line:
+    hanzi: 吃饭了吗？
+    pinyin: Chīfàn le ma?
+    es: ¿Has comido ya?
+    en: Have you eaten yet?
+  intention:
+    es: 'Todavía no: vas ahora al súper a comprar algo de comer.'
+    en: 'Not yet: you''re going to the supermarket now to buy something to eat.'
+  answers:
+  - hanzi: 还没，我去超市。
+    pinyin: Hái méi, wǒ qù chāoshì.
+    es: Todavía no, voy al súper.
+    en: Not yet, I'm going to the supermarket.
+  - hanzi: 还没吃，我现在去超市买东西。
+    pinyin: Hái méi chī, wǒ xiànzài qù chāoshì mǎi dōngxi.
+    es: Aún no, voy ahora al súper a comprar.
+    en: Not yet, I'm off to the supermarket now to buy something.
+  - hanzi: 还没呢，我马上去超市买点儿吃的。
+    pinyin: Hái méi ne, wǒ mǎshàng qù chāoshì mǎi diǎnr chī de.
+    es: Aún no, ahora mismo voy al súper a por algo de comer.
+    en: Not yet, I'm heading to the supermarket right now to get something to eat.
+  words:
+  - e.chifanlema
+  - w.hai.still
+  - w.mei
+  - w.wo
+  - w.qu
+  - w.chaoshi
+  - w.chi
+  - w.xianzai
+  - w.mai
+  - w.dongxi
+  - w.ne
+  - w.mashang
+  - w.dian.bit
+  - c.er
+  - w.de
+  outside: []
+- id: sit.saludos.birthday-gift
+  context:
+    es: 'En tu cumpleaños, una amiga llega con un paquete y te dice:'
+    en: 'At your birthday, a friend arrives with a parcel and says:'
+  speaker:
+    zh: 朋友
+    es: amiga
+    en: friend
+    voice: zh-CN-XiaoxiaoNeural
+  line:
+    hanzi: 生日快乐！这是给你的礼物。
+    pinyin: Shēngrì kuàilè! Zhè shì gěi nǐ de lǐwù.
+    es: ¡Feliz cumpleaños! Esto es para ti.
+    en: Happy birthday! This is for you.
+  intention:
+    es: Le das las gracias y le dices que no hacía falta.
+    en: You thank her and say she didn't have to.
+  answers:
+  - hanzi: 谢谢！太客气了。
+    pinyin: Xièxie! Tài kèqi le.
+    es: ¡Gracias! No hacía falta.
+    en: Thanks! You shouldn't have.
+  - hanzi: 谢谢你！不用买礼物的。
+    pinyin: Xièxie nǐ! Búyòng mǎi lǐwù de.
+    es: ¡Gracias! No tenías que comprarme nada.
+    en: Thank you! You didn't need to buy me a present.
+  - hanzi: 哎呀，你太客气了，谢谢谢谢！
+    pinyin: Āiyā, nǐ tài kèqi le, xièxie xièxie!
+    es: ¡Ay, no tenías por qué! ¡Muchísimas gracias!
+    en: Oh, you really shouldn't have! Thank you so much!
+  words:
+  - e.shengrikuaile
+  - w.zhe
+  - w.shi
+  - w.gei.to
+  - w.ni
+  - w.de
+  - w.liwu
+  - e.xiexie
+  - w.tai
+  - w.keqi
+  - w.le
+  - w.buyong
+  - w.mai
+  - e.aiya
+  outside: []
+- id: sit.saludos.early-lift
+  context:
+    es: 'A las siete de la mañana, en el ascensor, tu vecino te dice:'
+    en: 'At seven in the morning, in the lift, your neighbour says:'
+  speaker:
+    zh: 叔叔
+    es: vecino
+    en: neighbour
+    voice: zh-CN-YunjianNeural
+  line:
+    hanzi: 早！这么早去上班啊？
+    pinyin: Zǎo! Zhème zǎo qù shàngbān a?
+    es: ¡Buenas! ¿Tan pronto al trabajo?
+    en: Morning! Off to work this early?
+  intention:
+    es: 'No: vas al aeropuerto, hoy vuelas a Shanghái.'
+    en: 'No: you''re going to the airport, you fly to Shanghai today.'
+  answers:
+  - hanzi: 不是，我去机场。
+    pinyin: Bú shì, wǒ qù jīchǎng.
+    es: No, voy al aeropuerto.
+    en: No, I'm going to the airport.
+  - hanzi: 不是，我去机场，今天去上海。
+    pinyin: Bú shì, wǒ qù jīchǎng, jīntiān qù Shànghǎi.
+    es: No, voy al aeropuerto, hoy me voy a Shanghái.
+    en: No, I'm going to the airport, I'm off to Shanghai today.
+  - hanzi: 不是啊，我要去机场，今天飞上海。
+    pinyin: Bú shì a, wǒ yào qù jīchǎng, jīntiān fēi Shànghǎi.
+    es: Qué va, voy al aeropuerto, hoy vuelo a Shanghái.
+    en: No, I'm heading to the airport, I'm flying to Shanghai today.
+  words:
+  - w.zao
+  - w.zheme
+  - w.qu
+  - w.shangban
+  - w.a.particle
+  - w.bu
+  - w.shi
+  - w.wo
+  - w.jichang
+  - w.jintian
+  - w.shanghai
+  - w.yao
+  - w.fei
+  outside: []
+- id: sit.saludos.friday-leaving
+  context:
+    es: 'El viernes por la tarde, una compañera se va de la oficina y te dice:'
+    en: 'On Friday afternoon, a colleague is leaving the office and says:'
+  speaker:
+    zh: 同事
+    es: compañera
+    en: colleague
+    voice: zh-CN-XiaoyiNeural
+  line:
+    hanzi: 我走了，周末愉快！
+    pinyin: Wǒ zǒu le, zhōumò yúkuài!
+    es: Me voy, ¡buen fin de semana!
+    en: I'm off, have a good weekend!
+  intention:
+    es: Le deseas lo mismo y le dices hasta el lunes.
+    en: You wish her the same and say see you on Monday.
+  answers:
+  - hanzi: 你也是，星期一见！
+    pinyin: Nǐ yě shì, xīngqīyī jiàn!
+    es: ¡Igualmente, hasta el lunes!
+    en: You too, see you Monday!
+  - hanzi: 谢谢，你也周末愉快！星期一见。
+    pinyin: Xièxie, nǐ yě zhōumò yúkuài! Xīngqīyī jiàn.
+    es: Gracias, ¡buen fin de semana a ti también! Hasta el lunes.
+    en: Thanks, have a good weekend too! See you Monday.
+  - hanzi: 你也是啊，拜拜，我们星期一见！
+    pinyin: Nǐ yě shì a, báibái, wǒmen xīngqīyī jiàn!
+    es: ¡Igualmente! Chao, nos vemos el lunes.
+    en: You too! Bye, see you on Monday!
+  words:
+  - w.wo
+  - w.zou
+  - w.le
+  - e.zhoumoyukuai
+  - w.ni
+  - w.ye
+  - w.shi
+  - w.xingqi
+  - w.num.yi
+  - w.jian
+  - e.xiexie
+  - w.a.particle
+  - w.baibai
+  - w.women
+  outside: []

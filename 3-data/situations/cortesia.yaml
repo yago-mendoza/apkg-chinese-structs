@@ -1,0 +1,339 @@
+# Situations: cortesia. Something said to me and three ways to answer what I want to say. Format: docs/design.md, «Situaciones».
+situations:
+- id: sit.cortesia.photo-wall
+  context:
+    es: 'En la Gran Muralla, un turista con su familia se te acerca y te pide:'
+    en: 'On the Great Wall, a tourist with his family comes up and asks you:'
+  speaker:
+    zh: 先生
+    es: turista
+    en: tourist
+    voice: zh-CN-YunjianNeural
+  line:
+    hanzi: 不好意思，能帮我们拍照吗？
+    pinyin: Bù hǎoyìsi, néng bāng wǒmen pāizhào ma?
+    es: Perdona, ¿nos puedes hacer una foto?
+    en: Excuse me, could you take a photo of us?
+  intention:
+    es: Claro, que te dé el móvil.
+    en: Sure, he should hand you his phone.
+  answers:
+  - hanzi: 好的，给我吧。
+    pinyin: Hǎo de, gěi wǒ ba.
+    es: Vale, dámelo.
+    en: Sure, give it to me.
+  - hanzi: 没问题，手机给我吧。
+    pinyin: Méi wèntí, shǒujī gěi wǒ ba.
+    es: Sin problema, dame el móvil.
+    en: No problem, give me the phone.
+  - hanzi: 当然可以，来，手机给我。
+    pinyin: Dāngrán kěyǐ, lái, shǒujī gěi wǒ.
+    es: Claro, venga, pásame el móvil.
+    en: Sure, here, pass me the phone.
+  words:
+  - e.buhaoyisi
+  - w.neng
+  - w.bang
+  - w.women
+  - w.paizhao
+  - w.ma
+  - e.haode
+  - w.gei.to
+  - w.wo
+  - w.ba.particle
+  - e.meiwenti
+  - w.shouji
+  - w.dangran
+  - w.keyi
+  - w.lai
+  outside: []
+- id: sit.cortesia.stepped-foot
+  context:
+    es: 'En el metro lleno, una chica te pisa al frenar y te dice:'
+    en: 'On a crowded metro, a young woman steps on your foot when it brakes and says:'
+  speaker:
+    zh: 女生
+    es: chica
+    en: young woman
+    voice: zh-CN-XiaoyiNeural
+  line:
+    hanzi: 哎呀，对不起！我没看见。
+    pinyin: Āiyā, duìbuqǐ! Wǒ méi kànjiàn.
+    es: ¡Ay, perdón! No te había visto.
+    en: Oh, sorry! I didn't see you.
+  intention:
+    es: No pasa nada, no te ha dolido.
+    en: It's fine, it didn't hurt.
+  answers:
+  - hanzi: 没关系，不疼。
+    pinyin: Méi guānxi, bù téng.
+    es: No pasa nada, no duele.
+    en: It's fine, it doesn't hurt.
+  - hanzi: 没关系，我不疼，你放心。
+    pinyin: Méi guānxi, wǒ bù téng, nǐ fàngxīn.
+    es: No pasa nada, no me ha dolido, tranquila.
+    en: It's fine, it didn't hurt, don't worry.
+  - hanzi: 没事没事，一点都不疼。
+    pinyin: Méishì méishì, yìdiǎn dōu bù téng.
+    es: Nada, nada, no me ha dolido nada.
+    en: No worries, it didn't hurt at all.
+  words:
+  - e.aiya
+  - w.duibuqi
+  - w.wo
+  - w.mei
+  - w.kanjian
+  - e.meiguanxi
+  - w.bu
+  - w.teng
+  - w.ni
+  - w.fangxin
+  - w.shi.matter
+  - w.yidian
+  - w.dou
+  outside: []
+- id: sit.cortesia.bus-seat
+  context:
+    es: 'En el autobús, le has dejado tu asiento a un señor mayor. Te dice:'
+    en: 'On the bus, you''ve given your seat to an elderly man. He says:'
+  speaker:
+    zh: 老人
+    es: señor mayor
+    en: elderly man
+    voice: zh-CN-YunzeNeural
+  line:
+    hanzi: 谢谢你啊，年轻人！
+    pinyin: Xièxie nǐ a, niánqīngrén!
+    es: ¡Gracias, joven!
+    en: Thank you, young man!
+  intention:
+    es: De nada; además, tú te bajas en la próxima parada.
+    en: You're welcome; anyway, you get off at the next stop.
+  answers:
+  - hanzi: 不客气，我下一站下车。
+    pinyin: Bú kèqi, wǒ xià yí zhàn xià chē.
+    es: De nada, me bajo en la próxima.
+    en: You're welcome, I get off at the next stop.
+  - hanzi: 不用谢，我下一站就下车了。
+    pinyin: Bú yòng xiè, wǒ xià yí zhàn jiù xià chē le.
+    es: No hay de qué, me bajo ya en la siguiente.
+    en: No need to thank me, I'm getting off at the next stop.
+  - hanzi: 没什么，下一站我就下车了。
+    pinyin: Méi shénme, xià yí zhàn wǒ jiù xià chē le.
+    es: No es nada, si me bajo en la siguiente.
+    en: It's nothing, I'm about to get off at the next stop anyway.
+  words:
+  - e.xiexie
+  - w.ni
+  - w.a.particle
+  - w.nianqingren
+  - e.bukeqi
+  - w.wo
+  - w.xia.down
+  - w.num.yi
+  - w.zhan
+  - w.xiache
+  - e.buyongxie
+  - w.jiu
+  - w.le
+  - e.meishenme
+  outside: []
+- id: sit.cortesia.spilled-water
+  context:
+    es: 'En un restaurante, el camarero tira un vaso de agua sobre tu mesa y te dice:'
+    en: 'In a restaurant, the waiter knocks a glass of water over on your table and says:'
+  speaker:
+    zh: 服务员
+    es: camarero
+    en: waiter
+    voice: zh-CN-YunxiNeural
+  line:
+    hanzi: 对不起对不起！我马上给您换。
+    pinyin: Duìbuqǐ duìbuqǐ! Wǒ mǎshàng gěi nín huàn.
+    es: ¡Perdón, perdón! Ahora mismo se lo cambio.
+    en: Sorry, sorry! I'll change it for you right away.
+  intention:
+    es: No pasa nada, no hace falta cambiar nada; solo que traiga un poco de papel.
+    en: It's fine, no need to change anything; just bring some paper.
+  answers:
+  - hanzi: 没关系，给我点儿纸吧。
+    pinyin: Méi guānxi, gěi wǒ diǎnr zhǐ ba.
+    es: No pasa nada, dame un poco de papel.
+    en: It's fine, just give me some paper.
+  - hanzi: 没关系，不用换，拿点儿纸来就行。
+    pinyin: Méi guānxi, búyòng huàn, ná diǎnr zhǐ lái jiù xíng.
+    es: No pasa nada, no hace falta cambiarlo, con traer papel basta.
+    en: It's fine, no need to change it, just bring some paper.
+  - hanzi: 没事，不用换了，给我拿点儿纸就好。
+    pinyin: Méishì, búyòng huàn le, gěi wǒ ná diǎnr zhǐ jiù hǎo.
+    es: Nada, déjalo así, tráeme un poco de papel y ya está.
+    en: No worries, leave it, just get me some paper.
+  words:
+  - w.duibuqi
+  - w.wo
+  - w.mashang
+  - w.gei.to
+  - w.nin
+  - w.huan
+  - e.meiguanxi
+  - w.dian.bit
+  - c.er
+  - w.zhi.paper
+  - w.ba.particle
+  - w.buyong
+  - w.na.take
+  - w.lai
+  - w.jiu
+  - w.xing.ok
+  - w.mei
+  - w.shi.matter
+  - w.le
+  - w.hao
+  outside: []
+- id: sit.cortesia.moving-boxes
+  context:
+    es: 'El día de la mudanza, tu casera, ya mayor, coge una de tus cajas y te dice:'
+    en: 'On moving day, your elderly landlady picks up one of your boxes and says:'
+  speaker:
+    zh: 阿姨
+    es: casera
+    en: landlady
+    voice: zh-CN-XiaoqiuNeural
+  line:
+    hanzi: 来，我帮你拿这个。
+    pinyin: Lái, wǒ bāng nǐ ná zhège.
+    es: Trae, que te llevo esta.
+    en: Here, let me carry this one for you.
+  intention:
+    es: 'Se lo agradeces, pero pesa mucho: la llevas tú.'
+    en: 'You thank her, but it''s very heavy: you''ll carry it yourself.'
+  answers:
+  - hanzi: 谢谢，太重了，我来。
+    pinyin: Xièxie, tài zhòng le, wǒ lái.
+    es: Gracias, pesa mucho, ya la llevo yo.
+    en: Thanks, it's too heavy, I'll do it.
+  - hanzi: 谢谢阿姨，这个太重了，我自己拿吧。
+    pinyin: Xièxie āyí, zhège tài zhòng le, wǒ zìjǐ ná ba.
+    es: Gracias, señora, esta pesa demasiado, la llevo yo.
+    en: Thank you, but this one's too heavy, I'll carry it myself.
+  - hanzi: 不用不用，阿姨，这个挺重的，我自己来就行。
+    pinyin: Búyòng búyòng, āyí, zhège tǐng zhòng de, wǒ zìjǐ lái jiù xíng.
+    es: No, no, señora, esta pesa bastante, ya me apaño yo.
+    en: No, no, this one's pretty heavy, I'll manage on my own.
+  words:
+  - w.lai
+  - w.wo
+  - w.bang
+  - w.ni
+  - w.na.take
+  - w.zhe
+  - w.ge
+  - e.xiexie
+  - w.tai
+  - w.zhong.heavy
+  - w.le
+  - w.ayi
+  - w.ziji
+  - w.ba.particle
+  - w.buyong
+  - w.ting.quite
+  - w.de
+  - w.jiu
+  - w.xing.ok
+  outside: []
+- id: sit.cortesia.coffee-debt
+  context:
+    es: 'En la oficina, una compañera a la que has ayudado con un informe te dice:'
+    en: 'At the office, a colleague you helped with a report says:'
+  speaker:
+    zh: 同事
+    es: compañera
+    en: colleague
+    voice: zh-CN-XiaochenNeural
+  line:
+    hanzi: 今天真的太谢谢你了！
+    pinyin: Jīntiān zhēnde tài xièxie nǐ le!
+    es: ¡De verdad, muchísimas gracias por lo de hoy!
+    en: Thank you so much for today, really!
+  intention:
+    es: De nada; la próxima vez que te invite ella a un café.
+    en: You're welcome; next time she can buy you a coffee.
+  answers:
+  - hanzi: 不客气！请我喝咖啡吧。
+    pinyin: Bú kèqi! Qǐng wǒ hē kāfēi ba.
+    es: ¡De nada! Invítame a un café.
+    en: You're welcome! Buy me a coffee.
+  - hanzi: 不用谢，下次你请我喝咖啡吧。
+    pinyin: Bú yòng xiè, xiàcì nǐ qǐng wǒ hē kāfēi ba.
+    es: No hay de qué, la próxima vez me invitas a un café.
+    en: No need to thank me, next time you buy me a coffee.
+  - hanzi: 没什么！下次请我喝杯咖啡就行。
+    pinyin: Méi shénme! Xiàcì qǐng wǒ hē bēi kāfēi jiù xíng.
+    es: ¡No es nada! Con que me invites a un café la próxima vez, me vale.
+    en: It's nothing! Just buy me a coffee next time.
+  words:
+  - w.jintian
+  - w.zhende
+  - w.tai
+  - e.xiexie
+  - w.ni
+  - w.le
+  - e.bukeqi
+  - w.qing
+  - w.wo
+  - w.he.drink
+  - w.kafei
+  - w.ba.particle
+  - e.buyongxie
+  - w.xiaci
+  - e.meishenme
+  - w.bei.cl
+  - w.jiu
+  - w.xing.ok
+  outside: []
+- id: sit.cortesia.ball-kid
+  context:
+    es: 'En el parque, a un niño se le escapa el balón, te da en la pierna y te dice:'
+    en: 'In the park, a boy''s ball gets away from him, hits you on the leg, and he says:'
+  speaker:
+    zh: 小朋友
+    es: niño
+    en: boy
+    voice: zh-CN-YunxiaNeural
+  line:
+    hanzi: 叔叔，对不起！
+    pinyin: Shūshu, duìbuqǐ!
+    es: ¡Perdón, señor!
+    en: Sorry, mister!
+  intention:
+    es: No pasa nada, pero que tenga cuidado con los coches.
+    en: It's fine, but he should watch out for the cars.
+  answers:
+  - hanzi: 没关系，小心车！
+    pinyin: Méi guānxi, xiǎoxīn chē!
+    es: No pasa nada, ¡cuidado con los coches!
+    en: It's fine, watch out for cars!
+  - hanzi: 没关系，不过要小心车啊。
+    pinyin: Méi guānxi, búguò yào xiǎoxīn chē a.
+    es: No pasa nada, pero ten cuidado con los coches.
+    en: It's fine, but be careful of the cars.
+  - hanzi: 没事，小朋友。玩的时候要小心车啊！
+    pinyin: Méishì, xiǎopéngyǒu. Wán de shíhou yào xiǎoxīn chē a!
+    es: Nada, chaval. ¡Cuando juegues, cuidado con los coches!
+    en: No worries, kid. Watch out for cars when you play!
+  words:
+  - w.shushu
+  - w.duibuqi
+  - e.meiguanxi
+  - w.xiaoxin
+  - w.che
+  - w.buguo
+  - w.yao
+  - w.a.particle
+  - w.mei
+  - w.shi.matter
+  - w.xiaopengyou
+  - w.wan.play
+  - w.de
+  - w.shihou
+  outside: []

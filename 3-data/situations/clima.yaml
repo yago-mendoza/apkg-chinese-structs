@@ -1,0 +1,284 @@
+# Situations: clima. Something said to me and three ways to answer what I want to say. Format: docs/design.md, «Situaciones».
+situations:
+- id: sit.clima.borrow-umbrella
+  context:
+    es: 'Saliendo del portal, tu vecino mayor te dice:'
+    en: 'Leaving your building, your elderly neighbour says:'
+  speaker:
+    zh: 叔叔
+    es: vecino
+    en: neighbour
+    voice: zh-CN-YunzeNeural
+  line:
+    hanzi: 外面下雨了，你带雨伞了吗？
+    pinyin: Wàimiàn xiàyǔ le, nǐ dài yǔsǎn le ma?
+    es: Está lloviendo, ¿llevas paraguas?
+    en: It's raining out, have you got an umbrella?
+  intention:
+    es: Se te ha olvidado; le preguntas si te puede dejar uno.
+    en: You forgot it; you ask if he can lend you one.
+  answers:
+  - hanzi: 没有，能借我吗？
+    pinyin: Méiyǒu, néng jiè wǒ ma?
+    es: No, ¿me lo deja?
+    en: No, could you lend me one?
+  - hanzi: 没带，我忘了。能借我一把吗？
+    pinyin: Méi dài, wǒ wàng le. Néng jiè wǒ yì bǎ ma?
+    es: No, se me ha olvidado. ¿Me puede dejar uno?
+    en: No, I forgot. Could you lend me one?
+  - hanzi: 哎呀，忘带了！您能借我一把吗？
+    pinyin: Āiyā, wàng dài le! Nín néng jiè wǒ yì bǎ ma?
+    es: ¡Vaya, se me ha olvidado! ¿Me podría dejar uno?
+    en: Oh no, I forgot it! Could you lend me one?
+  words:
+  - w.waimian
+  - w.xiayu
+  - w.le
+  - w.ni
+  - w.dai.take
+  - w.yusan
+  - w.ma
+  - w.meiyou
+  - w.neng
+  - w.jie.lend
+  - w.wo
+  - w.mei
+  - w.wang.forget
+  - w.num.yi
+  - w.ba.context
+  - e.aiya
+  - w.nin
+  outside: []
+- id: sit.clima.too-hot
+  context:
+    es: 'En la oficina, una compañera abanicándose te dice:'
+    en: 'At the office, a colleague fanning herself says:'
+  speaker:
+    zh: 同事
+    es: compañera
+    en: colleague
+    voice: zh-CN-XiaoxiaoNeural
+  line:
+    hanzi: 好热啊！你不热吗？
+    pinyin: Hǎo rè a! Nǐ bú rè ma?
+    es: ¡Qué calor! ¿Tú no tienes calor?
+    en: So hot! Aren't you hot?
+  intention:
+    es: No, de hecho tienes un poco de frío.
+    en: No, in fact you're a bit cold.
+  answers:
+  - hanzi: 不热，我有点冷。
+    pinyin: Bú rè, wǒ yǒudiǎn lěng.
+    es: No, tengo un poco de frío.
+    en: No, I'm a bit cold.
+  - hanzi: 我不热，其实我有点冷。
+    pinyin: Wǒ bú rè, qíshí wǒ yǒudiǎn lěng.
+    es: No tengo calor, de hecho tengo un poco de frío.
+    en: I'm not hot, actually I'm a bit cold.
+  - hanzi: 不热啊，我还觉得有点冷呢！
+    pinyin: Bú rè a, wǒ hái juéde yǒudiǎn lěng ne!
+    es: ¡Qué va, si yo hasta tengo un poco de frío!
+    en: Not at all, I actually feel a bit cold!
+  words:
+  - w.hao
+  - w.re
+  - w.a.particle
+  - w.ni
+  - w.bu
+  - w.ma
+  - w.wo
+  - w.youdian
+  - w.leng
+  - w.qishi
+  - w.hai.still
+  - w.juede
+  - w.ne
+  outside: []
+- id: sit.clima.madrid-winter
+  context:
+    es: 'En el parque, una señora mayor que sabe que eres de Madrid te pregunta:'
+    en: 'In the park, an older lady who knows you''re from Madrid asks:'
+  speaker:
+    zh: 阿姨
+    es: señora
+    en: lady
+    voice: zh-CN-XiaoqiuNeural
+  line:
+    hanzi: 马德里冬天冷吗？
+    pinyin: Mǎdélǐ dōngtiān lěng ma?
+    es: ¿Hace frío en Madrid en invierno?
+    en: Is Madrid cold in winter?
+  intention:
+    es: No mucho, unos diez grados; lo que hace es mucho calor en verano.
+    en: Not much, about ten degrees; what it gets is very hot in summer.
+  answers:
+  - hanzi: 不太冷，夏天很热。
+    pinyin: Bú tài lěng, xiàtiān hěn rè.
+    es: No mucho, en verano hace mucho calor.
+    en: Not very, summer is very hot.
+  - hanzi: 冬天不太冷，十度左右，夏天非常热。
+    pinyin: Dōngtiān bú tài lěng, shí dù zuǒyòu, xiàtiān fēicháng rè.
+    es: En invierno no hace mucho frío, unos diez grados; en verano hace muchísimo calor.
+    en: Winter isn't very cold, about ten degrees; summer is really hot.
+  - hanzi: 冬天还好，十度左右，可是夏天特别热！
+    pinyin: Dōngtiān hái hǎo, shí dù zuǒyòu, kěshì xiàtiān tèbié rè!
+    es: El invierno se lleva bien, unos diez grados, ¡pero el verano es un horno!
+    en: Winter's fine, around ten degrees, but summer is really hot!
+  words:
+  - w.madeli
+  - w.dongtian
+  - w.leng
+  - w.ma
+  - e.butai
+  - w.xiatian
+  - w.hen
+  - w.re
+  - w.num.shi
+  - w.du.degree
+  - w.zuoyou
+  - w.feichang
+  - e.haihao
+  - w.keshi
+  - w.tebie
+  outside: []
+- id: sit.clima.hike-rain
+  context:
+    es: 'Por mensaje de voz, una amiga te propone:'
+    en: 'In a voice message, a friend suggests:'
+  speaker:
+    zh: 朋友
+    es: amiga
+    en: friend
+    voice: zh-CN-XiaoyiNeural
+  line:
+    hanzi: 明天我们去爬山，怎么样？
+    pinyin: Míngtiān wǒmen qù páshān, zěnmeyàng?
+    es: ¿Qué tal si mañana vamos al monte?
+    en: How about we go hiking tomorrow?
+  intention:
+    es: Mañana va a llover; propones pasado mañana.
+    en: It's going to rain tomorrow; you suggest the day after.
+  answers:
+  - hanzi: 明天下雨，后天吧。
+    pinyin: Míngtiān xiàyǔ, hòutiān ba.
+    es: Mañana llueve, mejor pasado.
+    en: It'll rain tomorrow, the day after then.
+  - hanzi: 听说明天下雨，后天去怎么样？
+    pinyin: Tīngshuō míngtiān xiàyǔ, hòutiān qù zěnmeyàng?
+    es: Dicen que mañana llueve, ¿y si vamos pasado mañana?
+    en: I heard it'll rain tomorrow, how about the day after?
+  - hanzi: 明天要下雨，我们后天去吧？
+    pinyin: Míngtiān yào xiàyǔ, wǒmen hòutiān qù ba?
+    es: Mañana va a llover, ¿vamos pasado mañana?
+    en: It's going to rain tomorrow, shall we go the day after?
+  words:
+  - w.mingtian
+  - w.women
+  - w.qu
+  - w.pashan
+  - w.zenmeyang
+  - w.xiayu
+  - w.houtian
+  - w.ba.particle
+  - w.tingshuo
+  - w.yao
+  outside: []
+- id: sit.clima.snow-outside
+  context:
+    es: 'Mirando por la ventana, el hijo de tus amigos grita:'
+    en: 'Looking out of the window, your friends'' son shouts:'
+  speaker:
+    zh: 小朋友
+    es: niño
+    en: child
+    voice: zh-CN-YunxiaNeural
+  line:
+    hanzi: 叔叔，下雪了！我们出去玩吧！
+    pinyin: Shūshu, xiàxuě le! Wǒmen chūqu wán ba!
+    es: ¡Está nevando! ¡Vamos a jugar fuera!
+    en: It's snowing! Let's go out and play!
+  intention:
+    es: 'Vale, pero primero el abrigo: fuera están bajo cero.'
+    en: 'OK, but coat on first: it''s below zero outside.'
+  answers:
+  - hanzi: 好，先穿外套。
+    pinyin: Hǎo, xiān chuān wàitào.
+    es: Vale, primero el abrigo.
+    en: OK, coat on first.
+  - hanzi: 好啊，可是你要先穿外套，外面零下。
+    pinyin: Hǎo a, kěshì nǐ yào xiān chuān wàitào, wàimiàn língxià.
+    es: Vale, pero primero ponte el abrigo, fuera estamos bajo cero.
+    en: Sure, but put your coat on first, it's below zero outside.
+  - hanzi: 走吧，不过先穿外套，外面零下呢！
+    pinyin: Zǒu ba, búguò xiān chuān wàitào, wàimiàn língxià ne!
+    es: Vamos, pero antes ponte el abrigo, ¡que fuera estamos bajo cero!
+    en: Let's go, but get your coat on first, it's below zero out there!
+  words:
+  - w.shushu
+  - w.xiaxue
+  - w.le
+  - w.women
+  - w.chuqu
+  - w.wan.play
+  - w.ba.particle
+  - w.hao
+  - w.xian.first
+  - w.chuan.wear
+  - w.waitao
+  - w.a.particle
+  - w.keshi
+  - w.ni
+  - w.yao
+  - w.waimian
+  - w.lingxia
+  - e.zouba
+  - w.buguo
+  - w.ne
+  outside: []
+- id: sit.clima.sunny-terrace
+  context:
+    es: 'En una terraza, la señora de la mesa de al lado te dice:'
+    en: 'On a café terrace, the woman at the next table says:'
+  speaker:
+    zh: 女士
+    es: señora
+    en: woman
+    voice: zh-CN-XiaochenNeural
+  line:
+    hanzi: 太阳太大了，你坐这边吧？
+    pinyin: Tàiyáng tài dà le, nǐ zuò zhèbiān ba?
+    es: Pega mucho el sol, ¿quieres sentarte aquí?
+    en: The sun is strong, why don't you sit over here?
+  intention:
+    es: Le das las gracias, pero te gusta el sol y te quedas.
+    en: You thank her, but you like the sun and you're staying put.
+  answers:
+  - hanzi: 谢谢，我喜欢太阳。
+    pinyin: Xièxie, wǒ xǐhuan tàiyáng.
+    es: Gracias, me gusta el sol.
+    en: Thanks, I like the sun.
+  - hanzi: 谢谢，不用了，我喜欢太阳。
+    pinyin: Xièxie, búyòng le, wǒ xǐhuan tàiyáng.
+    es: Gracias, no hace falta, me gusta el sol.
+    en: Thanks, no need, I like the sun.
+  - hanzi: 没事儿，谢谢！我就喜欢阳光。
+    pinyin: Méi shìr, xièxie! Wǒ jiù xǐhuan yángguāng.
+    es: No pasa nada, ¡gracias! Justo me encanta el sol.
+    en: It's fine, thanks! I love the sunshine.
+  words:
+  - w.taiyang
+  - w.tai
+  - w.da
+  - w.le
+  - w.ni
+  - w.zuo.sit
+  - w.zhebian
+  - w.ba.particle
+  - e.xiexie
+  - w.wo
+  - w.xihuan
+  - w.buyong
+  - w.jiu
+  - w.yangguang
+  outside:
+  - 没事儿

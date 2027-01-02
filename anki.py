@@ -55,6 +55,9 @@ MEDIA = DATA / "audio"                  # MP3 generados; no regenerar
 AUDIO_MANIFEST = MEDIA / "index.yaml"
 CONVERSATIONS = DATA / "conversations"    # conversaciones enteras, guion tal cual: datos para la web, no tarjetas
 CONV_AUDIO_MANIFEST = MEDIA / "conversations.yaml"   # su audio, por voz y texto (una persona, una voz)
+SITUATIONS = DATA / "situations"          # algo que me dicen y tres maneras de contestar: el modo Responder de la web
+SIT_AUDIO_MANIFEST = MEDIA / "situations.yaml"   # su audio en chino, por voz y texto
+ES_AUDIO_MANIFEST = MEDIA / "spanish.yaml"       # el audio en español (significados, frases, situaciones), por texto
 INBOX = ROOT / "1-inbox"                  # apuntes en bruto de YAGO
 HISTORY = INBOX / "history"                # lo que pasó por el inbox, archivado tal cual por lote
 CLASS_AUDIO = ROOT / "private" / "class-audio"  # grabaciones de clase y su transcripción: solo local
@@ -109,6 +112,14 @@ AZURE_RATE_WORD = "-40%"
 AZURE_LEAD_MS = 200        # silencio inicial: algunos reproductores cortan el primer instante
 AZURE_FORMAT = "audio-24khz-96kbitrate-mono-mp3"
 AZURE_TIER = "S0"          # nivel de pago desde 2026-09-27: el audio generado puede distribuirse
+# La voz española de la escucha de fondo (Traducir y Responder en la web). Sin <prosody> ni <break>, que Azure cobra
+# como caracteres: el silencio inicial y el volumen se ponen en local con ffmpeg (ES_GAIN_DB iguala su sonoridad a la
+# del chino, medida con loudnorm).
+ES_VOICE = "es-ES-ElviraNeural"
+ES_PREFIX = "aes_"
+ES_GAIN_DB = -3.0          # Elvira sale unos 3,3 LU por encima del chino del mazo (medido el 2027-01-02)
+TTS_EUR_PER_MILLION = 16.0  # precio de la voz neuronal, redondeado hacia arriba: solo para estimar antes de gastar
+AUDIO_MAX_EUR = 0.5         # `audio` se para si lo que va a generar costaría más, salvo con --max-eur
 
 TONE_MARKS = {
     "a": "āáǎà", "e": "ēéěè", "i": "īíǐì",
@@ -331,6 +342,321 @@ def export_conversations(convs):
             lines.append(x)
         out.append({"id": c["id"], "title": c.get("title") or {}, "speakers": speakers, "lines": lines})
     return out
+
+
+# ---------------------------------------------------------------- situaciones
+
+SIT_OUTSIDE_MAX = 1          # palabras fuera del mazo que admite una situación
+SIT_NUMERALS = set("零一二三四五六七八九十百千万两几")
+
+
+def load_situations():
+    """Las situaciones (3-data/situations/<tema>.yaml): algo que me dicen, lo que quiero contestar (mi intención, en
+    español) y tres maneras de decirlo (fácil, normal, nativa). Datos para el modo Responder de la escucha de fondo de
+    la web: no son tarjetas y no cuentan como estudiado. El tema es el archivo."""
+    if not SITUATIONS.exists():
+        return []
+    return [x | {"_file": f.name, "theme": f.stem} for f in sorted(SITUATIONS.glob("*.yaml"))
+            for x in (load_yaml(f).get("situations") or [])]
+
+
+def deck_lexicon(entries):
+    """hanzi → la primera entrada del mazo que se escribe así (la que abre la web), sin grupos ni estructuras."""
+    out = {}
+    for e in entries:
+        if e.get("hanzi") and e.get("use") != "drop" and e.get("kind") not in ("group", "structure", "pronunciation"):
+            out.setdefault(e["hanzi"], e["id"])
+    return out
+
+
+def segment_known(text, known, deck=()):
+    """Los trozos de hanzi de `text`, cortados con las palabras de `known` (hasta 6 hanzi): el corte que deja menos
+    hanzi sin palabra conocida, luego el de menos trozos (una palabra que el mazo no tiene no se parte en piezas suyas:
+    面条 sigue siendo una palabra) y, a igualdad, el de menos palabras fuera de `deck` (十分钟 es 十 + 分钟 y no
+    十分 + 钟). Lo que nadie conoce sale como un trozo entero (varios hanzi desconocidos seguidos son una palabra). Las
+    cifras seguidas valen como una palabra si el mazo tiene cada una. La puntuación se salta."""
+    deck = set(deck)
+    num = lambda w: len(w) > 1 and all(c in SIT_NUMERALS and c in known for c in w)
+    out = []
+    for run in re.findall(r"[一-鿿]+", text or ""):
+        n = len(run)
+        # best[i][u]: ((desconocidos, trozos, fuera), corte) para run[:i]; u = el último trozo es desconocido
+        best = [[None, None] for _ in range(n + 1)]
+        best[0][0] = ((0, 0, 0), [])
+        put = lambda i, u, cand: (best[i][u] is None or cand[0] < best[i][u][0]) and best[i].__setitem__(u, cand)
+        for i in range(n):
+            for u in (0, 1):
+                if best[i][u] is None:
+                    continue
+                (unk, segs, fuera), cut = best[i][u]
+                for k in range(1, min(6, n - i) + 1):
+                    w = run[i:i + k]
+                    if w in known or num(w):
+                        outside = 0 if w in deck or (num(w) and all(c in deck for c in w)) else 1
+                        put(i + k, 0, ((unk, segs + 1, fuera + outside), cut + [w]))
+                c = run[i]
+                if u:
+                    put(i + 1, 1, ((unk + 1, segs, fuera), cut[:-1] + [cut[-1] + c]))
+                else:
+                    put(i + 1, 1, ((unk + 1, segs + 1, fuera + 1), cut + [c]))
+        out += min((b for b in best[n] if b), key=lambda b: b[0])[1]
+    return out
+
+
+def situation_texts(s):
+    return [(s.get("line") or {}).get("hanzi") or ""] + [(a or {}).get("hanzi") or "" for a in s.get("answers") or []]
+
+
+def situation_words(s, lex, known):
+    """(ids de las palabras del mazo que usa, palabras fuera del mazo), en orden de aparición y sin repetir. Cortado
+    con el mazo, el desván y la lista del HSK, para que una palabra que el mazo no tiene (面条) no pase por sus piezas
+    (面, 条); un número cuenta como del mazo si lo son sus cifras."""
+    ids, outside = [], []
+    for t in situation_texts(s):
+        for w in segment_known(t, known, lex):
+            if w in lex:
+                if lex[w] not in ids:
+                    ids.append(lex[w])
+            elif all(ch in SIT_NUMERALS and ch in lex for ch in w):
+                for ch in w:
+                    if lex[ch] not in ids:
+                        ids.append(lex[ch])
+            elif w not in outside:
+                outside.append(w)
+    return ids, outside
+
+
+def situation_known(entries):
+    return set(deck_lexicon(entries)) | {a["hanzi"] for a in load_attic() if a.get("hanzi")} | set(hsk_levels())
+
+
+# Lecturas que pypinyin no da y se dicen: 喂 al teléfono es wéi.
+SIT_TONE_OK = {"喂": {"wei2"}}
+
+
+def sit_pinyin_issue(hanzi, reading):
+    """Por qué el pinyin de una frase no cuadra con pypinyin, sílaba a sílaba (None si cuadra). Cada hanzi admite
+    cualquiera de sus lecturas (长 cháng o zhǎng, 还 hái o huán), el neutro y el tono que se dice de 不 y 一; un 儿
+    fundido (diǎnr) vale; la puntuación no cuenta."""
+    from pypinyin import Style, pinyin
+    marked = compact(re.sub(r"[^\w]", "", unicodedata.normalize("NFC", reading or "")))
+    chars = [c for c in hanzi or "" if "一" <= c <= "鿿"]
+    if not chars:
+        return None
+    whole = pinyin("".join(chars), style=Style.TONE3, heteronym=True, neutral_tone_with_five=True, v_to_u=True)
+    pos, bad = 0, []
+    for n, c in enumerate(chars):
+        opts = set(whole[n]) | set(pinyin(c, style=Style.TONE3, heteronym=True, neutral_tone_with_five=True, v_to_u=True)[0])
+        bare = sorted({o.rstrip("12345") for o in opts}, key=len, reverse=True)
+        if c == "儿" and marked[pos:pos + 1] == "r" and not any(strip_tones(marked[pos:pos + len(b)]) == b for b in bare):
+            pos += 1
+            continue
+        hit = next((b for b in bare if strip_tones(marked[pos:pos + len(b)]) == b), None)
+        if hit is None:
+            return f"«{reading}» no se alinea con {hanzi} (en {c})"
+        seg = marked[pos:pos + len(hit)]
+        tone = next((UNMARK[ch][1] for ch in seg if ch in UNMARK), 5)
+        if not (tone == 5 or f"{hit}{tone}" in opts or c in "不一" or f"{hit}{tone}" in SIT_TONE_OK.get(c, ())):
+            bad.append(f"{c} {hit}{tone}")
+        pos += len(hit)
+    if pos != len(marked):
+        return f"«{reading}» tiene sílabas de más para {hanzi}"
+    return f"tono distinto de pypinyin en {', '.join(bad)}" if bad else None
+
+
+def situation_audio_zh(sits):
+    """Lo que hay que oír en chino: {(voz, texto)}: lo que me dicen con la voz de quien lo dice, las respuestas con la
+    mía (la del mazo)."""
+    out = set()
+    for s in sits:
+        voice = (s.get("speaker") or {}).get("voice")
+        if voice and (s.get("line") or {}).get("hanzi"):
+            out.add((voice, s["line"]["hanzi"]))
+        out |= {(AZURE_VOICE, a["hanzi"]) for a in s.get("answers") or [] if (a or {}).get("hanzi")}
+    return out
+
+
+def situation_audio_es(sits):
+    return {spoken_es(t) for s in sits for t in [(s.get("context") or {}).get("es"), (s.get("intention") or {}).get("es")]
+            + [(a or {}).get("es") for a in s.get("answers") or []] if t}
+
+
+def validate_situations(sits, entries, require_audio=True):
+    errors, warnings, seen = [], [], set()
+    lex, known = deck_lexicon(entries), situation_known(entries)
+    for s in sits:
+        where = f"situations/{s['_file']}, {s.get('id')}"
+        if not str(s.get("id") or "").startswith("sit."):
+            errors.append(f"situations/{s['_file']}: una situación sin `id` sit.<tema>.<nombre>")
+        elif s["id"] in seen:
+            errors.append(f"{where}: `id` repetido")
+        seen.add(s.get("id"))
+        for k in ("context", "intention"):
+            for lang in ("es", "en"):
+                if not (s.get(k) or {}).get(lang):
+                    errors.append(f"{where}: falta `{k}.{lang}`")
+        sp = s.get("speaker") or {}
+        for k in ("voice", "es", "en", "zh"):
+            if not sp.get(k):
+                errors.append(f"{where}: falta `speaker.{k}`")
+        parts = [("line", s.get("line") or {})] + [(f"answers[{n}]", a or {}) for n, a in enumerate(s.get("answers") or [])]
+        if len(s.get("answers") or []) != 3:
+            errors.append(f"{where}: tiene que llevar tres respuestas (fácil, normal, nativa)")
+        for name, x in parts:
+            for k in ("hanzi", "pinyin", "es", "en"):
+                if not x.get(k):
+                    errors.append(f"{where}: falta `{name}.{k}`")
+            if x.get("hanzi") and x.get("pinyin"):
+                issue = sit_pinyin_issue(x["hanzi"], x["pinyin"])
+                if issue:
+                    warnings.append(f"{where}, {name}: {issue}")
+        ids, outside = situation_words(s, lex, known)
+        if len(outside) > SIT_OUTSIDE_MAX:
+            errors.append(f"{where}: {len(outside)} palabras fuera del mazo ({'、'.join(outside)}); como mucho {SIT_OUTSIDE_MAX}")
+        if (s.get("words") or []) != ids or (s.get("outside") or []) != outside:
+            errors.append(f"{where}: `words` u `outside` sin poner al día (`anki.py situations`)")
+    if require_audio:
+        zh, es = load_sit_manifest(), load_es_manifest()
+        for voice, text in sorted(situation_audio_zh(sits)):
+            item = zh.get(conv_key(voice, text))
+            if not item or not (MEDIA / item["file"]).exists():
+                errors.append(f"audio de situación sin generar: {voice} · {text}")
+        for text in sorted(situation_audio_es(sits)):
+            item = es.get(text)
+            if not item or not (MEDIA / item["file"]).exists():
+                errors.append(f"audio en español sin generar: {text}")
+    return errors, warnings
+
+
+def cmd_situations():
+    """Pone al día `words` y `outside` de cada situación (lo calcula el código, no se escribe a mano) y dice lo que
+    queda fuera del mazo."""
+    entries, _, _ = load()
+    lex, known = deck_lexicon(entries), situation_known(entries)
+    total, over = 0, 0
+    for f in sorted(SITUATIONS.glob("*.yaml")) if SITUATIONS.exists() else []:
+        text = f.read_text(encoding="utf-8")
+        data = yaml.safe_load(text) or {}
+        for s in data.get("situations") or []:
+            ids, outside = situation_words(s, lex, known)
+            s["words"], s["outside"] = ids, outside
+            total += 1
+            if len(outside) > SIT_OUTSIDE_MAX:
+                over += 1
+                print(f"  {f.stem} · {s.get('id')}: fuera del mazo {'、'.join(outside)}")
+        lead = "".join(l + "\n" for l in text.splitlines()[:next((n for n, l in enumerate(text.splitlines()) if not l.startswith("#")), 0)])
+        f.write_text(lead + yaml.safe_dump(data, allow_unicode=True, sort_keys=False, width=1000), encoding="utf-8")
+    print(f"{total} situaciones; {over} con más de {SIT_OUTSIDE_MAX} palabra fuera del mazo.")
+    return 1 if over else 0
+
+
+def load_sit_manifest():
+    return load_yaml(SIT_AUDIO_MANIFEST).get("audio", {}) if SIT_AUDIO_MANIFEST.exists() else {}
+
+
+def load_es_manifest():
+    return load_yaml(ES_AUDIO_MANIFEST).get("audio", {}) if ES_AUDIO_MANIFEST.exists() else {}
+
+
+def save_manifest_as(path, manifest, note):
+    MEDIA.mkdir(exist_ok=True)
+    with open(path, "w", encoding="utf-8") as f:
+        f.write(f"# {note} Generado por `anki.py audio`.\n")
+        yaml.safe_dump({"audio": manifest}, f, allow_unicode=True, sort_keys=True)
+
+
+def spoken_es(text):
+    """Lo que dice la voz española de un significado o una traducción: sin lo que va entre paréntesis o corchetes (las
+    notas para leer), «;» como pausa, «solo/a» como «solo», y un hanzi suelto (dos 斤) en pinyin sin tonos. Si sin
+    la nota no queda ninguna palabra, se dice la nota."""
+    from pypinyin import Style, lazy_pinyin
+    t = re.sub(r"\s*\([^)]*\)|\s*\[[^\]]*\]", "", text or "")
+    t = re.sub(r"(\w)o/a\b", r"\1o", t).replace(";", ",").replace("«", "").replace("»", "")
+    t = re.sub(r"[㐀-鿿]+", lambda m: " ".join(lazy_pinyin(m.group(0), style=Style.NORMAL)), t)
+    t = re.sub(r"\s+([,.!?:])", r"\1", re.sub(r"\s+", " ", t)).strip(" ,;:")
+    if not re.search(r"[^\W\d_]", t):
+        # Nada que decir fuera de la nota (吗: «¿…? (convierte la frase en pregunta…)»): se dice la nota.
+        t = re.sub(r"[()\[\]¿?…]", "", text or "").strip(" ,;:")
+    return t
+
+
+def deck_audio_es(entries, sentences):
+    """Los textos en español que necesita la escucha de fondo del mazo: el significado de cada palabra y expresión con
+    audio, y la traducción de cada frase con audio. {texto hablado}."""
+    manifest = load_manifest()
+    out = set()
+    for e in entries:
+        if e.get("use") != "drop" and entry_type(e) in ("word", "charword", "expression") and e.get("hanzi") in manifest:
+            if (e.get("meaning") or {}).get("es"):
+                out.add(spoken_es(e["meaning"]["es"]))
+    for x in sentences:
+        if x.get("use") != "drop" and sentence_text(x) in manifest and (x.get("translation") or {}).get("es"):
+            out.add(spoken_es(x["translation"]["es"]))
+    return out
+
+
+def es_key(text):
+    raw = json.dumps([text, ES_VOICE, AZURE_LEAD_MS, AZURE_FORMAT, AZURE_TIER, ES_GAIN_DB], ensure_ascii=False, sort_keys=True)
+    return ES_PREFIX + hashlib.sha1(raw.encode("utf-8")).hexdigest()[:16] + ".mp3"
+
+
+def azure_tts_es(text, key, region):
+    """La voz española, sin etiquetas que se cobren; el silencio inicial y la ganancia, en local (ffmpeg)."""
+    ssml = (f"<speak version='1.0' xml:lang='es-ES'><voice name='{ES_VOICE}'>{html.escape(text)}</voice></speak>")
+    req = urllib.request.Request(
+        f"https://{region}.tts.speech.microsoft.com/cognitiveservices/v1", data=ssml.encode("utf-8"),
+        headers={"Ocp-Apim-Subscription-Key": key, "Content-Type": "application/ssml+xml",
+                 "X-Microsoft-OutputFormat": AZURE_FORMAT, "User-Agent": "apkg-chinese-structs"})
+    with urllib.request.urlopen(req, timeout=60) as r:
+        raw = r.read()
+    import subprocess, tempfile
+    with tempfile.TemporaryDirectory() as tmp:
+        src, dst = Path(tmp) / "in.mp3", Path(tmp) / "out.mp3"
+        src.write_bytes(raw)
+        # ffmpeg ha fallado alguna vez sin motivo en una tanda larga: se reintenta en local, sin volver a pagar.
+        for attempt in range(3):
+            done = subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(src), "-af",
+                                   f"adelay={AZURE_LEAD_MS}:all=1,volume={ES_GAIN_DB}dB", "-ar", "24000", "-ac", "1",
+                                   "-b:a", "96k", str(dst)])
+            if done.returncode == 0:
+                return dst.read_bytes()
+            time.sleep(1 + attempt)
+        raise RuntimeError(f"ffmpeg no pudo procesar la voz española de «{text[:40]}»")
+
+
+def export_situations(sits):
+    """Para la web: cada situación con sus textos, las palabras del mazo que usa (`words`, ids) y las de fuera
+    (`outside`), y la ruta de cada audio: el chino de lo que me dicen y de cada respuesta, el español del contexto, de
+    la intención y de cada respuesta."""
+    zh, es = load_sit_manifest(), load_es_manifest()
+
+    def path(item):
+        return (MEDIA / item["file"]).relative_to(ROOT).as_posix() if item else None
+
+    def es_of(text):
+        return path(es.get(spoken_es(text))) if text else None
+
+    out = []
+    for s in sits:
+        sp, line = s.get("speaker") or {}, s.get("line") or {}
+        out.append({
+            "id": s["id"], "theme": s["theme"],
+            "context": s.get("context") or {}, "contextAudio": es_of((s.get("context") or {}).get("es")),
+            "speaker": {k: sp.get(k) for k in ("zh", "es", "en")},
+            "line": {k: line.get(k) for k in ("hanzi", "pinyin", "es", "en")}
+                    | {"audio": path(zh.get(conv_key(sp.get("voice"), line.get("hanzi"))))},
+            "intention": s.get("intention") or {}, "intentionAudio": es_of((s.get("intention") or {}).get("es")),
+            "answers": [{k: a.get(k) for k in ("hanzi", "pinyin", "es", "en")}
+                        | {"audio": path(zh.get(conv_key(AZURE_VOICE, a.get("hanzi")))), "audioEs": es_of(a.get("es"))}
+                        for a in s.get("answers") or []],
+            "words": s.get("words") or [], "outside": s.get("outside") or []})
+    return out
+
+
+def billable_zh(text):
+    """Caracteres que cobra Azure por un audio chino del mazo: cada hanzi cuenta dos, y cuentan <break> y <prosody>."""
+    tags = len(f"<break time='{AZURE_LEAD_MS}ms'/><prosody rate='{audio_rate(text)}'></prosody>")
+    return sum(2 if "一" <= c <= "鿿" else 1 for c in text) + tags
 
 
 # ---------------------------------------------------------------- pinyin
@@ -4049,6 +4375,9 @@ def validate(entries, sentences, exercises, require_audio=True):
             elif manifest[t].get("phonemes", "") != tts_signature(tts_readings(t, entries, sentences)):
                 errors.append(f"audio con la lectura fijada (tts) sin regenerar: {t}")
     errors += validate_conversations(load_conversations(), require_audio)
+    sit_errors, sit_warnings = validate_situations(load_situations(), entries, require_audio)
+    errors += sit_errors
+    warnings += sit_warnings
     lesson_errors, lesson_warnings = validate_lessons(load_lessons(), entries, sentences, exercises)
     settings_errors, settings_warnings = validate_settings()
     return errors + lesson_errors + settings_errors, warnings + lesson_warnings + settings_warnings
@@ -4131,7 +4460,7 @@ def azure_tts(text, voice, key, region, pieces=()):
         return r.read()
 
 
-def cmd_audio(dry_run):
+def cmd_audio(dry_run, max_eur=AUDIO_MAX_EUR):
     entries, sentences, exercises = load()
     manifest = load_manifest()
     # Falta, o tiene una lectura fijada (`tts`) distinta de la que se usó al generarlo: se genera otra vez.
@@ -4146,8 +4475,21 @@ def cmd_audio(dry_run):
     print(f"Audio de conversaciones pendiente: {len(conv_pending)}")
     for voice, t in conv_pending:
         print(f"  {voice} · {t}")
-    if dry_run or not (pending or conv_pending):
+    sits = load_situations()
+    sit_manifest, es_manifest = load_sit_manifest(), load_es_manifest()
+    sit_pending = sorted(vt for vt in situation_audio_zh(sits) if conv_key(*vt) not in sit_manifest)
+    es_pending = sorted(t for t in deck_audio_es(entries, sentences) | situation_audio_es(sits)
+                        if t not in es_manifest or es_manifest[t].get("file") != es_key(t))
+    print(f"Audio de situaciones pendiente: {len(sit_pending)} en chino, {len(es_pending)} en español")
+    chars = (sum(billable_zh(t) for t in pending) + sum(billable_zh(t) for _, t in conv_pending + sit_pending)
+             + sum(len(t) for t in es_pending))
+    eur = chars * TTS_EUR_PER_MILLION / 1e6
+    print(f"Estimación: {chars:,} caracteres facturables, unos {eur:.2f} €")
+    if dry_run or not (pending or conv_pending or sit_pending or es_pending):
         return 0
+    if eur > max_eur:
+        print(f"\nCostaría más de {max_eur:.2f} €: no se genera nada (--max-eur para subir el tope).")
+        return 1
     key = os.environ.get("AZURE_SPEECH_KEY")
     region = os.environ.get("AZURE_SPEECH_REGION")
     if not key or not region:
@@ -4178,6 +4520,30 @@ def cmd_audio(dry_run):
                                              "date": datetime.date.today().isoformat()}
         save_conv_manifest(conv_manifest)
         print(f"  ✓ {voice} · {t} → {name}")
+    # Situaciones en chino: lo que me dicen con la voz de quien habla, mis respuestas con la voz del mazo. Mismo nombre
+    # de archivo que daría el mazo con esa voz y ese texto: lo que ya suena no se genera dos veces.
+    for voice, t in sit_pending:
+        pieces = tts_readings(t, entries, sentences)
+        name = audio_key(t + (f"|{tts_signature(pieces)}" if tts_signature(pieces) else ""), voice)
+        path = MEDIA / name
+        if not path.exists():
+            path.write_bytes(azure_tts(t, voice, key, region, pieces))
+        sit_manifest[conv_key(voice, t)] = {"file": name, "provider": "Azure Speech", "voice": voice,
+                                            "rate": audio_rate(t), "lead_ms": AZURE_LEAD_MS, "tier": AZURE_TIER,
+                                            "date": datetime.date.today().isoformat()}
+        save_manifest_as(SIT_AUDIO_MANIFEST, sit_manifest, "Audio en chino de las situaciones (3-data/situations/), por «voz|texto».")
+        print(f"  ✓ {voice} · {t} → {name}")
+    # Español: significados y frases del mazo (Traducir) y contexto, intención y respuestas de las situaciones.
+    for n, t in enumerate(es_pending, 1):
+        name = es_key(t)
+        path = MEDIA / name
+        if not path.exists():
+            path.write_bytes(azure_tts_es(t, key, region))
+        es_manifest[t] = {"file": name, "provider": "Azure Speech", "voice": ES_VOICE, "gain_db": ES_GAIN_DB,
+                          "lead_ms": AZURE_LEAD_MS, "tier": AZURE_TIER, "date": datetime.date.today().isoformat()}
+        if n % 50 == 0 or n == len(es_pending):
+            save_manifest_as(ES_AUDIO_MANIFEST, es_manifest, "Audio en español de la escucha de fondo, por el texto que se dice.")
+            print(f"  ✓ español {n}/{len(es_pending)}")
     return 0
 
 
@@ -6478,6 +6844,13 @@ def export_dictionary(entries, sentences, exercises, history_cache=None, batch=N
         item = manifest.get(text) if text else None
         return (MEDIA / item["file"]).relative_to(ROOT).as_posix() if item else None
 
+    es_manifest = load_es_manifest()
+
+    def audio_es(text):
+        # La voz española de la escucha de fondo (Traducir): el texto tal como se dice (`spoken_es`).
+        item = es_manifest.get(spoken_es(text)) if text else None
+        return (MEDIA / item["file"]).relative_to(ROOT).as_posix() if item else None
+
     def public_notes(item):
         # Quién lo escribió (`by`: yago o agent) y, en una mnemotecnia, a qué apunta (`aim`: shape o meaning).
         # Lo que escribió él puede traer su versión en inglés (`text_en`), para la web en inglés: `textEn`.
@@ -6527,7 +6900,8 @@ def export_dictionary(entries, sentences, exercises, history_cache=None, batch=N
             row |= {"hanzi": e.get("hanzi"), "pinyin": e.get("pinyin"),
                     "ipa": ipa(e.get("hanzi"), e.get("pinyin")) if e.get("kind") in ("word", "expression") else None,
                     "meaning": e.get("meaning") or {}, "role": e.get("role"), "standalone": standalone(e),
-                    "audio": audio(e.get("hanzi")), "groups": [g["id"] for g in groups_of.get(e["id"], [])],
+                    "audio": audio(e.get("hanzi")), "audioEs": audio_es((e.get("meaning") or {}).get("es")),
+                    "groups": [g["id"] for g in groups_of.get(e["id"], [])],
                     "relations": e.get("relations", [])}
         out_entries.append(row)
     out_sentences = [{"id": x["id"], "theme": x.get("theme"), "use": use_label(x), "text": sentence_text(x),
@@ -6535,6 +6909,7 @@ def export_dictionary(entries, sentences, exercises, history_cache=None, batch=N
                       "segments": [{"text": g["text"], "ref": g.get("ref"), "pinyin": g.get("pinyin")}
                                    | ({"optional": True} if g.get("optional") else {}) for g in x.get("segments", [])],
                       "translation": x.get("translation") or {}, "audio": audio(sentence_text(x)),
+                      "audioEs": audio_es((x.get("translation") or {}).get("es")),
                       "kind": x.get("kind")}
                      for x in sentences if x.get("use") != "drop"]
     def card_level(x):
@@ -6587,6 +6962,8 @@ def export_dictionary(entries, sentences, exercises, history_cache=None, batch=N
         "entries": out_entries, "groups": out_groups, "sentences": out_sentences,
         # Conversaciones enteras, frase a frase con la voz de quien habla: la web las oye seguidas (no son tarjetas).
         "conversations": export_conversations(load_conversations()),
+        # Situaciones del modo Responder: lo que me dicen, mi intención y tres respuestas, con su audio (no son tarjetas).
+        "situations": export_situations(load_situations()),
         "lessons": lessons, "lessonIndex": lesson_index,
         "cards": cards, "history": history, "historyBatches": batch_history(exercises, card_level, batch, previous_batches), "historyCache": new_cache,
         "coverage": [{"level": lv, "total": total, "trained": have, "inDeck": in_deck}
@@ -8754,6 +9131,8 @@ def main():
     c.add_argument("--allow-missing-audio", action="store_true")
     a = sub.add_parser("audio")
     a.add_argument("--dry-run", action="store_true")
+    a.add_argument("--max-eur", type=float, default=AUDIO_MAX_EUR, help="tope de gasto estimado de esta ejecución")
+    sub.add_parser("situations", help="pone al día las palabras de cada situación y dice lo que queda fuera del mazo")
     b = sub.add_parser("build")
     b.add_argument("--allow-missing-audio", action="store_true")
     u = sub.add_parser("push")
@@ -8820,7 +9199,9 @@ def run(args):
     if args.cmd == "check":
         return cmd_check(not args.allow_missing_audio)
     if args.cmd == "audio":
-        return cmd_audio(args.dry_run)
+        return cmd_audio(args.dry_run, args.max_eur)
+    if args.cmd == "situations":
+        return cmd_situations()
     if args.cmd == "push":
         return cmd_push(args.allow_missing_audio, not args.no_sync, args.prune, args.reset, args.force,
                         args.phone_synced, args.dry_run)
